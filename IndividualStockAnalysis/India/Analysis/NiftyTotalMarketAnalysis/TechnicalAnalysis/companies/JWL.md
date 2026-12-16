@@ -1,6 +1,6 @@
 # JWL — Jupiter Wagons Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Neither rising.
 
-**Rating: E 24** — earnings D 27, chart E 20 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: E 22** — earnings D 27, chart E 18 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/JWL.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **23** | Return on equity | 6.0% (Mar 2026: profit ₹171 cr on average equity ₹2,866 cr) | 23 |
 | **Industry group** (5%) — **0** | Other strong companies in the industry | industry Railway Wagons: 0 other companies strong now | 0 |
 
-### Chart — E 20
+### Chart — E 18
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 43.4% below the 52-week high | 10 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 44.5% below the 52-week high | 10 |
 | **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -31.4% | 0 |
-|  | The RS line against its 52-week high | 42.8% below it | 0 |
-| **Volume** (20%) — **92** | The last 3 weeks against the 10 before | 6.59x, the price +6.0%: buying — heavier volume as the price rises | 100 |
-|  | Volume on up days against down days, 50 sessions | 3.13x | 100 |
+|  | The RS line against its 52-week high | 43.7% below it | 0 |
+| **Volume** (20%) — **78** | The last 3 weeks against the 10 before | 0.48x, the price -11.5%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 2.85x | 100 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 1 down | 75 |
 
 ## The connections
@@ -67,13 +67,13 @@ Each quarter's results on the first session that could trade on them (published 
 | Dec 2025 | 2026-02-11 16:46 | -35.8% | -13.6% | -2.8% | 0.2x | +4.2% | -3.0% | -3.5% | — |
 | Mar 2026 | 2026-05-30 16:04 | -72.4% | -25.4% | -4.7% | 0.9x | +2.1% | -4.8% | -15.2% | — |
 | Jun 2026 | 2026-08-14 18:32 | -14.3% | +46.2% | -1.4% | 0.7x | -0.2% | -3.9% | -17.5% | — |
-| Sep 2026 | 2026-11-13 17:35 | +1.8% | -1.8% | -1.7% | 0.5x | -4.6% | — | — | — |
+| Sep 2026 | 2026-11-13 17:35 | +1.8% | -1.8% | -1.7% | 0.5x | -4.6% | -4.1% | — | — |
 
 **Next results:** Dec 2026, expected about 2027-02-11 — 42 days after the quarter's end, the company's own usual gap (8 quarters on file).
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 43.4% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -31.4%.
+**The price** is in a downtrend (below its falling 30-week average), 44.5% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -31.4%.
 
 **The earnings**: the latest quarter is not strong (EPS +1.8% on sales -1.8%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -72.4% → -14.3% → +1.8% (accelerating).
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -24.1%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -23.7%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2010-10-18 (16.1 years ago).
+**Listed on NSE** on 2010-10-18 (16.2 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹202.64 | ₹358.25 | ₹169.08 | 43.4% | ₹200.54 | ₹237.28 |
+| ₹198.99 | ₹358.25 | ₹169.08 | 44.5% | ₹199.00 | ₹234.68 |
 
-**Volume.** The last 3 weeks traded 6.59x the average day of the 10 weeks before them — heavier — week by week 19.43x → 2.07x → 0.83x (falling), while the price went +6.0%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 6,854,894 shares a day. The last 10 sessions averaged 0.58x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 3.13x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-11-27) against 1 such down week (2026-10-01) — accumulation.
+**Volume.** The last 3 weeks traded 0.48x the average day of the 10 weeks before them — lighter — week by week 0.79x → 0.32x → 0.13x (falling), while the price went -11.5%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 6,335,956 shares a day. The last 10 sessions averaged 0.28x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 2.85x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-11-27) against 1 such down week (2026-10-01) — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹358.25 is 76.8% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 9,596,852 shares — 40% above today's normal volume of 6,854,894 (a major breakout: 200%+ above, 20,564,682+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹358.25 is 80.0% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 8,870,339 shares — 40% above today's normal volume of 6,335,956 (a major breakout: 200%+ above, 19,007,868+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/JWL.md](../../ChartPatternAnalysis/companies/JWL.md).*
 
@@ -105,7 +105,7 @@ Industry: Railway Wagons (Industrial Manufacturing).
 
 **Annual growth slowing — a red flag:** EPS +69.8% a year from Mar 2023 to Mar 2025, then -55.6% in Mar 2026 — half the earlier rate or less, and under 25%.
 
-**P/E 50.4** — the close of 2026-12-11 (₹202.64) ÷ the EPS of the four quarters to Sep 2026 (₹4.02 with exceptional items taken out; ₹3.92 as reported); above the 25–50 at which most of the biggest winners began; a year ago 38.1. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 49.5** — the close of 2026-12-15 (₹198.99) ÷ the EPS of the four quarters to Sep 2026 (₹4.02 with exceptional items taken out; ₹3.92 as reported); in the range at which most of the biggest winners began; a year ago 39.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -136,7 +136,7 @@ Industry: Railway Wagons (Industrial Manufacturing).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.12 against ₹1.10 in Sep 2025 — +1.8% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +1.8% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -72.4%; Jun 2026 -14.3%; Sep 2026 +1.8% | ❌ **fail** |

@@ -1,35 +1,35 @@
 # SUDEEPPHRM — Sudeep Pharma Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-08-05 over the pivot ₹913.95 on volume +428.2% vs normal; last close ₹1,524.50, +66.8% from the pivot.** Qualifies — every core rule passes.
+**Flat base: Breakout on 2026-08-05 over the pivot ₹913.95 on volume +428.2% vs normal; last close ₹1,476.80, +61.6% from the pivot.** Qualifies — every core rule passes.
 
-**§11 — the time to sell:** +66.8% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
+**§11:** +61.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SUDEEPPHRM.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +129.8%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +120.4%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-11-28 (1.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.29x the average day of the 10 weeks before them — heavier — week by week 1.26x → 1.14x → 1.47x (mixed), while the price went +27.9%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 1.33x the average day of the 10 weeks before them — heavier — week by week 1.13x → 1.46x → 1.52x (rising), while the price went +14.2%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (280,391 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (283,490 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 353,227 | 1.26x | +8.6% |
-| 2026-12-04 | 5 | 320,101 | 1.14x | +14.3% |
-| 2026-12-11 | 5 | 413,565 | 1.47x | +3.1% |
-| **The 3 weeks** | 14 | 362,946 | **1.29x** | **+27.9%** |
+| 2026-12-04 | 5 | 320,101 | 1.13x | +14.3% |
+| 2026-12-11 | 5 | 413,565 | 1.46x | +3.1% |
+| 2026-12-15 (in progress) | 2 | 429,752 | 1.52x | -3.1% |
+| **The 3 weeks** | 12 | 377,320 | **1.33x** | **+14.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,524.50 | ₹1,650.00 | ₹524.05 | 7.6% | ₹1,198.51 | ₹1,039.89 | 311,824 |
+| ₹1,476.80 | ₹1,650.00 | ₹524.05 | 10.5% | ₹1,241.16 | ₹1,066.67 | 320,918 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹913.95 | 2026-08-03 | ₹913.95 |
 | Pivot | 2026-08-03 | ₹913.95 |
 | Breakout | 2026-08-05 | ₹958.95 |
-| Last close | 2026-12-11 | ₹1,524.50 |
+| Last close | 2026-12-15 | ₹1,476.80 |
 
 ## The rules, one by one
 
@@ -73,10 +73,10 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-08-11 | Breakout on 2026-08-31 over the pivot ₹1,180.00 on volume +22.6% vs normal; last close ₹1,524.50, +29.2% from the pivot | no | short advance, second length, market new lows, breakout volume, consolidation |
-| Base on top of base | 2026-06-01 | Breakout on 2026-06-15 over the pivot ₹816.35 on volume +676.1% vs normal; last close ₹1,524.50, +86.7% from the pivot | no | second length, market new lows, consolidation |
-| Base on top of base | 2026-04-30 | Breakout on 2026-05-29 over the pivot ₹735.00 on volume +556.4% vs normal; last close ₹1,524.50, +107.4% from the pivot (the same base also meets the flat base rules) | no | on top, second length, market new lows, consolidation |
-| Flat base | 2026-02-19 | Breakout on 2026-04-30 over the pivot ₹707.00 on volume +25.6% vs normal; last close ₹1,524.50, +115.6% from the pivot | no | flat depth, breakout volume |
-| Flat base | 2026-01-13 | Breakout on 2026-02-09 over the pivot ₹650.00; last close ₹1,524.50, +134.5% from the pivot | no | flat length, flat depth, consolidation |
+| Base on top of base | 2026-08-11 | Breakout on 2026-08-31 over the pivot ₹1,180.00 on volume +22.6% vs normal; last close ₹1,476.80, +25.2% from the pivot | no | short advance, second length, market new lows, breakout volume, consolidation |
+| Base on top of base | 2026-06-01 | Breakout on 2026-06-15 over the pivot ₹816.35 on volume +676.1% vs normal; last close ₹1,476.80, +80.9% from the pivot | no | second length, market new lows, consolidation |
+| Base on top of base | 2026-04-30 | Breakout on 2026-05-29 over the pivot ₹735.00 on volume +556.4% vs normal; last close ₹1,476.80, +100.9% from the pivot (the same base also meets the flat base rules) | no | on top, second length, market new lows, consolidation |
+| Flat base | 2026-02-19 | Breakout on 2026-04-30 over the pivot ₹707.00 on volume +25.6% vs normal; last close ₹1,476.80, +108.9% from the pivot | no | flat depth, breakout volume |
+| Flat base | 2026-01-13 | Breakout on 2026-02-09 over the pivot ₹650.00; last close ₹1,476.80, +127.2% from the pivot | no | flat length, flat depth, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

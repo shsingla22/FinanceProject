@@ -1,35 +1,35 @@
 # STLTECH — Sterlite Technologies Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-08-27 over the pivot ₹683.50 on volume -7.0% vs normal; last close ₹584.90, -14.4% from the pivot — since fallen below the base's last low.** Does not qualify — fails second length, market new lows, breakout volume, consolidation.
+**Base on top of base: Breakout on 2026-08-27 over the pivot ₹683.50 on volume -7.0% vs normal; last close ₹530.10, -22.4% from the pivot — since fallen below the base's last low.** Does not qualify — fails second length, market new lows, breakout volume, consolidation.
 
-**§11:** -14.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -22.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/STLTECH.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +491.0%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +444.6%, Nifty 500 +2.9%, Nifty Midcap 150 +4.2%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2000-12-08 (26.0 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.10x the average day of the 10 weeks before them — about the same — week by week 1.56x → 0.98x → 0.86x (falling), while the price went -5.9%: **volume about the same as before**.
+The last 3 weeks traded 0.91x the average day of the 10 weeks before them — about the same — week by week 0.94x → 0.82x → 1.05x (mixed), while the price went -14.3%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,389,223 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,496,852 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 3,726,400 | 1.56x | -0.5% |
-| 2026-12-04 | 5 | 2,336,945 | 0.98x | +2.8% |
-| 2026-12-11 | 5 | 2,051,924 | 0.86x | -8.1% |
-| **The 3 weeks** | 14 | 2,632,139 | **1.10x** | **-5.9%** |
+| 2026-12-04 | 5 | 2,336,945 | 0.94x | +2.8% |
+| 2026-12-11 | 5 | 2,051,924 | 0.82x | -8.1% |
+| 2026-12-15 (in progress) | 2 | 2,627,814 | 1.05x | -9.4% |
+| **The 3 weeks** | 12 | 2,266,664 | **0.91x** | **-14.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹584.90 | ₹1,051.10 | ₹84.60 | 44.4% | ₹741.09 | ₹683.85 | 2,564,090 |
+| ₹530.10 | ₹1,051.10 | ₹84.60 | 49.6% | ₹692.59 | ₹686.82 | 2,517,342 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-08-21 | ₹601.00 |
 | Pivot | 2026-08-13 | ₹683.50 |
 | Breakout | 2026-08-27 | ₹695.85 |
-| Last close | 2026-12-11 | ₹584.90 |
+| Last close | 2026-12-15 | ₹530.10 |
 
 ## The rules, one by one
 
@@ -75,8 +75,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-06-05 | Breakout on 2026-08-04 over the pivot ₹592.35 on volume +91.0% vs normal; last close ₹584.90, -1.3% from the pivot | no | vs market, base length, second bottom, rs recovery |
-| High tight flag | 2026-03-12 | Breakout on 2026-04-09 over the pivot ₹205.73 on volume +38.4% vs normal; last close ₹584.90, +184.3% from the pivot (the same base also meets the flat base rules) | no | breakout volume |
-| Double bottom | 2026-03-12 | Breakout on 2026-04-08 over the pivot ₹197.80 on volume -39.6% vs normal; last close ₹584.90, +195.7% from the pivot | no | vs market, base length, breakout volume, consolidation |
+| Double bottom | 2026-06-05 | Breakout on 2026-08-04 over the pivot ₹592.35 on volume +91.0% vs normal; last close ₹530.10, -10.5% from the pivot | no | vs market, base length, second bottom, rs recovery |
+| High tight flag | 2026-03-12 | Breakout on 2026-04-09 over the pivot ₹205.73 on volume +38.4% vs normal; last close ₹530.10, +157.7% from the pivot (the same base also meets the flat base rules) | no | breakout volume |
+| Double bottom | 2026-03-12 | Breakout on 2026-04-08 over the pivot ₹197.80 on volume -39.6% vs normal; last close ₹530.10, +168.0% from the pivot | no | vs market, base length, breakout volume, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

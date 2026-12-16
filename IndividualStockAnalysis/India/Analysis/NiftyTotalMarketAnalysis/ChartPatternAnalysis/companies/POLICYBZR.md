@@ -1,35 +1,35 @@
 # POLICYBZR — PB Fintech Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-11-13 over the pivot ₹1,092.00 on volume +80.9% vs normal; last close ₹1,231.70, +12.8% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, flat depth, consolidation, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-11-13 over the pivot ₹1,092.00 on volume +80.9% vs normal; last close ₹1,206.40, +10.5% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, flat depth, consolidation, rs recovery, rs outperform.
 
-**§11:** +12.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +10.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/POLICYBZR.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -35.0%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -38.4%, Nifty 500 +2.9%, Nifty Midcap 150 +4.2%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2021-11-15 (5.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹916.00 on 2026-11-03, with the Nifty 500 in a correction, and is +34.5% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2021-11-15 (5.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹916.00 on 2026-11-03, with the Nifty 500 in a correction, and is +31.7% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.74x the average day of the 10 weeks before them — lighter — week by week 1.48x → 0.49x → 0.40x (falling), while the price went +20.4%: **rising on lighter volume**.
+The last 3 weeks traded 0.38x the average day of the 10 weeks before them — lighter — week by week 0.46x → 0.37x → 0.22x (falling), while the price went +1.7%: **quiet — lighter volume with the price flat**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (5,835,769 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (6,319,885 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 8,656,381 | 1.48x | +16.0% |
-| 2026-12-04 | 5 | 2,879,211 | 0.49x | +1.7% |
-| 2026-12-11 | 5 | 2,335,458 | 0.40x | +2.1% |
-| **The 3 weeks** | 14 | 4,335,633 | **0.74x** | **+20.4%** |
+| 2026-12-04 | 5 | 2,879,211 | 0.46x | +1.7% |
+| 2026-12-11 | 5 | 2,335,458 | 0.37x | +2.1% |
+| 2026-12-15 (in progress) | 2 | 1,410,314 | 0.22x | -2.1% |
+| **The 3 weeks** | 12 | 2,407,831 | **0.38x** | **+1.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,231.70 | ₹1,964.20 | ₹916.00 | 37.3% | ₹1,081.70 | ₹1,433.48 | 4,296,640 |
+| ₹1,206.40 | ₹1,964.20 | ₹916.00 | 38.6% | ₹1,101.14 | ₹1,413.95 | 3,845,081 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | low −16% | 2026-11-03 | ₹916.00 |
 | Pivot | 2026-10-16 | ₹1,092.00 |
 | Breakout | 2026-11-13 | ₹1,105.00 |
-| Last close | 2026-12-11 | ₹1,231.70 |
+| Last close | 2026-12-15 | ₹1,206.40 |
 
 ## The rules, one by one
 
@@ -73,11 +73,11 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-08-26 | Breakout on 2026-09-23 over the pivot ₹1,875.00 on volume +75.4% vs normal; last close ₹1,231.70, -34.3% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, second length, consolidation |
-| Cup with handle | 2026-05-20 | Breakout on 2026-08-11 over the pivot ₹1,711.30 on volume +45.6% vs normal; last close ₹1,231.70, -28.0% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, base length, handle length, upper half, above 10wk, handle drop, heavy selling, rs in base, rs recovery |
-| Double bottom | 2026-05-20 | Breakout on 2026-08-11 over the pivot ₹1,711.30 on volume +45.6% vs normal; last close ₹1,231.70, -28.0% from the pivot | no | clear uptrend, vs market, base length, second bottom, heavy selling, rs in base, rs recovery |
-| Double bottom | 2026-06-22 | Breakout on 2026-08-03 over the pivot ₹1,622.00 on volume -71.6% vs normal; last close ₹1,231.70, -24.1% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, breakout volume, rs recovery, rs outperform |
-| Base on top of base | 2026-04-24 | Breakout on 2026-05-18 over the pivot ₹1,735.00 on volume +32.0% vs normal; last close ₹1,231.70, -29.0% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, second length, market new lows, breakout volume, consolidation, rs recovery, rs outperform |
-| Flat base | 2026-03-18 | Breakout on 2026-04-16 over the pivot ₹1,546.70 on volume +144.4% vs normal; last close ₹1,231.70, -20.4% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, flat length, consolidation, rs in base, rs recovery, rs outperform |
+| Base on top of base | 2026-08-26 | Breakout on 2026-09-23 over the pivot ₹1,875.00 on volume +75.4% vs normal; last close ₹1,206.40, -35.7% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, second length, consolidation |
+| Cup with handle | 2026-05-20 | Breakout on 2026-08-11 over the pivot ₹1,711.30 on volume +45.6% vs normal; last close ₹1,206.40, -29.5% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, base length, handle length, upper half, above 10wk, handle drop, heavy selling, rs in base, rs recovery |
+| Double bottom | 2026-05-20 | Breakout on 2026-08-11 over the pivot ₹1,711.30 on volume +45.6% vs normal; last close ₹1,206.40, -29.5% from the pivot | no | clear uptrend, vs market, base length, second bottom, heavy selling, rs in base, rs recovery |
+| Double bottom | 2026-06-22 | Breakout on 2026-08-03 over the pivot ₹1,622.00 on volume -71.6% vs normal; last close ₹1,206.40, -25.6% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, breakout volume, rs recovery, rs outperform |
+| Base on top of base | 2026-04-24 | Breakout on 2026-05-18 over the pivot ₹1,735.00 on volume +32.0% vs normal; last close ₹1,206.40, -30.5% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, second length, market new lows, breakout volume, consolidation, rs recovery, rs outperform |
+| Flat base | 2026-03-18 | Breakout on 2026-04-16 over the pivot ₹1,546.70 on volume +144.4% vs normal; last close ₹1,206.40, -22.0% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, flat length, consolidation, rs in base, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

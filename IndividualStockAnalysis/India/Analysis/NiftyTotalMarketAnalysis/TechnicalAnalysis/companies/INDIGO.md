@@ -1,14 +1,14 @@
 # INDIGO — InterGlobe Aviation Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
-**Chart:** Base on top of base: Breakout on 2026-12-11 over the pivot ₹5,765.00 on volume +50.8% vs normal; last close ₹5,820.00, +1.0% from the pivot. Does not qualify — fails clear uptrend, second length, market new lows, consolidation.
+**Chart:** Base on top of base: Breakout on 2026-12-11 over the pivot ₹5,765.00 on volume +50.8% vs normal; last close ₹5,793.00, +0.5% from the pivot. Does not qualify — fails clear uptrend, second length, market new lows, consolidation.
 
 **Earnings:** Sep 2026: EPS a loss now, sales +25.9% on the same quarter a year earlier; EPS — a year over 3 years; return on equity -29.3%. Does not qualify — fails eps latest, excl one offs, pat vs sales, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Price ahead of the earnings. **§11 — the time to sell:** extended from its base with high relative strength, with no acceleration in sales and earnings to argue for holding.
 
-**Rating: C 52** — earnings D 33, chart B+ 71 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: C 51** — earnings D 33, chart B+ 70 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/INDIGO.png)
 
@@ -36,17 +36,17 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **0** | Return on equity | -29.3% (Mar 2026: profit ₹-2,392 cr on average equity ₹8,170 cr) | 0 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | broad industry Transport Services: 10 other companies strong now — MAHLOG (turnaround), SEAMECLTD (turnaround), KERNEX (+1858.7%), SHADOWFAX (+346.2%), SCI (+205.4%) | 100 |
 
-### Chart — B+ 71
+### Chart — B+ 70
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **51** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-12-11: passes 10 of 14 core rules; the last close +0.9% from the pivot | 51 |
-| **Price trend** (20%) — **100** | Against the 30-week average, and the 52-week high | uptrend; 0.0% below the 52-week high | 100 |
-| **Relative strength** (25%) — **88** | The RS line against the Nifty 500 over 26 weeks | +15.3% | 81 |
-|  | The RS line against its 52-week high | 0.0% below it | 100 |
-| **Volume** (20%) — **56** | The last 3 weeks against the 10 before | 1.04x, the price +4.2%: volume about the same as before | 50 |
+| **Pattern** (35%) — **51** | The pattern's core rules, and whether its breakout holds | Base on top of base, breakout 2026-12-11: passes 10 of 14 core rules; the last close +0.5% from the pivot | 51 |
+| **Price trend** (20%) — **99** | Against the 30-week average, and the 52-week high | uptrend; 0.5% below the 52-week high | 99 |
+| **Relative strength** (25%) — **82** | The RS line against the Nifty 500 over 26 weeks | +10.3% | 71 |
+|  | The RS line against its 52-week high | 0.4% below it | 100 |
+| **Volume** (20%) — **56** | The last 3 weeks against the 10 before | 0.93x, the price +2.4%: volume about the same as before | 50 |
 |  | Volume on up days against down days, 50 sessions | 1.40x | 70 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 1 up, 1 down | 50 |
 
@@ -85,7 +85,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in an uptrend (above its rising 30-week average), 0.0% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +15.3%.
+**The price** is in an uptrend (above its rising 30-week average), 0.5% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +10.3%.
 
 **The earnings**: the latest quarter is not strong (EPS a loss now on sales +25.9%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -182.6% → -110.9% → a loss now.
 
@@ -97,29 +97,29 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Base on top of base | 2026-11-25 → 2026-12-10 | 2026-12-11 | no | Sep 2026: a loss now · +25.9% | — | 29 | no | +0.9% · +0.9% |
-| Base on top of base | 2026-06-25 → 2026-11-09 | 2026-11-11 | no | Sep 2026: a loss now · +25.9% | Jun 2026, Sep 2026 | 8 | no | +5.7% · +5.7% |
-| Double bottom | 2026-08-05 → 2026-11-04 | 2026-11-05 | no | Sep 2026: a loss now · +25.9% | Sep 2026 | 4 · **on the results** | no | +10.2% · +10.2% |
-| Double bottom | 2026-07-03 → 2026-07-31 | 2026-08-03 | no | Jun 2026: -110.9% · +19.9% | Jun 2026 | 6 | no | +8.5% · +8.5% |
-| Cup with handle | 2026-02-11 → 2026-06-12 | 2026-06-15 | no | Mar 2026: -182.6% · +1.3% | Mar 2026 | 10 | no | +22.6% · +22.6% |
-| Base on top of base | 2026-04-08 → 2026-06-12 | 2026-06-15 | no | Mar 2026: -182.6% · +1.3% | Mar 2026 | 10 | no | +22.6% · +22.6% |
-| Double bottom | 2026-02-11 → 2026-04-07 | 2026-04-08 | no | Dec 2025: -77.6% · +6.2% | — | 49 | no | +29.0% · +29.0% |
+| Base on top of base | 2026-11-25 → 2026-12-10 | 2026-12-11 | no | Sep 2026: a loss now · +25.9% | — | 29 | no | +0.9% · +0.5% |
+| Base on top of base | 2026-06-25 → 2026-11-09 | 2026-11-11 | no | Sep 2026: a loss now · +25.9% | Jun 2026, Sep 2026 | 8 | no | +5.7% · +5.2% |
+| Double bottom | 2026-08-05 → 2026-11-04 | 2026-11-05 | no | Sep 2026: a loss now · +25.9% | Sep 2026 | 4 · **on the results** | no | +10.2% · +9.7% |
+| Double bottom | 2026-07-03 → 2026-07-31 | 2026-08-03 | no | Jun 2026: -110.9% · +19.9% | Jun 2026 | 6 | no | +8.5% · +8.0% |
+| Cup with handle | 2026-02-11 → 2026-06-12 | 2026-06-15 | no | Mar 2026: -182.6% · +1.3% | Mar 2026 | 10 | no | +22.6% · +22.0% |
+| Base on top of base | 2026-04-08 → 2026-06-12 | 2026-06-15 | no | Mar 2026: -182.6% · +1.3% | Mar 2026 | 10 | no | +22.6% · +22.0% |
+| Double bottom | 2026-02-11 → 2026-04-07 | 2026-04-08 | no | Dec 2025: -77.6% · +6.2% | — | 49 | no | +29.0% · +28.4% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +8.4%, Nifty 500 +1.6%, Nifty 100 +0.4%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +16.6%, Nifty 500 +2.9%, Nifty 100 +1.6%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2015-11-10 (11.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹3,895.20 on 2026-03-23, with the Nifty 500 in a correction, and is +49.4% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2015-11-10 (11.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹3,895.20 on 2026-03-23, with the Nifty 500 in a correction, and is +48.7% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹5,820.00 | ₹5,820.00 | ₹3,895.20 | 0.0% | ₹5,258.18 | ₹5,096.33 |
+| ₹5,793.00 | ₹5,822.00 | ₹3,895.20 | 0.5% | ₹5,354.18 | ₹5,141.47 |
 
-**Volume.** The last 3 weeks traded 1.04x the average day of the 10 weeks before them — about the same — week by week 1.25x → 1.02x → 0.90x (falling), while the price went +4.2%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 872,308 shares a day. The last 10 sessions averaged 0.95x the 50 before them — about the same. Over those 50 sessions the up days traded 1.40x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 1 such down week (2026-10-09) — neither buying nor selling stands out. Inside the base on top of base (broke out 2026-12-11) — dry-up near the low: the quietest week near the low (2026-12-11) traded 92.7% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.93x the average day of the 10 weeks before them — about the same — week by week 0.99x → 0.87x → 0.90x (mixed), while the price went +2.4%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 877,225 shares a day. The last 10 sessions averaged 0.89x the 50 before them — about the same. Over those 50 sessions the up days traded 1.40x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-11-08) against 1 such down week (2026-10-09) — neither buying nor selling stands out. Inside the base on top of base (broke out 2026-12-11) — dry-up near the low: the quietest week near the low (2026-12-11) traded 92.7% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** It has already broken out (2026-11-11); the last close is +5.7% from the pivot ₹5,508.00. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
+**What a breakout will take.** It has already broken out (2026-12-11); the last close is +0.5% from the pivot ₹5,765.00. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
-**§11:** +0.9% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +0.5% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Base on top of base** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -191,7 +191,7 @@ Industry: Airline (Transport Services).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-48.58 against ₹-66.79 in Sep 2025 — a loss now | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -182.6%; Jun 2026 -110.9%; Sep 2026 a loss now | ❌ **fail** |

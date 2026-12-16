@@ -1,6 +1,6 @@
 # NEPHROPLUS — NEPHROCARE HEALTH SERV L
 
-*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-14*
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-16*
 
 **Sep 2026: EPS a loss a year ago, a profit now, sales +23.2% on the same quarter a year earlier; EPS — a year over 3 years; return on equity 9.1%.** Does not qualify — fails operations, margin steady, roe.
 
@@ -14,7 +14,7 @@
 
 **Annual growth against its earlier rate:** a loss in Mar 2023: no earlier growth rate to drop from.
 
-**P/E 53.0** — the close of 2026-12-11 (₹676.60) ÷ the EPS of the four quarters to Sep 2026 (₹12.76); above the 25–50 at which most of the biggest winners began. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 53.1** — the close of 2026-12-15 (₹677.80) ÷ the EPS of the four quarters to Sep 2026 (₹12.76); above the 25–50 at which most of the biggest winners began. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -46,7 +46,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.33 against ₹-1.02 in Sep 2025 — a loss a year ago, a profit now | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss a year ago, a profit now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +13.1%; Jun 2026 +24.6%; Sep 2026 a loss a year ago, a profit now | ❌ **fail** |

@@ -1,35 +1,35 @@
 # SEDEMAC — SEDEMAC MECHATRONICS LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-09-25 over the pivot ₹3,368.90 on volume +342.7% vs normal; last close ₹3,405.40, +1.1% from the pivot (the same base also meets the flat base rules).** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-09-25 over the pivot ₹3,368.90 on volume +342.7% vs normal; last close ₹3,388.60, +0.6% from the pivot (the same base also meets the flat base rules).** Qualifies — every core rule passes.
 
-**§11:** +1.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +0.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SEDEMAC.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 450). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +134.7%, Nifty 500 +9.9%, Nifty Smallcap 250 +18.0%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 450). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +133.5%, Nifty 500 +9.8%, Nifty Smallcap 250 +17.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-03-11 (0.8 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.53x the average day of the 10 weeks before them — lighter — week by week 0.64x → 0.65x → 0.33x (mixed), while the price went +10.8%: **rising on lighter volume**.
+The last 3 weeks traded 0.46x the average day of the 10 weeks before them — lighter — week by week 0.68x → 0.34x → 0.20x (falling), while the price went +4.0%: **rising on lighter volume**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (224,114 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (215,938 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 143,178 | 0.64x | +5.9% |
-| 2026-12-04 | 5 | 145,925 | 0.65x | +2.7% |
-| 2026-12-11 | 5 | 73,432 | 0.33x | +1.8% |
-| **The 3 weeks** | 14 | 119,250 | **0.53x** | **+10.8%** |
+| 2026-12-04 | 5 | 145,925 | 0.68x | +2.7% |
+| 2026-12-11 | 5 | 73,432 | 0.34x | +1.8% |
+| 2026-12-15 (in progress) | 2 | 42,910 | 0.20x | -0.5% |
+| **The 3 weeks** | 12 | 98,550 | **0.46x** | **+4.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹3,405.40 | ₹3,650.00 | ₹1,413.10 | 6.7% | ₹3,194.75 | ₹2,941.76 | 147,186 |
+| ₹3,388.60 | ₹3,650.00 | ₹1,413.10 | 7.2% | ₹3,210.63 | ₹2,988.60 | 141,482 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-09-07 | ₹2,794.80 |
 | Pivot | 2026-08-21 | ₹3,368.90 |
 | Breakout | 2026-09-25 | ₹3,444.90 |
-| Last close | 2026-12-11 | ₹3,405.40 |
+| Last close | 2026-12-15 | ₹3,388.60 |
 
 ## The rules, one by one
 
@@ -75,8 +75,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-09-28 | Second base forming for 52 sessions; pivot ₹3,650.00 is 7.2% above the last close ₹3,405.40 | no | on top, rs recovery |
-| Double bottom | 2026-06-24 | Breakout on 2026-08-11 over the pivot ₹2,934.00 on volume +83.8% vs normal; last close ₹3,405.40, +16.1% from the pivot | no | vs market, base length, second bottom |
-| Flat base | 2026-06-24 | Breakout on 2026-08-11 over the pivot ₹2,999.00 on volume +83.8% vs normal; last close ₹3,405.40, +13.6% from the pivot | yes | — |
+| Base on top of base | 2026-09-28 | Second base forming for 54 sessions; pivot ₹3,650.00 is 7.7% above the last close ₹3,388.60 | no | on top, rs recovery |
+| Double bottom | 2026-06-24 | Breakout on 2026-08-11 over the pivot ₹2,934.00 on volume +83.8% vs normal; last close ₹3,388.60, +15.5% from the pivot | no | vs market, base length, second bottom |
+| Flat base | 2026-06-24 | Breakout on 2026-08-11 over the pivot ₹2,999.00 on volume +83.8% vs normal; last close ₹3,388.60, +13.0% from the pivot | yes | — |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

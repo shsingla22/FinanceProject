@@ -1,35 +1,35 @@
 # FORTIS — Fortis Healthcare Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-06-09 over the pivot ₹977.40 on volume +6.5% vs normal; last close ₹868.60, -11.1% from the pivot.** Does not qualify — fails base length, second bottom, breakout volume, heavy selling.
+**Double bottom: Breakout on 2026-06-09 over the pivot ₹977.40 on volume +6.5% vs normal; last close ₹882.00, -9.8% from the pivot.** Does not qualify — fails base length, second bottom, breakout volume, heavy selling.
 
-**§11:** -11.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -9.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/FORTIS.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -2.2%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +2.1%, Nifty 500 +2.9%, Nifty Midcap 150 +4.2%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2007-05-09 (19.6 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.19x the average day of the 10 weeks before them — about the same — week by week 0.60x → 1.47x → 1.39x (mixed), while the price went +5.3%: **volume about the same as before**.
+The last 3 weeks traded 1.40x the average day of the 10 weeks before them — heavier — week by week 1.49x → 1.40x → 1.15x (falling), while the price went +6.0%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,850,781 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,834,568 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 1,108,598 | 0.60x | +0.8% |
-| 2026-12-04 | 5 | 2,729,336 | 1.47x | +3.4% |
-| 2026-12-11 | 5 | 2,575,694 | 1.39x | +0.9% |
-| **The 3 weeks** | 14 | 2,211,396 | **1.19x** | **+5.3%** |
+| 2026-12-04 | 5 | 2,729,336 | 1.49x | +3.4% |
+| 2026-12-11 | 5 | 2,575,694 | 1.40x | +0.9% |
+| 2026-12-15 (in progress) | 2 | 2,108,810 | 1.15x | +1.5% |
+| **The 3 weeks** | 12 | 2,561,898 | **1.40x** | **+6.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹868.60 | ₹1,010.10 | ₹704.95 | 14.0% | ₹792.76 | ₹883.38 | 2,016,061 |
+| ₹882.00 | ₹1,010.10 | ₹704.95 | 12.7% | ₹802.33 | ₹880.77 | 1,834,792 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -4.1% | 2026-03-23 | ₹779.55 |
 | Pivot | 2026-02-27 | ₹977.40 |
 | Breakout | 2026-06-09 | ₹989.75 |
-| Last close | 2026-12-11 | ₹868.60 |
+| Last close | 2026-12-15 | ₹882.00 |
 
 ## The rules, one by one
 
@@ -76,7 +76,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-01-06 | Breakout on 2026-02-26 over the pivot ₹943.00 on volume +68.9% vs normal; last close ₹868.60, -7.9% from the pivot — since fallen below the base's last low | no | clear uptrend, base length, shakeout, no wedge, rs recovery |
-| Flat base | 2026-01-06 | Breakout on 2026-02-26 over the pivot ₹950.45 on volume +68.9% vs normal; last close ₹868.60, -8.6% from the pivot | no | clear uptrend, rs recovery |
+| Cup with handle | 2026-01-06 | Breakout on 2026-02-26 over the pivot ₹943.00 on volume +68.9% vs normal; last close ₹882.00, -6.5% from the pivot — since fallen below the base's last low | no | clear uptrend, base length, shakeout, no wedge, rs recovery |
+| Flat base | 2026-01-06 | Breakout on 2026-02-26 over the pivot ₹950.45 on volume +68.9% vs normal; last close ₹882.00, -7.2% from the pivot | no | clear uptrend, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

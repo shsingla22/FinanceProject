@@ -1,35 +1,35 @@
 # VERANDA — VERANDA LEARNING SOL LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-10-08 over the pivot ₹32.58 on volume -98.3% vs normal; last close ₹18.11, -44.4% from the pivot.** Does not qualify — fails vs market, base length, second bottom, breakout volume.
+**Double bottom: Breakout on 2026-10-08 over the pivot ₹32.58 on volume -98.3% vs normal; last close ₹17.60, -46.0% from the pivot.** Does not qualify — fails vs market, base length, second bottom, breakout volume.
 
-**§11:** -44.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -46.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/VERANDA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,134). It ranks 1,134 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -33.9%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,134). It ranks 1,134 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -32.2%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2022-04-11 (4.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.11x the average day of the 10 weeks before them — lighter — week by week 0.11x → 0.13x → 0.08x (mixed), while the price went -30.5%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.14x the average day of the 10 weeks before them — lighter — week by week 0.14x → 0.09x → 0.27x (mixed), while the price went -24.5%: **selling drying up — lighter volume as the price falls**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,482,043 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,358,987 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 165,308 | 0.11x | -10.5% |
-| 2026-12-04 | 5 | 192,420 | 0.13x | -12.1% |
-| 2026-12-11 | 5 | 121,662 | 0.08x | -11.7% |
-| **The 3 weeks** | 14 | 159,403 | **0.11x** | **-30.5%** |
+| 2026-12-04 | 5 | 192,420 | 0.14x | -12.1% |
+| 2026-12-11 | 5 | 121,662 | 0.09x | -11.7% |
+| 2026-12-15 (in progress) | 2 | 370,171 | 0.27x | -2.8% |
+| **The 3 weeks** | 12 | 192,563 | **0.14x** | **-24.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹18.11 | ₹43.84 | ₹17.36 | 58.7% | ₹29.72 | ₹31.06 | 498,547 |
+| ₹17.60 | ₹43.84 | ₹17.30 | 59.9% | ₹28.04 | ₹30.58 | 214,814 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -4.6% | 2026-10-06 | ₹26.90 |
 | Pivot | 2026-09-28 | ₹32.58 |
 | Breakout | 2026-10-08 | ₹32.76 |
-| Last close | 2026-12-11 | ₹18.11 |
+| Last close | 2026-12-15 | ₹17.60 |
 
 ## The rules, one by one
 
@@ -76,7 +76,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Saucer with handle | 2025-10-28 | Breakout on 2026-07-06 over the pivot ₹33.63 on volume +279.2% vs normal; last close ₹18.11, -46.1% from the pivot — since fallen below the base's last low | no | saucer shallow, rounded, vs market, above 10wk, no wedge |
-| High tight flag | 2026-05-21 | Breakout on 2026-07-06 over the pivot ₹33.63 on volume +279.2% vs normal; last close ₹18.11, -46.1% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, pole gain |
+| Saucer with handle | 2025-10-28 | Breakout on 2026-07-06 over the pivot ₹33.63 on volume +279.2% vs normal; last close ₹17.60, -47.7% from the pivot — since fallen below the base's last low | no | saucer shallow, rounded, vs market, above 10wk, no wedge |
+| High tight flag | 2026-05-21 | Breakout on 2026-07-06 over the pivot ₹33.63 on volume +279.2% vs normal; last close ₹17.60, -47.7% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, pole gain |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

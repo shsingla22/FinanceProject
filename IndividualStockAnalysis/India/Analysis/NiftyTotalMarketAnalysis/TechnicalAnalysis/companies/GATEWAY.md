@@ -1,14 +1,14 @@
 # GATEWAY — GATEWAY DISTRIPARKS LTD
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
-**Chart:** Cup with handle: Breakout on 2025-12-23 over the pivot ₹63.49 on volume +28.9% vs normal; last close ₹57.56, -9.3% from the pivot. Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, breakout volume, rs recovery, rs outperform.
+**Chart:** Cup with handle: Breakout on 2025-12-23 over the pivot ₹63.49 on volume +28.9% vs normal; last close ₹54.92, -13.5% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, breakout volume, rs recovery, rs outperform.
 
 **Earnings:** Sep 2026: EPS -13.4%, sales +2.3% on the same quarter a year earlier; EPS +2.2% a year over 3 years; return on equity 11.4%. Does not qualify — fails eps latest, excl one offs, pat vs sales, sales growth, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
-**Rating: C 40** — earnings C 40, chart C 40 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 38** — earnings C 40, chart D 35 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/GATEWAY.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **44** | Return on equity | 11.4% (Mar 2026: profit ₹256 cr on average equity ₹2,248 cr) | 44 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Logistics Solution Provider: 5 other companies strong now — MAHLOG (turnaround), SHADOWFAX (+346.2%), TVSSCS (+128.6%), SKYWAYS (+126.0%), VRLLOG (+106.7%) | 100 |
 
-### Chart — C 40
+### Chart — D 35
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **8** | The pattern's core rules, and whether its breakout holds | Cup with handle, breakout 2025-12-23: passes 9 of 20 core rules; the last close -9.3% from the pivot — back under it | 8 |
-| **Price trend** (20%) — **56** | Against the 30-week average, and the 52-week high | sideways; 11.8% below the 52-week high | 56 |
-| **Relative strength** (25%) — **46** | The RS line against the Nifty 500 over 26 weeks | -7.6% | 35 |
-|  | The RS line against its 52-week high | 10.5% below it | 63 |
-| **Volume** (20%) — **73** | The last 3 weeks against the 10 before | 2.56x, the price +22.5%: buying — heavier volume as the price rises | 100 |
-|  | Volume on up days against down days, 50 sessions | 1.18x | 59 |
+| **Pattern** (35%) — **8** | The pattern's core rules, and whether its breakout holds | Cup with handle, breakout 2025-12-23: passes 9 of 20 core rules; the last close -13.5% from the pivot — back under it | 8 |
+| **Price trend** (20%) — **51** | Against the 30-week average, and the 52-week high | sideways; 15.9% below the 52-week high | 51 |
+| **Relative strength** (25%) — **32** | The RS line against the Nifty 500 over 26 weeks | -13.8% | 22 |
+|  | The RS line against its 52-week high | 14.5% below it | 46 |
+| **Volume** (20%) — **72** | The last 3 weeks against the 10 before | 2.22x, the price +6.2%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 1.14x | 57 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 2 down | 50 |
 
 ## The connections
@@ -89,7 +89,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 11.8% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -7.6%.
+**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 15.9% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -13.8%.
 
 **The earnings**: the latest quarter is not strong (EPS -13.4% on sales +2.3%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: a loss a year ago, a profit now → -19.0% → -13.4%.
 
@@ -97,19 +97,19 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,075). It ranks 1,075 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -3.9%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,075). It ranks 1,075 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -10.8%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2022-03-22 (4.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹42.44 on 2026-10-30, with the Nifty 500 in a correction, and is +35.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2022-03-22 (4.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹42.44 on 2026-10-30, with the Nifty 500 in a correction, and is +29.4% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹57.56 | ₹65.28 | ₹42.44 | 11.8% | ₹50.05 | ₹54.08 |
+| ₹54.92 | ₹65.28 | ₹42.44 | 15.9% | ₹50.45 | ₹54.07 |
 
-**Volume.** The last 3 weeks traded 2.56x the average day of the 10 weeks before them — heavier — week by week 1.85x → 4.76x → 0.93x (mixed), while the price went +22.5%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 2,089,480 shares a day. The last 10 sessions averaged 2.64x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.18x the volume of the down days. In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-27, 2026-12-04) against 2 such down weeks (2026-10-23, 2026-10-30) — neither buying nor selling stands out. Inside the cup with handle (broke out 2025-12-23) — dry-up near the low: the quietest week near the low (2025-11-28) traded 85.2% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2025-12-05); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 2.22x the average day of the 10 weeks before them — heavier — week by week 4.25x → 0.83x → 0.62x (falling), while the price went +6.2%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 2,100,263 shares a day. The last 10 sessions averaged 2.38x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.14x the volume of the down days. In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-27, 2026-12-04) against 2 such down weeks (2026-10-23, 2026-10-30) — neither buying nor selling stands out. Inside the cup with handle (broke out 2025-12-23) — dry-up near the low: the quietest week near the low (2025-11-28) traded 85.2% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2025-12-05); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹65.28 is 13.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 2,925,273 shares — 40% above today's normal volume of 2,089,480 (a major breakout: 200%+ above, 6,268,440+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹65.28 is 18.9% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 2,940,369 shares — 40% above today's normal volume of 2,100,263 (a major breakout: 200%+ above, 6,300,789+). The Nifty 500 is in an uptrend today.
 
-**§11:** -9.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -13.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Cup with handle** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -157,7 +157,7 @@ Industry: Logistics Solution Provider (Transport Services).
 
 **Annual growth against its earlier rate:** EPS +24.3% a year from Mar 2023 to Mar 2025, then -31.0% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 12.2** — the close of 2026-12-11 (₹57.56) ÷ the EPS of the four quarters to Sep 2026 (₹4.73 with exceptional items taken out; ₹4.71 as reported); under the 25–50 at which most of the biggest winners began; a year ago 12.1. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **The lowest P/E of its industry** (10 companies with one; their median 28.1): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
+**P/E 11.6** — the close of 2026-12-15 (₹54.92) ÷ the EPS of the four quarters to Sep 2026 (₹4.73 with exceptional items taken out; ₹4.71 as reported); under the 25–50 at which most of the biggest winners began; a year ago 12.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **The lowest P/E of its industry** (10 companies with one; their median 28.1): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
 
 ### Quarterly results
 
@@ -188,7 +188,7 @@ Industry: Logistics Solution Provider (Transport Services).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.16 against ₹1.34 in Sep 2025 — -13.4% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -13.4% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 a loss a year ago, a profit now; Jun 2026 -19.0%; Sep 2026 -13.4% | ❌ **fail** |

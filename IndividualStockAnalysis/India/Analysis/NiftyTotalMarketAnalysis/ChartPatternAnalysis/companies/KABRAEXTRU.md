@@ -1,35 +1,35 @@
 # KABRAEXTRU — KABRA EXTRUSION TECHNIK L
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-07-06 over the pivot ₹284.50 on volume +1087.1% vs normal; last close ₹797.20, +180.2% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, vs market, base length, second bottom, rs recovery.
+**Double bottom: Breakout on 2026-07-06 over the pivot ₹284.50 on volume +1087.1% vs normal; last close ₹792.55, +178.6% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, vs market, base length, second bottom, rs recovery.
 
-**§11:** +180.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +178.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/KABRAEXTRU.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,020). It ranks 1,020 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +241.6%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,020). It ranks 1,020 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +244.3%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1995-09-06 (31.3 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.39x the average day of the 10 weeks before them — lighter — week by week 0.30x → 0.45x → 0.40x (mixed), while the price went +10.7%: **rising on lighter volume**.
+The last 3 weeks traded 0.50x the average day of the 10 weeks before them — lighter — week by week 0.56x → 0.50x → 0.36x (falling), while the price went +11.3%: **rising on lighter volume**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (143,047 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (115,148 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 42,290 | 0.30x | -1.1% |
-| 2026-12-04 | 5 | 64,247 | 0.45x | +14.2% |
-| 2026-12-11 | 5 | 57,435 | 0.40x | -2.0% |
-| **The 3 weeks** | 14 | 55,541 | **0.39x** | **+10.7%** |
+| 2026-12-04 | 5 | 64,247 | 0.56x | +14.2% |
+| 2026-12-11 | 5 | 57,435 | 0.50x | -2.0% |
+| 2026-12-15 (in progress) | 2 | 41,546 | 0.36x | -0.6% |
+| **The 3 weeks** | 12 | 57,625 | **0.50x** | **+11.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹797.20 | ₹888.70 | ₹180.00 | 10.3% | ₹748.19 | ₹542.72 | 65,484 |
+| ₹792.55 | ₹888.70 | ₹180.00 | 10.8% | ₹747.85 | ₹561.55 | 59,754 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom +1.1% | 2026-03-30 | ₹182.05 |
 | Pivot | 2026-02-23 | ₹284.50 |
 | Breakout | 2026-07-06 | ₹294.90 |
-| Last close | 2026-12-11 | ₹797.20 |
+| Last close | 2026-12-15 | ₹792.55 |
 
 ## The rules, one by one
 
@@ -76,6 +76,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-04-22 | Breakout on 2026-06-30 over the pivot ₹267.00 on volume +309.4% vs normal; last close ₹797.20, +198.6% from the pivot | no | clear uptrend, flat depth, rs recovery |
+| Flat base | 2026-04-22 | Breakout on 2026-06-30 over the pivot ₹267.00 on volume +309.4% vs normal; last close ₹792.55, +196.8% from the pivot | no | clear uptrend, flat depth, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

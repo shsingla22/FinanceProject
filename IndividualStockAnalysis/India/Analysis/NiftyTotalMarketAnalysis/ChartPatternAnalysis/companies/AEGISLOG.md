@@ -1,35 +1,35 @@
 # AEGISLOG — Aegis Logistics Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-10-14 over the pivot ₹1,481.00 on volume +336.0% vs normal; last close ₹1,398.20, -5.6% from the pivot.** Does not qualify — fails vs market, rounded, base length, shakeout, upper half, consolidation.
+**Cup with handle: Breakout on 2026-10-14 over the pivot ₹1,481.00 on volume +336.0% vs normal; last close ₹1,379.80, -6.8% from the pivot.** Does not qualify — fails vs market, rounded, base length, shakeout, upper half, consolidation.
 
-**§11:** -5.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -6.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/AEGISLOG.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +88.7%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +83.3%, Nifty 500 +2.9%, Nifty Midcap 150 +4.2%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1996-04-03 (30.7 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.63x the average day of the 10 weeks before them — lighter — week by week 0.57x → 0.97x → 0.35x (mixed), while the price went +18.0%: **rising on lighter volume**.
+The last 3 weeks traded 0.64x the average day of the 10 weeks before them — lighter — week by week 0.99x → 0.36x → 0.45x (mixed), while the price went +6.3%: **rising on lighter volume**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,393,182 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,359,861 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 797,533 | 0.57x | +9.5% |
-| 2026-12-04 | 5 | 1,346,618 | 0.97x | +7.8% |
-| 2026-12-11 | 5 | 484,188 | 0.35x | -0.1% |
-| **The 3 weeks** | 14 | 881,726 | **0.63x** | **+18.0%** |
+| 2026-12-04 | 5 | 1,346,618 | 0.99x | +7.8% |
+| 2026-12-11 | 5 | 484,188 | 0.36x | -0.1% |
+| 2026-12-15 (in progress) | 2 | 610,028 | 0.45x | -1.3% |
+| **The 3 weeks** | 12 | 864,507 | **0.64x** | **+6.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,398.20 | ₹1,528.70 | ₹576.10 | 8.5% | ₹1,277.76 | ₹1,227.14 | 1,325,076 |
+| ₹1,379.80 | ₹1,528.70 | ₹576.10 | 9.7% | ₹1,276.85 | ₹1,248.98 | 1,303,899 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −16% ₹1,279.80 | 2026-09-29 | ₹1,279.80 |
 | Pivot | 2026-10-07 | ₹1,481.00 |
 | Breakout | 2026-10-14 | ₹1,489.10 |
-| Last close | 2026-12-11 | ₹1,398.20 |
+| Last close | 2026-12-15 | ₹1,379.80 |
 
 ## The rules, one by one
 
@@ -81,7 +81,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-08-06 | Breakout on 2026-09-21 over the pivot ₹1,449.00 on volume +50.5% vs normal; last close ₹1,398.20, -3.5% from the pivot | no | vs market, base length, second bottom, consolidation |
-| Flat base | 2026-04-17 | Breakout on 2026-06-01 over the pivot ₹774.00 on volume +167.0% vs normal; last close ₹1,398.20, +80.6% from the pivot | no | clear uptrend, flat depth, rs recovery |
+| Double bottom | 2026-08-06 | Breakout on 2026-09-21 over the pivot ₹1,449.00 on volume +50.5% vs normal; last close ₹1,379.80, -4.8% from the pivot | no | vs market, base length, second bottom, consolidation |
+| Flat base | 2026-04-17 | Breakout on 2026-06-01 over the pivot ₹774.00 on volume +167.0% vs normal; last close ₹1,379.80, +78.3% from the pivot | no | clear uptrend, flat depth, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

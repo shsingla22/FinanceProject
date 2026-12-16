@@ -1,35 +1,35 @@
 # ABCAPITAL — Aditya Birla Capital Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-06-22 over the pivot ₹377.25 on volume +141.1% vs normal; last close ₹414.00, +9.7% from the pivot.** Qualifies — every core rule passes.
+**Flat base: Breakout on 2026-06-22 over the pivot ₹377.25 on volume +141.1% vs normal; last close ₹411.35, +9.0% from the pivot.** Qualifies — every core rule passes.
 
-**§11:** +9.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +9.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ABCAPITAL.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +15.4%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +13.0%, Nifty 500 +2.9%, Nifty Midcap 150 +4.2%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2017-09-01 (9.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹287.70 on 2026-04-02, with the Nifty 500 in a correction, and is +43.9% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2017-09-01 (9.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹287.70 on 2026-04-02, with the Nifty 500 in a correction, and is +43.0% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.04x the average day of the 10 weeks before them — about the same — week by week 0.99x → 1.42x → 0.71x (mixed), while the price went -2.1%: **volume about the same as before**.
+The last 3 weeks traded 0.96x the average day of the 10 weeks before them — about the same — week by week 1.43x → 0.71x → 0.41x (falling), while the price went +0.3%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (3,325,838 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (3,303,501 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 3,278,268 | 0.99x | -3.0% |
-| 2026-12-04 | 5 | 4,737,943 | 1.42x | +2.6% |
+| 2026-12-04 | 5 | 4,737,943 | 1.43x | +2.6% |
 | 2026-12-11 | 5 | 2,357,402 | 0.71x | -1.7% |
-| **The 3 weeks** | 14 | 3,470,700 | **1.04x** | **-2.1%** |
+| 2026-12-15 (in progress) | 2 | 1,364,418 | 0.41x | -0.6% |
+| **The 3 weeks** | 12 | 3,183,797 | **0.96x** | **+0.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹414.00 | ₹430.70 | ₹287.70 | 3.9% | ₹395.01 | ₹392.16 | 3,425,293 |
+| ₹411.35 | ₹430.70 | ₹287.70 | 4.5% | ₹398.07 | ₹393.96 | 3,304,544 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹377.25 | 2026-06-19 | ₹377.25 |
 | Pivot | 2026-06-19 | ₹377.25 |
 | Breakout | 2026-06-22 | ₹391.95 |
-| Last close | 2026-12-11 | ₹414.00 |
+| Last close | 2026-12-15 | ₹411.35 |
 
 ## The rules, one by one
 
@@ -73,9 +73,10 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-08-03 | Breakout on 2026-09-18 over the pivot ₹407.40 on volume +103.2% vs normal; last close ₹414.00, +1.6% from the pivot | no | depth, vs market, base length, upper half, above 10wk |
-| Base on top of base | 2026-07-06 | Breakout on 2026-08-03 over the pivot ₹413.00 on volume +271.7% vs normal; last close ₹414.00, +0.2% from the pivot (the same base also meets the flat base rules) | no | market new lows |
-| Ascending base | 2026-03-25 | Breakout on 2026-06-22 over the pivot ₹375.95 on volume +141.1% vs normal; last close ₹414.00, +10.1% from the pivot | no | clear uptrend, three pullbacks, higher lows |
-| Double bottom | 2026-05-07 | Breakout on 2026-06-16 over the pivot ₹369.80 on volume -25.8% vs normal; last close ₹414.00, +12.0% from the pivot | no | depth, base length, breakout volume |
+| Flat base | 2026-11-25 | Flat base forming for 15 sessions; pivot ₹427.45 is 3.9% above the last close ₹411.35 | no | flat length, consolidation, rs in base |
+| Double bottom | 2026-08-03 | Breakout on 2026-09-18 over the pivot ₹407.40 on volume +103.2% vs normal; last close ₹411.35, +1.0% from the pivot | no | depth, vs market, base length, upper half, above 10wk |
+| Base on top of base | 2026-07-06 | Breakout on 2026-08-03 over the pivot ₹413.00 on volume +271.7% vs normal; last close ₹411.35, -0.4% from the pivot (the same base also meets the flat base rules) | no | market new lows |
+| Ascending base | 2026-03-25 | Breakout on 2026-06-22 over the pivot ₹375.95 on volume +141.1% vs normal; last close ₹411.35, +9.4% from the pivot | no | clear uptrend, three pullbacks, higher lows |
+| Double bottom | 2026-05-07 | Breakout on 2026-06-16 over the pivot ₹369.80 on volume -25.8% vs normal; last close ₹411.35, +11.2% from the pivot | no | depth, base length, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

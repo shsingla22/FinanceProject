@@ -1,33 +1,35 @@
 # SWANCORP — Swan Corp Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Flat base forming for 26 sessions; pivot ₹272.25 is 1.2% above the last close ₹269.01.** Does not qualify — fails clear uptrend, prior uptrend, flat depth, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-12-14 over the pivot ₹272.25 on volume +29.9% vs normal; last close ₹273.91, +0.6% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat depth, breakout volume, rs recovery, rs outperform.
+
+**§11:** +0.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SWANCORP.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -39.8%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -39.8%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2012-05-29 (14.5 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.41x the average day of the 10 weeks before them — heavier — week by week 0.54x → 2.05x → 4.27x (rising), while the price went +16.5%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 3.17x the average day of the 10 weeks before them — heavier — week by week 2.27x → 4.73x → 1.49x (mixed), while the price went +20.3%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (990,460 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (893,831 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 535,146 | 0.54x | -1.4% |
-| 2026-12-04 | 5 | 2,028,343 | 2.05x | +5.3% |
-| 2026-12-11 | 5 | 4,228,566 | 4.27x | +12.2% |
-| **The 3 weeks** | 14 | 2,387,509 | **2.41x** | **+16.5%** |
+| 2026-12-04 | 5 | 2,028,343 | 2.27x | +5.3% |
+| 2026-12-11 | 5 | 4,228,566 | 4.73x | +12.2% |
+| 2026-12-15 (in progress) | 2 | 1,334,762 | 1.49x | +1.8% |
+| **The 3 weeks** | 12 | 2,829,506 | **3.17x** | **+20.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹269.01 | ₹493.60 | ₹221.85 | 45.5% | ₹243.60 | ₹285.39 | 1,347,721 |
+| ₹273.91 | ₹493.60 | ₹221.85 | 44.5% | ₹244.84 | ₹283.92 | 1,366,140 |
 
 ## The pattern: Flat base
 
@@ -36,7 +38,8 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | low −18% | 2026-12-04 | ₹223.95 |
 | base high ₹272.25 | 2026-12-11 | ₹272.25 |
 | Pivot | 2026-12-11 | ₹272.25 |
-| Last close | 2026-12-11 | ₹269.01 |
+| Breakout | 2026-12-14 | ₹275.09 |
+| Last close | 2026-12-15 | ₹273.91 |
 
 ## The rules, one by one
 
@@ -54,7 +57,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Flat base | … 10% is the tighter of the two. | 17.7% deep | ❌ **fail** |
 | Flat base · core | It moves straight sideways in a tight price range. | the closes' trend line moves +6.3% across the base | ✅ pass |
 | Flat base | Usually a second-stage base, after a 20%+ advance off a cup with handle, saucer with handle or double bottom. | no breakout from a cup, saucer or double bottom in the six months before | ❌ **fail** |
-| Pivot and breakout · core | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | no breakout yet | — n/a |
+| Pivot and breakout · core | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | +29.9% against the 50-day average on 2026-12-14 | ❌ **fail** |
+| Pivot and breakout | The stock charges upward from the base. | closed ₹275.09, +1.0% over the pivot, in the upper half of the day's range | ✅ pass |
 | Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 13.9% down from the top, 1.0 months from the start (2026-11-05) to the low (2026-12-04) | ✅ pass |
 | Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 5.2 weeks, 2026-11-05 to 2026-12-11 — a flat base of 5+ weeks | ✅ pass |
 | Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 2 up week(s) on such volume | ✅ pass |

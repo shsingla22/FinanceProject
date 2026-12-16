@@ -1,35 +1,35 @@
 # JSWINFRA — JSW Infrastructure Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-09-22 over the pivot ₹356.95 on volume +378.5% vs normal; last close ₹331.85, -7.0% from the pivot (the same base also meets the flat base rules).** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-09-22 over the pivot ₹356.95 on volume +378.5% vs normal; last close ₹318.30, -10.8% from the pivot (the same base also meets the flat base rules).** Qualifies — every core rule passes.
 
-**§11:** -7.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -10.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/JSWINFRA.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +23.2%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +19.5%, Nifty 500 +2.9%, Nifty Midcap 150 +4.2%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2023-10-03 (3.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.90x the average day of the 10 weeks before them — about the same — week by week 1.05x → 0.53x → 1.15x (mixed), while the price went -2.8%: **volume about the same as before**.
+The last 3 weeks traded 1.04x the average day of the 10 weeks before them — about the same — week by week 0.61x → 1.33x → 1.41x (rising), while the price went -10.5%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (3,597,731 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (3,127,932 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 3,778,200 | 1.05x | +4.2% |
-| 2026-12-04 | 5 | 1,910,674 | 0.53x | -0.7% |
-| 2026-12-11 | 5 | 4,153,884 | 1.15x | -6.0% |
-| **The 3 weeks** | 14 | 3,245,400 | **0.90x** | **-2.8%** |
+| 2026-12-04 | 5 | 1,910,674 | 0.61x | -0.7% |
+| 2026-12-11 | 5 | 4,153,884 | 1.33x | -6.0% |
+| 2026-12-15 (in progress) | 2 | 4,414,023 | 1.41x | -4.1% |
+| **The 3 weeks** | 12 | 3,262,570 | **1.04x** | **-10.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹331.85 | ₹375.50 | ₹233.42 | 11.6% | ₹337.28 | ₹328.69 | 2,660,428 |
+| ₹318.30 | ₹375.50 | ₹233.42 | 15.2% | ₹335.24 | ₹330.15 | 2,711,134 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-07-30 | ₹310.10 |
 | Pivot | 2026-09-18 | ₹356.95 |
 | Breakout | 2026-09-22 | ₹367.60 |
-| Last close | 2026-12-11 | ₹331.85 |
+| Last close | 2026-12-15 | ₹318.30 |
 
 ## The rules, one by one
 
@@ -75,16 +75,16 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-09-22 | Second base forming for 56 sessions; pivot ₹375.50 is 13.2% above the last close ₹331.85 (the same base also meets the flat base rules) | no | on top, rs in base, rs recovery |
-| Base on top of base | 2026-11-26 | Second base forming for 12 sessions; pivot ₹368.00 is 10.9% above the last close ₹331.85 | no | second length, market new lows, consolidation, rs in base, rs recovery |
-| Cup with handle | 2026-09-22 | Breakout on 2026-11-23 over the pivot ₹352.15 on volume +41.2% vs normal; last close ₹331.85, -5.8% from the pivot | no | vs market, rounded, base length, upper half, above 10wk, rs in base |
-| Double bottom | 2026-07-13 | Breakout on 2026-09-22 over the pivot ₹355.00 on volume +378.5% vs normal; last close ₹331.85, -6.5% from the pivot | no | vs market, base length, second bottom |
-| Ascending base | 2026-05-11 | Breakout on 2026-09-22 over the pivot ₹355.80 on volume +378.5% vs normal; last close ₹331.85, -6.7% from the pivot | no | clear uptrend, prior uptrend, three pullbacks, higher lows, market pullbacks |
-| Double bottom | 2026-08-12 | Breakout on 2026-09-21 over the pivot ₹349.20 on volume +19.9% vs normal; last close ₹331.85, -5.0% from the pivot | no | depth, base length, breakout volume |
-| Saucer with handle | 2025-09-24 | Breakout on 2026-07-13 over the pivot ₹343.45 on volume +292.8% vs normal; last close ₹331.85, -3.4% from the pivot | no | saucer shallow |
-| Base on top of base | 2026-06-24 | Breakout on 2026-07-13 over the pivot ₹343.45 on volume +292.8% vs normal; last close ₹331.85, -3.4% from the pivot | no | clear uptrend, second length, market new lows, consolidation |
-| Base on top of base | 2026-04-27 | Breakout on 2026-06-18 over the pivot ₹301.30 on volume +199.9% vs normal; last close ₹331.85, +10.1% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows, rs recovery |
-| Double bottom | 2025-12-24 | Breakout on 2026-04-27 over the pivot ₹279.75 on volume -2.7% vs normal; last close ₹331.85, +18.6% from the pivot | no | clear uptrend, breakout volume, rs recovery, rs outperform |
-| Double bottom | 2026-03-06 | Breakout on 2026-04-10 over the pivot ₹261.85 on volume +21.4% vs normal; last close ₹331.85, +26.7% from the pivot | no | clear uptrend, prior uptrend, base length, second bottom, breakout volume, consolidation, rs in base, rs recovery, rs outperform |
+| Base on top of base | 2026-09-22 | Second base forming for 58 sessions; pivot ₹375.50 is 18.0% above the last close ₹318.30 (the same base also meets the flat base rules) | no | on top, rs in base, rs recovery |
+| Base on top of base | 2026-11-26 | Second base forming for 14 sessions; pivot ₹368.00 is 15.6% above the last close ₹318.30 | no | on top, second length, market new lows, consolidation, rs in base, rs recovery |
+| Cup with handle | 2026-09-22 | Breakout on 2026-11-23 over the pivot ₹352.15 on volume +41.2% vs normal; last close ₹318.30, -9.6% from the pivot — since fallen below the base's last low | no | vs market, rounded, base length, upper half, above 10wk, rs in base |
+| Double bottom | 2026-07-13 | Breakout on 2026-09-22 over the pivot ₹355.00 on volume +378.5% vs normal; last close ₹318.30, -10.3% from the pivot | no | vs market, base length, second bottom |
+| Ascending base | 2026-05-11 | Breakout on 2026-09-22 over the pivot ₹355.80 on volume +378.5% vs normal; last close ₹318.30, -10.5% from the pivot | no | clear uptrend, prior uptrend, three pullbacks, higher lows, market pullbacks |
+| Double bottom | 2026-08-12 | Breakout on 2026-09-21 over the pivot ₹349.20 on volume +19.9% vs normal; last close ₹318.30, -8.8% from the pivot | no | depth, base length, breakout volume |
+| Saucer with handle | 2025-09-24 | Breakout on 2026-07-13 over the pivot ₹343.45 on volume +292.8% vs normal; last close ₹318.30, -7.3% from the pivot | no | saucer shallow |
+| Base on top of base | 2026-06-24 | Breakout on 2026-07-13 over the pivot ₹343.45 on volume +292.8% vs normal; last close ₹318.30, -7.3% from the pivot | no | clear uptrend, second length, market new lows, consolidation |
+| Base on top of base | 2026-04-27 | Breakout on 2026-06-18 over the pivot ₹301.30 on volume +199.9% vs normal; last close ₹318.30, +5.6% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows, rs recovery |
+| Double bottom | 2025-12-24 | Breakout on 2026-04-27 over the pivot ₹279.75 on volume -2.7% vs normal; last close ₹318.30, +13.8% from the pivot | no | clear uptrend, breakout volume, rs recovery, rs outperform |
+| Double bottom | 2026-03-06 | Breakout on 2026-04-10 over the pivot ₹261.85 on volume +21.4% vs normal; last close ₹318.30, +21.6% from the pivot | no | clear uptrend, prior uptrend, base length, second bottom, breakout volume, consolidation, rs in base, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

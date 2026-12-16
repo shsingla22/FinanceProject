@@ -1,35 +1,35 @@
 # GEOJITFSL — GEOJIT FINANCIAL SER L
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-08-13 over the pivot ₹79.80 on volume +122.3% vs normal; last close ₹81.05, +1.6% from the pivot.** Does not qualify — fails vs market, rounded, base length, upper half, above 10wk, consolidation, rs recovery.
+**Cup with handle: Breakout on 2026-08-13 over the pivot ₹79.80 on volume +122.3% vs normal; last close ₹78.23, -2.0% from the pivot.** Does not qualify — fails vs market, rounded, base length, upper half, above 10wk, consolidation, rs recovery.
 
-**§11:** +1.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -2.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GEOJITFSL.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,128). It ranks 1,128 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +14.6%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,128). It ranks 1,128 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +12.3%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2005-07-01 (21.4 years ago).
+**Listed on NSE** on 2005-07-01 (21.5 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 14.72x the average day of the 10 weeks before them — heavier — week by week 44.93x → 4.06x → 1.20x (falling), while the price went +14.2%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 0.49x the average day of the 10 weeks before them — lighter — week by week 0.87x → 0.26x → 0.12x (falling), while the price went -0.1%: **quiet — lighter volume with the price flat**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (251,964 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,181,213 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 11,320,573 | 44.93x | +10.3% |
-| 2026-12-04 | 5 | 1,022,633 | 4.06x | +4.3% |
-| 2026-12-11 | 5 | 303,388 | 1.20x | -0.7% |
-| **The 3 weeks** | 14 | 3,708,028 | **14.72x** | **+14.2%** |
+| 2026-12-04 | 5 | 1,022,633 | 0.87x | +4.3% |
+| 2026-12-11 | 5 | 303,388 | 0.26x | -0.7% |
+| 2026-12-15 (in progress) | 2 | 146,362 | 0.12x | -3.5% |
+| **The 3 weeks** | 12 | 576,902 | **0.49x** | **-0.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹81.05 | ₹86.50 | ₹50.86 | 6.3% | ₹74.28 | ₹77.11 | 1,194,558 |
+| ₹78.23 | ₹86.50 | ₹50.86 | 9.6% | ₹74.55 | ₹77.27 | 1,191,411 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −14% ₹72.10 | 2026-07-28 | ₹72.10 |
 | Pivot | 2026-08-06 | ₹79.80 |
 | Breakout | 2026-08-13 | ₹79.90 |
-| Last close | 2026-12-11 | ₹81.05 |
+| Last close | 2026-12-15 | ₹78.23 |
 
 ## The rules, one by one
 

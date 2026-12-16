@@ -1,8 +1,8 @@
 # TTML — Tata Teleservices (Maharashtra) Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
-**Chart:** Double bottom: Breakout on 2026-10-22 over the pivot ₹37.90 on volume +4367.9% vs normal; last close ₹32.18, -15.1% from the pivot. Does not qualify — fails clear uptrend, prior uptrend, vs market, base length, second bottom, upper half, above 10wk, handle drop, rs in base, rs recovery, rs outperform.
+**Chart:** Double bottom: Breakout on 2026-10-22 over the pivot ₹37.90 on volume +4367.9% vs normal; last close ₹31.95, -15.7% from the pivot. Does not qualify — fails clear uptrend, prior uptrend, vs market, base length, second bottom, upper half, above 10wk, handle drop, rs in base, rs recovery, rs outperform.
 
 **Earnings:** Sep 2026: EPS a loss now, sales +8.4% on the same quarter a year earlier; EPS — a year over 3 years; return on equity —. Does not qualify — fails eps latest, excl one offs, pat vs sales, sales growth, group, eps each year, annual growth, roe.
 
@@ -42,12 +42,12 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **9** | The pattern's core rules, and whether its breakout holds | Double bottom, breakout 2026-10-22: passes 10 of 21 core rules; the last close -15.1% from the pivot — back under it | 9 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 41.3% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -35.4% | 0 |
-|  | The RS line against its 52-week high | 37.0% below it | 0 |
-| **Volume** (20%) — **84** | The last 3 weeks against the 10 before | 0.51x, the price -10.7%: selling drying up — lighter volume as the price falls | 65 |
-|  | Volume on up days against down days, 50 sessions | 1.87x | 94 |
+| **Pattern** (35%) — **9** | The pattern's core rules, and whether its breakout holds | Double bottom, breakout 2026-10-22: passes 10 of 21 core rules; the last close -15.7% from the pivot — back under it | 9 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 41.7% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -30.9% | 0 |
+|  | The RS line against its 52-week high | 37.4% below it | 0 |
+| **Volume** (20%) — **84** | The last 3 weeks against the 10 before | 0.27x, the price -5.5%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 1.85x | 92 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 3 up, 1 down | 100 |
 
 ## The connections
@@ -85,7 +85,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 41.3% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -35.4%.
+**The price** is in a downtrend (below its falling 30-week average), 41.7% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -30.9%.
 
 **The earnings**: the latest quarter is not strong (EPS a loss now on sales +8.4%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: a loss a year ago, a profit now → a loss now → a loss now.
 
@@ -93,19 +93,19 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -34.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -40.6%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2000-10-20 (26.1 years ago).
+**Listed on NSE** on 2000-10-20 (26.2 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹32.18 | ₹54.78 | ₹31.22 | 41.3% | ₹35.23 | ₹38.45 |
+| ₹31.95 | ₹54.78 | ₹31.22 | 41.7% | ₹35.14 | ₹38.11 |
 
-**Volume.** The last 3 weeks traded 0.51x the average day of the 10 weeks before them — lighter — week by week 0.96x → 0.49x → 0.17x (falling), while the price went -10.7%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 24,719,761 shares a day. The last 10 sessions averaged 0.32x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.87x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-10-01, 2026-10-23, 2026-11-08) against 1 such down week (2026-10-30) — accumulation. Inside the double bottom (broke out 2026-10-22) — dry-up near the low: the quietest week near the low (2026-09-25) traded 19.8% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-01, 2026-10-23); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.27x the average day of the 10 weeks before them — lighter — week by week 0.46x → 0.16x → 0.08x (falling), while the price went -5.5%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 24,545,178 shares a day. The last 10 sessions averaged 0.19x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.85x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-10-01, 2026-10-23, 2026-11-08) against 1 such down week (2026-10-30) — accumulation. Inside the double bottom (broke out 2026-10-22) — dry-up near the low: the quietest week near the low (2026-09-25) traded 19.8% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-01, 2026-10-23); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹54.78 is 70.2% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 34,607,667 shares — 40% above today's normal volume of 24,719,761 (a major breakout: 200%+ above, 74,159,283+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹54.78 is 71.5% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 34,363,250 shares — 40% above today's normal volume of 24,545,178 (a major breakout: 200%+ above, 73,635,534+). The Nifty 500 is in an uptrend today.
 
-**§11:** -15.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -15.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Double bottom** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -184,7 +184,7 @@ Industry: Telecom - Cellular & Fixed line services (Telecom - Services).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-0.30 against ₹-1.64 in Sep 2025 — a loss now | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 a loss a year ago, a profit now; Jun 2026 a loss now; Sep 2026 a loss now | ❌ **fail** |

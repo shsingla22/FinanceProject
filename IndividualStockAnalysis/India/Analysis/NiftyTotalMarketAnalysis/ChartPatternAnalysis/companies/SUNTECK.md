@@ -1,33 +1,35 @@
 # SUNTECK — Sunteck Realty Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Right side of the W forming for 161 sessions; pivot ₹341.60 is 3.3% above the last close ₹330.70.** Does not qualify — fails clear uptrend, vs market, base length, upper half, heavy selling, rs recovery.
+**Double bottom: Breakout on 2026-12-14 over the pivot ₹341.60 on volume +7.1% vs normal; last close ₹346.25, +1.4% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, upper half, breakout volume, heavy selling, rs recovery.
+
+**§11:** +1.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SUNTECK.png)
 
-**The market around it.** It ranks 908 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -18.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 908 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -14.4%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2009-11-13 (17.1 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.57x the average day of the 10 weeks before them — lighter — week by week 0.73x → 0.50x → 0.51x (mixed), while the price went +4.3%: **rising on lighter volume**.
+The last 3 weeks traded 0.53x the average day of the 10 weeks before them — lighter — week by week 0.48x → 0.49x → 0.77x (rising), while the price went +4.2%: **rising on lighter volume**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (642,392 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (667,792 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 468,284 | 0.73x | +4.9% |
-| 2026-12-04 | 5 | 322,254 | 0.50x | +0.1% |
-| 2026-12-11 | 5 | 324,801 | 0.51x | -0.6% |
-| **The 3 weeks** | 14 | 364,886 | **0.57x** | **+4.3%** |
+| 2026-12-04 | 5 | 322,254 | 0.48x | +0.1% |
+| 2026-12-11 | 5 | 324,801 | 0.49x | -0.6% |
+| 2026-12-15 (in progress) | 2 | 511,440 | 0.77x | +4.7% |
+| **The 3 weeks** | 12 | 354,846 | **0.53x** | **+4.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹330.70 | ₹443.30 | ₹258.50 | 25.4% | ₹302.01 | ₹301.14 | 673,188 |
+| ₹346.25 | ₹443.30 | ₹258.50 | 21.9% | ₹309.52 | ₹303.07 | 689,308 |
 
 ## The pattern: Double bottom
 
@@ -38,7 +40,8 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | middle of the W | 2026-07-06 | ₹343.00 |
 | 2nd bottom -0.2% | 2026-09-16 | ₹272.00 |
 | Pivot | 2026-12-02 | ₹341.60 |
-| Last close | 2026-12-11 | ₹330.70 |
+| Breakout | 2026-12-14 | ₹343.60 |
+| Last close | 2026-12-15 | ₹346.25 |
 
 ## The rules, one by one
 
@@ -53,7 +56,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-30); 1 such down week(s) (2026-10-23) | ❌ **fail** |
 | W · core | The depth of a double bottom is similar to a cup's: 12–15% to upwards of 33%; 50% cuts don't work. | 28.9% from the peak ₹382.40 (2026-04-22) to the low ₹272.00 | ✅ pass |
 | Base · core | A downturn more than 2.5 times the market's decline is too wide and loose. | 28.9% against the Nifty 500's 5.6% over the same weeks: 5.2x | ❌ **fail** |
-| W · core | Its horizontal length is similar to a cup's: 3–6 months. | 7.7 months, 2026-04-22 to 2026-12-11 | ❌ **fail** |
+| W · core | Its horizontal length is similar to a cup's: 3–6 months. | 7.8 months, 2026-04-22 to 2026-12-14 | ❌ **fail** |
 | W · core | The second bottom matches the first or slightly undercuts it; one that does not may be a faulty pattern. | second bottom ₹272.00 (2026-09-16) is -0.2% against the first ₹272.50 (2026-06-11) | ✅ pass |
 | W · core | The middle of the W should stop a little below the pattern's peak price. | middle ₹343.00 (2026-07-06) is 10.3% below the peak ₹382.40 | ✅ pass |
 | Pivot and breakout | The pivot equals the middle of the W; with a handle, the handle's peak sets it. | a handle formed: its high ₹341.60 (2026-12-02) is the pivot | ✅ pass |
@@ -64,7 +67,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Handle · core | The handle forms above the 10-week moving average (below it is weak). | handle low ₹308.60 against the 10-week average ₹300.75 that day | ✅ pass |
 | Handle · core | Upward wedging of the handle is error prone (§10: a cup with a wedging handle is a faulty pattern). | lows falling or flat, highs falling or flat | ✅ pass |
 | Handle · core | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 9.7% from the pivot ₹341.60 (a big base: up to 15.0% allowed) | ✅ pass |
-| Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | no breakout yet | — n/a |
+| Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | +7.1% against the 50-day average on 2026-12-14 | ❌ **fail** |
+| Pivot and breakout | The stock charges upward from the base. | closed ₹343.60, +0.6% over the pivot, in the upper half of the day's range | ✅ pass |
 | Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 28.9% down from the top, 4.8 months from the start (2026-04-22) to the second bottom (2026-09-16) | ✅ pass |
 | Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 32.2 weeks, 2026-04-22 to 2026-12-11 | ✅ pass |
 | Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 2 down week(s) on 2x+ the 10-week average volume (2026-07-24, 2026-10-23); 0 up week(s) on such volume | ❌ **fail** |
@@ -79,7 +83,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Ascending base | 2026-09-18 | Breakout on 2026-11-08 over the pivot ₹299.30 on volume -92.3% vs normal; last close ₹330.70, +10.5% from the pivot | no | clear uptrend, prior uptrend, higher lows, market pullbacks, breakout volume, rs recovery, rs outperform |
-| Double bottom | 2026-08-25 | Breakout on 2026-11-06 over the pivot ₹298.00 on volume -79.9% vs normal; last close ₹330.70, +11.0% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, breakout volume, rs recovery, rs outperform |
+| Ascending base | 2026-09-18 | Breakout on 2026-11-08 over the pivot ₹299.30 on volume -92.3% vs normal; last close ₹346.25, +15.7% from the pivot | no | clear uptrend, prior uptrend, higher lows, market pullbacks, breakout volume, rs recovery, rs outperform |
+| Double bottom | 2026-08-25 | Breakout on 2026-11-06 over the pivot ₹298.00 on volume -79.9% vs normal; last close ₹346.25, +16.2% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, breakout volume, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

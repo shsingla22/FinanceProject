@@ -1,35 +1,35 @@
 # ESCORTS — Escorts Kubota Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-07-31 over the pivot ₹3,039.90 on volume +127.3% vs normal; last close ₹2,574.00, -15.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-07-31 over the pivot ₹3,039.90 on volume +127.3% vs normal; last close ₹2,470.40, -18.7% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, rs recovery, rs outperform.
 
-**§11:** -15.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -18.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ESCORTS.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -30.6%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -32.8%, Nifty 500 +2.9%, Nifty Smallcap 250 +10.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1995-03-01 (31.8 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.13x the average day of the 10 weeks before them — about the same — week by week 1.46x → 1.63x → 0.35x (mixed), while the price went +4.2%: **volume about the same as before**.
+The last 3 weeks traded 0.83x the average day of the 10 weeks before them — about the same — week by week 1.50x → 0.33x → 0.38x (mixed), while the price went -4.1%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (148,397 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (161,003 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 217,238 | 1.46x | +4.2% |
-| 2026-12-04 | 5 | 241,856 | 1.63x | +0.0% |
-| 2026-12-11 | 5 | 52,615 | 0.35x | -0.1% |
-| **The 3 weeks** | 14 | 167,236 | **1.13x** | **+4.2%** |
+| 2026-12-04 | 5 | 241,856 | 1.50x | +0.0% |
+| 2026-12-11 | 5 | 52,615 | 0.33x | -0.1% |
+| 2026-12-15 (in progress) | 2 | 61,160 | 0.38x | -4.0% |
+| **The 3 weeks** | 12 | 132,889 | **0.83x** | **-4.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹2,574.00 | ₹3,987.80 | ₹2,361.00 | 35.4% | ₹2,577.72 | ₹2,806.75 | 133,538 |
+| ₹2,470.40 | ₹3,987.80 | ₹2,361.00 | 38.0% | ₹2,551.71 | ₹2,791.38 | 127,588 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹3,039.90 | 2026-07-29 | ₹3,039.90 |
 | Pivot | 2026-07-29 | ₹3,039.90 |
 | Breakout | 2026-07-31 | ₹3,086.00 |
-| Last close | 2026-12-11 | ₹2,574.00 |
+| Last close | 2026-12-15 | ₹2,470.40 |
 
 ## The rules, one by one
 
@@ -73,6 +73,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2025-09-04 | Breakout on 2026-01-05 over the pivot ₹3,907.10 on volume +78.7% vs normal; last close ₹2,574.00, -34.1% from the pivot — since fallen below the base's last low | no | vs market, upper half, above 10wk, no wedge |
+| Cup with handle | 2025-09-04 | Breakout on 2026-01-05 over the pivot ₹3,907.10 on volume +78.7% vs normal; last close ₹2,470.40, -36.8% from the pivot — since fallen below the base's last low | no | vs market, upper half, above 10wk, no wedge |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

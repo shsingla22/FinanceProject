@@ -1,6 +1,6 @@
 # ENRIN — Siemens Energy India Ltd.
 
-*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-14*
+*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-16*
 
 **Sep 2026: EPS +81.4%, sales +30.5% on the same quarter a year earlier; EPS — a year over 3 years; return on equity 34.4%.** Does not qualify — not judged: eps each year, annual growth (a rule that cannot be measured is not passed).
 
@@ -16,7 +16,7 @@
 
 **Annual growth against its earlier rate:** only 0 consecutive year(s) of EPS on file.
 
-**P/E 66.7** — the close of 2026-12-11 (₹3,409.00) ÷ the EPS of the four quarters to Sep 2026 (₹51.11 with exceptional items taken out; ₹50.01 as reported); in the range the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 66.7** — the close of 2026-12-15 (₹3,410.00) ÷ the EPS of the four quarters to Sep 2026 (₹51.11 with exceptional items taken out; ₹50.01 as reported); in the range the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -43,7 +43,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹18.32 against ₹10.10 in Sep 2025 — +81.4% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +81.4% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

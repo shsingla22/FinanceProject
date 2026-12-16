@@ -1,35 +1,35 @@
 # OMNI — OMNITECH ENGINEERING LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**High tight flag: Breakout on 2026-05-29 over the pivot ₹479.40 on volume +212.0% vs normal; last close ₹580.00, +21.0% from the pivot.** Qualifies — every core rule passes.
+**High tight flag: Breakout on 2026-05-29 over the pivot ₹479.40 on volume +212.0% vs normal; last close ₹580.20, +21.0% from the pivot.** Qualifies — every core rule passes.
 
 **§11:** +21.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/OMNI.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 732). Its size segment is the Nifty Microcap 250. Over the last year: the stock +183.0%, Nifty 500 +6.7%, Nifty Microcap 250 +22.6%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 732). Its size segment is the Nifty Microcap 250. Over the last year: the stock +183.1%, Nifty 500 +6.6%, Nifty Microcap 250 +21.9%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-03-05 (0.8 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.09x the average day of the 10 weeks before them — lighter — week by week 0.10x → 0.10x → 0.08x (falling), while the price went +10.1%: **rising on lighter volume**.
+The last 3 weeks traded 0.10x the average day of the 10 weeks before them — lighter — week by week 0.11x → 0.09x → 0.09x (mixed), while the price went +6.5%: **rising on lighter volume**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,389,492 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,234,978 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 143,487 | 0.10x | +3.4% |
-| 2026-12-04 | 5 | 135,877 | 0.10x | +8.3% |
-| 2026-12-11 | 5 | 106,834 | 0.08x | -1.7% |
-| **The 3 weeks** | 14 | 127,679 | **0.09x** | **+10.1%** |
+| 2026-12-04 | 5 | 135,877 | 0.11x | +8.3% |
+| 2026-12-11 | 5 | 106,834 | 0.09x | -1.7% |
+| 2026-12-15 (in progress) | 2 | 110,168 | 0.09x | +0.0% |
+| **The 3 weeks** | 12 | 119,491 | **0.10x** | **+6.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹580.00 | ₹764.85 | ₹176.25 | 24.2% | ₹596.88 | ₹558.12 | 1,091,896 |
+| ₹580.20 | ₹764.85 | ₹176.25 | 24.1% | ₹591.50 | ₹562.51 | 1,016,085 |
 
 ## The pattern: High tight flag
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | flag low −20% | 2026-05-18 | ₹381.80 |
 | Pivot | 2026-05-11 | ₹479.40 |
 | Breakout | 2026-05-29 | ₹497.65 |
-| Last close | 2026-12-11 | ₹580.00 |
+| Last close | 2026-12-15 | ₹580.20 |
 
 ## The rules, one by one
 
@@ -75,8 +75,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-08-06 | Right side of the W forming for 88 sessions; pivot ₹739.85 is 27.6% above the last close ₹580.00 | no | vs market, second bottom |
-| Base on top of base | 2026-07-01 | Breakout on 2026-07-23 over the pivot ₹590.10 on volume -37.6% vs normal; last close ₹580.00, -1.7% from the pivot (the same base also meets the flat base rules) | no | on top, second length, market new lows, breakout volume, consolidation |
-| High tight flag | 2026-06-04 | Breakout on 2026-07-01 over the pivot ₹548.00 on volume +138.4% vs normal; last close ₹580.00, +5.8% from the pivot (the same base also meets the flat base rules) | no | pole weeks |
+| Double bottom | 2026-08-06 | Right side of the W forming for 90 sessions; pivot ₹739.85 is 27.5% above the last close ₹580.20 | no | vs market, second bottom |
+| Base on top of base | 2026-07-01 | Breakout on 2026-07-23 over the pivot ₹590.10 on volume -37.6% vs normal; last close ₹580.20, -1.7% from the pivot (the same base also meets the flat base rules) | no | on top, second length, market new lows, breakout volume, consolidation |
+| High tight flag | 2026-06-04 | Breakout on 2026-07-01 over the pivot ₹548.00 on volume +138.4% vs normal; last close ₹580.20, +5.9% from the pivot (the same base also meets the flat base rules) | no | pole weeks |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

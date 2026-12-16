@@ -1,14 +1,14 @@
 # EPACK — EPACK DURABLE LIMITED
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
-**Chart:** Flat base: Flat base forming for 15 sessions; pivot ₹167.40 is 14.8% above the last close ₹145.84. Does not qualify — fails clear uptrend, prior uptrend, flat length, flat depth, consolidation, rs in base, rs recovery, rs outperform.
+**Chart:** Flat base: Flat base forming for 17 sessions; pivot ₹167.40 is 15.4% above the last close ₹145.11. Does not qualify — fails clear uptrend, prior uptrend, flat length, flat depth, consolidation, rs in base, rs recovery, rs outperform.
 
 **Earnings:** Sep 2026: EPS a loss now, sales +106.1% on the same quarter a year earlier; EPS -56.3% a year over 3 years; return on equity 0.3%. Does not qualify — fails eps latest, excl one offs, pat vs sales, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
-**Rating: D 29** — earnings D 37, chart E 22 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 30** — earnings D 37, chart E 22 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/EPACK.png)
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **11** | The pattern's core rules, and whether its breakout holds | Flat base, forming: passes 4 of 12 core rules | 11 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 55.8% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -40.2% | 0 |
-|  | The RS line against its 52-week high | 51.1% below it | 0 |
-| **Volume** (20%) — **79** | The last 3 weeks against the 10 before | 0.90x, the price -12.0%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 1.91x | 96 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 56.0% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -39.8% | 0 |
+|  | The RS line against its 52-week high | 51.3% below it | 0 |
+| **Volume** (20%) — **79** | The last 3 weeks against the 10 before | 0.79x, the price -0.2%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.95x | 97 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
 
 ## The connections
@@ -58,7 +58,7 @@ When the base began (2026-11-20) the latest results known were Sep 2026 — EPS 
 
 No results came out while it formed.
 
-Still forming; the earnings known today: Sep 2026 — EPS a loss now, sales +106.1% on a year earlier (29 sessions since they were announced).
+Still forming; the earnings known today: Sep 2026 — EPS a loss now, sales +106.1% on a year earlier (31 sessions since they were announced).
 
 EPS growth by quarter: -100.0% → -48.5% → a loss now.
 
@@ -85,7 +85,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 55.8% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -40.2%.
+**The price** is in a downtrend (below its falling 30-week average), 56.0% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -39.8%.
 
 **The earnings**: the latest quarter is not strong (EPS a loss now on sales +106.1%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -100.0% → -48.5% → a loss now.
 
@@ -97,22 +97,22 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Flat base | 2026-11-20 → 2026-12-11 | forming | no | Sep 2026: a loss now · +106.1% | — | — | no | — |
-| Cup with handle | 2026-03-12 → 2026-04-24 | 2026-04-27 | no | Dec 2025: +3.8% · +13.5% | — | 63 | no | +13.2% · -43.2% |
+| Flat base | 2026-11-20 → 2026-12-15 | forming | no | Sep 2026: a loss now · +106.1% | — | — | no | — |
+| Cup with handle | 2026-03-12 → 2026-04-24 | 2026-04-27 | no | Dec 2025: +3.8% · +13.5% | — | 63 | no | +13.2% · -43.5% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,233). It ranks 1,233 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -43.6%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,233). It ranks 1,233 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -44.1%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2024-01-30 (2.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹145.84 | ₹329.70 | ₹141.03 | 55.8% | ₹157.25 | ₹195.72 |
+| ₹145.11 | ₹329.70 | ₹141.03 | 56.0% | ₹154.72 | ₹192.79 |
 
-**Volume.** The last 3 weeks traded 0.90x the average day of the 10 weeks before them — about the same — week by week 0.84x → 1.16x → 0.68x (mixed), while the price went -12.0%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 637,368 shares a day. The last 10 sessions averaged 0.93x the 50 before them — about the same. Over those 50 sessions the up days traded 1.91x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-11-20) against 0 such down weeks — accumulation. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-11-27) traded 49.3% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.79x the average day of the 10 weeks before them — about the same — week by week 1.14x → 0.67x → 0.25x (falling), while the price went -0.2%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 633,380 shares a day. The last 10 sessions averaged 0.78x the 50 before them — about the same. Over those 50 sessions the up days traded 1.95x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-11-20) against 0 such down weeks — accumulation. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-12-15) traded 9.2% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** A close above the pivot ₹167.40 — 14.8% above the last close ₹145.84 — on at least 892,316 shares — 40% above today's normal volume of 637,368 (a major breakout: 200%+ above, 1,912,104+). Even then the flat base would not qualify as it stands: it fails clear uptrend, prior uptrend, flat length, flat depth, consolidation, rs in base, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
+**What a breakout will take.** A close above the pivot ₹167.40 — 15.4% above the last close ₹145.11 — on at least 886,733 shares — 40% above today's normal volume of 633,380 (a major breakout: 200%+ above, 1,900,140+). Even then the flat base would not qualify as it stands: it fails clear uptrend, prior uptrend, flat length, flat depth, consolidation, rs in base, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
 
 **Flat base** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -120,24 +120,24 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---|---|---|---|
 | General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is 49.2% under the year's high ₹329.70 (2025-12-17) — a lower high: the stock was not rising into the base; the 30-week average NOT rising into the peak | ❌ **fail** |
 | General · core | Look for at least a 30% increase in the prior uptrend. | up 17.0% from ₹143.10 (2026-11-19) to ₹167.40 (2026-11-20) | ❌ **fail** |
-| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 4 (range ≤ 5.1%; the stock's usual weekly range 8.5%); ranges 14.7%, 14.2%, 10.7%, 5.7% | ❌ **fail** |
-| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-11-27) traded 49.3% of the base's average weekly volume | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 1 tight week(s) of the last 5 (range ≤ 5.1%; the stock's usual weekly range 8.5%); ranges 14.7%, 14.2%, 10.7%, 5.7%, 2.1% | ❌ **fail** |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-12-15) traded 9.2% of the base's average weekly volume | ✅ pass |
 | General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s) | ❌ **fail** |
-| Flat base · core | It moves sideways for at least 5 or 6 weeks. | 15 sessions (3.0 weeks) from 2026-11-20 | ❌ **fail** |
+| Flat base · core | It moves sideways for at least 5 or 6 weeks. | 17 sessions (3.4 weeks) from 2026-11-20 | ❌ **fail** |
 | Flat base · core | It does not correct more than 10% or 15%. | 15.8% from the base's high ₹167.40 to its low ₹141.03 (2026-11-30) | ❌ **fail** |
 | Flat base | … 10% is the tighter of the two. | 15.8% deep | ❌ **fail** |
-| Flat base · core | It moves straight sideways in a tight price range. | the closes' trend line moves -6.4% across the base | ✅ pass |
+| Flat base · core | It moves straight sideways in a tight price range. | the closes' trend line moves -6.3% across the base | ✅ pass |
 | Flat base | Usually a second-stage base, after a 20%+ advance off a cup with handle, saucer with handle or double bottom. | no breakout from a cup, saucer or double bottom in the six months before | ❌ **fail** |
 | Pivot and breakout · core | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | no breakout yet | — n/a |
 | Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 15.8% down from the top, 0.3 months from the start (2026-11-20) to the low (2026-11-30) | ✅ pass |
-| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 3.0 weeks, 2026-11-20 to 2026-12-11 — too short | ❌ **fail** |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 3.4 weeks, 2026-11-20 to 2026-12-15 — too short | ❌ **fail** |
 | Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
 | Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-11-20), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
 | Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
-| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 94 then 93 (first third = 100); -12.5% from the base's start to its end — falling throughout | ❌ **fail** |
-| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 51.1% over 32 weeks (2026-04-30 → 2026-12-11) and has improved for 0 weeks since; still 51.1% under its high | ❌ **fail** |
-| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-11: the stock -34.3%, the Nifty 500 +9.6% | ❌ **fail** |
-| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -14.8% over the base's last 6 weeks | ❌ **fail** |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 94 then 93 (first third = 100); -12.8% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 51.3% over 33 weeks (2026-04-30 → 2026-12-15) and has improved for 0 weeks since; still 51.3% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-15: the stock -36.9%, the Nifty 500 +5.7% | ❌ **fail** |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -11.0% over the base's last 6 weeks | ❌ **fail** |
 
 *The full pattern page: [ChartPatternAnalysis/companies/EPACK.md](../../ChartPatternAnalysis/companies/EPACK.md).*
 
@@ -182,7 +182,7 @@ Industry: Household Appliances (Consumer Durables).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-2.60 against ₹-2.31 in Sep 2025 — a loss now | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -100.0%; Jun 2026 -48.5%; Sep 2026 a loss now | ❌ **fail** |

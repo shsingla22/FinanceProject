@@ -1,35 +1,35 @@
 # BETA — BETA DRUGS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**High tight flag: Breakout on 2026-07-10 over the pivot ₹2,250.00 on volume +178.4% vs normal; last close ₹1,702.40, -24.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, pole gain, flag volume.
+**High tight flag: Breakout on 2026-07-10 over the pivot ₹2,250.00 on volume +178.4% vs normal; last close ₹1,638.40, -27.2% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, pole gain, flag volume.
 
-**§11:** -24.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -27.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/BETA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,123). It ranks 1,123 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +4.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,123). It ranks 1,123 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +0.5%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2025-11-24 (1.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+**Listed on NSE** on 2025-11-24 (1.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.56x the average day of the 10 weeks before them — lighter — week by week 0.99x → 0.45x → 0.33x (falling), while the price went +2.8%: **rising on lighter volume**.
+The last 3 weeks traded 0.37x the average day of the 10 weeks before them — lighter — week by week 0.43x → 0.32x → 0.33x (mixed), while the price went -4.6%: **selling drying up — lighter volume as the price falls**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (49,573 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (52,125 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 48,842 | 0.99x | +3.8% |
-| 2026-12-04 | 5 | 22,328 | 0.45x | +2.5% |
-| 2026-12-11 | 5 | 16,457 | 0.33x | -3.4% |
-| **The 3 weeks** | 14 | 27,807 | **0.56x** | **+2.8%** |
+| 2026-12-04 | 5 | 22,328 | 0.43x | +2.5% |
+| 2026-12-11 | 5 | 16,457 | 0.32x | -3.4% |
+| 2026-12-15 (in progress) | 2 | 17,372 | 0.33x | -3.8% |
+| **The 3 weeks** | 12 | 19,056 | **0.37x** | **-4.6%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,702.40 | ₹2,807.90 | ₹990.10 | 39.4% | ₹1,790.07 | ₹1,976.09 | 50,628 |
+| ₹1,638.40 | ₹2,807.90 | ₹990.10 | 41.6% | ₹1,758.89 | ₹1,984.82 | 51,005 |
 
 ## The pattern: High tight flag
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | flag low −12% | 2026-07-08 | ₹1,980.00 |
 | Pivot | 2026-06-22 | ₹2,250.00 |
 | Breakout | 2026-07-10 | ₹2,366.80 |
-| Last close | 2026-12-11 | ₹1,702.40 |
+| Last close | 2026-12-15 | ₹1,638.40 |
 
 ## The rules, one by one
 

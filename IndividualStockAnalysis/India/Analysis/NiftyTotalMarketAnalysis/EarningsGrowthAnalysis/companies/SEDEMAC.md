@@ -1,6 +1,6 @@
 # SEDEMAC — SEDEMAC MECHATRONICS LTD
 
-*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-14*
+*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-16*
 
 **Sep 2026: EPS +30.1%, sales +40.2% on the same quarter a year earlier; EPS +129.5% a year over 3 years; return on equity 27.7%.** Does not qualify — fails margin steady, pat vs sales, eps each year.
 
@@ -16,7 +16,7 @@
 
 **Annual growth against its earlier rate:** EPS +134.3% a year from Mar 2023 to Mar 2025, then +120.2% in Mar 2026.
 
-**P/E 116.7** — the close of 2026-12-11 (₹3,405.40) ÷ the EPS of the four quarters to Sep 2026 (₹29.18); above the 60–115 the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 116.1** — the close of 2026-12-15 (₹3,388.60) ÷ the EPS of the four quarters to Sep 2026 (₹29.18); above the 60–115 the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -47,7 +47,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹8.87 against ₹6.82 in Sep 2025 — +30.1% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +30.1% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +272.3%; Jun 2026 +94.8%; Sep 2026 +30.1% | ✅ pass |

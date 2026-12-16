@@ -1,35 +1,35 @@
 # JBMA — JBM Auto Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-06-19 over the pivot ₹718.60 on volume +169.4% vs normal; last close ₹466.40, -35.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, shakeout, upper half, no wedge.
+**Cup with handle: Breakout on 2026-06-19 over the pivot ₹718.60 on volume +169.4% vs normal; last close ₹453.65, -36.9% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, shakeout, upper half, no wedge.
 
-**§11:** -35.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -36.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/JBMA.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -21.0%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -20.6%, Nifty 500 +2.9%, Nifty Smallcap 250 +10.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2004-12-17 (22.0 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.88x the average day of the 10 weeks before them — about the same — week by week 0.94x → 0.79x → 0.91x (mixed), while the price went -4.6%: **volume about the same as before**.
+The last 3 weeks traded 0.80x the average day of the 10 weeks before them — about the same — week by week 0.78x → 0.89x → 0.64x (mixed), while the price went -3.9%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (305,554 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (310,405 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 288,732 | 0.94x | -3.4% |
-| 2026-12-04 | 5 | 241,094 | 0.79x | -1.5% |
-| 2026-12-11 | 5 | 276,926 | 0.91x | +0.2% |
-| **The 3 weeks** | 14 | 267,502 | **0.88x** | **-4.6%** |
+| 2026-12-04 | 5 | 241,094 | 0.78x | -1.5% |
+| 2026-12-11 | 5 | 276,926 | 0.89x | +0.2% |
+| 2026-12-15 (in progress) | 2 | 199,806 | 0.64x | -2.7% |
+| **The 3 weeks** | 12 | 249,142 | **0.80x** | **-3.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹466.40 | ₹738.50 | ₹460.00 | 36.8% | ₹491.22 | ₹596.19 | 305,852 |
+| ₹453.65 | ₹738.50 | ₹452.00 | 38.6% | ₹483.72 | ₹590.25 | 299,804 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −15% ₹607.65 | 2026-05-18 | ₹607.65 |
 | Pivot | 2026-06-04 | ₹718.60 |
 | Breakout | 2026-06-19 | ₹727.30 |
-| Last close | 2026-12-11 | ₹466.40 |
+| Last close | 2026-12-15 | ₹453.65 |
 
 ## The rules, one by one
 
@@ -81,9 +81,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Saucer with handle | 2025-09-23 | Breakout on 2026-06-19 over the pivot ₹718.60 on volume +169.4% vs normal; last close ₹466.40, -35.1% from the pivot — since fallen below the base's last low | no | clear uptrend, saucer shallow, rounded, vs market, shakeout, no wedge |
-| Base on top of base | 2026-05-11 | Breakout on 2026-06-19 over the pivot ₹718.60 on volume +169.4% vs normal; last close ₹466.40, -35.1% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, on top, market new lows |
-| Double bottom | 2025-09-23 | Breakout on 2026-05-11 over the pivot ₹681.00 on volume +405.0% vs normal; last close ₹466.40, -31.5% from the pivot | no | clear uptrend, vs market, base length, second bottom, rs recovery |
-| Cup with handle | 2025-10-30 | Breakout on 2026-01-02 over the pivot ₹658.80 on volume +935.3% vs normal; last close ₹466.40, -29.2% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, rs recovery, rs outperform |
+| Saucer with handle | 2025-09-23 | Breakout on 2026-06-19 over the pivot ₹718.60 on volume +169.4% vs normal; last close ₹453.65, -36.9% from the pivot — since fallen below the base's last low | no | clear uptrend, saucer shallow, rounded, vs market, shakeout, no wedge |
+| Base on top of base | 2026-05-11 | Breakout on 2026-06-19 over the pivot ₹718.60 on volume +169.4% vs normal; last close ₹453.65, -36.9% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, on top, market new lows |
+| Double bottom | 2025-09-23 | Breakout on 2026-05-11 over the pivot ₹681.00 on volume +405.0% vs normal; last close ₹453.65, -33.4% from the pivot | no | clear uptrend, vs market, base length, second bottom, rs recovery |
+| Cup with handle | 2025-10-30 | Breakout on 2026-01-02 over the pivot ₹658.80 on volume +935.3% vs normal; last close ₹453.65, -31.1% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,35 +1,35 @@
 # SOTL — SAVITA OIL TECHNOLO. LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-07-23 over the pivot ₹639.15 on volume +849.2% vs normal; last close ₹569.50, -10.9% from the pivot.** Does not qualify — fails clear uptrend, short advance, market new lows, consolidation.
+**Base on top of base: Breakout on 2026-07-23 over the pivot ₹639.15 on volume +849.2% vs normal; last close ₹577.25, -9.7% from the pivot.** Does not qualify — fails clear uptrend, short advance, market new lows, consolidation.
 
-**§11:** -10.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -9.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SOTL.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 847). It ranks 847 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +56.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 847). It ranks 847 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +57.1%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1995-06-28 (31.5 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.46x the average day of the 10 weeks before them — lighter — week by week 0.65x → 0.49x → 0.27x (falling), while the price went -3.5%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.57x the average day of the 10 weeks before them — lighter — week by week 0.50x → 0.28x → 1.47x (mixed), while the price went +1.2%: **quiet — lighter volume with the price flat**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (260,393 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (255,935 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 168,848 | 0.65x | -3.3% |
-| 2026-12-04 | 5 | 128,677 | 0.49x | +6.3% |
-| 2026-12-11 | 5 | 71,046 | 0.27x | -6.1% |
-| **The 3 weeks** | 14 | 119,572 | **0.46x** | **-3.5%** |
+| 2026-12-04 | 5 | 128,677 | 0.50x | +6.3% |
+| 2026-12-11 | 5 | 71,046 | 0.28x | -6.1% |
+| 2026-12-15 (in progress) | 2 | 376,354 | 1.47x | +1.4% |
+| **The 3 weeks** | 12 | 145,944 | **0.57x** | **+1.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹569.50 | ₹860.40 | ₹285.80 | 33.8% | ₹649.54 | ₹634.08 | 225,751 |
+| ₹577.25 | ₹860.40 | ₹285.80 | 32.9% | ₹630.78 | ₹639.12 | 179,479 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-06-29 | ₹496.35 |
 | Pivot | 2026-07-06 | ₹639.15 |
 | Breakout | 2026-07-23 | ₹645.10 |
-| Last close | 2026-12-11 | ₹569.50 |
+| Last close | 2026-12-15 | ₹577.25 |
 
 ## The rules, one by one
 
@@ -75,9 +75,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Saucer with handle | 2025-08-07 | Breakout on 2026-06-03 over the pivot ₹467.90 on volume +3918.4% vs normal; last close ₹569.50, +21.7% from the pivot | no | clear uptrend, saucer shallow, rounded, vs market, handle drop, wide loose, heavy selling |
-| Double bottom | 2026-05-06 | Breakout on 2026-06-03 over the pivot ₹450.35 on volume +3918.4% vs normal; last close ₹569.50, +26.5% from the pivot | no | clear uptrend, vs market, base length, second bottom, consolidation |
-| Base on top of base | 2026-05-06 | Breakout on 2026-06-03 over the pivot ₹467.90 on volume +3918.4% vs normal; last close ₹569.50, +21.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, short advance, second length, market new lows, consolidation |
-| Cup with handle | 2026-02-26 | Breakout on 2026-05-04 over the pivot ₹378.35 on volume +70.4% vs normal; last close ₹569.50, +50.5% from the pivot | no | clear uptrend, prior uptrend, rounded, base length, rs recovery, rs outperform |
+| Saucer with handle | 2025-08-07 | Breakout on 2026-06-03 over the pivot ₹467.90 on volume +3918.4% vs normal; last close ₹577.25, +23.4% from the pivot | no | clear uptrend, saucer shallow, rounded, vs market, handle drop, wide loose, heavy selling |
+| Double bottom | 2026-05-06 | Breakout on 2026-06-03 over the pivot ₹450.35 on volume +3918.4% vs normal; last close ₹577.25, +28.2% from the pivot | no | clear uptrend, vs market, base length, second bottom, consolidation |
+| Base on top of base | 2026-05-06 | Breakout on 2026-06-03 over the pivot ₹467.90 on volume +3918.4% vs normal; last close ₹577.25, +23.4% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, short advance, second length, market new lows, consolidation |
+| Cup with handle | 2026-02-26 | Breakout on 2026-05-04 over the pivot ₹378.35 on volume +70.4% vs normal; last close ₹577.25, +52.6% from the pivot | no | clear uptrend, prior uptrend, rounded, base length, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

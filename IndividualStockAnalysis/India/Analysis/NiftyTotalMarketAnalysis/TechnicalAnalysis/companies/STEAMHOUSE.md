@@ -1,6 +1,6 @@
 # STEAMHOUSE — STEAMHOUSE INDIA LIMITED
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-09-18 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2026-09-18 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 16.8% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 17.1% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **71** | The last 3 weeks against the 10 before | 0.26x, the price -3.8%: selling drying up — lighter volume as the price falls | 65 |
-|  | Volume on up days against down days, 50 sessions | 2.06x | 100 |
+| **Volume** (20%) — **71** | The last 3 weeks against the 10 before | 0.40x, the price -11.6%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 2.08x | 100 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
@@ -65,7 +65,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 16.8% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 17.1% below its 52-week high.
 
 **The earnings**: the latest quarter is not strong (EPS +133.3% on sales +2.4%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +79.5% → +133.3%.
 
@@ -73,17 +73,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,011). It ranks 1,011 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +51.0%, Nifty 500 +6.9%, Nifty Microcap 250 -3.2%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,011). It ranks 1,011 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +50.3%, Nifty 500 +6.8%, Nifty Microcap 250 -3.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-09-17 (0.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹154.83 | ₹186.00 | ₹91.60 | 16.8% | ₹147.13 | — |
+| ₹154.13 | ₹186.00 | ₹91.60 | 17.1% | ₹149.76 | — |
 
-**Volume.** The last 3 weeks traded 0.26x the average day of the 10 weeks before them — lighter — week by week 0.21x → 0.41x → 0.13x (mixed), while the price went -3.8%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 3,741,533 shares a day. Over those 50 sessions the up days traded 2.06x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.40x the average day of the 10 weeks before them — lighter — week by week 0.62x → 0.20x → 0.36x (mixed), while the price went -11.6%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 3,644,525 shares a day. The last 10 sessions averaged 0.40x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 2.08x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹186.00 is 20.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,238,146 shares — 40% above today's normal volume of 3,741,533 (a major breakout: 200%+ above, 11,224,599+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹186.00 is 20.7% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,102,336 shares — 40% above today's normal volume of 3,644,525 (a major breakout: 200%+ above, 10,933,575+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/STEAMHOUSE.md](../../ChartPatternAnalysis/companies/STEAMHOUSE.md).*
 
@@ -124,7 +124,7 @@ Industry: Industrial Gases (Chemicals & Petrochemicals).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.28 against ₹0.12 in Sep 2025 — +133.3% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +133.3% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

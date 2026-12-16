@@ -1,35 +1,35 @@
 # DIACABS — Diamond Power Infrastructure Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-12-10 over the pivot ₹401.90 on volume +99.3% vs normal; last close ₹417.15, +3.8% from the pivot.** Does not qualify — fails flat length, flat depth, consolidation.
+**Flat base: Breakout on 2026-12-10 over the pivot ₹401.90 on volume +99.3% vs normal; last close ₹414.55, +3.1% from the pivot.** Does not qualify — fails flat length, flat depth, consolidation.
 
-**§11:** +3.8% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +3.1% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/DIACABS.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +189.0%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +192.5%, Nifty 500 +2.9%, Nifty Smallcap 250 +10.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2023-09-15 (3.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.57x the average day of the 10 weeks before them — heavier — week by week 2.08x → 3.20x → 2.32x (mixed), while the price went +14.9%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 2.31x the average day of the 10 weeks before them — heavier — week by week 2.95x → 2.14x → 1.14x (falling), while the price went +14.2%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,189,372 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,293,341 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 2,475,498 | 2.08x | -0.0% |
-| 2026-12-04 | 5 | 3,808,890 | 3.20x | +5.2% |
-| 2026-12-11 | 5 | 2,761,573 | 2.32x | +9.2% |
-| **The 3 weeks** | 14 | 3,053,879 | **2.57x** | **+14.9%** |
+| 2026-12-04 | 5 | 3,808,890 | 2.95x | +5.2% |
+| 2026-12-11 | 5 | 2,761,573 | 2.14x | +9.2% |
+| 2026-12-15 (in progress) | 2 | 1,476,106 | 1.14x | -0.6% |
+| **The 3 weeks** | 12 | 2,983,711 | **2.31x** | **+14.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹417.15 | ₹419.60 | ₹115.57 | 0.6% | ₹367.74 | ₹312.03 | 1,760,998 |
+| ₹414.55 | ₹424.90 | ₹115.57 | 2.4% | ₹371.10 | ₹319.40 | 1,792,984 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹401.90 | 2026-12-09 | ₹401.90 |
 | Pivot | 2026-12-09 | ₹401.90 |
 | Breakout | 2026-12-10 | ₹404.80 |
-| Last close | 2026-12-11 | ₹417.15 |
+| Last close | 2026-12-15 | ₹414.55 |
 
 ## The rules, one by one
 
@@ -73,8 +73,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| High tight flag | 2026-08-12 | Breakout on 2026-09-15 over the pivot ₹379.00 on volume -68.3% vs normal; last close ₹417.15, +10.1% from the pivot (the same base also meets the flat base rules) | no | pole gain, pole weeks, breakout volume |
-| Base on top of base | 2026-04-20 | Breakout on 2026-05-06 over the pivot ₹171.90 on volume +200.2% vs normal; last close ₹417.15, +142.7% from the pivot | no | clear uptrend, second length, market new lows, consolidation |
-| Flat base | 2026-02-26 | Breakout on 2026-04-16 over the pivot ₹146.00 on volume +121.2% vs normal; last close ₹417.15, +185.7% from the pivot | no | clear uptrend, flat depth, rs recovery |
+| High tight flag | 2026-08-12 | Breakout on 2026-09-15 over the pivot ₹379.00 on volume -68.3% vs normal; last close ₹414.55, +9.4% from the pivot (the same base also meets the flat base rules) | no | pole gain, pole weeks, breakout volume |
+| Base on top of base | 2026-04-20 | Breakout on 2026-05-06 over the pivot ₹171.90 on volume +200.2% vs normal; last close ₹414.55, +141.2% from the pivot | no | clear uptrend, second length, market new lows, consolidation |
+| Flat base | 2026-02-26 | Breakout on 2026-04-16 over the pivot ₹146.00 on volume +121.2% vs normal; last close ₹414.55, +183.9% from the pivot | no | clear uptrend, flat depth, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

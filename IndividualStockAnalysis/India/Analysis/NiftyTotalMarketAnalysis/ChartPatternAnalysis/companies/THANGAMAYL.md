@@ -1,35 +1,35 @@
 # THANGAMAYL — Thangamayil Jewellery Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**High tight flag: Breakout on 2026-07-27 over the pivot ₹7,165.00 on volume +19.6% vs normal; last close ₹3,654.70, -49.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails breakout volume.
+**High tight flag: Breakout on 2026-07-27 over the pivot ₹7,165.00 on volume +19.6% vs normal; last close ₹3,523.30, -50.8% from the pivot — since fallen below the base's last low.** Does not qualify — fails breakout volume.
 
-**§11:** -49.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -50.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/THANGAMAYL.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +13.4%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +8.3%, Nifty 500 +2.9%, Nifty Smallcap 250 +10.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2010-02-19 (16.8 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.89x the average day of the 10 weeks before them — about the same — week by week 1.01x → 0.78x → 0.89x (mixed), while the price went -4.2%: **volume about the same as before**.
+The last 3 weeks traded 0.89x the average day of the 10 weeks before them — about the same — week by week 0.84x → 0.97x → 0.81x (mixed), while the price went -10.7%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (86,993 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (80,321 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 87,680 | 1.01x | +3.5% |
-| 2026-12-04 | 5 | 67,736 | 0.78x | -6.1% |
-| 2026-12-11 | 5 | 77,695 | 0.89x | -1.4% |
-| **The 3 weeks** | 14 | 76,991 | **0.89x** | **-4.2%** |
+| 2026-12-04 | 5 | 67,736 | 0.84x | -6.1% |
+| 2026-12-11 | 5 | 77,695 | 0.97x | -1.4% |
+| 2026-12-15 (in progress) | 2 | 65,237 | 0.81x | -3.6% |
+| **The 3 weeks** | 12 | 71,469 | **0.89x** | **-10.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹3,654.70 | ₹7,430.00 | ₹3,057.00 | 50.8% | ₹4,269.88 | ₹5,033.25 | 79,142 |
+| ₹3,523.30 | ₹7,430.00 | ₹3,057.00 | 52.6% | ₹4,133.26 | ₹5,023.45 | 79,354 |
 
 ## The pattern: High tight flag
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | flag low −14% | 2026-07-17 | ₹6,139.00 |
 | Pivot | 2026-07-09 | ₹7,165.00 |
 | Breakout | 2026-07-27 | ₹7,309.50 |
-| Last close | 2026-12-11 | ₹3,654.70 |
+| Last close | 2026-12-15 | ₹3,523.30 |
 
 ## The rules, one by one
 
@@ -75,8 +75,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-01-08 | Breakout on 2026-04-15 over the pivot ₹4,240.40 on volume +22.0% vs normal; last close ₹3,654.70, -13.8% from the pivot | no | on top, breakout volume, three bottoms |
-| Double bottom | 2026-01-08 | Breakout on 2026-04-10 over the pivot ₹4,094.40 on volume -1.6% vs normal; last close ₹3,654.70, -10.7% from the pivot | no | vs market, second bottom, breakout volume |
-| Flat base | 2025-11-13 | Breakout on 2026-01-07 over the pivot ₹3,577.90 on volume +286.7% vs normal; last close ₹3,654.70, +2.1% from the pivot | no | flat depth |
+| Base on top of base | 2026-01-08 | Breakout on 2026-04-15 over the pivot ₹4,240.40 on volume +22.0% vs normal; last close ₹3,523.30, -16.9% from the pivot | no | on top, breakout volume, three bottoms |
+| Double bottom | 2026-01-08 | Breakout on 2026-04-10 over the pivot ₹4,094.40 on volume -1.6% vs normal; last close ₹3,523.30, -13.9% from the pivot | no | vs market, second bottom, breakout volume |
+| Flat base | 2025-11-13 | Breakout on 2026-01-07 over the pivot ₹3,577.90 on volume +286.7% vs normal; last close ₹3,523.30, -1.5% from the pivot | no | flat depth |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

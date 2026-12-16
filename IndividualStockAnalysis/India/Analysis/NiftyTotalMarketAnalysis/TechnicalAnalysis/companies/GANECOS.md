@@ -1,6 +1,6 @@
 # GANECOS — GANESHA ECOSPHERE LIMITED
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 32.9% below the 52-week high | 10 |
-| **Relative strength** (25%) — **14** | The RS line against the Nifty 500 over 26 weeks | -13.1% | 24 |
-|  | The RS line against its 52-week high | 33.7% below it | 0 |
-| **Volume** (20%) — **42** | The last 3 weeks against the 10 before | 0.69x, the price -2.9%: selling drying up — lighter volume as the price falls | 65 |
-|  | Volume on up days against down days, 50 sessions | 0.80x | 30 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 33.2% below the 52-week high | 10 |
+| **Relative strength** (25%) — **15** | The RS line against the Nifty 500 over 26 weeks | -12.7% | 25 |
+|  | The RS line against its 52-week high | 34.0% below it | 0 |
+| **Volume** (20%) — **42** | The last 3 weeks against the 10 before | 0.62x, the price -4.1%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 0.79x | 29 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 1 down | 25 |
 
 ## The connections
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 32.9% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -13.1%.
+**The price** is in a downtrend (below its falling 30-week average), 33.2% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -12.7%.
 
 **The earnings**: the latest quarter is strong (EPS a loss a year ago, a profit now on sales +41.3%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -7.2% → +156.6% → a loss a year ago, a profit now.
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,054). It ranks 1,054 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -6.0%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,054). It ranks 1,054 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -5.1%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2015-03-09 (11.8 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹851.05 | ₹1,268.00 | ₹653.55 | 32.9% | ₹923.65 | ₹991.82 |
+| ₹846.60 | ₹1,268.00 | ₹653.55 | 33.2% | ₹911.70 | ₹988.18 |
 
-**Volume.** The last 3 weeks traded 0.69x the average day of the 10 weeks before them — lighter — week by week 1.00x → 0.51x → 0.62x (mixed), while the price went -2.9%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 77,445 shares a day. The last 10 sessions averaged 0.56x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.80x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-08) — distribution.
+**Volume.** The last 3 weeks traded 0.62x the average day of the 10 weeks before them — lighter — week by week 0.55x → 0.67x → 0.67x (rising), while the price went -4.1%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 77,697 shares a day. The last 10 sessions averaged 0.58x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.79x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-08) — distribution.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,268.00 is 49.0% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 108,424 shares — 40% above today's normal volume of 77,445 (a major breakout: 200%+ above, 232,335+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,268.00 is 49.8% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 108,776 shares — 40% above today's normal volume of 77,697 (a major breakout: 200%+ above, 233,091+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/GANECOS.md](../../ChartPatternAnalysis/companies/GANECOS.md).*
 
@@ -105,7 +105,7 @@ Industry: Other Textile Products (Textiles & Apparels).
 
 **Annual growth against its earlier rate:** EPS +12.8% a year from Mar 2023 to Mar 2025, then -64.8% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 26.8** — the close of 2026-12-11 (₹851.05) ÷ the EPS of the four quarters to Sep 2026 (₹31.74); in the range at which most of the biggest winners began; a year ago 34.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 26.7** — the close of 2026-12-15 (₹846.60) ÷ the EPS of the four quarters to Sep 2026 (₹31.74); in the range at which most of the biggest winners began; a year ago 35.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -136,7 +136,7 @@ Industry: Other Textile Products (Textiles & Apparels).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹10.48 against ₹-0.19 in Sep 2025 — a loss a year ago, a profit now | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss a year ago, a profit now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -7.2%; Jun 2026 +156.6%; Sep 2026 a loss a year ago, a profit now | ❌ **fail** |

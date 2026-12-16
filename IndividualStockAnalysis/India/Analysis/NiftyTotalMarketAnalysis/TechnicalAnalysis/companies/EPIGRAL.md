@@ -1,14 +1,14 @@
 # EPIGRAL — EPIGRAL LIMITED
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
-**Chart:** Flat base: Breakout on 2026-12-04 over the pivot ₹962.75 on volume +11.3% vs normal; last close ₹977.30, +1.5% from the pivot. Does not qualify — fails clear uptrend, prior uptrend, flat length, breakout volume, consolidation, rs outperform.
+**Chart:** Flat base: Breakout on 2026-12-04 over the pivot ₹962.75 on volume +11.3% vs normal; last close ₹1,013.20, +5.2% from the pivot. Does not qualify — fails clear uptrend, prior uptrend, flat length, breakout volume, consolidation, rs outperform.
 
 **Earnings:** Sep 2026: EPS +27.1%, sales +27.1% on the same quarter a year earlier; EPS -3.3% a year over 3 years; return on equity 16.1%. Does not qualify — fails margin steady, eps each year, annual growth, roe.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is strong, but the earnings fail more than one core rule. Earnings ahead of the price.
 
-**Rating: C 43** — earnings B 59, chart D 28 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: C 47** — earnings B 59, chart D 35 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/EPIGRAL.png)
 
@@ -36,19 +36,19 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **62** | Return on equity | 16.1% (Mar 2026: profit ₹332 cr on average equity ₹2,062 cr) | 62 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Specialty Chemicals: 19 other companies strong now — YASHO (+593.1%), LXCHEM (+412.5%), DEEPAKNTR (+235.2%), PRASOLCHEM (+117.6%), TATVA (+116.3%) | 100 |
 
-### Chart — D 28
+### Chart — D 35
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **29** | The pattern's core rules, and whether its breakout holds | Flat base, breakout 2026-12-04: passes 7 of 13 core rules; the last close +1.5% from the pivot | 29 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 34.3% below the 52-week high | 10 |
-| **Relative strength** (25%) — **8** | The RS line against the Nifty 500 over 26 weeks | -18.3% | 13 |
-|  | The RS line against its 52-week high | 31.2% below it | 0 |
-| **Volume** (20%) — **69** | The last 3 weeks against the 10 before | 0.83x, the price +5.3%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 1.27x | 64 |
-|  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
+| **Pattern** (35%) — **29** | The pattern's core rules, and whether its breakout holds | Flat base, breakout 2026-12-04: passes 7 of 13 core rules; the last close +5.2% from the pivot | 29 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 30.7% below the 52-week high | 10 |
+| **Relative strength** (25%) — **13** | The RS line against the Nifty 500 over 26 weeks | -14.1% | 22 |
+|  | The RS line against its 52-week high | 27.1% below it | 0 |
+| **Volume** (20%) — **100** | The last 3 weeks against the 10 before | 1.94x, the price +9.7%: buying — heavier volume as the price rises | 100 |
+|  | Volume on up days against down days, 50 sessions | 1.99x | 99 |
+|  | Up weeks against down weeks on big volume, 13 weeks | 3 up, 0 down | 100 |
 
 ## The connections
 
@@ -85,7 +85,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 34.3% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -18.3%.
+**The price** is in a downtrend (below its falling 30-week average), 30.7% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -14.1%.
 
 **The earnings**: the latest quarter is strong (EPS +27.1% on sales +27.1%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -6.9% → -37.9% → +27.1% (accelerating).
 
@@ -97,25 +97,25 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Flat base | 2026-11-11 → 2026-12-03 | 2026-12-04 | no | Sep 2026: +27.1% · +27.1% | — | 23 | no | +5.3% · +1.5% |
-| Flat base | 2026-07-24 → 2026-08-24 | 2026-08-25 | no | Jun 2026: -37.9% · +16.1% | Jun 2026 | 21 | no | +1.7% · -20.4% |
-| Double bottom | 2026-07-24 → 2026-08-21 | 2026-08-24 | no | Jun 2026: -37.9% · +16.1% | Jun 2026 | 20 | no | +9.9% · -14.1% |
+| Flat base | 2026-11-11 → 2026-12-03 | 2026-12-04 | no | Sep 2026: +27.1% · +27.1% | — | 23 | no | +5.3% · +5.2% |
+| Flat base | 2026-07-24 → 2026-08-24 | 2026-08-25 | no | Jun 2026: -37.9% · +16.1% | Jun 2026 | 21 | no | +1.7% · -17.5% |
+| Double bottom | 2026-07-24 → 2026-08-21 | 2026-08-24 | no | Jun 2026: -37.9% · +16.1% | Jun 2026 | 20 | no | +9.9% · -10.9% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 876). It ranks 876 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -33.6%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 876). It ranks 876 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -29.9%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2021-08-18 (5.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹977.30 | ₹1,488.20 | ₹807.00 | 34.3% | ₹942.80 | ₹1,057.10 |
+| ₹1,013.20 | ₹1,462.90 | ₹807.00 | 30.7% | ₹944.49 | ₹1,049.17 |
 
-**Volume.** The last 3 weeks traded 0.83x the average day of the 10 weeks before them — about the same — week by week 0.36x → 0.53x → 1.52x (rising), while the price went +5.3%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 50,068 shares a day. The last 10 sessions averaged 1.08x the 50 before them — about the same. Over those 50 sessions the up days traded 1.27x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-12-11) against 0 such down weeks — accumulation. Inside the flat base (broke out 2026-12-04) — dry-up near the low: the quietest week near the low (2026-11-27) traded 52.2% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 1.94x the average day of the 10 weeks before them — heavier — week by week 0.54x → 1.56x → 6.39x (rising), while the price went +9.7%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 59,695 shares a day. The last 10 sessions averaged 2.35x the 50 before them — volume is rising. Over those 50 sessions the up days traded 1.99x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-12-11, 2026-12-15) against 0 such down weeks — accumulation. Inside the flat base (broke out 2026-12-04) — dry-up near the low: the quietest week near the low (2026-11-27) traded 52.2% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
 
-**What a breakout will take.** It has already broken out (2026-12-04); the last close is +1.5% from the pivot ₹962.75. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
+**What a breakout will take.** It has already broken out (2026-12-04); the last close is +5.2% from the pivot ₹962.75. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
 
-**§11:** +1.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +5.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Flat base** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -155,7 +155,7 @@ Industry: Specialty Chemicals (Chemicals & Petrochemicals).
 
 **Annual growth against its earlier rate:** EPS -1.3% a year from Mar 2023 to Mar 2025, then -7.2% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 14.8** — the close of 2026-12-11 (₹977.30) ÷ the EPS of the four quarters to Sep 2026 (₹66.04); under the 25–50 at which most of the biggest winners began; a year ago 15.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 15.3** — the close of 2026-12-15 (₹1,013.20) ÷ the EPS of the four quarters to Sep 2026 (₹66.04); under the 25–50 at which most of the biggest winners began; a year ago 15.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -186,7 +186,7 @@ Industry: Specialty Chemicals (Chemicals & Petrochemicals).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹15.09 against ₹11.87 in Sep 2025 — +27.1% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +27.1% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -6.9%; Jun 2026 -37.9%; Sep 2026 +27.1% | ❌ **fail** |

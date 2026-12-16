@@ -1,35 +1,35 @@
 # INDIGOPNTS — Indigo Paints Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-08-06 over the pivot ₹1,124.70 on volume -1.8% vs normal; last close ₹1,099.40, -2.2% from the pivot.** Does not qualify — fails clear uptrend, flat length, breakout volume.
+**Flat base: Breakout on 2026-08-06 over the pivot ₹1,124.70 on volume -1.8% vs normal; last close ₹1,094.20, -2.7% from the pivot.** Does not qualify — fails clear uptrend, flat length, breakout volume.
 
-**§11:** -2.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -2.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/INDIGOPNTS.png)
 
-**The market around it.** It ranks 809 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -11.0%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 809 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -8.9%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2021-02-02 (5.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹708.05 on 2026-03-30, with the Nifty 500 in a correction, and is +55.3% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2021-02-02 (5.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹708.05 on 2026-03-30, with the Nifty 500 in a correction, and is +54.5% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 4.70x the average day of the 10 weeks before them — heavier — week by week 0.33x → 11.60x → 1.30x (mixed), while the price went +10.9%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 5.62x the average day of the 10 weeks before them — heavier — week by week 12.00x → 1.34x → 0.38x (falling), while the price went +11.7%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (98,421 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (95,206 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 32,072 | 0.33x | -1.2% |
-| 2026-12-04 | 5 | 1,142,014 | 11.60x | +14.7% |
-| 2026-12-11 | 5 | 127,894 | 1.30x | -2.2% |
-| **The 3 weeks** | 14 | 462,702 | **4.70x** | **+10.9%** |
+| 2026-12-04 | 5 | 1,142,014 | 12.00x | +14.7% |
+| 2026-12-11 | 5 | 127,894 | 1.34x | -2.2% |
+| 2026-12-15 (in progress) | 2 | 36,095 | 0.38x | -0.5% |
+| **The 3 weeks** | 12 | 535,144 | **5.62x** | **+11.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,099.40 | ₹1,311.00 | ₹708.05 | 16.1% | ₹1,014.77 | ₹1,053.22 | 209,387 |
+| ₹1,094.20 | ₹1,256.90 | ₹708.05 | 12.9% | ₹1,021.92 | ₹1,056.25 | 208,471 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹1,124.70 | 2026-07-31 | ₹1,124.70 |
 | Pivot | 2026-07-31 | ₹1,124.70 |
 | Breakout | 2026-08-06 | ₹1,128.60 |
-| Last close | 2026-12-11 | ₹1,099.40 |
+| Last close | 2026-12-15 | ₹1,094.20 |
 
 ## The rules, one by one
 

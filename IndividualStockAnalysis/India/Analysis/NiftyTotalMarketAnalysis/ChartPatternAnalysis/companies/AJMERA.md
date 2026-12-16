@@ -1,35 +1,35 @@
 # AJMERA — AJMERA REALTY & INF I LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-11-20 over the pivot ₹146.30 on volume +990.2% vs normal; last close ₹139.61, -4.6% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, second length, market new lows, consolidation, rs in base.
+**Base on top of base: Breakout on 2026-11-20 over the pivot ₹146.30 on volume +990.2% vs normal; last close ₹134.75, -7.9% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, second length, market new lows, consolidation, rs in base.
 
-**§11:** -4.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -7.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/AJMERA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,111). It ranks 1,111 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -29.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,111). It ranks 1,111 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -31.4%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2009-06-16 (17.5 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 3.54x the average day of the 10 weeks before them — heavier — week by week 10.91x → 0.58x → 0.59x (mixed), while the price went -6.5%: **selling — heavier volume as the price falls**.
+The last 3 weeks traded 0.29x the average day of the 10 weeks before them — lighter — week by week 0.30x → 0.31x → 0.22x (mixed), while the price went -16.0%: **selling drying up — lighter volume as the price falls**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (764,395 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,444,774 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 8,341,227 | 10.91x | +7.5% |
-| 2026-12-04 | 5 | 440,052 | 0.58x | -5.6% |
-| 2026-12-11 | 5 | 453,167 | 0.59x | -7.8% |
-| **The 3 weeks** | 14 | 2,702,215 | **3.54x** | **-6.5%** |
+| 2026-12-04 | 5 | 440,052 | 0.30x | -5.6% |
+| 2026-12-11 | 5 | 453,167 | 0.31x | -7.8% |
+| 2026-12-15 (in progress) | 2 | 320,818 | 0.22x | -3.5% |
+| **The 3 weeks** | 12 | 425,644 | **0.29x** | **-16.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹139.61 | ₹203.36 | ₹98.03 | 31.4% | ₹136.73 | ₹127.85 | 1,407,394 |
+| ₹134.75 | ₹203.36 | ₹98.03 | 33.7% | ₹138.51 | ₹128.35 | 1,411,260 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-11-09 | ₹124.88 |
 | Pivot | 2026-11-04 | ₹146.30 |
 | Breakout | 2026-11-20 | ₹149.29 |
-| Last close | 2026-12-11 | ₹139.61 |
+| Last close | 2026-12-15 | ₹134.75 |
 
 ## The rules, one by one
 
@@ -75,6 +75,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-09-23 | Breakout on 2026-10-16 over the pivot ₹122.99 on volume +429.5% vs normal; last close ₹139.61, +13.5% from the pivot | no | clear uptrend, prior uptrend, flat length, consolidation |
+| Flat base | 2026-09-23 | Breakout on 2026-10-16 over the pivot ₹122.99 on volume +429.5% vs normal; last close ₹134.75, +9.6% from the pivot | no | clear uptrend, prior uptrend, flat length, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

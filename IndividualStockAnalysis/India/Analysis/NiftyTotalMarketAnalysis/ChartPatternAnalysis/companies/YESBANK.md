@@ -1,35 +1,35 @@
 # YESBANK — Yes Bank Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-06-15 over the pivot ₹23.77 on volume +33.7% vs normal; last close ₹18.06, -24.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails rounded, shakeout, breakout volume.
+**Cup with handle: Breakout on 2026-06-15 over the pivot ₹23.77 on volume +33.7% vs normal; last close ₹18.07, -24.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails rounded, shakeout, breakout volume.
 
 **§11:** -24.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/YESBANK.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -20.1%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -17.9%, Nifty 500 +2.9%, Nifty Midcap 150 +4.2%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2005-07-12 (21.4 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.71x the average day of the 10 weeks before them — lighter — week by week 0.80x → 0.60x → 0.76x (mixed), while the price went +0.8%: **quiet — lighter volume with the price flat**.
+The last 3 weeks traded 0.66x the average day of the 10 weeks before them — lighter — week by week 0.60x → 0.76x → 0.56x (mixed), while the price went +1.5%: **quiet — lighter volume with the price flat**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (144,980,277 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (144,837,795 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 115,442,430 | 0.80x | -0.6% |
 | 2026-12-04 | 5 | 86,872,192 | 0.60x | -1.1% |
 | 2026-12-11 | 5 | 110,713,314 | 0.76x | +2.6% |
-| **The 3 weeks** | 14 | 103,549,803 | **0.71x** | **+0.8%** |
+| 2026-12-15 (in progress) | 2 | 81,556,164 | 0.56x | +0.1% |
+| **The 3 weeks** | 12 | 95,919,988 | **0.66x** | **+1.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹18.06 | ₹25.78 | ₹15.10 | 29.9% | ₹17.50 | ₹21.22 | 144,766,382 |
+| ₹18.07 | ₹25.78 | ₹15.10 | 29.9% | ₹17.26 | ₹21.09 | 144,240,160 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −28% ₹17.20 | 2026-03-30 | ₹17.20 |
 | Pivot | 2026-06-01 | ₹23.77 |
 | Breakout | 2026-06-15 | ₹23.78 |
-| Last close | 2026-12-11 | ₹18.06 |
+| Last close | 2026-12-15 | ₹18.07 |
 
 ## The rules, one by one
 
@@ -81,7 +81,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-05-11 | Breakout on 2026-06-15 over the pivot ₹23.77 on volume +33.7% vs normal; last close ₹18.06, -24.0% from the pivot — since fallen below the base's last low | no | clear uptrend, flat length, breakout volume |
-| Double bottom | 2025-10-10 | Breakout on 2026-01-07 over the pivot ₹23.47 on volume +129.7% vs normal; last close ₹18.06, -23.1% from the pivot | no | vs market, rs in base |
+| Flat base | 2026-05-11 | Breakout on 2026-06-15 over the pivot ₹23.77 on volume +33.7% vs normal; last close ₹18.07, -24.0% from the pivot — since fallen below the base's last low | no | clear uptrend, flat length, breakout volume |
+| Double bottom | 2025-10-10 | Breakout on 2026-01-07 over the pivot ₹23.47 on volume +129.7% vs normal; last close ₹18.07, -23.0% from the pivot | no | vs market, rs in base |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

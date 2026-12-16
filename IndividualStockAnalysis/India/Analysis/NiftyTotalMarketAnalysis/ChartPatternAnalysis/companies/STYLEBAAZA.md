@@ -1,35 +1,35 @@
 # STYLEBAAZA — BAAZAR STYLE RETAIL LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-11-09 over the pivot ₹416.70 on volume +179.6% vs normal; last close ₹619.05, +48.6% from the pivot (the same base also meets the flat base rules).** Does not qualify — fails on top, rs outperform.
+**Base on top of base: Breakout on 2026-11-09 over the pivot ₹416.70 on volume +179.6% vs normal; last close ₹695.20, +66.8% from the pivot (the same base also meets the flat base rules).** Does not qualify — fails on top, rs outperform.
 
-**§11 — the time to sell:** +48.6% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
+**§11 — the time to sell:** +66.8% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
 
 ![weekly chart with the general market](../charts/STYLEBAAZA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,046). It ranks 1,046 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +124.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,046). It ranks 1,046 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +144.2%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2024-09-06 (2.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹229.95 on 2026-03-23, with the Nifty 500 in a correction, and is +169.2% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2024-09-06 (2.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹229.95 on 2026-03-23, with the Nifty 500 in a correction, and is +202.3% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.16x the average day of the 10 weeks before them — about the same — week by week 1.03x → 1.33x → 1.10x (mixed), while the price went +23.8%: **volume about the same as before**.
+The last 3 weeks traded 1.32x the average day of the 10 weeks before them — heavier — week by week 1.27x → 1.05x → 2.10x (mixed), while the price went +35.9%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,720,716 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,800,653 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 1,766,171 | 1.03x | +2.3% |
-| 2026-12-04 | 5 | 2,291,039 | 1.33x | +8.5% |
-| 2026-12-11 | 5 | 1,891,922 | 1.10x | +11.5% |
-| **The 3 weeks** | 14 | 1,998,535 | **1.16x** | **+23.8%** |
+| 2026-12-04 | 5 | 2,291,039 | 1.27x | +8.5% |
+| 2026-12-11 | 5 | 1,891,922 | 1.05x | +11.5% |
+| 2026-12-15 (in progress) | 2 | 3,784,154 | 2.10x | +12.3% |
+| **The 3 weeks** | 12 | 2,373,593 | **1.32x** | **+35.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹619.05 | ₹623.00 | ₹229.95 | 0.6% | ₹455.06 | ₹381.15 | 1,805,865 |
+| ₹695.20 | ₹698.65 | ₹229.95 | 0.5% | ₹486.98 | ₹392.87 | 1,884,915 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-10-30 | ₹350.00 |
 | Pivot | 2026-10-16 | ₹416.70 |
 | Breakout | 2026-11-09 | ₹417.90 |
-| Last close | 2026-12-11 | ₹619.05 |
+| Last close | 2026-12-15 | ₹695.20 |
 
 ## The rules, one by one
 
@@ -75,8 +75,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-08-21 | Breakout on 2026-09-29 over the pivot ₹403.05 on volume +66.9% vs normal; last close ₹619.05, +53.6% from the pivot | no | vs market, base length, shakeout, upper half, consolidation |
-| Cup with handle | 2026-06-18 | Breakout on 2026-08-11 over the pivot ₹338.30 on volume +567.3% vs normal; last close ₹619.05, +83.0% from the pivot | no | clear uptrend, vs market, rounded, base length, upper half, above 10wk, handle drop, rs recovery |
-| Double bottom | 2025-10-03 | Breakout on 2026-04-22 over the pivot ₹362.55 on volume +600.7% vs normal; last close ₹619.05, +70.7% from the pivot | no | vs market, base length, rs recovery |
+| Double bottom | 2026-08-21 | Breakout on 2026-09-29 over the pivot ₹403.05 on volume +66.9% vs normal; last close ₹695.20, +72.5% from the pivot | no | vs market, base length, shakeout, upper half, consolidation |
+| Cup with handle | 2026-06-18 | Breakout on 2026-08-11 over the pivot ₹338.30 on volume +567.3% vs normal; last close ₹695.20, +105.5% from the pivot | no | clear uptrend, vs market, rounded, base length, upper half, above 10wk, handle drop, rs recovery |
+| Double bottom | 2025-10-03 | Breakout on 2026-04-22 over the pivot ₹362.55 on volume +600.7% vs normal; last close ₹695.20, +91.8% from the pivot | no | vs market, base length, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

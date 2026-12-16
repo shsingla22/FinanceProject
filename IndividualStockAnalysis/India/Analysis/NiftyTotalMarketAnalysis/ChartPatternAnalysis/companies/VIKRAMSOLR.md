@@ -1,35 +1,35 @@
 # VIKRAMSOLR — Vikram Solar Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-12-04 over the pivot ₹146.24 on volume +598.5% vs normal; last close ₹159.01, +8.7% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, consolidation, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-12-04 over the pivot ₹146.24 on volume +598.5% vs normal; last close ₹166.72, +14.0% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, consolidation, rs recovery, rs outperform.
 
-**§11:** +8.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +14.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/VIKRAMSOLR.png)
 
-**The market around it.** It ranks 775 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -35.8%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 775 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -29.0%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2025-08-26 (1.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹124.50 on 2026-10-23, with the Nifty 500 in a correction, and is +27.7% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2025-08-26 (1.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹124.50 on 2026-10-23, with the Nifty 500 in a correction, and is +33.9% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 4.87x the average day of the 10 weeks before them — heavier — week by week 1.43x → 3.43x → 9.05x (rising), while the price went +16.3%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 5.56x the average day of the 10 weeks before them — heavier — week by week 3.23x → 8.53x → 3.98x (mixed), while the price went +20.2%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,263,932 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,402,580 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 3,245,910 | 1.43x | +1.5% |
-| 2026-12-04 | 5 | 7,764,276 | 3.43x | +6.0% |
-| 2026-12-11 | 5 | 20,484,609 | 9.05x | +8.1% |
-| **The 3 weeks** | 14 | 11,016,290 | **4.87x** | **+16.3%** |
+| 2026-12-04 | 5 | 7,764,276 | 3.23x | +6.0% |
+| 2026-12-11 | 5 | 20,484,609 | 8.53x | +8.1% |
+| 2026-12-15 (in progress) | 2 | 9,556,275 | 3.98x | +4.8% |
+| **The 3 weeks** | 12 | 13,363,081 | **5.56x** | **+20.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹159.01 | ₹257.95 | ₹124.50 | 38.4% | ₹140.82 | ₹168.22 | 4,831,928 |
+| ₹166.72 | ₹254.75 | ₹124.50 | 34.6% | ₹143.27 | ₹167.12 | 5,133,433 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | base high ₹146.24 | 2026-12-02 | ₹146.24 |
 | Pivot | 2026-12-02 | ₹146.24 |
 | Breakout | 2026-12-04 | ₹147.08 |
-| Last close | 2026-12-11 | ₹159.01 |
+| Last close | 2026-12-15 | ₹166.72 |
 
 ## The rules, one by one
 

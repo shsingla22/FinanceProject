@@ -1,35 +1,35 @@
 # TTML — Tata Teleservices (Maharashtra) Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-10-22 over the pivot ₹37.90 on volume +4367.9% vs normal; last close ₹32.18, -15.1% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, vs market, base length, second bottom, upper half, above 10wk, handle drop, rs in base, rs recovery, rs outperform.
+**Double bottom: Breakout on 2026-10-22 over the pivot ₹37.90 on volume +4367.9% vs normal; last close ₹31.95, -15.7% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, vs market, base length, second bottom, upper half, above 10wk, handle drop, rs in base, rs recovery, rs outperform.
 
-**§11:** -15.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -15.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/TTML.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -34.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -40.6%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2000-10-20 (26.1 years ago).
+**Listed on NSE** on 2000-10-20 (26.2 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.51x the average day of the 10 weeks before them — lighter — week by week 0.96x → 0.49x → 0.17x (falling), while the price went -10.7%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.27x the average day of the 10 weeks before them — lighter — week by week 0.46x → 0.16x → 0.08x (falling), while the price went -5.5%: **selling drying up — lighter volume as the price falls**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (24,944,460 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (26,750,683 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 23,837,133 | 0.96x | -6.1% |
-| 2026-12-04 | 5 | 12,216,535 | 0.49x | -4.1% |
-| 2026-12-11 | 5 | 4,153,364 | 0.17x | -0.8% |
-| **The 3 weeks** | 14 | 12,657,002 | **0.51x** | **-10.7%** |
+| 2026-12-04 | 5 | 12,216,535 | 0.46x | -4.1% |
+| 2026-12-11 | 5 | 4,153,364 | 0.16x | -0.8% |
+| 2026-12-15 (in progress) | 2 | 2,244,298 | 0.08x | -0.7% |
+| **The 3 weeks** | 12 | 7,194,841 | **0.27x** | **-5.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹32.18 | ₹54.78 | ₹31.22 | 41.3% | ₹35.23 | ₹38.45 | 24,719,761 |
+| ₹31.95 | ₹54.78 | ₹31.22 | 41.7% | ₹35.14 | ₹38.11 | 24,545,178 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -5.7% | 2026-09-25 | ₹33.84 |
 | Pivot | 2026-09-28 | ₹37.90 |
 | Breakout | 2026-10-22 | ₹38.01 |
-| Last close | 2026-12-11 | ₹32.18 |
+| Last close | 2026-12-15 | ₹31.95 |
 
 ## The rules, one by one
 

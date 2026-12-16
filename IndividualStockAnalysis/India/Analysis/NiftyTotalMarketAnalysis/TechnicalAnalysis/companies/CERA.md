@@ -1,8 +1,8 @@
 # CERA — Cera Sanitaryware Ltd
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
-**Chart:** Saucer with handle: Breakout on 2026-06-15 over the pivot ₹6,215.00 on volume +70.2% vs normal; last close ₹4,903.50, -21.1% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, prior uptrend, saucer shallow, rounded, vs market, upper half, above 10wk, rs recovery.
+**Chart:** Saucer with handle: Breakout on 2026-06-15 over the pivot ₹6,215.00 on volume +70.2% vs normal; last close ₹4,869.50, -21.6% from the pivot — since fallen below the base's last low. Does not qualify — fails clear uptrend, prior uptrend, saucer shallow, rounded, vs market, upper half, above 10wk, rs recovery.
 
 **Earnings:** Sep 2026: EPS -0.9%, sales +27.5% on the same quarter a year earlier; EPS -0.6% a year over 3 years; return on equity 14.5%. Does not qualify — fails eps latest, excl one offs, margin steady, pat vs sales, eps each year, annual growth, roe.
 
@@ -42,12 +42,12 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
-| **Pattern** (35%) — **14** | The pattern's core rules, and whether its breakout holds | Saucer with handle, breakout 2026-06-15: passes 12 of 20 core rules; the last close -21.1% from the pivot — back under it | 14 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 27.3% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -25.6% | 0 |
-|  | The RS line against its 52-week high | 27.4% below it | 0 |
-| **Volume** (20%) — **59** | The last 3 weeks against the 10 before | 0.50x, the price -3.0%: selling drying up — lighter volume as the price falls | 65 |
-|  | Volume on up days against down days, 50 sessions | 0.86x | 36 |
+| **Pattern** (35%) — **14** | The pattern's core rules, and whether its breakout holds | Saucer with handle, breakout 2026-06-15: passes 12 of 20 core rules; the last close -21.6% from the pivot — back under it | 14 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 27.8% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -27.8% | 0 |
+|  | The RS line against its 52-week high | 27.8% below it | 0 |
+| **Volume** (20%) — **62** | The last 3 weeks against the 10 before | 0.47x, the price -5.7%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 0.94x | 44 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 3 up, 2 down | 75 |
 
 ## The connections
@@ -87,7 +87,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 27.3% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -25.6%.
+**The price** is in a downtrend (below its falling 30-week average), 27.8% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -27.8%.
 
 **The earnings**: the latest quarter is not strong (EPS -0.9% on sales +27.5%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -9.6% → -2.6% → -0.9% (accelerating).
 
@@ -99,28 +99,28 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 | Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
 |---|---|---|---|---|---|---:|---|---|
-| Saucer with handle | 2025-09-18 → 2026-06-12 | 2026-06-15 | no | Mar 2026: -9.6% · +8.0% | Sep 2025, Dec 2025, Mar 2026 | 25 | no | +7.2% · -21.1% |
-| Base on top of base | 2026-05-11 → 2026-06-12 | 2026-06-15 | no | Mar 2026: -9.6% · +8.0% | — | 25 | no | +7.2% · -21.1% |
-| Double bottom | 2026-05-12 → 2026-06-11 | 2026-06-12 | no | Mar 2026: -9.6% · +8.0% | — | 24 | no | +12.2% · -17.4% |
-| Base on top of base | 2026-04-22 → 2026-05-07 | 2026-05-08 | no | Mar 2026: -9.6% · +8.0% | — | 0 · **on the results** | no | +20.1% · -11.6% |
-| Cup with handle | 2026-02-10 → 2026-04-07 | 2026-04-08 | no | Dec 2025: -48.4% · +11.1% | — | 41 | no | +32.7% · -2.3% |
-| Double bottom | 2026-02-10 → 2026-04-07 | 2026-04-08 | no | Dec 2025: -48.4% · +11.1% | — | 41 | no | +32.7% · -2.3% |
+| Saucer with handle | 2025-09-18 → 2026-06-12 | 2026-06-15 | no | Mar 2026: -9.6% · +8.0% | Sep 2025, Dec 2025, Mar 2026 | 25 | no | +7.2% · -21.6% |
+| Base on top of base | 2026-05-11 → 2026-06-12 | 2026-06-15 | no | Mar 2026: -9.6% · +8.0% | — | 25 | no | +7.2% · -21.6% |
+| Double bottom | 2026-05-12 → 2026-06-11 | 2026-06-12 | no | Mar 2026: -9.6% · +8.0% | — | 24 | no | +12.2% · -18.0% |
+| Base on top of base | 2026-04-22 → 2026-05-07 | 2026-05-08 | no | Mar 2026: -9.6% · +8.0% | — | 0 · **on the results** | no | +20.1% · -12.2% |
+| Cup with handle | 2026-02-10 → 2026-04-07 | 2026-04-08 | no | Dec 2025: -48.4% · +11.1% | — | 41 | no | +32.7% · -3.0% |
+| Double bottom | 2026-02-10 → 2026-04-07 | 2026-04-08 | no | Dec 2025: -48.4% · +11.1% | — | 41 | no | +32.7% · -3.0% |
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -8.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -7.5%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2007-11-02 (19.1 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹4,903.50 | ₹6,740.00 | ₹4,398.00 | 27.3% | ₹4,905.96 | ₹5,556.59 |
+| ₹4,869.50 | ₹6,740.00 | ₹4,398.00 | 27.8% | ₹4,892.66 | ₹5,528.64 |
 
-**Volume.** The last 3 weeks traded 0.50x the average day of the 10 weeks before them — lighter — week by week 0.86x → 0.41x → 0.30x (falling), while the price went -3.0%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 14,452 shares a day. The last 10 sessions averaged 0.36x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.86x the volume of the down days. In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-11-13, 2026-11-20) against 2 such down weeks (2026-10-01, 2026-10-30) — accumulation. Inside the base on top of base (broke out 2026-06-15) — dry-up near the low: the quietest week near the low (2026-05-29) traded 21.5% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-05-08, 2026-06-12); 1 such down week(s) (2026-05-15); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
+**Volume.** The last 3 weeks traded 0.47x the average day of the 10 weeks before them — lighter — week by week 0.40x → 0.29x → 1.11x (mixed), while the price went -5.7%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 14,319 shares a day. The last 10 sessions averaged 0.48x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.94x the volume of the down days. In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-11-08, 2026-11-13, 2026-11-20) against 2 such down weeks (2026-10-01, 2026-10-30) — accumulation. Inside the base on top of base (broke out 2026-06-15) — dry-up near the low: the quietest week near the low (2026-05-29) traded 21.5% of the base's average weekly volume; accumulation: 2 up week(s) on volume ≥ 1.5x the 10-week average (2026-05-08, 2026-06-12); 1 such down week(s) (2026-05-15); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹6,740.00 is 37.5% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 20,234 shares — 40% above today's normal volume of 14,452 (a major breakout: 200%+ above, 43,356+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹6,740.00 is 38.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 20,048 shares — 40% above today's normal volume of 14,319 (a major breakout: 200%+ above, 42,957+). The Nifty 500 is in an uptrend today.
 
-**§11:** -21.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -21.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Saucer with handle** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
@@ -167,7 +167,7 @@ Industry: Sanitary Ware (Consumer Durables).
 
 **Annual growth against its earlier rate:** EPS +8.9% a year from Mar 2023 to Mar 2025, then -17.2% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 30.8** — the close of 2026-12-11 (₹4,903.50) ÷ the EPS of the four quarters to Sep 2026 (₹159.16 with exceptional items taken out; ₹156.98 as reported); in the range at which most of the biggest winners began; a year ago 28.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 30.6** — the close of 2026-12-15 (₹4,869.50) ÷ the EPS of the four quarters to Sep 2026 (₹159.16 with exceptional items taken out; ₹156.98 as reported); in the range at which most of the biggest winners began; a year ago 28.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -198,7 +198,7 @@ Industry: Sanitary Ware (Consumer Durables).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹43.53 against ₹43.92 in Sep 2025 — -0.9% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -0.9% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -9.6%; Jun 2026 -2.6%; Sep 2026 -0.9% | ❌ **fail** |

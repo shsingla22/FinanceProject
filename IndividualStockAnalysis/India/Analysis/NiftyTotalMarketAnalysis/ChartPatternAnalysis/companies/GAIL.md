@@ -1,35 +1,35 @@
 # GAIL — GAIL (India) Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-12-07 over the pivot ₹192.30 on volume +104.4% vs normal; last close ₹201.72, +4.9% from the pivot.** Does not qualify — fails clear uptrend, second length, market new lows, consolidation.
+**Base on top of base: Breakout on 2026-12-07 over the pivot ₹192.30 on volume +104.4% vs normal; last close ₹186.65, -2.9% from the pivot.** Does not qualify — fails clear uptrend, second length, market new lows, consolidation.
 
-**§11:** +4.9% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -2.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GAIL.png)
 
-**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +18.7%, Nifty 500 +1.6%, Nifty 100 +0.4%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +11.2%, Nifty 500 +2.9%, Nifty 100 +1.6%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1997-04-02 (29.7 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.58x the average day of the 10 weeks before them — heavier — week by week 0.95x → 1.86x → 1.79x (mixed), while the price went +5.4%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 1.86x the average day of the 10 weeks before them — heavier — week by week 1.81x → 1.74x → 2.28x (mixed), while the price went +0.9%: **heavier volume with the price flat**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (8,821,412 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (9,063,992 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 8,384,992 | 0.95x | -3.4% |
-| 2026-12-04 | 5 | 16,409,702 | 1.86x | +3.9% |
-| 2026-12-11 | 5 | 15,785,593 | 1.79x | +4.9% |
-| **The 3 weeks** | 14 | 13,894,032 | **1.58x** | **+5.4%** |
+| 2026-12-04 | 5 | 16,409,702 | 1.81x | +3.9% |
+| 2026-12-11 | 5 | 15,785,593 | 1.74x | +4.9% |
+| 2026-12-15 (in progress) | 2 | 20,703,391 | 2.28x | -7.5% |
+| **The 3 weeks** | 12 | 16,865,271 | **1.86x** | **+0.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹201.72 | ₹203.00 | ₹134.36 | 0.6% | ₹180.98 | ₹174.89 | 10,690,627 |
+| ₹186.65 | ₹203.00 | ₹134.36 | 8.1% | ₹182.98 | ₹175.75 | 11,129,495 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-11-30 | ₹184.31 |
 | Pivot | 2026-11-19 | ₹192.30 |
 | Breakout | 2026-12-07 | ₹196.41 |
-| Last close | 2026-12-11 | ₹201.72 |
+| Last close | 2026-12-15 | ₹186.65 |
 
 ## The rules, one by one
 
@@ -75,10 +75,10 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-07-31 | Breakout on 2026-11-04 over the pivot ₹182.38 on volume +129.6% vs normal; last close ₹201.72, +10.6% from the pivot (the same base also meets the ascending base and flat base rules) | no | clear uptrend |
-| Flat base | 2026-06-22 | Breakout on 2026-07-31 over the pivot ₹178.47 on volume +302.4% vs normal; last close ₹201.72, +13.0% from the pivot | no | clear uptrend |
-| Base on top of base | 2026-05-25 | Breakout on 2026-06-15 over the pivot ₹171.20 on volume +56.1% vs normal; last close ₹201.72, +17.8% from the pivot | no | clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery |
-| Cup with handle | 2026-02-27 | Breakout on 2026-05-25 over the pivot ₹168.09 on volume +169.3% vs normal; last close ₹201.72, +20.0% from the pivot | no | clear uptrend, prior uptrend, upper half, above 10wk, rs recovery, rs outperform |
-| Double bottom | 2026-01-02 | Breakout on 2026-02-18 over the pivot ₹167.12 on volume +8.5% vs normal; last close ₹201.72, +20.7% from the pivot | no | clear uptrend, prior uptrend, depth, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, rs in base, rs recovery, rs outperform |
+| Base on top of base | 2026-07-31 | Breakout on 2026-11-04 over the pivot ₹182.38 on volume +129.6% vs normal; last close ₹186.65, +2.3% from the pivot (the same base also meets the ascending base and flat base rules) | no | clear uptrend |
+| Flat base | 2026-06-22 | Breakout on 2026-07-31 over the pivot ₹178.47 on volume +302.4% vs normal; last close ₹186.65, +4.6% from the pivot | no | clear uptrend |
+| Base on top of base | 2026-05-25 | Breakout on 2026-06-15 over the pivot ₹171.20 on volume +56.1% vs normal; last close ₹186.65, +9.0% from the pivot | no | clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery |
+| Cup with handle | 2026-02-27 | Breakout on 2026-05-25 over the pivot ₹168.09 on volume +169.3% vs normal; last close ₹186.65, +11.0% from the pivot | no | clear uptrend, prior uptrend, upper half, above 10wk, rs recovery, rs outperform |
+| Double bottom | 2026-01-02 | Breakout on 2026-02-18 over the pivot ₹167.12 on volume +8.5% vs normal; last close ₹186.65, +11.7% from the pivot | no | clear uptrend, prior uptrend, depth, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, rs in base, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

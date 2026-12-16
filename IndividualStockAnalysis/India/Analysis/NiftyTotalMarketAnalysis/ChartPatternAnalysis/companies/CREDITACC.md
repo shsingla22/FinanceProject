@@ -1,35 +1,35 @@
 # CREDITACC — CreditAccess Grameen Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-06-24 over the pivot ₹1,442.00 on volume +238.0% vs normal; last close ₹961.40, -33.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, upper half.
+**Cup with handle: Breakout on 2026-06-24 over the pivot ₹1,442.00 on volume +238.0% vs normal; last close ₹986.05, -31.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, upper half.
 
-**§11:** -33.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -31.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/CREDITACC.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -25.5%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -22.3%, Nifty 500 +2.9%, Nifty Smallcap 250 +10.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2018-08-23 (8.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.94x the average day of the 10 weeks before them — heavier — week by week 2.27x → 1.16x → 2.46x (mixed), while the price went -2.1%: **selling — heavier volume as the price falls**.
+The last 3 weeks traded 1.41x the average day of the 10 weeks before them — heavier — week by week 1.01x → 2.13x → 0.63x (mixed), while the price went -1.3%: **heavier volume with the price flat**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (415,350 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (480,098 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 941,609 | 2.27x | +1.8% |
-| 2026-12-04 | 5 | 483,704 | 1.16x | -6.0% |
-| 2026-12-11 | 5 | 1,021,175 | 2.46x | +2.4% |
-| **The 3 weeks** | 14 | 806,488 | **1.94x** | **-2.1%** |
+| 2026-12-04 | 5 | 483,704 | 1.01x | -6.0% |
+| 2026-12-11 | 5 | 1,021,175 | 2.13x | +2.4% |
+| 2026-12-15 (in progress) | 2 | 300,892 | 0.63x | +2.6% |
+| **The 3 weeks** | 12 | 677,182 | **1.41x** | **-1.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹961.40 | ₹1,634.00 | ₹926.00 | 41.2% | ₹1,064.25 | ₹1,302.83 | 576,916 |
+| ₹986.05 | ₹1,634.00 | ₹926.00 | 39.6% | ₹1,036.11 | ₹1,293.21 | 568,948 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −22% ₹1,229.10 | 2026-06-08 | ₹1,229.10 |
 | Pivot | 2026-06-17 | ₹1,442.00 |
 | Breakout | 2026-06-24 | ₹1,460.30 |
-| Last close | 2026-12-11 | ₹961.40 |
+| Last close | 2026-12-15 | ₹986.05 |
 
 ## The rules, one by one
 
@@ -81,7 +81,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-04-07 | Breakout on 2026-04-30 over the pivot ₹1,298.00 on volume +42.6% vs normal; last close ₹961.40, -25.9% from the pivot — since fallen below the base's last low | no | clear uptrend, flat length, consolidation |
-| Double bottom | 2025-10-27 | Breakout on 2026-01-22 over the pivot ₹1,442.00 on volume +1576.0% vs normal; last close ₹961.40, -33.3% from the pivot | no | vs market |
+| Flat base | 2026-04-07 | Breakout on 2026-04-30 over the pivot ₹1,298.00 on volume +42.6% vs normal; last close ₹986.05, -24.0% from the pivot — since fallen below the base's last low | no | clear uptrend, flat length, consolidation |
+| Double bottom | 2025-10-27 | Breakout on 2026-01-22 over the pivot ₹1,442.00 on volume +1576.0% vs normal; last close ₹986.05, -31.6% from the pivot | no | vs market |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,35 +1,35 @@
 # BLEL — BEHARI LAL ENGINEERING L
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-09-30 over the pivot ₹485.00; last close ₹392.75, -19.0% from the pivot.** Does not qualify — fails vs market, base length, consolidation.
+**Double bottom: Breakout on 2026-09-30 over the pivot ₹485.00; last close ₹393.95, -18.8% from the pivot.** Does not qualify — fails vs market, base length, consolidation.
 
-**§11:** -19.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -18.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/BLEL.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,192). It ranks 1,192 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -21.8%, Nifty 500 +3.6%, Nifty Microcap 250 -3.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,192). It ranks 1,192 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -21.6%, Nifty 500 +3.5%, Nifty Microcap 250 -4.4%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-08-19 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.64x the average day of the 10 weeks before them — lighter — week by week 0.29x → 1.42x → 0.13x (mixed), while the price went -3.8%: **selling drying up — lighter volume as the price falls**.
+The last 3 weeks traded 0.70x the average day of the 10 weeks before them — lighter — week by week 1.45x → 0.14x → 0.22x (mixed), while the price went +7.1%: **rising on lighter volume**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,017,325 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (992,834 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 292,050 | 0.29x | -9.9% |
-| 2026-12-04 | 5 | 1,443,551 | 1.42x | +9.9% |
-| 2026-12-11 | 5 | 134,447 | 0.13x | -2.8% |
-| **The 3 weeks** | 14 | 647,013 | **0.64x** | **-3.8%** |
+| 2026-12-04 | 5 | 1,443,551 | 1.45x | +9.9% |
+| 2026-12-11 | 5 | 134,447 | 0.14x | -2.8% |
+| 2026-12-15 (in progress) | 2 | 220,182 | 0.22x | +0.3% |
+| **The 3 weeks** | 12 | 694,196 | **0.70x** | **+7.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹392.75 | ₹548.00 | ₹366.00 | 28.3% | ₹435.00 | — | 999,544 |
+| ₹393.95 | ₹548.00 | ₹366.00 | 28.1% | ₹424.83 | — | 634,721 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -3.8% | 2026-09-16 | ₹415.00 |
 | Pivot | 2026-09-08 | ₹485.00 |
 | Breakout | 2026-09-30 | ₹485.60 |
-| Last close | 2026-12-11 | ₹392.75 |
+| Last close | 2026-12-15 | ₹393.95 |
 
 ## The rules, one by one
 
@@ -76,6 +76,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-09-08 | Breakout on 2026-09-30 over the pivot ₹485.00; last close ₹392.75, -19.0% from the pivot — since fallen below the base's last low | no | flat length, consolidation |
+| Flat base | 2026-09-08 | Breakout on 2026-09-30 over the pivot ₹485.00; last close ₹393.95, -18.8% from the pivot — since fallen below the base's last low | no | flat length, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

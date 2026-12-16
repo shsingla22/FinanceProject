@@ -1,6 +1,6 @@
 # JYOTICNC — Jyoti CNC Automation Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **97** | Against the 30-week average, and the 52-week high | uptrend; 2.4% below the 52-week high | 97 |
-| **Relative strength** (25%) — **100** | The RS line against the Nifty 500 over 26 weeks | +63.4% | 100 |
-|  | The RS line against its 52-week high | 0.0% below it | 100 |
-| **Volume** (20%) — **72** | The last 3 weeks against the 10 before | 0.70x, the price +13.4%: rising on lighter volume | 40 |
-|  | Volume on up days against down days, 50 sessions | 1.72x | 86 |
+| **Price trend** (20%) — **94** | Against the 30-week average, and the 52-week high | uptrend; 4.9% below the 52-week high | 94 |
+| **Relative strength** (25%) — **99** | The RS line against the Nifty 500 over 26 weeks | +50.8% | 100 |
+|  | The RS line against its 52-week high | 2.4% below it | 98 |
+| **Volume** (20%) — **77** | The last 3 weeks against the 10 before | 0.80x, the price +9.9%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.80x | 90 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 0 down | 100 |
 
 ## The connections
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in an uptrend (above its rising 30-week average), 2.4% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +63.4%.
+**The price** is in an uptrend (above its rising 30-week average), 4.9% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +50.8%.
 
 **The earnings**: the latest quarter is not strong (EPS -15.2% on sales +18.5%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -16.9% → -20.1% → -15.2% (two quarters of major deceleration).
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +25.6%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +25.1%, Nifty 500 +2.9%, Nifty Smallcap 250 +10.8%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2024-01-16 (2.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹580.10 on 2026-06-02, with the Nifty 500 in a correction, and is +105.8% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2024-01-16 (2.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹580.10 on 2026-06-02, with the Nifty 500 in a correction, and is +100.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹1,193.80 | ₹1,222.90 | ₹580.10 | 2.4% | ₹1,033.11 | ₹904.59 |
+| ₹1,163.60 | ₹1,222.90 | ₹580.10 | 4.9% | ₹1,049.50 | ₹921.11 |
 
-**Volume.** The last 3 weeks traded 0.70x the average day of the 10 weeks before them — lighter — week by week 0.43x → 0.73x → 0.88x (rising), while the price went +13.4%: **rising on lighter volume**. Normal volume (the average of the last 50 sessions) is 790,249 shares a day. The last 10 sessions averaged 0.84x the 50 before them — about the same. Over those 50 sessions the up days traded 1.72x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-25, 2026-11-08) against 0 such down weeks — accumulation.
+**Volume.** The last 3 weeks traded 0.80x the average day of the 10 weeks before them — about the same — week by week 0.81x → 0.98x → 0.34x (mixed), while the price went +9.9%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 778,652 shares a day. The last 10 sessions averaged 0.65x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.80x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-25, 2026-11-08) against 0 such down weeks — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,222.90 is 2.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,106,349 shares — 40% above today's normal volume of 790,249 (a major breakout: 200%+ above, 2,370,747+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,222.90 is 5.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,090,114 shares — 40% above today's normal volume of 778,652 (a major breakout: 200%+ above, 2,335,956+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/JYOTICNC.md](../../ChartPatternAnalysis/companies/JYOTICNC.md).*
 
@@ -105,7 +105,7 @@ Industry: Industrial Products (Industrial Manufacturing).
 
 **Annual growth against its earlier rate:** a loss in Mar 2023: no earlier growth rate to drop from.
 
-**P/E 88.0** — the close of 2026-12-11 (₹1,193.80) ÷ the EPS of the four quarters to Sep 2026 (₹13.57); in the range the winners' P/Es expanded to; a year ago 63.1. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 85.7** — the close of 2026-12-15 (₹1,163.60) ÷ the EPS of the four quarters to Sep 2026 (₹13.57); in the range the winners' P/Es expanded to; a year ago 62.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -136,7 +136,7 @@ Industry: Industrial Products (Industrial Manufacturing).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.19 against ₹3.76 in Sep 2025 — -15.2% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -15.2% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -16.9%; Jun 2026 -20.1%; Sep 2026 -15.2% | ❌ **fail** |

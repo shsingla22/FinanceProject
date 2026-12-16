@@ -1,6 +1,6 @@
 # ESDS — ESDS SOFTWARE SOLUTION L
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2026-09-04 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2026-09-04 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Too little history to compare.
 
-**Rating: D 40** — earnings B 58, chart E 21 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 39** — earnings B 58, chart E 20 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/ESDS.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **85** | Return on equity | 24.9% (Mar 2026: profit ₹120 cr on average equity ₹481 cr) | 85 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry IT Enabled Services: 7 other companies strong now — AURUM (turnaround), E2E (turnaround), AMAGI (+2515.4%), NETWEB (+314.2%), SASKEN (+150.6%) | 100 |
 
-### Chart — E 21
+### Chart — E 20
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 46.2% below the 52-week high | — |
+| **Price trend** (20%) — not rated | Against the 30-week average, and the 52-week high | too little history; 50.0% below the 52-week high | — |
 | **Relative strength** (25%) — not rated | The RS line against the Nifty 500 over 26 weeks | — | — |
 |  | The RS line against its 52-week high | — | — |
-| **Volume** (20%) — **57** | The last 3 weeks against the 10 before | 0.50x, the price -11.5%: selling drying up — lighter volume as the price falls | 65 |
-|  | Volume on up days against down days, 50 sessions | 1.05x | 53 |
+| **Volume** (20%) — **56** | The last 3 weeks against the 10 before | 0.57x, the price -19.2%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 1.00x | 50 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
@@ -65,7 +65,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is too newly listed for a 30-week average, 46.2% below its 52-week high.
+**The price** is too newly listed for a 30-week average, 50.0% below its 52-week high.
 
 **The earnings**: the latest quarter is not strong (EPS +22.1% on sales +46.8%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +14.1% → +22.1%.
 
@@ -73,17 +73,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 365). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +10.1%, Nifty 500 +4.2%, Nifty Smallcap 250 -2.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 365). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +2.4%, Nifty 500 +4.1%, Nifty Smallcap 250 -2.4%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-09-04 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹1,000.10 | ₹1,859.20 | ₹756.00 | 46.2% | ₹1,221.11 | — |
+| ₹930.50 | ₹1,859.20 | ₹756.00 | 50.0% | ₹1,164.34 | — |
 
-**Volume.** The last 3 weeks traded 0.50x the average day of the 10 weeks before them — lighter — week by week 0.54x → 0.58x → 0.39x (mixed), while the price went -11.5%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 975,708 shares a day. The last 10 sessions averaged 0.56x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.05x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.57x the average day of the 10 weeks before them — lighter — week by week 0.66x → 0.46x → 0.64x (mixed), while the price went -19.2%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 1,001,270 shares a day. The last 10 sessions averaged 0.52x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.00x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,859.20 is 85.9% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,365,993 shares — 40% above today's normal volume of 975,708 (a major breakout: 200%+ above, 2,927,124+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,859.20 is 99.8% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,401,779 shares — 40% above today's normal volume of 1,001,270 (a major breakout: 200%+ above, 3,003,810+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/ESDS.md](../../ChartPatternAnalysis/companies/ESDS.md).*
 
@@ -124,7 +124,7 @@ Industry: IT Enabled Services (IT - Services).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹2.65 against ₹2.17 in Sep 2025 — +22.1% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +22.1% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

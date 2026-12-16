@@ -1,35 +1,35 @@
 # RAINBOW — Rainbow Childrens Medicare Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Saucer with handle: Breakout on 2026-07-30 over the pivot ₹1,511.70 on volume +22.5% vs normal; last close ₹1,310.30, -13.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, saucer shallow, rounded, shakeout, breakout volume.
+**Saucer with handle: Breakout on 2026-07-30 over the pivot ₹1,511.70 on volume +22.5% vs normal; last close ₹1,299.20, -14.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, saucer shallow, rounded, shakeout, breakout volume.
 
-**§11:** -13.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -14.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/RAINBOW.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -3.0%, Nifty 500 +1.6%, Nifty Smallcap 250 +9.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -3.9%, Nifty 500 +2.9%, Nifty Smallcap 250 +10.8%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2022-05-10 (4.6 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.09x the average day of the 10 weeks before them — about the same — week by week 1.13x → 0.89x → 1.25x (mixed), while the price went +4.0%: **volume about the same as before**.
+The last 3 weeks traded 1.05x the average day of the 10 weeks before them — about the same — week by week 0.84x → 1.18x → 1.25x (rising), while the price went +2.1%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (190,178 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (200,963 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 214,688 | 1.13x | +1.0% |
-| 2026-12-04 | 5 | 169,029 | 0.89x | +5.1% |
-| 2026-12-11 | 5 | 237,786 | 1.25x | -2.1% |
-| **The 3 weeks** | 14 | 206,630 | **1.09x** | **+4.0%** |
+| 2026-12-04 | 5 | 169,029 | 0.84x | +5.1% |
+| 2026-12-11 | 5 | 237,786 | 1.18x | -2.1% |
+| 2026-12-15 (in progress) | 2 | 250,392 | 1.25x | -0.8% |
+| **The 3 weeks** | 12 | 211,238 | **1.05x** | **+2.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,310.30 | ₹1,610.00 | ₹1,084.00 | 18.6% | ₹1,261.01 | ₹1,374.71 | 190,058 |
+| ₹1,299.20 | ₹1,610.00 | ₹1,084.00 | 19.3% | ₹1,265.91 | ₹1,372.85 | 187,922 |
 
 ## The pattern: Saucer with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | saucer low −32% ₹1,084.00 | 2026-03-23 | ₹1,084.00 |
 | Pivot | 2026-07-09 | ₹1,511.70 |
 | Breakout | 2026-07-30 | ₹1,520.60 |
-| Last close | 2026-12-11 | ₹1,310.30 |
+| Last close | 2026-12-15 | ₹1,299.20 |
 
 ## The rules, one by one
 
@@ -80,9 +80,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-06-19 | Breakout on 2026-07-30 over the pivot ₹1,511.70 on volume +22.5% vs normal; last close ₹1,310.30, -13.3% from the pivot — since fallen below the base's last low | no | clear uptrend, breakout volume |
-| Base on top of base | 2026-05-18 | Breakout on 2026-06-15 over the pivot ₹1,395.00 on volume +53.5% vs normal; last close ₹1,310.30, -6.1% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery |
-| Base on top of base | 2026-04-22 | Breakout on 2026-05-15 over the pivot ₹1,335.00 on volume -23.7% vs normal; last close ₹1,310.30, -1.9% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, second length, market new lows, breakout volume, consolidation, rs recovery, rs outperform |
-| Double bottom | 2025-11-06 | Breakout on 2026-04-08 over the pivot ₹1,250.00 on volume +41.5% vs normal; last close ₹1,310.30, +4.8% from the pivot | no | clear uptrend, prior uptrend, rs recovery, rs outperform |
+| Flat base | 2026-06-19 | Breakout on 2026-07-30 over the pivot ₹1,511.70 on volume +22.5% vs normal; last close ₹1,299.20, -14.1% from the pivot — since fallen below the base's last low | no | clear uptrend, breakout volume |
+| Base on top of base | 2026-05-18 | Breakout on 2026-06-15 over the pivot ₹1,395.00 on volume +53.5% vs normal; last close ₹1,299.20, -6.9% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery |
+| Base on top of base | 2026-04-22 | Breakout on 2026-05-15 over the pivot ₹1,335.00 on volume -23.7% vs normal; last close ₹1,299.20, -2.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, second length, market new lows, breakout volume, consolidation, rs recovery, rs outperform |
+| Double bottom | 2025-11-06 | Breakout on 2026-04-08 over the pivot ₹1,250.00 on volume +41.5% vs normal; last close ₹1,299.20, +3.9% from the pivot | no | clear uptrend, prior uptrend, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

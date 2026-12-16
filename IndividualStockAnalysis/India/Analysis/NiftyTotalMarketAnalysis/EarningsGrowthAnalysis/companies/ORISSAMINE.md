@@ -1,6 +1,6 @@
 # ORISSAMINE — ORISSA MIN DEV CO LTD
 
-*Earnings-growth skill · results to Jun 2026 (standalone figures) · as of 2026-12-14*
+*Earnings-growth skill · results to Jun 2026 (standalone figures) · as of 2026-12-16*
 
 **Jun 2026: EPS a loss a year ago, a profit now, sales +47.9% on the same quarter a year earlier; EPS — a year over 3 years; return on equity —.** Does not qualify — fails eps each year, annual growth, roe.
 
@@ -14,7 +14,7 @@
 
 **Annual growth against its earlier rate:** a loss in Mar 2023: no earlier growth rate to drop from.
 
-**P/E 566.8** — the close of 2026-12-11 (₹3,134.20) ÷ the EPS of the four quarters to Jun 2026 (₹5.53); above the 60–115 the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 554.3** — the close of 2026-12-15 (₹3,065.50) ÷ the EPS of the four quarters to Jun 2026 (₹5.53); above the 60–115 the winners' P/Es expanded to. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -47,7 +47,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 167 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Jun 2026, ended 169 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Jun 2026: EPS ₹5.75 against ₹-4.65 in Jun 2025 — a loss a year ago, a profit now | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Jun 2026: a loss a year ago, a profit now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Dec 2025 a loss a year ago, a profit now; Mar 2026 a loss now; Jun 2026 a loss a year ago, a profit now | ❌ **fail** |

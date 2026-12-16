@@ -1,35 +1,35 @@
 # INA — INSOLATION ENERGY LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-12-08 over the pivot ₹77.45 on volume +473.1% vs normal; last close ₹74.89, -3.3% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-12-08 over the pivot ₹77.45 on volume +473.1% vs normal; last close ₹73.22, -5.5% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, flat length, rs recovery, rs outperform.
 
-**§11:** -3.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -5.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/INA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,180). It ranks 1,180 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -22.6%, Nifty 500 +9.8%, Nifty Microcap 250 +26.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,180). It ranks 1,180 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -24.4%, Nifty 500 +9.7%, Nifty Microcap 250 +25.4%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2026-03-09 (0.8 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.09x the average day of the 10 weeks before them — about the same — week by week 0.85x → 0.56x → 1.81x (mixed), while the price went +10.1%: **volume about the same as before**.
+The last 3 weeks traded 1.21x the average day of the 10 weeks before them — about the same — week by week 0.60x → 1.93x → 0.97x (mixed), while the price went +7.7%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (703,077 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (660,914 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 599,967 | 0.85x | -0.1% |
-| 2026-12-04 | 5 | 393,817 | 0.56x | +3.2% |
-| 2026-12-11 | 5 | 1,275,757 | 1.81x | +6.7% |
-| **The 3 weeks** | 14 | 767,696 | **1.09x** | **+10.1%** |
+| 2026-12-04 | 5 | 393,817 | 0.60x | +3.2% |
+| 2026-12-11 | 5 | 1,275,757 | 1.93x | +6.7% |
+| 2026-12-15 (in progress) | 2 | 640,242 | 0.97x | -2.2% |
+| **The 3 weeks** | 12 | 802,363 | **1.21x** | **+7.7%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹74.89 | ₹161.81 | ₹62.03 | 53.7% | ₹71.11 | ₹95.66 | 718,336 |
+| ₹73.22 | ₹161.81 | ₹62.03 | 54.8% | ₹70.47 | ₹93.50 | 714,191 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | low −15% | 2026-11-25 | ₹66.00 |
 | Pivot | 2026-11-05 | ₹77.45 |
 | Breakout | 2026-12-08 | ₹77.57 |
-| Last close | 2026-12-11 | ₹74.89 |
+| Last close | 2026-12-15 | ₹73.22 |
 
 ## The rules, one by one
 

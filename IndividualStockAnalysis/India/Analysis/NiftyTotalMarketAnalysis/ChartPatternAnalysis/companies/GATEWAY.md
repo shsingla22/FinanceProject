@@ -1,35 +1,35 @@
 # GATEWAY — GATEWAY DISTRIPARKS LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2025-12-23 over the pivot ₹63.49 on volume +28.9% vs normal; last close ₹57.56, -9.3% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, breakout volume, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2025-12-23 over the pivot ₹63.49 on volume +28.9% vs normal; last close ₹54.92, -13.5% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, breakout volume, rs recovery, rs outperform.
 
-**§11:** -9.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -13.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GATEWAY.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,075). It ranks 1,075 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -3.9%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,075). It ranks 1,075 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -10.8%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2022-03-22 (4.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹42.44 on 2026-10-30, with the Nifty 500 in a correction, and is +35.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2022-03-22 (4.7 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹42.44 on 2026-10-30, with the Nifty 500 in a correction, and is +29.4% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.56x the average day of the 10 weeks before them — heavier — week by week 1.85x → 4.76x → 0.93x (mixed), while the price went +22.5%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 2.22x the average day of the 10 weeks before them — heavier — week by week 4.25x → 0.83x → 0.62x (falling), while the price went +6.2%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,334,674 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,494,597 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 2,469,498 | 1.85x | +10.0% |
-| 2026-12-04 | 5 | 6,350,313 | 4.76x | +10.4% |
-| 2026-12-11 | 5 | 1,245,307 | 0.93x | +0.9% |
-| **The 3 weeks** | 14 | 3,418,292 | **2.56x** | **+22.5%** |
+| 2026-12-04 | 5 | 6,350,313 | 4.25x | +10.4% |
+| 2026-12-11 | 5 | 1,245,307 | 0.83x | +0.9% |
+| 2026-12-15 (in progress) | 2 | 920,972 | 0.62x | -4.6% |
+| **The 3 weeks** | 12 | 3,318,337 | **2.22x** | **+6.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹57.56 | ₹65.28 | ₹42.44 | 11.8% | ₹50.05 | ₹54.08 | 2,089,480 |
+| ₹54.92 | ₹65.28 | ₹42.44 | 15.9% | ₹50.45 | ₹54.07 | 2,100,263 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −14% ₹56.49 | 2025-11-17 | ₹56.49 |
 | Pivot | 2025-12-04 | ₹63.49 |
 | Breakout | 2025-12-23 | ₹63.75 |
-| Last close | 2026-12-11 | ₹57.56 |
+| Last close | 2026-12-15 | ₹54.92 |
 
 ## The rules, one by one
 

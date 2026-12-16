@@ -1,35 +1,35 @@
 # KITEX — Kitex Garments Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-11-30 over the pivot ₹146.97 on volume +2732.6% vs normal; last close ₹169.02, +15.0% from the pivot.** Does not qualify — fails clear uptrend, flat length, flat depth, consolidation, rs in base, rs recovery, rs outperform.
+**Flat base: Breakout on 2026-11-30 over the pivot ₹146.97 on volume +2732.6% vs normal; last close ₹183.67, +25.0% from the pivot.** Does not qualify — fails clear uptrend, flat length, flat depth, consolidation, rs in base, rs recovery, rs outperform.
 
-**§11:** +15.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +25.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/KITEX.png)
 
-**The market around it.** It ranks 1,118 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -15.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 1,118 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -8.8%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2012-09-25 (14.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹110.00 on 2026-10-27, with the Nifty 500 in a correction, and is +53.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2012-09-25 (14.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹110.00 on 2026-10-27, with the Nifty 500 in a correction, and is +67.0% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 14.42x the average day of the 10 weeks before them — heavier — week by week 0.80x → 34.24x → 5.49x (mixed), while the price went +28.1%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 16.94x the average day of the 10 weeks before them — heavier — week by week 32.97x → 5.29x → 6.02x (mixed), while the price went +43.5%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,095,021 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,137,463 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 877,450 | 0.80x | -3.0% |
-| 2026-12-04 | 5 | 37,497,303 | 34.24x | +44.6% |
-| 2026-12-11 | 5 | 6,012,754 | 5.49x | -8.7% |
-| **The 3 weeks** | 14 | 15,790,006 | **14.42x** | **+28.1%** |
+| 2026-12-04 | 5 | 37,497,303 | 32.97x | +44.6% |
+| 2026-12-11 | 5 | 6,012,754 | 5.29x | -8.7% |
+| 2026-12-15 (in progress) | 2 | 6,842,822 | 6.02x | +8.7% |
+| **The 3 weeks** | 12 | 19,269,661 | **16.94x** | **+43.5%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹169.02 | ₹230.90 | ₹110.00 | 26.8% | ₹134.03 | ₹139.71 | 5,353,550 |
+| ₹183.67 | ₹230.90 | ₹110.00 | 20.4% | ₹140.90 | ₹140.57 | 5,609,213 |
 
 ## The pattern: Flat base
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | low −18% | 2026-11-26 | ₹120.94 |
 | Pivot | 2026-11-05 | ₹146.97 |
 | Breakout | 2026-11-30 | ₹153.58 |
-| Last close | 2026-12-11 | ₹169.02 |
+| Last close | 2026-12-15 | ₹183.67 |
 
 ## The rules, one by one
 

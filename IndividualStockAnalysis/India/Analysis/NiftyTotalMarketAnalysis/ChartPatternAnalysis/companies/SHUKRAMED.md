@@ -1,35 +1,35 @@
 # SHUKRAMED — SHUKRA MEDTECH LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-09-03 over the pivot ₹47.24 on volume +1011.1% vs normal; last close ₹105.61, +123.6% from the pivot.** Does not qualify — fails clear uptrend, second length, market new lows, consolidation, rs recovery.
+**Base on top of base: Breakout on 2026-09-03 over the pivot ₹47.24 on volume +1011.1% vs normal; last close ₹107.85, +128.3% from the pivot.** Does not qualify — fails clear uptrend, second length, market new lows, consolidation, rs recovery.
 
-**§11 — the time to sell:** +123.6% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
+**§11 — the time to sell:** +128.3% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
 
 ![weekly chart with the general market](../charts/SHUKRAMED.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,098). It ranks 1,098 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +163.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,098). It ranks 1,098 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +143.8%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2026-08-14 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹26.30 on 2026-05-27, with the Nifty 500 in a correction, and is +301.6% off it, above a rising 10-week average: a newcomer bouncing back (§12).
+**Listed on NSE** on 2026-08-14 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹26.30 on 2026-05-27, with the Nifty 500 in a correction, and is +310.1% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.65x the average day of the 10 weeks before them — heavier — week by week 0.95x → 3.77x → 2.89x (mixed), while the price went +25.5%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 2.77x the average day of the 10 weeks before them — heavier — week by week 3.59x → 2.75x → 0.76x (falling), while the price went +19.8%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (7,957,590 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (8,358,119 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 7,526,448 | 0.95x | +6.9% |
-| 2026-12-04 | 5 | 29,996,205 | 3.77x | -5.0% |
-| 2026-12-11 | 5 | 23,010,945 | 2.89x | +23.6% |
-| **The 3 weeks** | 14 | 21,081,539 | **2.65x** | **+25.5%** |
+| 2026-12-04 | 5 | 29,996,205 | 3.59x | -5.0% |
+| 2026-12-11 | 5 | 23,010,945 | 2.75x | +23.6% |
+| 2026-12-15 (in progress) | 2 | 6,361,006 | 0.76x | +2.1% |
+| **The 3 weeks** | 12 | 23,146,480 | **2.77x** | **+19.8%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹105.61 | ₹107.99 | ₹26.30 | 2.2% | ₹80.42 | ₹53.09 | 12,354,465 |
+| ₹107.85 | ₹109.00 | ₹26.30 | 1.1% | ₹84.51 | ₹55.72 | 12,307,949 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-08-12 | ₹34.00 |
 | Pivot | 2026-09-02 | ₹47.24 |
 | Breakout | 2026-09-03 | ₹51.93 |
-| Last close | 2026-12-11 | ₹105.61 |
+| Last close | 2026-12-15 | ₹107.85 |
 
 ## The rules, one by one
 
@@ -75,6 +75,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-06-08 | Breakout on 2026-08-07 over the pivot ₹36.50 on volume +923.6% vs normal; last close ₹105.61, +189.3% from the pivot | no | clear uptrend, flat depth, rs recovery, rs outperform |
+| Flat base | 2026-06-08 | Breakout on 2026-08-07 over the pivot ₹36.50 on volume +923.6% vs normal; last close ₹107.85, +195.5% from the pivot | no | clear uptrend, flat depth, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

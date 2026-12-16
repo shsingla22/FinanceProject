@@ -1,35 +1,35 @@
 # TITAGARH — Titagarh Rail Systems Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-09-04 over the pivot ₹869.90 on volume +652.4% vs normal; last close ₹723.40, -16.8% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, shakeout, upper half, above 10wk, rs in base, rs recovery.
+**Double bottom: Breakout on 2026-09-04 over the pivot ₹869.90 on volume +652.4% vs normal; last close ₹712.30, -18.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, base length, shakeout, upper half, above 10wk, rs in base, rs recovery.
 
-**§11:** -16.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -18.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/TITAGARH.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -8.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -8.0%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2008-04-21 (18.6 years ago).
+**Listed on NSE** on 2008-04-21 (18.7 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.37x the average day of the 10 weeks before them — heavier — week by week 2.37x → 1.16x → 0.78x (falling), while the price went -0.6%: **heavier volume with the price flat**.
+The last 3 weeks traded 0.78x the average day of the 10 weeks before them — about the same — week by week 1.03x → 0.69x → 0.38x (falling), while the price went -5.2%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (696,580 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (782,295 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 1,650,616 | 2.37x | +3.2% |
-| 2026-12-04 | 5 | 809,284 | 1.16x | -1.5% |
-| 2026-12-11 | 5 | 542,801 | 0.78x | -2.3% |
-| **The 3 weeks** | 14 | 954,492 | **1.37x** | **-0.6%** |
+| 2026-12-04 | 5 | 809,284 | 1.03x | -1.5% |
+| 2026-12-11 | 5 | 542,801 | 0.69x | -2.3% |
+| 2026-12-15 (in progress) | 2 | 295,218 | 0.38x | -1.5% |
+| **The 3 weeks** | 12 | 612,572 | **0.78x** | **-5.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹723.40 | ₹971.00 | ₹568.70 | 25.5% | ₹722.31 | ₹802.29 | 810,431 |
+| ₹712.30 | ₹971.00 | ₹568.70 | 26.6% | ₹715.83 | ₹800.79 | 793,485 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -2.7% | 2026-07-24 | ₹792.00 |
 | Pivot | 2026-08-13 | ₹869.90 |
 | Breakout | 2026-09-04 | ₹871.85 |
-| Last close | 2026-12-11 | ₹723.40 |
+| Last close | 2026-12-15 | ₹712.30 |
 
 ## The rules, one by one
 
@@ -83,6 +83,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-05-05 | Breakout on 2026-06-16 over the pivot ₹890.65 on volume -16.0% vs normal; last close ₹723.40, -18.8% from the pivot | no | clear uptrend, flat depth, breakout volume, rs recovery |
+| Flat base | 2026-05-05 | Breakout on 2026-06-16 over the pivot ₹890.65 on volume -16.0% vs normal; last close ₹712.30, -20.0% from the pivot — since fallen below the base's last low | no | clear uptrend, flat depth, breakout volume, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

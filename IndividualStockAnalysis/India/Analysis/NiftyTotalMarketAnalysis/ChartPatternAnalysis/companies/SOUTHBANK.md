@@ -1,35 +1,35 @@
 # SOUTHBANK — South Indian Bank Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-10-15 over the pivot ₹50.68 on volume +604.5% vs normal; last close ₹56.37, +11.2% from the pivot (the same base also meets the base on top of base and flat base rules).** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-10-15 over the pivot ₹50.68 on volume +604.5% vs normal; last close ₹56.40, +11.3% from the pivot (the same base also meets the base on top of base and flat base rules).** Qualifies — every core rule passes.
 
-**§11:** +11.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +11.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/SOUTHBANK.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +42.0%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +41.8%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1998-12-08 (28.0 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.78x the average day of the 10 weeks before them — about the same — week by week 0.69x → 0.90x → 0.73x (mixed), while the price went -3.8%: **volume about the same as before**.
+The last 3 weeks traded 0.77x the average day of the 10 weeks before them — about the same — week by week 0.89x → 0.72x → 0.56x (falling), while the price went -3.0%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (19,909,581 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (20,179,810 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 13,831,616 | 0.69x | -0.9% |
-| 2026-12-04 | 5 | 18,000,440 | 0.90x | -5.4% |
-| 2026-12-11 | 5 | 14,584,741 | 0.73x | +2.5% |
-| **The 3 weeks** | 14 | 15,589,455 | **0.78x** | **-3.8%** |
+| 2026-12-04 | 5 | 18,000,440 | 0.89x | -5.4% |
+| 2026-12-11 | 5 | 14,584,741 | 0.72x | +2.5% |
+| 2026-12-15 (in progress) | 2 | 11,265,706 | 0.56x | +0.1% |
+| **The 3 weeks** | 12 | 15,454,776 | **0.77x** | **-3.0%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹56.37 | ₹62.57 | ₹33.38 | 9.9% | ₹55.54 | ₹49.07 | 19,118,123 |
+| ₹56.40 | ₹62.57 | ₹33.38 | 9.9% | ₹56.39 | ₹49.59 | 18,972,260 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-07-08 | ₹43.01 |
 | Pivot | 2026-09-25 | ₹50.68 |
 | Breakout | 2026-10-15 | ₹51.48 |
-| Last close | 2026-12-11 | ₹56.37 |
+| Last close | 2026-12-15 | ₹56.40 |
 
 ## The rules, one by one
 
@@ -75,11 +75,11 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-11-11 | Second base forming for 22 sessions; pivot ₹62.57 is 11.0% above the last close ₹56.37 (the same base also meets the flat base rules) | no | short advance, market new lows, rs in base |
-| Cup with handle | 2026-07-07 | Breakout on 2026-09-24 over the pivot ₹48.44 on volume +450.3% vs normal; last close ₹56.37, +16.4% from the pivot | no | vs market, rounded, base length, upper half, above 10wk |
-| Double bottom | 2026-07-07 | Breakout on 2026-09-24 over the pivot ₹48.44 on volume +450.3% vs normal; last close ₹56.37, +16.4% from the pivot | no | vs market, base length, second bottom, upper half, above 10wk |
-| Flat base | 2026-05-07 | Breakout on 2026-06-03 over the pivot ₹43.38 on volume +97.7% vs normal; last close ₹56.37, +29.9% from the pivot | no | flat length, consolidation |
-| Double bottom | 2025-11-20 | Breakout on 2026-01-06 over the pivot ₹41.06 on volume +205.3% vs normal; last close ₹56.37, +37.3% from the pivot | no | depth, vs market, base length, three bottoms |
-| Base on top of base | 2025-11-19 | Breakout on 2026-01-06 over the pivot ₹41.65 on volume +205.3% vs normal; last close ₹56.37, +35.3% from the pivot (the same base also meets the flat base rules) | no | market new lows, three bottoms |
+| Base on top of base | 2026-11-11 | Second base forming for 24 sessions; pivot ₹62.57 is 10.9% above the last close ₹56.40 (the same base also meets the flat base rules) | no | short advance, market new lows, rs in base |
+| Cup with handle | 2026-07-07 | Breakout on 2026-09-24 over the pivot ₹48.44 on volume +450.3% vs normal; last close ₹56.40, +16.4% from the pivot | no | vs market, rounded, base length, upper half, above 10wk |
+| Double bottom | 2026-07-07 | Breakout on 2026-09-24 over the pivot ₹48.44 on volume +450.3% vs normal; last close ₹56.40, +16.4% from the pivot | no | vs market, base length, second bottom, upper half, above 10wk |
+| Flat base | 2026-05-07 | Breakout on 2026-06-03 over the pivot ₹43.38 on volume +97.7% vs normal; last close ₹56.40, +30.0% from the pivot | no | flat length, consolidation |
+| Double bottom | 2025-11-20 | Breakout on 2026-01-06 over the pivot ₹41.06 on volume +205.3% vs normal; last close ₹56.40, +37.4% from the pivot | no | depth, vs market, base length, three bottoms |
+| Base on top of base | 2025-11-19 | Breakout on 2026-01-06 over the pivot ₹41.65 on volume +205.3% vs normal; last close ₹56.40, +35.4% from the pivot (the same base also meets the flat base rules) | no | market new lows, three bottoms |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

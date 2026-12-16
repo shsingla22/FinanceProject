@@ -1,35 +1,35 @@
 # EMBDL — Embassy Developments Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-02-06 over the pivot ₹67.88 on volume -58.0% vs normal; last close ₹49.79, -26.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, consolidation, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2026-02-06 over the pivot ₹67.88 on volume -58.0% vs normal; last close ₹50.46, -25.7% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, no wedge, breakout volume, consolidation, rs recovery, rs outperform.
 
-**§11:** -26.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -25.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/EMBDL.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -39.9%, Nifty 500 +1.3%, Nifty Microcap 250 +7.0%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -36.3%, Nifty 500 +1.7%, Nifty Microcap 250 +8.3%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2007-03-23 (19.7 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.15x the average day of the 10 weeks before them — about the same — week by week 0.85x → 1.38x → 1.16x (mixed), while the price went -0.5%: **volume about the same as before**.
+The last 3 weeks traded 1.31x the average day of the 10 weeks before them — heavier — week by week 1.40x → 1.18x → 1.39x (mixed), while the price went +0.9%: **heavier volume with the price flat**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,656,748 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,611,625 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 2,262,885 | 0.85x | +0.0% |
-| 2026-12-04 | 5 | 3,661,622 | 1.38x | +0.0% |
-| 2026-12-11 | 5 | 3,078,043 | 1.16x | -0.5% |
-| **The 3 weeks** | 14 | 3,053,562 | **1.15x** | **-0.5%** |
+| 2026-12-04 | 5 | 3,661,622 | 1.40x | +0.0% |
+| 2026-12-11 | 5 | 3,078,043 | 1.18x | -0.5% |
+| 2026-12-15 (in progress) | 2 | 3,642,148 | 1.39x | +1.3% |
+| **The 3 weeks** | 12 | 3,415,218 | **1.31x** | **+0.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹49.79 | ₹84.97 | ₹39.46 | 41.4% | ₹51.41 | ₹57.58 | 2,620,921 |
+| ₹50.46 | ₹81.69 | ₹39.46 | 38.2% | ₹50.90 | ₹57.21 | 2,675,995 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −19% ₹59.15 | 2026-01-28 | ₹59.15 |
 | Pivot | 2026-02-01 | ₹67.88 |
 | Breakout | 2026-02-06 | ₹68.02 |
-| Last close | 2026-12-11 | ₹49.79 |
+| Last close | 2026-12-15 | ₹50.46 |
 
 ## The rules, one by one
 

@@ -1,35 +1,35 @@
 # UTLSOLAR — Fujiyama Power Systems Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-08-17 over the pivot ₹432.05 on volume +200.9% vs normal; last close ₹303.25, -29.8% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails short advance, market new lows.
+**Base on top of base: Breakout on 2026-08-17 over the pivot ₹432.05 on volume +200.9% vs normal; last close ₹305.85, -29.2% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails short advance, market new lows.
 
-**§11:** -29.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -29.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/UTLSOLAR.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +48.4%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +50.2%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-11-20 (1.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.26x the average day of the 10 weeks before them — heavier — week by week 2.93x → 2.97x → 1.01x (mixed), while the price went +1.6%: **heavier volume with the price flat**.
+The last 3 weeks traded 1.51x the average day of the 10 weeks before them — heavier — week by week 2.56x → 0.87x → 0.51x (falling), while the price went +8.2%: **buying — heavier volume as the price rises**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (289,585 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (336,454 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 847,134 | 2.93x | -5.3% |
-| 2026-12-04 | 5 | 860,837 | 2.97x | +15.4% |
-| 2026-12-11 | 5 | 292,866 | 1.01x | -7.1% |
-| **The 3 weeks** | 14 | 654,075 | **2.26x** | **+1.6%** |
+| 2026-12-04 | 5 | 860,837 | 2.56x | +15.4% |
+| 2026-12-11 | 5 | 292,866 | 0.87x | -7.1% |
+| 2026-12-15 (in progress) | 2 | 173,053 | 0.51x | +0.9% |
+| **The 3 weeks** | 12 | 509,552 | **1.51x** | **+8.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹303.25 | ₹494.25 | ₹172.00 | 38.6% | ₹344.82 | ₹367.10 | 393,962 |
+| ₹305.85 | ₹494.25 | ₹172.00 | 38.1% | ₹334.50 | ₹368.29 | 391,378 |
 
 ## The pattern: Base on top of base
 
@@ -40,7 +40,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd base low | 2026-07-17 | ₹353.50 |
 | Pivot | 2026-08-14 | ₹432.05 |
 | Breakout | 2026-08-17 | ₹464.40 |
-| Last close | 2026-12-11 | ₹303.25 |
+| Last close | 2026-12-15 | ₹305.85 |
 
 ## The rules, one by one
 
@@ -75,10 +75,10 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-06-04 | Breakout on 2026-07-10 over the pivot ₹365.00 on volume +209.9% vs normal; last close ₹303.25, -16.9% from the pivot | no | short advance, market new lows, consolidation |
-| Cup with handle | 2026-06-05 | Breakout on 2026-07-01 over the pivot ₹330.00 on volume -53.7% vs normal; last close ₹303.25, -8.1% from the pivot | no | vs market, rounded, base length, shakeout, upper half, breakout volume, consolidation |
-| Flat base | 2026-04-29 | Breakout on 2026-05-29 over the pivot ₹313.00 on volume +77.8% vs normal; last close ₹303.25, -3.1% from the pivot | no | flat length, flat depth, consolidation |
-| Cup with handle | 2026-04-29 | Breakout on 2026-05-26 over the pivot ₹286.75 on volume -17.8% vs normal; last close ₹303.25, +5.8% from the pivot | no | vs market, rounded, base length, shakeout, upper half, no wedge, breakout volume, consolidation |
-| Cup with handle | 2026-02-18 | Breakout on 2026-04-06 over the pivot ₹205.80 on volume +293.7% vs normal; last close ₹303.25, +47.4% from the pivot | no | vs market, base length, shakeout, upper half, above 10wk, no wedge, consolidation |
+| Base on top of base | 2026-06-04 | Breakout on 2026-07-10 over the pivot ₹365.00 on volume +209.9% vs normal; last close ₹305.85, -16.2% from the pivot | no | short advance, market new lows, consolidation |
+| Cup with handle | 2026-06-05 | Breakout on 2026-07-01 over the pivot ₹330.00 on volume -53.7% vs normal; last close ₹305.85, -7.3% from the pivot | no | vs market, rounded, base length, shakeout, upper half, breakout volume, consolidation |
+| Flat base | 2026-04-29 | Breakout on 2026-05-29 over the pivot ₹313.00 on volume +77.8% vs normal; last close ₹305.85, -2.3% from the pivot | no | flat length, flat depth, consolidation |
+| Cup with handle | 2026-04-29 | Breakout on 2026-05-26 over the pivot ₹286.75 on volume -17.8% vs normal; last close ₹305.85, +6.7% from the pivot | no | vs market, rounded, base length, shakeout, upper half, no wedge, breakout volume, consolidation |
+| Cup with handle | 2026-02-18 | Breakout on 2026-04-06 over the pivot ₹205.80 on volume +293.7% vs normal; last close ₹305.85, +48.6% from the pivot | no | vs market, base length, shakeout, upper half, above 10wk, no wedge, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

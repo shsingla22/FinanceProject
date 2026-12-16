@@ -1,35 +1,35 @@
 # LATENTVIEW — Latent View Analytics Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-05-19 over the pivot ₹322.10 on volume +188.3% vs normal; last close ₹198.88, -38.3% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, rs recovery, rs outperform.
+**Double bottom: Breakout on 2026-05-19 over the pivot ₹322.10 on volume +188.3% vs normal; last close ₹194.78, -39.5% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, rs recovery, rs outperform.
 
-**§11:** -38.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -39.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/LATENTVIEW.png)
 
-**The market around it.** It ranks 831 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -55.9%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 831 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -61.2%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2021-11-23 (5.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
+**Listed on NSE** on 2021-11-23 (5.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.85x the average day of the 10 weeks before them — about the same — week by week 1.04x → 0.50x → 1.05x (mixed), while the price went +3.1%: **volume about the same as before**.
+The last 3 weeks traded 0.74x the average day of the 10 weeks before them — lighter — week by week 0.52x → 1.08x → 0.46x (mixed), while the price went -0.3%: **quiet — lighter volume with the price flat**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (737,027 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (717,578 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 766,244 | 1.04x | +1.3% |
-| 2026-12-04 | 5 | 371,708 | 0.50x | -1.1% |
-| 2026-12-11 | 5 | 772,112 | 1.05x | +2.9% |
-| **The 3 weeks** | 14 | 627,434 | **0.85x** | **+3.1%** |
+| 2026-12-04 | 5 | 371,708 | 0.52x | -1.1% |
+| 2026-12-11 | 5 | 772,112 | 1.08x | +2.9% |
+| 2026-12-15 (in progress) | 2 | 333,240 | 0.46x | -2.1% |
+| **The 3 weeks** | 12 | 532,132 | **0.74x** | **-0.3%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹198.88 | ₹517.50 | ₹183.00 | 61.6% | ₹210.38 | ₹261.84 | 726,958 |
+| ₹194.78 | ₹505.00 | ₹183.00 | 61.4% | ₹206.66 | ₹257.45 | 724,852 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom -3.2% | 2026-05-14 | ₹277.30 |
 | Pivot | 2026-05-08 | ₹322.10 |
 | Breakout | 2026-05-19 | ₹325.25 |
-| Last close | 2026-12-11 | ₹198.88 |
+| Last close | 2026-12-15 | ₹194.78 |
 
 ## The rules, one by one
 
@@ -76,6 +76,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-04-16 | Breakout on 2026-05-19 over the pivot ₹323.65 on volume +188.3% vs normal; last close ₹198.88, -38.6% from the pivot — since fallen below the base's last low | no | clear uptrend, flat length, rs recovery, rs outperform |
+| Flat base | 2026-04-16 | Breakout on 2026-05-19 over the pivot ₹323.65 on volume +188.3% vs normal; last close ₹194.78, -39.8% from the pivot — since fallen below the base's last low | no | clear uptrend, flat length, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,35 +1,35 @@
 # PRAJIND — Praj Industries Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-04-15 over the pivot ₹351.85 on volume -34.0% vs normal; last close ₹249.29, -29.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, breakout volume, rs recovery.
+**Cup with handle: Breakout on 2026-04-15 over the pivot ₹351.85 on volume -34.0% vs normal; last close ₹240.49, -31.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, breakout volume, rs recovery.
 
-**§11:** -29.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -31.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/PRAJIND.png)
 
-**The market around it.** It ranks 776 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -19.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 776 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -22.7%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 1995-10-11 (31.2 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 5.86x the average day of the 10 weeks before them — heavier — week by week 12.60x → 4.76x → 1.56x (falling), while the price went +6.6%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 1.40x the average day of the 10 weeks before them — heavier — week by week 2.36x → 0.77x → 0.56x (falling), while the price went -5.9%: **selling — heavier volume as the price falls**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (740,375 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,494,593 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 9,328,063 | 12.60x | +9.3% |
-| 2026-12-04 | 5 | 3,520,969 | 4.76x | +0.3% |
-| 2026-12-11 | 5 | 1,154,990 | 1.56x | -2.7% |
-| **The 3 weeks** | 14 | 4,335,146 | **5.86x** | **+6.6%** |
+| 2026-12-04 | 5 | 3,520,969 | 2.36x | +0.3% |
+| 2026-12-11 | 5 | 1,154,990 | 0.77x | -2.7% |
+| 2026-12-15 (in progress) | 2 | 840,860 | 0.56x | -3.5% |
+| **The 3 weeks** | 12 | 2,088,460 | **1.40x** | **-5.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹249.29 | ₹427.65 | ₹224.01 | 41.7% | ₹256.99 | ₹310.81 | 1,821,470 |
+| ₹240.49 | ₹427.65 | ₹224.01 | 43.8% | ₹252.45 | ₹305.82 | 1,838,376 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −24% ₹273.00 | 2026-01-27 | ₹273.00 |
 | Pivot | 2026-04-07 | ₹351.85 |
 | Breakout | 2026-04-15 | ₹352.45 |
-| Last close | 2026-12-11 | ₹249.29 |
+| Last close | 2026-12-15 | ₹240.49 |
 
 ## The rules, one by one
 
@@ -81,7 +81,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-02-10 | Breakout on 2026-04-15 over the pivot ₹351.85 on volume -34.0% vs normal; last close ₹249.29, -29.1% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, flat depth, breakout volume, rs recovery |
-| Double bottom | 2026-02-10 | Breakout on 2026-04-06 over the pivot ₹343.65 on volume -31.2% vs normal; last close ₹249.29, -27.5% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, breakout volume, rs recovery |
+| Flat base | 2026-02-10 | Breakout on 2026-04-15 over the pivot ₹351.85 on volume -34.0% vs normal; last close ₹240.49, -31.6% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, flat depth, breakout volume, rs recovery |
+| Double bottom | 2026-02-10 | Breakout on 2026-04-06 over the pivot ₹343.65 on volume -31.2% vs normal; last close ₹240.49, -30.0% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, breakout volume, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,6 +1,6 @@
 # BLUEDART — Blue Dart Express Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Neither rising.
 
-**Rating: D 38** — earnings B 60, chart E 16 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: D 39** — earnings B 60, chart E 17 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/BLUEDART.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **57** | Return on equity | 14.8% (Mar 2026: profit ₹247 cr on average equity ₹1,668 cr) | 57 |
 | **Industry group** (5%) — **100** | Other strong companies in the industry | industry Logistics Solution Provider: 5 other companies strong now — MAHLOG (turnaround), SHADOWFAX (+346.2%), TVSSCS (+128.6%), SKYWAYS (+126.0%), VRLLOG (+106.7%) | 100 |
 
-### Chart — E 16
+### Chart — E 17
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 25.1% below the 52-week high | 10 |
-| **Relative strength** (25%) — **16** | The RS line against the Nifty 500 over 26 weeks | -11.4% | 27 |
-|  | The RS line against its 52-week high | 25.2% below it | 0 |
-| **Volume** (20%) — **49** | The last 3 weeks against the 10 before | 0.54x, the price +0.4%: quiet — lighter volume with the price flat | 55 |
-|  | Volume on up days against down days, 50 sessions | 0.91x | 41 |
+| **Price trend** (20%) — **11** | Against the 30-week average, and the 52-week high | downtrend; 24.3% below the 52-week high | 11 |
+| **Relative strength** (25%) — **17** | The RS line against the Nifty 500 over 26 weeks | -12.0% | 26 |
+|  | The RS line against its 52-week high | 24.3% below it | 3 |
+| **Volume** (20%) — **53** | The last 3 weeks against the 10 before | 0.52x, the price +0.7%: quiet — lighter volume with the price flat | 55 |
+|  | Volume on up days against down days, 50 sessions | 1.08x | 54 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 0 up, 0 down | 50 |
 
 ## The connections
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 25.1% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -11.4%.
+**The price** is in a downtrend (below its falling 30-week average), 24.3% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -12.0%.
 
 **The earnings**: the latest quarter is not strong (EPS +27.6% on sales +14.5%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -11.4% → +81.2% → +27.6% (accelerating).
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -18.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -15.7%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2002-12-12 (24.0 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹4,522.00 | ₹6,039.50 | ₹4,141.00 | 25.1% | ₹4,455.69 | ₹4,750.60 |
+| ₹4,572.40 | ₹6,039.50 | ₹4,141.00 | 24.3% | ₹4,456.89 | ₹4,741.30 |
 
-**Volume.** The last 3 weeks traded 0.54x the average day of the 10 weeks before them — lighter — week by week 0.48x → 0.84x → 0.29x (mixed), while the price went +0.4%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 11,874 shares a day. The last 10 sessions averaged 0.58x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.91x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.52x the average day of the 10 weeks before them — lighter — week by week 0.85x → 0.29x → 0.28x (falling), while the price went +0.7%: **quiet — lighter volume with the price flat**. Normal volume (the average of the last 50 sessions) is 10,637 shares a day. The last 10 sessions averaged 0.30x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.08x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹6,039.50 is 33.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 16,625 shares — 40% above today's normal volume of 11,874 (a major breakout: 200%+ above, 35,622+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹6,039.50 is 32.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 14,893 shares — 40% above today's normal volume of 10,637 (a major breakout: 200%+ above, 31,911+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/BLUEDART.md](../../ChartPatternAnalysis/companies/BLUEDART.md).*
 
@@ -105,7 +105,7 @@ Industry: Logistics Solution Provider (Transport Services).
 
 **Annual growth against its earlier rate:** EPS -17.5% a year from Mar 2023 to Mar 2025, then -2.0% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 30.9** — the close of 2026-12-11 (₹4,522.00) ÷ the EPS of the four quarters to Sep 2026 (₹146.13 with exceptional items taken out; ₹130.46 as reported); in the range at which most of the biggest winners began; a year ago 48.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 31.3** — the close of 2026-12-15 (₹4,572.40) ÷ the EPS of the four quarters to Sep 2026 (₹146.13 with exceptional items taken out; ₹130.46 as reported); in the range at which most of the biggest winners began; a year ago 48.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -136,7 +136,7 @@ Industry: Logistics Solution Provider (Transport Services).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹43.78 against ₹34.30 in Sep 2025 — +27.6% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +27.6% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -11.4%; Jun 2026 +81.2%; Sep 2026 +27.6% | ❌ **fail** |

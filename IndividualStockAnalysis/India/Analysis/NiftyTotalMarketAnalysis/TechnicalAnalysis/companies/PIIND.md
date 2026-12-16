@@ -1,6 +1,6 @@
 # PIIND — PI Industries Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 60.7% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -55.7% | 0 |
-|  | The RS line against its 52-week high | 60.2% below it | 0 |
-| **Volume** (20%) — **12** | The last 3 weeks against the 10 before | 3.26x, the price -15.6%: selling — heavier volume as the price falls | 0 |
-|  | Volume on up days against down days, 50 sessions | 0.64x | 14 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 60.1% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -53.5% | 0 |
+|  | The RS line against its 52-week high | 59.7% below it | 0 |
+| **Volume** (20%) — **11** | The last 3 weeks against the 10 before | 3.97x, the price -15.1%: selling — heavier volume as the price falls | 0 |
+|  | Volume on up days against down days, 50 sessions | 0.61x | 11 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 3 down | 25 |
 
 ## The connections
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 60.7% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -55.7%.
+**The price** is in a downtrend (below its falling 30-week average), 60.1% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -53.5%.
 
 **The earnings**: the latest quarter is not strong (EPS -70.2% on sales -9.1%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -39.4% → -38.9% → -70.2%.
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -60.3%, Nifty 500 +1.6%, Nifty Midcap 150 +2.7%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -59.2%, Nifty 500 +2.9%, Nifty Midcap 150 +4.2%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2011-06-15 (15.5 years ago).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹1,348.10 | ₹3,432.10 | ₹1,342.80 | 60.7% | ₹1,809.30 | ₹2,332.17 |
+| ₹1,363.60 | ₹3,414.80 | ₹1,312.90 | 60.1% | ₹1,733.84 | ₹2,284.93 |
 
-**Volume.** The last 3 weeks traded 3.26x the average day of the 10 weeks before them — heavier — week by week 0.80x → 4.49x → 3.99x (mixed), while the price went -15.6%: **selling — heavier volume as the price falls**. Normal volume (the average of the last 50 sessions) is 1,222,629 shares a day. The last 10 sessions averaged 4.26x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.64x the volume of the down days (more on the way down). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-12-04) against 3 such down weeks (2026-11-08, 2026-11-13, 2026-12-11) — distribution.
+**Volume.** The last 3 weeks traded 3.97x the average day of the 10 weeks before them — heavier — week by week 4.35x → 3.86x → 3.30x (falling), while the price went -15.1%: **selling — heavier volume as the price falls**. Normal volume (the average of the last 50 sessions) is 1,311,009 shares a day. The last 10 sessions averaged 2.42x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.61x the volume of the down days (more on the way down). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-10-30, 2026-12-04) against 3 such down weeks (2026-11-08, 2026-11-13, 2026-12-11) — distribution.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹3,432.10 is 154.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,711,682 shares — 40% above today's normal volume of 1,222,629 (a major breakout: 200%+ above, 3,667,887+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹3,414.80 is 150.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,835,413 shares — 40% above today's normal volume of 1,311,009 (a major breakout: 200%+ above, 3,933,027+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/PIIND.md](../../ChartPatternAnalysis/companies/PIIND.md).*
 
@@ -105,7 +105,7 @@ Industry: Pesticides & Agrochemicals (Fertilizers & Agrochemicals).
 
 **Annual growth against its earlier rate:** EPS +16.2% a year from Mar 2023 to Mar 2025, then -20.4% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
 
-**P/E 25.8** — the close of 2026-12-11 (₹1,348.10) ÷ the EPS of the four quarters to Sep 2026 (₹52.26 with exceptional items taken out; ₹57.87 as reported); in the range at which most of the biggest winners began; a year ago 33.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 26.1** — the close of 2026-12-15 (₹1,363.60) ÷ the EPS of the four quarters to Sep 2026 (₹52.26 with exceptional items taken out; ₹57.87 as reported); in the range at which most of the biggest winners began; a year ago 32.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -136,7 +136,7 @@ Industry: Pesticides & Agrochemicals (Fertilizers & Agrochemicals).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹8.05 against ₹26.98 in Sep 2025 — -70.2% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -70.2% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -39.4%; Jun 2026 -38.9%; Sep 2026 -70.2% | ❌ **fail** |

@@ -1,6 +1,6 @@
 # DCAL — DISHMAN CARBO AMCIS LTD
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 58.0% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -41.8% | 0 |
-|  | The RS line against its 52-week high | 56.7% below it | 0 |
-| **Volume** (20%) — **56** | The last 3 weeks against the 10 before | 2.05x, the price -0.3%: heavier volume with the price flat | 65 |
-|  | Volume on up days against down days, 50 sessions | 0.47x | 0 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 59.1% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -37.1% | 0 |
+|  | The RS line against its 52-week high | 57.8% below it | 0 |
+| **Volume** (20%) — **56** | The last 3 weeks against the 10 before | 2.16x, the price +0.5%: heavier volume with the price flat | 65 |
+|  | Volume on up days against down days, 50 sessions | 0.50x | 0 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 3 up, 1 down | 100 |
 
 ## The connections
@@ -67,13 +67,13 @@ Each quarter's results on the first session that could trade on them (published 
 | Dec 2025 | 2026-02-03 19:29 | -376.7% | +5.6% | -8.2% | 3.8x | -7.6% | -18.5% | -7.6% | — |
 | Mar 2026 | 2026-05-19 23:29 | -49.5% | +18.9% | +11.9% | 16.2x | +13.9% | -22.2% | -14.2% | — |
 | Jun 2026 | 2026-08-14 20:02 | -347.7% | -4.2% | -7.6% | 7.2x | -1.5% | -2.6% | -2.3% | — |
-| Sep 2026 | 2026-11-13 21:42 | -202.4% | -22.4% | -19.6% | 12.1x | +7.4% | — | — | — |
+| Sep 2026 | 2026-11-13 21:42 | -202.4% | -22.4% | -19.6% | 12.1x | +7.4% | -21.3% | — | — |
 
 **Next results:** Dec 2026, expected about 2027-02-13 — 44 days after the quarter's end, the company's own usual gap (8 quarters on file).
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 58.0% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -41.8%.
+**The price** is in a downtrend (below its falling 30-week average), 59.1% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -37.1%.
 
 **The earnings**: the latest quarter is not strong (EPS -202.4% on sales -22.4%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -49.5% → -347.7% → -202.4% (two quarters of major deceleration).
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,073). It ranks 1,073 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -48.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,073). It ranks 1,073 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -49.8%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2017-09-21 (9.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹115.24 | ₹274.30 | ₹102.30 | 58.0% | ₹137.36 | ₹166.53 |
+| ₹112.25 | ₹274.30 | ₹102.30 | 59.1% | ₹133.62 | ₹163.76 |
 
-**Volume.** The last 3 weeks traded 2.05x the average day of the 10 weeks before them — heavier — week by week 1.14x → 3.02x → 1.81x (mixed), while the price went -0.3%: **heavier volume with the price flat**. Normal volume (the average of the last 50 sessions) is 518,287 shares a day. The last 10 sessions averaged 2.46x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.47x the volume of the down days (more on the way down). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-11-13, 2026-12-04, 2026-12-11) against 1 such down week (2026-11-20) — accumulation.
+**Volume.** The last 3 weeks traded 2.16x the average day of the 10 weeks before them — heavier — week by week 3.07x → 1.84x → 0.67x (falling), while the price went +0.5%: **heavier volume with the price flat**. Normal volume (the average of the last 50 sessions) is 514,302 shares a day. The last 10 sessions averaged 1.59x the 50 before them — volume is rising. Over those 50 sessions the up days traded 0.50x the volume of the down days (more on the way down). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-11-13, 2026-12-04, 2026-12-11) against 1 such down week (2026-11-20) — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹274.30 is 138.0% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 725,602 shares — 40% above today's normal volume of 518,287 (a major breakout: 200%+ above, 1,554,861+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹274.30 is 144.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 720,024 shares — 40% above today's normal volume of 514,302 (a major breakout: 200%+ above, 1,542,906+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/DCAL.md](../../ChartPatternAnalysis/companies/DCAL.md).*
 
@@ -136,7 +136,7 @@ Industry: Pharmaceuticals (Pharmaceuticals & Biotechnology).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-4.26 against ₹4.16 in Sep 2025 — -202.4% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -202.4% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -49.5%; Jun 2026 -347.7%; Sep 2026 -202.4% | ❌ **fail** |

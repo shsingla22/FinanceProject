@@ -1,35 +1,35 @@
 # KEC — Kec International Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-05-07 over the pivot ₹594.00 on volume +118.1% vs normal; last close ₹311.55, -47.6% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, depth, vs market, base length, consolidation, rs recovery, rs outperform.
+**Double bottom: Breakout on 2026-05-07 over the pivot ₹594.00 on volume +118.1% vs normal; last close ₹297.90, -49.8% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, depth, vs market, base length, consolidation, rs recovery, rs outperform.
 
-**§11:** -47.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -49.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/KEC.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -55.7%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -56.5%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2006-03-10 (20.8 years ago).
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 2.24x the average day of the 10 weeks before them — heavier — week by week 0.58x → 2.11x → 3.70x (rising), while the price went +3.8%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 2.59x the average day of the 10 weeks before them — heavier — week by week 2.16x → 3.78x → 0.69x (mixed), while the price went +1.9%: **heavier volume with the price flat**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,457,788 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (2,405,743 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 1,437,405 | 0.58x | -2.6% |
-| 2026-12-04 | 5 | 5,186,608 | 2.11x | -3.0% |
-| 2026-12-11 | 5 | 9,105,652 | 3.70x | +9.8% |
-| **The 3 weeks** | 14 | 5,515,066 | **2.24x** | **+3.8%** |
+| 2026-12-04 | 5 | 5,186,608 | 2.16x | -3.0% |
+| 2026-12-11 | 5 | 9,105,652 | 3.78x | +9.8% |
+| 2026-12-15 (in progress) | 2 | 1,664,419 | 0.69x | -4.4% |
+| **The 3 weeks** | 12 | 6,232,511 | **2.59x** | **+1.9%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹311.55 | ₹764.80 | ₹281.15 | 59.3% | ₹323.81 | ₹417.10 | 3,577,306 |
+| ₹297.90 | ₹764.80 | ₹281.15 | 61.1% | ₹316.61 | ₹410.86 | 3,613,401 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom +0.4% | 2026-04-30 | ₹553.20 |
 | Pivot | 2026-04-17 | ₹594.00 |
 | Breakout | 2026-05-07 | ₹612.45 |
-| Last close | 2026-12-11 | ₹311.55 |
+| Last close | 2026-12-15 | ₹297.90 |
 
 ## The rules, one by one
 

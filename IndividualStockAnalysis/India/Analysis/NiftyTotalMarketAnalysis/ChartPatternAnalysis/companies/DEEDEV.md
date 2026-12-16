@@ -1,35 +1,35 @@
 # DEEDEV — DEE DEVELOPMENT ENG LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-02-20 over the pivot ₹226.00 on volume +632.6% vs normal; last close ₹555.45, +145.8% from the pivot.** Does not qualify — fails clear uptrend, vs market, rounded, base length, upper half, above 10wk, handle drop, consolidation, rs recovery, rs outperform.
+**Cup with handle: Breakout on 2026-02-20 over the pivot ₹226.00 on volume +632.6% vs normal; last close ₹542.20, +139.9% from the pivot.** Does not qualify — fails clear uptrend, vs market, rounded, base length, upper half, above 10wk, handle drop, consolidation, rs recovery, rs outperform.
 
-**§11:** +145.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** +139.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/DEEDEV.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 834). It ranks 834 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +165.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 834). It ranks 834 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +160.5%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2024-06-26 (2.5 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.55x the average day of the 10 weeks before them — heavier — week by week 2.74x → 0.99x → 1.16x (mixed), while the price went +8.1%: **buying — heavier volume as the price rises**.
+The last 3 weeks traded 0.94x the average day of the 10 weeks before them — about the same — week by week 0.86x → 1.01x → 0.99x (mixed), while the price went +24.1%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (275,943 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (316,596 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 755,646 | 2.74x | -15.0% |
-| 2026-12-04 | 5 | 273,015 | 0.99x | +14.9% |
-| 2026-12-11 | 5 | 320,005 | 1.16x | +10.7% |
-| **The 3 weeks** | 14 | 427,692 | **1.55x** | **+8.1%** |
+| 2026-12-04 | 5 | 273,015 | 0.86x | +14.9% |
+| 2026-12-11 | 5 | 320,005 | 1.01x | +10.7% |
+| 2026-12-15 (in progress) | 2 | 312,036 | 0.99x | -2.4% |
+| **The 3 weeks** | 12 | 299,098 | **0.94x** | **+24.1%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹555.45 | ₹760.00 | ₹183.00 | 26.9% | ₹529.40 | ₹611.53 | 331,468 |
+| ₹542.20 | ₹760.00 | ₹183.00 | 28.7% | ₹523.21 | ₹612.14 | 338,946 |
 
 ## The pattern: Cup with handle
 
@@ -39,7 +39,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | cup low −22% ₹183.00 | 2026-01-27 | ₹183.00 |
 | Pivot | 2026-02-03 | ₹226.00 |
 | Breakout | 2026-02-20 | ₹230.51 |
-| Last close | 2026-12-11 | ₹555.45 |
+| Last close | 2026-12-15 | ₹542.20 |
 
 ## The rules, one by one
 

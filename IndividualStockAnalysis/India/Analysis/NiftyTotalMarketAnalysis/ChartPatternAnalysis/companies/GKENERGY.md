@@ -1,35 +1,35 @@
 # GKENERGY — GK ENERGY LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-06-04 over the pivot ₹132.43 on volume +274.2% vs normal; last close ₹89.44, -32.5% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, second bottom, consolidation, rs recovery, rs outperform.
+**Double bottom: Breakout on 2026-06-04 over the pivot ₹132.43 on volume +274.2% vs normal; last close ₹87.71, -33.8% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, second bottom, consolidation, rs recovery, rs outperform.
 
-**§11:** -32.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -33.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GKENERGY.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,092). It ranks 1,092 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -37.2%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,092). It ranks 1,092 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -36.2%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-09-26 (1.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 1.55x the average day of the 10 weeks before them — heavier — week by week 0.39x → 2.08x → 1.95x (mixed), while the price went -6.3%: **selling — heavier volume as the price falls**.
+The last 3 weeks traded 1.84x the average day of the 10 weeks before them — heavier — week by week 2.15x → 2.02x → 0.61x (falling), while the price went -8.8%: **selling — heavier volume as the price falls**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (487,603 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (471,266 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 191,135 | 0.39x | +0.8% |
-| 2026-12-04 | 5 | 1,012,663 | 2.08x | -2.5% |
-| 2026-12-11 | 5 | 951,493 | 1.95x | -4.6% |
-| **The 3 weeks** | 14 | 756,094 | **1.55x** | **-6.3%** |
+| 2026-12-04 | 5 | 1,012,663 | 2.15x | -2.5% |
+| 2026-12-11 | 5 | 951,493 | 2.02x | -4.6% |
+| 2026-12-15 (in progress) | 2 | 287,590 | 0.61x | -1.9% |
+| **The 3 weeks** | 12 | 866,330 | **1.84x** | **-8.8%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹89.44 | ₹173.00 | ₹87.20 | 48.3% | ₹98.35 | ₹121.44 | 563,146 |
+| ₹87.71 | ₹173.00 | ₹87.20 | 49.3% | ₹95.82 | ₹120.18 | 522,142 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom +1.2% | 2026-06-02 | ₹120.10 |
 | Pivot | 2026-05-29 | ₹132.43 |
 | Breakout | 2026-06-04 | ₹141.00 |
-| Last close | 2026-12-11 | ₹89.44 |
+| Last close | 2026-12-15 | ₹87.71 |
 
 ## The rules, one by one
 

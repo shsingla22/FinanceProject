@@ -1,6 +1,6 @@
 # FISCHER — FISCHER MEDICAL VENTURE L
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2025-07-11 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2025-07-11 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -8,7 +8,7 @@
 
 **Together:** no pattern in the last year; the latest quarter is not strong. Neither rising.
 
-**Rating: E 18** — earnings E 16, chart E 19 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
+**Rating: E 16** — earnings E 16, chart E 16 (a score out of 100; A+ 85+, A 75+, B+ 65+, B 55+, C 40+, D 25+, E below).
 
 ![price, patterns and earnings on one time axis](../charts/FISCHER.png)
 
@@ -36,18 +36,18 @@ Pass and fail above are the two skills' verdicts. The rating says how far the co
 | **Return on equity** (10%) — **34** | Return on equity | 8.9% (Mar 2026: profit ₹32 cr on average equity ₹362 cr) | 34 |
 | **Industry group** (5%) — **0** | Other strong companies in the industry | industry Medical Equipment & Supplies: 0 other companies strong now | 0 |
 
-### Chart — E 19
+### Chart — E 16
 
 The pattern stays pass or fail; its part of the rating is the share of its core rules that pass, less for a breakout that has fallen back under its pivot.
 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 51.8% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -40.7% | 0 |
-|  | The RS line against its 52-week high | 51.2% below it | 0 |
-| **Volume** (20%) — **85** | The last 3 weeks against the 10 before | 7.13x, the price +2.9%: buying — heavier volume as the price rises | 100 |
-|  | Volume on up days against down days, 50 sessions | 2.78x | 100 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 54.2% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -41.9% | 0 |
+|  | The RS line against its 52-week high | 53.5% below it | 0 |
+| **Volume** (20%) — **71** | The last 3 weeks against the 10 before | 0.59x, the price -17.8%: selling drying up — lighter volume as the price falls | 65 |
+|  | Volume on up days against down days, 50 sessions | 2.75x | 100 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 2 up, 2 down | 50 |
 
 ## The connections
@@ -63,13 +63,13 @@ Each quarter's results on the first session that could trade on them (published 
 | Dec 2025 | 2026-01-30 16:49 | a loss a year ago, a profit now | +760.4% | -0.5% | 0.7x | -4.2% | -0.5% | -0.0% | — |
 | Mar 2026 | 2026-05-30 03:27 | -1050.0% | +98.4% | -4.0% | 0.1x | -0.8% | +12.6% | -3.3% | — |
 | Jun 2026 | 2026-08-14 20:31 | -14.3% | +249.5% | -3.4% | 0.3x | -2.7% | -4.1% | -33.4% | — |
-| Sep 2026 | 2026-11-14 23:31 | -95.2% | +24.5% | -4.1% | 0.7x | -22.3% | — | — | — |
+| Sep 2026 | 2026-11-14 23:31 | -95.2% | +24.5% | -4.1% | 0.7x | -22.3% | -10.4% | — | — |
 
 **Next results:** Dec 2026, expected about 2027-02-14 — 45 days after the quarter's end, the company's own usual gap (5 quarters on file).
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 51.8% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -40.7%.
+**The price** is in a downtrend (below its falling 30-week average), 54.2% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -41.9%.
 
 **The earnings**: the latest quarter is not strong (EPS -95.2% on sales +24.5%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -1050.0% → -14.3% → -95.2% (two quarters of major deceleration).
 
@@ -77,17 +77,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,143). It ranks 1,143 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -50.3%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,143). It ranks 1,143 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -51.3%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2025-07-10 (1.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹22.97 | ₹47.64 | ₹19.85 | 51.8% | ₹25.53 | ₹32.99 |
+| ₹21.82 | ₹47.64 | ₹19.85 | 54.2% | ₹24.67 | ₹32.50 |
 
-**Volume.** The last 3 weeks traded 7.13x the average day of the 10 weeks before them — heavier — week by week 20.39x → 2.69x → 0.96x (falling), while the price went +2.9%: **buying — heavier volume as the price rises**. Normal volume (the average of the last 50 sessions) is 3,659,454 shares a day. The last 10 sessions averaged 0.71x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 2.78x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-25, 2026-11-27) against 2 such down weeks (2026-10-23, 2026-10-30) — neither buying nor selling stands out.
+**Volume.** The last 3 weeks traded 0.59x the average day of the 10 weeks before them — lighter — week by week 0.99x → 0.35x → 0.15x (falling), while the price went -17.8%: **selling drying up — lighter volume as the price falls**. Normal volume (the average of the last 50 sessions) is 3,670,629 shares a day. The last 10 sessions averaged 0.41x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 2.75x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-09-25, 2026-11-27) against 2 such down weeks (2026-10-23, 2026-10-30) — neither buying nor selling stands out.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹47.64 is 107.4% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,123,237 shares — 40% above today's normal volume of 3,659,454 (a major breakout: 200%+ above, 10,978,362+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹47.64 is 118.3% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,138,881 shares — 40% above today's normal volume of 3,670,629 (a major breakout: 200%+ above, 11,011,887+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/FISCHER.md](../../ChartPatternAnalysis/companies/FISCHER.md).*
 
@@ -101,7 +101,7 @@ Industry: Medical Equipment & Supplies (Healthcare Equipment & Supplies).
 
 **Annual growth against its earlier rate:** a loss in Mar 2023: no earlier growth rate to drop from.
 
-**P/E 127.6** — the close of 2026-12-11 (₹22.97) ÷ the EPS of the four quarters to Sep 2026 (₹0.18); above the 60–115 the winners' P/Es expanded to; a year ago 156.5. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+**P/E 121.2** — the close of 2026-12-15 (₹21.82) ÷ the EPS of the four quarters to Sep 2026 (₹0.18); above the 60–115 the winners' P/Es expanded to; a year ago 156.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ### Quarterly results
 
@@ -130,7 +130,7 @@ Industry: Medical Equipment & Supplies (Healthcare Equipment & Supplies).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.01 against ₹0.21 in Sep 2025 — -95.2% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -95.2% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -1050.0%; Jun 2026 -14.3%; Sep 2026 -95.2% | ❌ **fail** |

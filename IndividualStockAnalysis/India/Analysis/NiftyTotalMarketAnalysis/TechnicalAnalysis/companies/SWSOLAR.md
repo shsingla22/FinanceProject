@@ -1,6 +1,6 @@
 # SWSOLAR — Sterling and Wilson Renewable Energy Ltd.
 
-*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-11 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-11*
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-15 · results to Sep 2026 · every panel weekly, 2024-10-04 → 2026-12-15*
 
 **Chart:** no chart pattern formed or broke out in the last year.
 
@@ -43,11 +43,11 @@ The pattern stays pass or fail; its part of the rating is the share of its core 
 | Part (weight) | Measure | What was measured | Score |
 |---|---|---|---:|
 | **Pattern** (35%) — **0** | No pattern in the year | none formed or broke out | 0 |
-| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 38.7% below the 52-week high | 10 |
-| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -28.4% | 0 |
-|  | The RS line against its 52-week high | 38.2% below it | 0 |
-| **Volume** (20%) — **71** | The last 3 weeks against the 10 before | 1.15x, the price +3.4%: volume about the same as before | 50 |
-|  | Volume on up days against down days, 50 sessions | 1.41x | 70 |
+| **Price trend** (20%) — **10** | Against the 30-week average, and the 52-week high | downtrend; 41.2% below the 52-week high | 10 |
+| **Relative strength** (25%) — **0** | The RS line against the Nifty 500 over 26 weeks | -37.7% | 0 |
+|  | The RS line against its 52-week high | 40.6% below it | 0 |
+| **Volume** (20%) — **70** | The last 3 weeks against the 10 before | 0.76x, the price -8.5%: volume about the same as before | 50 |
+|  | Volume on up days against down days, 50 sessions | 1.36x | 68 |
 |  | Up weeks against down weeks on big volume, 13 weeks | 3 up, 0 down | 100 |
 
 ## The connections
@@ -73,7 +73,7 @@ Each quarter's results on the first session that could trade on them (published 
 
 ### The price trend and the earnings trend
 
-**The price** is in a downtrend (below its falling 30-week average), 38.7% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -28.4%.
+**The price** is in a downtrend (below its falling 30-week average), 41.2% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -37.7%.
 
 **The earnings**: the latest quarter is not strong (EPS a loss a year ago, a profit now on sales -12.6%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +143.0% → +69.3% → a loss a year ago, a profit now.
 
@@ -81,17 +81,17 @@ Each quarter's results on the first session that could trade on them (published 
 
 ## The chart — the ChartPattern skill's verdict
 
-**The market around it.** It ranks 912 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -27.6%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 912 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -25.8%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2019-08-20 (7.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
 |---:|---:|---:|---:|---:|---:|
-| ₹159.81 | ₹260.80 | ₹135.02 | 38.7% | ₹155.87 | ₹187.81 |
+| ₹153.31 | ₹260.80 | ₹135.02 | 41.2% | ₹154.99 | ₹186.32 |
 
-**Volume.** The last 3 weeks traded 1.15x the average day of the 10 weeks before them — about the same — week by week 1.85x → 1.06x → 0.67x (falling), while the price went +3.4%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 1,493,906 shares a day. The last 10 sessions averaged 0.81x the 50 before them — about the same. Over those 50 sessions the up days traded 1.41x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-09-25, 2026-11-13, 2026-11-27) against 0 such down weeks — accumulation.
+**Volume.** The last 3 weeks traded 0.76x the average day of the 10 weeks before them — about the same — week by week 0.98x → 0.62x → 0.54x (falling), while the price went -8.5%: **volume about the same as before**. Normal volume (the average of the last 50 sessions) is 1,474,937 shares a day. The last 10 sessions averaged 0.68x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.36x the volume of the down days (more on the way up). In the last 13 weeks: 3 up weeks on 1.5x+ the 10-week average volume (2026-09-25, 2026-11-13, 2026-11-27) against 0 such down weeks — accumulation.
 
-**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹260.80 is 63.2% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 2,091,469 shares — 40% above today's normal volume of 1,493,906 (a major breakout: 200%+ above, 4,481,718+). The Nifty 500 is in an uptrend today.
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹260.80 is 70.1% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 2,064,913 shares — 40% above today's normal volume of 1,474,937 (a major breakout: 200%+ above, 4,424,811+). The Nifty 500 is in an uptrend today.
 
 *The full pattern page: [ChartPatternAnalysis/companies/SWSOLAR.md](../../ChartPatternAnalysis/companies/SWSOLAR.md).*
 
@@ -105,7 +105,7 @@ Industry: Civil Construction (Construction).
 
 **Annual growth against its earlier rate:** a loss in Mar 2023: no earlier growth rate to drop from.
 
-**P/E 18.2** — the close of 2026-12-11 (₹159.81) ÷ the EPS of the four quarters to Sep 2026 (₹8.78); under the 25–50 at which most of the biggest winners began; a year ago 24.0. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+**P/E 17.5** — the close of 2026-12-15 (₹153.31) ÷ the EPS of the four quarters to Sep 2026 (₹8.78); under the 25–50 at which most of the biggest winners began; a year ago 23.7. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ### Quarterly results
 
@@ -136,7 +136,7 @@ Industry: Civil Construction (Construction).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 75 days before 2026-12-14 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 77 days before 2026-12-16 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.82 against ₹-20.26 in Sep 2025 — a loss a year ago, a profit now | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss a year ago, a profit now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +143.0%; Jun 2026 +69.3%; Sep 2026 a loss a year ago, a profit now | ✅ pass |

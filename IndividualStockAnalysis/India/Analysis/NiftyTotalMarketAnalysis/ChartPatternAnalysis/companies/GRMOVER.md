@@ -1,35 +1,35 @@
 # GRMOVER — GRM OVERSEAS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-11 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-15 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-10-14 over the pivot ₹92.29 on volume +205.3% vs normal; last close ₹73.57, -20.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, vs market, handle length, upper half, above 10wk, handle drop, rs in base, rs recovery, rs outperform.
+**Double bottom: Breakout on 2026-10-14 over the pivot ₹92.29 on volume +205.3% vs normal; last close ₹75.04, -18.7% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, vs market, handle length, upper half, above 10wk, handle drop, rs in base, rs recovery, rs outperform.
 
-**§11:** -20.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+**§11:** -18.7% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GRMOVER.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,247). It ranks 1,247 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -53.1%, Nifty 500 +1.6%, Nifty Microcap 250 +11.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,247). It ranks 1,247 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -51.6%, Nifty 500 +2.9%, Nifty Microcap 250 +11.7%. The Nifty 500 is in uptrend today.
 
 **Listed on NSE** on 2022-09-07 (4.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Volume — the last 3 weeks against the weeks before
 
-The last 3 weeks traded 0.81x the average day of the 10 weeks before them — about the same — week by week 0.79x → 0.83x → 0.81x (mixed), while the price went -10.7%: **volume about the same as before**.
+The last 3 weeks traded 0.82x the average day of the 10 weeks before them — about the same — week by week 0.83x → 0.81x → 0.83x (mixed), while the price went -2.2%: **volume about the same as before**.
 
-Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,975,401 shares):
+Each week's average volume a day (NSE + BSE) against the average day of the 10 weeks before the three (1,983,035 shares):
 
 | Week ending | Sessions | Average volume a day | Against the earlier weeks | Price change in the week |
 |---|---:|---:|---:|---:|
-| 2026-11-27 | 4 | 1,552,713 | 0.79x | -6.8% |
 | 2026-12-04 | 5 | 1,644,975 | 0.83x | -3.7% |
 | 2026-12-11 | 5 | 1,597,112 | 0.81x | -0.4% |
-| **The 3 weeks** | 14 | 1,601,520 | **0.81x** | **-10.7%** |
+| 2026-12-15 (in progress) | 2 | 1,654,074 | 0.83x | +2.0% |
+| **The 3 weeks** | 12 | 1,626,548 | **0.82x** | **-2.2%** |
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹73.57 | ₹185.45 | ₹69.35 | 60.3% | ₹84.15 | ₹94.28 | 1,995,200 |
+| ₹75.04 | ₹185.45 | ₹69.35 | 59.5% | ₹83.66 | ₹91.37 | 2,007,595 |
 
 ## The pattern: Double bottom
 
@@ -41,7 +41,7 @@ Each week's average volume a day (NSE + BSE) against the average day of the 10 w
 | 2nd bottom +0.5% | 2026-08-20 | ₹86.00 |
 | Pivot | 2026-08-24 | ₹92.29 |
 | Breakout | 2026-10-14 | ₹93.58 |
-| Last close | 2026-12-11 | ₹73.57 |
+| Last close | 2026-12-15 | ₹75.04 |
 
 ## The rules, one by one
 
@@ -83,7 +83,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2025-11-19 | Breakout on 2025-12-23 over the pivot ₹167.67 on volume +170.1% vs normal; last close ₹73.57, -56.1% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | short advance, market new lows |
-| Double bottom | 2025-11-20 | Breakout on 2025-12-22 over the pivot ₹160.00 on volume -8.8% vs normal; last close ₹73.57, -54.0% from the pivot | no | vs market, base length, breakout volume |
+| Base on top of base | 2025-11-19 | Breakout on 2025-12-23 over the pivot ₹167.67 on volume +170.1% vs normal; last close ₹75.04, -55.2% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | short advance, market new lows |
+| Double bottom | 2025-11-20 | Breakout on 2025-12-22 over the pivot ₹160.00 on volume -8.8% vs normal; last close ₹75.04, -53.1% from the pivot | no | vs market, base length, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*
