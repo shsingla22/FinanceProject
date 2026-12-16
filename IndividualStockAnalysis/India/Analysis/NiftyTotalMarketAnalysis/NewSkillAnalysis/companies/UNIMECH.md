@@ -1,60 +1,38 @@
 # UNIMECH AEROSPACE N MFG L (UNIMECH) — what is new
 
-**Rating: D 29** — something new 16 · new high off a proper base 19 · newer company 100. **Nothing new found.**
+Industry: Aerospace & Defense · rank 636 by market value · sales of the last four quarters ₹347 cr (latest quarter +98.4% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Aerospace & Defense · rank 636 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 171 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 9 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 20 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 15 |  |
-| **1. Something new** | **16** | 55% of the rating |
-| **3. New high off a proper base** | **19** | 30% of the rating |
-| **2. Newer company** | **100** | 15% of the rating |
-| **Rating** | **29 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 20 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 6 call transcripts of the last year speak of new products in 0.7 sentences each on average (score 20).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 31 Oct 2026* — “And in terms of new product, as a process, again we will continue to invest our time and money and efforts on, prove-outs.”
-- *investor presentation, 27 Oct 2026* — “A broader manufacturing platform supported by stronger customer relationships building new products and capitalizing on inorganic opportunities will facilitate revenue diversification, increased wallet share and building a scalable global manufacturing business.”
-- *call transcript, 8 Aug 2026* — “At the same time, our precision manufacturing business continued to invest in customer qualification, ongoing first articles, and new products introduction.”
-- *call transcript, 8 Aug 2026* — “At the same time, in addition to the revenue-yielding capacity, nearly 10% of our available capacity is being committed towards new product introduction and qualification programs to support future customer demand.”
-- *investor presentation, 3 Aug 2026* — “• Leverage capability-led acquisitions and strategic partnerships to accelerate entry into new product segments. • Broaden the technology portfolio to deliver integrated, high-value manufacturing solutions.”
-- *annual report, 31 Mar 2026* — “Expanded opportunities in energy and industrial applications through new platform capabilities”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +98.4% on a year earlier — the evidence (20) counts 100%.
+Not read.
 
-## 2. A new management — 0 of 100
+**Across the industry** (Aerospace & Defense): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+## Management
 
-## 3. New industry conditions — 15 of 100
+*This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
 
-**The company's own words** — of its 6 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 1; a new technology 0 (score 25).
+No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in two years' filings.
 
-Its operating margin is 40% against 30% a year ago.
-
-On rising selling prices:
-
-- *call transcript, 4 May 2026* — “So the business benefits from high entry barriers due to long-term long qualifications especially, strong pricing power driven by quality rather than here the cost, deep integration with OEM supply chain is also happening.”
-- *call transcript, 4 May 2026* — “But considering there has been high entry barriers and due to the long qualification cycles that Hobel has endured over its operating journey, they have achieved such strong pricing power.”
-
-**Across the industry** (Aerospace & Defense; 21 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 100 of 100
+## A newer company
 
 Listed on NSE on 31 Dec 2024: 2.0 years ago.
 
-## 5. A new high off a properly formed base — 19 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹1,832.40 on 15 Dec 2026, 9.5% below the 52-week high of ₹2,025.60.
 
@@ -62,5 +40,19 @@ The base: **Base on top of base** — Second base forming for 23 sessions; pivot
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/UNIMECH.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
+| **3. New high off a proper base** | **19** | 30% of the rating |
+| **Rating** | **54 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

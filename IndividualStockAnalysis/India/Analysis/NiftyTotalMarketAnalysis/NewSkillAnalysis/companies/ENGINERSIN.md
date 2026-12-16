@@ -1,66 +1,43 @@
 # Engineers India Ltd. (ENGINERSIN) — what is new
 
-**Rating: D 39** — something new 61 · new high off a proper base 19 · newer company 0. **A new chief executive.**
+Industry: Civil Construction · rank 397 by market value · sales of the last four quarters ₹3,780 cr (latest quarter -10.5% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Civil Construction · rank 397 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 178 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 9 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 100 |  |
-| 1c. New industry conditions | 4 |  |
-| **1. Something new** | **61** | 55% of the rating |
-| **3. New high off a proper base** | **19** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **39 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *annual report, 31 Mar 2025* — “In line with our sustainability goals, we have launched EngCO2{MÌU™, a comprehensive platform for estimating CO2 equivalent emissions from industrial sectors.”
-- *annual report, 31 Mar 2025* — “We introduced special, fast-track ‘Aatmanirbhar-1’ and ‘Aatmanirbhar-2’ categories for equipment and items with limited or no domestic manufacturers.”
-- *annual report, 31 Mar 2025* — “NEW PRODUCT DEVELOPMENT EngCO2{MÌU™: A web platform that calculates CO2equivalent emissions by connecting engineering inputs with sustainability analysis.”
-- *annual report, 31 Mar 2025* — “EIL is now leveraging its technical expertise and its project management capabilities for sustained business development in the sectors of Water and Wastewater Treatment, Urban Infrastructure, Warehouse and Cold Storages, Data Centres, PCPIRs, Airports, AMRUT, etc. as a part of expansion into new lines of business.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were -10.5% on a year earlier — the evidence (0) counts 30%.
+Not read.
 
-## 2. A new management — 100 of 100
+**Across the industry** (Civil Construction): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief executive | Atul Gupta | Chairman & Managing Director | 29 Jun 2026 | the letter speaks of a succession | 100 |
+## Management
 
-From the filing of 29 Jun 2026: “tions, 2015, this is to inform that: 1. Shri Atul Gupta, Director (Commercial), Engineers India Limited has been appointed as Chairman & Managing Director, Engineers India Limited vide Ministry of Petroleum & Natural Gas letter CA-310”
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 4 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 1 Mar 2026 | CMD: effective | Praveen Mal Khanooja takes over from Vartika Shukla (government appointee); Chairman & Managing Director. retirement | 100 |
+| 29 Jun 2026 | CMD: effective | Atul Gupta takes over from Praveen M. Khanooja (internal); Chairman & Managing Director. interim holder replaced | 80 |
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, this is to inform that Smt. Vartika Shukla, Chairman & Managing Director (DIN: 08777885) ceased as Chairman and Managing Director of the Company w.e.f. 01.03.2026 on attaining the age of superannuation on 28.02.2026.”
 
-Its operating margin is 21% against 10% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “Environment Protection and Conservation, Technological Conservation, Renewable Energy Development, Foreign Exchange Conservation Climate change, resource scarcity, and evolving energy security priorities continue to reshape the global business landscape, accelerating investments in clean energy, decarbonisation, and sustainable infrastructure.”
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “The disruption has led to global oil prices rising and caused fuel shortages in countries that imported most of their fuel from the Persian Gulf region, with the threat risk for vessels transiting the Strait of Hormuz raised to “severe” following renewed attacks on commercial shipping in early July 2026.”
-- *annual report, 31 Mar 2026* — “Price sensitivity Price increase by (3 %)- FVTPL Price decrease by (3 %)- FVTPL”
-
-**Across the industry** (Civil Construction; 37 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 5%; a new technology 0% (score 11).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 20 Aug 1997: 29.3 years ago.
 
-## 5. A new high off a properly formed base — 19 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹299.75 on 15 Dec 2026, 7.4% below the 52-week high of ₹323.65.
 
@@ -68,5 +45,19 @@ The base: **Cup with handle** — Handle forming for 24 sessions; pivot ₹323.6
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/ENGINERSIN.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 100 | a new chief executive from outside |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **85** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **19** | 30% of the rating |
+| **Rating** | **53 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

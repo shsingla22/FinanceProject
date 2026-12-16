@@ -1,79 +1,54 @@
 # Jeena Sikho Lifecare Ltd. (JSLL) — what is new
 
-**Rating: C 42** — something new 49 · new high off a proper base 0 · newer company 97. **A new product selling.**
+Industry: Wellness · rank 748 by market value · sales of the last four quarters ₹897 cr (latest quarter +23.7% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Wellness · rank 748 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 299 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 7 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 82 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **49** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **97** | 15% of the rating |
-| **Rating** | **42 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 82 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 11** (score 100).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 27 Dec 2024 | Product launch | Product launch |
-| 1 Aug 2025 | Product launch | Product launch namely Pet Yakriti Pliha Shuddhi Kit |
-| 14 Oct 2025 | Press Release | a press release dated October 13, 2025, titled "Jeena Sikho Lifecare Limited launches Pet-Yakrit-Pleeha Shuddhi Kit at National Level". |
-| 27 Jul 2026 | Product launch | Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Launch of New Products. |
-| 4 Aug 2026 | Product launch | Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Launch of New Product |
-| 26 Aug 2026 | Product launch | Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015-Launch of New Products. |
-| 2 Sep 2026 | Product launch | Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015-Launch of New Products |
-| 5 Sep 2026 | Product launch | Launch of new products |
-| 21 Sep 2026 | Product launch | launch of new Products. |
-| 5 Oct 2026 | Product launch | Launch of New Products. |
-| 11 Nov 2026 | Product launch | launch of new products |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 7.2 sentences each on average (score 84).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *call transcript, 19 Nov 2026* — “In quarter 2 FY27, we have invested in new launches, accreditation, technology, network, media, and some future prospects.”
-- *call transcript, 19 Nov 2026* — “Two, scale new products and pharmacy and retail channels and through that, bring the patient to the hospital network.”
-- *call transcript, 19 Nov 2026* — “So this moment was come from the operating expenses which rose 83% Y-on-Y as we invested in new products launches, doctors, staff, new centers and technology.”
-- *call transcript, 19 Nov 2026* — “The only changes we made is that we launched some new products, Dr. Maa, Dr. Paa, that we will launch Dr. Maa, Dr. Paa package in e-commerce, because of this Panchakarma business will come.”
-- *call transcript, 19 Nov 2026* — “If we have to bring INR500 crores, then we have developed a new model for it.”
-- *call transcript, 19 Nov 2026* — “And we are going to launch a new model, which will sell us products without any cost.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +23.7% on a year earlier — the evidence (100) counts 82%.
+## Management
 
-## 2. A new management — 0 of 100
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+No change of owner, chief executive or chief financial officer in that window.
 
-Seen leaving the chief executive's seat: Manish Grover (7 Aug 2026).
-
-## 3. New industry conditions — 0 of 100
-
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is lower than a year ago (31% against 48%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On a supply shortage:
-
-- *investor presentation, 15 Nov 2026* — “High Growth Runway with Underserved Healthcare Markets High demand-supply gap of quality beds…”
-
-**Across the industry** (Wellness): fewer than 3 other companies with documents, so no breadth is read.
-
-## 4. A newer company — 97 of 100
+## A newer company
 
 Listed on NSE on 11 Aug 2025; its shares first traded on 8 Jul 2024 (prices are on file from then): 2.4 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹305.95 on 15 Dec 2026, 62.2% below the 52-week high of ₹809.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/JSLL.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **97** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **15 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

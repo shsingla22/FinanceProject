@@ -1,80 +1,54 @@
 # GHCL Ltd. (GHCL) — what is new
 
-**Rating: D 28** — something new 50 · new high off a proper base 0 · newer company 0. **Rising selling prices.**
+Industry: Commodity Chemicals · rank 928 by market value · sales of the last four quarters ₹3,130 cr (latest quarter +12.1% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Commodity Chemicals · rank 928 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 250 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 33 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 70 |  |
-| **1. Something new** | **50** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **28 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 33 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 2** (score 60).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 7 Mar 2025 | Updates | 'Pursuant to Regulation 30 read with Clause 20 of Part A of Schedule III of the SEBI (LODR) Regulations, 2015, we wish to inform that the Company had filed appeals before CIT (A), Ahmedabad, against the Income Tax penalty demand … |
-| 31 Aug 2026 | Product launch | Product launch |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 4 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *investor presentation, 1 Nov 2026* — “Doubled Sodium bicarbonate capacity to 60K MTPA Launch of ‘i-FLO’ salt and ‘i-Flo Honey’ brands Incremental investments in spinning”
-- *investor presentation, 1 Aug 2026* — “High growth potential for new categories; proven use cases successfully established globally”
-- *investor presentation, 5 May 2026* — “Launch of ‘i-FLO’ salt and ‘i-Flo Honey’ brands Incremental investments in spinning”
-- *annual report, 31 Mar 2026* — “This growth will be driven by strong momentum across key end‑use industries such as agriculture, textiles, and pharmaceuticals, along with a heightened emphasis on innovation and new product development.”
-- *annual report, 31 Mar 2026* — “Our new product diversification projects, Vacuum Salt and Bromine projects, and nearing completion and will be commissioned soon in FY 2026-27.”
-- *annual report, 31 Mar 2026* — “To enhance the effectiveness of the reporting system, the Company has successfully introduced an online platform for reporting Whistle Blower-related issues in the prescribed format.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +12.1% on a year earlier — the evidence (60) counts 55%.
+## Management
 
-## 2. A new management — 0 of 100
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+No change of owner, chief executive or chief financial officer in that window.
 
-## 3. New industry conditions — 70 of 100
-
-**The company's own words** — of its 4 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 2; a new technology 0 (score 50).
-
-Its operating margin is 23% against 22% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “time, we are addressing fodder scarcity by developing Gauchar land into dedicated fodder plots in the Greenfield project area, strengthening livestock-based livelihoods and enhancing long-term resilience within rural communities.”
-- *annual report, 31 Mar 2026* — “The prevailing global supply demand imbalance, along with rising energy and environmental compliance costs, particularly for producers dependent on energy intensive processes, continues to challenge the sector’s ability to sustain profitability.”
-- *call transcript, 3 Feb 2026* — “So there is a demand supply mismatch in China which has led to the oversupply.”
-
-On rising selling prices:
-
-- *call transcript, 7 Nov 2026* — “As we had indicated in our last call, the Q1 margin was supported by higher realization and the benefit of low-cost raw material and energy inventories, which were transient in nature.”
-- *call transcript, 7 Nov 2026* — “How we are seeing the trend going forward as we already have seen, I would say, in terms of crude derivative chemical products prices have increased significantly in the last few months.”
-- *call transcript, 7 Nov 2026* — “And because of that, most of the companies are reporting higher or the highest ever top line growth just because of the better realization largely.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “As climate change reshapes weather patterns, regulatory expectations, and market behaviours, companies must proactively assess both physical risks—acute and chronic—and transition risks arising from policy changes, technological shifts, evolving customer preferences, and reputation‑related factors.”
-
-**Across the industry** (Commodity Chemicals; 8 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 50%; a new technology 0% (score 100).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 31 Jul 2003: 23.4 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹449.45 on 15 Dec 2026, 25.9% below the 52-week high of ₹606.65.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/GHCL.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **0 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

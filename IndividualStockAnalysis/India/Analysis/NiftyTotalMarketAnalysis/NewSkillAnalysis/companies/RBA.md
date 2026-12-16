@@ -1,63 +1,40 @@
 # Restaurant Brands Asia Ltd. (RBA) — what is new
 
-**Rating: C 48** — something new 54 · new high off a proper base 22 · newer company 73. **An open offer for the company's shares; a supply shortage.**
+Industry: Restaurants · rank 734 by market value · sales of the last four quarters ₹3,090 cr (latest quarter +20.2% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Restaurants · rank 734 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 208 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 17 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 70 |  |
-| 1c. New industry conditions | 40 |  |
-| **1. Something new** | **54** | 55% of the rating |
-| **3. New high off a proper base** | **22** | 30% of the rating |
-| **2. Newer company** | **73** | 15% of the rating |
-| **Rating** | **48 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 17 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 4 call transcripts of the last year speak of new products in 0.8 sentences each on average (score 22).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *investor presentation, 29 Oct 2026* — “Launching Kids Meal Platform to drive incremental revenues”
-- *call transcript, 19 May 2026* — “We've also tried to build the middle of the menu with new launch of the paneer, the fried chicken and the molten cheese patties on the Whopper build, which helps us offer consumers new options on taste and proteins in the Whopper layer.”
-- *call transcript, 19 May 2026* — “So that's launches and products rolled out.”
-- *annual report, 31 Mar 2026* — “Restaurants are responding by diversifying their menus and introducing international offerings.”
-- *annual report, 31 Mar 2026* — “The Company continuously refreshes its menu with new offerings, strengthens its value proposition and improves customer experience through technology and service quality.”
-- *annual report, 31 Mar 2026* — “Further, the Company has introduced new cooking platforms that are specifically designed for the Indian market that has substantially reduced consumption of cooking gas and electricity across its restaurants.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +20.2% on a year earlier — the evidence (22) counts 74%.
+Not read.
 
-## 2. A new management — 70 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| an open offer for the company's shares | — | — | 20 Jan 2026 | Motilal Oswal Investment Advisors Limited has submitted to the Exchange a copy of Public Announcement under Regulations 3(1) and 4 Read with Regulations 13(1), 14 and 15(1) of the securities and … | 70 |
-| a new chairman | Madhusudan Bhagwandas Agrawal | Chairman | 7 Jul 2026 |  | 40 |
-| a new chief financial officer | Sumit Zaveri | Group Chief Financial Officer | 6 May 2025 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 40 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 20 Jan 2026 | ownership: change of control | Everstone's QSR Asia sold its entire 11.26% promoter stake to Inspira Global, the Agrawal family group. Inspira also subscribed to new shares and warrants and completed a mandatory open offer. It took control on 7 July 2026 with 41.78%, and the sellers were reclassified as public. | 100 |
 
-**The company's own words** — of its 4 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “The Board also noted and took on record that on and from the Closing Date, the Acquirers and IATL have acquired control over the Company and shall be categorized as the ‘promoters’ of the Company; and the Sellers have ceased to be classified as the promoter and member of promoter group of the Company and stand re-classified to the ‘public’ category in accordance with the terms of the SPA, SSA and Regulation 31A of …”
 
-Its operating margin is 13% against 10% a year ago.
-
-On rising selling prices:
-
-- *call transcript, 6 Aug 2026* — “We haven't really gone out of the way to take a price increase.”
-
-**Across the industry** (Restaurants; 6 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 67%; a new technology 0% (score 100).
-
-## 4. A newer company — 73 of 100
+## A newer company
 
 Listed on NSE on 14 Dec 2020: 6.0 years ago.
 
-## 5. A new high off a properly formed base — 22 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹95.96 on 15 Dec 2026, 13.7% below the 52-week high of ₹111.15.
 
@@ -65,5 +42,19 @@ The base: **Double bottom** — Right side of the W forming for 78 sessions; piv
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/RBA.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 100 | a new controlling owner |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **73** | 15% of the rating |
+| **3. New high off a proper base** | **22** | 30% of the rating |
+| **Rating** | **51 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

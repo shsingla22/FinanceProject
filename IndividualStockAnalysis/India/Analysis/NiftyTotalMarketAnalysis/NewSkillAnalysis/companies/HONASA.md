@@ -1,61 +1,36 @@
 # Honasa Consumer Ltd. (HONASA) — what is new
 
-**Rating: B 55** — something new 58 · new high off a proper base 31 · newer company 93. **A new product selling; rising selling prices.**
+Industry: Personal Care · rank 454 by market value · sales of the last four quarters ₹2,746 cr (latest quarter +35.9% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Personal Care · rank 454 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 176 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 64 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 70 |  |
-| **1. Something new** | **58** | 55% of the rating |
-| **3. New high off a proper base** | **31** | 30% of the rating |
-| **2. Newer company** | **93** | 15% of the rating |
-| **Rating** | **55 — B** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 64 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 4.4 sentences each on average (score 67).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 10 Nov 2026* — “All of us continue to build these categories as well as get some new categories that we have entered.”
-- *call transcript, 10 Nov 2026* — “Our new model, our sharper execution in GT, as well as our stronger distribution in MT, is clearly showing in terms of results.”
-- *call transcript, 10 Nov 2026* — “It also assumes that we will build new categories and launch new brands, and still get to that destination.”
-- *call transcript, 19 Aug 2026* — “We’ve also been able to expand the franchise of the brand to Maharashtra, open a new category as well as unlock new channels, which is what our bases of acquisition growth modeling was.”
-- *call transcript, 19 Aug 2026* — “We finally have launched a brand called FIKN.”
-- *call transcript, 19 Aug 2026* — “So honestly, the plan that we have shared as part of our investor day, assumes the prioritization of growth over margin,. and the commitment that we have made already takes into account the new categories or the new brands that we want to build.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +35.9% on a year earlier — the evidence (67) counts 96%.
+Not read.
 
-## 2. A new management — 0 of 100
+## Management
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 70 of 100
+No change of owner, chief executive or chief financial officer in that window.
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 2; a new technology 0 (score 50).
-
-Its operating margin is 13% against 9% a year ago.
-
-On rising selling prices:
-
-- *call transcript, 10 Nov 2026* — “Even with the cost pressures of crude, we have been able to manage our gross margin profile at 70% by right kind of cost management as well as price increase measures that we have taken.”
-- *call transcript, 10 Nov 2026* — “Because of that, we have taken some price increases.”
-- *call transcript, 19 Aug 2026* — “I think the real impact of it will be Q2, but given that we’ve actually taken calibrated price increases towards the end of Q1, we’ll be able to offset any such inflationary impact on our procurement perspective.”
-
-**Across the industry** (Personal Care; 8 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 50%; a new technology 0% (score 100).
-
-## 4. A newer company — 93 of 100
+## A newer company
 
 Listed on NSE on 7 Nov 2023: 3.1 years ago.
 
-## 5. A new high off a properly formed base — 31 of 100
+## The chart: a new high off a properly formed base?
 
 **A breakout from a base that fails a core rule.** Last close ₹525.05 on 15 Dec 2026, 6.4% below the 52-week high of ₹561.00.
 
@@ -65,5 +40,19 @@ The breakout was 22 sessions ago; the close is +6.6% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/HONASA.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **93** | 15% of the rating |
+| **3. New high off a proper base** | **31** | 30% of the rating |
+| **Rating** | **23 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

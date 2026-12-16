@@ -1,71 +1,59 @@
 # Cochin Shipyard Ltd. (COCHINSHIP) — what is new
 
-**Rating: C 40** — something new 60 · new high off a proper base 0 · newer company 48. **A new chief executive.**
+Industry: Ship Building & Allied Services · rank 250 by market value · sales of the last four quarters ₹5,177 cr (latest quarter +11.6% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Ship Building & Allied Services · rank 250 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 153 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 2 call transcripts, 2 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 100 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **60** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **48** | 15% of the rating |
-| **Rating** | **40 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 1 call transcript of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *annual report, 31 Mar 2026* — “During the year, we successfully launched three vessels on a single day in key categories of defence, offshore wind and dredging segments, thereby, underscoring our ability to simultaneously execute multiple complex projects.”
-- *annual report, 31 Mar 2026* — “Furthermore, CSL launched a third vertical – CSL Strategic & Advanced Solutions (C-SAS) – to tap into emerging technologies and deliver end-to-end maritime solutions.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +11.6% on a year earlier — the evidence (0) counts 54%.
+Not read.
 
-## 2. A new management — 100 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief executive | Madhu Sankunny Nair | Chairman & Managing Director | 30 Dec 2025 | after Regulations | 100 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-Seen leaving the chief executive's seat: Madhu Sankunny Nair (31 May 2025); Regulations (31 Jan 2026).
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 10 Jul 2026 | ownership: stake change no control change | The President of India, through the Ministry of Ports, Shipping and Waterways, sold 4.58% of Cochin Shipyard, disclosed on 10 July 2026. The Government's holding fell from 67.91% to 63.33%. It remains the promoter and majority owner. | not counted |
+| 31 Jan 2026 | CMD: effective | Jose V J takes over from Madhu Sankunny Nair (internal); Chairman and Managing Director. retirement | 80 |
 
-From the filing of 30 Dec 2025: “0:03 +05'30' Encl: a/a Brief Profile of Shri Madhu Sankunny Nair (DIN: 07376798) Chairman & Managing Director, Cochin Shipyard Limited Shri Madhu Sankunny Nair assumed charge as the Chairman & Managing Director of the Company on January 01, 2016. He holds a degree of Bachelor of Technology”
+From the filings: “Further, pursuant to letter no. SY-11011/1/2009-CSL dated January 28, 2026, issued by the Ministry of Ports, Shipping and Waterways, Government of India, Shri Jose V J, Director (Finance), shall hold the additional charge of the post of Chairman and Managing Director of the Company for a period of 3 months w.e.f February 01, 2026 or until further orders, whichever is earlier.”
 
-## 3. New industry conditions — 0 of 100
-
-**The company's own words** — of its 1 call transcript of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is lower than a year ago (4% against 7%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “Salaries are up, but the more significant factor has been price hikes from suppliers, driven by inflation and higher demand.”
-- *annual report, 31 Mar 2026* — “price increases to its customers on its existing fixed contracts and its business, financial condition and results of operations can be adversely affected.”
-- *annual report, 31 Mar 2025* — “In the event that the price of the Company’s raw materials increases, the Company will not be able to pass these price increases to its customers on its existing fixed contracts and its business, financial condition and results of operations can be adversely affected.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “Green Shipping and Technological Transition”
-
-**Across the industry** (Ship Building & Allied Services): fewer than 3 other companies with documents, so no breadth is read.
-
-## 4. A newer company — 48 of 100
+## A newer company
 
 Listed on NSE on 11 Aug 2017: 9.3 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹1,114.00 on 15 Dec 2026, 39.6% below the 52-week high of ₹1,842.80.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/COCHINSHIP.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 80 | a new chief executive from inside |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **48** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **48** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **34 — D** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

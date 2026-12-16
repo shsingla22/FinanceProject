@@ -1,0 +1,689 @@
+{
+ "symbol": "OFSS",
+ "stamp": "53944e6e456b98130c72145b08be4b83",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:55:09",
+ "usage": {
+  "input": 32968,
+  "output": 6997,
+  "seconds": 62
+ },
+ "cost_usd": 0.543624,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9063.0,
+   "sales_prev_ttm_cr": 7072.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1907.0,
+   "sales_growth_latest_quarter": 0.06595863610955832,
+   "opm_pct": 49.0,
+   "industry": "Software Products",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 126
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726437",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Allotment of 5,506 equity shares pursuant to the OFSS Stock Plan, 2014.'.",
+    "doc_id": "106449648",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Grant of options under OFSS Stock Plan 2014'.",
+    "doc_id": "106463158",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Allotment of 5,669 equity shares pursuant to the OFSS Stock Plan, 2014.'.",
+    "doc_id": "106470117",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Resignation — Resignation of Mr Harinderjit Singh as Non- Executive Director of the company w.e.f. January 22, 2026.",
+    "doc_id": "106487494",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Allotment of 4,624 equity shares pursuant to the OFSS Stock Plan, 2014.'.",
+    "doc_id": "106503763",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Oracle Financial Services Software Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503991",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Press release on the financial results for the quarter and nine-month period ended December 31, 2025.\".",
+    "doc_id": "106503992",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Grant of options under OFSS Stock Plan 2014'.",
+    "doc_id": "106515770",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Allotment of 7,679 equity shares pursuant to the OFSS Stock Plan, 2014.'.",
+    "doc_id": "106538879",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 25, 2026.",
+    "doc_id": "106544845",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Appointment — Appointment of Mr. Simon de Montfort Walker as Non- Executive Director of the company w.e.f. February 25, 2026.",
+    "doc_id": "106544846",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Allotment of 5,929 equity shares pursuant to the OFSS Stock Plan, 2014.'.",
+    "doc_id": "106560093",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Agreements — Agreements",
+    "doc_id": "106569612",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Allotment of 14,936 equity shares pursuant to the OFSS Stock Plan, 2014'.",
+    "doc_id": "106597071",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Oracle Financial Services Software Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106597362",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Press release on the financial results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106597369",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Communication sent to the shareholders on deduction of tax on second interim dividend'.",
+    "doc_id": "106598485",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Allotment of 12,381 equity shares pursuant to the OFSS Stock Plan, 2014.'.",
+    "doc_id": "106603714",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Allotment of 1,879 equity shares pursuant to the OFSS Stock Plan, 2014'.",
+    "doc_id": "106630895",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Agreements — Agreements",
+    "doc_id": "106642763",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on June 10, 2026.",
+    "doc_id": "106660216",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Allotment of 7,810 equity shares pursuant to the OFSS Stock Plan, 2014'.",
+    "doc_id": "106665269",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year ended March 31, 2026'.",
+    "doc_id": "106675788",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Letter sent to shareholders providing a web-link of the Annual Report.",
+    "doc_id": "106679776",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Allotment of 6,494 OFSS Stock Units (OSUs) and 3,660 Stock options (Options) pursuant to the OFSS Stock Plan, 2014'.",
+    "doc_id": "106687487",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Allotment of 3,371 equity shares pursuant to the OFSS Stock Plan, 2014'.",
+    "doc_id": "106706207",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Oracle Financial Services Software Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706940",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 22, 2026.",
+    "doc_id": "106706943",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press release on the financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106706946",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106706950",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Appointment — Appointment of Mr. Andrew Mark Morawski as Non- Executive Director of the company w.e.f. July 22, 2026.",
+    "doc_id": "106706970",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Appointment — Appointment of Mr. Avadhut Ketkar as Managing Director & CEO of the company w.e.f. July 24, 2026.",
+    "doc_id": "106706974",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Appointment — Appointment of Mr. Manish Bhandari as Chief Financial Officer of the company w.e.f. July 24, 2026.",
+    "doc_id": "106706979",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Resignation — Resignation of MR. MAKARAND PADALKAR as Managing Director & CEO of the company w.e.f. the end of day of July 23, 2026.",
+    "doc_id": "106706991",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106707028",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015'.",
+    "doc_id": "106707093",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106708017",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Transcript of the 37th Annual General Meeting held on Thursday, July 23, 2026'.",
+    "doc_id": "106726437",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Allotment of 6,411 OFSS Stock Units (OSUs) and 465 Stock Options under OFSS Stock Plan 2014.'.",
+    "doc_id": "106734479",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Allotment of 7,617 equity shares pursuant to the OFSS Stock Plan, 2014'.",
+    "doc_id": "106749350",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106771876",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "News Verification — The Exchange has sought clarification from Oracle Financial Services Software Limited with respect to recent news item captioned OFSS shares fall 6.5% as report says Oracle's $18-billion data centre debt under pressure. The response from the Company is awaited.",
+    "doc_id": "106786032",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106786229",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Allotment of 18,890 equity shares pursuant to the OFSS Stock Plan, 2014'.",
+    "doc_id": "106787174",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "News Verification — The Exchange has sought clarification from Oracle Financial Services Software Limited with respect to recent news item captioned OFSS shares fall 6.5% as report says Oracle's $18-billion data centre debt under pressure. The response from the Company is attached.",
+    "doc_id": "106787210",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106795319",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106799973",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Resignation — Resignation of Mr. Nian Nian Yuan as Non- Executive Director of the company w.e.f. October 15, 2026.",
+    "doc_id": "106817154",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106817158",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106817172",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106821386",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Allotment of 34,605 equity shares pursuant to the OFSS Stock Plan, 2014'.",
+    "doc_id": "106824407",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Oracle Financial Services Software Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827045",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Press release on the financial results for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106827049",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Shifting of the Corporate Office of the Registrar and Share Transfer Agent ( RTA )'.",
+    "doc_id": "106863529",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Allotment of 21,253 equity shares pursuant to the OFSS Stock Plan, 2014.'.",
+    "doc_id": "106864573",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Oracle Financial Services Software sells banking software products (retail and corporate banking, digital experience, payments, revenue management, and analytics for risk, compliance and financial crime) and related services to financial institutions worldwide. It reports a product business segment, which includes on-premise licences, subscription and cloud offerings; the documents provided do not give segment shares. 51% of revenue is booked through its parent Oracle, which sells the company's products and services to end users globally. In FY2025-26 revenue was ₹76.7 billion (₹7,670 crore), up 12%, with a 44% operating margin and a 34% net margin; R&D was about 10% of revenue.",
+  "new": [
+   {
+    "name": "Perpetual licence transaction with a US-headquartered global bank",
+    "kind": "order",
+    "what": "In March 2026 the company and its parent Oracle Corporation signed a definitive agreement with an existing customer, a global bank headquartered in the USA. The company licenses certain software products to the bank in perpetuity and provides transition services, personnel and related aspects. The conditions were met in May 2026 and management told the AGM the transaction was completed in the April-June 2026 quarter. It matters because management calls it a big transaction, and because it replaces the existing licence, services and support agreements with that customer.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Definitive agreement disclosed 26 March 2026; conditions precedent fulfilled 27 May 2026; completed in the quarter ended June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company's filings as provided here do not state the value. A shareholder at the AGM referred to a \"$100 million perpetual leasing agreement\" (about ₹850 crore at 85 per US$) before his line dropped; management did not confirm that figure, so it is not entered. Sales of the last four quarters were ₹9,063 crore against ₹7,072 crore in the four before, but the documents do not say how much of that rise came from this transaction.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value for the transaction and no revenue from it. A perpetual licence is by nature a one-time sale, and it supersedes the existing licence, services and support agreements with this customer, so its contribution three years out cannot be sized.",
+    "earnings_effect": "Not stated. The latest quarter's operating margin was 49% against 44% for FY2025-26, but the documents do not link this to the transaction.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "The Proposed Transaction will supersede the related software license, professional services and support agreements with the Customer."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's a big transaction, and we have reported the details about this transaction already to the exchange, and I'm pleased to say that the transaction was completed during the last quarter."
+     },
+     {
+      "doc": "F020",
+      "quote": "We wish to inform you that the conditions precedent have been fulfilled, and the License Agreement and other applicable agreements are being signed for the Proposed Transaction."
+     }
+    ],
+    "watch": "This looks like a one-time sale that replaces ongoing licence, services and support revenue from the same customer, so sales may not repeat at this level once it drops out of the comparison; latest-quarter growth was already down to 6.6%."
+   },
+   {
+    "name": "AI-first architecture and AI agents inside the banking products",
+    "kind": "technology",
+    "what": "The company says it has moved its products to an AI-first architecture that lets banks deploy AI agents which understand banking processes, with tools to coordinate and govern those agents. Its example is financial-crime detection, where one AI agent plays a bad actor in a laboratory to train the production agent. Management presents AI as a new source of opportunities, not a product upgrade, and says it is also using AI in its own operations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Embedded across banking solutions during FY2025-26, as stated at the July 2026 AGM",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Shareholders asked how much is spent on AI and what AI contributes to revenue; management gave no figure. The only related number is total R&D at about 10% of revenue in FY2025-26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no AI revenue, order, pricing or target, and management states it does not give guidance. There is nothing to size it against sales of ₹9,063 crore.",
+    "earnings_effect": "Not stated. A shareholder asked how AI would affect the margins of licence, maintenance and consulting revenue, and management did not answer that part.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the year, we further expanded our cloud services portfolio while continuing to embed AI capabilities across our banking solutions."
+     },
+     {
+      "doc": "T1",
+      "quote": "One of the most effective ways that we have deployed is to have another AI agent play the role of a bad actor in the laboratory."
+     },
+     {
+      "doc": "T1",
+      "quote": "But I think AI will make us more relevant and not less."
+     }
+    ],
+    "watch": "No revenue, customer count or pricing is disclosed for AI, and management itself acknowledged a shareholder's concern that AI simplifying complexity could make its products less important."
+   },
+   {
+    "name": "Cloud and subscription offerings",
+    "kind": "product",
+    "what": "The company sells its banking products as cloud and subscription services alongside on-premise licences. Management says the cloud portfolio was expanded during FY2025-26 and that the cloud business is growing. It is reported inside the product segment and not broken out.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; the portfolio was further expanded during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "A shareholder asked how much revenue comes from SaaS or cloud; management gave no figure and pointed to the annual report's revenue-by-stream disclosure, which is not among these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents say only that the cloud business is growing and sits within the product segment. No revenue, growth rate or target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our cloud business is growing, and it is reported as part of our product business segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "On license and cloud revenues, it includes on premise and subscription and cloud offerings, all three."
+     }
+    ],
+    "watch": "Without a separate cloud revenue figure, it cannot be told whether cloud is adding to sales or only replacing on-premise licence sales."
+   },
+   {
+    "name": "Customers outside banking (telecom and other industries)",
+    "kind": "customer_class",
+    "what": "Management says its cloud-native platforms are now being used outside traditional banking, and that it has done some work for telecom and other companies. This would be a customer class beyond the financial institutions the company has historically served. No customer, contract or revenue is named in these documents.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Not stated; described as already happening at the July 2026 AGM",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only a passing remark about work for telcos and other companies. There are no revenue, order or target figures.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In fact, our modern cloud-native platforms are already creating opportunities beyond the traditional banking."
+     },
+     {
+      "doc": "T1",
+      "quote": "And you would have seen that from some of our press releases, where do we do some work for telcos or some other companies."
+     }
+    ],
+    "watch": "This rests on one remark with no named customer or figure, so it may be a handful of small engagements."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-26",
+    "what": "Definitive agreement to license certain software products in perpetuity and provide transition services, personnel and related aspects; conditions precedent were fulfilled on 27 May 2026. The value is not stated in the filings provided.",
+    "customer": "An existing customer, a global bank headquartered in the USA (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "The Company and Oracle Corporation (ultimate holding company) have entered into a definitive agreement with an existing customer of the Company, a global bank headquartered in the USA (“Customer”) for a proposed transaction pursuant to which inter alia the Company will license to the Customer certain software products in perpetuity, provide certain transition services, personnel and related aspects (“Proposed Transaction”)."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Artificial intelligence is changing how banks run operations, manage risk and compliance, and serve customers; management sees this as widening demand for its products.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Artificial intelligence is already one of the most significant drivers of change."
+   },
+   {
+    "condition": "Bank customers have moved from experimenting with AI to embedding it in their core business.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Today, most of our leading customers are really thinking about how they embed AI into their core business, how do they deliver measurable business value with those tools, and how do they do so with the trust of their customers, with the trust of their regulators and their shareholders."
+   },
+   {
+    "condition": "Banking is highly regulated, so AI adoption depends on governance, auditability and data quality, which management says favours established vendors like itself.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Success in AI will depend not only on innovation, but also on governance, transparency, security, and frankly, the quality of the underlying data."
+   },
+   {
+    "condition": "Geopolitical developments, regulatory change and fast technology change create uncertainty in the global business environment.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Looking ahead, the global business environment continues to be shaped by geopolitical developments, evolving customer expectations, regulatory changes, and rapid technological advancements."
+   }
+  ],
+  "summary": "The one concrete new item is a large perpetual-licence transaction with an existing customer, a US-headquartered global bank, signed in March 2026 and completed in the April-June 2026 quarter. The company's filings here do not state its value; a shareholder mentioned $100 million, which management did not confirm. Sales of the last four quarters were ₹9,063 crore against ₹7,072 crore in the four before, but the documents do not say how much of that rise came from this deal, and latest-quarter growth was 6.6%. Because the deal replaces the existing licence, services and support agreements with that customer, it looks like a one-time sale, not a new recurring stream. Beyond that, management describes an AI-first product architecture with AI agents, a growing cloud business and early work for non-bank customers such as telcos, but gives no revenue, order or margin figure for any of them and states it gives no guidance. None of these can therefore be sized against total sales, and their effect on earnings is not stated. Also unresolved in these documents is a shareholder's AGM question about news that Oracle was selling a part of the company: management did not answer it, and the rumour-verification filing of the same day has no text here.",
+  "nothing_new_because": null
+ }
+}

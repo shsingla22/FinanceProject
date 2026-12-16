@@ -1,1810 +1,1950 @@
-# What is new — every company rated
+# What is new — company by company
 
-**1,254 companies** (the Nifty Total Market and the 1,250 largest by market value), judged on **15 Dec 2026**, the last day of prices. Built from *New*: "It takes something new to produce a startling advance in the price of a stock."
+**1,254 companies** (the Nifty Total Market and the 1,250 largest by market value), judged on **15 Dec 2026**. **144 were read by claude-fable-5-2**: every call transcript of the last year, the two latest presentations and the year's filings of each — to find what is genuinely new and how much it can add to the business. Built from *New*: "It takes something new to produce a startling advance in the price of a stock."
 
-## 1. What was looked for, and what was found
+The findings come first; the rating is at the end and is built from them.
 
-The document names three kinds of new — any one of them is "something new" — and two more things in its title:
+## 1. What was found
 
-| The document's point | How it is measured here | Companies |
-|---|---|---|
-| A new product that sells rapidly | launches told to the exchange; how much the company speaks of new products; scaled by the latest quarter's sales growth | 349 score 40 or more |
-| A new management | an appointment to the chief executive's seat after someone else left it; an open offer; a new chairman or CFO | 214 with a new chief executive; 167 more with an appointment and nobody seen leaving |
-| New industry conditions: shortages, price increases, a revolutionary technology | the company's documents that speak of them, halved when its margin is lower; the share of its industry that says so | 407 score 40 or more |
-| Newer companies | years since the shares were listed | 435 listed within 8 years |
-| New highs off properly formed chart bases | the ChartPattern skill's bases: a recent breakout holding at a new high, or a base forming | 10 with a recent breakout from a proper base; 4 with one forming |
-| A mammoth older company's new product may add little | among the 100 largest and listed over 15 years: the product score is halved | 74 |
+|  | Count |
+|---|---:|
+| Companies read | 144 |
+| … with at least one new thing | 142 |
+| … with a new thing that can reach 10% or more of sales | 83 |
+| … entering a business new to the company | 107 |
+| New things in all | 963 — new product 252, new business line 227, new capacity 144, new geography 75, acquisition 72, new technology 62, new kind of customer 60, partnership 42, order win 29 |
+| Companies with a stated order book | 29 |
+| Orders named; and those 5% or more of a year's sales | 328; 51 |
+| Joint ventures, partnerships, tie-ups and acquisitions | 557 |
+| Companies with a strong condition working for them | 85 |
 
-### 1.1 Ratings
+## 2. The largest new things
+
+New things already selling or with orders in hand, that can reach 10% or more of the company's sales; the highest points first (points: the size it can reach × how far along × how new to the company).
+
+| Company | Symbol | What is new | Kind | Stage | Size today | Can become | Why |
+|---|---|---|---|---|---|---|---|
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | Energy Solutions Platform (power aggregation, C&I supply and trading) | new business line | already significant | ₹3,800 cr (H1 FY27 (April-September 2026)) | over 25% of sales | Q2 FY27 platform revenue of over ₹2,000 crore is already about a fifth of the quarter's sales of ₹10,076 crore, on about 3,500 million units a quarter at an average realisation of about ₹5.75. Management expects volumes to rise as the 2,500 MW MSEDCL contract … |
+| [Adani Enterprises Ltd.](companies/ADANIENT.md) | ADANIENT | Copper smelter at Mundra (Kutch Copper) ramping up | new business line | already significant | ₹25,764 cr (H1 FY27 (April to September 2026), total income); 36% of sales | over 25% of sales | Copper was already about 36% of H1 FY27 total income (₹25,764 crore of ₹71,569 crore) with the plant at only 52-64% of its 500 KTPA capacity. Q2 FY27 copper income of ₹14,843 crore alone annualises to roughly ₹59,000 crore against trailing sales of ₹127,399 … |
+| [Adani Green Energy Ltd.](companies/ADANIGREEN.md) | ADANIGREEN | Battery energy storage (BESS) at Khavda | new business line | growing fast | no figure given | over 25% of sales | The documents give battery EBITDA, not revenue: 10,142 MWh at ₹0.25-0.30 crore per MWh is about ₹2,500-3,000 crore of EBITDA a year, or 17-20% of the last four quarters' sales of ₹14,809 crore. The 40-50 GWh target for FY29-30 would be four to five times … |
+| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | Apiqo Organics – industrial and fine chemicals | acquisition | already significant | ₹45 cr (Q1 FY27 (management's approximate figure)); 43.7% of sales; order book ₹125 cr | over 25% of sales | Apiqo was 43.7% of H1 FY27 consolidated revenue, and management guides ₹120–150 crore from it within FY27 group revenue of ₹380–400 crore (about 32–38%). A further 500–600 MTPA is being added there by Q1 FY28. |
+| [AURUM PROPTECH LIMITED](companies/AURUM.md) | AURUM | Housing.com acquisition (property listing marketplace) | acquisition | already significant | ₹301 cr (FY25 (Housing.com's own year, before acquisition)); orders ₹458 cr | over 25% of sales | Housing's stated FY25 revenue of ₹301–343 crore compares with Aurum's ₹478 crore of sales in the last four quarters, so it would be roughly 39–42% of the combined total before any growth. Management also targets another ₹100–150 crore of Housing revenue over … |
+| [BSE Ltd.](companies/BSE.md) | BSE | Sensex index options (equity derivatives relaunched May 2023) | new business line | already significant | ₹952 cr (Q2 FY27 (equity derivatives total revenue, from the presentation chart)); 66% of sales | over 25% of sales | It is already about two-thirds of quarterly operating revenue (about ₹952 crore of ₹1,433 crore in Q2 FY27), and total transaction charges were ₹2,456 crore of ₹2,999 crore in H1 FY27. Monthly contracts are only 2-3% of market volume and pricing is below the … |
+| [ONE POINT ONE SOL LTD](companies/ONEPOINT.md) | ONEPOINT | Netcom BCC acquisition (Costa Rica, Colombia, Panama) | acquisition | already significant | 50% of sales | over 25% of sales | Management said Netcom was roughly 50% of Q1 FY27 revenue of ₹158.3 crore, so it is already about half of sales. It has since won a USD 10.8 million four-year contract of its own. |
+| [Sun Pharmaceutical Industries Ltd.](companies/SUNPHARMA.md) | SUNPHARMA | Acquisition of Organon & Co. | acquisition | already significant | no figure given | over 25% of sales | Management put combined revenue at US$12.4 billion against Sun's own US$6.2 billion, so Organon is about half of the enlarged company's sales from the first full year. Organon itself was said to be growing only 1% to 2%. |
+| [AYM SYNTEX LIMITED](companies/AYMSYNTEX.md) | AYMSYNTEX | Replacing the last commodity textile yarns with specialised yarns | new product | already significant | no figure given | over 25% of sales | Management states that well more than half of sales already come from products and segments that did not exist in 2015, and three more lines are to be converted by FY2027-28. The incremental sales from those three lines are not stated. |
+| [Eternal Ltd.](companies/ETERNAL.md) | ETERNAL | Blinkit shift to owning inventory (1P model) | new business line | already significant | no figure given | over 25% of sales | Company sales rose from ₹31,995 crore to ₹77,956 crore, and the shareholder letters say the sharp increase is mainly due to the 1P shift in quick commerce. Goods sold by Blinkit are therefore already a large part of reported sales. |
+| [Granules India Ltd.](companies/GRANULES.md) | GRANULES | Complex generics, led by US controlled substances (ADHD) | new product | already significant | 33% of sales | over 25% of sales | Complex generics were already 33% of total revenue in FY26 and grew 45% in the first half of FY27 against 20% for the company. Management expects them to exceed 50% of formulations, which are 73% of sales. |
+| [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | Greaves Electric Mobility (Ampere electric two-wheelers and L5 three-wheelers) reaching scale | new business line | already significant | ₹680 cr (H1 FY27 (April-September 2026), GEML consolidated); 31.6% of sales | over 25% of sales | It is already about 32-35% of consolidated sales (₹680 crore of ₹2,150 crore in H1 FY27) and is growing at about 103% against 20% for the core businesses. Two-wheeler capacity of 4,80,000 units a year is only about 40% used. |
+| [GRM OVERSEAS LIMITED](companies/GRMOVER.md) | GRMOVER | India packaged-staples business under the 10X brand | new business line | already significant | ₹740 cr (FY26); 46% of sales | over 25% of sales | It was already 46% of FY26 revenue and ₹381 crore of ₹880 crore total income (about 43%) in H1 FY27. Management targets ₹2,000 crore of a ₹3,500 crore total in FY28, or 57%. |
+| [Infosys Ltd.](companies/INFY.md) | INFY | AI services revenue (Hexagon strategy, Topaz Fabric platform) | new business line | growing fast | ₹8,500 cr (Q3 FY26 annualised run-rate (when it was 5.5% of revenue)); 10.5% of sales | over 25% of sales | It is already 10.5% of revenue, up from 5.5% three quarters earlier, and grew 29% in the latest quarter, while total revenue is guided to grow only 1-2%. Even at a much slower pace it would pass a quarter of sales within three years. Management gives no … |
+| [Jio Financial Services Ltd.](companies/JIOFIN.md) | JIOFIN | Jio Credit (secured lending NBFC) | new business line | already significant | ₹900 cr (Q2 FY27 (interest income of Jio Credit)); 53% of sales | over 25% of sales | Jio Credit's interest income of Rs. 900 crore is already about 53% of the quarter's Rs. 1,699 crore consolidated income, and quarterly disbursements hit a record Rs. 13,135 crore. A further roughly Rs. 18,000 crore of equity from Bank of America is planned. |
+| [KROSS LIMITED](companies/KROSS.md) | KROSS | Single-piece extruded axle beam (India's first axle beam extrusion plant) | new technology | growing fast | no figure given | over 25% of sales | The trailer segment was ₹115 crore of ₹235 crore of Q2 FY27 sales (49%), axles are roughly 70% of the axle-suspension mix, and management intends to make all trailer axles by extrusion within one or two quarters. This mostly converts an existing product line … |
+| [KRSNAA DIAGNOSTICS LTD](companies/KRSNAA.md) | KRSNAA | Shift to cash-collection PPP contracts | new kind of customer | already significant | ₹400 cr (FY27 (management expectation, cash-based revenue including retail)); 38% of sales | over 25% of sales | Cash-based revenue is already 35-38% of the mix, and management expects 40-45% (about ₹400 crore) by the end of FY27, with an aspiration of 50% or more. |
+| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | Small-molecule CDMO moving into commercial supply | new business line | already significant | ₹1,710 cr (H1 FY27 (April-September 2026)); 40% of sales | over 25% of sales | It is already 40% of H1 FY27 sales (₹1,710 crore of ₹4,233 crore) and management targets at least 50% of revenue from CDMO by FY30. Management says it has visibility for the next 18 to 24 months. |
+| [Solar Industries India Ltd.](companies/SOLARINDS.md) | SOLARINDS | Defence business reaching scale | new business line | already significant | ₹1,935 cr (H1 FY27 (April to September 2026)); 27% of sales; order book ₹17,568 cr | over 25% of sales | Defence was already 29% of sales in Q2 FY27 (₹1,002 crore of ₹3,519 crore), and the ₹17,568 crore defence order book exceeds the last four quarters' total sales of ₹12,788 crore. If Omnia is consolidated, total sales roughly double and the defence share would … |
+| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | International push: Latin America, new African markets and EV exports | new geography | growing fast | ₹4,378 cr (Q2 FY27 (July-September 2026), total export revenue); 26% of sales | over 25% of sales | Exports as a whole are already about 26% of turnover and are growing faster in units (35%) than the company (27%), and management wants the share much higher. The contribution of the new markets and EV exports alone cannot be sized from the documents. |
+| [VEDANTA ALUMINIUM METAL L](companies/VAML.md) | VAML | Value-added products (billets, automotive alloys) taking over from ingots | new product | already significant | no figure given | over 25% of sales | Value-added products are already about 67% of tonnes sold (433 of 649 KT in Q2 FY27), and management targets a 90%+ mix after its projects are complete. |
+| [Bajaj Auto Ltd.](companies/BAJAJ-AUTO.md) | BAJAJ-AUTO | Electric vehicles: Chetak scooters and electric three-wheelers (WEGO) | new business line | already significant | ₹5,500 cr (First half of FY27 (April-September 2026), as stated by the CFO); 20% of sales | 10–25% of sales | Already over 20% of standalone revenue by management's statement, or ₹5,500 crore in a half-year (about ₹11,000 crore annualised, roughly 14% of ₹80,851 crore consolidated sales). Volumes are doubling, Chetak capacity is going up by a third and a new site is … |
+| [Bosch Ltd.](companies/BOSCHLTD.md) | BOSCHLTD | Bosch Chassis Systems India (RBIC) – Vehicle Motion: braking and safety systems | acquisition | already significant | ₹4,894 cr (FY2025-26 (full year, before acquisition)); 19.7% of sales | 10–25% of sales | RBIC already contributes about 20% of consolidated quarterly revenue (₹1,506 crore of ₹7,655 crore) and is growing at about the same rate as the rest of the company (27.9% against 28.6% standalone). Further upside from a two-wheeler ABS mandate for smaller … |
+| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | Semiconductor-equipment EMS for an anchor global customer | new kind of customer | growing fast | ₹85 cr (H1 FY27 (about ₹85-90 crore, an analyst's figure put to management on the November 2026 call and not contradicted)) | 10–25% of sales | The $45-50 million target is about ₹380-425 crore a year. Against trailing sales of ₹1,093 crore growing at management's 25-30% medium-term rate (about ₹2,100-2,400 crore in three years), that is roughly 16-20% of sales. |
+| [EMUDHRA LIMITED](companies/EMUDHRA.md) | EMUDHRA | Cryptas / PrimeSign (Europe) acquisition and cross-sell of eMudhra products | acquisition | already significant | ₹85 cr (FY26 (period since acquisition); Q1 FY27 ₹20 crore, Q2 FY27 about ₹30 crore); 12% of sales | 10–25% of sales | Cryptas did ₹85 crore in FY26 and management calls it roughly a ₹100 crore business, against ₹779 crore of trailing sales, which is about 11-13% already. Growth beyond that depends on cross-selling eMudhra software to Cryptas customers. |
+| [KRSNAA DIAGNOSTICS LTD](companies/KRSNAA.md) | KRSNAA | Retail (direct-to-consumer) diagnostics | new business line | growing fast | ₹24 cr (Q2 FY27); 9% of sales | 10–25% of sales | Retail is already about 9% of group revenue, and management's latest target is a higher-teens to 20-plus per cent share in two to three years. Earlier calls gave larger, longer-dated aspirations (25-30% in 3-5 years; 40-50% in five years), so the stated … |
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | Vayuastra loitering munition system | new product | first orders | orders ₹563 cr | over 25% of sales | The contract value of ₹563.35 crore is about 122% of trailing four-quarter sales of ₹462 crore. Even spread over three years it would be roughly 40% of current annual sales, before any repeat order. |
+| [PARAG MILK FOODS LTD.](companies/PARAGMILK.md) | PARAGMILK | New Age business: Avvatar whey protein and Pride of Cows | new business line | growing fast | ₹154 cr (Q2 FY27 (H1 FY27: ₹273 crore; FY26: about ₹360 crore)); 12% of sales | 10–25% of sales | It is already 12% of sales at ₹154 crore a quarter, an annual run rate above ₹600 crore against trailing sales of ₹4,144 crore, and is growing 71% against 23% for the company. Management targets 20% to 25% of revenue in three to five years. |
+| [RENAISSANCE GLOBAL LTD](companies/RGL.md) | RGL | Jean Dousset luxury lab-grown diamond brand and US boutique rollout | acquisition | growing fast | ₹100 cr (FY26, approximate (management: last year's sales were approximately INR100-odd crores); FY27 expected at ₹160-175 crore) | 10–25% of sales | FY27 sales of ₹160-175 crore were earned with only two stores open at the start of the year. Eight stores at ₹25-30 crore each is ₹200-240 crore from stores alone, before online sales and the six further stores management planned for FY28 on the August call. … |
+| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | EV suspension motors (predictive active suspension) | new product | growing fast | 7% of sales | 10–25% of sales | It is already about 7% of revenue in H1 FY27 and the fastest-growing product, and management said it may touch double digits of revenue next year. That depends on the single customer's models and on winning further carmakers. |
+| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | Railway business (acquired) and its new products | acquisition | already significant | 7% of sales; order book ₹1,300 cr | 10–25% of sales | The railway order book of ₹1,300 crore is to be executed largely within 12 months, against trailing sales of ₹5,295 crore. Non-automotive revenue rose from 9% in FY25 to 31% in the first nine months of FY26 after the acquisition. |
+| [TINNA RUBBER AND INFR LTD](companies/TINNARUBR.md) | TINNARUBR | Polymer Composites & Masterbatch (PCMB) – recycled plastics compounding | new business line | growing fast | ₹27 cr (H1 FY27 (April–September 2026)); 9% of sales | 10–25% of sales | Management targets at least ₹125 crore next year, against trailing sales of ₹609 crore and FY27 guidance of about ₹700 crore, which is roughly 13–20% of sales. The business is also to be housed in the new Andhra Pradesh complex. |
+| [NGL FINE CHEM LIMITED](companies/NGLFINE.md) | NGLFINE | Tarapur greenfield plant (Phase II commissioned September 2026) | new capacity | launched, still small | no figure given | over 25% of sales | Management states the new expansion can generate up to ₹350 crore (₹350-400 crore) of turnover within three to four years, against trailing sales of ₹575 crore. At that level it would be more than a third of a combined total of about ₹925 crore. |
+| [ABB India Ltd.](companies/ABB.md) | ABB | Data-centre demand (hyperscale and co-location) | new kind of customer | growing fast | no figure given | 10–25% of sales | Management puts data centres at 10-15% of the backlog in a steady state and 15-20% now, against a backlog of ₹12,927 crore and trailing sales of ₹13,904 crore. As the backlog converts over the next four to eight quarters, a similar share of sales follows. |
+| [Adani Green Energy Ltd.](companies/ADANIGREEN.md) | ADANIGREEN | Long-term sale of merchant capacity to Adani Energy Solutions (AESL) | new kind of customer | growing fast | no figure given | 10–25% of sales | At March 2026, 4.2 GW of the 19.3 GW operating portfolio was pure merchant capacity, about 22%, and AESL said about 4 GW is contracted from the company. That share of capacity is the best guide to share of sales, since no revenue figure is given. |
+| [Adani Ports and Special Economic Zone Ltd.](companies/ADANIPORTS.md) | ADANIPORTS | International ports (Australia, Colombo, Haifa) | new geography | already significant | ₹1,747 cr (Q1 FY27 (quarter ended June 30, 2026)); 16.1% of sales | 10–25% of sales | It was already about 16% of Q1 FY27 revenue (₹1,747 crore of ₹10,821 crore) and grew 71% in Q2 FY27 against 24% for the whole company. Part of that growth is the first-year effect of an acquisition, so I hold it in the 10-25% band, not above. |
+| [Adani Ports and Special Economic Zone Ltd.](companies/ADANIPORTS.md) | ADANIPORTS | Marine services (offshore vessels, European subsea, Argentina LNG) | new business line | growing fast | ₹901 cr (Q1 FY27 (quarter ended June 30, 2026)); 8.3% of sales | 10–25% of sales | Marine was about 8.3% of Q1 FY27 revenue and grew 67% against 19% for the company. If that gap persists even one more year it passes 10%, but the documents give no marine revenue target. |
+| [Adani Ports and Special Economic Zone Ltd.](companies/ADANIPORTS.md) | ADANIPORTS | Logistics: asset-light services and International Freight Network | new business line | growing fast | ₹1,121 cr (Q3 FY26 (quarter ended December 31, 2025)); 11.6% of sales | 10–25% of sales | Logistics was about 11.6% of Q3 FY26 revenue and grew 21% in Q2 FY27 against 24% for the company, so its share is roughly holding above 10%. |
+| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | Bizotic Lifescience – second API and intermediate site | acquisition | growing fast | ₹12 cr (Q1 FY27 (management's approximate figure)); 11.7% of sales | 10–25% of sales | Bizotic was 11.7% of H1 FY27 consolidated revenue, and about ₹60 crore is guided for FY27 against ₹380–400 crore for the group (about 15%). No expansion is planned there. |
+| [Anthem Biosciences Ltd.](companies/ANTHEM.md) | ANTHEM | Unit 3 (Neo Anthem) ramp-up: peptides, high-potent/oncology and pilot plant | new capacity | growing fast | no figure given | 10–25% of sales | Management's long-term revenue potential of about ₹650 crore is roughly 32% of trailing sales of ₹2,046 crore. With utilisation at 30-35% and FDA approval still pending, only part of that is reachable within three years on a growing sales base. |
+| [AURUM PROPTECH LIMITED](companies/AURUM.md) | AURUM | PropTiger (home-buying advisory and transaction business) | acquisition | growing fast | ₹30 cr (Q3 FY26 (October–December 2025)); orders ₹84 cr | 10–25% of sales | About ₹30 crore of revenue in its first full quarter was already roughly a quarter of group revenue then (₹104.8 crore). Against a group that now adds Housing's ₹300 crore plus, PropTiger at ₹120–170 crore a year would sit in the 10–25% band; the documents … |
+| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | Gold and Elite premium centres | new product | growing fast | no figure given | 10–25% of sales | Premium seats are 33,111 of about 164,000 operational seats (about 20%) and are priced about 35% above flagship, which at similar occupancy implies roughly a quarter of rental revenue, or about a fifth of total sales. With new supply tilted to premium the … |
+| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | Awfis Transform as a third-party design-and-build business | new business line | already significant | ₹149 cr (H1 FY27 (Q2 FY27: ₹75 crore)); 17% of sales; order book ₹220 cr | 10–25% of sales | FY27 guidance of ₹300+ crore against total guided revenue of over ₹1,800 crore is about 17%, and management said in February 2026 the mix should settle near 80-20. Transform is guided to grow about 20% against 23-25% for co-working, so its share should hold … |
+| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | Global capability centres (GCCs) as a customer class | new kind of customer | already significant | no figure given | 10–25% of sales | GCCs are about 24% of rental revenue, and co-working is about 83% of total sales, which implies up to roughly 20% of total sales today. The share has risen from 21% to 24% in three quarters. |
+| [Bajaj Auto Ltd.](companies/BAJAJ-AUTO.md) | BAJAJ-AUTO | Control of KTM (Bajaj Mobility AG, Austria) | acquisition | already significant | ₹7,526 cr (First half of calendar 2026 (EUR 701 million)) | 10–25% of sales | EUR 701 million in a half-year is about ₹7,500 crore, or roughly ₹15,000 crore annualised, which is about 18-19% of the ₹80,851 crore consolidated sales. |
+| [Britannia Industries Ltd.](companies/BRITANNIA.md) | BRITANNIA | E-commerce and quick commerce channel | new kind of customer | growing fast | 7% of sales | 10–25% of sales | Share has risen from 4% (FY25) to 6% (FY26) to about 7% (Q2 FY27), with growth last quantified at upwards of 50% against company growth of 13% in H1 FY27. Management spoke of the share moving to the early teens. |
+| [CAMLIN FINE SCIENCES LTD](companies/CAMLINFINE.md) | CAMLINFINE | Vanillin (Aroma segment) for the US and Europe | new business line | already significant | ₹239 cr (FY26 (Aroma segment); Rs 47.2 crore in Q2 FY27 and Rs 124.6 crore in H1 FY27); 14% of sales | 10–25% of sales | At 1,000 tonnes a quarter and $12, management's own arithmetic gives Aroma revenue of roughly Rs 112-117 crore a quarter (Rs 47 crore in Q2 plus Rs 65-70 crore), about Rs 450-470 crore a year. That is about 24% of the last four quarters' sales of Rs 1,877 … |
+| [Cummins India Ltd.](companies/CUMMINSIND.md) | CUMMINSIND | Data-centre backup gensets (high-horsepower, QSK60-based) | new kind of customer | already significant | no figure given | 10–25% of sales | Domestic power-generation sales over the last four quarters were about ₹5,095 crore (1,069 + 1,294 + 1,424 + 1,308). At 30-40% of that, data centres are roughly ₹1,500-2,000 crore, or about 12-16% of the ₹12,793 crore trailing sales. Management gives no … |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | Maritime Patrol Radar Systems order (₹563.45 crore) | order win | first orders | orders ₹563 cr | over 25% of sales | The order of ₹563.45 crore (including tax) is about 98% of trailing four-quarter sales of ₹572 crore; spread evenly over three years it would be about ₹188 crore a year, roughly a third of that sales figure. The filing gives no delivery period or follow-on … |
+| [EMUDHRA LIMITED](companies/EMUDHRA.md) | EMUDHRA | US product business (CertiNext certificate lifecycle management and private PKI) | new geography | growing fast | ₹81 cr (FY26) | 10–25% of sales | About ₹81 crore in FY26 is roughly 11% of FY26 income of ₹713 crore. If it grows at the 25%-30% management targeted while the company grows about 18%, it stays in the low-to-mid teens of sales three years out. |
+| [Granules India Ltd.](companies/GRANULES.md) | GRANULES | Europe as a fast-growing second market | new geography | growing fast | ₹802 cr (FY26); 15% of sales | 10–25% of sales | Europe is already 16% of quarterly sales and has been growing faster than the company (65% against 20% in the latest quarter); no target is stated. |
+| [HCL Technologies Ltd.](companies/HCLTECH.md) | HCLTECH | Advanced AI services (agentic AI, AI Factory, physical AI, custom silicon, AI advisory, AI IP) | new business line | growing fast | ₹1,862 cr (Quarter ended September 2026 ($219 million); annualised $876 million (about ₹7,446 crore)); 5.9% of sales | 10–25% of sales | Annualised revenue of $876 million is about 5.9% of annualised company revenue of roughly $14.9 billion. Compounding at management's 25% to 30% target for three years gives about $1.7 to $1.9 billion against company revenue growing 2.5% to 4%, which is … |
+| [ICICI Prudential Asset Management Company Ltd.](companies/ICICIAMC.md) | ICICIAMC | Alternates business (PMS and AIF across listed equity, private credit, real estate, private equity) | new business line | already significant | ₹134 cr (Q2 FY27 (quarter ended September 30, 2026), net operating revenue after distribution commission); 8.68% of sales | 10–25% of sales | Alternates are already 8.68% of net operating revenue and, on my gross arithmetic, about 16% of reported sales, because reported sales include commission passed on to distributors. With net revenue growing about 11% against 16% for the whole company, the … |
+| [INSECTICIDES (I) LTD](companies/INSECTICID.md) | INSECTICID | Kaeros Research (second brand and parallel distribution network) | new business line | growing fast | ₹114 cr (H1 FY27 (Kaeros total sales; of which brand gross turnover about ₹75 crore)) | 10–25% of sales | Management targets about ₹200 crore of Kaeros standalone sales in FY27, against ₹2,109 crore of trailing group sales (about 9.5%), and plans to double the brand business from ₹125 crore next year. In May 2026 management itself said Kaeros should contribute 5% … |
+| [Mahindra & Mahindra Ltd.](companies/M&M.md) | M&M | Electric Origin SUVs (BE 6, XEV 9e, XEV 9S) with charging network and Battery-as-a-Service | new business line | already significant | ₹6,831 cr (Q2 FY27 (quarter ended 30 September 2026)); 11.9% of sales | 10–25% of sales | It is already about 12% of consolidated revenue (₹6,831 crore of ₹57,553 crore in Q2 FY27) while capped at 8,000 units a month. Capacity rises 50% to 12,000 a month by February-March 2027, a new BEV is due by June 2027, and EV versions will come off the NU_IQ … |
+| [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | Alkop: new high-value aluminium parts for John Deere, Honeywell, Eaton, TACO Prestolite and others | new product | growing fast | ₹46 cr (H1 FY27 (FY26: 72.2)); 24.15% of sales; orders ₹30 cr | 10–25% of sales | The new parts are sized at about ₹30 crore (T3) to ₹50-60 crore a year (P1), roughly 8-17% of the last four quarters' ₹354 crore sales. The whole division, at a ₹125 crore target against ₹500 crore, would stay at about a quarter of sales. |
+| [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | North America export ramp: Allison Transmission and new Canadian/US accounts | new geography | growing fast | ₹100 cr (FY26, all exports (P1)); 33.62% of sales | 10–25% of sales | Allison's additional ₹2.5 crore a month is about ₹30 crore a year, and management cited ₹65-75 crore of potential additional business after the North America visit. Together that is roughly 15-25% of current sales, though the second figure is potential, not … |
+| [Nestle India Ltd.](companies/NESTLEIND.md) | NESTLEIND | Premium portfolio (KITKAT Delight, NESCAFÉ Roastery and cans, Pro Plan, NESPRESSO) | new product | already significant | 14% of sales | 10–25% of sales | It is already 14% of sales and growing about 500 basis points faster than the total. If that gap holds for three years, the share would move into the mid-to-high teens. |
+| [PARAG MILK FOODS LTD.](companies/PARAGMILK.md) | PARAGMILK | Value-added dairy ingredients: milk protein concentrate and lactose | new product | already significant | ₹197 cr (Q2 FY27 (H1 FY27: ₹338 crore)); 16% of sales | 10–25% of sales | The ingredients segment is already 15% to 16% of sales (₹338 crore of ₹2,185 crore in H1 FY27). No target is given, and management's stated aim is to raise the consumer share of the business, so the band rests on the current share only. |
+| [RENAISSANCE GLOBAL LTD](companies/RGL.md) | RGL | With Clarity digital-first fine jewellery brand | acquisition | already significant | ₹220 cr (current annual run rate / FY27 expectation) | 10–25% of sales | ₹220 crore growing at the stated mid-20s rate for three years is roughly ₹430 crore. That is a little over 10% of trailing sales of ₹3,210 crore, and more if customer-brand sales shrink as guided. It sits at the low end of the band. |
+| [SG FINSERVE LIMITED](companies/SGFIN.md) | SGFIN | Factoring and TReDS | new product | growing fast | no figure given | 10–25% of sales | Factoring is already about 15% of the loan book, and management says its yield is at par with or slightly above channel finance, so its share of income should be close to its share of the book. Management gives no separate factoring target. |
+| [Shriram Finance Ltd.](companies/SHRIRAMFIN.md) | SHRIRAMFIN | New-vehicle financing to retain upgrading customers | new kind of customer | growing fast | no figure given | 10–25% of sales | Management targets a new-vehicle book of around 30% plus of total loans in two to three years. Yields on new vehicles are 200 to 400 basis points lower than on used, so the share of interest income would be somewhat below the 30% share of the book. |
+| [Shriram Finance Ltd.](companies/SHRIRAMFIN.md) | SHRIRAMFIN | MSME lending rolled out across India | new geography | already significant | no figure given | 10–25% of sales | Management says MSME will move from around 15% of the portfolio to around 20% of the book, which puts it in the 10-25% band of income on any reasonable yield. |
+| [SKYWAYS AIR SERVICES LTD](companies/SKYWAYS.md) | SKYWAYS | Pharmaceutical logistics through the Odyssey Logistics acquisition | acquisition | already significant | ₹182 cr (Odyssey Logistics standalone, one quarter, as stated on the Q1 FY27 call); 23% of sales | 10–25% of sales | Pharmaceuticals were already about 23% of the business last year, and management expects the segment to keep consolidating rather than gave a higher target. |
+| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | EV traction motors and controllers for electric two- and three-wheelers | new product | already significant | 14% of sales; orders ₹700 cr | 10–25% of sales | Electric two/three-wheelers are already 14% of revenue and the business grew almost 50% in one quarter. Q2 FY27 added a further ₹700 crore of traction motor volumes and, read from the slide, ₹1,250 crore for an integrated motor controller. |
+| [TARSONS PRODUCTS LIMITED](companies/TARSONS.md) | TARSONS | New Panchla and Amta plants (roughly doubling revenue capacity) | new capacity | growing fast | 16.4% of sales | 10–25% of sales | Management targets 20-25% of standalone revenue from the two sites in FY28. Standalone was ₹186.4 crore of ₹233.9 crore consolidated in H1 FY27 (about 80%), so that is roughly 16-20% of total sales. Full potential of about ₹400 crore is expected only over 3-5 … |
+| [Tata Consultancy Services Ltd.](companies/TCS.md) | TCS | AI services revenue (AI-led business transformation and AI-led modernisation) | new business line | already significant | ₹29,689 cr (Annualized run-rate, quarter ended 30 September 2026 (Q2 FY27)); 10% of sales | 10–25% of sales | It is already just over 10% of revenue (US$3.1 billion annualized against quarterly revenue of US$7,642 million) and has roughly doubled from US$1.5 billion in about nine months. Management gives no target and warns the work is short-cycle and lumpy, so the … |
+| [Torrent Pharmaceuticals Ltd.](companies/TORNTPHARM.md) | TORNTPHARM | Acquisition and merger of J.B. Chemicals & Pharmaceuticals | acquisition | already significant | no figure given | 10–25% of sales | This band is my inference, not a company figure. Total revenue growth was 18% in Q3 FY26 (before control) and 42% in Q4 FY26 (₹4,197 crore against ₹2,959 crore), then 50.8% in the September 2026 quarter (₹4,979 crore); if the roughly 30 points of extra growth … |
+| [Trent Ltd.](companies/TRENT.md) | TRENT | Emerging categories: beauty and personal care, innerwear, footwear | new product | already significant | 21% of sales | 10–25% of sales | The categories already contribute over 21% of revenues, and the share was the same 'over 21%' in Q1 FY27 and Q2 FY27, so they are growing roughly in line with the company. No target is given that would take them above 25%. |
+| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | Electric two-wheelers (iQube and the newer Orbiter) | new product | growing fast | ₹1,780 cr (Q1 FY27 (April-June 2026), total EV revenue); 12.8% of sales | 10–25% of sales | EV revenue of about ₹1,780 crore in Q1 FY27 annualises to roughly ₹7,100 crore, about 11% of the ₹65,579 crore trailing consolidated sales. Units are growing 86-129% and monthly capacity is going from 60,000-65,000 to about 80,000. |
+| [VIDHI SPCLTY F INGRDNTS L](companies/VIDHIING.md) | VIDHIING | Higher-value colours in the existing portfolio (drug and cosmetic dyes, fluorescent, solvent and salt-free dyes, co-blended lakes) | new product | growing fast | 5% of sales | 10–25% of sales | Management guides to 10-12% or more of the product mix in FY2026-27 from about 5%, and earlier voiced a 50% ambition. No rupee revenue is given. |
+| [UltraTech Cement Ltd.](companies/ULTRACEMCO.md) | ULTRACEMCO | Ultravolt wires and cables | new business line | launched, still small | no figure given | 10–25% of sales | The ₹10,000 crore target is about 10.5% of trailing sales of ₹95,572 crore; the ₹16,000-18,000 crore figure at current copper prices is about 17-19%. Both are at full ramp-up, which management places around fiscal 2028, and the cement business will also have … |
+| [Anthem Biosciences Ltd.](companies/ANTHEM.md) | ANTHEM | Five newly commercialised customer molecules (15 commercial, up from 10 at IPO) | new product | launched, still small | 8.5% of sales | 10–25% of sales | Four of the five already gave 8-9% of FY26 revenue from launch quantities, and management says FY27 orders for them are higher. Management says average revenue per new molecule should be similar to the older ones (ten older molecules gave roughly 51-52% of … |
+| [AURUM PROPTECH LIMITED](companies/AURUM.md) | AURUM | KuberX home-loan origination | new business line | launched, still small | ₹4 cr (Q2 FY27, whole Capital segment); 3% of sales | 10–25% of sales | At the stated 1–1.2% commission, the current ₹2,400 crore run rate implies about ₹24–29 crore of revenue a year, and the ₹25,000 crore target implies ₹250–300 crore. That is this reading's arithmetic on stated figures, not a company forecast; even a partial … |
+| [EPACK DURABLE LIMITED](companies/EPACK.md) | EPACK | Hisense manufacturing tie-up and dedicated Sri City plant (EMTPL) | partnership | launched, still small | ₹90 cr (H1 FY27 (April-September 2026), approximate figure given on the call); 6.8% of sales | 10–25% of sales | Management's target of ₹8,000 crore cumulative over five years averages ₹1,600 crore a year, which would be well over 25% of today's ₹2,344 crore of sales. Against that, actual revenue is running at about ₹90 crore a half-year (about 7% of sales), so I place … |
+| [PNGS REVA DIAMOND JEWEL L](companies/PNGSREVA.md) | PNGSREVA | Company-owned exclusive brand outlets (EBO / COCO stores) | new business line | launched, still small | ₹6 cr (Wakad store alone, its first year, September 2025 to September 2026) | 10–25% of sales | Fifteen stores at the stated ₹9-10 crore each is ₹135-150 crore, against ₹521 crore of sales in the last four quarters, and the SIS base is itself guided to grow 35-40%. Management's own figure is that EBOs reach 20% to 25% of sales in two to three years. |
+| [SAKSOFT LIMITED](companies/SAKSOFT.md) | SAKSOFT | AI-first delivery and the shift to outcome-based contracts | new technology | launched, still small | 10% of sales | 10–25% of sales | Outcome-based work was put at about 10% of revenue in May 2026 and management says it is increasing, with the rest still billed on time and material. No target share is stated, so the band rests only on the 10% starting point and the stated direction. |
+| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | Three new marquee EMS customers (rail tier-1, German industrial OEM, Middle East drone maker) | new kind of customer | first orders | no figure given | 10–25% of sales | Three customers at $10 million or more each is about ₹255 crore a year. Against about ₹2,100-2,400 crore of sales three years out at the guided 25-30% growth, that is roughly 11-12%, at the low end of the band and only if all three ramp fully. |
+| [Divi's Laboratories Ltd.](companies/DIVISLAB.md) | DIVISLAB | Three dedicated custom synthesis projects backed by long-term supply commitments | new capacity | first orders | no figure given | 10–25% of sales | This band is my arithmetic, not management guidance: about ₹2,000 crore of dedicated capex at the company-wide asset turn of about 1.5 that management cited would be roughly ₹3,000 crore, against trailing sales of ₹12,191 crore. Management has not said the … |
+| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | LCA Tejas Mk-1A fighter: first deliveries and the 97-aircraft follow-on order | new product | first orders | no figure given | 10–25% of sales | Management plans about 20 deliveries a year against 180 aircraft on order and says the manufacturing-to-ROH mix will move from about 30:70 to about 50:50. Using the analyst's unconfirmed ₹48,000 crore for 83 aircraft (about ₹580 crore each), 20 a year would … |
+
+*The first 80 of 81; all are in `_new_things.csv`.*
+
+## 3. Entering something new — early
+
+Businesses, markets and technologies new to the company that are announced, being built, or at first orders: small today, and the place where a company's shape changes.
+
+| Company | Symbol | What it is entering | Stage | Figures given | Can become | Not yet proven |
+|---|---|---|---|---|---|---|
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | Vayuastra loitering munition system | first orders | orders ₹563 cr | over 25% of sales | Nibe is the second (L2) vendor on a first production contract and the documents show no delivery timeline, margin or follow-on order; the latest quarter's sales of ₹80 crore do not yet show it. |
+| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | Anlon Medicos (formerly Remember India Health Links) – finished dosage formulations | being built | ₹1 cr (FY25, before acquisition) | 10–25% of sales | The acquired company had under ₹1 crore of sales, the start has already been delayed by regulatory re-registration, and Anlon has no track record selling finished medicines. |
+| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | Loxoprofen topical gel for India | being built | no figure given | 10–25% of sales | There is no approval yet, and a pan-India consumer brand needs marketing and distribution the company has never built. |
+| [NDR AUTO COMPONENTS LTD](companies/NDRAUTO.md) | NDRAUTO | Joint venture with DYA (Korea) for complete seats for Kia and Hyundai | announced | no figure given | over 25% of sales | No order has been won; the whole ₹800-1,000 crore depends on Kia awarding new-model seat business by mid-2027 and on production starting on time in FY31. |
+| [TARSONS PRODUCTS LIMITED](companies/TARSONS.md) | TARSONS | Cell culture consumables (flasks, plates, dishes) made at Panchla | being built | no figure given | 5–10% of sales | Customers are very sticky to incumbent multinational brands, no customer validation is confirmed, and the commissioning date has already slipped several times. |
+| [Bharat Heavy Electricals Ltd.](companies/BHEL.md) | BHEL | Coal gasification (coal-to-chemicals) EPC | first orders | orders ₹8,288 cr | 2–5% of sales | The technology has not been run at commercial scale, the only customer is BHEL's own joint venture, and no order from an outside customer is disclosed. |
+| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | Robotics and Physical AI vertical | first orders | order book ₹900 cr | 2–5% of sales | Revenue is not yet disclosed, management cannot say when the business inflects, and product generations in robotics change faster than in autos, so order life is uncertain. |
+| [Bharat Electronics Ltd.](companies/BEL.md) | BEL | Civil cybersecurity and secure data centres | first orders | order book ₹450 cr | 2–5% of sales | Orders so far are a few hundred crore against a ₹1,000 crore aim, the C-DAC tie-up is still under discussion, and full-year guidance still puts non-defence at only about 10% of business. |
+| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | Tactical air navigation systems for warships (with GRSE and Indra) | first orders | orders ₹80 cr | 2–5% of sales | The technology comes from a European partner and the ₹500 crore is an estimate of the opportunity, not booked orders; only about ₹80 crore has been ordered so far. |
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | Nibe Space: GIS survey and mapping for a state power utility | first orders | orders ₹25 cr | 2–5% of sales | These are small one-off survey contracts, and nothing in the documents shows satellite or space hardware revenue. |
+| [EMUDHRA LIMITED](companies/EMUDHRA.md) | EMUDHRA | PrivaTrust data privacy and consent platform (India DPDP Act) | first orders | no figure given | 2–5% of sales | Only one deal is won so far, management says the consent layer is already commoditised with many players, and the 40-50 client aim is a target rather than an order book. |
+| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | Anlon Medicare – surgical implants and medical devices | announced | no figure given | 5–10% of sales | This is a different manufacturing technology and regulatory path with no plant, product approval or customer yet. |
+| [Adani Green Energy Ltd.](companies/ADANIGREEN.md) | ADANIGREEN | Pumped hydro storage (Chitravathi and Assam) | being built | no figure given | 2–5% of sales | Chitravathi is still uncontracted, and the Assam projects are long-gestation construction with no commissioning date given. |
+| [Hindalco Industries Ltd.](companies/HINDALCO.md) | HINDALCO | Copper and e-waste recycling plant (Pakhajan, 50 kt) | being built | no figure given | 2–5% of sales | The plant has not started, the date has already moved from August to December 2026, and the documents do not say whether its copper adds to sales volumes. |
+| [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | Railway brake products (Indian Railways) | being built | ₹0 cr (to date (management said in May 2026 it was doing zero railway business)) | 2–5% of sales | The dynamometer has slipped by more than a year, no railway order exists, and management itself says it does not know how much business the railways will offer at first. |
+| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | BTS exports: electronic warfare subsystem for a global OEM | first orders | orders ₹30 cr | cannot be sized from the documents | Foreign defence customers usually keep subsystem IP in-country, so one ₹30 crore order does not yet prove a repeatable export business. |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | 25-year round-the-clock supply contracts with state distribution companies (MSEDCL, WBSEDCL) | first orders | no figure given | cannot be sized from the documents | Only about half the MSEDCL supply was sourced at the time of the call, thermal capacity still had to be tied up, and the WBSEDCL award is a letter of award, not yet a signed agreement. |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | Data centres as a customer class | first orders | no figure given | cannot be sized from the documents | Nothing beyond one small contract is signed, so this remains a discussion pipeline. |
+| [Adani Enterprises Ltd.](companies/ADANIENT.md) | ADANIENT | Hyperscale data centres (AdaniConneX, 50% joint venture) | first orders | no figure given | cannot be sized from the documents | Operating capacity is under 8% of tied-up capacity, so almost all of it still has to be built and funded, and the customers and contract values are not named. |
+| [Bosch Ltd.](companies/BOSCHLTD.md) | BOSCHLTD | E-axle joint venture with Tata AutoComp (Puremotion Mobility Private Limited) | first orders | no figure given | cannot be sized from the documents | Electric-vehicle volumes in India are small, no order size has been disclosed, and production has not started. |
+| [Bharat Petroleum Corporation Ltd.](companies/BPCL.md) | BPCL | Green hydrogen through NeuEN Green Energy (JV with Sembcorp) | first orders | no figure given | cannot be sized from the documents | This is one contract with no stated value, and nothing in the documents shows the plant built or hydrogen delivered. |
+| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | Standalone battery storage plant, Telangana | first orders | no figure given | cannot be sized from the documents | It is a single award with the agreement still to be signed, and the company has no stated record of operating storage. |
+| [HINDUJA GLOBAL SOLS. LTD.](companies/HGS.md) | HGS | Rackspace Technology three-year engineering engagement (sovereign AI infrastructure services) | first orders | no figure given | cannot be sized from the documents | No contract value or ramp schedule is disclosed, and growth depends on enterprises actually moving AI workloads to dedicated infrastructure. |
+| [HINDUJA GLOBAL SOLS. LTD.](companies/HGS.md) | HGS | Middle East entry (HGS MENA IT Consulting L.L.C, Dubai) | first orders | no figure given | cannot be sized from the documents | One client in a new market with no disclosed revenue is a start, not a business. |
+| [Larsen & Toubro Ltd.](companies/LT.md) | LT | Offshore wind (TenneT 2 GW framework agreement) | first orders | no figure given | cannot be sized from the documents | A framework agreement is not the same as firm call-off orders, and the documents give no value, schedule or margin for it. |
+| [Pidilite Industries Ltd.](companies/PIDILITIND.md) | PIDILITIND | Adhesives for electronics, EV/auto and footwear manufacturing | first orders | no figure given | cannot be sized from the documents | Customer approval cycles are long and no large order has been reported. |
+| [Hitachi Energy India Ltd.](companies/POWERINDIA.md) | POWERINDIA | Battery energy storage systems (BESS) - first order | first orders | no figure given | cannot be sized from the documents | Only one order has been won, nothing has been executed yet, and key content is still imported, so both volume and margin are unproven. |
+| [SILVER TOUCH TECHNO LTD](companies/SILVERTUC.md) | SILVERTUC | Ai4Pharma Tech Ltd (AI compliance software for pharma plants) | first orders | no figure given | cannot be sized from the documents | No customer names, signed plant numbers or revenue have been disclosed, and the claim that no similar product exists is management's own. |
+| [Tech Mahindra Ltd.](companies/TECHM.md) | TECHM | Domain-specific and sovereign AI models (Indus, telecom small language models) | first orders | no figure given | cannot be sized from the documents | It is unproven that clients will pay meaningfully for the company's own models rather than using frontier models directly. |
+| [Wipro Ltd.](companies/WIPRO.md) | WIPRO | AI-Native Business & Platforms Unit | first orders | no figure given | cannot be sized from the documents | No revenue is disclosed, so the claims of traction and nonlinear growth cannot be checked, while the cost is already visible in margins below the target band. |
+| [Wipro Ltd.](companies/WIPRO.md) | WIPRO | New AI services: AI data centers, AI foundry, physical AI, AI devices, frontier-model operations | first orders | no figure given | cannot be sized from the documents | Overall revenue is flat, so these services are not yet large enough to offset the squeeze on traditional work, and their size is undisclosed. |
+| [Bharat Electronics Ltd.](companies/BEL.md) | BEL | HAMMER joint venture with Safran | announced | orders ₹2,500 cr | 2–5% of sales | The joint venture needs approvals from both countries, the order is not yet placed, and how revenue will be shared between the venture and BEL is not stated. |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | District cooling | being built | no figure given | cannot be sized from the documents | There is no revenue or financial disclosure at all, and management itself places the pick-up 4 to 5 years away. |
+| [Adani Enterprises Ltd.](companies/ADANIENT.md) | ADANIENT | PVC project | being built | no figure given | cannot be sized from the documents | More than ₹16,000 crore has been spent with no stated commissioning date or capacity. |
+| [Adani Power Ltd.](companies/ADANIPOWER.md) | ADANIPOWER | Hydropower in Bhutan with Druk Green Power (Wangchhu 570 MW, Chamkharchhu 770 MW) | being built | no figure given | cannot be sized from the documents | Nothing is built, no power sale agreement or tariff exists, and the company is the minority partner. |
+| [Anthem Biosciences Ltd.](companies/ANTHEM.md) | ANTHEM | Microbial biosimilar drug substance for a US customer | being built | no figure given | cannot be sized from the documents | Revenue depends on the regulator approving Anthem as a new manufacturing site, and the size of the business is undisclosed. |
+| [AURUM PROPTECH LIMITED](companies/AURUM.md) | AURUM | SM REIT investment platform | being built | no figure given | cannot be sized from the documents | More than a year after registration there is still no product, and management has said its hands are full with the Housing.com integration. |
+| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | Frame by Awfis (furniture) | being built | no figure given | cannot be sized from the documents | There is no stated external revenue yet, and its absence from the last two calls leaves progress unconfirmed. |
+| [Bharat Electronics Ltd.](companies/BEL.md) | BEL | Entry into missiles: integration, seekers and DRDO production partnerships | being built | no figure given | cannot be sized from the documents | No missile production order exists yet, BDL remains the established missile maker, and the government is opening missile programmes to private companies as well. |
+| [Bharat Electronics Ltd.](companies/BEL.md) | BEL | AMCA fighter aircraft bid with L&T | being built | no figure given | cannot be sized from the documents | Three consortia are bidding and the result is unknown; a win covers only prototype development, not series production. |
+| [Bharat Heavy Electricals Ltd.](companies/BHEL.md) | BHEL | Kavach train-collision-avoidance signalling | being built | no figure given | cannot be sized from the documents | The prototype is not yet certified, and commercial orders depend on certification and on winning tenders in a segment where BHEL has no track record. |
+| [Bharat Heavy Electricals Ltd.](companies/BHEL.md) | BHEL | Green hydrogen electrolysers | being built | no figure given | cannot be sized from the documents | BHEL's own systems are far from megawatt scale and the terms of the two collaborations are marked confidential. |
+| [Bosch Ltd.](companies/BOSCHLTD.md) | BOSCHLTD | Commercial-vehicle air systems joint venture with Brakes India and Wheels India (TSF Group) | being built | no figure given | cannot be sized from the documents | There is no confirmed customer order yet and series production is not expected before 2028. |
+| [CG Power and Industrial Solutions Ltd.](companies/CGPOWER.md) | CGPOWER | Axiro Semiconductor: chip design and power-semiconductor investments | being built | no figure given | cannot be sized from the documents | These are early investments with no stated revenue or product, and nothing shows when or whether they will sell anything. |
+| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | Coal gasification and coal-to-chemicals | being built | no figure given | cannot be sized from the documents | Nothing is built, the two 2026 MoUs are non-binding feasibility studies, and the documents say nothing about project returns. |
+| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | Critical minerals overseas (lithium, copper, nickel) | being built | no figure given | cannot be sized from the documents | So far there are only shell companies and a non-binding MoU; no mine, stake or offtake has been secured. |
+| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | Power generation joint venture with Damodar Valley Corporation | being built | no figure given | cannot be sized from the documents | Only the company has been formed; project size, funding and timeline are not disclosed in what is readable. |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | ELTX Systems joint venture with ELTA Systems – radar manufacturing facility in Tamil Nadu | being built | no figure given | cannot be sized from the documents | The MoUs are non-binding, the plant is only at ground-breaking, and no orders, capacity, investment size or timeline for ELTX are disclosed. |
+| [Eternal Ltd.](companies/ETERNAL.md) | ETERNAL | dark.ai | being built | no figure given | cannot be sized from the documents | It is not launched, not priced and has no customers, and management itself says no one has a right to win in this market. |
+| [Granules India Ltd.](companies/GRANULES.md) | GRANULES | Oligonucleotides and ADC capabilities in the CDMO platform | being built | no figure given | cannot be sized from the documents | This is a hiring-stage effort with no capacity or customers yet, in a field where others are established. |
+| [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | Battery energy storage systems (pilot) | being built | no figure given | cannot be sized from the documents | Commercial viability is unproven and the latest call gave no update. |
+| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | Small Satellite Launch Vehicle (SSLV) manufacturing licence | being built | no figure given | cannot be sized from the documents | The licence is non-exclusive and no launch customers or orders are stated. |
+| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | Civil aero-engine parts for Safran's LEAP engine | being built | no figure given | cannot be sized from the documents | The documents show only a signed agreement; there is no evidence yet of production or sales. |
+| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | Unmanned aircraft: CATS Warrior and rotary UAV | being built | no figure given | cannot be sized from the documents | These are prototypes with no flight yet and no customer order. |
+| [HCL Technologies Ltd.](companies/HCLTECH.md) | HCLTECH | Own AI data centre business in India (sovereign, full-stack AI) | being built | no figure given | cannot be sized from the documents | This is a capital-heavy business new to an asset-light services company; client commitments are still under discussion and returns depend on GPU demand holding when the capacity comes on line. |
+| [HCL Technologies Ltd.](companies/HCLTECH.md) | HCLTECH | Sarvam AI stake and sovereign AI / small language model services | being built | no figure given | cannot be sized from the documents | It is a minority stake in an early-stage company and no customer or revenue from sovereign AI has been disclosed. |
+| [Hindustan Zinc Ltd.](companies/HINDZINC.md) | HINDZINC | 510 KTPA DAP fertilizer plant at Chanderiya | being built | no figure given | cannot be sized from the documents | Environmental clearance and other regulatory approvals for the fertilizer section were still pending in July 2026, and sulphuric acid diverted to it currently sells at very high prices. |
+| [I G PETROCHEMICALS LTD](companies/IGPL.md) | IGPL | Compressed Biogas (CBG) project | being built | no figure given | cannot be sized from the documents | The plant had not started production as of the latest presentation, and its size, economics and buyers are not disclosed. |
+| [InterGlobe Aviation Ltd.](companies/INDIGO.md) | INDIGO | Wide-body long-haul (A350 order; leased Boeing 787 operation now ended) | being built | no figure given | cannot be sized from the documents | The trial was stopped after about 16 months because it did not pay at current fuel prices, so the profitability of long-haul wide-body flying is unproven and Airbus delivery delays are acknowledged. |
+| [INSECTICIDES (I) LTD](companies/INSECTICID.md) | INSECTICID | First in-house discovered molecule from the OAT Agrio joint venture | being built | no figure given | cannot be sized from the documents | The launch has slipped from 2027 to some time in the next fiscal year, the registration application has not yet been filed, and regulatory timing is outside the company's control. |
+| [Jio Financial Services Ltd.](companies/JIOFIN.md) | JIOFIN | Jio Allianz General Insurance (general and health insurance) | being built | no figure given | cannot be sized from the documents | The licence to operate has not yet been received, and the life insurance venture has no binding agreement. |
+| [Jio Financial Services Ltd.](companies/JIOFIN.md) | JIOFIN | Jio Alternative Investment Manager (alternative investment fund) | being built | no figure given | cannot be sized from the documents | No fund has been set up and the calls do not mention it. |
+| [KROSS LIMITED](companies/KROSS.md) | KROSS | Seamless tube plant (backward integration, later outside sales) | being built | no figure given | cannot be sized from the documents | The plant has not yet produced a tube, some equipment was still in transit in October 2026, outside customers are unnamed, and the saving depends on volatile tube prices. |
+| [Larsen & Toubro Ltd.](companies/LT.md) | LT | Semiconductor products (L&T Semiconductor Technologies) | being built | no figure given | cannot be sized from the documents | The filings show products unveiled, not customers or sales, so commercial demand is unproven. |
+| [Larsen & Toubro Ltd.](companies/LT.md) | LT | Green hydrogen and green ammonia (Panipat plant, Torrent Power JV, ITOCHU) | being built | no figure given | cannot be sized from the documents | The plant is still to be built and the documents give no cost, completion date or returns. |
+| [Mahindra & Mahindra Ltd.](companies/M&M.md) | M&M | Life insurance joint venture with Manulife | being built | no figure given | cannot be sized from the documents | The business has not started and the documents give no sign of when it will sell a policy or how much capital it will absorb. |
+| [NGL FINE CHEM LIMITED](companies/NGLFINE.md) | NGLFINE | Entry into the US animal health API market (first USFDA filings) | being built | ₹0 cr (Q2 FY27 (USA 0% of sales)); 0% of sales | cannot be sized from the documents | This would be the company's first USFDA inspection, its timing rests with the regulator, and the audit trigger depends on a single sponsor customer; earlier timelines have already slipped. |
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | Shirdi Defence Manufacturing Complex (155mm shells, TNT and RDX) | being built | no figure given | cannot be sized from the documents | Shareholders were asked to approve related-party dealings of up to ₹336 crore each with promoter-group companies Global Munition Limited and Globe Forge Limited, so part of the ammunition economics … |
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | Firearms manufacturing licence (subsidiary Nibe Defence and Aerospace) | being built | no figure given | cannot be sized from the documents | A licence is permission, not business; no plant, product or customer for firearms is disclosed. |
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | Naval systems (Nibe Meson Naval and Naval Group MoU) | being built | no figure given | cannot be sized from the documents | An MoU is a framework with no committed work, and it is signed at Nibe Group level, so the listed company's share of any business is not defined. |
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | Bio-CNG and hydrogen fuel plant | being built | no figure given | cannot be sized from the documents | A single unexplained sentence; it is not clear this is a commercial business at all. |
+| [NTPC Ltd.](companies/NTPC.md) | NTPC | Coal gasification to synthetic natural gas | being built | no figure given | cannot be sized from the documents | It is a proposal under an incentive scheme; no award, technology choice or plant order is reported. |
+| [NTPC Ltd.](companies/NTPC.md) | NTPC | Green hydrogen and green chemicals (Pudimadaka hub, green ammonia) | being built | no figure given | cannot be sized from the documents | An analyst called the green ammonia bid aggressive, and management concedes hydrogen is not yet commercial. |
+| [Punjab National Bank](companies/PNB.md) | PNB | Wealth management services | being built | no figure given | cannot be sized from the documents | It has not started and the documents give no plan, team or target for it. |
+| [Reliance Industries Ltd.](companies/RELIANCE.md) | RELIANCE | New Energy giga complex (solar, batteries, Kutch renewable power, green fuels) | being built | no figure given | cannot be sized from the documents | As of October 2026 the first module had not yet been installed at Kutch, the upstream plants (polysilicon, ingot, wafer, glass) and battery cells were still to be commissioned, and no revenue or … |
+| [Reliance Industries Ltd.](companies/RELIANCE.md) | RELIANCE | AI data centres at Jamnagar (Meta and own capacity) | being built | no figure given | cannot be sized from the documents | Nothing is commissioned yet and the economics are undisclosed. |
+| [State Bank of India](companies/SBIN.md) | SBIN | Collections vertical to open self-employed and professional borrowers | being built | no figure given | cannot be sized from the documents | Nothing has been lent to the new segment yet, and unsecured lending to self-employed borrowers carries higher credit and reputational risk than SBI's salaried book. |
+| [SG FINSERVE LIMITED](companies/SGFIN.md) | SGFIN | Category III Alternative Investment Fund (asset management subsidiary) | being built | no figure given | cannot be sized from the documents | The CEO says neither he nor his team has the capability to run an AIF, and no investment team has been hired or money raised. |
+| [SG FINSERVE LIMITED](companies/SGFIN.md) | SGFIN | Insurance broking subsidiary | being built | no figure given | cannot be sized from the documents | The licence is not yet in hand and nothing has been sold. |
+| [Shriram Finance Ltd.](companies/SHRIRAMFIN.md) | SHRIRAMFIN | Primary dealer business (Shriram Gilts Limited) | being built | ₹13 cr (Half-year to 30 September 2026 (subsidiary's total income, before any primary dealer business is confirmed as started)) | cannot be sized from the documents | Approval is only in-principle and conditional, and management has never discussed the business on a call, so its scale and purpose are unknown. |
+
+*The first 80 of 146; all are in `_new_things.csv`.*
+
+## 4. Themes across companies
+
+Not drawn in this run.
+
+## 5. Orders against the size of the company
+
+### 5.1 Orders that are large for the company
+
+Orders of the last year worth 5% or more of the company's sales of the last four quarters; the largest against sales first.
+
+| Company | Symbol | Order | Customer | Value | Of a year's sales | Of the order book | A new segment? |
+|---|---|---|---|---|---:|---:|---|
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | Supply of 30 sets of loiter munition system (300 loiter munitions) with test equipment and accessories, Buy (Indian) category, fast-track procurement; value inclusive of taxes and … | Indian Army, Ministry of Defence, Government of India | ₹563 cr | 122% | — | yes |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | Manufacture and supply of Maritime Patrol Radar Systems for airborne application; value includes tax. The filing does not say whether this is a new segment. | Domestic customer (unnamed) | ₹563 cr | 99% | — |  |
+| [RICO AUTO INDUSTRIES LTD](companies/RICOAUTO.md) | RICOAUTO | New orders of about ₹2,500 crore over a five-year programme life across transmission, braking, engine and EV-related parts; customers named on the same call include Toyota, Maruti … | Toyota, Maruti Suzuki, Hero, Bosch, Cummins, Knorr-Bremse | ₹2,500 cr | 86% | — |  |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | Export order for supply of electronic kits, part of total intimated orders of ₹431.83 crore. | Export customer (unnamed) | ₹409 cr | 72% | — |  |
+| [NUCLEUS SOFTWARE EXPORTS](companies/NUCLEUS.md) | NUCLEUS | Order bookings of more than ₹600 crore in the quarter ended March 2026, the largest quarter of order intake the company has reported; mostly India, with one US order. Not a single … | — | ₹600 cr | 68% | 46% |  |
+| [Power Grid Corporation of India Ltd.](companies/POWERGRID.md) | POWERGRID | Leh 7.5 GW renewable evacuation transmission scheme allotted under the regulated tariff mechanism; value is the NCT estimated project cost, not a tariff | Ministry of Power (conveyed through CTUIL) | ₹31,428 cr | 66% | 14% |  |
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | Manufacturing and supply of ground equipment, accessories and ammunition for the Universal Rocket Launcher System; value inclusive of taxes and duties | Indian Army, Ministry of Defence, Government of India | ₹293 cr | 63% | — |  |
+| [INDIAN HUME PIPE CO. LTD.](companies/INDIANHUME.md) | INDIANHUME | Design and build of a Narmada-based water supply project for 275 villages in Barmer district under the JICA-funded Rajasthan Rural Water Supply & Fluorosis Mitigation Project … | Public Health Engineering Department, Government of Rajasthan | ₹739 cr | 60% | 18% |  |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | Khavda Phase-V Part C: 2,500 MW HVDC system from KPS III to South Olpad (about 1,200 ckm), won through tariff-based competitive bidding; management puts the project cost at close … | PFC Consulting Limited (bid process coordinator) | ₹19,000 cr | 56% | 22% |  |
+| [NDR AUTO COMPONENTS LTD](companies/NDRAUTO.md) | NDRAUTO | About ₹500 crore of new programmes won in the September 2026 quarter across seating and other auto components, taking the standalone order book from ₹650 crore to ₹1,150 crore. | Maruti Suzuki, Suzuki two-wheeler and Toyota | ₹500 cr | 55% | 42% |  |
+| [BGR ENERGY SYSTEMS LTD](companies/BGRENERGY.md) | BGRENERGY | Additional order on the electrical package for the 2 x 1000 MW Kudankulam nuclear project, received in the current financial year (FY2026-27) as the annual report states | NPCIL (Nuclear Power Corporation of India Limited) | ₹70 cr | 44% | — |  |
+| [INDIAN HUME PIPE CO. LTD.](companies/INDIANHUME.md) | INDIANHUME | Water Supply Improvement Scheme in Greater Warangal Municipal Corporation under UIDF funding. | Public Health & Municipal Engineering Department, Government of Telangana | ₹459 cr | 38% | 11% |  |
+| [INDIAN HUME PIPE CO. LTD.](companies/INDIANHUME.md) | INDIANHUME | Head works and closed pipe distribution system of the Ner Direct Gravity main under the Guruvarya late Laxmanraoji Inamdar Lift Irrigation scheme, Maharashtra. | Jihe Kathapur Lift Irrigation Division, Maharashtra Krishna Valley Development Corporation, Satara | ₹418 cr | 34% | 10% |  |
+| [NUCLEUS SOFTWARE EXPORTS](companies/NUCLEUS.md) | NUCLEUS | Order bookings of more than ₹300 crore in the quarter ended June 2026, across new logos and AMC renewals. | — | ₹300 cr | 34% | 23% |  |
+| [DLF Ltd.](companies/DLF.md) | DLF | Complete sell-out of The Aureva, 172 luxury retirement residences in Sector 63, Gurugram, for about ₹1,985 crore | Individual home buyers | ₹1,985 cr | 31% | 3% | yes |
+| [BGR ENERGY SYSTEMS LTD](companies/BGRENERGY.md) | BGRENERGY | Two domestic orders: air coolers (air-cooled heat exchangers) for MEIL, stated at ₹38.50 crore within 10 months, and design, engineering, supply and erection of one stream of a … | MEIL and NTPC | ₹49 cr | 31% | — |  |
+| [INDIAN HUME PIPE CO. LTD.](companies/INDIANHUME.md) | INDIANHUME | Company's share of the Bhagpur Lift Irrigation Scheme Stage 2 and gravity pipe distribution network, won through a joint venture (total work order ₹1,716.70 crore), with 5 years … | Lift Irrigation Construction Division, Tapi Irrigation Development Corporation, Jalgaon | ₹343 cr | 28% | 8% |  |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | Inter-state transmission system for the Vizag area, Andhra Pradesh (1,582 ckm of lines and 10,500 MVA of transformation capacity). | REC Power Development and Consultancy Limited (bid process coordinator) | ₹8,500 cr | 25% | 10% |  |
+| [Polycab India Ltd.](companies/POLYCAB.md) | POLYCAB | BharatNet project: about ₹4,500 crore of new network execution over about three years plus long-term operation and maintenance; execution began in the December 2025 to March 2026 … | BharatNet (government broadband programme) | ₹8,000 cr | 23% | 89% |  |
+| [Bharat Electronics Ltd.](companies/BEL.md) | BEL | Orders worth ₹6,795 crore announced in a single press release; contents not described in the filing | — | ₹6,795 cr | 22% | 10% |  |
+| [NDR AUTO COMPONENTS LTD](companies/NDRAUTO.md) | NDRAUTO | New Maruti Suzuki models won in the March 2026 quarter, taking the order book from ₹450 crore to ₹650 crore and raising NDR's share at Maruti. | Maruti Suzuki | ₹200 cr | 22% | 17% |  |
+| [Bharat Heavy Electricals Ltd.](companies/BHEL.md) | BHEL | Two turnkey packages (LSTK-1 and LSTK-2) for a coal to 2,000 TPD ammonium nitrate plant at Lakhanpur, Odisha; letters of acceptance dated 8 January and 10 February 2026. | Bharat Coal Gasification and Chemicals Limited (joint venture of Coal India 51% and BHEL 49%) | ₹8,288 cr | 22% | 3% | yes |
+| [Infosys Ltd.](companies/INFY.md) | INFY | Total large deal wins in Q1 FY27: 22 deals with US$3.6 billion total contract value, 61% net new, about 20% from vendor consolidation. | — | ₹30,600 cr | 16% | — |  |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | Transmission project in Maharashtra (Satara) to evacuate up to 4.5 GW of pumped storage and renewable power (562 ckm, 9,000 MVA). | PFC Consulting Limited (bid process coordinator) | ₹4,700 cr | 14% | 5% |  |
+| [Solar Industries India Ltd.](companies/SOLARINDS.md) | SOLARINDS | Additional order for supply of bulk explosives over two years, taking the total Coal India order value to ₹2,229 crore | Coal India Limited, for its subsidiaries | ₹1,746 cr | 14% | 9% |  |
+| [TINNA RUBBER AND INFR LTD](companies/TINNARUBR.md) | TINNARUBR | Two-year contract to supply Crumb Rubber Modifier to Indian Oil's CRMB plants at Haldia and Mathura. | Indian Oil Corporation Limited | ₹76 cr | 12% | — |  |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | Manufacture and supply of custom-made antenna and power supplies for airborne application; value includes GST. | Hindustan Aeronautics Limited | ₹68 cr | 12% | — |  |
+| [ONE POINT ONE SOL LTD](companies/ONEPOINT.md) | ONEPOINT | Three-year customer experience operations contract. | Piramal Finance Limited | ₹60 cr | 12% | — |  |
+| [HPL ELECTRIC & POWER LTD](companies/HPL.md) | HPL | Work orders / notifications of award for supply of smart meters, in the normal course of business. | GMR Triveni Smart Meters Limited, GMR Kashi Smart Meters Limited, GMR Agra Smart Meters Limited, Paschimanchal Infrastructure Private Limited and Madhyanchal One Infrastructure Private Limited | ₹242 cr | 11% | 9% |  |
+| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | Three Robotics and Physical AI orders: an advanced robotic subsystem, perception engineering services for AMRs, and a short-range radar perception solution for an Indian … | Not named | ₹600 cr | 11% | 2% | yes |
+| [DLF Ltd.](companies/DLF.md) | DLF | Asset sale, not an order win: transfer of the Kolkata IT/ITeS SEZ building DLF TechPark II and sale of about 17.75 acres of vacant land in Kolkata | Srijan Group | ₹710 cr | 11% | 1% |  |
+| [Solar Industries India Ltd.](companies/SOLARINDS.md) | SOLARINDS | Export orders for defence products, to be delivered over 4 years | International clients (not named) | ₹1,400 cr | 11% | 7% |  |
+| [Siemens Ltd.](companies/SIEMENS.md) | SIEMENS | Internal work allocation to manufacture and supply bogies, traction motors and gearboxes for export, to be delivered over 2029 to 2039 | Siemens group company (parent) | ₹1,825 cr | 10% | 4% |  |
+| [INDIAN HUME PIPE CO. LTD.](companies/INDIANHUME.md) | INDIANHUME | Company's share of a second joint-venture Letter of Intent (total ₹536.59 crore); the filing excerpt does not show the awarding authority. | — | ₹118 cr | 10% | 3% |  |
+| [SILVER TOUCH TECHNO LTD](companies/SILVERTUC.md) | SILVERTUC | Supply of 80 high-performance enterprise servers with a 3-year warranty for a defence project whose end customer is the Indian Army. A possible 8-year maintenance contract of … | ITI Limited | ₹36 cr | 9% | 5% |  |
+| [Polycab India Ltd.](companies/POLYCAB.md) | POLYCAB | RDSS power-distribution EPC work, being executed over about three years, with about ₹800 crore expected in FY27. | — | ₹3,250 cr | 9% | 36% |  |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | Export order for supply of electronic kits, part of total intimated orders of ₹61.50 crore that also include cable and wire harness assemblies. | Export customer (unnamed) | ₹54 cr | 9% | — |  |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | Manufacture and supply of cable and wire harness assemblies. | Rafael Advanced Defence Systems Limited, Israel | ₹52 cr | 9% | — |  |
+| [Solar Industries India Ltd.](companies/SOLARINDS.md) | SOLARINDS | Export orders for defence products, to be delivered over 3 years | International clients (not named) | ₹1,076 cr | 8% | 5% |  |
+| [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | 51 newly developed aluminium parts for John Deere (domestic and export), Eaton, TACO Prestolite and Mayekawa, with a stated business value over two years; these are approved or … | John Deere, Eaton, TACO Prestolite, Mayekawa | ₹30 cr | 8% | 93% |  |
+| [ONE POINT ONE SOL LTD](companies/ONEPOINT.md) | ONEPOINT | Customer Experience Centre of Excellence mandate covering contact centre, physical experience centres, back office and digital service, with ResolX deployed alongside. | A leading power utility company (not named) | ₹39 cr | 8% | — |  |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | Manufacture and supply of cable and wire harness assemblies. | Domestic and international customers (unnamed) | ₹44 cr | 8% | — |  |
+| [Power Grid Corporation of India Ltd.](companies/POWERGRID.md) | POWERGRID | Barmer-II to South Kalamb 6,000 MW, ±800 kV HVDC transmission project (Rajasthan REZ Phase-IV Part 5) under TBCB; value is the quoted annual transmission charge | — | ₹3,244 cr | 7% | 1% |  |
+| [CG Power and Industrial Solutions Ltd.](companies/CGPOWER.md) | CGPOWER | Supply of power transformers for a large data-centre project in the United States, delivered over 12 to 20 months; the company's largest single order ever. | Tallgrass Integrated Logistics Solutions LLC, USA | ₹900 cr | 7% | 4% | yes |
+| [Solar Industries India Ltd.](companies/SOLARINDS.md) | SOLARINDS | Export orders for defence products, to be delivered over 4 years | International clients (not named) | ₹830 cr | 6% | 4% |  |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | Manufacture and supply of cable and wire harness assemblies. | Domestic and export customers (unnamed) | ₹35 cr | 6% | — |  |
+| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | Phase 1 design and development of a complete AESA radar system for the Utility Helicopter-Maritime; the production phase of ₹500-plus crore would follow successful development. | Hindustan Aeronautics Limited (HAL) | ₹66 cr | 6% | 3% | yes |
+| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | Seven non-EV differential gear programs from existing customers in Q4 FY26. | Existing customers (not named) | ₹300 cr | 6% | 1% |  |
+| [Bharat Electronics Ltd.](companies/BEL.md) | BEL | Orders worth ₹1,660 crore; contents not described in the filing | — | ₹1,660 cr | 5% | 2% |  |
+| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | Supply of 10 Dhruv NG civil helicopters with spares and accessories, to be completed by 2027. | Pawan Hans Ltd | ₹1,800 cr | 5% | 1% | yes |
+| [EPACK DURABLE LIMITED](companies/EPACK.md) | EPACK | Supply of about 60,000 room air conditioners to Hisense in January-June 2026 from the Sri City plants, worth about ₹120 crore; about ₹90 crore of Hisense revenue in H1 FY27. | Hisense | ₹120 cr | 5% | — |  |
+
+### 5.2 Order books against sales
+
+The stated order book as a multiple of the last four quarters' sales; the 40 largest multiples.
+
+| Company | Symbol | Order book | As of | Times a year's sales |
+|---|---|---|---|---:|
+| [DLF Ltd.](companies/DLF.md) | DLF | ₹60,134 cr | 2026-09-30 (not an order book as such: balance revenue to be recognised from homes already sold, grand total of the project table; with launched but unsold inventory management speaks of almost ₹75,000 crore) | 9.4 |
+| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | ₹254,538 cr | 2026-03-31 (end of FY2025-26, as stated on the 15 May 2026 call; later on the same call the chairman referred to 'around INR2.84 lakh crores', which does not match) | 7.3 |
+| [Samvardhana Motherson International Ltd.](companies/MOTHERSON.md) | MOTHERSON | ₹1,000,000 cr | 30 September 2026. This is US$106 billion of lifetime 'booked business' across all programmes, not a one-year backlog; the rupee figure is management's own rounded conversion of 'INR10 lakh crores' given on the call. | 7.2 |
+| [KRSNAA DIAGNOSTICS LTD](companies/KRSNAA.md) | KRSNAA | ₹6,000 cr | May 2026 (Q4 FY26 call). Stated as revenue visibility of ₹6,000-7,000 crore over the next 5 to 7 years from existing and newly secured business; it is not a formal order book, and the lower end is shown. | 6.8 |
+| [Bharat Heavy Electricals Ltd.](companies/BHEL.md) | BHEL | ₹239,057 cr | 2026-03-31 | 6.3 |
+| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | ₹25,100 cr | 30 September 2026 (end of Q2 FY27) | 4.7 |
+| [Power Grid Corporation of India Ltd.](companies/POWERGRID.md) | POWERGRID | ₹220,000 cr | 2026-09-30 | 4.6 |
+| [INDIAN HUME PIPE CO. LTD.](companies/INDIANHUME.md) | INDIANHUME | ₹4,119 cr | 2026-05-06 | 3.4 |
+| [Hitachi Energy India Ltd.](companies/POWERINDIA.md) | POWERINDIA | ₹33,335 cr | 2026-09-30 | 3.2 |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | ₹87,000 cr | Q2 FY27 earnings call, 23 October 2026 (transmission order book, before the November 2026 Bihar win) | 2.6 |
+| [Siemens Ltd.](companies/SIEMENS.md) | SIEMENS | ₹47,030 cr | 2026-09-30 | 2.5 |
+| [Bharat Electronics Ltd.](companies/BEL.md) | BEL | ₹68,717 cr | 2026-10-01 | 2.3 |
+| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | ₹2,000 cr | 30 September 2026 | 1.8 |
+| [SILVER TOUCH TECHNO LTD](companies/SILVERTUC.md) | SILVERTUC | ₹650 cr | 31 December 2025 (date per the Q3 FY26 presentation; figure repeated on the 19 January 2026 investor call). No later figure appears in the documents provided. | 1.7 |
+| [CG Power and Industrial Solutions Ltd.](companies/CGPOWER.md) | CGPOWER | ₹21,820 cr | 30 September 2026 (end of Q2 FY27), as given in the results press release of 23 October 2026 | 1.6 |
+| [Solar Industries India Ltd.](companies/SOLARINDS.md) | SOLARINDS | ₹20,178 cr | As stated on the November 4, 2026 call and in the Q2 FY27 presentation; of this, defence is ₹17,568 crore and Coal India and Singareni ₹2,610 crore. It is down from ₹21,300 crore plus in May 2026. | 1.6 |
+| [JINDAL DRILLING IND. LTD](companies/JINDRILL.md) | JINDRILL | ₹1,652 cr | 2026-09-30 | 1.5 |
+| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | ₹280 cr | 3 June 2026 (Q4 FY26 call), for FY27 on a consolidated basis; management gave a range of ₹280–300 crore | 1.5 |
+| [NUCLEUS SOFTWARE EXPORTS](companies/NUCLEUS.md) | NUCLEUS | ₹1,317 cr | 2026-09-30 | 1.5 |
+| [NDR AUTO COMPONENTS LTD](companies/NDRAUTO.md) | NDRAUTO | ₹1,190 cr | 2026-09-30 | 1.3 |
+| [HPL ELECTRIC & POWER LTD](companies/HPL.md) | HPL | ₹2,700 cr | 2026-11-02 | 1.3 |
+| [ABB India Ltd.](companies/ABB.md) | ABB | ₹12,927 cr | 2026-09-30 | 0.9 |
+| [Tata Consultancy Services Ltd.](companies/TCS.md) | TCS | ₹91,940 cr | Total contract value signed in the quarter ended 30 September 2026 (US$9.6 billion at about ₹95.8 per US$). This is one quarter's bookings, not a cumulative backlog; the company states no backlog figure. | 0.3 |
+| [EMUDHRA LIMITED](companies/EMUDHRA.md) | EMUDHRA | ₹238 cr | FY26 year-end (31 March 2026); Enterprise Solutions product business only | 0.3 |
+| [Polycab India Ltd.](companies/POLYCAB.md) | POLYCAB | ₹9,000 cr | October 2026 (Q2 FY27 call); EPC business only, stated as ₹9,000-10,000 crore, down from ₹10,900 crore stated in July 2026 | 0.3 |
+| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | ₹220 cr | 2026-09-30 (Transform design-and-build only; order book and advanced pipeline combined) | 0.1 |
+| [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | ₹32 cr | 2026-05-19 | 0.1 |
+| [RELIANCE INFRASTRUCTU LTD](companies/RELINFRA.md) | RELINFRA | ₹363 cr | FY2025-26 annual report (year ended March 31, 2026); E&C division only | 0.0 |
+
+## 6. Joint ventures, partnerships and acquisitions
+
+Those of the last year that open something the company did not have; the newest first (the first 80).
+
+| Company | Symbol | When | Kind | With | What it opens |
+|---|---|---|---|---|---|
+| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | 15 Dec 2026 | acquisition | Times Cricket LLP | A holding outside vehicles and finance; the excerpt provided does not state what the LLP does or the purpose. |
+| [ITC Ltd.](companies/ITC.md) | ITC | 14 Dec 2026 | acquisition | Ashok Soota Medical Research LLP (Happiest Minds promoter group) | First step actually executed in the Happiest Minds combination. |
+| [Larsen & Toubro Ltd.](companies/LT.md) | LT | 14 Dec 2026 | partnership | NVIDIA Corporation | An equity partner and technology supplier for the AI compute business. |
+| [TEAMLEASE SERVICES LTD.](companies/TEAMLEASE.md) | TEAMLEASE | 14 Dec 2026 | acquisition | Broadllyne Infoservices Private Limited and Mr. Shantanu Rooj (buyers) | Nothing new; it takes the company out of EdTech and frees capital and management attention for higher-margin businesses, in line with the stated portfolio realignment. |
+| [Indian Oil Corporation Ltd.](companies/IOC.md) | IOC | 11 Dec 2026 | MoU | Akasa Air | A first named airline customer for sustainable aviation fuel. |
+| [Samvardhana Motherson International Ltd.](companies/MOTHERSON.md) | MOTHERSON | 11 Dec 2026 | acquisition | Shenzhen Autocruis Technology Co., Ltd. | Camera monitoring systems, digital mirrors, surround-view and driver monitoring systems for the vision systems business. |
+| [Sun Pharmaceutical Industries Ltd.](companies/SUNPHARMA.md) | SUNPHARMA | 11 Dec 2026 | acquisition | Organon & Co. | Women's health, biosimilars, a large established-brands portfolio, China and South Korea, and a combined presence in more than 150 markets. |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | 10 Dec 2026 | partnership | Step-down subsidiaries of Adani Green Energy Limited (group company) | More long-term renewable supply for the Energy Solutions Platform. |
+| [Kotak Mahindra Bank Ltd.](companies/KOTAKBANK.md) | KOTAKBANK | 10 Dec 2026 | acquisition | Kotak Mahindra Investments Limited (wholly-owned subsidiary) | Nothing new for the group; an internal transfer. |
+| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | 10 Dec 2026 | acquisition | REDS S.r.l., Italy | Not stated in the excerpt provided; the amount is small (no rupee conversion given). |
+| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | 9 Dec 2026 | MoU | Kinterra Capital Corp., Canada, and its associated entities | Nickel mining and processing. |
+| [Larsen & Toubro Ltd.](companies/LT.md) | LT | 8 Dec 2026 | joint venture | Torrent Power Limited | A renewable-energy partner for green hydrogen and green ammonia projects in India. |
+| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | 7 Dec 2026 | joint venture | Rafael Advanced Defense Systems Ltd., Israel | Access to Rafael's defence technologies for the Indian market and a possible place in Rafael's global supply chain. |
+| [Adani Ports and Special Economic Zone Ltd.](companies/ADANIPORTS.md) | ADANIPORTS | 5 Dec 2026 | acquisition | Karanja Terminal & Logistics Private Limited | An additional terminal and logistics asset; its size and price are not in the excerpts. |
+| [Oil & Natural Gas Corporation Ltd.](companies/ONGC.md) | ONGC | 4 Dec 2026 | joint venture | INDOIL Netherlands B.V. (a joint venture of Indian Oil Corporation Ltd. and OIL India Ltd.) | The filing says only that the entity will be engaged in value chains of the energy business; its purpose is not otherwise explained in the text provided. |
+| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | 4 Dec 2026 | acquisition | Minority shareholders of Apiqo Organics and Bizotic Lifescience (share swap) | Near-full ownership of both subsidiaries, removing the minority share of their profits, at the cost of issuing new shares. |
+| [Eternal Ltd.](companies/ETERNAL.md) | ETERNAL | 3 Dec 2026 | acquisition | Vivish Technologies Private Limited (Mygate) | Not stated in the documents; it is a shareholding in Mygate received alongside the sale of the Adonmo stake. |
+| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | 1 Dec 2026 | MoU | Government of Andhra Pradesh | A presence in Visakhapatnam; the size is small against the company's sales. |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | 30 Nov 2026 | partnership | Step-down subsidiaries of Adani Green Energy Limited (group company) | Storage needed to shape renewable power into round-the-clock supply for the utility contracts. |
+| [Grasim Industries Ltd.](companies/GRASIM.md) | GRASIM | 30 Nov 2026 | acquisition | Aditya Birla Capital Limited (listed subsidiary) | Nothing new; raises its holding in the financial services subsidiary. |
+| [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | 26 Nov 2026 | partnership | CSC Grameen eStore | Reach into rural and emerging markets. |
+| [Hindustan Zinc Ltd.](companies/HINDZINC.md) | HINDZINC | 26 Nov 2026 | technology tie-up | IIT Madras | A possible new use of zinc in electric mobility; prototype stage only |
+| [Tata Motors Ltd.](companies/TMCV.md) | TMCV | 26 Nov 2026 | acquisition | Automobile Corporation of Goa Limited (ACGL) | Control and consolidation of an existing bus body-building associate, not a new business. |
+| [Eicher Motors Ltd.](companies/EICHERMOT.md) | EICHERMOT | 25 Nov 2026 | MoU | Government of Tamil Nadu | State support for building out the Flying Flea electric business. |
+| [Punjab National Bank](companies/PNB.md) | PNB | 25 Nov 2026 | MoU | Deutsche Bank AG | Acquisition (M&A) financing, a type of lending the bank has not done before. |
+| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | 25 Nov 2026 | MoU | Government of Tamil Nadu (through its nodal agency Guidance) | Not stated in the excerpt provided. |
+| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | 24 Nov 2026 | MoU | SpacePixxel Technologies Private Limited (Pixxel) | A private-sector satellite customer and SAR payload electronics, beyond Centum's government space work. |
+| [ABB India Ltd.](companies/ABB.md) | ABB | 23 Nov 2026 | acquisition | Ziehl-Abegg (acquisition by the ABB parent) | Possibly cooling products for the Indian company, but nothing is decided. |
+| [Tata Steel Ltd.](companies/TATASTEEL.md) | TATASTEEL | 23 Nov 2026 | acquisition | S Gupta Holding Private Limited (promoter of APL Apollo Tubes Limited) | A large position in India's steel tubes market through a 5 MTPA tubes maker |
+| [Tata Steel Ltd.](companies/TATASTEEL.md) | TATASTEEL | 23 Nov 2026 | MoU | SG Tech Engineering Private Ltd. (SG Spectra), associated with the APL Apollo promoter group | Asset-light growth in colour-coated steel |
+| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | 19 Nov 2026 | partnership | NFTDC (consortium member) | Rare earth permanent magnet manufacturing. |
+| [Infosys Ltd.](companies/INFY.md) | INFY | 18 Nov 2026 | joint venture | NTT DOCOMO, INC. | A partnership with a leading Japanese telecom company in a market Infosys calls strategic. |
+| [Jio Financial Services Ltd.](companies/JIOFIN.md) | JIOFIN | 18 Nov 2026 | joint venture | BlackRock | More capital to scale the mutual fund business. |
+| [AYM SYNTEX LIMITED](companies/AYMSYNTEX.md) | AYMSYNTEX | 18 Nov 2026 | acquisition | Mandawewala Enterprises Limited (the promoter holding company) | Nothing commercial; it simplifies the ownership structure. The filings shown do not state the net change in share count after the holding company's own stake is dealt with. |
+| [INSECTICIDES (I) LTD](companies/INSECTICID.md) | INSECTICID | 18 Nov 2026 | partnership | FP Alpha Private Limited | Captive renewable power for its plants, in line with management's aim of lowering power and fuel costs; not a new line of sales. |
+| [NDR AUTO COMPONENTS LTD](companies/NDRAUTO.md) | NDRAUTO | 17 Nov 2026 | joint venture | DYA Co., Ltd. (Korea) | Complete seat assembly and foam, which NDR does not do today, and a route into Kia and Hyundai as a full-seat supplier. |
+| [State Bank of India](companies/SBIN.md) | SBIN | 16 Nov 2026 | acquisition | CareEdge Global IFSC Limited (seller: Care Ratings Limited) | A minority holding in a GIFT City-based ratings entity; the price is not stated in the documents provided. |
+| [HINDUJA GLOBAL SOLS. LTD.](companies/HGS.md) | HGS | 16 Nov 2026 | partnership | Rackspace Technology | Global technology delivery and dedicated 'sovereign' AI infrastructure services that HGS can also offer its own customers |
+| [JINDAL DRILLING IND. LTD](companies/JINDRILL.md) | JINDRILL | 16 Nov 2026 | acquisition | The company's own joint venture entity (not named) | It would bring a fourth rig into direct ownership so that its full earnings sit in Jindal Drilling; it does not open a new market. |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | 12 Nov 2026 | acquisition | Intellismart Infrastructure Private Limited (sellers: National Investment and Infrastructure Fund and Energy Efficiency Services Limited) | Takes the smart-meter portfolio from 2.46 crore to 4.7+ crore meters, which the company says makes it India's largest smart-metering platform. |
+| [Adani Enterprises Ltd.](companies/ADANIENT.md) | ADANIENT | 12 Nov 2026 | MoU | Codelco (Corporación Nacional del Cobre de Chile) | A possible upstream source of copper for the Mundra smelter |
+| [Union Bank of India](companies/UNIONBANK.md) | UNIONBANK | 12 Nov 2026 | joint venture | Star Union Dai-ichi Life Insurance Co. Ltd (SUD Life) | Nothing new; a slightly larger share of an existing life-insurance venture. |
+| [SKYWAYS AIR SERVICES LTD](companies/SKYWAYS.md) | SKYWAYS | 12 Nov 2026 | acquisition | Forin Container Line Private Limited (existing material subsidiary) | Nothing new by itself; it cuts the subsidiary's debt and interest, and Forin is the entity moving into cold storage warehousing. |
+| [EIH ASSOCIATED HOTELS LTD](companies/EIHAHOTELS.md) | EIHAHOTELS | 11 Nov 2026 | acquisition | Avaada Indsolar Private Limited | Captive renewable power for the company's hotels. It is a power-sourcing arrangement, not a new source of sales. |
+| [Bajaj Finserv Ltd.](companies/BAJAJFINSV.md) | BAJAJFINSV | 10 Nov 2026 | acquisition | Bajaj Finance Limited (listed subsidiary) | Opens no new business; it funds Bajaj Finance's growth and keeps up Bajaj Finserv's holding. Management says 25% is payable now and the balance over 18 months. |
+| [DLF Ltd.](companies/DLF.md) | DLF | 6 Nov 2026 | joint venture | Everstone Group, Singapore | An economic interest in the IREO group's Indian companies; the documents do not list the underlying assets. |
+| [Mahindra & Mahindra Ltd.](companies/M&M.md) | M&M | 6 Nov 2026 | acquisition | SML Mahindra Limited (listed subsidiary) | Funding for the combined truck and bus business, including capacity expansion. |
+| [Tech Mahindra Ltd.](companies/TECHM.md) | TECHM | 6 Nov 2026 | acquisition | Public shareholders of Pininfarina S.p.A | Moves Pininfarina toward full ownership; no new business |
+| [NGL FINE CHEM LIMITED](companies/NGLFINE.md) | NGLFINE | 6 Nov 2026 | partnership | Two proposed renewable power project companies (a 3.10 MW solar project and a 3.60 MW wind project); names not given in the excerpt | A long-term renewable power source for its plants; it does not open a new business or market. |
+| [Adani Ports and Special Economic Zone Ltd.](companies/ADANIPORTS.md) | ADANIPORTS | 5 Nov 2026 | acquisition | Evos B.V. (sellers: F.S. Amelia S.à r.l. and Evos Manco B.V.) | A Netherlands-based business; the excerpts do not describe its activities. |
+| [Grasim Industries Ltd.](companies/GRASIM.md) | GRASIM | 4 Nov 2026 | MoU | Suzlon Energy Limited | A possible new use for its epoxy products in recyclable wind blades; no value or timeline is stated. |
+| [CAMLIN FINE SCIENCES LTD](companies/CAMLINFINE.md) | CAMLINFINE | 3 Nov 2026 | acquisition | Minority shareholder of Vinpai | A larger holding in Vinpai. |
+| [Samvardhana Motherson International Ltd.](companies/MOTHERSON.md) | MOTHERSON | 2 Nov 2026 | technology tie-up | NTU Singapore | A new manufacturing process technology; no commercial detail is given. |
+| [Tata Motors Ltd.](companies/TMCV.md) | TMCV | 30 Oct 2026 | acquisition | Iveco Group N.V. | A second, overseas commercial vehicle business that will be consolidated from Q3 FY27. |
+| [ORIENTAL AROMATICS LTD](companies/OAL.md) | OAL | 30 Oct 2026 | partnership | Unilever Industries Private Limited | Not stated; management said more information would be shared as the relationship progresses. |
+| [CG Power and Industrial Solutions Ltd.](companies/CGPOWER.md) | CGPOWER | 29 Oct 2026 | partnership | ThinSiC Inc. | A position in next-generation silicon carbide power semiconductors. |
+| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | 29 Oct 2026 | acquisition | Galenvs Sciences Inc. (Canada) | Oligonucleotide (RNA/DNA) synthesis and magnetic-nanoparticle purification, a modality where Laurus has no customers yet. |
+| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | 29 Oct 2026 | acquisition | SI & C Resins Private Limited (Hyderabad) | In-house supply of solid-support resins and chromatography media for peptide synthesis and purification. |
+| [EPACK DURABLE LIMITED](companies/EPACK.md) | EPACK | 29 Oct 2026 | joint venture | Ram Ratna Group (RRWL) | Nothing new; it ends EPACK's share of JV losses (₹6.5 crore in FY26 and ₹5.5 crore in H1 FY27) and frees it to buy motors from other suppliers. |
+| [EPACK DURABLE LIMITED](companies/EPACK.md) | EPACK | 29 Oct 2026 | partnership | Bumjin India Audio Products Private Limited and EPACK Electronic Component Private Limited (subsidiaries) | Nothing; it closes the planned entry into audio and electronic components that was described in November 2025. |
+| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | 28 Oct 2026 | acquisition | STPL Trading and Services Private Limited | Part of consolidating the group's lending businesses before the demerger. |
+| [SKYWAYS AIR SERVICES LTD](companies/SKYWAYS.md) | SKYWAYS | 28 Oct 2026 | acquisition | Sageroute Logistics Private Limited (bought by subsidiary Brace Port Logistics Limited) | Road freight and complex land-side logistics for the renewable energy sector. |
+| [Tata Motors Ltd.](companies/TMCV.md) | TMCV | 27 Oct 2026 | partnership | Amazon | A large fleet customer for the new electric truck range. |
+| [HCL Technologies Ltd.](companies/HCLTECH.md) | HCLTECH | 26 Oct 2026 | acquisition | Robotiq.ai (Robotic Process Automation d.o.o., Croatia) | RPA capability for HCLSoftware's agentic orchestration product. |
+| [Siemens Ltd.](companies/SIEMENS.md) | SIEMENS | 26 Oct 2026 | acquisition | C&S Electric Limited (minority shareholders) | Nothing new; it only tidies up ownership of a low-voltage switchgear subsidiary Siemens already controls. |
+| [KRSNAA DIAGNOSTICS LTD](companies/KRSNAA.md) | KRSNAA | 22 Oct 2026 | technology tie-up | AZmed | AI-assisted X-ray reporting, aimed at faster reporting across the company's X-ray network; it is an evaluation, not a commercial roll-out. |
+| [Axis Bank Ltd.](companies/AXISBANK.md) | AXISBANK | 17 Oct 2026 | partnership | Apple (Apple Pay) | A new way for premium card customers to pay; no volumes disclosed. |
+| [Axis Bank Ltd.](companies/AXISBANK.md) | AXISBANK | 17 Oct 2026 | partnership | Scapia and MakeMyTrip | More travel-linked products for customers; no figures given. |
+| [Axis Bank Ltd.](companies/AXISBANK.md) | AXISBANK | 17 Oct 2026 | technology tie-up | Hitachi Payment Services | New self-service banking points and a merchant payment device; no figures given. |
+| [Axis Bank Ltd.](companies/AXISBANK.md) | AXISBANK | 17 Oct 2026 | technology tie-up | Cognizant | Aimed at efficiency and productivity in technology operations; no figures given. |
+| [Wipro Ltd.](companies/WIPRO.md) | WIPRO | 16 Oct 2026 | acquisition | FLARRE.AI, Inc. | AI capabilities for the global insurance sector. |
+| [SG FINSERVE LIMITED](companies/SGFIN.md) | SGFIN | 16 Oct 2026 | acquisition | SG Enterprise Solutions Private Limited (shares bought from related party SG Green Buildings Private Limited) | Group shared services and an in-house technology stack in place of external software vendors; management says the aim is to hold or reduce cost. |
+| [NTPC Ltd.](companies/NTPC.md) | NTPC | 15 Oct 2026 | partnership | Africa50 | A project pipeline and financing partner in Africa |
+| [Solar Industries India Ltd.](companies/SOLARINDS.md) | SOLARINDS | 15 Oct 2026 | acquisition | Sivasakthi Industrial Explosives Private Limited | More domestic explosives capacity; the documents provided do not state the value or location. |
+| [SKYWAYS AIR SERVICES LTD](companies/SKYWAYS.md) | SKYWAYS | 15 Oct 2026 | partnership | Core Operating Team of Avito Global Freight Private Limited | An owner-operator structure for the UAE and Middle East business. |
+| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | 14 Oct 2026 | joint venture | KRKA d.d., Novo mesto (Slovenia) | A formulation plant for European and Asia-Pacific markets, using Laurus APIs, with high-potency and general oral-solid lines. |
+| [Adani Enterprises Ltd.](companies/ADANIENT.md) | ADANIENT | 13 Oct 2026 | MoU | Jabil Inc. | Data-centre hardware manufacturing, a new activity |
+| [Apollo Hospitals Enterprise Ltd.](companies/APOLLOHOSP.md) | APOLLOHOSP | 12 Oct 2026 | partnership | Kids Clinic India Limited (Cloudnine) | Exits direct operation of maternity and fertility hospitals in exchange for cash and a minority stake in a larger maternity and fertility platform. |
+| [HCL Technologies Ltd.](companies/HCLTECH.md) | HCLTECH | 12 Oct 2026 | partnership | Anthropic | Services for deploying Claude in enterprises and embedding it in HCLSoftware products. |
+| [Mahindra & Mahindra Ltd.](companies/M&M.md) | M&M | 9 Oct 2026 | joint venture | Embraer S.A., Brazil | A partnership with a global aircraft maker and a new customer for the aerospace business. |
+
+## 7. Industry conditions
+
+By industry: of the companies read, the share with a condition working for them that is at least moderate (industries with 4 or more read; the 30 widest), and the strong conditions they name.
+
+| Industry | Companies read | With a tailwind | What they say (the strong ones) |
+|---|---:|---:|---|
+| Aerospace & Defense | 5 | 100% | Recent conflicts have sharply raised demand for drones, counter-drone systems and missiles in India and abroad (BEL); A large pipeline of domestic defence orders: management expects ₹90,000 crore of orders over two years, … (HAL); AI and data-centre build-out is driving demand for semiconductor capital equipment and power and grid … (CENTUM) |
+| Auto Components & Equipments | 7 | 100% | Commercial vehicle production is recovering strongly, especially in North America, which lifts the wiring … (MOTHERSON); EV demand is accelerating, led by electric two- and three-wheelers in India and by Europe, even though the US … (SONACOMS); Commercial vehicle demand has recovered strongly since the GST rate rationalisation in late 2025, after about … (KROSS) |
+| Computers - Software & Consulting | 7 | 100% | A fast-growing AI-native services market (AI factories, AI engineering, custom silicon) is opening up for … (HCLTECH); Enterprises are moving from AI pilots to enterprise-wide adoption, creating a new pool of AI services work … (INFY); Enterprises are moving from AI experiments to scaled, governed deployments, creating demand for AI-led … (TCS) |
+| Heavy Electrical Equipment | 5 | 100% | Data-centre and AI infrastructure build-out in India is driving switchgear, UPS and drive orders, with fast … (ABB); Coal-based power ordering has revived in India on energy-security grounds, with a target of 315 GW of thermal … (BHEL); Demand for the company's equipment is strong: the backlog rose from ₹15,719 crore at March 2026 to ₹17,333 … (CGPOWER) |
+| Non Banking Financial Company (NBFC) | 6 | 100% | Vehicle demand is in an upcycle: industry volumes hit record first-half levels in heavy and light commercial … (CHOLAFIN); The GST rate cut has lifted vehicle sales for a year; in Q2 FY27 commercial vehicle sales rose 28.7% and … (SHRIRAMFIN); System credit demand is strong, with bank and non-bank lending growing in the high teens and festive demand … (TATACAP) |
+| Private Sector Bank | 4 | 100% | The RBI opened a special swap window for FCNR (B) deposits, through which Axis raised ₹1,018 bn. It lifts … (AXISBANK); The RBI's swap facility for FCNR (B) deposits let banks raise long-term foreign-currency deposits from … (ICICIBANK); The RBI opened a swap facility for FCNR(B) deposits, which let the bank raise about ₹55,344 crore of … (KOTAKBANK) |
+| Public Sector Bank | 4 | 100% | The special FCNR(B) deposit scheme with an RBI swap window brought a large one-time inflow of … (BANKBARODA); RBI has turned to raising rates: the repo rate rose 25 basis points on 7 October 2026 and, per the bank's 5 … (PNB); System credit growth is running at 18–19% and the bank aims to grow at the industry rate plus 1%. Its own … (UNIONBANK) |
+| Specialty Chemicals | 4 | 100% | The company has raised prices by 12-15% in the most inflation-hit categories, with a further 3-5% from … (PIDILITIND) |
+| Pharmaceuticals | 10 | 80% | Innovator demand for contract manufacturing is rising, with more requests for proposals and sustained … (DIVISLAB); US controlled-substance quota changes caused shortages and pushed wholesalers to concentrate purchases with … (GRANULES); Innovator drug companies are outsourcing more complex API work to trusted contract manufacturers with large … (LAURUSLABS) |
+
+## 8. New management
+
+From the ManagementChange skill (its run of 26 Nov 2026, the year to 26 Nov 2026; it follows 752 of these companies). New owners and new chief executives:
+
+| Company | Symbol | What | Who | After | Announced |
+|---|---|---|---|---|---|
+| [360 ONE WAM Ltd.](companies/360ONE.md) | 360ONE | a new chief executive from outside | Aashish Agarwal (external) | Karan Bhagat | 22 Sep 2026 |
+| [Aavas Financiers Ltd.](companies/AAVAS.md) | AAVAS | a new chief executive from outside | Manu Yeshpal Singh (external) | Sachinderpalsingh Jitendrasingh Bhinder | 20 Apr 2026 |
+| [Allied Blenders and Distillers Ltd.](companies/ABDL.md) | ABDL | a new chief executive from outside | Amar Sinha (external) | Alok Gupta | 2 Apr 2026 |
+| [Archean Chemical Industries Ltd.](companies/ACI.md) | ACI | a new chief executive from outside | Rampraveen Swaminathan (external) | P Ranjit | 19 Jan 2026 |
+| [APL Apollo Tubes Ltd.](companies/APLAPOLLO.md) | APLAPOLLO | a new controlling owner | Tata Steel Limited | S Gupta Holding Private Limited | 23 Nov 2026 |
+| [Aster DM Quality Care Ltd.](companies/ASTERDM.md) | ASTERDM | a new chief executive from outside | Varun Shadilal Khanna (external) | Azad Moopen | 1 Jul 2026 |
+| [Adani Total Gas Ltd.](companies/ATGL.md) | ATGL | a new chief executive from outside | Sanjay Pandita (external) | Suresh P. Manglani | 21 May 2026 |
+| [Bata India Ltd.](companies/BATAINDIA.md) | BATAINDIA | a new chief executive from outside | Sanjay S. Rao (external) | Gunjan Shah | 18 Jun 2026 |
+| [Bharat Dynamics Ltd.](companies/BDL.md) | BDL | a new chief executive from outside | Shailesh Vagerwal (government appointee) | D. V. Srinivas Rao | 19 Jun 2026 |
+| [Bharti Hexacom Ltd.](companies/BHARTIHEXA.md) | BHARTIHEXA | a new chief executive from outside | Amit Wadhwa (external) | Marut Dilawari | 5 Nov 2026 |
+| [Biocon Ltd.](companies/BIOCON.md) | BIOCON | a new chief executive from outside | Shreehas Pradeep Tambe (group company) | Siddharth Mittal | 27 Mar 2026 |
+| [Blue Dart Express Ltd.](companies/BLUEDART.md) | BLUEDART | a new chief executive from outside | R. S. Subramanian (group company) | Balfour Manuel | 15 Sep 2026 |
+| [Britannia Industries Ltd.](companies/BRITANNIA.md) | BRITANNIA | a new chief executive from outside | Rakshit Hargave (external) | Varun Berry | 5 Nov 2025 |
+| [Birlasoft Ltd.](companies/BSOFT.md) | BSOFT | a new chief executive from outside | Madhavan Hariharan (group company) | Angan Guha | 6 Nov 2026 |
+| [Canara Bank](companies/CANBK.md) | CANBK | a new chief executive from outside | Brajesh Kumar Singh (government appointee) | Hardeep Singh Ahluwalia | 1 Jun 2026 |
+| [Castrol India Ltd.](companies/CASTROLIND.md) | CASTROLIND | a new controlling owner | Motion JVCo Limited | BP p.l.c. (held through Castrol Limited) | 24 Dec 2025 |
+| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | a new chief executive from outside | B. Sairam (group company) | Sanoj Kumar Jha | 15 Dec 2025 |
+| [Cohance Lifesciences Ltd.](companies/COHANCE.md) | COHANCE | a new chief executive from outside | Umang Vohra (external) | Vivek Sharma | 27 Apr 2026 |
+| [Colgate Palmolive (India) Ltd.](companies/COLPAL.md) | COLPAL | a new chief executive from outside | Manish Anandani (external) | Prabha Narasimhan | 21 Aug 2026 |
+| [Cummins India Ltd.](companies/CUMMINSIND.md) | CUMMINSIND | a new chief executive from outside | Adegbile Adedapo Adewunmi (group company) | Shveta Arya | 5 Aug 2026 |
+| [Engineers India Ltd.](companies/ENGINERSIN.md) | ENGINERSIN | a new chief executive from outside | Praveen Mal Khanooja (government appointee) | Vartika Shukla | 1 Mar 2026 |
+| [EPL Ltd.](companies/EPL.md) | EPL | a new chief executive from outside | Hemant Bakshi (external) | Anand Kripalu | 8 Oct 2025 |
+| [Gabriel India Ltd.](companies/GABRIEL.md) | GABRIEL | a new chief executive from outside | Mahendra K. Goyal (group company) | Atul Jaggi | 21 Jul 2026 |
+| [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | a new chief executive from outside | Deepak Sapra (external) | Shyamakant Giri | 3 Mar 2026 |
+| [Gujarat Mineral Development Corporation Ltd.](companies/GMDCLTD.md) | GMDCLTD | a new chief executive from outside | Ajay Bhadoo (government appointee) | Roopwant Singh | 29 Sep 2026 |
+| [Gujarat Narmada Valley Fertilizers and Chemicals Ltd.](companies/GNFC.md) | GNFC | a new chief executive from outside | Sanjeev Kumar (government appointee) | Rajkumar Beniwal | 6 Sep 2026 |
+| [Gujarat State Fertilizers & Chemicals Ltd.](companies/GSFC.md) | GSFC | a new chief executive from outside | Rajender Kumar (government appointee) | Sanjeev Kumar | 3 Jan 2026 |
+| [Hindustan Construction Co. Ltd.](companies/HCC.md) | HCC | a new chief executive from outside | Vivek Singhal (external) | — | 5 Nov 2026 |
+| [HDFC Bank Ltd.](companies/HDFCBANK.md) | HDFCBANK | a new chief executive from outside | Anup Bagchi (external) | Sashidhar Jagdishan | 1 Oct 2026 |
+| [Hero MotoCorp Ltd.](companies/HEROMOTOCO.md) | HEROMOTOCO | a new chief executive from outside | Harshavardhan Chitale (external) | Vikram Kasbekar | 8 Sep 2025 |
+| [Hexaware Technologies Ltd.](companies/HEXT.md) | HEXT | a new chief executive from outside | Vivek Jetley (external) | Srikrishna Ramakarthikeyan | 2 Sep 2026 |
+| [Hindustan Copper Ltd.](companies/HINDCOPPER.md) | HINDCOPPER | a new chief executive from outside | Anupam Misra (government appointee) | Sanjiv Kumar Singh | 8 Jun 2026 |
+| [Hindustan Zinc Ltd.](companies/HINDZINC.md) | HINDZINC | a new chief executive from outside | Amarendu Prakash (external) | Arun Misra | 24 Jul 2026 |
+| [IFB Industries Ltd.](companies/IFBIND.md) | IFBIND | a new chief executive from outside | Sandeep Joseph Abraham (external) | Panamanna Hariharan Narayanan | 28 Mar 2026 |
+| [Indraprastha Gas Ltd.](companies/IGL.md) | IGL | a new chief executive from outside | Kumar Shanker (group company) | Kamal Kishore Chatiwal | 5 Jun 2026 |
+| [InterGlobe Aviation Ltd.](companies/INDIGO.md) | INDIGO | a new chief executive from outside | William Walsh (external) | Pieter Elbers | 10 Mar 2026 |
+| [IRCON International Ltd.](companies/IRCON.md) | IRCON | a new chief executive from outside | Saleem Ahmad (government appointee) | Hari Mohan Gupta | 23 Jun 2026 |
+| [Indian Renewable Energy Development Agency Ltd.](companies/IREDA.md) | IREDA | a new chief executive from outside | Jatin Kumar Nayak (government appointee) | Bijay Kumar Mohanty | 30 Oct 2026 |
+| [Jindal Steel Ltd.](companies/JINDALSTEL.md) | JINDALSTEL | a new chief executive from outside | Vidya Rattan Sharma (external) | — | 24 Jul 2026 |
+| [Jaiprakash Power Ventures Ltd.](companies/JPPOWER.md) | JPPOWER | a new controlling owner | Adani Power Limited | Jaiprakash Associates Limited | 17 Mar 2026 |
+| [JSW Dulux Ltd.](companies/JSWDULUX.md) | JSWDULUX | a new controlling owner | JSW Paints Limited | Imperial Chemical Industries Limited | 27 Jun 2025 |
+| [Justdial Ltd.](companies/JUSTDIAL.md) | JUSTDIAL | a new chief executive from outside | Dinkar Ayilavarapu (external) | V.S.S. Mani | 10 Jul 2026 |
+| [Karnataka Bank Ltd.](companies/KTKBANK.md) | KTKBANK | a new chief executive from outside | Udaya Kumar Hebbar (external) | Biji Sreekrishnavilas Sankaranarayanan | 18 Nov 2026 |
+| [Latent View Analytics Ltd.](companies/LATENTVIEW.md) | LATENTVIEW | a new chief executive from outside | Sonal Ramrakhiani (external) | Rajan Sethuraman | 15 Jul 2026 |
+| [LIC Housing Finance Ltd.](companies/LICHSGFIN.md) | LICHSGFIN | a new chief executive from outside | Sandeep Kumar (group company) | T Adhikari | 28 Aug 2026 |
+| [Linde India Ltd.](companies/LINDEINDIA.md) | LINDEINDIA | a new chief executive from outside | Milan Sadhukhan (group company) | Abhijit Banerjee | 29 Dec 2025 |
+| [Manappuram Finance Ltd.](companies/MANAPPURAM.md) | MANAPPURAM | a new chief executive from outside | Ashish Singh (external) | V.P. Nandakumar | 11 Aug 2026 |
+| [Mahanagar Gas Ltd.](companies/MGL.md) | MGL | a new chief executive from outside | Praveer Kumar Srivastava (group company) | Ashu Shinghal | 10 Apr 2026 |
+| [MOIL Ltd.](companies/MOIL.md) | MOIL | a new chief executive from outside | Vishwanath Suresh (government appointee) | Ajit Kumar Saxena | 1 Jan 2026 |
+| [Nazara Technologies Ltd.](companies/NAZARA.md) | NAZARA | a new chief executive from outside | Raymond Albaladejo Stauffer (group company) | Nitish Mittersain | 3 Aug 2026 |
+| [The New India Assurance Company Ltd.](companies/NIACL.md) | NIACL | a new chief executive from outside | Lavanya R Mundayur (government appointee) | S Sivasankar | 30 Sep 2026 |
+| [NLC India Ltd.](companies/NLCINDIA.md) | NLCINDIA | a new chief executive from outside | Sanoj Kumar Jha (government appointee) | Prasanna Kumar Motupalli | 30 Jun 2026 |
+| [Petronet LNG Ltd.](companies/PETRONET.md) | PETRONET | a new chief executive from outside | Sanjay Kumar (external) | — | 2 Oct 2026 |
+| [PNB Housing Finance Ltd.](companies/PNBHOUSING.md) | PNBHOUSING | a new chief executive from outside | Ajai Kumar Shukla (external) | Girish Kousgi | 12 Dec 2025 |
+| [Rainbow Childrens Medicare Ltd.](companies/RAINBOW.md) | RAINBOW | a new chief executive from outside | Abrarali Dalal (external) | — | 13 Nov 2025 |
+| [Raymond Lifestyle Ltd.](companies/RAYMONDLSL.md) | RAYMONDLSL | a new chief executive from outside | Satyaki Ghosh (external) | — | 19 Jan 2026 |
+| [Restaurant Brands Asia Ltd.](companies/RBA.md) | RBA | a new controlling owner | Lenexis Foodworks Private Limited | QSR Asia Pte. Ltd. (with nominee F&B Asia Ventures (Singapore) Pte. Ltd.) | 20 Jan 2026 |
+| [RBL Bank Ltd.](companies/RBLBANK.md) | RBLBANK | a new controlling owner | Emirates NBD Bank (P.J.S.C.) | — | 18 Oct 2025 |
+| [Shree Renuka Sugars Ltd.](companies/RENUKA.md) | RENUKA | a new chief executive from outside | Susheel Kumar Kamboj (external) | Atul Chaturvedi | 17 Mar 2026 |
+| [RHI MAGNESITA INDIA LTD.](companies/RHIM.md) | RHIM | a new chief executive from outside | Pankaj Malhan (external) | Parmod Sagar | 30 Jun 2026 |
+| [Rail Vikas Nigam Ltd.](companies/RVNL.md) | RVNL | a new chief executive from outside | Saleem Ahmad (government appointee) | Sukhmal Chand Jain | 23 Dec 2025 |
+| [Sammaan Capital Ltd.](companies/SAMMAANCAP.md) | SAMMAANCAP | a new controlling owner | Avenir Investment RSC Ltd | — | 2 Oct 2025 |
+| [South Indian Bank Ltd.](companies/SOUTHBANK.md) | SOUTHBANK | a new chief executive from outside | Mahesh Muralidhar Pai (external) | P R Seshadri | 29 Jan 2026 |
+| [Suzlon Energy Ltd.](companies/SUZLON.md) | SUZLON | a new chief executive from outside | Ajay Kapur (external) | J.P. Chalasani | 24 Feb 2026 |
+| [Syngene International Ltd.](companies/SYNGENE.md) | SYNGENE | a new chief executive from outside | Siddharth Mittal (group company) | Peter Bains | 27 Mar 2026 |
+| [Syrma SGS Technology Ltd.](companies/SYRMA.md) | SYRMA | a new chief executive from outside | Jaidit Singh Brar (external) | Satendra Singh | 26 Jun 2026 |
+| [Tata Communications Ltd.](companies/TATACOMM.md) | TATACOMM | a new chief executive from outside | Ganapathi S. Lakshminarayanan (external) | A. S. Lakshminarayanan | 21 Jan 2026 |
+| [TD Power Systems Ltd.](companies/TDPOWERSYS.md) | TDPOWERSYS | a new chief executive from outside | Deepak Kumar Sinha (external) | — | 2 Apr 2026 |
+| [TVS Supply Chain Solutions Ltd.](companies/TVSSCS.md) | TVSSCS | a new chief executive from outside | Vikas Chadha (external) | — | 14 Jan 2026 |
+| [UltraTech Cement Ltd.](companies/ULTRACEMCO.md) | ULTRACEMCO | a new chief executive from outside | Jayant Dua (group company) | Kailash Chandra Jhanwar | 6 Mar 2026 |
+| [Vikram Solar Ltd.](companies/VIKRAMSOLR.md) | VIKRAMSOLR | a new chief executive from outside | Sameer Nagpal (external) | Krishna Kumar Maskara | 20 Mar 2026 |
+| [Viyash Scientific Ltd.](companies/VIYASH.md) | VIYASH | a new chief executive from outside | Haribabu Bodepudi (group company) | Rajaram Narayanan | 8 Aug 2025 |
+| [Yes Bank Ltd.](companies/YESBANK.md) | YESBANK | a new chief executive from outside | Vinay Muralidhar Tonse (external) | Prashant Kumar | 3 Feb 2026 |
+| [3M India Ltd.](companies/3MINDIA.md) | 3MINDIA | a new chief executive from inside | Aseem Kuldip Joshi (internal) | Ramesh Ramadurai | 12 Feb 2026 |
+| [Aarti Drugs Ltd.](companies/AARTIDRUGS.md) | AARTIDRUGS | a new chief executive from inside | Adhish Prakash Patil (promoter family) | Prakash Moreshwar Patil | 31 Jul 2026 |
+| [Aarti Industries Ltd.](companies/AARTIIND.md) | AARTIIND | a new chief executive from inside | Suyog K. Kotecha (internal) | Rajendra V. Gogri | 30 Jul 2026 |
+| [Aarti Pharmalabs Ltd.](companies/AARTIPHARM.md) | AARTIPHARM | a new chief executive from inside | Rashesh C. Gogri (internal) | Hetal Gogri Gala | 22 Sep 2026 |
+| [ABB India Ltd.](companies/ABB.md) | ABB | a new chief executive from inside | TK Sridhar (internal) | Sanjeev Sharma | 8 May 2026 |
+| [Alkem Laboratories Ltd.](companies/ALKEM.md) | ALKEM | a new chief executive from inside | Amrut Naik | Vikas Gupta | 24 Apr 2026 |
+| [Alkyl Amines Chemicals Ltd.](companies/ALKYLAMINE.md) | ALKYLAMINE | a new chief executive from inside | Kirat M. Patel; Suneet Y. Kothari (both as Joint Managing Director) (internal) | Yogesh M. Kothari | 4 Aug 2026 |
+| [Arvind Ltd.](companies/ARVIND.md) | ARVIND | a new chief executive from inside | Punit Lalbhai (internal) | Susheel Kaul | 9 Jan 2026 |
+| [Astra Microwave Products Ltd.](companies/ASTRAMICRO.md) | ASTRAMICRO | a new chief executive from inside | M. V. Reddy (internal) | S. Gurunatha Reddy | 3 Apr 2026 |
+| [Bharti Airtel Ltd.](companies/BHARTIARTL.md) | BHARTIARTL | a new chief executive from inside | Shashwat Sharma (internal) | Gopal Vittal | 18 Dec 2025 |
+| [AvenuesAI Ltd.](companies/CCAVENUE.md) | CCAVENUE | a new chief executive from inside | Vishwas Ambalal Patel (internal) | — | 11 Dec 2025 |
+| [Chalet Hotels Ltd.](companies/CHALET.md) | CHALET | a new chief executive from inside | Shwetank Singh (internal) | Sanjay Sethi | 31 Jul 2025 |
+| [Cholamandalam Financial Holdings Ltd.](companies/CHOLAHLDNG.md) | CHOLAHLDNG | a new chief executive from inside | Shyam Shankar | N Ganesh | 8 May 2026 |
+| [Cipla Ltd.](companies/CIPLA.md) | CIPLA | a new chief executive from inside | Achin Gupta (internal) | Umang Vohra | 30 Oct 2025 |
+| [Clean Science and Technology Ltd.](companies/CLEAN.md) | CLEAN | a new chief executive from inside | Siddhartha Ashok Sikchi (promoter family) | Ashok Ramnarayan Boob | 14 Nov 2025 |
+| [Cochin Shipyard Ltd.](companies/COCHINSHIP.md) | COCHINSHIP | a new chief executive from inside | Jose V J (internal) | Madhu Sankunny Nair | 31 Jan 2026 |
+| [Container Corporation of India Ltd.](companies/CONCOR.md) | CONCOR | a new chief executive from inside | Ajit Kumar Panda (internal) | Sanjay Swarup | 29 Jun 2026 |
+| [City Union Bank Ltd.](companies/CUB.md) | CUB | a new chief executive from inside | R. Vijay Anandh (internal) | N. Kamakodi | 9 Feb 2026 |
+| [Devyani International Ltd.](companies/DEVYANI.md) | DEVYANI | a new chief executive from inside | Manish Dawar (internal) | Virag Joshi | 4 Feb 2026 |
+| [Avenue Supermarts Ltd.](companies/DMART.md) | DMART | a new chief executive from inside | Anshul Asawa (internal) | Ignatius Navil Noronha | 10 Jan 2026 |
+| [Embassy Developments Ltd.](companies/EMBDL.md) | EMBDL | a new chief executive from inside | Aditya Virwani (promoter family) | Sachin Shah | 9 Oct 2026 |
+| [Equitas Small Finance Bank Ltd.](companies/EQUITASBNK.md) | EQUITASBNK | a new chief executive from inside | Balaji Nuthalapadi (internal) | P. N. Vasudevan | 29 Oct 2026 |
+| [Eternal Ltd.](companies/ETERNAL.md) | ETERNAL | a new chief executive from inside | Albinder Singh Dhindsa (internal) | Deepinder Goyal | 21 Jan 2026 |
+| [Fertilisers and Chemicals Travancore Ltd.](companies/FACT.md) | FACT | a new chief executive from inside | S. Sakthimani (internal) | Anupam Misra | 2 Feb 2026 |
+| [Fiem Industries Ltd](companies/FIEMIND.md) | FIEMIND | a new chief executive from inside | Rahul Jain (promoter family) | Jagjeevan Kumar Jain | 30 May 2026 |
+| [Finolex Cables Ltd.](companies/FINCABLES.md) | FINCABLES | a new chief executive from inside | Mahesh Viswanathan (internal) | — | 28 May 2026 |
+| [GAIL (India) Ltd.](companies/GAIL.md) | GAIL | a new chief executive from inside | Deepak Gupta (internal) | Sandeep Kumar Gupta | 12 Feb 2026 |
+| [General Insurance Corporation of India](companies/GICRE.md) | GICRE | a new chief executive from inside | Hitesh Rameshchandra Joshi (internal) | Ramaswamy Narayanan | 16 Jun 2026 |
+| [GMM Pfaudler Ltd.](companies/GMMPFAUDLR.md) | GMMPFAUDLR | a new chief executive from inside | Gregory Gelhaus (promoter family) | — | 21 May 2026 |
+| [Godrej Consumer Products Ltd.](companies/GODREJCP.md) | GODREJCP | a new chief executive from inside | Aasif Malbari (internal) | Sudhir Sitapati | 11 Aug 2026 |
+| [Godrej Industries Ltd.](companies/GODREJIND.md) | GODREJIND | a new chief executive from inside | Pirojsha Godrej (promoter family) | Nadir Godrej | 13 Apr 2026 |
+| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | a new chief executive from inside | Kota Ravi (internal) | D K Sunil | 1 May 2026 |
+| [HEG Advanced Materials Ltd.](companies/HEGAM.md) | HEGAM | a new chief executive from inside | Riju Jhunjhunwala (promoter family) | Ravi Jhunjhunwala | 24 Aug 2026 |
+| [Hyundai Motor India Ltd.](companies/HYUNDAI.md) | HYUNDAI | a new chief executive from inside | Tarun Garg (internal) | Unsoo Kim | 15 Oct 2025 |
+| [IIFL Capital Services Ltd.](companies/IIFLCAPS.md) | IIFLCAPS | a new chief executive from inside | Vasudev Jagannath (internal) | R. Venkataraman | 28 Oct 2026 |
+| [Infosys Ltd.](companies/INFY.md) | INFY | a new chief executive from inside | Ashiss Kumar Dash (internal) | Salil Parekh | 23 Jul 2026 |
+| [Indian Railway Catering And Tourism Corporation Ltd.](companies/IRCTC.md) | IRCTC | a new chief executive from inside | Rahul Himalian (internal) | Sanjay Kumar Jain | 23 Jun 2026 |
+| [Kirloskar Pneumatic Company Ltd.](companies/KIRLPNU.md) | KIRLPNU | a new chief executive from inside | Aman Rahul Kirloskar (promoter family) | K Srinivasan | 23 Jan 2026 |
+| [Kotak Mahindra Bank Ltd.](companies/KOTAKBANK.md) | KOTAKBANK | a new chief executive from inside | Anup Kumar Saha (internal) | Ashok Vaswani | 27 Jun 2026 |
+| [Kalpataru Projects International Ltd.](companies/KPIL.md) | KPIL | a new chief executive from inside | Amit Uplenchwar (internal) | — | 5 Nov 2026 |
+| [Laxmi Organic Industries Ltd.](companies/LXCHEM.md) | LXCHEM | a new chief executive from inside | Harshvardhan Goenka (promoter family) | Rajan Venkatesh | 8 Sep 2026 |
+| [Manorama Industries Ltd.](companies/MANORAMA.md) | MANORAMA | a new chief executive from inside | Deep Saraf (promoter family) | Ashish Ramesh Saraf | 12 Nov 2026 |
+| [Muthoot Finance Ltd.](companies/MUTHOOTFIN.md) | MUTHOOTFIN | a new chief executive from inside | Alexander George (promoter family) | George Alexander Muthoot | 1 Aug 2026 |
+| [Info Edge (India) Ltd.](companies/NAUKRI.md) | NAUKRI | a new chief executive from inside | Sanjeev Bikhchandani (internal) | Hitesh Oberoi | 28 Oct 2026 |
+| [Neuland Laboratories Ltd.](companies/NEULANDLAB.md) | NEULANDLAB | a new chief executive from inside | Saharsh Rao Davuluri (internal) | Sucheth Rao Davuluri | 23 Sep 2025 |
+| [Newgen Software Technologies Ltd.](companies/NEWGEN.md) | NEWGEN | a new chief executive from inside | Tarun Nandwani (internal) | Virender Jeet | 9 Jun 2026 |
+| [Oracle Financial Services Software Ltd.](companies/OFSS.md) | OFSS | a new chief executive from inside | Avadhut Ketkar (internal) | Makarand Padalkar | 22 Jul 2026 |
+| [Power Grid Corporation of India Ltd.](companies/POWERGRID.md) | POWERGRID | a new chief executive from inside | Burra Vamsi Rama Mohan (internal) | Ravindra Kumar Tyagi | 1 Apr 2026 |
+| [QUALITY POWER ELECTRICAL EQUIPMENTS Ltd.](companies/QPOWER.md) | QPOWER | a new chief executive from inside | Sanjog Mhatre | — | 4 Feb 2026 |
+| [Quess Corp Ltd.](companies/QUESS.md) | QUESS | a new chief executive from inside | Lohit Bhatia (internal) | Guruprasad Srinivasan | 5 Dec 2025 |
+| [Rashtriya Chemicals & Fertilizers Ltd.](companies/RCF.md) | RCF | a new chief executive from inside | Shivakumar Subramaniam (internal) | Nazhat J. Shaikh | 13 Feb 2026 |
+| [Religare Enterprises Ltd.](companies/RELIGARE.md) | RELIGARE | a new chief executive from inside | Arjun Lamba (internal) | — | 12 Aug 2026 |
+| [Route Mobile Ltd.](companies/ROUTE.md) | ROUTE | a new chief executive from inside | Tushar Agnihotri (internal) | Rajdipkumar Gupta | 9 Feb 2026 |
+| [Steel Authority of India Ltd.](companies/SAIL.md) | SAIL | a new chief executive from inside | Ashok Kumar Panda (internal) | Krishna Kumar Singh | 9 May 2026 |
+| [SBFC Finance Ltd.](companies/SBFC.md) | SBFC | a new chief executive from inside | Mahesh Dayani (internal) | Aseem Dhru | 24 Jan 2026 |
+| [Shriram Finance Ltd.](companies/SHRIRAMFIN.md) | SHRIRAMFIN | a new chief executive from inside | Parag Sharma (internal) | Y. S. Chakravarti | 31 Oct 2025 |
+| [SKF India (Industrial) Ltd.](companies/SKFINDUS.md) | SKFINDUS | a new chief executive from inside | Sujeeth Pai (internal) | Mukund Vasudevan | 11 Aug 2026 |
+| [SKY GOLD AND DIAMONDS Ltd.](companies/SKYGOLD.md) | SKYGOLD | a new chief executive from inside | Akash Talesara | — | 9 Jun 2026 |
+| [SML Mahindra Ltd.](companies/SMLMAH.md) | SMLMAH | a new chief executive from inside | Vinod Kumar Sahay (internal) | Venkataraman Srinivas | 10 Jun 2026 |
+| [Sonata Software Ltd.](companies/SONATSOFTW.md) | SONATSOFTW | a new chief executive from inside | Rajsekhar Datta Roy (internal) | Samir Dhir | 25 Apr 2026 |
+| [Star Cement Ltd.](companies/STARCEMENT.md) | STARCEMENT | a new chief executive from inside | Tushar Bhajanka (promoter family) | — | 22 May 2026 |
+| [Sumitomo Chemical India Ltd.](companies/SUMICHEM.md) | SUMICHEM | a new chief executive from inside | Suresh Ramachandran (internal) | Chetan Shah | 26 May 2026 |
+| [Transformers And Rectifiers (India) Ltd.](companies/TARIL.md) | TARIL | a new chief executive from inside | Satyen J. Mamtora (internal) | Mukul Srivastava | 8 Jan 2026 |
+| [Tata Power Co. Ltd.](companies/TATAPOWER.md) | TATAPOWER | a new chief executive from inside | Sanjay Banga (internal) | — | 11 Nov 2026 |
+| [Tejas Networks Ltd.](companies/TEJASNET.md) | TEJASNET | a new chief executive from inside | Arnob Roy (internal) | — | 15 Apr 2026 |
+| [Titan Company Ltd.](companies/TITAN.md) | TITAN | a new chief executive from inside | Ajoy Chawla (internal) | C. K. Venkataraman | 3 Nov 2025 |
+| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | a new chief executive from inside | Peyman Kargar (internal) | K N Radhakrishnan | 28 Aug 2026 |
+| [UCO Bank](companies/UCOBANK.md) | UCOBANK | a new chief executive from inside | Rajendra Kumar Saboo (internal) | Ashwani Kumar | 1 Jun 2026 |
+| [Ujjivan Small Finance Bank Ltd.](companies/UJJIVANSFB.md) | UJJIVANSFB | a new chief executive from inside | Carol Furtado (internal) | Sanjeev Nautiyal | 1 Sep 2026 |
+| [UTI Asset Management Company Ltd.](companies/UTIAMC.md) | UTIAMC | a new chief executive from inside | Vetri Subramaniam (internal) | Imtaiyazur Rahman | 3 Sep 2025 |
+| [Vedanta Ltd.](companies/VEDL.md) | VEDL | a new chief executive from inside | Arun Misra (internal) | — | 30 Jul 2026 |
+| [Voltas Ltd.](companies/VOLTAS.md) | VOLTAS | a new chief executive from inside | Jayant Balan (internal) | Mukundan Menon C.P. | 6 Nov 2026 |
+| [Vardhman Textiles Ltd.](companies/VTL.md) | VTL | a new chief executive from inside | Suchita Jain (promoter family) | — | 26 May 2026 |
+| [Waaree Energies Ltd.](companies/WAAREEENER.md) | WAAREEENER | a new chief executive from inside | Jignesh Devchandbhai Rathod (internal) | Amit Ashok Paithankar | 29 Dec 2025 |
+| [V.I.P. Industries Ltd.](companies/VIPIND.md) | VIPIND | a new co-promoter | Multiples Private Equity Fund IV and Multiples Private Equity Gift Fund IV | — | 13 Jul 2025 |
+| [Ashapura Minechem Ltd.](companies/ASHAPURMIN.md) | ASHAPURMIN | a hand-over in the promoter family |  | — | 26 Feb 2026 |
+| [Granules India Ltd.](companies/GRANULES.md) | GRANULES | a hand-over in the promoter family |  | — | 25 Sep 2026 |
+| [INOX India Ltd.](companies/INOXINDIA.md) | INOXINDIA | a hand-over in the promoter family |  | — | 19 Feb 2026 |
+| [PNC Infratech Ltd.](companies/PNCINFRA.md) | PNCINFRA | a hand-over in the promoter family |  | — | 30 Mar 2026 |
+| [Redtape Ltd.](companies/REDTAPE.md) | REDTAPE | a hand-over in the promoter family |  | Yasmin Mirza | 24 Dec 2025 |
+| [Star Health and Allied Insurance Company Ltd.](companies/STARHEALTH.md) | STARHEALTH | a hand-over in the promoter family | Utpal Hemendra Sheth | — | 29 Jun 2026 |
+| [Tega Industries Ltd.](companies/TEGA.md) | TEGA | a hand-over in the promoter family |  | — | 24 Mar 2026 |
+| [Triveni Engineering & Industries Ltd.](companies/TRIVENI.md) | TRIVENI | a hand-over in the promoter family |  | — | 6 Feb 2026 |
+| [V-Mart Retail Ltd.](companies/VMART.md) | VMART | a hand-over in the promoter family |  | — | 19 Dec 2025 |
+| [Anthem Biosciences Ltd.](companies/ANTHEM.md) | ANTHEM | a promoter's exit |  | Aruna Ganesh | 22 Jun 2026 |
+| [Aptus Value Housing Finance India Ltd.](companies/APTUS.md) | APTUS | a promoter's exit |  | WestBridge Crossover Fund, LLC (with JIH II, LLC, Konark Trust and MMPL Trust) | 5 Sep 2025 |
+| [Avalon Technologies Ltd.](companies/AVALON.md) | AVALON | a promoter's exit |  | Bhaskar Srinivasan | 15 Oct 2026 |
+| [AWL Agri Business Ltd.](companies/AWL.md) | AWL | a promoter's exit |  | Adani Commodities LLP | 17 Jul 2025 |
+| [Edelweiss Financial Services Ltd.](companies/EDELWEISS.md) | EDELWEISS | a promoter's exit |  | Venkatachalam Ramaswamy | 12 Nov 2026 |
+| [India Shelter Finance Corporation Ltd.](companies/INDIASHLTR.md) | INDIASHLTR | a promoter's exit |  | Anil Mehta | 16 Dec 2025 |
+| [KPIT Technologies Ltd.](companies/KPITTECH.md) | KPITTECH | a promoter's exit |  | Ajay Shridhar Bhagwat | 17 Jan 2026 |
+| [Ramkrishna Forgings Ltd.](companies/RKFORGE.md) | RKFORGE | a promoter's exit |  | Maa Chandi Financial Advisory Services Private Limited (formerly Ramkrishna … | 11 Nov 2025 |
+| [Shilpa Medicare Ltd.](companies/SHILPAMED.md) | SHILPAMED | a promoter's exit |  | Suraj Kumar Inani | 13 Aug 2025 |
+| [Siemens Ltd.](companies/SIEMENS.md) | SIEMENS | a promoter's exit |  | Siemens Energy Holdco B.V. | 9 Dec 2025 |
+| [Sun Pharmaceutical Industries Ltd.](companies/SUNPHARMA.md) | SUNPHARMA | a promoter's exit |  | Sudhir Vrundavandas Valia | 14 May 2026 |
+
+For the 502 companies that skill does not follow, this skill's own reading of filings finds a new chief executive or an open offer at 62: [ALEMBICLTD](companies/ALEMBICLTD.md), [ARVSMART](companies/ARVSMART.md), [ASTRAZEN](companies/ASTRAZEN.md), [BLISSGVS](companies/BLISSGVS.md), [BOSCH-HCIL](companies/BOSCH-HCIL.md), [BUILDPRO](companies/BUILDPRO.md), [CEIGALL](companies/CEIGALL.md), [CYIENTDLM](companies/CYIENTDLM.md), [DCAL](companies/DCAL.md), [DIAMONDYD](companies/DIAMONDYD.md), [EASEMYTRIP](companies/EASEMYTRIP.md), [FMGOETZE](companies/FMGOETZE.md), [FOSECOIND](companies/FOSECOIND.md), [GEOJITFSL](companies/GEOJITFSL.md), [GUJALKALI](companies/GUJALKALI.md), [GUJENERGY](companies/GUJENERGY.md), [GUJTHEM](companies/GUJTHEM.md), [HATHWAY](companies/HATHWAY.md), [HGS](companies/HGS.md), [HINDOILEXP](companies/HINDOILEXP.md), [HIRECT](companies/HIRECT.md), [HUHTAMAKI](companies/HUHTAMAKI.md), [IBULLSLTD](companies/IBULLSLTD.md), [IGPL](companies/IGPL.md), [INDOSTAR](companies/INDOSTAR.md), [INDOTECH](companies/INDOTECH.md), [ITDC](companies/ITDC.md), [JTEKTINDIA](companies/JTEKTINDIA.md), [KICL](companies/KICL.md), [KINGFA](companies/KINGFA.md), [KIRLOSIND](companies/KIRLOSIND.md), [KOLTEPATIL](companies/KOLTEPATIL.md), [KSHINTL](companies/KSHINTL.md), [KWIL](companies/KWIL.md), [MAHLOG](companies/MAHLOG.md), [MAITHANALL](companies/MAITHANALL.md), [MENONBE](companies/MENONBE.md), [NACLIND](companies/NACLIND.md), [NIBE](companies/NIBE.md), [NUCLEUS](companies/NUCLEUS.md), [PREMEXPLN](companies/PREMEXPLN.md), [PROTEAN](companies/PROTEAN.md), [RPGLIFE](companies/RPGLIFE.md), [SCILAL](companies/SCILAL.md), [SGFIN](companies/SGFIN.md), [SINDHUTRAD](companies/SINDHUTRAD.md), [SOLARA](companies/SOLARA.md), [SPORTKING](companies/SPORTKING.md), [STLNETWORK](companies/STLNETWORK.md), [STYLAMIND](companies/STYLAMIND.md), [SUNFLAG](companies/SUNFLAG.md), [TBZ](companies/TBZ.md), [TCI](companies/TCI.md), [TCPLPACK](companies/TCPLPACK.md), [TEAMLEASE](companies/TEAMLEASE.md), [UFBL](companies/UFBL.md), [UNIPARTS](companies/UNIPARTS.md), [VEEDOL](companies/VEEDOL.md), [VESUVIUS](companies/VESUVIUS.md), [VSTIND](companies/VSTIND.md), [WENDT](companies/WENDT.md), [WINDMACHIN](companies/WINDMACHIN.md).
+
+## 9. The ratings
+
+### 9.1 How many at each grade
 
 | Grade | Score | Companies |
 |---|---:|---:|
-| A+ | 85+ | 0 |
+| A+ | 85+ | 1 |
 | A | 75+ | 1 |
-| B+ | 65+ | 7 |
-| B | 55+ | 43 |
-| C | 40+ | 284 |
-| D | 25+ | 436 |
-| E | under 25 | 483 |
+| B+ | 65+ | 14 |
+| B | 55+ | 70 |
+| C | 40+ | 285 |
+| D | 25+ | 267 |
+| E | under 25 | 616 |
 
-## 2. The 50 highest rated
+### 9.2 The 50 highest rated
 
 Also in [TOP_50.md](TOP_50.md).
 
-| # | Company | Symbol | Rating | Something new | Product | Management | Conditions | New high | Newer | What is new | The chart | Years listed | Sales growth |
-|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|---:|
-| 1 | [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | A 75 | 61 | 90 | 0 | 27 | 100 | 77 | a new product selling | a breakout from a properly formed base | 5.5 | +35.0% |
-| 2 | [Allied Blenders and Distillers Ltd.](companies/ABDL.md) | ABDL | B+ 74 | 92 | 64 | 100 | 90 | 28 | 97 | a new product selling; a new chief executive; rising selling prices | a breakout from a base that fails a core rule | 2.5 | +16.0% |
-| 3 | [CORONA Remedies Ltd.](companies/CORONA.md) | CORONA | B+ 72 | 50 | 73 | 0 | 23 | 100 | 100 | a new product selling | a breakout from a properly formed base | 1.0 | +22.2% |
-| 4 | [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | B+ 72 | 92 | 100 | 100 | 47 | 70 | 0 | a new product selling; a new chief executive; rising selling prices | a properly formed base, still forming | 22.3 | +44.3% |
-| 5 | [Ather Energy Ltd.](companies/ATHERENERG.md) | ATHERENERG | B+ 71 | 85 | 100 | 0 | 100 | 30 | 100 | a new product selling; rising selling prices | above an older breakout, at a new high | 1.6 | +62.9% |
-| 6 | [LG Electronics India Ltd.](companies/LGEINDIA.md) | LGEINDIA | B+ 70 | 78 | 72 | 0 | 100 | 41 | 100 | a new product selling; rising selling prices | above an older breakout, at a new high | 1.2 | +19.5% |
-| 7 | [Metropolis Healthcare Ltd.](companies/METROPOLIS.md) | METROPOLIS | B+ 69 | 54 | 13 | 0 | 85 | 100 | 62 | rising selling prices | a breakout from a properly formed base | 7.7 | +15.9% |
-| 8 | [FINE ORGANIC IND. LTD.](companies/FINEORG.md) | FINEORG | B+ 65 | 49 | 65 | 0 | 40 | 100 | 56 | a new product selling; a supply shortage | a breakout from a properly formed base | 8.5 | +22.1% |
-| 9 | [Leela Palaces Hotels & Resorts Ltd.](companies/THELEELA.md) | THELEELA | B 64 | 64 | 42 | 0 | 90 | 45 | 100 | a new product selling; rising selling prices | a breakout from a base that fails a core rule | 1.5 | +32.5% |
-| 10 | [Eicher Motors Ltd.](companies/EICHERMOT.md) | EICHERMOT | B 63 | 91 | 37 | 100 | 100 | 45 | 0 | a new chief executive; rising selling prices | above an older breakout, at a new high | 22.3 | +20.3% |
-| 11 | [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | B 63 | 81 | 80 | 100 | 8 | 25 | 73 | a new product selling; a new chief executive | a breakout from a base that fails a core rule | 6.1 | +23.3% |
-| 12 | [CHEMPLAST SANMAR LIMITED](companies/CHEMPLASTS.md) | CHEMPLASTS | B 63 | 83 | 61 | 50 | 100 | 20 | 78 | a new product selling; an appointment to the chief executive's seat; rising selling prices | a breakout from a base that fails a core rule | 5.3 | +28.1% |
-| 13 | [SANATHAN TEXTILES LIMITED](companies/SANATHAN.md) | SANATHAN | B 62 | 47 | 0 | 0 | 79 | 70 | 100 | rising selling prices | a properly formed base, still forming | 2.0 | +120.5% |
-| 14 | [MADHYA BHARAT AGRO P. LTD](companies/MBAPL.md) | MBAPL | B 62 | 56 | 75 | 0 | 45 | 70 | 65 | a new product selling; rising selling prices | a breakout from a properly formed base | 7.3 | +58.9% |
-| 15 | [Orkla India Ltd.](companies/ORKLAINDIA.md) | ORKLAINDIA | B 61 | 77 | 43 | 40 | 100 | 14 | 100 | a new product selling; a new chairman; rising selling prices | a base still forming that fails a core rule | 1.1 | +19.4% |
-| 16 | [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | B 61 | 92 | 49 | 100 | 100 | 35 | 0 | a new product selling; a new chief executive; rising selling prices | a breakout from a base that fails a core rule | 26.4 | +38.6% |
-| 17 | [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | B 61 | 79 | 33 | 100 | 56 | 11 | 96 | a new chief executive; rising selling prices | a base still forming that fails a core rule | 2.5 | +19.6% |
-| 18 | [Raymond Lifestyle Ltd.](companies/RAYMONDLSL.md) | RAYMONDLSL | B 61 | 79 | 17 | 100 | 64 | 10 | 98 | a new chief executive; rising selling prices | a breakout from a base that fails a core rule | 2.3 | +13.3% |
-| 19 | [R R Kabel Ltd.](companies/RRKABEL.md) | RRKABEL | B 60 | 84 | 45 | 100 | 69 | 0 | 92 | a new product selling; a new chief executive; rising selling prices | no new high and no base within reach | 3.2 | +51.8% |
-| 20 | [Lemon Tree Hotels Ltd.](companies/LEMONTREE.md) | LEMONTREE | B 60 | 84 | 7 | 100 | 90 | 20 | 54 | a new chief executive; rising selling prices | a breakout from a base that fails a core rule | 8.7 | +18.0% |
-| 21 | [EASY TRIP PLANNERS LTD](companies/EASEMYTRIP.md) | EASEMYTRIP | B 60 | 83 | 94 | 100 | 0 | 9 | 75 | a new product selling; a new chief executive | a base still forming that fails a core rule | 5.7 | +33.5% |
-| 22 | [Asahi India Glass Ltd.](companies/ASAHIINDIA.md) | ASAHIINDIA | B 60 | 54 | 78 | 0 | 27 | 100 | 0 | a new product selling | a breakout from a properly formed base | 28.7 | +37.8% |
-| 23 | [AJAX ENGINEERING LIMITED](companies/AJAXENGG.md) | AJAXENGG | B 59 | 59 | 6 | 25 | 87 | 38 | 100 | a new chief financial officer; rising selling prices | a breakout from a base that fails a core rule | 1.8 | +9.4% |
-| 24 | [Navin Fluorine International Ltd.](companies/NAVINFLUOR.md) | NAVINFLUOR | B 59 | 82 | 59 | 50 | 100 | 45 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | above an older breakout, at a new high | 19.5 | +57.1% |
-| 25 | [Hero MotoCorp Ltd.](companies/HEROMOTOCO.md) | HEROMOTOCO | B 58 | 97 | 79 | 100 | 100 | 16 | 0 | a new product selling; a new chief executive; rising selling prices | a base still forming that fails a core rule | 23.7 | +22.5% |
-| 26 | [Campus Activewear Ltd.](companies/CAMPUS.md) | CAMPUS | B 58 | 77 | 52 | 25 | 100 | 12 | 83 | a new product selling; a new chief financial officer; rising selling prices | a base still forming that fails a core rule | 4.6 | +16.8% |
-| 27 | [Life Insurance Corporation of India](companies/LICI.md) | LICI | B 58 | 72 | 50 | 100 | 0 | 19 | 83 | a new product; a new chief executive | a base still forming that fails a core rule | 4.6 | +9.9% |
-| 28 | [Chalet Hotels Ltd.](companies/CHALET.md) | CHALET | B 58 | 75 | 14 | 100 | 50 | 25 | 61 | a new chief executive; a supply shortage | a base still forming that fails a core rule | 7.9 | -31.7% |
-| 29 | [METRO BRANDS LIMITED](companies/METROBRAND.md) | METROBRAND | B 58 | 76 | 25 | 50 | 100 | 12 | 80 | an appointment to the chief executive's seat; rising selling prices | a base still forming that fails a core rule | 5.0 | +12.1% |
-| 30 | [GOPAL SNACKS LIMITED](companies/GOPAL.md) | GOPAL | B 58 | 69 | 42 | 25 | 92 | 17 | 95 | a new product selling; a new chief financial officer; rising selling prices | a base still forming that fails a core rule | 2.8 | +22.9% |
-| 31 | [EPACK DURABLE LIMITED](companies/EPACK.md) | EPACK | B 57 | 79 | 75 | 0 | 100 | 0 | 94 | a new product selling; rising selling prices | no new high and no base within reach | 2.9 | +106.1% |
-| 32 | [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | B 57 | 77 | 30 | 100 | 48 | 37 | 28 | a new chief executive; rising selling prices | above an older breakout, at a new high | 11.8 | +55.6% |
-| 33 | [SHANKARA BUILDPRO LIMITED](companies/BUILDPRO.md) | BUILDPRO | B 57 | 77 | 22 | 100 | 55 | 0 | 100 | a new chief executive; rising selling prices | no new high and no base within reach | 0.9 | +42.9% |
-| 34 | [Cyient Ltd.](companies/CYIENT.md) | CYIENT | B 57 | 82 | 78 | 100 | 19 | 40 | 0 | a new product selling; a new chief executive | a breakout from a base that fails a core rule | 28.2 | +25.5% |
-| 35 | [Waaree Energies Ltd.](companies/WAAREEENER.md) | WAAREEENER | B 57 | 72 | 25 | 100 | 32 | 9 | 99 | a new chief executive | a base still forming that fails a core rule | 2.1 | +23.9% |
-| 36 | [GMM Pfaudler Ltd.](companies/GMMPFAUDLR.md) | GMMPFAUDLR | B 57 | 67 | 21 | 100 | 9 | 41 | 53 | a new chief executive | a breakout from a base that fails a core rule | 8.8 | +18.1% |
-| 37 | [Swiggy Ltd.](companies/SWIGGY.md) | SWIGGY | B 57 | 71 | 43 | 100 | 0 | 10 | 99 | a new product selling; a new chief executive | a breakout from a base that fails a core rule | 2.1 | +36.1% |
-| 38 | [Alembic Pharmaceuticals Ltd.](companies/APLLTD.md) | APLLTD | B 57 | 83 | 89 | 100 | 8 | 36 | 0 | a new product selling; a new chief executive | a breakout from a base that fails a core rule | 15.2 | +36.3% |
-| 39 | [UNO Minda Ltd.](companies/UNOMINDA.md) | UNOMINDA | B 56 | 83 | 48 | 100 | 63 | 36 | 0 | a new product selling; a new chief executive; rising selling prices | a breakout from a base that fails a core rule | 19.9 | +38.2% |
-| 40 | [UNIPARTS INDIA LIMITED](companies/UNIPARTS.md) | UNIPARTS | B 56 | 72 | 36 | 100 | 20 | 12 | 87 | a new chief executive | a base still forming that fails a core rule | 4.0 | +36.8% |
-| 41 | [Hyundai Motor India Ltd.](companies/HYUNDAI.md) | HYUNDAI | B 56 | 75 | 42 | 100 | 32 | 0 | 99 | a new product selling; a new chief executive | no new high and no base within reach | 2.1 | +18.5% |
-| 42 | [Dr. Lal Path Labs Ltd.](companies/LALPATHLAB.md) | LALPATHLAB | B 56 | 71 | 43 | 0 | 100 | 40 | 34 | a new product selling; rising selling prices | a breakout from a base that fails a core rule | 11.0 | +19.6% |
-| 43 | [Nazara Technologies Ltd.](companies/NAZARA.md) | NAZARA | B 56 | 81 | 83 | 100 | 0 | 0 | 75 | a new product selling; a new chief executive | no new high and no base within reach | 5.7 | +52.7% |
-| 44 | [GUJARAT THEMIS BIOSYN LTD](companies/GUJTHEM.md) | GUJTHEM | B 56 | 67 | 23 | 100 | 8 | 12 | 100 | a new chief executive | a base still forming that fails a core rule | 1.8 | +12.1% |
-| 45 | [Castrol India Ltd.](companies/CASTROLIND.md) | CASTROLIND | B 55 | 85 | 73 | 100 | 47 | 19 | 19 | a new product selling; a new chief executive; rising selling prices | a base still forming that fails a core rule | 12.8 | +27.3% |
-| 46 | [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | B 55 | 67 | 26 | 100 | 0 | 36 | 54 | a new chief executive | a breakout from a base that fails a core rule | 8.7 | +14.8% |
-| 47 | [Godrej Agrovet Ltd.](companies/GODREJAGRO.md) | GODREJAGRO | B 55 | 87 | 55 | 100 | 75 | 0 | 50 | a new product selling; a new chief executive; rising selling prices | no new high and no base within reach | 9.2 | +16.7% |
-| 48 | [Tata Motors Ltd.](companies/TMCV.md) | TMCV | B 55 | 73 | 53 | 0 | 100 | 0 | 100 | a new product selling; rising selling prices | no new high and no base within reach | 1.1 | +36.3% |
-| 49 | [STOVE KRAFT LIMITED](companies/STOVEKRAFT.md) | STOVEKRAFT | B 55 | 80 | 66 | 25 | 100 | 0 | 74 | a new product selling; a new chief financial officer; rising selling prices | no new high and no base within reach | 5.9 | +23.6% |
-| 50 | [CEIGALL INDIA LIMITED](companies/CEIGALL.md) | CEIGALL | B 55 | 62 | 5 | 100 | 4 | 22 | 98 | a new chief executive | a base still forming that fails a core rule | 2.4 | +26.6% |
+| # | Company | Symbol | Rating | The biggest new thing | Management | Industry | The chart | New business | Mgmt | Conditions | New high | Newer |
+|---:|---|---|---|---|---|---|---|---:|---:|---:|---:|---:|
+| 1 | [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | A+ 88 | EV suspension motors (predictive active suspension) — growing fast; can become 10–25% of sales | — | EV demand is accelerating, led by electric two- and three-wheelers in India and by … (strong) | a breakout from a properly formed base | 100 | 0 | 100 | 100 | 77 |
+| 2 | [CORONA Remedies Ltd.](companies/CORONA.md) | CORONA | A 78 | — | — | — | a breakout from a properly formed base | — | 0 | 100 | 100 | 100 |
+| 3 | [Granules India Ltd.](companies/GRANULES.md) | GRANULES | B+ 73 | Complex generics, led by US controlled substances (ADHD) — already significant; can become over 25% of sales | a hand-over in the promoter family | US controlled-substance quota changes caused shortages and pushed wholesalers to … (strong) | a properly formed base, still forming | 100 | 60 | 100 | 70 | 0 |
+| 4 | [FINE ORGANIC IND. LTD.](companies/FINEORG.md) | FINEORG | B+ 71 | — | — | — | a breakout from a properly formed base | — | 0 | 100 | 100 | 56 |
+| 5 | [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | B+ 70 | Alkop: new high-value aluminium parts for John Deere, Honeywell, Eaton, TACO Prestolite and others — growing fast; can become 10–25% of sales | a new chief executive | China Plus One and Europe Plus One sourcing: European and North American buyers are … (strong) | above an older breakout, at a new high | 100 | 100 | 100 | 37 | 28 |
+| 6 | [Bosch Ltd.](companies/BOSCHLTD.md) | BOSCHLTD | B+ 70 | Bosch Chassis Systems India (RBIC) – Vehicle Motion: braking and safety systems — already significant; can become 10–25% of sales | a new chief financial officer | CAFE Phase 3 fuel-efficiency norms are notified for April 2027, with incentives for … (moderate) | a breakout from a properly formed base | 90 | 25 | 62 | 100 | 0 |
+| 7 | [NIBE LIMITED](companies/NIBE.md) | NIBE | B+ 70 | Vayuastra loitering munition system — first orders; can become over 25% of sales | a new chief executive | Government procurement rules favour Indian-designed and Indian-made defence equipment, … (strong) | no new high and no base within reach | 100 | 100 | 100 | 0 | 100 |
+| 8 | [SKYWAYS AIR SERVICES LTD](companies/SKYWAYS.md) | SKYWAYS | B+ 69 | Pharmaceutical logistics through the Odyssey Logistics acquisition — already significant; can become 10–25% of sales | an appointment to the chief executive's seat | Freight rates per unit have jumped because fuel surcharges rose with the West Asia … (strong) | a base still forming that fails a core rule | 92 | 50 | 100 | 14 | 100 |
+| 9 | [CEIGALL INDIA LIMITED](companies/CEIGALL.md) | CEIGALL | B+ 68 | — | a new chief executive | — | a base still forming that fails a core rule | — | 100 | 100 | 22 | 98 |
+| 10 | [Eternal Ltd.](companies/ETERNAL.md) | ETERNAL | B+ 68 | Blinkit shift to owning inventory (1P model) — already significant; can become over 25% of sales | a new chief executive from inside | — | a breakout from a base that fails a core rule | 100 | 80 | 0 | 40 | 77 |
+| 11 | [Aarti Pharmalabs Ltd.](companies/AARTIPHARM.md) | AARTIPHARM | B+ 67 | — | a new chief executive from inside | — | a breakout from a base that fails a core rule | — | 80 | 100 | 32 | 88 |
+| 12 | [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | B+ 66 | Gold and Elite premium centres — growing fast; can become 10–25% of sales | a new chief financial officer | Flexible workspace operators now take close to a quarter of all office leasing in India's … (strong) | a base still forming that fails a core rule | 100 | 25 | 100 | 11 | 96 |
+| 13 | [RBL Bank Ltd.](companies/RBLBANK.md) | RBLBANK | B+ 66 | — | a new controlling owner | — | above an older breakout, at a new high | — | 100 | 100 | 45 | 40 |
+| 14 | [GUJARAT THEMIS BIOSYN LTD](companies/GUJTHEM.md) | GUJTHEM | B+ 65 | — | a new chief executive | — | a base still forming that fails a core rule | — | 100 | 100 | 12 | 100 |
+| 15 | [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | B+ 65 | — | a new chief executive from outside | — | a breakout from a base that fails a core rule | — | 100 | 100 | 25 | 73 |
+| 16 | [SG FINSERVE LIMITED](companies/SGFIN.md) | SGFIN | B+ 65 | Factoring and TReDS — growing fast; can become 10–25% of sales | a new chief executive | Factoring and TReDS are growing in India from a low base, with very few banks and NBFCs … (moderate) | no new high and no base within reach | 87 | 100 | 62 | 0 | 100 |
+| 17 | [Rubicon Research Ltd.](companies/RUBICON.md) | RUBICON | B 65 | — | a new chief financial officer | — | above an older breakout, at a new high | — | 25 | 100 | 45 | 100 |
+| 18 | [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | B 64 | Greaves Electric Mobility (Ampere electric two-wheelers and L5 three-wheelers) reaching scale — already significant; can become over 25% of sales | a new chief financial officer | Strong genset demand from infrastructure, manufacturing, commercial and industrial users. (strong) | a properly formed base, still forming | 100 | 25 | 60 | 70 | 0 |
+| 19 | [TINNA RUBBER AND INFR LTD](companies/TINNARUBR.md) | TINNARUBR | B 64 | Polymer Composites & Masterbatch (PCMB) – recycled plastics compounding — growing fast; can become 10–25% of sales | a new chief financial officer | Natural and synthetic rubber prices have risen sharply with energy prices, making … (strong) | no new high and no base within reach | 100 | 25 | 100 | 0 | 100 |
+| 20 | [Archean Chemical Industries Ltd.](companies/ACI.md) | ACI | B 64 | — | a new chief executive from outside | — | a breakout from a base that fails a core rule | — | 100 | 100 | 14 | 86 |
+| 21 | [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | B 64 | International push: Latin America, new African markets and EV exports — growing fast; can become over 25% of sales | a new chief executive from inside | Fast adoption of electric two- and three-wheelers in India: EVs were 11.6% of … (strong) | a breakout from a base that fails a core rule | 100 | 80 | 100 | 35 | 0 |
+| 22 | [Cohance Lifesciences Ltd.](companies/COHANCE.md) | COHANCE | B 64 | — | a new chief executive from outside | — | a breakout from a base that fails a core rule | — | 100 | 100 | 22 | 68 |
+| 23 | [UNIPARTS INDIA LIMITED](companies/UNIPARTS.md) | UNIPARTS | B 63 | — | a new chief executive | — | a base still forming that fails a core rule | — | 100 | 100 | 12 | 87 |
+| 24 | [CYIENT DLM LIMITED](companies/CYIENTDLM.md) | CYIENTDLM | B 63 | — | a new chief executive | — | a base still forming that fails a core rule | — | 100 | 100 | 10 | 90 |
+| 25 | [Tata Capital Ltd.](companies/TATACAP.md) | TATACAP | B 63 | Re-acceleration of high-margin retail lending (personal, business, microfinance, two-wheeler, affordable housing, vehicle loans) — already significant; can become over 25% of sales | — | System credit demand is strong, with bank and non-bank lending growing in the high teens … (strong) | a base still forming that fails a core rule | 68 | 0 | 100 | 19 | 100 |
+| 26 | [Asahi India Glass Ltd.](companies/ASAHIINDIA.md) | ASAHIINDIA | B 63 | — | — | — | a breakout from a properly formed base | — | 0 | 100 | 100 | 0 |
+| 27 | [Glenmark Pharmaceuticals Ltd.](companies/GLENMARK.md) | GLENMARK | B 63 | — | — | — | a breakout from a properly formed base | — | 0 | 100 | 100 | 0 |
+| 28 | [Zydus Lifesciences Ltd.](companies/ZYDUSLIFE.md) | ZYDUSLIFE | B 63 | — | — | — | a breakout from a properly formed base | — | 0 | 100 | 100 | 0 |
+| 29 | [Anthem Biosciences Ltd.](companies/ANTHEM.md) | ANTHEM | B 63 | Unit 3 (Neo Anthem) ramp-up: peptides, high-potent/oncology and pilot plant — growing fast; can become 10–25% of sales | a promoter's exit | Biotech funding is recovering and bringing more requests for proposals, though management … (moderate) | a base still forming that fails a core rule | 95 | 50 | 36 | 22 | 100 |
+| 30 | [EMUDHRA LIMITED](companies/EMUDHRA.md) | EMUDHRA | B 63 | Cryptas / PrimeSign (Europe) acquisition and cross-sell of eMudhra products — already significant; can become 10–25% of sales | a new chairman | Fixed deadlines for migrating to post-quantum cryptography (2029-2030) and for machine … (strong) | no new high and no base within reach | 100 | 40 | 100 | 0 | 83 |
+| 31 | [SEDEMAC MECHATRONICS LTD](companies/SEDEMAC.md) | SEDEMAC | B 62 | — | an appointment to the chief executive's seat | — | a base still forming that fails a core rule | — | 50 | 100 | 25 | 100 |
+| 32 | [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | B 62 | Small-molecule CDMO moving into commercial supply — already significant; can become over 25% of sales | — | Innovator drug companies are outsourcing more complex API work to trusted contract … (strong) | above an older breakout, at a new high | 100 | 0 | 100 | 30 | 43 |
+| 33 | [ROSSELL TECHSYS LIMITED](companies/ROSSTECH.md) | ROSSTECH | B 62 | — | an appointment to the chief executive's seat | — | a breakout from a base that fails a core rule | — | 50 | 100 | 24 | 100 |
+| 34 | [Neuland Laboratories Ltd.](companies/NEULANDLAB.md) | NEULANDLAB | B 62 | Commercial CMS (innovator CDMO) molecules becoming the main business — already significant; can become over 25% of sales | a new chief executive from inside | The number of synthetic peptide drugs in development has doubled in under two years, … (strong) | a breakout from a base that fails a core rule | 58 | 80 | 100 | 45 | 0 |
+| 35 | [Hexaware Technologies Ltd.](companies/HEXT.md) | HEXT | B 62 | — | a new chief executive from outside | — | no new high and no base within reach | — | 100 | 100 | 0 | 100 |
+| 36 | [VEDANTA ALUMINIUM METAL L](companies/VAML.md) | VAML | B 62 | Value-added products (billets, automotive alloys) taking over from ingots — already significant; can become over 25% of sales | — | The aluminium price on the London Metal Exchange averaged $3,226/t in Q2 FY27, 23% above … (strong) | no new high and no base within reach | 100 | 0 | 100 | 0 | 100 |
+| 37 | [KROSS LIMITED](companies/KROSS.md) | KROSS | B 62 | Single-piece extruded axle beam (India's first axle beam extrusion plant) — growing fast; can become over 25% of sales | — | Commercial vehicle demand has recovered strongly since the GST rate rationalisation in … (strong) | no new high and no base within reach | 100 | 0 | 100 | 0 | 98 |
+| 38 | [ONE POINT ONE SOL LTD](companies/ONEPOINT.md) | ONEPOINT | B 61 | Netcom BCC acquisition (Costa Rica, Colombia, Panama) — already significant; can become over 25% of sales | an appointment to the chief executive's seat | Agentic AI is changing outsourcing from headcount-based work to automated, outcome-based … (moderate) | above an older breakout, at a new high | 100 | 50 | 36 | 31 | 63 |
+| 39 | [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | B 61 | LCA Tejas Mk-1A fighter: first deliveries and the 97-aircraft follow-on order — first orders; can become 10–25% of sales | a new chief executive from inside | A large pipeline of domestic defence orders: management expects ₹90,000 crore of orders … (strong) | a breakout from a base that fails a core rule | 68 | 80 | 76 | 36 | 54 |
+| 40 | [Akums Drugs and Pharmaceuticals Ltd.](companies/AKUMS.md) | AKUMS | B 61 | — | — | — | above an older breakout, at a new high | — | 0 | 100 | 45 | 98 |
+| 41 | [InterGlobe Aviation Ltd.](companies/INDIGO.md) | INDIGO | B 61 | IndiGo BluChip loyalty programme — launched, still small; can become cannot be sized from the documents | a new chief executive from outside | Industry-wide capacity cuts and fare increases: yield rose 34% and passenger unit revenue … (strong) | a breakout from a base that fails a core rule | 29 | 100 | 60 | 40 | 33 |
+| 42 | [FRACTAL ANALYTICS LIMITED](companies/FRACTAL.md) | FRACTAL | B 60 | — | an appointment to the chief executive's seat | — | a breakout from a base that fails a core rule | — | 50 | 100 | 17 | 100 |
+| 43 | [Mankind Pharma Ltd.](companies/MANKIND.md) | MANKIND | B 60 | — | — | — | a breakout from a base that fails a core rule | — | 0 | 100 | 45 | 89 |
+| 44 | [Sai Life Sciences Ltd.](companies/SAILIFE.md) | SAILIFE | B 60 | — | — | — | a breakout from a base that fails a core rule | — | 0 | 100 | 39 | 100 |
+| 45 | [Acutaas Chemicals Ltd.](companies/ACUTAAS.md) | ACUTAAS | B 60 | — | — | — | a breakout from a base that fails a core rule | — | 0 | 100 | 50 | 78 |
+| 46 | [QUALITY POWER ELECTRICAL EQUIPMENTS Ltd.](companies/QPOWER.md) | QPOWER | B 59 | — | a new chief executive from inside | — | no new high and no base within reach | — | 80 | 100 | 0 | 100 |
+| 47 | [INDOSTAR CAPITAL FIN LTD](companies/INDOSTAR.md) | INDOSTAR | B 59 | — | a new chief executive | — | a base still forming that fails a core rule | — | 100 | 100 | 13 | 55 |
+| 48 | [MARSONS LIMITED](companies/MARSONS.md) | MARSONS | B 59 | — | — | — | a breakout from a base that fails a core rule | — | 0 | 100 | 36 | 100 |
+| 49 | [Latent View Analytics Ltd.](companies/LATENTVIEW.md) | LATENTVIEW | B 59 | — | a new chief executive from outside | — | no new high and no base within reach | — | 100 | 100 | 0 | 80 |
+| 50 | [SOLARA ACTIVE PHA SCI LTD](companies/SOLARA.md) | SOLARA | B 59 | — | a new chief executive | — | a base still forming that fails a core rule | — | 100 | 100 | 12 | 56 |
 
-## 3. New products that sell
-
-The 40 highest on the product score: the evidence of a new product, scaled by sales growth.
-
-| Company | Symbol | Product score | Launches filed | Speaks of new products | Sales growth | Mammoth older | Rating |
-|---|---|---:|---:|---|---:|---|---:|
-| [Ather Energy Ltd.](companies/ATHERENERG.md) | ATHERENERG | 100 | 6 | 4.8 sentences a call transcript | +62.9% |  | B+ 71 |
-| [Coforge Ltd.](companies/COFORGE.md) | COFORGE | 100 | 20 | 0.0 sentences a call transcript | +53.7% |  | C 51 |
-| [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | 100 | 8 | 4.4 sentences a call transcript | +44.3% |  | B+ 72 |
-| [MAHINDRA LIFESPACE DEVLTD](companies/MAHLIFE.md) | MAHLIFE | 100 | 9 | 1.2 sentences a call transcript | +77.8% |  | D 38 |
-| [OMAXE LIMITED](companies/OMAXE.md) | OMAXE | 100 | 32 | 0.0 sentences a annual report | +79.4% |  | D 38 |
-| [Poonawalla Fincorp Ltd.](companies/POONAWALLA.md) | POONAWALLA | 100 | 6 | 6.5 sentences a call transcript | +70.2% |  | C 43 |
-| [Puravankara Ltd.](companies/PURVA.md) | PURVA | 100 | 10 | 1.2 sentences a call transcript | +60.2% |  | C 52 |
-| [Rategain Travel Technologies Ltd.](companies/RATEGAIN.md) | RATEGAIN | 100 | 8 | 0.0 sentences a call transcript | +152.5% |  | C 52 |
-| [EASY TRIP PLANNERS LTD](companies/EASEMYTRIP.md) | EASEMYTRIP | 94 | 8 | 4.0 sentences a investor presentation | +33.5% |  | B 60 |
-| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | 90 | 0 | 10.5 sentences a call transcript | +35.0% |  | A 75 |
-| [Alembic Pharmaceuticals Ltd.](companies/APLLTD.md) | APLLTD | 89 | 1 | 9.6 sentences a call transcript | +36.3% |  | B 57 |
-| [One 97 Communications Ltd.](companies/PAYTM.md) | PAYTM | 88 | 8 | 0.8 sentences a call transcript | +28.5% |  | C 41 |
-| [BSE Ltd.](companies/BSE.md) | BSE | 86 | 5 | 0.4 sentences a call transcript | +34.2% |  | D 40 |
-| [BETA DRUGS LIMITED](companies/BETA.md) | BETA | 86 | 0 | 9.7 sentences a call transcript | +33.0% |  | C 46 |
-| [GRM OVERSEAS LIMITED](companies/GRMOVER.md) | GRMOVER | 85 | 1 | 6.8 sentences a investor presentation | +25.1% |  | D 31 |
-| [JTEKT INDIA LIMITED](companies/JTEKTINDIA.md) | JTEKTINDIA | 85 | 0 | 10.0 sentences a call transcript | +30.7% |  | C 48 |
-| [Capri Global Capital Ltd.](companies/CGCL.md) | CGCL | 83 | 4 | 0.8 sentences a call transcript | +59.2% |  | D 39 |
-| [Jio Financial Services Ltd.](companies/JIOFIN.md) | JIOFIN | 83 | 4 | 2.5 sentences a call transcript | +73.2% |  | C 43 |
-| [Nazara Technologies Ltd.](companies/NAZARA.md) | NAZARA | 83 | 4 | 3.4 sentences a call transcript | +52.7% |  | B 56 |
-| [Netweb Technologies India Ltd.](companies/NETWEB.md) | NETWEB | 83 | 4 | 1.2 sentences a call transcript | +335.2% |  | C 45 |
-| [Zen Technologies Ltd.](companies/ZENTEC.md) | ZENTEC | 83 | 4 | 3.2 sentences a call transcript | +98.3% |  | C 42 |
-| [Tata Motors Passenger Vehicles Ltd.](companies/TMPV.md) | TMPV | 83 | 3 | 8.6 sentences a call transcript | +34.0% |  | C 42 |
-| [Poly Medicure Ltd.](companies/POLYMED.md) | POLYMED | 83 | 0 | 9.4 sentences a call transcript | +30.9% |  | C 43 |
-| [HIKAL LIMITED](companies/HIKAL.md) | HIKAL | 83 | 0 | 7.8 sentences a call transcript | +36.3% |  | C 44 |
-| [Persistent Systems Ltd.](companies/PERSISTENT.md) | PERSISTENT | 83 | 5 | 1.5 sentences a call transcript | +30.2% |  | C 48 |
-| [Kfin Technologies Ltd.](companies/KFINTECH.md) | KFINTECH | 83 | 5 | 2.0 sentences a call transcript | +30.1% |  | C 54 |
-| [VIDYA WIRES LIMITED](companies/VIDYAWIRES.md) | VIDYAWIRES | 82 | 0 | 6.7 sentences a call transcript | +52.5% |  | C 46 |
-| [Ashok Leyland Ltd.](companies/ASHOKLEY.md) | ASHOKLEY | 82 | 0 | 7.8 sentences a call transcript | +35.4% |  | D 34 |
-| [Jeena Sikho Lifecare Ltd.](companies/JSLL.md) | JSLL | 82 | 11 | 7.2 sentences a call transcript | +23.7% |  | C 42 |
-| [United Breweries Ltd.](companies/UBL.md) | UBL | 82 | 15 | 0.0 sentences a call transcript | +23.6% |  | D 36 |
-| [Shilpa Medicare Ltd.](companies/SHILPAMED.md) | SHILPAMED | 81 | 3 | 6.4 sentences a call transcript | +43.0% |  | D 38 |
-| [EXICOM TELE SYSTEMS LTD](companies/EXICOM.md) | EXICOM | 81 | 4 | 4.6 sentences a call transcript | +37.6% |  | C 47 |
-| [AUTOMOTIVE AXLES LIMITED](companies/AUTOAXLES.md) | AUTOAXLES | 81 | 0 | 6.2 sentences a call transcript | +43.5% |  | D 37 |
-| [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | 80 | 0 | 11.8 sentences a call transcript | +23.3% |  | B 63 |
-| [SEDEMAC MECHATRONICS LTD](companies/SEDEMAC.md) | SEDEMAC | 80 | 0 | 6.0 sentences a call transcript | +40.2% |  | C 52 |
-| [Indegene Ltd.](companies/INDGN.md) | INDGN | 80 | 3 | 6.0 sentences a call transcript | +39.6% |  | C 51 |
-| [Schaeffler India Ltd.](companies/SCHAEFFLER.md) | SCHAEFFLER | 80 | 5 | 1.2 sentences a call transcript | +26.9% |  | D 35 |
-| [Hero MotoCorp Ltd.](companies/HEROMOTOCO.md) | HEROMOTOCO | 79 | 0 | 14.8 sentences a call transcript | +22.5% |  | B 58 |
-| [PRASOL CHEMICALS LIMITED](companies/PRASOLCHEM.md) | PRASOLCHEM | 79 | 0 | 6.0 sentences a call transcript | +38.6% |  | C 51 |
-| [Firstsource Solutions Ltd.](companies/FSL.md) | FSL | 79 | 6 | 0.2 sentences a call transcript | +22.2% |  | D 32 |
-
-## 4. New management
-
-Every company where an appointment to the chief executive's seat follows someone else's leaving it (or the letter says it is a succession), newest first.
-
-| Company | Symbol | New chief executive | Seat | Filed | After | Rating |
-|---|---|---|---|---|---|---:|
-| [Hexaware Technologies Ltd.](companies/HEXT.md) | HEXT | Vivek Jetley | Chief Executive Officer and Executive Director | 14 Dec 2026 | Srikrishna Ramakarthikeyan | C 55 |
-| [NTPC Green Energy Ltd.](companies/NTPCGREEN.md) | NTPCGREEN | Sarit Maheshwari | Managing Director | 10 Dec 2026 | (a succession, by the letter) | C 53 |
-| [Karnataka Bank Ltd.](companies/KTKBANK.md) | KTKBANK | Udaya Kumar Hebbar | Managing Director & CEO | 4 Dec 2026 | Raghavendra Srinivas Bhat | C 41 |
-| [VESUVIUS INDIA LTD](companies/VESUVIUS.md) | VESUVIUS | Nitin Jain | Managing Director | 4 Dec 2026 | Mohinder Rajput | C 42 |
-| [Garware Hi-Tech Films Ltd.](companies/GRWRHITECH.md) | GRWRHITECH | Monika Garware | Chairman and Managing Director | 1 Dec 2026 | S. B. Garware | C 47 |
-| [MAHINDRA LOGISTIC LIMITED](companies/MAHLOG.md) | MAHLOG | Mohammed Turra | Managing Director & CEO | 13 Nov 2026 | Hemant Sikka | C 48 |
-| [Manorama Industries Ltd.](companies/MANORAMA.md) | MANORAMA | Deep Saraf | Managing Director | 12 Nov 2026 | Ashish Ramesh Saraf | C 40 |
-| [Equitas Small Finance Bank Ltd.](companies/EQUITASBNK.md) | EQUITASBNK | Balaji Nuthalapadi | MD & CEO | 6 Nov 2026 | P. N. Vasudevan | C 53 |
-| [Voltas Ltd.](companies/VOLTAS.md) | VOLTAS | Jayant Balan | Managing Director | 6 Nov 2026 | Mukundan Menon C | C 52 |
-| [Bharti Hexacom Ltd.](companies/BHARTIHEXA.md) | BHARTIHEXA | Amit Wadhwa | Chief Executive Officer | 5 Nov 2026 | (a succession, by the letter) | C 49 |
-| [UNO Minda Ltd.](companies/UNOMINDA.md) | UNOMINDA | Nitesh Minda | Chief Executive officer | 5 Nov 2026 | (a succession, by the letter) | B 56 |
-| [VEEDOL CORPORATION LTD](companies/VEEDOL.md) | VEEDOL | Rohit Ghanshyamdas Totla | Managing Director | 5 Nov 2026 | Arijit Basu | C 46 |
-| [Motilal Oswal Financial Services Ltd.](companies/MOTILALOFS.md) | MOTILALOFS | Padmanabh Sinha | Managing Director & Chief Executive Officer | 3 Nov 2026 | (a succession, by the letter) | C 49 |
-| [SHANKARA BUILDPRO LIMITED](companies/BUILDPRO.md) | BUILDPRO | Dhananjay Mirlay Srinivas | Managing Director | 1 Nov 2026 | Sukumar Srinivas | B 57 |
-| [Indian Renewable Energy Development Agency Ltd.](companies/IREDA.md) | IREDA | Jatin Kumar Nayak | Chairman & Managing Director | 30 Oct 2026 | Pradip Kumar Das | C 50 |
-| [TRIB BHIMJI ZAVERI LTD](companies/TBZ.md) | TBZ | Govindarajulu Rajendran Radhakrishnan | Managing Director | 30 Oct 2026 | Shrikant Gopaldas Zaveri | D 37 |
-| [Bajaj Electricals Ltd](companies/BAJAJELEC.md) | BAJAJELEC | Sanjay Sachdeva | Managing Director & CEO | 28 Oct 2026 | Shekhar Bajaj | C 49 |
-| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | P B Rangarao | Chairman and Managing Director | 28 Oct 2026 | D K Sunil | B 55 |
-| [IIFL Capital Services Ltd.](companies/IIFLCAPS.md) | IIFLCAPS | Vasudev Jagannath | Managing Director | 28 Oct 2026 | (a succession, by the letter) | C 46 |
-| [Aadhar Housing Finance Ltd.](companies/AADHARHFC.md) | AADHARHFC | Deo Shankar Tripathi | Executive Chairperson | 21 Oct 2026 | Raj Vikash Verma | C 50 |
-| [Embassy Developments Ltd.](companies/EMBDL.md) | EMBDL | Aditya Virwani | Managing Director & CEO | 9 Oct 2026 | Sachin Shah | D 38 |
-| [Cummins India Ltd.](companies/CUMMINSIND.md) | CUMMINSIND | Adegbile Adedapo Adewunmi | Managing Director | 8 Oct 2026 | Shveta Arya | C 42 |
-| [WINDSOR MACHINES LIMITED](companies/WINDMACHIN.md) | WINDMACHIN | Mohan Ramachandran | Whole-time Director and Chief Executive Officer | 5 Oct 2026 | Vinay Bansod | D 34 |
-| [ICICI Prudential Life Insurance Company Ltd.](companies/ICICIPRULI.md) | ICICIPRULI | Sidharatha Mishra | Managing Director & CEO | 2 Oct 2026 | Anup Bagchi | C 46 |
-| [Petronet LNG Ltd.](companies/PETRONET.md) | PETRONET | Regulations | Managing Director & CEO | 2 Oct 2026 | Sandeep Kumar Gupta | C 43 |
-| [HDFC Bank Ltd.](companies/HDFCBANK.md) | HDFCBANK | Anup Bagchi | Managing Director & Chief Executive Officer | 1 Oct 2026 | Kant | D 37 |
-| [Aarti Drugs Ltd.](companies/AARTIDRUGS.md) | AARTIDRUGS | Adhish P. Patil | Managing Director | 30 Sep 2026 | Prakash M. Patil | C 51 |
-| [Bata India Ltd.](companies/BATAINDIA.md) | BATAINDIA | Sanjay S. Rao | Chief Executive Officer | 30 Sep 2026 | Gunjan Shah | C 48 |
-| [The New India Assurance Company Ltd.](companies/NIACL.md) | NIACL | Lavanya R Mundayur | Chairman cum Managing Director | 30 Sep 2026 | Girija Subramanian | C 44 |
-| [RHI MAGNESITA INDIA LTD.](companies/RHIM.md) | RHIM | Pankaj Malhan | Managing Director & CEO | 30 Sep 2026 | Parmod Sagar | C 49 |
-| [South Indian Bank Ltd.](companies/SOUTHBANK.md) | SOUTHBANK | Mahesh Muralidhar Pai | MD & CEO | 30 Sep 2026 | P R Seshadri | C 41 |
-| [Gujarat Mineral Development Corporation Ltd.](companies/GMDCLTD.md) | GMDCLTD | Ajay Bhadoo | Managing Director | 29 Sep 2026 | Roopwant Singh | D 38 |
-| [Blue Dart Express Ltd.](companies/BLUEDART.md) | BLUEDART | Sebastian Paeßens | Executive Chairman | 23 Sep 2026 | Balfour Manuel | C 49 |
-| [Aavas Financiers Ltd.](companies/AAVAS.md) | AAVAS | Manu Yeshpal Singh | Managing Director | 18 Sep 2026 | Sachinderpalsingh Jitendrasingh Bhinder | C 44 |
-| [NLC India Ltd.](companies/NLCINDIA.md) | NLCINDIA | Prasanna Kumar Acharya | Chairman cum Managing Director | 17 Sep 2026 | Prasanna Kumar Motupalli | D 33 |
-| [Ujjivan Small Finance Bank Ltd.](companies/UJJIVANSFB.md) | UJJIVANSFB | Carol Furtado | MD & CEO | 1 Sep 2026 | Sanjeev Nautiyal | C 46 |
-| [LIC Housing Finance Ltd.](companies/LICHSGFIN.md) | LICHSGFIN | Sandeep Kumar | Managing Director & CEO | 28 Aug 2026 | T Adhikari | D 39 |
-| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | Peyman Kargar | Chief Executive Officer | 28 Aug 2026 | (a succession, by the letter) | B 61 |
-| [HEG Advanced Materials Ltd.](companies/HEGAM.md) | HEGAM | Riju Jhunjhunwala | Chairman, Managing Director & CEO | 24 Aug 2026 | (a succession, by the letter) | C 43 |
-| [Colgate Palmolive (India) Ltd.](companies/COLPAL.md) | COLPAL | Manish Anandani | Managing Director and Chief Executive Officer | 21 Aug 2026 | Prabha Narasimhan | C 43 |
-| [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | Deepak Deepak Sapra | Chief Executive Officer | 14 Aug 2026 | Sadu | B 63 |
-| [KINGFA SCI & TEC IND LTD.](companies/KINGFA.md) | KINGFA | Wang Dazhong | Chairman & Managing Director | 14 Aug 2026 | Bo Jingen | C 48 |
-| [NIBE LIMITED](companies/NIBE.md) | NIBE | Ganesh Ramesh Nibe | Chief Executive Officer | 14 Aug 2026 | Prakash Hari Khose | C 48 |
-| [MAITHAN ALLOYS LTD](companies/MAITHANALL.md) | MAITHANALL | Subhas Chandra Agarwalla | Executive Chairman | 13 Aug 2026 | (a succession, by the letter) | D 35 |
-| [SINDHU TRADE LINKS LTD](companies/SINDHUTRAD.md) | SINDHUTRAD | Vikas Singh Hooda | Chief executive officer | 13 Aug 2026 | Alok Gupta | D 34 |
-| [Godrej Consumer Products Ltd.](companies/GODREJCP.md) | GODREJCP | Aasif Malbari | Managing Director & Chief Executive Officer | 11 Aug 2026 | Sudhir Sitapati | C 52 |
-| [Manappuram Finance Ltd.](companies/MANAPPURAM.md) | MANAPPURAM | Ashish Singh | Managing Director & Chief Executive Officer | 11 Aug 2026 | Deepak Reddy | C 41 |
-| [HIRECT LIMITED](companies/HIRECT.md) | HIRECT | Chidambaram Balakrishnan | Global Chief Executive Officer | 11 Aug 2026 | Douglas J. Bailey | D 37 |
-| [Astra Microwave Products Ltd.](companies/ASTRAMICRO.md) | ASTRAMICRO | M. V. Reddy | Managing Director | 10 Aug 2026 | S. Gurunatha Reddy | C 44 |
-| [Inventurus Knowledge Solutions Ltd.](companies/IKS.md) | IKS | Clarence Carleton King II | Non-Executive Chairman | 5 Aug 2026 | Berjis Desai | C 55 |
-| [Deepak Nitrite Ltd.](companies/DEEPAKNTR.md) | DEEPAKNTR | Lohit Shringi | Chief Executive Officer | 4 Aug 2026 | Mautik Mehta | C 53 |
-| [Nazara Technologies Ltd.](companies/NAZARA.md) | NAZARA | Raymond Albaladejo Stauffer | CEO | 3 Aug 2026 | Nitish Mittersain | B 56 |
-| [Latent View Analytics Ltd.](companies/LATENTVIEW.md) | LATENTVIEW | Sonal Ramrakhiani | Chief Executive Officer | 1 Aug 2026 | Rajan Sethuraman | C 46 |
-| [Fiem Industries Ltd](companies/FIEMIND.md) | FIEMIND | Rahul Jain | Managing Director | 31 Jul 2026 | Vineet Sahni | C 49 |
-| [Aarti Industries Ltd.](companies/AARTIIND.md) | AARTIIND | Suyog Kotecha | Managing Director and Chief Executive Officer | 30 Jul 2026 | (a succession, by the letter) | C 50 |
-| [Swiggy Ltd.](companies/SWIGGY.md) | SWIGGY | Nandita Sinha | Chief Executive Officer | 28 Jul 2026 | (a succession, by the letter) | B 57 |
-| [Hindustan Zinc Ltd.](companies/HINDZINC.md) | HINDZINC | Amarendu Prakash | CEO & Whole-time Director | 24 Jul 2026 | Arun Misra | D 39 |
-| [Jindal Steel Ltd.](companies/JINDALSTEL.md) | JINDALSTEL | Vidya Rattan Sharma | Managing Director | 24 Jul 2026 | Gautam Malhotra | C 45 |
-| [Trident Ltd.](companies/TRIDENT.md) | TRIDENT | Pardeep Kumar Markanday | Chief Executive Officer | 23 Jul 2026 | Deepak Nanda | C 43 |
-| [Oracle Financial Services Software Ltd.](companies/OFSS.md) | OFSS | Avadhut Ketkar | Managing Director and Chief Executive Officer | 22 Jul 2026 | Makarand Padalkar | D 37 |
-| [GEOJIT FINANCIAL SER L](companies/GEOJITFSL.md) | GEOJITFSL | Jones George | Managing Director | 22 Jul 2026 | (a succession, by the letter) | D 33 |
-| [Gabriel India Ltd.](companies/GABRIEL.md) | GABRIEL | Mahendra K. Goyal | Group Chief Executive Officer and Managing Director | 21 Jul 2026 | (a succession, by the letter) | C 41 |
-| [Fortis Healthcare Ltd.](companies/FORTIS.md) | FORTIS | Vijender Singh | Managing Director & Chief Executive Officer | 20 Jul 2026 | Ashutosh Raghuvanshi | D 38 |
-| [Justdial Ltd.](companies/JUSTDIAL.md) | JUSTDIAL | Dinkar Ayilavarapu | Chief Executive Officer | 10 Jul 2026 | V.S.S. Mani | C 40 |
-| [Bharat Dynamics Ltd.](companies/BDL.md) | BDL | Shailesh Vagerwal | Chairman and Managing Director | 9 Jul 2026 | A. Madhavarao | C 45 |
-| [BLISS GVS PHARMA LTD](companies/BLISSGVS.md) | BLISSGVS | Rahul Adakmol | Chief Executive Officer | 3 Jul 2026 | Gagan Harsh Sharma | C 47 |
-| [Newgen Software Technologies Ltd.](companies/NEWGEN.md) | NEWGEN | Tarun Nandwani | Chief Executive Officer | 2 Jul 2026 | Virender Jeet | C 43 |
-| [Hindustan Copper Ltd.](companies/HINDCOPPER.md) | HINDCOPPER | Anupam Misra | Chairman & Managing Director | 1 Jul 2026 | Sanjiv Kumar Singh | D 35 |
-| [IRCON International Ltd.](companies/IRCON.md) | IRCON | Saleem Ahmad | Chief Executive Officer | 1 Jul 2026 | Hari Mohan Gupta | C 47 |
-| [Engineers India Ltd.](companies/ENGINERSIN.md) | ENGINERSIN | Atul Gupta | Chairman & Managing Director | 29 Jun 2026 | (a succession, by the letter) | D 39 |
-| [Hindalco Industries Ltd.](companies/HINDALCO.md) | HINDALCO | Kapil Agrawal | CEO | 18 Jun 2026 | Nilesh Koul | C 49 |
-| [STL NETWORKS LIMITED](companies/STLNETWORK.md) | STLNETWORK | Chandrasekhara Rao Battula | Chief Executive Officer | 11 Jun 2026 | Pankaj Malik | C 50 |
-| [Allied Blenders and Distillers Ltd.](companies/ABDL.md) | ABDL | Amar Sinha | Managing Director | 5 Jun 2026 | Alok Gupta | B+ 74 |
-| [Canara Bank](companies/CANBK.md) | CANBK | Brajesh Kumar Singh | Managing Director & Chief Executive Officer | 1 Jun 2026 | Vijay Srirangan | D 37 |
-| [PROTEAN EGOV TECHNO LTD](companies/PROTEAN.md) | PROTEAN | V Easwaran | CEO | 1 Jun 2026 | Suresh Sethi | C 53 |
-| [R R Kabel Ltd.](companies/RRKABEL.md) | RRKABEL | Rajesh Kabra | Managing Director | 30 May 2026 | Tribhuvanprasad Rameshwarlal Kabra | B 60 |
-| [Castrol India Ltd.](companies/CASTROLIND.md) | CASTROLIND | Saugata Basuray | Managing Director | 28 May 2026 | Kedar Lele | B 55 |
-| [TVS Supply Chain Solutions Ltd.](companies/TVSSCS.md) | TVSSCS | Vikas Chadha | Managing Director | 25 May 2026 | Ravi Viswanathan | C 52 |
-| [Adani Total Gas Ltd.](companies/ATGL.md) | ATGL | Sanjay Pandita | Chief Executive Officer | 21 May 2026 | (a succession, by the letter) | C 44 |
-| [GMM Pfaudler Ltd.](companies/GMMPFAUDLR.md) | GMMPFAUDLR | Gregory Gelhaus | Group Chief Executive Officer | 21 May 2026 | Tarak Patel | B 57 |
-| [Mahanagar Gas Ltd.](companies/MGL.md) | MGL | Praveer Kumar Srivastava | Managing Director | 20 May 2026 | Ashu Shinghal | C 46 |
-| [Tata Communications Ltd.](companies/TATACOMM.md) | TATACOMM | Ganapathi S. Lakshminarayanan | Managing Director & Chief Executive Officer | 20 May 2026 | A. S. Lakshminarayanan | D 39 |
-| [PTC India Ltd.](companies/PTC.md) | PTC | Sukhdev Singh | Non-Executive Chairman | 15 May 2026 | Manoj Kumar Jhawar | D 33 |
-| [Pricol Ltd.](companies/PRICOLLTD.md) | PRICOLLTD | Vikram Mohan | Chairman & Managing Director | 14 May 2026 | (a succession, by the letter) | C 52 |
-| [Steel Authority of India Ltd.](companies/SAIL.md) | SAIL | Ashok Kumar Panda | Chairman & Managing Director | 9 May 2026 | Amarendu Prakash | C 45 |
-| [ABB India Ltd.](companies/ABB.md) | ABB | TK Sridhar | Managing Director | 8 May 2026 | (a succession, by the letter) | C 43 |
-| [HATHWAY CABLE & DATACOM](companies/HATHWAY.md) | HATHWAY | Gurjeev Singh Kapoor | CEO | 17 Apr 2026 | Tavinderjit Singh Panesar | D 37 |
-| [Tejas Networks Ltd.](companies/TEJASNET.md) | TEJASNET | Arnob Roy | Managing Director & Chief Executive Officer | 15 Apr 2026 | Anand Athreya | C 50 |
-| [IFB Industries Ltd.](companies/IFBIND.md) | IFBIND | Sandeep Joseph Abraham | Managing Director | 9 Apr 2026 | Panamanna Hariharan Narayanan | C 48 |
-| [Cartrade Tech Ltd.](companies/CARTRADE.md) | CARTRADE | Varun Sanghi | NonExecutive Chairman | 7 Apr 2026 | Banwari Lal Sharma | C 51 |
-| [Yes Bank Ltd.](companies/YESBANK.md) | YESBANK | Vinay Muralidhar Tonse | Managing Director & Chief Executive Officer | 6 Apr 2026 | Prashant Kumar | D 34 |
-| [TD Power Systems Ltd.](companies/TDPOWERSYS.md) | TDPOWERSYS | Deepak Kumar Sinha | Chief Executive Officer | 2 Apr 2026 | Nikhil Kumar | C 41 |
-| [Alembic Pharmaceuticals Ltd.](companies/APLLTD.md) | APLLTD | Chirayu Amin | Executive Chairman | 1 Apr 2026 | Pranav Amin | B 57 |
-| [Kirloskar Pneumatic Company Ltd.](companies/KIRLPNU.md) | KIRLPNU | Aman Kirloskar | Managing Director | 1 Apr 2026 | K Srinivasan | C 44 |
-| [Power Grid Corporation of India Ltd.](companies/POWERGRID.md) | POWERGRID | Burra Vamsi Rama Mohan | Chairman & Managing Director | 1 Apr 2026 | Ravindra Kumar Tyagi | D 36 |
-| [KSH INTERNATIONAL LIMITED](companies/KSHINTL.md) | KSHINTL | Hukumchand Lakhotiya | Chief Executive Officer | 31 Mar 2026 | Sandesh Suryakant Bhagwat | C 53 |
-| [Cipla Ltd.](companies/CIPLA.md) | CIPLA | Saurabh Gambhir Reason | Managing Director | 30 Mar 2026 | Achin Gupta | C 45 |
-| [Biocon Ltd.](companies/BIOCON.md) | BIOCON | Shreehas Tambe | Chief Executive Officer & Managing Director | 27 Mar 2026 | (a succession, by the letter) | C 43 |
-| [Aditya Birla Fashion and Retail Ltd.](companies/ABFRL.md) | ABFRL | Suraj Bahirwani | CEO | 24 Mar 2026 | (a succession, by the letter) | C 44 |
-| [Vikram Solar Ltd.](companies/VIKRAMSOLR.md) | VIKRAMSOLR | Sameer Nagpal | Chief Executive Officer | 20 Mar 2026 | (a succession, by the letter) | C 55 |
-| [Waaree Energies Ltd.](companies/WAAREEENER.md) | WAAREEENER | Amit Pathankar Mr. Jignesh Rathod Resignation | CEO | 20 Mar 2026 | Amit Paithankar | B 57 |
-| [Quess Corp Ltd.](companies/QUESS.md) | QUESS | Lohit Bhatia | Executive Director and Group Chief Executive Officer | 16 Mar 2026 | (a succession, by the letter) | C 48 |
-| [UltraTech Cement Ltd.](companies/ULTRACEMCO.md) | ULTRACEMCO | Jayant Dua | Managing Director | 6 Mar 2026 | K. C. Jhanwar | C 48 |
-| [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | Arun Aradhye | Managing Director | 3 Mar 2026 | R. D. Dixit | B 57 |
-| [HINDUSTAN OIL EXPLORATION](companies/HINDOILEXP.md) | HINDOILEXP | Baroruchi Mishra | Managing Director & CEO | 25 Feb 2026 | Ramasamy Jeevanandam | C 42 |
-| [3M India Ltd.](companies/3MINDIA.md) | 3MINDIA | Aseem Kuldip Joshi | Managing Director | 12 Feb 2026 | Ramesh Ramadurai | D 39 |
-| [Puravankara Ltd.](companies/PURVA.md) | PURVA | Ashish Ravi Puravankara | Managing Director | 12 Feb 2026 | Abhishek Kapoor | C 52 |
-| [ARVIND SMARTSPACES LTD](companies/ARVSMART.md) | ARVSMART | Priyansh Kapoor | Managing Director & CEO | 10 Feb 2026 | Kamal Singal | C 53 |
-| [Route Mobile Ltd.](companies/ROUTE.md) | ROUTE | Tushar Agnihotri | Chief Executive Officer | 9 Feb 2026 | Gautam Badalia | C 51 |
-| [CEIGALL INDIA LIMITED](companies/CEIGALL.md) | CEIGALL | A. Saravanan | Chief Executive Officer | 9 Feb 2026 | (a succession, by the letter) | B 55 |
-| [TRANSPORT CORPN OF INDIA](companies/TCI.md) | TCI | Rajendra Sharma | CEO | 4 Feb 2026 | Ishwar Singh Sigar | C 42 |
-| [Fertilisers and Chemicals Travancore Ltd.](companies/FACT.md) | FACT | S. Sakthimani | Chairman and Managing Director | 2 Feb 2026 | S.C. Mudgerikar | C 43 |
-| [Chalet Hotels Ltd.](companies/CHALET.md) | CHALET | Shwetank Singh | Managing Director and CEO | 31 Jan 2026 | Sanjay Sethi | B 58 |
-| [VST INDUSTRIES LTD](companies/VSTIND.md) | VSTIND | Piyush Srivastava | Managing Director & Chief Executive Officer | 29 Jan 2026 | Aditya Deb Gooptu | D 39 |
-| [SBFC Finance Ltd.](companies/SBFC.md) | SBFC | Mahesh Dayani | Managing Director & CEO | 24 Jan 2026 | Aseem Dhru | C 47 |
-| [Raymond Lifestyle Ltd.](companies/RAYMONDLSL.md) | RAYMONDLSL | Satyaki Ghosh | Chief Executive Officer | 19 Jan 2026 | Sunil Kataria | B 61 |
-| [WENDT (INDIA) LIMITED](companies/WENDT.md) | WENDT | Amit Ingale | Executive Director & Chief Executive Officer | 19 Jan 2026 | Ninad Gadgil | C 44 |
-| [JSW Dulux Ltd.](companies/JSWDULUX.md) | JSWDULUX | Rajiv Rajgopal | Chairman and Managing Director | 9 Jan 2026 | (a succession, by the letter) | C 46 |
-| [Gujarat State Fertilizers & Chemicals Ltd.](companies/GSFC.md) | GSFC | Rajender Kumar | Managing Director | 3 Jan 2026 | Kamal Consequent | C 44 |
-| [Hyundai Motor India Ltd.](companies/HYUNDAI.md) | HYUNDAI | Tarun Garg | Managing Director & Chief Executive Officer | 1 Jan 2026 | Unsoo Kim | B 56 |
-| [Cochin Shipyard Ltd.](companies/COCHINSHIP.md) | COCHINSHIP | Madhu Sankunny Nair | Chairman & Managing Director | 30 Dec 2025 | Regulations | C 40 |
-| [Linde India Ltd.](companies/LINDEINDIA.md) | LINDEINDIA | Milan Sadhukhan | Managing Director | 29 Dec 2025 | Abhijit Banerjee | C 41 |
-| [GUJARAT ENERGY LIMITED](companies/GUJENERGY.md) | GUJENERGY | Avantika Singh Aulakh | Managing Director | 29 Dec 2025 | Milind Torawane IAS | C 40 |
-| [Rail Vikas Nigam Ltd.](companies/RVNL.md) | RVNL | Saleem Ahmad | Chairman & Managing Director | 23 Dec 2025 | Pradeep Gaur | C 43 |
-| [PNB Housing Finance Ltd.](companies/PNBHOUSING.md) | PNBHOUSING | Ajai Kumar Shukla | Managing Director & Chief Executive Officer | 18 Dec 2025 | Girish Kousgi | C 45 |
-| [State Bank of India](companies/SBIN.md) | SBIN | Ravi Ranjan | Managing Director | 15 Dec 2025 | Deepak Kumar Lalla | D 38 |
-| [AvenuesAI Ltd.](companies/CCAVENUE.md) | CCAVENUE | Vishwas Patel | Managing Director & CEO | 11 Dec 2025 | (a succession, by the letter) | C 49 |
-| [UNIPARTS INDIA LIMITED](companies/UNIPARTS.md) | UNIPARTS | Tanushree Bagrodia | Group Chief Executive Officer | 5 Dec 2025 | Gurdeep Soni | B 56 |
-| [TEAMLEASE SERVICES LTD.](companies/TEAMLEASE.md) | TEAMLEASE | Suparna Mitra | Managing Director & Chief Executive Officer | 4 Dec 2025 | Nipun Sharma | C 44 |
-| [NUCLEUS SOFTWARE EXPORTS](companies/NUCLEUS.md) | NUCLEUS | Parag Bhise | Whole-Time Director and CEO | 18 Nov 2025 | (a succession, by the letter) | C 41 |
-| [SUNFLAG IRON AND STEEL CO](companies/SUNFLAG.md) | SUNFLAG | Dev Dyuti Sen | Chief Executive Officer | 15 Nov 2025 | Brijendra Kumar Tiwari | C 43 |
-| [KALYANI INVEST CO LTD](companies/KICL.md) | KICL | Anurag Jain | Chief Executive Officer | 14 Nov 2025 | Shekhar D. Shivpathaki | D 37 |
-| [Rainbow Childrens Medicare Ltd.](companies/RAINBOW.md) | RAINBOW | Abrarali Dalal | Chief Executive Officer | 13 Nov 2025 | Ramesh Kancharla | C 48 |
-| [Britannia Industries Ltd.](companies/BRITANNIA.md) | BRITANNIA | Natarajan Venkataraman | Chief Executive Officer | 10 Nov 2025 | Rajneet Kohli | C 44 |
-| [Great Eastern Shipping Co. Ltd.](companies/GESHIP.md) | GESHIP | Bharat K. Sheth | Chairman and Managing Director | 7 Nov 2025 | K. M. Sheth | D 33 |
-| [PCBL Chemical Ltd.](companies/PCBL.md) | PCBL | Nilesh Koul | Managing Director | 3 Nov 2025 | Kaushik Roy | C 50 |
-| [Titan Company Ltd.](companies/TITAN.md) | TITAN | Ajoy Chawla | Managing Director | 3 Nov 2025 | C K Venkataraman | C 44 |
-| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | Sanoj Kumar Jha | Chairman cum Managing Director | 1 Nov 2025 | B. Sairam | D 39 |
-| [Shriram Finance Ltd.](companies/SHRIRAMFIN.md) | SHRIRAMFIN | Parag Sharma | Managing Director & Chief Executive Officer | 31 Oct 2025 | Y. S. Chakravarti | D 33 |
-| [INDIABULLS LIMITED](companies/IBULLSLTD.md) | IBULLSLTD | Divyesh B. Shah | Chief Executive Officer | 31 Oct 2025 | (a succession, by the letter) | C 40 |
-| [HUHTAMAKI INDIA LIMITED](companies/HUHTAMAKI.md) | HUHTAMAKI | Kamal Taneja | Managing Director | 30 Oct 2025 | Dhananjay Salunkhe Mr. Jagdish Agarwal | C 47 |
-| [Sanofi India Ltd.](companies/SANOFI.md) | SANOFI | Rachid Ayari | Managing Director | 27 Oct 2025 | Rodolfo Hrosz | C 41 |
-| [SG FINSERVE LIMITED](companies/SGFIN.md) | SGFIN | Vinay Gupta | Chief Executive Officer | 13 Oct 2025 | Sorabh Dhawan | C 54 |
-| [Birlasoft Ltd.](companies/BSOFT.md) | BSOFT | Komal Jain | Chief Executive Officer | 8 Oct 2025 | Manjunath Kygonahally | D 34 |
-| [Central Bank of India](companies/CENTRALBK.md) | CENTRALBK | Kalyan Kumar | Managing Director & Chief Executive Officer | 30 Sep 2025 | Matam Venkat Rao | D 40 |
-| [SKF India Ltd.](companies/SKFINDIA.md) | SKFINDIA | Shailesh Kumar Sharma | Managing Director | 30 Sep 2025 | Mukund Vasudevan | C 41 |
-| [Union Bank of India](companies/UNIONBANK.md) | UNIONBANK | Asheesh Pandey | Managing Director and Chief Executive Officer | 30 Sep 2025 | A. Manimekhalai | C 41 |
-| [FUSION FINANCE LIMITED](companies/FUSION.md) | FUSION | Sanjay Garyali | Managing Director & Chief Executive Officer | 30 Sep 2025 | Devesh Sachdev | C 49 |
-| [Lemon Tree Hotels Ltd.](companies/LEMONTREE.md) | LEMONTREE | Neelendra Singh | Managing Director | 26 Sep 2025 | (a succession, by the letter) | B 60 |
-| [Kaynes Technology India Ltd.](companies/KAYNES.md) | KAYNES | Muthukumar Narayanaswamy | Managing Director | 24 Sep 2025 | Rajesh Sharma | C 50 |
-| [Olectra Greentech Ltd.](companies/OLECTRA.md) | OLECTRA | Mahesh Babu Subramanian | Managing Director | 24 Sep 2025 | K.V. Pradeep | D 39 |
-| [Hero MotoCorp Ltd.](companies/HEROMOTOCO.md) | HEROMOTOCO | Harshavardhan Chitale | Chief Executive Officer | 8 Sep 2025 | Niranjan Gupta | B 58 |
-| [UNITED FOODBRANDS LIMITED](companies/UFBL.md) | UFBL | Rahul Agrawal | Chief Executive Officer & Whole-Time Director | 5 Sep 2025 | Kayum Razak Dhanani | C 53 |
-| [UTI Asset Management Company Ltd.](companies/UTIAMC.md) | UTIAMC | Vetri Subramaniam | Managing Director & Chief Executive Officer | 4 Sep 2025 | Imtaiyazur Rahman | C 49 |
-| [Godrej Agrovet Ltd.](companies/GODREJAGRO.md) | GODREJAGRO | Sunil Kataria | Chief Executive Officer | 2 Sep 2025 | Balram Singh Yadav | B 55 |
-| [SPORTKING INDIA LIMITED](companies/SPORTKING.md) | SPORTKING | Munish Avasthi | Managing Director & CEO | 30 Aug 2025 | Chetan Appointment | C 50 |
-| [AXISCADES Technologies Ltd.](companies/AXISCADES.md) | AXISCADES | Sampath Ravinarayanan | Chairman and Managing Director | 22 Aug 2025 | Arun Krishnamurthi | C 40 |
-| [Vodafone Idea Ltd.](companies/IDEA.md) | IDEA | Abhijit Kishore | Chief Executive Officer | 14 Aug 2025 | Akshaya Moondra | D 39 |
-| [Surya Roshni Ltd.](companies/SURYAROSNI.md) | SURYAROSNI | Vasu Mitra Pandey | Chief Executive Officer | 13 Aug 2025 | Jitendra J Agrawal | C 46 |
-| [ALEMBIC LIMITED](companies/ALEMBICLTD.md) | ALEMBICLTD | Udit Amin | Managing Director | 12 Aug 2025 | Malika Amin | C 42 |
-| [INDO TECH TRANSFORM LTD.](companies/INDOTECH.md) | INDOTECH | M Purushothaman | Whole Time Director and Chief Executive Officer | 12 Aug 2025 | Shridhar Gokhale | D 40 |
-| [FEDERAL-MOGUL GOETZE (IND](companies/FMGOETZE.md) | FMGOETZE | Amit Mittal | Managing Director | 11 Aug 2025 | T. Kannan | D 37 |
-| [Sandur Manganese & Iron Ores Ltd.](companies/SANDUMA.md) | SANDUMA | Bahirji Ajai Ghorpade | Managing Director | 8 Aug 2025 | Krishnendu Sanyal | C 49 |
-| [CreditAccess Grameen Ltd.](companies/CREDITACC.md) | CREDITACC | Ganesh Narayanan | MD & CEO | 6 Aug 2025 | Udaya Kumar Hebbar | C 45 |
-| [INDOSTAR CAPITAL FIN LTD](companies/INDOSTAR.md) | INDOSTAR | Randhir Singh | Managing Director | 4 Aug 2025 | Karthikeyan Srinivasan | C 46 |
-| [Finolex Industries Ltd.](companies/FINPIPE.md) | FINPIPE | Udipt Agarwal | Managing Director | 2 Aug 2025 | Saurabh Dhanorkar | C 43 |
-| [Life Insurance Corporation of India](companies/LICI.md) | LICI | R Doraiswamy | Chief Executive Officer and Managing Director | 14 Jul 2025 | Siddhartha Mohanty | B 58 |
-| [Hindustan Unilever Ltd.](companies/HINDUNILVR.md) | HINDUNILVR | Priya Nair | MD & CEO | 10 Jul 2025 | Rohit Jawa | C 46 |
-| [Praj Industries Ltd.](companies/PRAJIND.md) | PRAJIND | Ashish Gaikwad | Managing Director | 1 Jul 2025 | Sanjay Sapru | D 37 |
-| [ZF Commercial Vehicle Control Systems India Ltd.](companies/ZFCVINDIA.md) | ZFCVINDIA | India | Managing Director | 1 Jul 2025 | Paramjit Singh Chadha | C 48 |
-| [CYIENT DLM LIMITED](companies/CYIENTDLM.md) | CYIENTDLM | Rajendra Velagapudi | Managing Director and Chief Executive Officer | 1 Jul 2025 | Anthony Montalbano | C 55 |
-| [Hindustan Construction Co. Ltd.](companies/HCC.md) | HCC | Arjun Dhawan | Managing Director | 26 Jun 2025 | Jaspreet Bhullar | D 34 |
-| [Sun Pharmaceutical Industries Ltd.](companies/SUNPHARMA.md) | SUNPHARMA | Kirti Ganorkar | Managing Director | 13 Jun 2025 | (a succession, by the letter) | C 48 |
-| [GUJARAT THEMIS BIOSYN LTD](companies/GUJTHEM.md) | GUJTHEM | Sachin D. Patel | Managing Director | 13 Jun 2025 | Tapas Guha | B 56 |
-| [ASTRAZENECA PHARMA IND LT](companies/ASTRAZEN.md) | ASTRAZEN | Praveen Rao Akkinepally | Managing Director | 9 Jun 2025 | Sanjeev Kumar Panchal | C 47 |
-| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | Kandarp Patel | Whole Time Director & CEO | 31 May 2025 | (a succession, by the letter) | D 38 |
-| [Healthcare Global Enterprises Ltd.](companies/HCG.md) | HCG | B.S. Ajaikumar | non-executive chairman | 30 May 2025 | Meghraj Arvindrao Gore | C 49 |
-| [Indo Count Industries Ltd.](companies/ICIL.md) | ICIL | Anil Kumar Jain | Executive Chairman | 30 May 2025 | Kailash Lalpuria | C 45 |
-| [LTM Ltd.](companies/LTM.md) | LTM | Venugopal Lambu | Chief Executive Officer & Managing Director | 30 May 2025 | Debashis Chatterjee | C 53 |
-| [HINDUJA GLOBAL SOLS. LTD.](companies/HGS.md) | HGS | Venkatesh Korla | Global Chief Executive Officer | 28 May 2025 | Partha De Sarkar | D 35 |
-| [V2 Retail Ltd.](companies/V2RETAIL.md) | V2RETAIL | Akash Agarwal | Chief Executive Officer | 27 May 2025 | Manshu Tandon | C 43 |
-| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | Sumit Lakhani | Chief Executive Officer | 26 May 2025 | (a succession, by the letter) | B 61 |
-| [KIRLOSKAR INDUSTRIES LTD](companies/KIRLOSIND.md) | KIRLOSIND | George Verghese | Managing Director | 20 May 2025 | Mahesh Chhabria | C 42 |
-| [Mishra Dhatu Nigam Ltd.](companies/MIDHANI.md) | MIDHANI | S.V.S. Narayana Murty | Chairman & Managing Director | 28 Apr 2025 | Sanjay Kumar Jha | C 42 |
-| [INDIA TOUR. DEV. CO. LTD.](companies/ITDC.md) | ITDC | Mugdha Sinha | Managing Director | 28 Apr 2025 | M.R. Synrem | C 45 |
-| [RPG LIFE SCIENCES LTD](companies/RPGLIFE.md) | RPGLIFE | Ashok Nair | Managing Director | 28 Apr 2025 | Yugal Sikri | C 40 |
-| [Nestle India Ltd.](companies/NESTLEIND.md) | NESTLEIND | Manish Tiwary | Managing Director | 24 Apr 2025 | Suresh Narayana | C 40 |
-| [Orient Cement Ltd.](companies/ORIENTCEM.md) | ORIENTCEM | Vaibhav Dixit | Chief Executive Officer | 22 Apr 2025 | Desh Deepak Khetrapal | C 42 |
-| [REC Ltd.](companies/RECLTD.md) | RECLTD | Jitendra Srivastava | Chairman and Managing Director | 22 Apr 2025 | Parminder Chopra | D 35 |
-| [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | Parag Satpute | Managing Director & Group CEO | 14 Apr 2025 | Arup Basu | B+ 72 |
-| [SBI Cards and Payment Services Ltd.](companies/SBICARD.md) | SBICARD | Salila Pande | Managing Director and Chief Executive Officer | 1 Apr 2025 | Abhijit Chakravorty | C 52 |
-| [Aditya Birla Capital Ltd.](companies/ABCAPITAL.md) | ABCAPITAL | Vishakha Mulye | Managing Director and Chief Executive Officer | 31 Mar 2025 | (a succession, by the letter) | C 54 |
-| [Prism Johnson Ltd.](companies/PRSMJOHNSN.md) | PRSMJOHNSN | Vijay Aggarwal | Managing Director | 31 Mar 2025 | Sanjay Roy | C 46 |
-| [ACC Ltd.](companies/ACC.md) | ACC | Vinod Bahety | Wholetime Director and Chief Executive Officer | 28 Mar 2025 | Ajay Kapur | D 40 |
-| [United Spirits Ltd.](companies/UNITDSPR.md) | UNITDSPR | Praveen Someshwar | Managing Director & CEO | 27 Mar 2025 | Hina Nagarajan | C 44 |
-| [SOLARA ACTIVE PHA SCI LTD](companies/SOLARA.md) | SOLARA | Sandeep Rao | Managing Director and Chief Executive Officer | 21 Feb 2025 | Poorvank Purohit | C 53 |
-| [Grindwell Norton Ltd.](companies/GRINDWELL.md) | GRINDWELL | Venugopal Shanbhag | Managing Director | 20 Feb 2025 | B. Santhanam | C 41 |
-| [Cyient Ltd.](companies/CYIENT.md) | CYIENT | Sukamal Banerjee | Executive Director and Chief Executive Officer | 19 Feb 2025 | Karthikeyan Natarajan | B 57 |
-| [I G PETROCHEMICALS LTD](companies/IGPL.md) | IGPL | Mayank Dhanuka | Executive Director & CEO | 13 Feb 2025 | Nikunj Dhanuka | D 38 |
-| [Eicher Motors Ltd.](companies/EICHERMOT.md) | EICHERMOT | Siddhartha Lal | Executive Chairman | 10 Feb 2025 | (a succession, by the letter) | B 63 |
-| [Grasim Industries Ltd.](companies/GRASIM.md) | GRASIM | Vadiraj Kulkarni | Chief Executive Officer | 10 Feb 2025 | Harikrishna Agarwal | C 52 |
-| [Kansai Nerolac Paints Ltd.](companies/KANSAINER.md) | KANSAINER | Pravin D. Chaudhari | Managing Director | 5 Feb 2025 | Anuj Jain | C 54 |
-| [DISHMAN CARBO AMCIS LTD](companies/DCAL.md) | DCAL | Stephan Fritschi | CEO | 3 Feb 2025 | AMCIS | C 43 |
-| [GUJARAT ALKALIES & CHEM](companies/GUJALKALI.md) | GUJALKALI | Aulakh | Managing Director | 3 Feb 2025 | (a succession, by the letter) | C 41 |
-| [Strides Pharma Science Ltd.](companies/STAR.md) | STAR | Badree Komandur | Managing Director and Group CEO | 30 Jan 2025 | (a succession, by the letter) | C 41 |
-| [Indian Bank](companies/INDIANB.md) | INDIANB | Binod Kumar | Managing Director & Chief Executive Officer | 16 Jan 2025 | Shanti Lal Jain | C 42 |
-| [Punjab National Bank](companies/PNB.md) | PNB | Ashok Chandra | MD&CEO | 16 Jan 2025 | Atul Kumar Goel | C 43 |
-| [Shipping Corporation of India Ltd.](companies/SCI.md) | SCI | Binesh Kumar Tyagi | Chairman and Managing Director | 16 Jan 2025 | (a succession, by the letter) | D 33 |
-| [SHIPPING CORP OF ILA LTD](companies/SCILAL.md) | SCILAL | BINESH KUMAR TYAGI Capt. Binesh Kumar | Chairman and Managing Director | 16 Jan 2025 | (a succession, by the letter) | C 47 |
-| [EASY TRIP PLANNERS LTD](companies/EASEMYTRIP.md) | EASEMYTRIP | Rikant Pittie | Chief Executive Officer | 1 Jan 2025 | Prashant Pitti | B 60 |
-| [India Cements Ltd.](companies/INDIACEM.md) | INDIACEM | Suresh Vasant Patil | Chief Executive Officer | 31 Dec 2024 | N Srinivasan | C 43 |
-| [Adani Green Energy Ltd.](companies/ADANIGREEN.md) | ADANIGREEN | Ashish Khanna | CEO | 30 Dec 2024 | Amit Singh | C 41 |
-| [Jammu & Kashmir Bank Ltd.](companies/J&KBANK.md) | J&KBANK | AMITAVA CHATTERJEE | MANAGING DIRECTOR & CHIEF EXECUTIVE OFFICER | 25 Dec 2024 | Baldev Prakash | D 33 |
-| [JTEKT INDIA LIMITED](companies/JTEKTINDIA.md) | JTEKTINDIA | Minoru Sugisawa | Chairman & Managing Director | 20 Dec 2024 | Hitoshi Mogi | C 48 |
-
-**An appointment to the seat with nobody seen leaving it** (167 companies — a new post, or the same person under a new title; each counts half): [360ONE](companies/360ONE.md), [ACI](companies/ACI.md), [ACMESOLAR](companies/ACMESOLAR.md), [AFCONS](companies/AFCONS.md), [AFFLE](companies/AFFLE.md), [AGI](companies/AGI.md), [ALKEM](companies/ALKEM.md), [ALKYLAMINE](companies/ALKYLAMINE.md), [ANGELONE](companies/ANGELONE.md), [ARMANFIN](companies/ARMANFIN.md), [ARVIND](companies/ARVIND.md), [ASHAPURMIN](companies/ASHAPURMIN.md), [ASTERDM](companies/ASTERDM.md), [AWL](companies/AWL.md), [BAJAJ-AUTO](companies/BAJAJ-AUTO.md), [BAJAJCON](companies/BAJAJCON.md), [BERGEPAINT](companies/BERGEPAINT.md), [BLS](companies/BLS.md), [BLUESTARCO](companies/BLUESTARCO.md), [BOROLTD](companies/BOROLTD.md), [BRIGHOTEL](companies/BRIGHOTEL.md), [CAMS](companies/CAMS.md), [CANTABIL](companies/CANTABIL.md), [CGCL](companies/CGCL.md), [CHAMBLFERT](companies/CHAMBLFERT.md), [CHEMPLASTS](companies/CHEMPLASTS.md), [CHENNPETRO](companies/CHENNPETRO.md), [CHOLAFIN](companies/CHOLAFIN.md), [CLEAN](companies/CLEAN.md), [CONCOR](companies/CONCOR.md), [CRISIL](companies/CRISIL.md), [CUB](companies/CUB.md), [DALMIASUG](companies/DALMIASUG.md), [DATAPATTNS](companies/DATAPATTNS.md), [DEEPINDS](companies/DEEPINDS.md), [DOLPHIN](companies/DOLPHIN.md), [DREDGECORP](companies/DREDGECORP.md), [EIEL](companies/EIEL.md), [ELGIEQUIP](companies/ELGIEQUIP.md), [EMSLIMITED](companies/EMSLIMITED.md), [ETERNAL](companies/ETERNAL.md), [EVEREADY](companies/EVEREADY.md), [FRACTAL](companies/FRACTAL.md), [GAIL](companies/GAIL.md), [GARFIBRES](companies/GARFIBRES.md), [GATEWAY](companies/GATEWAY.md), [GENESYS](companies/GENESYS.md), [GICRE](companies/GICRE.md), [HDFCLIFE](companies/HDFCLIFE.md), [HIKAL](companies/HIKAL.md), [HINDPETRO](companies/HINDPETRO.md), [IDBI](companies/IDBI.md), [IFCI](companies/IFCI.md), [IIFL](companies/IIFL.md), [INDIGO](companies/INDIGO.md), [INDUSINDBK](companies/INDUSINDBK.md), [INFY](companies/INFY.md), [INNOVACAP](companies/INNOVACAP.md), [INTELLECT](companies/INTELLECT.md), [INTERARCH](companies/INTERARCH.md), [IRB](companies/IRB.md), [JSWCEMENT](companies/JSWCEMENT.md), [JTLIND](companies/JTLIND.md), [JUBLPHARMA](companies/JUBLPHARMA.md), [KABRAEXTRU](companies/KABRAEXTRU.md), [KAJARIACER](companies/KAJARIACER.md), [KERNEX](companies/KERNEX.md), [KFINTECH](companies/KFINTECH.md), [KIRLOSBROS](companies/KIRLOSBROS.md), [KOTAKBANK](companies/KOTAKBANK.md), [KRSNAA](companies/KRSNAA.md), [LODHA](companies/LODHA.md), [LUMAXTECH](companies/LUMAXTECH.md), [MAHSEAMLES](companies/MAHSEAMLES.md), [MANYAVAR](companies/MANYAVAR.md), [MAPMYINDIA](companies/MAPMYINDIA.md), [MARICO](companies/MARICO.md), [MARKSANS](companies/MARKSANS.md), [MASTEK](companies/MASTEK.md), [METROBRAND](companies/METROBRAND.md), [MINDACORP](companies/MINDACORP.md), [MMTC](companies/MMTC.md), [MOIL](companies/MOIL.md), [MUKANDLTD](companies/MUKANDLTD.md), [MUTHOOTFIN](companies/MUTHOOTFIN.md), [NAM-INDIA](companies/NAM-INDIA.md), [NAVA](companies/NAVA.md), [NAVINFLUOR](companies/NAVINFLUOR.md), [NGLFINE](companies/NGLFINE.md), [NHPC](companies/NHPC.md), [NMDC](companies/NMDC.md), [NSLNISP](companies/NSLNISP.md), [NTPC](companies/NTPC.md), [ONEPOINT](companies/ONEPOINT.md), [OSWALPUMPS](companies/OSWALPUMPS.md), [PAGEIND](companies/PAGEIND.md), [PARADEEP](companies/PARADEEP.md), [PERSISTENT](companies/PERSISTENT.md), [POCL](companies/POCL.md), [POLICYBZR](companies/POLICYBZR.md), [POLYMED](companies/POLYMED.md), [POWERINDIA](companies/POWERINDIA.md), [PPLPHARMA](companies/PPLPHARMA.md), [PRINCEPIPE](companies/PRINCEPIPE.md), [PSPPROJECT](companies/PSPPROJECT.md), [QPOWER](companies/QPOWER.md), [RACLGEAR](companies/RACLGEAR.md), [RAJRATAN](companies/RAJRATAN.md), [RAMCOSYS](companies/RAMCOSYS.md), [RAMKY](companies/RAMKY.md), [RATEGAIN](companies/RATEGAIN.md), [REDINGTON](companies/REDINGTON.md), [RELAXO](companies/RELAXO.md), [RELINFRA](companies/RELINFRA.md), [RENUKA](companies/RENUKA.md), [REPCOHOME](companies/REPCOHOME.md), [RISHABH](companies/RISHABH.md), [RKFORGE](companies/RKFORGE.md), [RML](companies/RML.md), [ROSSTECH](companies/ROSSTECH.md), [RPTECH](companies/RPTECH.md), [RUSTOMJEE](companies/RUSTOMJEE.md), [SAFARI](companies/SAFARI.md), [SAILIFE](companies/SAILIFE.md), [SANGHVIMOV](companies/SANGHVIMOV.md), [SANSERA](companies/SANSERA.md), [SBCL](companies/SBCL.md), [SFL](companies/SFL.md), [SGMART](companies/SGMART.md), [SHILPAMED](companies/SHILPAMED.md), [SHOPERSTOP](companies/SHOPERSTOP.md), [SHYAMMETL](companies/SHYAMMETL.md), [SIS](companies/SIS.md), [SJS](companies/SJS.md), [SKYGOLD](companies/SKYGOLD.md), [SKYWAYS](companies/SKYWAYS.md), [SOBHA](companies/SOBHA.md), [SPAL](companies/SPAL.md), [SPARC](companies/SPARC.md), [SRF](companies/SRF.md), [STLTECH](companies/STLTECH.md), [SUBROS](companies/SUBROS.md), [SUMICHEM](companies/SUMICHEM.md), [SUNDRMFAST](companies/SUNDRMFAST.md), [SUNDROP](companies/SUNDROP.md), [SWARAJENG](companies/SWARAJENG.md), [SYNCOMF](companies/SYNCOMF.md), [SYNGENE](companies/SYNGENE.md), [SYRMA](companies/SYRMA.md), [TARIL](companies/TARIL.md), [TARSONS](companies/TARSONS.md), [TATATECH](companies/TATATECH.md), [TITAGARH](companies/TITAGARH.md), [TMPV](companies/TMPV.md), [TORNTPHARM](companies/TORNTPHARM.md), [TTML](companies/TTML.md), [TVSSRICHAK](companies/TVSSRICHAK.md), [UCOBANK](companies/UCOBANK.md), [VADILALIND](companies/VADILALIND.md), [VEDL](companies/VEDL.md), [VGUARD](companies/VGUARD.md), [VIYASH](companies/VIYASH.md), [VMM](companies/VMM.md), [WAAREERTL](companies/WAAREERTL.md), [WELENT](companies/WELENT.md), [WINDLAS](companies/WINDLAS.md), [XPROINDIA](companies/XPROINDIA.md).
-
-**An open offer for the company's shares** (29): [AADHARHFC](companies/AADHARHFC.md), [AAVAS](companies/AAVAS.md), [APLAPOLLO](companies/APLAPOLLO.md), [BLISSGVS](companies/BLISSGVS.md), [BOSCH-HCIL](companies/BOSCH-HCIL.md), [CASTROLIND](companies/CASTROLIND.md), [CEMPRO](companies/CEMPRO.md), [DIAMONDYD](companies/DIAMONDYD.md), [FORTIS](companies/FORTIS.md), [FOSECOIND](companies/FOSECOIND.md), [HCG](companies/HCG.md), [IIFLCAPS](companies/IIFLCAPS.md), [INDIACEM](companies/INDIACEM.md), [JSWDULUX](companies/JSWDULUX.md), [KOLTEPATIL](companies/KOLTEPATIL.md), [KWIL](companies/KWIL.md), [MANAPPURAM](companies/MANAPPURAM.md), [NACLIND](companies/NACLIND.md), [NAZARA](companies/NAZARA.md), [PREMEXPLN](companies/PREMEXPLN.md), [RBA](companies/RBA.md), [RBLBANK](companies/RBLBANK.md), [RELIGARE](companies/RELIGARE.md), [SAMMAANCAP](companies/SAMMAANCAP.md), [SMLMAH](companies/SMLMAH.md), [STYLAMIND](companies/STYLAMIND.md), [TBZ](companies/TBZ.md), [VESUVIUS](companies/VESUVIUS.md), [VIPIND](companies/VIPIND.md).
-
-## 5. New industry conditions
-
-### 5.1 By industry
-
-The share of an industry's companies that speak of it in 2 or more of their calls of the last year (or 4 sentences of an annual report) (industries with 4 or more companies with documents; the 25 widest).
-
-| Industry | Companies with documents | A supply shortage | Rising selling prices | A new technology |
-|---|---:|---:|---:|---:|
-| Footwear | 5 | 0% | 100% | 0% |
-| 2/3 Wheelers | 6 | 0% | 83% | 0% |
-| Paints | 6 | 0% | 83% | 0% |
-| Plywood Boards/ Laminates | 6 | 0% | 83% | 0% |
-| Household Appliances | 17 | 0% | 76% | 0% |
-| Cement & Cement Products | 20 | 0% | 60% | 0% |
-| Diversified Retail | 5 | 0% | 60% | 0% |
-| Specialty Chemicals | 37 | 0% | 59% | 0% |
-| Dairy Products | 7 | 0% | 57% | 0% |
-| Healthcare Service Provider | 7 | 0% | 57% | 0% |
-| Restaurants | 7 | 0% | 57% | 0% |
-| Commodity Chemicals | 9 | 0% | 56% | 0% |
-| Personal Care | 9 | 0% | 56% | 0% |
-| Packaging | 11 | 0% | 55% | 0% |
-| Speciality Retail | 13 | 0% | 54% | 0% |
-| Computers Hardware & Equipments | 4 | 0% | 50% | 0% |
-| Construction Vehicles | 4 | 0% | 50% | 0% |
-| Edible Oil | 4 | 0% | 50% | 0% |
-| Internet & Catalogue Retail | 4 | 0% | 50% | 0% |
-| Lubricants | 6 | 0% | 50% | 0% |
-| Medical Equipment & Supplies | 4 | 0% | 50% | 0% |
-| Sugar | 6 | 0% | 50% | 0% |
-| Tyres & Rubber Products | 6 | 0% | 50% | 0% |
-| Packaged Foods | 11 | 0% | 45% | 0% |
-| Pesticides & Agrochemicals | 11 | 0% | 45% | 0% |
-
-### 5.2 By company
-
-The 30 highest on the conditions score.
-
-| Company | Symbol | Industry | Conditions score | Calls that speak of a shortage / prices / technology | Margin now / a year ago | Rating |
-|---|---|---|---:|---|---|---:|
-| [Ather Energy Ltd.](companies/ATHERENERG.md) | ATHERENERG | 2/3 Wheelers | 100 | 1 / 5 / 0 of 5 | 1% / -15% | B+ 71 |
-| [Bajaj Electricals Ltd](companies/BAJAJELEC.md) | BAJAJELEC | Household Appliances | 100 | 0 / 4 / 0 of 4 | 6% / 5% | C 49 |
-| [Blue Star Ltd.](companies/BLUESTARCO.md) | BLUESTARCO | Household Appliances | 100 | 0 / 5 / 0 of 5 | 7% / 8% | C 49 |
-| [Campus Activewear Ltd.](companies/CAMPUS.md) | CAMPUS | Footwear | 100 | 0 / 4 / 0 of 5 | 13% / 13% | B 58 |
-| [CHEMPLAST SANMAR LIMITED](companies/CHEMPLASTS.md) | CHEMPLASTS | Specialty Chemicals | 100 | 0 / 4 / 0 of 6 | 8% / 4% | B 63 |
-| [Crompton Greaves Consumer Electricals Ltd.](companies/CROMPTON.md) | CROMPTON | Household Appliances | 100 | 0 / 5 / 0 of 5 | 9% / 8% | C 50 |
-| [Dabur India Ltd.](companies/DABUR.md) | DABUR | Personal Care | 100 | 0 / 4 / 1 of 4 | 18% / 18% | C 42 |
-| [Deepak Fertilisers & Petrochemicals Corp. Ltd.](companies/DEEPAKFERT.md) | DEEPAKFERT | Commodity Chemicals | 100 | 0 / 4 / 0 of 5 | 22% / 15% | C 41 |
-| [Eicher Motors Ltd.](companies/EICHERMOT.md) | EICHERMOT | 2/3 Wheelers | 100 | 1 / 5 / 0 of 5 | 24% / 24% | B 63 |
-| [Electronics Mart India Ltd.](companies/EMIL.md) | EMIL | Diversified Retail | 100 | 0 / 4 / 0 of 5 | 7% / 5% | C 49 |
-| [EPACK DURABLE LIMITED](companies/EPACK.md) | EPACK | Household Appliances | 100 | 0 / 5 / 0 of 5 | 1% / -0% | B 57 |
-| [EVEREADY INDS. IND. LTD.](companies/EVEREADY.md) | EVEREADY | Household Products | 100 | 0 / 4 / 0 of 5 | 12% / 13% | C 47 |
-| [Grasim Industries Ltd.](companies/GRASIM.md) | GRASIM | Cement & Cement Products | 100 | 0 / 4 / 0 of 5 | 19% / 19% | C 52 |
-| [GREENPANEL INDUSTRIES LTD](companies/GREENPANEL.md) | GREENPANEL | Plywood Boards/ Laminates | 100 | 0 / 4 / 0 of 5 | 7% / 6% | C 45 |
-| [Havells India Ltd.](companies/HAVELLS.md) | HAVELLS | Consumer Electronics | 100 | 0 / 4 / 0 of 4 | 9% / 9% | C 43 |
-| [Heritage Foods Ltd.](companies/HERITGFOOD.md) | HERITGFOOD | Dairy Products | 100 | 1 / 4 / 0 of 4 | 6% / 7% | D 38 |
-| [Hero MotoCorp Ltd.](companies/HEROMOTOCO.md) | HEROMOTOCO | 2/3 Wheelers | 100 | 0 / 5 / 0 of 5 | 13% / 14% | B 58 |
-| [Indian Metals & Ferro Alloys Ltd.](companies/IMFA.md) | IMFA | Ferro & Silica Manganese | 100 | 0 / 4 / 0 of 5 | 24% / 19% | D 36 |
-| [Jubilant Foodworks Ltd.](companies/JUBLFOOD.md) | JUBLFOOD | Restaurants | 100 | 0 / 5 / 0 of 5 | 20% / 20% | D 40 |
-| [Kajaria Ceramics Ltd.](companies/KAJARIACER.md) | KAJARIACER | Ceramics | 100 | 0 / 4 / 0 of 5 | 20% / 18% | D 40 |
-| [Dr. Lal Path Labs Ltd.](companies/LALPATHLAB.md) | LALPATHLAB | Healthcare Service Provider | 100 | 0 / 4 / 0 of 4 | 32% / 31% | B 56 |
-| [LG Electronics India Ltd.](companies/LGEINDIA.md) | LGEINDIA | Household Appliances | 100 | 0 / 5 / 0 of 5 | 10% / 9% | B+ 70 |
-| [METRO BRANDS LIMITED](companies/METROBRAND.md) | METROBRAND | Footwear | 100 | 0 / 4 / 0 of 5 | 27% / 26% | B 58 |
-| [Navin Fluorine International Ltd.](companies/NAVINFLUOR.md) | NAVINFLUOR | Specialty Chemicals | 100 | 0 / 4 / 0 of 4 | 34% / 32% | B 59 |
-| [NOCIL LIMITED](companies/NOCIL.md) | NOCIL | Specialty Chemicals | 100 | 0 / 4 / 0 of 6 | 8% / 7% | D 36 |
-| [Nuvoco Vistas Corporation Ltd.](companies/NUVOCO.md) | NUVOCO | Cement & Cement Products | 100 | 0 / 4 / 0 of 4 | 15% / 15% | C 46 |
-| [ORIENT ELECTRIC LIMITED](companies/ORIENTELEC.md) | ORIENTELEC | Household Appliances | 100 | 0 / 4 / 0 of 4 | 6% / 5% | C 52 |
-| [Orkla India Ltd.](companies/ORKLAINDIA.md) | ORKLAINDIA | Other Food Products | 100 | 0 / 4 / 0 of 5 | 16% / 16% | B 61 |
-| [PARAG MILK FOODS LTD.](companies/PARAGMILK.md) | PARAGMILK | Dairy Products | 100 | 0 / 5 / 0 of 5 | 8% / 7% | C 55 |
-| [PCBL Chemical Ltd.](companies/PCBL.md) | PCBL | Carbon Black | 100 | 0 / 4 / 0 of 4 | 12% / 12% | C 50 |
-
-## 6. Newer companies with something new
-
-Listed within 8 years, something-new score 40 or more; by rating.
-
-| Company | Symbol | Years listed | Something new | What is new | The chart | Rating |
-|---|---|---:|---:|---|---|---:|
-| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | 5.5 | 61 | a new product selling | a breakout from a properly formed base | A 75 |
-| [Allied Blenders and Distillers Ltd.](companies/ABDL.md) | ABDL | 2.5 | 92 | a new product selling; a new chief executive; rising selling prices | a breakout from a base that fails a core rule | B+ 74 |
-| [CORONA Remedies Ltd.](companies/CORONA.md) | CORONA | 1.0 | 50 | a new product selling | a breakout from a properly formed base | B+ 72 |
-| [Ather Energy Ltd.](companies/ATHERENERG.md) | ATHERENERG | 1.6 | 85 | a new product selling; rising selling prices | above an older breakout, at a new high | B+ 71 |
-| [LG Electronics India Ltd.](companies/LGEINDIA.md) | LGEINDIA | 1.2 | 78 | a new product selling; rising selling prices | above an older breakout, at a new high | B+ 70 |
-| [Metropolis Healthcare Ltd.](companies/METROPOLIS.md) | METROPOLIS | 7.7 | 54 | rising selling prices | a breakout from a properly formed base | B+ 69 |
-| [Leela Palaces Hotels & Resorts Ltd.](companies/THELEELA.md) | THELEELA | 1.5 | 64 | a new product selling; rising selling prices | a breakout from a base that fails a core rule | B 64 |
-| [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | 6.1 | 81 | a new product selling; a new chief executive | a breakout from a base that fails a core rule | B 63 |
-| [CHEMPLAST SANMAR LIMITED](companies/CHEMPLASTS.md) | CHEMPLASTS | 5.3 | 83 | a new product selling; an appointment to the chief executive's seat; rising selling prices | a breakout from a base that fails a core rule | B 63 |
-| [SANATHAN TEXTILES LIMITED](companies/SANATHAN.md) | SANATHAN | 2.0 | 47 | rising selling prices | a properly formed base, still forming | B 62 |
-| [MADHYA BHARAT AGRO P. LTD](companies/MBAPL.md) | MBAPL | 7.3 | 56 | a new product selling; rising selling prices | a breakout from a properly formed base | B 62 |
-| [Orkla India Ltd.](companies/ORKLAINDIA.md) | ORKLAINDIA | 1.1 | 77 | a new product selling; a new chairman; rising selling prices | a base still forming that fails a core rule | B 61 |
-| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | 2.5 | 79 | a new chief executive; rising selling prices | a base still forming that fails a core rule | B 61 |
-| [Raymond Lifestyle Ltd.](companies/RAYMONDLSL.md) | RAYMONDLSL | 2.3 | 79 | a new chief executive; rising selling prices | a breakout from a base that fails a core rule | B 61 |
-| [R R Kabel Ltd.](companies/RRKABEL.md) | RRKABEL | 3.2 | 84 | a new product selling; a new chief executive; rising selling prices | no new high and no base within reach | B 60 |
-| [EASY TRIP PLANNERS LTD](companies/EASEMYTRIP.md) | EASEMYTRIP | 5.7 | 83 | a new product selling; a new chief executive | a base still forming that fails a core rule | B 60 |
-| [AJAX ENGINEERING LIMITED](companies/AJAXENGG.md) | AJAXENGG | 1.8 | 59 | a new chief financial officer; rising selling prices | a breakout from a base that fails a core rule | B 59 |
-| [Campus Activewear Ltd.](companies/CAMPUS.md) | CAMPUS | 4.6 | 77 | a new product selling; a new chief financial officer; rising selling prices | a base still forming that fails a core rule | B 58 |
-| [Life Insurance Corporation of India](companies/LICI.md) | LICI | 4.6 | 72 | a new product; a new chief executive | a base still forming that fails a core rule | B 58 |
-| [Chalet Hotels Ltd.](companies/CHALET.md) | CHALET | 7.9 | 75 | a new chief executive; a supply shortage | a base still forming that fails a core rule | B 58 |
-| [METRO BRANDS LIMITED](companies/METROBRAND.md) | METROBRAND | 5.0 | 76 | an appointment to the chief executive's seat; rising selling prices | a base still forming that fails a core rule | B 58 |
-| [GOPAL SNACKS LIMITED](companies/GOPAL.md) | GOPAL | 2.8 | 69 | a new product selling; a new chief financial officer; rising selling prices | a base still forming that fails a core rule | B 58 |
-| [EPACK DURABLE LIMITED](companies/EPACK.md) | EPACK | 2.9 | 79 | a new product selling; rising selling prices | no new high and no base within reach | B 57 |
-| [SHANKARA BUILDPRO LIMITED](companies/BUILDPRO.md) | BUILDPRO | 0.9 | 77 | a new chief executive; rising selling prices | no new high and no base within reach | B 57 |
-| [Waaree Energies Ltd.](companies/WAAREEENER.md) | WAAREEENER | 2.1 | 72 | a new chief executive | a base still forming that fails a core rule | B 57 |
-| [Swiggy Ltd.](companies/SWIGGY.md) | SWIGGY | 2.1 | 71 | a new product selling; a new chief executive | a breakout from a base that fails a core rule | B 57 |
-| [UNIPARTS INDIA LIMITED](companies/UNIPARTS.md) | UNIPARTS | 4.0 | 72 | a new chief executive | a base still forming that fails a core rule | B 56 |
-| [Hyundai Motor India Ltd.](companies/HYUNDAI.md) | HYUNDAI | 2.1 | 75 | a new product selling; a new chief executive | no new high and no base within reach | B 56 |
-| [Nazara Technologies Ltd.](companies/NAZARA.md) | NAZARA | 5.7 | 81 | a new product selling; a new chief executive | no new high and no base within reach | B 56 |
-| [GUJARAT THEMIS BIOSYN LTD](companies/GUJTHEM.md) | GUJTHEM | 1.8 | 67 | a new chief executive | a base still forming that fails a core rule | B 56 |
-| [Tata Motors Ltd.](companies/TMCV.md) | TMCV | 1.1 | 73 | a new product selling; rising selling prices | no new high and no base within reach | B 55 |
-| [STOVE KRAFT LIMITED](companies/STOVEKRAFT.md) | STOVEKRAFT | 5.9 | 80 | a new product selling; a new chief financial officer; rising selling prices | no new high and no base within reach | B 55 |
-| [CEIGALL INDIA LIMITED](companies/CEIGALL.md) | CEIGALL | 2.4 | 62 | a new chief executive | a base still forming that fails a core rule | B 55 |
-| [Honasa Consumer Ltd.](companies/HONASA.md) | HONASA | 3.1 | 58 | a new product selling; rising selling prices | a breakout from a base that fails a core rule | B 55 |
-| [Vikram Solar Ltd.](companies/VIKRAMSOLR.md) | VIKRAMSOLR | 1.3 | 67 | a new chief executive | a breakout from a base that fails a core rule | C 55 |
-| [Hexaware Technologies Ltd.](companies/HEXT.md) | HEXT | 1.8 | 72 | a new product selling; a new chief executive | no new high and no base within reach | C 55 |
-| [CYIENT DLM LIMITED](companies/CYIENTDLM.md) | CYIENTDLM | 3.4 | 69 | a new chief executive | a base still forming that fails a core rule | C 55 |
-| [Inventurus Knowledge Solutions Ltd.](companies/IKS.md) | IKS | 2.0 | 72 | a new product selling; a new chief executive | no new high and no base within reach | C 55 |
-| [SG FINSERVE LIMITED](companies/SGFIN.md) | SGFIN | 1.4 | 72 | a new product selling; a new chief executive | no new high and no base within reach | C 54 |
-| [Lenskart Solutions Ltd.](companies/LENSKART.md) | LENSKART | 1.1 | 56 | a new product selling; rising selling prices | above an older breakout, at a new high | C 54 |
-
-## 7. New highs off properly formed bases
+### 9.3 New highs off properly formed bases
 
 A recent breakout from a base that passes every core rule, or such a base still forming; by rating.
 
-| Company | Symbol | The base | State | Pivot | Close against the pivot | Below the 52-week high | Something new | Rating |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | Flat base | a breakout from a properly formed base | ₹844.00 | +18.4% | 1.4% | 61 | A 75 |
-| [CORONA Remedies Ltd.](companies/CORONA.md) | CORONA | Base on top of base | a breakout from a properly formed base | ₹2,294.00 | +17.1% | 3.9% | 50 | B+ 72 |
-| [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | High tight flag | a properly formed base, still forming | ₹366.20 | -4.5% | 4.5% | 92 | B+ 72 |
-| [Metropolis Healthcare Ltd.](companies/METROPOLIS.md) | METROPOLIS | Double bottom | a breakout from a properly formed base | ₹607.85 | +2.3% | 2.5% | 54 | B+ 69 |
-| [FINE ORGANIC IND. LTD.](companies/FINEORG.md) | FINEORG | Base on top of base | a breakout from a properly formed base | ₹5,758.00 | +13.1% | 3.2% | 49 | B+ 65 |
-| [SANATHAN TEXTILES LIMITED](companies/SANATHAN.md) | SANATHAN | Base on top of base | a properly formed base, still forming | ₹632.30 | -2.1% | 2.1% | 47 | B 62 |
-| [MADHYA BHARAT AGRO P. LTD](companies/MBAPL.md) | MBAPL | Base on top of base | a breakout from a properly formed base | ₹174.99 | +11.0% | 7.1% | 56 | B 62 |
-| [Asahi India Glass Ltd.](companies/ASAHIINDIA.md) | ASAHIINDIA | Base on top of base | a breakout from a properly formed base | ₹1,014.95 | +20.7% | 2.0% | 54 | B 60 |
-| [Zydus Lifesciences Ltd.](companies/ZYDUSLIFE.md) | ZYDUSLIFE | Base on top of base | a breakout from a properly formed base | ₹1,232.10 | +2.6% | 0.8% | 34 | C 49 |
-| [Bosch Ltd.](companies/BOSCHLTD.md) | BOSCHLTD | Base on top of base | a breakout from a properly formed base | ₹50,500.00 | +14.8% | 1.5% | 26 | C 44 |
-| [Glenmark Pharmaceuticals Ltd.](companies/GLENMARK.md) | GLENMARK | Base on top of base | a breakout from a properly formed base | ₹2,542.20 | +21.3% | 0.6% | 25 | C 44 |
-| [Torrent Pharmaceuticals Ltd.](companies/TORNTPHARM.md) | TORNTPHARM | Flat base | a properly formed base, still forming | ₹5,250.00 | -2.7% | 2.7% | 37 | C 41 |
-| [Granules India Ltd.](companies/GRANULES.md) | GRANULES | Base on top of base | a properly formed base, still forming | ₹923.65 | -6.4% | 6.4% | 33 | D 39 |
-| [Pearl Global Industries Ltd.](companies/PGIL.md) | PGIL | Base on top of base | a breakout from a properly formed base | ₹1,413.30 | +9.3% | 6.5% | 21 | D 32 |
+| Company | Symbol | The base | State | Something new | The biggest new thing | Rating |
+|---|---|---|---|---|---|---|
+| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | Flat base | a breakout from a properly formed base | 85 | EV suspension motors (predictive active suspension) — growing fast; can become 10–25% of sales | A+ 88 |
+| [CORONA Remedies Ltd.](companies/CORONA.md) | CORONA | Base on top of base | a breakout from a properly formed base | 60 | — | A 78 |
+| [Granules India Ltd.](companies/GRANULES.md) | GRANULES | Base on top of base | a properly formed base, still forming | 94 | Complex generics, led by US controlled substances (ADHD) — already significant; can become over 25% of sales | B+ 73 |
+| [FINE ORGANIC IND. LTD.](companies/FINEORG.md) | FINEORG | Base on top of base | a breakout from a properly formed base | 60 | — | B+ 71 |
+| [Bosch Ltd.](companies/BOSCHLTD.md) | BOSCHLTD | Base on top of base | a breakout from a properly formed base | 73 | Bosch Chassis Systems India (RBIC) – Vehicle Motion: braking and safety systems — already significant; can become 10–25% of sales | B+ 70 |
+| [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | High tight flag | a properly formed base, still forming | 79 | Greaves Electric Mobility (Ampere electric two-wheelers and L5 three-wheelers) reaching scale — already significant; can become over 25% of sales | B 64 |
+| [Asahi India Glass Ltd.](companies/ASAHIINDIA.md) | ASAHIINDIA | Base on top of base | a breakout from a properly formed base | 60 | — | B 63 |
+| [Glenmark Pharmaceuticals Ltd.](companies/GLENMARK.md) | GLENMARK | Base on top of base | a breakout from a properly formed base | 60 | — | B 63 |
+| [Zydus Lifesciences Ltd.](companies/ZYDUSLIFE.md) | ZYDUSLIFE | Base on top of base | a breakout from a properly formed base | 60 | — | B 63 |
+| [Torrent Pharmaceuticals Ltd.](companies/TORNTPHARM.md) | TORNTPHARM | Flat base | a properly formed base, still forming | 57 | Acquisition and merger of J.B. Chemicals & Pharmaceuticals — already significant; can become 10–25% of sales | C 52 |
+| [Metropolis Healthcare Ltd.](companies/METROPOLIS.md) | METROPOLIS | Double bottom | a breakout from a properly formed base | 0 | — | D 39 |
+| [SANATHAN TEXTILES LIMITED](companies/SANATHAN.md) | SANATHAN | Base on top of base | a properly formed base, still forming | 0 | — | D 36 |
+| [MADHYA BHARAT AGRO P. LTD](companies/MBAPL.md) | MBAPL | Base on top of base | a breakout from a properly formed base | 0 | — | D 31 |
+| [Pearl Global Industries Ltd.](companies/PGIL.md) | PGIL | Base on top of base | a breakout from a properly formed base | 0 | — | E 21 |
 
-## 8. Mammoth older companies
+## 10. What was read, and how far to trust it
 
-Among the 100 largest by market value and listed more than 15 years: "it might not help the stock as the new product's contribution to the overall sales might be less". Their product score is halved. Those with the most evidence of new products:
+- **144 companies read** by claude-fable-5-2 (prompt version 3): 521 call transcripts, 199 presentations, 19 annual reports (their openings, for companies with no call or presentation on file) and 8,586 filings of the year, 5,491 of them with the letter opened. 1,110 companies were not read.
+- **Every quote was looked for again in its document.** Of 3,863 quotes: 3,843 found word for word, 3 found with small differences, 0 found in another of the company's documents, **17 not found**. An item with no quote found is dropped: 8 items were (industry 5, orders 2, partnerships 1).
+- **The facts are the documents'; the judgements are the model's.** That a business exists, what was said of it and the figures given are checked against the documents. How large it *can become*, how far along it is and how new it is are the model's reading of those documents — reasoned from stated revenue, order books, capacity and targets, with the reasoning printed beside each — and can be wrong. Management's own targets are management's.
+- **Only what the company filed with NSE as text.** A call held but not filed, a scanned PDF, or news that reached the press but not the exchange is not here. Nothing from outside the documents is used.
+- Sales are the reported results of the last four quarters; bases, pivots and highs are the ChartPattern skill's; management changes are the ManagementChange skill's.
 
-| Company | Symbol | Rank | Years listed | Launches filed | Evidence | Sales growth | Product score |
-|---|---|---:|---:|---:|---:|---:|---:|
-| [Bharti Airtel Ltd.](companies/BHARTIARTL.md) | BHARTIARTL | 3 | 25 | 10 | 100 | +16.7% | 33 |
-| [Cipla Ltd.](companies/CIPLA.md) | CIPLA | 96 | 32 | 4 | 100 | -2.4% | 15 |
-| [Eicher Motors Ltd.](companies/EICHERMOT.md) | EICHERMOT | 44 | 22 | 9 | 100 | +20.3% | 37 |
-| [HCL Technologies Ltd.](companies/HCLTECH.md) | HCLTECH | 21 | 27 | 24 | 100 | +11.5% | 27 |
-| [Infosys Ltd.](companies/INFY.md) | INFY | 14 | 32 | 14 | 100 | +10.7% | 26 |
-| [Mahindra & Mahindra Ltd.](companies/M&M.md) | M&M | 20 | 31 | 8 | 100 | +24.8% | 42 |
-| [Maruti Suzuki India Ltd.](companies/MARUTI.md) | MARUTI | 19 | 23 | 8 | 100 | +26.0% | 43 |
-| [Tata Consultancy Services Ltd.](companies/TCS.md) | TCS | 6 | 22 | 9 | 100 | +11.2% | 26 |
-| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | 45 | 26 | 45 | 100 | +38.6% | 49 |
-| [Wipro Ltd.](companies/WIPRO.md) | WIPRO | 56 | 31 | 8 | 100 | +9.1% | 24 |
-| [Zydus Lifesciences Ltd.](companies/ZYDUSLIFE.md) | ZYDUSLIFE | 82 | 27 | 16 | 100 | +29.2% | 45 |
-| [Bajaj Auto Ltd.](companies/BAJAJ-AUTO.md) | BAJAJ-AUTO | 27 | 19 | 1 | 97 | +59.7% | 48 |
-| [ITC Ltd.](companies/ITC.md) | ITC | 22 | 31 | 0 | 97 | +3.9% | 18 |
-| [Sun Pharmaceutical Industries Ltd.](companies/SUNPHARMA.md) | SUNPHARMA | 11 | 32 | 4 | 96 | +11.9% | 26 |
-| [ABB India Ltd.](companies/ABB.md) | ABB | 63 | 32 | 5 | 92 | +19.4% | 33 |
-| [Vodafone Idea Ltd.](companies/IDEA.md) | IDEA | 59 | 20 | 5 | 92 | +6.2% | 19 |
-| [Reliance Industries Ltd.](companies/RELIANCE.md) | RELIANCE | 1 | 31 | 0 | 70 | +29.8% | 31 |
-| [Asian Paints Ltd.](companies/ASIANPAINT.md) | ASIANPAINT | 39 | 32 | 0 | 69 | +16.9% | 23 |
-| [Samvardhana Motherson International Ltd.](companies/MOTHERSON.md) | MOTHERSON | 50 | 30 | 0 | 67 | +26.9% | 29 |
-| [Bosch Ltd.](companies/BOSCHLTD.md) | BOSCHLTD | 68 | 24 | 0 | 63 | +28.2% | 28 |
+## 11. Method
 
-## 9. What was read
+Every number is in `config.py`. The document gives none: it says what to look for.
 
-- **237,571 filings** with NSE by these companies, 16 Nov 2024 to 16 Dec 2026 — every one, with NSE's subject for it.
-- **7,508 call transcripts**, **3,591 investor presentations** (the latest 4 of a company) and **2,269 annual reports** (the latest 2), as filed with NSE; and the first pages of **7,877 filings** on launches, new lines of business and who runs the company.
-- Could not be read (a scanned PDF with no text, too large, or not found): 5 transcripts, 11 presentations, 68 annual reports, 119 filings.
-- **48,617 sentences** kept as evidence. 1,248 of the 1,254 companies have at least one document of the last year to read; the other 6 are rated on their filings, their listing and their chart alone.
-- Sales growth and margins are the EarningsGrowth skill's; bases, pivots and highs are the ChartPattern skill's; both were run on the same day's data.
-
-## 10. Method
-
-Every number is in `config.py`. The document gives none: it says what to look for. So the numbers below are this skill's reading, set out to be changed.
-
-| Part | Measure | Score |
+| Part | How it is found | How it is scored |
 |---|---|---|
-| 1a. New product | launches told to the exchange in two years: NSE's subjects *Product launch* and *Adoption of new line(s) of business*, and press releases and updates whose title tells of a launch (not of a store, plant, project, issue of shares …); one a day | 0 → 0 · 1 → 45 · 3 → 75 · 6 → 100 |
-|  | sentences on new products in a document, averaged over the last year's call transcripts (else presentations, else the latest annual report) | calls: 0 → 0 · 1 → 30 · 3 → 55 · 6 → 80 · 12 → 100; presentations: 0 → 0 · 1 → 40 · 3 → 80 · 6 → 100; reports: 0 → 0 · 4 → 30 · 10 → 55 · 18 → 80 · 36 → 100 |
-|  | the better of the two is the evidence; it is scaled by the latest quarter's sales growth on a year earlier ("sells rapidly") | 0% → ×0.30 · 10% → ×0.50 · 25% → ×0.85 · 40% → ×1.00; no figure → ×0.50 |
-|  | a mammoth older company (rank ≤ 100, listed > 15 years) | ×0.50 |
-| 1b. New management | the best of: a new chief executive after someone else left the seat within a year either side (or a succession by the letter); an open offer; an appointment with nobody seen leaving; a new chairman; a new CFO. Where 4+ people moved through a plain 'Managing Director' seat, those are not the chief's (LIC, SBI) | a new chief executive 100 · an appointment to the chief executive's seat 50 · an open offer for the company's shares 70 · a new chairman 40 · a new chief financial officer 25 |
-| 1c. New industry conditions | of the last year's calls (else presentations), how many speak of a shortage, of rising selling prices, of a new technology (2+ sentences each) — the most-spoken of the three; with only an annual report, its sentences on it | 0 → 0 · 1 → 25 · 2 → 50 · 3 → 75 · 4 → 100; report: 0 → 0 · 2 → 25 · 4 → 50 · 8 → 75 · 15 → 100; ×0.50 when the operating margin is more than 1 point lower than a year ago |
-|  | the share of the industry's other companies whose own score on it is 50+ (industries with 3+ others) | 0% → 0 · 25% → 50 · 50% → 100; own words 60%, breadth 40% |
+| 1a. New business and products | the reading model reads the year's calls, presentations and filings and sets out each new thing with quotes; it grades how large the thing can become against the company's own sales, how far along it is, and how new it is to the company | size: over 25% 100 · 10–25% 80 · 5–10% 55 · 2–5% 35 · under 2% 15 · cannot be sized from the documents 25; × stage: already significant 1 · growing fast 1 · launched, still small 0.85 · first orders 0.8 · being built 0.65 · announced 0.5; × new to the company 1 · next to what it does 0.9 · more of the same 0.5. The best thing in full, the next two at 0.3 and 0.15; capped at 100 |
+| Orders | the year's large orders and the order book as the documents state them, set against the last four quarters' sales | shown, not scored; an order is marked large at 5% of sales. An order that opens a new segment is among the new things |
+| 1b. New management | the ManagementChange skill's findings for the companies it follows; this skill's own reading of filings for the rest | a new controlling owner 100 · a new chief executive from outside 100 · a new chief executive from inside 80 · a new co-promoter 70 · a hand-over in the promoter family 60 · a promoter's exit 50 · a new chief financial officer 25 · a new chief executive 100 · an open offer for the company's shares 70 · an appointment to the chief executive's seat 50 · a new chairman 40 |
+| 1c. New industry conditions | the conditions the reading finds, for or against the company, with their strength; and the share of the industry's other companies with a tailwind | strongest tailwind: strong 100 · moderate 60 · weak 30; × 0.6 when a headwind is at least as strong; breadth: 0% → 0 · 25% → 50 · 50% → 100; own 60%, breadth 40% |
 | 1. Something new | the three parts, best first | 60% · 25% · 15% |
-| 2. Newer company | years since the shares first traded: NSE's listing date, or the first day of prices on file where that is earlier (a company long on BSE that came to NSE later); shares already trading when the price history begins (January 2020) are an older listing | 2 years → 100 · 8 years → 60 · 15 years → 0; an older listing → 0 |
-| 3. New high off a proper base | a breakout of the last 40 sessions holding above its pivot; a base forming within 10% of its pivot; an older breakout at a new high; a new high (within 5% of the 52-week high) with no base | a breakout from a properly formed base 100 · a breakout from a base that fails a core rule 60 · a properly formed base, still forming 70 · a base still forming that fails a core rule 35 · above an older breakout, at a new high 45 · at a new high with no base under it 25 · no new high and no base within reach 0; a flawed base × (share of rules passed)²; a breakout not at a new high ×0.70 |
+| 2. Newer company | years since the shares first traded | 2 years → 100 · 8 years → 60 · 15 years → 0; an older listing → 0 |
+| 3. New high off a proper base | the ChartPattern skill's bases | a breakout from a properly formed base 100 · a breakout from a base that fails a core rule 60 · a properly formed base, still forming 70 · a base still forming that fails a core rule 35 · above an older breakout, at a new high 45 · at a new high with no base under it 25 · no new high and no base within reach 0 |
 | Rating | the weighted sum | Something new 55% · New high off a proper base 30% · Newer company 15%; grades A+ 85+ · A 75+ · B+ 65+ · B 55+ · C 40+ · D 25+ · E below |
 
-**What the method cannot do.** Sentences are found by patterns over words and are counted, not understood: a sentence about a competitor's new product, or about a shortage of something the company buys, is counted like any other (the margin test is there for the second). A company that files no transcript and no presentation with NSE has less to be read and tends to score lower. A new chief executive is read from filings: an appointment filed without the outgoing chief being named anywhere counts half. "New vigor, ideas" is not measured at all — only that the management is new. The evaluation (`NEW_EVAL.md`) measures how often the patterns are right.
+## 12. Every company
 
-## 11. Every company
-
-| Company | Symbol | Rating | Something new | Product | Management | Conditions | New high | Newer | What is new | Documents read |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---|---:|
-| [360 ONE WAM Ltd.](companies/360ONE.md) | 360ONE | D 37 | 34 | 17 | 50 | 0 | 27 | 65 | an appointment to the chief executive's seat | 9 |
-| [3M India Ltd.](companies/3MINDIA.md) | 3MINDIA | D 39 | 70 | 24 | 100 | 27 | 0 | 0 | a new chief executive | 3 |
-| [63 MOONS TECHNOLOGIES LTD](companies/63MOONS.md) | 63MOONS | E 4 | 6 | 0 | 0 | 11 | 0 | 0 | nothing new found | 1 |
-| [Aadhar Housing Finance Ltd.](companies/AADHARHFC.md) | AADHARHFC | C 50 | 60 | 0 | 100 | 0 | 9 | 96 | a new chief executive | 10 |
-| [Aarti Drugs Ltd.](companies/AARTIDRUGS.md) | AARTIDRUGS | C 51 | 76 | 41 | 100 | 37 | 31 | 0 | a new product selling; a new chief executive | 10 |
-| [Aarti Industries Ltd.](companies/AARTIIND.md) | AARTIIND | C 50 | 83 | 48 | 100 | 62 | 16 | 0 | a new product selling; a new chief executive; rising selling prices | 10 |
-| [Aarti Pharmalabs Ltd.](companies/AARTIPHARM.md) | AARTIPHARM | C 52 | 54 | 74 | 25 | 23 | 32 | 88 | a new product selling; a new chief financial officer | 9 |
-| [Aavas Financiers Ltd.](companies/AAVAS.md) | AAVAS | C 44 | 60 | 0 | 100 | 0 | 8 | 58 | a new chief executive | 10 |
-| [ABB India Ltd.](companies/ABB.md) | ABB | C 43 | 79 | 33 | 100 | 56 | 0 | 0 | a new chief executive; rising selling prices | 10 |
-| [Abbott India Ltd.](companies/ABBOTINDIA.md) | ABBOTINDIA | E 12 | 12 | 0 | 0 | 20 | 17 | 0 | nothing new found | 0 |
-| [Aditya Birla Capital Ltd.](companies/ABCAPITAL.md) | ABCAPITAL | C 54 | 60 | 0 | 100 | 0 | 45 | 49 | a new chief executive | 9 |
-| [Allied Blenders and Distillers Ltd.](companies/ABDL.md) | ABDL | B+ 74 | 92 | 64 | 100 | 90 | 28 | 97 | a new product selling; a new chief executive; rising selling prices | 10 |
-| [Aditya Birla Fashion and Retail Ltd.](companies/ABFRL.md) | ABFRL | C 44 | 76 | 17 | 100 | 55 | 0 | 14 | a new chief executive; rising selling prices | 10 |
-| [Aditya Birla Lifestyle Brands Ltd.](companies/ABLBL.md) | ABLBL | C 42 | 44 | 6 | 0 | 70 | 9 | 100 | rising selling prices | 10 |
-| [Aditya Birla Real Estate Ltd.](companies/ABREL.md) | ABREL | E 21 | 30 | 36 | 25 | 16 | 16 | 0 | a new chief financial officer | 9 |
-| [Aditya Birla Sun Life AMC Ltd.](companies/ABSLAMC.md) | ABSLAMC | E 20 | 16 | 26 | 0 | 0 | 0 | 79 | nothing new found | 9 |
-| [ACC Ltd.](companies/ACC.md) | ACC | D 40 | 72 | 2 | 100 | 48 | 0 | 0 | a new chief executive; rising selling prices | 9 |
-| [Action Construction Equipment Ltd.](companies/ACE.md) | ACE | C 43 | 59 | 28 | 0 | 87 | 34 | 0 | rising selling prices | 7 |
-| [Archean Chemical Industries Ltd.](companies/ACI.md) | ACI | C 48 | 56 | 39 | 50 | 62 | 14 | 86 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [ACME Solar Holdings Ltd.](companies/ACMESOLAR.md) | ACMESOLAR | D 36 | 30 | 0 | 50 | 0 | 16 | 99 | an appointment to the chief executive's seat | 10 |
-| [Acutaas Chemicals Ltd.](companies/ACUTAAS.md) | ACUTAAS | C 51 | 45 | 72 | 0 | 8 | 50 | 78 | a new product selling | 9 |
-| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | D 38 | 60 | 0 | 100 | 0 | 0 | 31 | a new chief executive | 5 |
-| [Adani Enterprises Ltd.](companies/ADANIENT.md) | ADANIENT | E 0 | 0 | 0 | 0 | 0 | 0 | 0 | nothing new found | 10 |
-| [Adani Green Energy Ltd.](companies/ADANIGREEN.md) | ADANIGREEN | C 41 | 60 | 0 | 100 | 0 | 0 | 56 | a new chief executive | 6 |
-| [Adani Ports and Special Economic Zone Ltd.](companies/ADANIPORTS.md) | ADANIPORTS | E 16 | 15 | 0 | 25 | 0 | 24 | 0 | a new chief financial officer | 7 |
-| [Adani Power Ltd.](companies/ADANIPOWER.md) | ADANIPOWER | E 10 | 18 | 0 | 0 | 30 | 0 | 0 | nothing new found | 9 |
-| [ADF FOODS LIMITED](companies/ADFFOODS.md) | ADFFOODS | D 29 | 53 | 61 | 25 | 48 | 0 | 0 | a new product selling; a new chief financial officer; rising selling prices | 9 |
-| [ADOR WELDING LTD](companies/ADOR.md) | ADOR | E 20 | 32 | 39 | 25 | 15 | 10 | 0 | a new chief financial officer | 5 |
-| [ADVAIT ENRGY TRANSITION L](companies/ADVAIT.md) | ADVAIT | D 31 | 24 | 34 | 0 | 14 | 11 | 100 | nothing new found | 7 |
-| [Advanced Enzyme Tech Ltd.](companies/ADVENZYMES.md) | ADVENZYMES | E 23 | 28 | 35 | 0 | 25 | 8 | 40 | nothing new found | 10 |
-| [Aegis Logistics Ltd.](companies/AEGISLOG.md) | AEGISLOG | E 17 | 31 | 4 | 0 | 50 | 0 | 0 | rising selling prices | 10 |
-| [Aegis Vopak Terminals Ltd.](companies/AEGISVOPAK.md) | AEGISVOPAK | C 42 | 35 | 20 | 0 | 50 | 27 | 100 | rising selling prices | 9 |
-| [Aequs Ltd.](companies/AEQUS.md) | AEQUS | D 37 | 33 | 45 | 25 | 0 | 13 | 100 | a new product selling; a new chief financial officer | 9 |
-| [AEROFLEX INDUSTRIES LTD](companies/AEROFLEX.md) | AEROFLEX | D 34 | 38 | 45 | 25 | 28 | 0 | 91 | a new product selling; a new chief financial officer | 6 |
-| [AMIR CHAND JAG KUM (E) L](companies/AEROPLANE.md) | AEROPLANE | D 36 | 14 | 0 | 0 | 23 | 44 | 100 | nothing new found | 4 |
-| [Aether Industries Ltd.](companies/AETHER.md) | AETHER | C 41 | 52 | 63 | 0 | 55 | 0 | 83 | a new product selling; rising selling prices | 10 |
-| [Afcons Infrastructure Ltd.](companies/AFCONS.md) | AFCONS | D 33 | 33 | 0 | 50 | 12 | 0 | 99 | an appointment to the chief executive's seat | 10 |
-| [Affle 3i Ltd.](companies/AFFLE.md) | AFFLE | D 31 | 39 | 36 | 50 | 4 | 0 | 64 | an appointment to the chief executive's seat | 8 |
-| [Dr. Agarwal's Health Care Ltd.](companies/AGARWALEYE.md) | AGARWALEYE | D 39 | 29 | 7 | 0 | 46 | 25 | 100 | rising selling prices | 9 |
-| [AGI GREENPAC LIMITED](companies/AGI.md) | AGI | E 24 | 43 | 21 | 50 | 40 | 0 | 0 | an appointment to the chief executive's seat; a supply shortage | 6 |
-| [AGI INFRA LIMITED](companies/AGIIL.md) | AGIIL | E 19 | 35 | 51 | 0 | 16 | 0 | 0 | a new product selling | 5 |
-| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | D 31 | 30 | 37 | 25 | 8 | 0 | 100 | a new chief financial officer | 10 |
-| [Ahluwalia Contracts (India) Ltd.](companies/AHLUCONT.md) | AHLUCONT | E 7 | 8 | 5 | 0 | 12 | 7 | 0 | nothing new found | 10 |
-| [AIA Engineering Ltd.](companies/AIAENG.md) | AIAENG | E 22 | 40 | 8 | 40 | 48 | 0 | 0 | a new chairman; rising selling prices | 10 |
-| [Authum Investment & Infrastructure Ltd.](companies/AIIL.md) | AIIL | E 17 | 26 | 4 | 40 | 3 | 9 | 0 | a new chairman | 1 |
-| [Ajanta Pharmaceuticals Ltd.](companies/AJANTPHARM.md) | AJANTPHARM | E 9 | 5 | 0 | 0 | 8 | 20 | 0 | nothing new found | 5 |
-| [AJAX ENGINEERING LIMITED](companies/AJAXENGG.md) | AJAXENGG | B 59 | 59 | 6 | 25 | 87 | 38 | 100 | a new chief financial officer; rising selling prices | 10 |
-| [AJMERA REALTY & INF I LTD](companies/AJMERA.md) | AJMERA | E 19 | 22 | 30 | 0 | 16 | 21 | 0 | nothing new found | 10 |
-| [Akums Drugs and Pharmaceuticals Ltd.](companies/AKUMS.md) | AKUMS | C 45 | 30 | 41 | 0 | 23 | 45 | 98 | a new product selling | 11 |
-| [ALEMBIC LIMITED](companies/ALEMBICLTD.md) | ALEMBICLTD | C 42 | 64 | 0 | 100 | 16 | 22 | 0 | a new chief executive | 1 |
-| [ALGOQUANT FINTECH LIMITED](companies/ALGOQUANT.md) | ALGOQUANT | E 18 | 5 | 2 | 0 | 8 | 0 | 100 | nothing new found | 1 |
-| [Alivus Life Sciences Ltd.](companies/ALIVUS.md) | ALIVUS | D 32 | 37 | 58 | 0 | 8 | 0 | 78 | a new product selling | 10 |
-| [Alkem Laboratories Ltd.](companies/ALKEM.md) | ALKEM | D 38 | 51 | 59 | 50 | 23 | 14 | 34 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [Alkyl Amines Chemicals Ltd.](companies/ALKYLAMINE.md) | ALKYLAMINE | D 29 | 53 | 51 | 50 | 55 | 0 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 3 |
-| [Alok Industries Ltd.](companies/ALOKINDS.md) | ALOKINDS | E 20 | 29 | 0 | 25 | 38 | 12 | 0 | a new chief financial officer | 1 |
-| [AMAGI MEDIA LABS LIMITED](companies/AMAGI.md) | AMAGI | C 45 | 44 | 72 | 0 | 4 | 17 | 100 | a new product selling | 10 |
-| [Amber Enterprises India Ltd.](companies/AMBER.md) | AMBER | D 37 | 52 | 40 | 0 | 70 | 0 | 53 | a new product selling; rising selling prices | 11 |
-| [Ambuja Cements Ltd.](companies/AMBUJACEM.md) | AMBUJACEM | E 19 | 35 | 2 | 25 | 48 | 0 | 0 | a new chief financial officer; rising selling prices | 9 |
-| [Anand Rathi Wealth Ltd.](companies/ANANDRATHI.md) | ANANDRATHI | D 32 | 17 | 29 | 0 | 0 | 36 | 80 | nothing new found | 9 |
-| [Anant Raj Ltd.](companies/ANANTRAJ.md) | ANANTRAJ | E 10 | 15 | 18 | 0 | 16 | 7 | 0 | nothing new found | 6 |
-| [Angel One Ltd.](companies/ANGELONE.md) | ANGELONE | C 42 | 36 | 23 | 50 | 0 | 40 | 72 | an appointment to the chief executive's seat | 11 |
-| [ANTELOPUS SELAN ENRGY LTD](companies/ANTELOPUS.md) | ANTELOPUS | E 0 | 0 | 0 | 0 | 0 | 0 | 0 | nothing new found | 3 |
-| [Anthem Biosciences Ltd.](companies/ANTHEM.md) | ANTHEM | D 33 | 21 | 35 | 0 | 0 | 22 | 100 | nothing new found | 10 |
-| [The Anup Engineering Ltd.](companies/ANUP.md) | ANUP | D 27 | 26 | 0 | 40 | 9 | 10 | 61 | a new chairman | 10 |
-| [Anupam Rasayan India Ltd.](companies/ANURAS.md) | ANURAS | C 44 | 42 | 35 | 0 | 55 | 34 | 75 | rising selling prices | 10 |
-| [Apar Industries Ltd.](companies/APARINDS.md) | APARINDS | E 21 | 37 | 46 | 0 | 39 | 0 | 0 | a new product selling | 9 |
-| [APCOTEX INDUSTRIES LIMITE](companies/APCOTEXIND.md) | APCOTEXIND | E 21 | 38 | 12 | 25 | 50 | 0 | 0 | a new chief financial officer; rising selling prices | 10 |
-| [APL Apollo Tubes Ltd.](companies/APLAPOLLO.md) | APLAPOLLO | D 32 | 59 | 19 | 70 | 55 | 0 | 0 | an open offer for the company's shares; rising selling prices | 9 |
-| [Alembic Pharmaceuticals Ltd.](companies/APLLTD.md) | APLLTD | B 57 | 83 | 89 | 100 | 8 | 36 | 0 | a new product selling; a new chief executive | 10 |
-| [Apollo Micro Systems Ltd.](companies/APOLLO.md) | APOLLO | E 16 | 6 | 10 | 0 | 0 | 15 | 52 | nothing new found | 11 |
-| [Apollo Hospitals Enterprise Ltd.](companies/APOLLOHOSP.md) | APOLLOHOSP | E 21 | 13 | 0 | 0 | 21 | 45 | 0 | nothing new found | 10 |
-| [APOLLO PIPES LIMITED](companies/APOLLOPIPE.md) | APOLLOPIPE | D 34 | 44 | 47 | 40 | 36 | 0 | 66 | a new product selling; a new chairman | 9 |
-| [Apollo Tyres Ltd.](companies/APOLLOTYRE.md) | APOLLOTYRE | D 30 | 42 | 20 | 25 | 54 | 22 | 0 | a new chief financial officer; rising selling prices | 10 |
-| [Aptus Value Housing Finance India Ltd.](companies/APTUS.md) | APTUS | E 20 | 15 | 0 | 25 | 0 | 0 | 78 | a new chief financial officer | 10 |
-| [ASSET RECONSTRUC CO (I) L](companies/ARCIL.md) | ARCIL | E 24 | 8 | 14 | 0 | 0 | 16 | 100 | nothing new found | 2 |
-| [Amara Raja Energy & Mobility Ltd.](companies/ARE&M.md) | ARE&M | E 20 | 31 | 8 | 0 | 48 | 10 | 0 | rising selling prices | 10 |
-| [ARKADE DEVELOPERS LIMITED](companies/ARKADE.md) | ARKADE | E 22 | 14 | 16 | 0 | 16 | 0 | 99 | nothing new found | 9 |
-| [ARMAN FIN SERV LTD](companies/ARMANFIN.md) | ARMANFIN | D 30 | 40 | 40 | 50 | 3 | 6 | 39 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [ANAND RATHI SH N STK BR L](companies/ARSSBL.md) | ARSSBL | D 26 | 20 | 33 | 0 | 0 | 0 | 100 | nothing new found | 9 |
-| [ARTEMIS MED SERVICE LTD](companies/ARTEMISMED.md) | ARTEMISMED | E 24 | 14 | 3 | 0 | 21 | 22 | 67 | nothing new found | 10 |
-| [Arvind Ltd.](companies/ARVIND.md) | ARVIND | E 25 | 34 | 0 | 50 | 18 | 19 | 0 | an appointment to the chief executive's seat | 10 |
-| [Arvind Fashions Ltd.](companies/ARVINDFASN.md) | ARVINDFASN | C 42 | 56 | 19 | 0 | 85 | 6 | 62 | rising selling prices | 10 |
-| [ARVIND SMARTSPACES LTD](companies/ARVSMART.md) | ARVSMART | C 53 | 75 | 24 | 100 | 44 | 24 | 32 | a new chief executive; rising selling prices | 10 |
-| [Asahi India Glass Ltd.](companies/ASAHIINDIA.md) | ASAHIINDIA | B 60 | 54 | 78 | 0 | 27 | 100 | 0 | a new product selling | 1 |
-| [Ashapura Minechem Ltd.](companies/ASHAPURMIN.md) | ASHAPURMIN | E 22 | 41 | 27 | 50 | 27 | 0 | 0 | an appointment to the chief executive's seat | 6 |
-| [ASHIANA HOUSING LTD](companies/ASHIANA.md) | ASHIANA | E 24 | 35 | 32 | 0 | 44 | 16 | 0 | rising selling prices | 10 |
-| [Ashoka Buildcon Ltd.](companies/ASHOKA.md) | ASHOKA | E 2 | 3 | 4 | 0 | 4 | 0 | 0 | nothing new found | 8 |
-| [Ashok Leyland Ltd.](companies/ASHOKLEY.md) | ASHOKLEY | D 34 | 62 | 82 | 0 | 50 | 0 | 0 | a new product selling; rising selling prices | 6 |
-| [ASIAN ENERGY SERVICES LTD](companies/ASIANENE.md) | ASIANENE | E 0 | 0 | 0 | 0 | 0 | 0 | 0 | nothing new found | 8 |
-| [ASIAN HOTELS (NORTH) LTD](companies/ASIANHOTNR.md) | ASIANHOTNR | E 23 | 36 | 0 | 40 | 42 | 13 | 0 | a new chairman; rising selling prices | 1 |
-| [Asian Paints Ltd.](companies/ASIANPAINT.md) | ASIANPAINT | D 36 | 55 | 23 | 40 | 70 | 19 | 0 | a new chairman; rising selling prices | 11 |
-| [ASK Automotive Ltd.](companies/ASKAUTOLTD.md) | ASKAUTOLTD | C 42 | 39 | 52 | 0 | 33 | 22 | 93 | a new product selling | 9 |
-| [Aster DM Quality Care Ltd.](companies/ASTERDM.md) | ASTERDM | D 39 | 35 | 0 | 50 | 21 | 37 | 53 | an appointment to the chief executive's seat | 11 |
-| [Astral Ltd.](companies/ASTRAL.md) | ASTRAL | E 12 | 21 | 0 | 0 | 36 | 0 | 0 | nothing new found | 8 |
-| [Astra Microwave Products Ltd.](companies/ASTRAMICRO.md) | ASTRAMICRO | C 44 | 67 | 30 | 100 | 0 | 22 | 0 | a new chief executive | 10 |
-| [ASTRAZENECA PHARMA IND LT](companies/ASTRAZEN.md) | ASTRAZEN | C 47 | 80 | 75 | 100 | 8 | 9 | 0 | a new product selling; a new chief executive | 1 |
-| [Adani Total Gas Ltd.](companies/ATGL.md) | ATGL | C 44 | 64 | 0 | 100 | 16 | 0 | 59 | a new chief executive | 5 |
-| [Ather Energy Ltd.](companies/ATHERENERG.md) | ATHERENERG | B+ 71 | 85 | 100 | 0 | 100 | 30 | 100 | a new product selling; rising selling prices | 10 |
-| [Atlanta Electricals Ltd.](companies/ATLANTAELE.md) | ATLANTAELE | D 27 | 22 | 28 | 0 | 21 | 0 | 100 | nothing new found | 9 |
-| [Atul Ltd.](companies/ATUL.md) | ATUL | E 24 | 44 | 56 | 0 | 44 | 0 | 0 | a new product selling; rising selling prices | 1 |
-| [AU Small Finance Bank Ltd.](companies/AUBANK.md) | AUBANK | D 27 | 31 | 41 | 25 | 0 | 9 | 48 | a new product selling; a new chief financial officer | 9 |
-| [AUGMONT ENTERPRISES LTD](companies/AUGMONT.md) | AUGMONT | E 18 | 5 | 9 | 0 | 0 | 0 | 100 | nothing new found | 3 |
-| [Aurionpro Solution Ltd.](companies/AURIONPRO.md) | AURIONPRO | E 22 | 35 | 53 | 0 | 11 | 12 | 0 | a new product selling | 9 |
-| [Aurobindo Pharma Ltd.](companies/AUROPHARMA.md) | AUROPHARMA | D 34 | 42 | 66 | 0 | 8 | 36 | 0 | a new product selling | 10 |
-| [AURUM PROPTECH LIMITED](companies/AURUM.md) | AURUM | E 12 | 13 | 8 | 0 | 19 | 0 | 32 | nothing new found | 9 |
-| [AUTOMOTIVE AXLES LIMITED](companies/AUTOAXLES.md) | AUTOAXLES | D 37 | 61 | 81 | 25 | 35 | 10 | 0 | a new product selling; a new chief financial officer | 5 |
-| [Avalon Technologies Ltd.](companies/AVALON.md) | AVALON | E 18 | 8 | 0 | 0 | 14 | 0 | 89 | nothing new found | 10 |
-| [AVANTEL LIMITED](companies/AVANTEL.md) | AVANTEL | E 5 | 8 | 14 | 0 | 0 | 0 | 0 | nothing new found | 1 |
-| [Avanti Feeds Ltd.](companies/AVANTIFEED.md) | AVANTIFEED | D 28 | 37 | 6 | 25 | 50 | 12 | 29 | a new chief financial officer; rising selling prices | 10 |
-| [Aditya Vision Ltd.](companies/AVL.md) | AVL | D 33 | 60 | 16 | 25 | 85 | 0 | 0 | a new chief financial officer; rising selling prices | 10 |
-| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | B 61 | 79 | 33 | 100 | 56 | 11 | 96 | a new chief executive; rising selling prices | 10 |
-| [AWL Agri Business Ltd.](companies/AWL.md) | AWL | D 40 | 51 | 52 | 50 | 48 | 0 | 81 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 9 |
-| [Axis Bank Ltd.](companies/AXISBANK.md) | AXISBANK | E 22 | 15 | 0 | 25 | 0 | 45 | 0 | a new chief financial officer | 9 |
-| [AXISCADES Technologies Ltd.](companies/AXISCADES.md) | AXISCADES | C 40 | 74 | 54 | 100 | 0 | 0 | 0 | a new product selling; a new chief executive | 11 |
-| [AYE FINANCE LIMITED](companies/AYE.md) | AYE | E 24 | 17 | 5 | 25 | 3 | 0 | 100 | a new chief financial officer | 8 |
-| [AYM SYNTEX LIMITED](companies/AYMSYNTEX.md) | AYMSYNTEX | E 17 | 23 | 0 | 0 | 38 | 0 | 31 | nothing new found | 1 |
-| [Azad Engineering Ltd.](companies/AZAD.md) | AZAD | E 20 | 10 | 7 | 0 | 14 | 0 | 94 | nothing new found | 9 |
-| [Bajaj Auto Ltd.](companies/BAJAJ-AUTO.md) | BAJAJ-AUTO | C 44 | 71 | 48 | 50 | 85 | 17 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 6 |
-| [BAJAJ CONSUMER CARE LTD](companies/BAJAJCON.md) | BAJAJCON | D 33 | 60 | 39 | 50 | 70 | 0 | 0 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [Bajaj Electricals Ltd](companies/BAJAJELEC.md) | BAJAJELEC | C 49 | 90 | 30 | 100 | 100 | 0 | 0 | a new chief executive; rising selling prices | 5 |
-| [Bajaj Finserv Ltd.](companies/BAJAJFINSV.md) | BAJAJFINSV | E 19 | 26 | 10 | 25 | 30 | 16 | 0 | a new chief financial officer | 10 |
-| [Bajaj Housing Finance Ltd.](companies/BAJAJHFL.md) | BAJAJHFL | E 19 | 0 | 0 | 0 | 0 | 14 | 98 | nothing new found | 10 |
-| [BAJAJ HINDUSTHAN SUGAR LT](companies/BAJAJHIND.md) | BAJAJHIND | E 22 | 39 | 0 | 0 | 66 | 0 | 0 | rising selling prices | 1 |
-| [Bajaj Holdings & Investment Ltd.](companies/BAJAJHLDNG.md) | BAJAJHLDNG | E 10 | 8 | 0 | 0 | 13 | 20 | 0 | nothing new found | 1 |
-| [BAJEL PROJECTS LIMITED](companies/BAJEL.md) | BAJEL | E 24 | 18 | 0 | 25 | 14 | 0 | 93 | a new chief financial officer | 3 |
-| [Bajaj Finance Ltd.](companies/BAJFINANCE.md) | BAJFINANCE | E 11 | 8 | 12 | 0 | 3 | 21 | 0 | nothing new found | 10 |
-| [Balaji Amines Ltd.](companies/BALAMINES.md) | BALAMINES | E 22 | 40 | 49 | 0 | 40 | 0 | 0 | a new product selling; a supply shortage | 8 |
-| [Balkrishna Industries Ltd.](companies/BALKRISIND.md) | BALKRISIND | D 31 | 48 | 45 | 25 | 54 | 16 | 0 | a new product selling; a new chief financial officer; rising selling prices | 6 |
-| [BALMER LAWRIE & CO LTD](companies/BALMLAWRIE.md) | BALMLAWRIE | E 18 | 33 | 33 | 0 | 42 | 0 | 0 | a supply shortage | 1 |
-| [Balrampur Chini Mills Ltd.](companies/BALRAMCHIN.md) | BALRAMCHIN | E 24 | 43 | 25 | 0 | 62 | 0 | 0 | rising selling prices | 11 |
-| [Balu Forge Industries Ltd.](companies/BALUFORGE.md) | BALUFORGE | E 25 | 37 | 37 | 25 | 40 | 14 | 0 | a new chief financial officer; a supply shortage | 2 |
-| [BANNARI AMMAN SUGARS LTD](companies/BANARISUG.md) | BANARISUG | E 13 | 24 | 0 | 0 | 40 | 0 | 0 | a supply shortage | 1 |
-| [Banco Products (India) Ltd.](companies/BANCOINDIA.md) | BANCOINDIA | E 22 | 27 | 27 | 25 | 27 | 24 | 0 | a new chief financial officer | 1 |
-| [Bandhan Bank Ltd.](companies/BANDHANBNK.md) | BANDHANBNK | E 13 | 10 | 16 | 0 | 0 | 0 | 54 | nothing new found | 9 |
-| [Bank of Baroda](companies/BANKBARODA.md) | BANKBARODA | E 7 | 0 | 0 | 0 | 0 | 22 | 0 | nothing new found | 5 |
-| [Bank of India](companies/BANKINDIA.md) | BANKINDIA | E 18 | 20 | 21 | 25 | 0 | 22 | 0 | a new chief financial officer | 9 |
-| [BANSAL WIRE INDUSTRIES L](companies/BANSALWIRE.md) | BANSALWIRE | C 43 | 52 | 69 | 0 | 43 | 0 | 97 | a new product selling; rising selling prices | 10 |
-| [BASF INDIA LTD](companies/BASF.md) | BASF | E 23 | 42 | 37 | 0 | 55 | 0 | 0 | rising selling prices | 7 |
-| [Bata India Ltd.](companies/BATAINDIA.md) | BATAINDIA | C 48 | 81 | 20 | 100 | 70 | 11 | 0 | a new chief executive; rising selling prices | 9 |
-| [Bayer Cropscience Ltd.](companies/BAYERCROP.md) | BAYERCROP | D 34 | 55 | 0 | 0 | 91 | 12 | 0 | nothing new found | 0 |
-| [BHARAT BIJLEE LTD](companies/BBL.md) | BBL | E 14 | 19 | 8 | 0 | 29 | 11 | 0 | nothing new found | 1 |
-| [Black Box Ltd.](companies/BBOX.md) | BBOX | E 8 | 2 | 0 | 0 | 4 | 22 | 0 | nothing new found | 10 |
-| [Bombay Burmah Trading Corporation Ltd.](companies/BBTC.md) | BBTC | E 23 | 39 | 0 | 25 | 55 | 6 | 0 | a new chief financial officer; rising selling prices | 1 |
-| [BRIGHTCOM GROUP LIMITED](companies/BCG.md) | BCG | D 27 | 36 | 59 | 0 | 4 | 7 | 29 | a new product selling | 2 |
-| [Bharat Dynamics Ltd.](companies/BDL.md) | BDL | C 45 | 60 | 0 | 100 | 0 | 12 | 54 | a new chief executive | 3 |
-| [Mrs. Bectors Food Specialities Ltd.](companies/BECTORFOOD.md) | BECTORFOOD | C 46 | 63 | 51 | 25 | 77 | 0 | 74 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [Bharat Electronics Ltd.](companies/BEL.md) | BEL | E 8 | 4 | 6 | 0 | 0 | 20 | 0 | nothing new found | 5 |
-| [Belrise Industries Ltd.](companies/BELRISE.md) | BELRISE | D 31 | 29 | 33 | 0 | 35 | 0 | 100 | nothing new found | 10 |
-| [BEML Ltd.](companies/BEML.md) | BEML | D 30 | 41 | 45 | 25 | 40 | 24 | 0 | a new product selling; a new chief financial officer; a supply shortage | 8 |
-| [BHANSALI ENG. POLYMERS LT](companies/BEPL.md) | BEPL | E 19 | 27 | 33 | 0 | 27 | 14 | 0 | nothing new found | 4 |
-| [Berger Paints India Ltd.](companies/BERGEPAINT.md) | BERGEPAINT | D 34 | 59 | 28 | 50 | 70 | 4 | 0 | an appointment to the chief executive's seat; rising selling prices | 9 |
-| [BETA DRUGS LIMITED](companies/BETA.md) | BETA | C 46 | 57 | 86 | 0 | 23 | 0 | 97 | a new product selling | 7 |
-| [BF INVESTMENT LIMITED](companies/BFINVEST.md) | BFINVEST | E 5 | 9 | 4 | 0 | 13 | 0 | 0 | nothing new found | 1 |
-| [BF UTILITIES LIMITED](companies/BFUTILITIE.md) | BFUTILITIE | E 3 | 0 | 0 | 0 | 0 | 9 | 0 | nothing new found | 1 |
-| [BGR ENERGY SYSTEMS LTD](companies/BGRENERGY.md) | BGRENERGY | E 14 | 16 | 0 | 25 | 4 | 18 | 0 | a new chief financial officer | 1 |
-| [BHAGIRADHA CHEM & INDS L](companies/BHAGCHEM.md) | BHAGCHEM | D 30 | 54 | 61 | 25 | 55 | 0 | 0 | a new product selling; a new chief financial officer; rising selling prices | 1 |
-| [BHAGERIA INDUSTRIES LTD](companies/BHAGERIA.md) | BHAGERIA | D 29 | 43 | 60 | 0 | 27 | 0 | 36 | a new product selling | 1 |
-| [BHARAT COKING COAL LTD](companies/BHARATCOAL.md) | BHARATCOAL | E 24 | 17 | 0 | 25 | 8 | 0 | 100 | a new chief financial officer | 1 |
-| [Bharat Forge Ltd.](companies/BHARATFORG.md) | BHARATFORG | D 28 | 41 | 56 | 0 | 27 | 17 | 0 | a new product selling | 10 |
-| [BHARAT RASAYAN LTD](companies/BHARATRAS.md) | BHARATRAS | E 17 | 30 | 24 | 0 | 40 | 0 | 0 | a supply shortage | 1 |
-| [Bharti Airtel Ltd.](companies/BHARTIARTL.md) | BHARTIARTL | E 18 | 23 | 33 | 0 | 15 | 16 | 0 | nothing new found | 6 |
-| [Bharti Hexacom Ltd.](companies/BHARTIHEXA.md) | BHARTIHEXA | C 49 | 64 | 0 | 100 | 15 | 0 | 96 | a new chief executive | 6 |
-| [Bharat Heavy Electricals Ltd.](companies/BHEL.md) | BHEL | E 14 | 14 | 6 | 0 | 21 | 22 | 0 | nothing new found | 1 |
-| [Bikaji Foods International Ltd.](companies/BIKAJI.md) | BIKAJI | D 34 | 39 | 26 | 0 | 54 | 0 | 86 | rising selling prices | 10 |
-| [Biocon Ltd.](companies/BIOCON.md) | BIOCON | C 43 | 70 | 34 | 100 | 8 | 16 | 0 | a new chief executive | 10 |
-| [Birla Corporation Ltd.](companies/BIRLACORPN.md) | BIRLACORPN | E 21 | 34 | 6 | 0 | 55 | 6 | 0 | rising selling prices | 6 |
-| [Blackbuck Ltd.](companies/BLACKBUCK.md) | BLACKBUCK | D 30 | 27 | 46 | 0 | 0 | 0 | 100 | a new product selling | 9 |
-| [BEHARI LAL ENGINEERING L](companies/BLEL.md) | BLEL | D 32 | 31 | 23 | 0 | 43 | 0 | 100 | rising selling prices | 3 |
-| [BLISS GVS PHARMA LTD](companies/BLISSGVS.md) | BLISSGVS | C 47 | 71 | 40 | 100 | 8 | 27 | 0 | a new chief executive | 1 |
-| [BLS International Services Ltd.](companies/BLS.md) | BLS | D 26 | 30 | 0 | 50 | 0 | 14 | 39 | an appointment to the chief executive's seat | 10 |
-| [BLS E-SERVICES LIMITED](companies/BLSE.md) | BLSE | D 32 | 19 | 30 | 0 | 4 | 26 | 94 | nothing new found | 6 |
-| [Blue Dart Express Ltd.](companies/BLUEDART.md) | BLUEDART | C 49 | 89 | 50 | 100 | 84 | 0 | 0 | a new product selling; a new chief executive; rising selling prices | 9 |
-| [Blue Jet Healthcare Ltd.](companies/BLUEJET.md) | BLUEJET | C 47 | 55 | 76 | 0 | 37 | 9 | 93 | a new product selling | 9 |
-| [Blue Star Ltd.](companies/BLUESTARCO.md) | BLUESTARCO | C 49 | 78 | 34 | 50 | 100 | 20 | 0 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [BlueStone Jewellery and Lifestyle Ltd.](companies/BLUESTONE.md) | BLUESTONE | E 20 | 9 | 6 | 0 | 12 | 0 | 100 | nothing new found | 10 |
-| [BLUSPRING ENTERPRISES LTD](companies/BLUSPRING.md) | BLUSPRING | E 21 | 12 | 8 | 0 | 16 | 0 | 100 | nothing new found | 10 |
-| [BODAL CHEMICALS LTD](companies/BODALCHEM.md) | BODALCHEM | E 18 | 32 | 30 | 0 | 42 | 0 | 0 | rising selling prices | 6 |
-| [BOMBAY DYEING & MFG. CO L](companies/BOMDYEING.md) | BOMDYEING | E 21 | 35 | 8 | 25 | 45 | 8 | 0 | a new chief financial officer; rising selling prices | 1 |
-| [BOROSIL LIMITED](companies/BOROLTD.md) | BOROLTD | C 49 | 60 | 17 | 50 | 75 | 16 | 71 | an appointment to the chief executive's seat; rising selling prices | 11 |
-| [Borosil Renewables Ltd.](companies/BORORENEW.md) | BORORENEW | E 16 | 9 | 5 | 0 | 12 | 9 | 55 | nothing new found | 10 |
-| [BOSCH HOME COMFRT IND LTD](companies/BOSCH-HCIL.md) | BOSCH-HCIL | D 34 | 54 | 15 | 70 | 40 | 14 | 0 | an open offer for the company's shares; a supply shortage | 1 |
-| [Bosch Ltd.](companies/BOSCHLTD.md) | BOSCHLTD | C 44 | 26 | 28 | 25 | 20 | 100 | 0 | a new chief financial officer | 11 |
-| [Bharat Petroleum Corporation Ltd.](companies/BPCL.md) | BPCL | E 13 | 18 | 22 | 0 | 16 | 11 | 0 | nothing new found | 8 |
-| [Brigade Enterprises Ltd.](companies/BRIGADE.md) | BRIGADE | D 27 | 38 | 30 | 25 | 44 | 19 | 0 | a new chief financial officer; rising selling prices | 9 |
-| [BRIGADE HOTEL VENTURE LTD](companies/BRIGHOTEL.md) | BRIGHOTEL | C 43 | 42 | 0 | 50 | 50 | 14 | 100 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [Britannia Industries Ltd.](companies/BRITANNIA.md) | BRITANNIA | C 44 | 76 | 17 | 100 | 54 | 6 | 0 | a new chief executive; rising selling prices | 10 |
-| [BSE Ltd.](companies/BSE.md) | BSE | D 40 | 52 | 86 | 0 | 0 | 16 | 44 | a new product selling | 10 |
-| [Birlasoft Ltd.](companies/BSOFT.md) | BSOFT | D 34 | 61 | 3 | 100 | 3 | 0 | 0 | a new chief executive | 10 |
-| [SHANKARA BUILDPRO LIMITED](companies/BUILDPRO.md) | BUILDPRO | B 57 | 77 | 22 | 100 | 55 | 0 | 100 | a new chief executive; rising selling prices | 9 |
-| [CAMLIN FINE SCIENCES LTD](companies/CAMLINFINE.md) | CAMLINFINE | D 32 | 51 | 17 | 25 | 70 | 0 | 27 | a new chief financial officer; rising selling prices | 10 |
-| [Campus Activewear Ltd.](companies/CAMPUS.md) | CAMPUS | B 58 | 77 | 52 | 25 | 100 | 12 | 83 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [Computer Age Management Services Ltd.](companies/CAMS.md) | CAMS | D 38 | 42 | 50 | 50 | 0 | 12 | 72 | a new product; an appointment to the chief executive's seat | 9 |
-| [Canara Bank](companies/CANBK.md) | CANBK | D 37 | 61 | 4 | 100 | 0 | 10 | 0 | a new chief executive | 9 |
-| [Can Fin Homes Ltd.](companies/CANFINHOME.md) | CANFINHOME | E 15 | 17 | 7 | 25 | 0 | 19 | 0 | a new chief financial officer | 9 |
-| [Canara HSBC Life Insurance Company Ltd.](companies/CANHLIFE.md) | CANHLIFE | D 27 | 17 | 7 | 25 | 0 | 9 | 100 | a new chief financial officer | 9 |
-| [CANTABIL RETAIL LTD](companies/CANTABIL.md) | CANTABIL | D 25 | 35 | 4 | 50 | 18 | 20 | 0 | an appointment to the chief executive's seat | 9 |
-| [Capillary Technologies India Ltd.](companies/CAPILLARY.md) | CAPILLARY | D 29 | 21 | 35 | 0 | 0 | 8 | 100 | nothing new found | 10 |
-| [Caplin Point Laboratories Ltd.](companies/CAPLIPOINT.md) | CAPLIPOINT | E 15 | 21 | 31 | 0 | 8 | 0 | 22 | nothing new found | 9 |
-| [Carborundum Universal Ltd.](companies/CARBORUNIV.md) | CARBORUNIV | E 21 | 28 | 21 | 25 | 31 | 17 | 0 | a new chief financial officer | 5 |
-| [CARE RATINGS LIMITED](companies/CARERATING.md) | CARERATING | E 20 | 20 | 34 | 0 | 0 | 25 | 9 | nothing new found | 2 |
-| [CARRARO INDIA LIMITED](companies/CARRARO.md) | CARRARO | D 38 | 28 | 28 | 0 | 35 | 25 | 100 | nothing new found | 10 |
-| [Cartrade Tech Ltd.](companies/CARTRADE.md) | CARTRADE | C 51 | 72 | 47 | 100 | 0 | 0 | 78 | a new product selling; a new chief executive | 9 |
-| [CARYSIL LIMITED](companies/CARYSIL.md) | CARYSIL | E 18 | 34 | 38 | 0 | 40 | 0 | 0 | a supply shortage | 10 |
-| [Castrol India Ltd.](companies/CASTROLIND.md) | CASTROLIND | B 55 | 85 | 73 | 100 | 47 | 19 | 19 | a new product selling; a new chief executive; rising selling prices | 8 |
-| [AvenuesAI Ltd.](companies/CCAVENUE.md) | CCAVENUE | C 49 | 79 | 75 | 100 | 0 | 0 | 37 | a new product selling; a new chief executive | 10 |
-| [CCL Products (I) Ltd.](companies/CCL.md) | CCL | D 26 | 40 | 22 | 25 | 50 | 14 | 0 | a new chief financial officer; rising selling prices | 6 |
-| [Central Depository Services (India) Ltd.](companies/CDSL.md) | CDSL | D 29 | 27 | 12 | 40 | 0 | 22 | 47 | a new chairman | 9 |
-| [Ceat Ltd.](companies/CEATLTD.md) | CEATLTD | E 20 | 24 | 0 | 0 | 40 | 22 | 0 | a supply shortage | 9 |
-| [CEIGALL INDIA LIMITED](companies/CEIGALL.md) | CEIGALL | B 55 | 62 | 5 | 100 | 4 | 22 | 98 | a new chief executive | 10 |
-| [Cello World Ltd.](companies/CELLO.md) | CELLO | D 29 | 28 | 23 | 0 | 38 | 0 | 93 | nothing new found | 10 |
-| [Cemindia Projects Ltd.](companies/CEMPRO.md) | CEMPRO | D 28 | 43 | 0 | 70 | 4 | 16 | 0 | an open offer for the company's shares | 9 |
-| [Central Bank of India](companies/CENTRALBK.md) | CENTRALBK | D 40 | 63 | 10 | 100 | 0 | 17 | 0 | a new chief executive | 9 |
-| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | E 17 | 20 | 19 | 25 | 0 | 22 | 0 | a new chief financial officer | 9 |
-| [Century Plyboards (India) Ltd.](companies/CENTURYPLY.md) | CENTURYPLY | D 33 | 54 | 11 | 0 | 85 | 11 | 0 | rising selling prices | 10 |
-| [Cera Sanitaryware Ltd](companies/CERA.md) | CERA | E 23 | 41 | 44 | 0 | 50 | 0 | 0 | a new product selling; rising selling prices | 9 |
-| [CESC Ltd.](companies/CESC.md) | CESC | E 9 | 12 | 0 | 0 | 20 | 8 | 0 | nothing new found | 3 |
-| [Capri Global Capital Ltd.](companies/CGCL.md) | CGCL | D 39 | 65 | 83 | 50 | 18 | 10 | 0 | a new product selling; an appointment to the chief executive's seat | 9 |
-| [CG Power and Industrial Solutions Ltd.](companies/CGPOWER.md) | CGPOWER | E 9 | 8 | 0 | 0 | 14 | 14 | 0 | nothing new found | 5 |
-| [Chalet Hotels Ltd.](companies/CHALET.md) | CHALET | B 58 | 75 | 14 | 100 | 50 | 25 | 61 | a new chief executive; a supply shortage | 10 |
-| [Chambal Fertilizers & Chemicals Ltd.](companies/CHAMBLFERT.md) | CHAMBLFERT | E 25 | 45 | 27 | 50 | 45 | 0 | 0 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [CHEMPLAST SANMAR LIMITED](companies/CHEMPLASTS.md) | CHEMPLASTS | B 63 | 83 | 61 | 50 | 100 | 20 | 78 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 11 |
-| [Chennai Petroleum Corporation Ltd.](companies/CHENNPETRO.md) | CHENNPETRO | E 23 | 42 | 26 | 50 | 31 | 0 | 0 | an appointment to the chief executive's seat | 2 |
-| [Choice International Ltd.](companies/CHOICEIN.md) | CHOICEIN | E 25 | 34 | 43 | 25 | 13 | 20 | 0 | a new product selling; a new chief financial officer | 8 |
-| [Cholamandalam Investment and Finance Company Ltd.](companies/CHOLAFIN.md) | CHOLAFIN | E 24 | 31 | 4 | 50 | 3 | 23 | 0 | an appointment to the chief executive's seat | 11 |
-| [Cholamandalam Financial Holdings Ltd.](companies/CHOLAHLDNG.md) | CHOLAHLDNG | E 20 | 19 | 4 | 25 | 15 | 8 | 50 | a new chief financial officer | 10 |
-| [CIE Automotive India Ltd.](companies/CIEINDIA.md) | CIEINDIA | E 12 | 15 | 13 | 0 | 20 | 12 | 0 | nothing new found | 10 |
-| [Cipla Ltd.](companies/CIPLA.md) | CIPLA | C 45 | 65 | 15 | 100 | 8 | 32 | 0 | a new chief executive | 11 |
-| [Clean Science and Technology Ltd.](companies/CLEAN.md) | CLEAN | C 45 | 60 | 39 | 50 | 70 | 0 | 77 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [CLEAN MAX ENVIRO EN SOL L](companies/CLEANMAX.md) | CLEANMAX | E 23 | 9 | 0 | 0 | 15 | 12 | 100 | nothing new found | 9 |
-| [CALIBER MINING AND LOG L](companies/CMLL.md) | CMLL | D 25 | 9 | 0 | 0 | 15 | 17 | 100 | nothing new found | 5 |
-| [CENTRAL MINE P N D INST L](companies/CMPDI.md) | CMPDI | E 20 | 3 | 0 | 0 | 4 | 12 | 100 | nothing new found | 4 |
-| [CMR GREEN TECHNOLOGIES L](companies/CMRGREEN.md) | CMRGREEN | D 32 | 32 | 36 | 25 | 25 | 0 | 100 | a new chief financial officer | 6 |
-| [CMS Info Systems Ltd.](companies/CMSINFO.md) | CMSINFO | D 29 | 25 | 3 | 0 | 41 | 10 | 80 | rising selling prices | 10 |
-| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | D 39 | 64 | 3 | 100 | 15 | 14 | 0 | a new chief executive | 1 |
-| [Cochin Shipyard Ltd.](companies/COCHINSHIP.md) | COCHINSHIP | C 40 | 60 | 0 | 100 | 0 | 0 | 48 | a new chief executive | 3 |
-| [Coforge Ltd.](companies/COFORGE.md) | COFORGE | C 51 | 70 | 100 | 40 | 3 | 39 | 0 | a new product selling; a new chairman | 10 |
-| [Cohance Lifesciences Ltd.](companies/COHANCE.md) | COHANCE | D 30 | 23 | 22 | 25 | 16 | 22 | 68 | a new chief financial officer | 10 |
-| [Colgate Palmolive (India) Ltd.](companies/COLPAL.md) | COLPAL | C 43 | 78 | 41 | 100 | 48 | 0 | 0 | a new product selling; a new chief executive; rising selling prices | 5 |
-| [Container Corporation of India Ltd.](companies/CONCOR.md) | CONCOR | E 24 | 43 | 11 | 50 | 47 | 0 | 0 | an appointment to the chief executive's seat; rising selling prices | 5 |
-| [Concord Biotech Ltd.](companies/CONCORDBIO.md) | CONCORDBIO | C 41 | 50 | 70 | 25 | 8 | 0 | 91 | a new product selling; a new chief financial officer | 10 |
-| [CONFIDENCE PETRO IND LTD.](companies/CONFIPET.md) | CONFIPET | E 15 | 10 | 0 | 0 | 16 | 0 | 63 | nothing new found | 5 |
-| [WATERWAYS LEISURE TOUR L](companies/CORDELIA.md) | CORDELIA | D 28 | 15 | 0 | 25 | 0 | 17 | 100 | a new chief financial officer | 4 |
-| [Coromandel International Ltd.](companies/COROMANDEL.md) | COROMANDEL | D 31 | 44 | 43 | 25 | 50 | 22 | 0 | a new product; a new chief financial officer; rising selling prices | 9 |
-| [CORONA Remedies Ltd.](companies/CORONA.md) | CORONA | B+ 72 | 50 | 73 | 0 | 23 | 100 | 100 | a new product selling | 10 |
-| [COSMO FIRST LIMITED](companies/COSMOFIRST.md) | COSMOFIRST | D 35 | 57 | 60 | 0 | 70 | 12 | 0 | a new product selling; rising selling prices | 10 |
-| [Aditya Infotech Ltd.](companies/CPPLUS.md) | CPPLUS | C 53 | 54 | 55 | 0 | 67 | 28 | 100 | a new product selling; rising selling prices | 10 |
-| [Craftsman Automation Ltd.](companies/CRAFTSMAN.md) | CRAFTSMAN | C 43 | 41 | 60 | 0 | 20 | 31 | 75 | a new product selling | 10 |
-| [Canara Robeco Asset Management Company Ltd.](companies/CRAMC.md) | CRAMC | D 33 | 26 | 43 | 0 | 0 | 12 | 100 | a new product selling | 9 |
-| [CreditAccess Grameen Ltd.](companies/CREDITACC.md) | CREDITACC | C 45 | 66 | 26 | 100 | 0 | 0 | 57 | a new chief executive | 9 |
-| [CRISIL Ltd.](companies/CRISIL.md) | CRISIL | E 23 | 42 | 47 | 50 | 0 | 0 | 0 | a new product selling; an appointment to the chief executive's seat | 6 |
-| [Crizac Ltd.](companies/CRIZAC.md) | CRIZAC | D 34 | 35 | 7 | 40 | 40 | 0 | 100 | a new chairman; a supply shortage | 9 |
-| [Crompton Greaves Consumer Electricals Ltd.](companies/CROMPTON.md) | CROMPTON | C 50 | 77 | 69 | 0 | 100 | 5 | 38 | a new product selling; rising selling prices | 10 |
-| [CSB Bank Ltd.](companies/CSBBANK.md) | CSBBANK | D 28 | 33 | 36 | 40 | 0 | 0 | 66 | a new chairman | 10 |
-| [City Union Bank Ltd.](companies/CUB.md) | CUB | E 18 | 33 | 13 | 50 | 0 | 0 | 0 | an appointment to the chief executive's seat | 9 |
-| [Cummins India Ltd.](companies/CUMMINSIND.md) | CUMMINSIND | C 42 | 71 | 11 | 100 | 39 | 10 | 0 | a new chief executive | 8 |
-| [Cupid Ltd.](companies/CUPID.md) | CUPID | D 36 | 41 | 51 | 0 | 44 | 22 | 41 | a new product selling; a supply shortage | 1 |
-| [Cyient Ltd.](companies/CYIENT.md) | CYIENT | B 57 | 82 | 78 | 100 | 19 | 40 | 0 | a new product selling; a new chief executive | 12 |
-| [CYIENT DLM LIMITED](companies/CYIENTDLM.md) | CYIENTDLM | C 55 | 69 | 37 | 100 | 0 | 10 | 90 | a new chief executive | 9 |
-| [Dabur India Ltd.](companies/DABUR.md) | DABUR | C 42 | 67 | 30 | 0 | 100 | 17 | 0 | rising selling prices | 9 |
-| [Dalmia Bharat Ltd.](companies/DALBHARAT.md) | DALBHARAT | D 36 | 49 | 6 | 25 | 70 | 0 | 61 | a new chief financial officer; rising selling prices | 5 |
-| [DALMIA BHARAT SUG IN LTD](companies/DALMIASUG.md) | DALMIASUG | D 39 | 51 | 7 | 50 | 62 | 38 | 0 | an appointment to the chief executive's seat; rising selling prices | 1 |
-| [Datamatics Global Services Ltd.](companies/DATAMATICS.md) | DATAMATICS | E 9 | 16 | 24 | 0 | 4 | 0 | 0 | nothing new found | 9 |
-| [Data Patterns (India) Ltd.](companies/DATAPATTNS.md) | DATAPATTNS | D 30 | 33 | 13 | 50 | 0 | 0 | 80 | an appointment to the chief executive's seat | 10 |
-| [D.B.CORP LTD](companies/DBCORP.md) | DBCORP | E 10 | 18 | 14 | 0 | 25 | 0 | 0 | nothing new found | 5 |
-| [Dilip Buildcon Ltd.](companies/DBL.md) | DBL | E 10 | 3 | 0 | 0 | 4 | 7 | 40 | nothing new found | 10 |
-| [VALOR ESTATE Ltd.](companies/DBREALTY.md) | DBREALTY | E 10 | 18 | 5 | 0 | 28 | 0 | 0 | nothing new found | 1 |
-| [DISHMAN CARBO AMCIS LTD](companies/DCAL.md) | DCAL | C 43 | 64 | 11 | 100 | 8 | 0 | 49 | a new chief executive | 10 |
-| [DCB Bank Ltd.](companies/DCBBANK.md) | DCBBANK | E 5 | 3 | 4 | 0 | 0 | 11 | 0 | nothing new found | 9 |
-| [DCM Shriram Ltd.](companies/DCMSHRIRAM.md) | DCMSHRIRAM | E 18 | 33 | 46 | 0 | 22 | 0 | 0 | a new product selling | 9 |
-| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | E 24 | 15 | 0 | 25 | 0 | 8 | 86 | a new chief financial officer | 5 |
-| [DDEV PLASTIKS IND LTD](companies/DDEVPLSTIK.md) | DDEVPLSTIK | C 47 | 58 | 30 | 0 | 85 | 0 | 100 | rising selling prices | 11 |
-| [DEE DEVELOPMENT ENG LTD](companies/DEEDEV.md) | DEEDEV | D 29 | 26 | 0 | 40 | 9 | 0 | 97 | a new chairman | 11 |
-| [DEEPA JEWELLERS LIMITED](companies/DEEPA.md) | DEEPA | D 32 | 31 | 46 | 0 | 12 | 0 | 100 | a new product selling | 2 |
-| [Deepak Fertilisers & Petrochemicals Corp. Ltd.](companies/DEEPAKFERT.md) | DEEPAKFERT | C 41 | 62 | 9 | 0 | 100 | 21 | 0 | rising selling prices | 10 |
-| [Deepak Nitrite Ltd.](companies/DEEPAKNTR.md) | DEEPAKNTR | C 53 | 87 | 73 | 100 | 55 | 16 | 0 | a new product selling; a new chief executive; a supply shortage | 7 |
-| [DEEP INDUSTRIES LIMITED](companies/DEEPINDS.md) | DEEPINDS | D 29 | 31 | 6 | 50 | 0 | 0 | 76 | an appointment to the chief executive's seat | 10 |
-| [Delhivery Ltd.](companies/DELHIVERY.md) | DELHIVERY | C 53 | 75 | 73 | 40 | 84 | 0 | 83 | a new product selling; a new chairman; rising selling prices | 10 |
-| [DELTA CORP LIMITED](companies/DELTACORP.md) | DELTACORP | E 5 | 9 | 7 | 0 | 12 | 0 | 0 | nothing new found | 1 |
-| [Devyani International Ltd.](companies/DEVYANI.md) | DEVYANI | D 40 | 42 | 15 | 25 | 55 | 17 | 78 | a new chief financial officer; rising selling prices | 11 |
-| [DHANUKA AGRITECH LTD](companies/DHANUKA.md) | DHANUKA | D 29 | 48 | 44 | 0 | 62 | 7 | 0 | a new product selling; rising selling prices | 9 |
-| [DHOOT TRANSMISSION LTD](companies/DHOOTTRANS.md) | DHOOTTRANS | D 36 | 23 | 30 | 0 | 20 | 27 | 100 | nothing new found | 4 |
-| [Diamond Power Infrastructure Ltd.](companies/DIACABS.md) | DIACABS | E 21 | 21 | 15 | 25 | 14 | 31 | 0 | a new chief financial officer | 6 |
-| [PRATAAP SNACKS LIMITED](companies/DIAMONDYD.md) | DIAMONDYD | C 45 | 63 | 54 | 70 | 48 | 11 | 50 | a new product selling; an open offer for the company's shares; rising selling prices | 6 |
-| [DIVGI TORQTRANSFER SYST L](companies/DIVGIITTS.md) | DIVGIITTS | D 33 | 36 | 52 | 0 | 20 | 0 | 88 | a new product selling | 10 |
-| [Divi's Laboratories Ltd.](companies/DIVISLAB.md) | DIVISLAB | E 23 | 20 | 16 | 25 | 8 | 39 | 0 | a new chief financial officer | 6 |
-| [Dixon Technologies (India) Ltd.](companies/DIXON.md) | DIXON | D 37 | 54 | 70 | 0 | 50 | 0 | 49 | a new product selling; rising selling prices | 9 |
-| [DLF Ltd.](companies/DLF.md) | DLF | E 21 | 19 | 7 | 0 | 29 | 36 | 0 | nothing new found | 9 |
-| [Avenue Supermarts Ltd.](companies/DMART.md) | DMART | D 31 | 38 | 29 | 40 | 40 | 9 | 45 | a new chairman; a supply shortage | 3 |
-| [DODLA DAIRY LIMITED](companies/DODLA.md) | DODLA | D 36 | 45 | 10 | 0 | 70 | 0 | 77 | rising selling prices | 9 |
-| [DOLPHIN OFF ENT (IND) L](companies/DOLPHIN.md) | DOLPHIN | D 30 | 36 | 8 | 50 | 19 | 0 | 67 | an appointment to the chief executive's seat | 1 |
-| [DOMS Industries Ltd.](companies/DOMS.md) | DOMS | C 40 | 38 | 47 | 0 | 38 | 18 | 93 | a new product selling | 10 |
-| [D. P. ABHUSHAN LIMITED](companies/DPABHUSHAN.md) | DPABHUSHAN | E 13 | 24 | 10 | 25 | 27 | 0 | 0 | a new chief financial officer | 10 |
-| [DREDGING CORP OF INDIA](companies/DREDGECORP.md) | DREDGECORP | E 17 | 31 | 2 | 50 | 0 | 0 | 0 | an appointment to the chief executive's seat | 1 |
-| [Dr. Reddy's Laboratories Ltd.](companies/DRREDDY.md) | DRREDDY | E 19 | 20 | 28 | 0 | 16 | 25 | 0 | nothing new found | 10 |
-| [DYNAMIC CABLES LIMITED](companies/DYCL.md) | DYCL | E 23 | 42 | 40 | 0 | 54 | 0 | 0 | rising selling prices | 5 |
-| [Dynamatic Technologies Ltd.](companies/DYNAMATECH.md) | DYNAMATECH | D 25 | 21 | 28 | 0 | 17 | 45 | 0 | nothing new found | 1 |
-| [E2E NETWORKS LIMITED](companies/E2E.md) | E2E | E 22 | 41 | 60 | 0 | 19 | 0 | 0 | a new product selling | 10 |
-| [EASY TRIP PLANNERS LTD](companies/EASEMYTRIP.md) | EASEMYTRIP | B 60 | 83 | 94 | 100 | 0 | 9 | 75 | a new product selling; a new chief executive | 5 |
-| [GNG ELECTRONICS LIMITED](companies/EBGNG.md) | EBGNG | C 49 | 61 | 38 | 0 | 87 | 0 | 100 | rising selling prices | 10 |
-| [eClerx Services Ltd.](companies/ECLERX.md) | ECLERX | E 2 | 3 | 5 | 0 | 0 | 0 | 0 | nothing new found | 9 |
-| [Edelweiss Financial Services Ltd.](companies/EDELWEISS.md) | EDELWEISS | E 4 | 8 | 0 | 0 | 13 | 0 | 0 | nothing new found | 6 |
-| [EFC (I) LIMITED](companies/EFCIL.md) | EFCIL | D 25 | 11 | 5 | 0 | 16 | 15 | 100 | nothing new found | 10 |
-| [Eicher Motors Ltd.](companies/EICHERMOT.md) | EICHERMOT | B 63 | 91 | 37 | 100 | 100 | 45 | 0 | a new chief executive; rising selling prices | 9 |
-| [E.I.D. Parry (India) Ltd.](companies/EIDPARRY.md) | EIDPARRY | E 15 | 22 | 27 | 0 | 25 | 11 | 0 | nothing new found | 6 |
-| [Enviro Infra Engineers Ltd.](companies/EIEL.md) | EIEL | D 32 | 32 | 0 | 50 | 8 | 0 | 100 | an appointment to the chief executive's seat | 9 |
-| [EIH ASSOCIATED HOTELS LTD](companies/EIHAHOTELS.md) | EIHAHOTELS | E 16 | 21 | 0 | 0 | 35 | 14 | 0 | nothing new found | 5 |
-| [EIH Ltd.](companies/EIHOTEL.md) | EIHOTEL | D 30 | 45 | 0 | 0 | 75 | 17 | 0 | rising selling prices | 10 |
-| [Elecon Engineering Co. Ltd.](companies/ELECON.md) | ELECON | E 18 | 32 | 8 | 25 | 41 | 0 | 0 | a new chief financial officer; rising selling prices | 9 |
-| [Electrosteel Castings Ltd.](companies/ELECTCAST.md) | ELECTCAST | E 17 | 31 | 3 | 40 | 28 | 0 | 0 | a new chairman | 10 |
-| [Elgi Equipments Ltd.](companies/ELGIEQUIP.md) | ELGIEQUIP | D 38 | 63 | 56 | 50 | 69 | 12 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 11 |
-| [Ellenbarrie Industrial Gases Ltd.](companies/ELLEN.md) | ELLEN | E 24 | 16 | 0 | 0 | 27 | 0 | 100 | nothing new found | 10 |
-| [Emami Ltd.](companies/EMAMILTD.md) | EMAMILTD | D 29 | 46 | 50 | 0 | 55 | 15 | 0 | a new product selling; rising selling prices | 10 |
-| [Embassy Developments Ltd.](companies/EMBDL.md) | EMBDL | D 38 | 69 | 25 | 100 | 16 | 0 | 0 | a new chief executive | 5 |
-| [Emcure Pharmaceuticals Ltd.](companies/EMCURE.md) | EMCURE | C 53 | 50 | 65 | 40 | 8 | 35 | 97 | a new product selling; a new chairman | 10 |
-| [Electronics Mart India Ltd.](companies/EMIL.md) | EMIL | C 49 | 66 | 25 | 0 | 100 | 0 | 86 | rising selling prices | 10 |
-| [Emmvee Photovoltaic Power Ltd.](companies/EMMVEE.md) | EMMVEE | E 20 | 8 | 0 | 0 | 14 | 0 | 100 | nothing new found | 10 |
-| [EMS LIMITED](companies/EMSLIMITED.md) | EMSLIMITED | D 33 | 30 | 0 | 50 | 0 | 9 | 92 | an appointment to the chief executive's seat | 6 |
-| [EMUDHRA LIMITED](companies/EMUDHRA.md) | EMUDHRA | D 33 | 37 | 44 | 40 | 4 | 0 | 83 | a new product selling; a new chairman | 11 |
-| [Endurance Technologies Ltd.](companies/ENDURANCE.md) | ENDURANCE | D 36 | 40 | 42 | 40 | 35 | 26 | 42 | a new product selling; a new chairman | 10 |
-| [Engineers India Ltd.](companies/ENGINERSIN.md) | ENGINERSIN | D 39 | 61 | 0 | 100 | 4 | 19 | 0 | a new chief executive | 10 |
-| [Siemens Energy India Ltd.](companies/ENRIN.md) | ENRIN | D 30 | 20 | 9 | 0 | 29 | 16 | 100 | nothing new found | 8 |
-| [Entero Healthcare Solutions Ltd.](companies/ENTERO.md) | ENTERO | D 30 | 29 | 37 | 25 | 0 | 0 | 94 | a new chief financial officer | 10 |
-| [EPACK DURABLE LIMITED](companies/EPACK.md) | EPACK | B 57 | 79 | 75 | 0 | 100 | 0 | 94 | a new product selling; rising selling prices | 10 |
-| [EPACK PREFAB TECHN LTD](companies/EPACKPEB.md) | EPACKPEB | D 33 | 33 | 28 | 25 | 37 | 0 | 100 | a new chief financial officer | 8 |
-| [EPIGRAL LIMITED](companies/EPIGRAL.md) | EPIGRAL | C 46 | 56 | 39 | 25 | 70 | 14 | 78 | a new chief financial officer; rising selling prices | 10 |
-| [EPL Ltd.](companies/EPL.md) | EPL | E 18 | 33 | 18 | 0 | 48 | 0 | 0 | rising selling prices | 11 |
-| [Equitas Small Finance Bank Ltd.](companies/EQUITASBNK.md) | EQUITASBNK | C 53 | 76 | 66 | 100 | 0 | 0 | 73 | a new product selling; a new chief executive | 10 |
-| [Eris Lifesciences Ltd.](companies/ERIS.md) | ERIS | E 20 | 17 | 25 | 0 | 8 | 12 | 47 | nothing new found | 10 |
-| [ESAB INDIA LTD](companies/ESABINDIA.md) | ESABINDIA | E 9 | 9 | 16 | 0 | 0 | 12 | 0 | nothing new found | 1 |
-| [ESAF SMALL FINANCE BANK L](companies/ESAFSFB.md) | ESAFSFB | D 31 | 26 | 6 | 40 | 0 | 11 | 93 | a new chairman | 10 |
-| [Escorts Kubota Ltd.](companies/ESCORTS.md) | ESCORTS | D 28 | 51 | 64 | 0 | 50 | 0 | 0 | a new product selling; rising selling prices | 9 |
-| [ESDS SOFTWARE SOLUTION L](companies/ESDS.md) | ESDS | D 30 | 28 | 45 | 0 | 4 | 0 | 100 | a new product selling | 3 |
-| [Eternal Ltd.](companies/ETERNAL.md) | ETERNAL | C 40 | 30 | 0 | 50 | 0 | 40 | 77 | an appointment to the chief executive's seat | 5 |
-| [Ethos Ltd.](companies/ETHOSLTD.md) | ETHOSLTD | E 23 | 9 | 9 | 0 | 12 | 19 | 83 | nothing new found | 5 |
-| [Eureka Forbes Ltd.](companies/EUREKAFORB.md) | EUREKAFORB | C 49 | 62 | 43 | 0 | 85 | 8 | 82 | a new product selling; rising selling prices | 10 |
-| [EURO PRATIK SALES LIMITED](companies/EUROPRATIK.md) | EUROPRATIK | D 35 | 36 | 43 | 0 | 40 | 0 | 100 | a new product selling; a supply shortage | 9 |
-| [EVEREADY INDS. IND. LTD.](companies/EVEREADY.md) | EVEREADY | C 47 | 77 | 33 | 50 | 100 | 14 | 0 | an appointment to the chief executive's seat; rising selling prices | 9 |
-| [EXICOM TELE SYSTEMS LTD](companies/EXICOM.md) | EXICOM | C 47 | 52 | 81 | 0 | 14 | 14 | 95 | a new product selling | 10 |
-| [Exide Industries Ltd.](companies/EXIDEIND.md) | EXIDEIND | D 34 | 57 | 25 | 25 | 78 | 8 | 0 | a new chief financial officer; rising selling prices | 10 |
-| [Fertilisers and Chemicals Travancore Ltd.](companies/FACT.md) | FACT | C 43 | 69 | 10 | 100 | 30 | 16 | 0 | a new chief executive | 1 |
-| [FINEOTEX CHEMICAL LIMITED](companies/FCL.md) | FCL | E 21 | 30 | 26 | 0 | 40 | 0 | 26 | a supply shortage | 12 |
-| [FDC LIMITED](companies/FDC.md) | FDC | E 18 | 29 | 34 | 25 | 16 | 7 | 0 | a new chief financial officer | 1 |
-| [Federal Bank Ltd.](companies/FEDERALBNK.md) | FEDERALBNK | D 32 | 49 | 64 | 40 | 0 | 19 | 0 | a new product selling; a new chairman | 9 |
-| [Fedbank Financial Services Ltd.](companies/FEDFINA.md) | FEDFINA | E 15 | 2 | 0 | 0 | 3 | 0 | 93 | nothing new found | 9 |
-| [Fiem Industries Ltd](companies/FIEMIND.md) | FIEMIND | C 49 | 82 | 78 | 100 | 20 | 14 | 0 | a new product selling; a new chief executive | 10 |
-| [FILATEX INDIA LTD](companies/FILATEX.md) | FILATEX | E 24 | 43 | 18 | 0 | 64 | 0 | 0 | rising selling prices | 10 |
-| [Finolex Cables Ltd.](companies/FINCABLES.md) | FINCABLES | E 24 | 43 | 45 | 25 | 47 | 0 | 0 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [FINE ORGANIC IND. LTD.](companies/FINEORG.md) | FINEORG | B+ 65 | 49 | 65 | 0 | 40 | 100 | 56 | a new product selling; a supply shortage | 6 |
-| [Finolex Industries Ltd.](companies/FINPIPE.md) | FINPIPE | C 43 | 72 | 0 | 100 | 49 | 11 | 0 | a new chief executive; rising selling prices | 10 |
-| [Brainbees Solutions Ltd.](companies/FIRSTCRY.md) | FIRSTCRY | E 20 | 4 | 7 | 0 | 0 | 9 | 98 | nothing new found | 10 |
-| [FISCHER MEDICAL VENTURE L](companies/FISCHER.md) | FISCHER | C 40 | 46 | 60 | 0 | 40 | 0 | 100 | a new product selling; a supply shortage | 3 |
-| [Five-Star Business Finance Ltd.](companies/FIVESTAR.md) | FIVESTAR | E 20 | 13 | 20 | 0 | 3 | 0 | 86 | nothing new found | 9 |
-| [FLAIR WRITING INDUST LTD](companies/FLAIR.md) | FLAIR | D 32 | 33 | 40 | 0 | 38 | 0 | 93 | nothing new found | 10 |
-| [Gujarat Fluorochemicals Ltd.](companies/FLUOROCHEM.md) | FLUOROCHEM | C 45 | 40 | 45 | 0 | 48 | 45 | 66 | a new product selling; rising selling prices | 10 |
-| [FEDERAL-MOGUL GOETZE (IND](companies/FMGOETZE.md) | FMGOETZE | D 37 | 68 | 14 | 100 | 23 | 0 | 0 | a new chief executive | 1 |
-| [Force Motors Ltd.](companies/FORCEMOT.md) | FORCEMOT | D 35 | 42 | 51 | 25 | 32 | 40 | 0 | a new product selling; a new chief financial officer | 1 |
-| [Fortis Healthcare Ltd.](companies/FORTIS.md) | FORTIS | D 38 | 69 | 0 | 100 | 36 | 0 | 0 | a new chief executive | 12 |
-| [FOSECO INDIA LTD](companies/FOSECOIND.md) | FOSECOIND | D 34 | 52 | 0 | 70 | 40 | 16 | 0 | an open offer for the company's shares; a supply shortage | 3 |
-| [FRACTAL ANALYTICS LIMITED](companies/FRACTAL.md) | FRACTAL | C 51 | 55 | 67 | 50 | 18 | 17 | 100 | a new product selling; an appointment to the chief executive's seat | 9 |
-| [Fredun Pharmaceuticals Limited](companies/FREDUN.md) | FREDUN | D 29 | 12 | 0 | 0 | 20 | 25 | 97 | nothing new found | 0 |
-| [Firstsource Solutions Ltd.](companies/FSL.md) | FSL | D 32 | 47 | 79 | 0 | 0 | 19 | 0 | a new product selling | 9 |
-| [FUSION FINANCE LIMITED](companies/FUSION.md) | FUSION | C 49 | 60 | 0 | 100 | 0 | 9 | 86 | a new chief executive | 9 |
-| [Gabriel India Ltd.](companies/GABRIEL.md) | GABRIEL | C 41 | 65 | 0 | 100 | 20 | 18 | 0 | a new chief executive | 12 |
-| [Gujarat Ambuja Exports Ltd.](companies/GAEL.md) | GAEL | E 10 | 18 | 0 | 0 | 30 | 0 | 0 | nothing new found | 1 |
-| [GAIL (India) Ltd.](companies/GAIL.md) | GAIL | D 27 | 30 | 0 | 50 | 0 | 35 | 0 | an appointment to the chief executive's seat | 9 |
-| [GAJA ALT ASSET MGT LTD](companies/GAJA.md) | GAJA | E 16 | 3 | 4 | 0 | 0 | 0 | 100 | nothing new found | 4 |
-| [GALAXY SURFACTANTS LTD](companies/GALAXYSURF.md) | GALAXYSURF | C 43 | 56 | 55 | 0 | 70 | 16 | 53 | a new product selling; rising selling prices | 9 |
-| [Gallantt Ispat Ltd.](companies/GALLANTT.md) | GALLANTT | E 15 | 27 | 0 | 25 | 35 | 0 | 0 | a new chief financial officer | 7 |
-| [GANDHAR OIL REFINE IND L](companies/GANDHAR.md) | GANDHAR | C 53 | 70 | 35 | 40 | 92 | 0 | 93 | a new chairman; rising selling prices | 10 |
-| [GANESHA ECOSPHERE LIMITED](companies/GANECOS.md) | GANECOS | D 31 | 49 | 6 | 0 | 79 | 0 | 28 | rising selling prices | 10 |
-| [GANESH HOUSING LIMITED](companies/GANESHHOU.md) | GANESHHOU | E 5 | 10 | 0 | 0 | 16 | 0 | 0 | nothing new found | 10 |
-| [GARWARE TECH FIBRES LTD](companies/GARFIBRES.md) | GARFIBRES | D 28 | 42 | 19 | 50 | 38 | 16 | 0 | an appointment to the chief executive's seat | 3 |
-| [GATEWAY DISTRIPARKS LTD](companies/GATEWAY.md) | GATEWAY | D 35 | 42 | 0 | 50 | 47 | 0 | 82 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [GENESYS INTL CORPN LTD](companies/GENESYS.md) | GENESYS | E 24 | 43 | 50 | 50 | 4 | 0 | 0 | a new product selling; an appointment to the chief executive's seat | 1 |
-| [GENUS POWER INFRASTRU LTD](companies/GENUSPOWER.md) | GENUSPOWER | E 10 | 19 | 0 | 25 | 14 | 0 | 0 | a new chief financial officer | 9 |
-| [GEOJIT FINANCIAL SER L](companies/GEOJITFSL.md) | GEOJITFSL | D 33 | 61 | 3 | 100 | 0 | 0 | 0 | a new chief executive | 8 |
-| [Great Eastern Shipping Co. Ltd.](companies/GESHIP.md) | GESHIP | D 33 | 60 | 0 | 100 | 0 | 0 | 0 | a new chief executive | 10 |
-| [GHCL Ltd.](companies/GHCL.md) | GHCL | D 28 | 50 | 33 | 0 | 70 | 0 | 0 | rising selling prices | 9 |
-| [General Insurance Corporation of India](companies/GICRE.md) | GICRE | D 26 | 34 | 0 | 50 | 16 | 0 | 50 | an appointment to the chief executive's seat | 10 |
-| [Gillette India Ltd.](companies/GILLETTE.md) | GILLETTE | E 20 | 35 | 31 | 25 | 40 | 0 | 0 | a new chief financial officer; a supply shortage | 2 |
-| [GUJ IND POW CO. LTD](companies/GIPCL.md) | GIPCL | E 13 | 24 | 0 | 40 | 0 | 0 | 0 | a new chairman | 2 |
-| [GK ENERGY LIMITED](companies/GKENERGY.md) | GKENERGY | E 18 | 6 | 8 | 0 | 4 | 0 | 100 | nothing new found | 8 |
-| [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | B 63 | 81 | 80 | 100 | 8 | 25 | 73 | a new product selling; a new chief executive | 9 |
-| [GLASS WALL SYSTEM (I) LTD](companies/GLASSWALL.md) | GLASSWALL | E 15 | 0 | 0 | 0 | 0 | 0 | 100 | nothing new found | 4 |
-| [Glaxosmithkline Pharmaceuticals Ltd.](companies/GLAXO.md) | GLAXO | E 24 | 44 | 61 | 25 | 8 | 0 | 0 | a new product selling; a new chief financial officer | 10 |
-| [Glenmark Pharmaceuticals Ltd.](companies/GLENMARK.md) | GLENMARK | C 44 | 25 | 30 | 25 | 8 | 100 | 0 | a new chief financial officer | 9 |
-| [GLOBUS SPIRITS LTD](companies/GLOBUSSPR.md) | GLOBUSSPR | E 25 | 45 | 37 | 0 | 60 | 0 | 0 | rising selling prices | 10 |
-| [G M BREWERIES LTD](companies/GMBREW.md) | GMBREW | E 14 | 25 | 5 | 0 | 40 | 0 | 0 | a supply shortage | 1 |
-| [Gujarat Mineral Development Corporation Ltd.](companies/GMDCLTD.md) | GMDCLTD | D 38 | 69 | 0 | 100 | 34 | 0 | 0 | a new chief executive | 1 |
-| [GMM Pfaudler Ltd.](companies/GMMPFAUDLR.md) | GMMPFAUDLR | B 57 | 67 | 21 | 100 | 9 | 41 | 53 | a new chief executive | 10 |
-| [GMR Airports Ltd.](companies/GMRAIRPORT.md) | GMRAIRPORT | E 3 | 0 | 0 | 0 | 0 | 10 | 0 | nothing new found | 10 |
-| [GMR Power and Urban Infra Ltd.](companies/GMRP&UI.md) | GMRP&UI | E 12 | 0 | 0 | 0 | 0 | 0 | 82 | nothing new found | 1 |
-| [GNA AXLES LIMITED](companies/GNA.md) | GNA | E 20 | 18 | 15 | 0 | 23 | 13 | 41 | nothing new found | 1 |
-| [Gujarat Narmada Valley Fertilizers and Chemicals Ltd.](companies/GNFC.md) | GNFC | D 26 | 48 | 0 | 40 | 62 | 0 | 0 | a new chairman; rising selling prices | 10 |
-| [GOCL CORPORATION LIMITED](companies/GOCLCORP.md) | GOCLCORP | E 5 | 4 | 0 | 0 | 6 | 0 | 22 | nothing new found | 1 |
-| [GO FASHION INDIA LTD](companies/GOCOLORS.md) | GOCOLORS | D 34 | 39 | 26 | 0 | 55 | 0 | 80 | rising selling prices | 10 |
-| [Godfrey Phillips India Ltd.](companies/GODFRYPHLP.md) | GODFRYPHLP | E 7 | 13 | 21 | 0 | 0 | 0 | 0 | nothing new found | 1 |
-| [Go Digit General Insurance Ltd.](companies/GODIGIT.md) | GODIGIT | D 26 | 20 | 7 | 0 | 31 | 0 | 96 | nothing new found | 10 |
-| [Godrej Agrovet Ltd.](companies/GODREJAGRO.md) | GODREJAGRO | B 55 | 87 | 55 | 100 | 75 | 0 | 50 | a new product selling; a new chief executive; rising selling prices | 10 |
-| [Godrej Consumer Products Ltd.](companies/GODREJCP.md) | GODREJCP | C 52 | 90 | 56 | 100 | 85 | 10 | 0 | a new product selling; a new chief executive; rising selling prices | 10 |
-| [Godrej Industries Ltd.](companies/GODREJIND.md) | GODREJIND | D 32 | 49 | 51 | 40 | 49 | 16 | 0 | a new product selling; a new chairman; rising selling prices | 1 |
-| [Godrej Properties Ltd.](companies/GODREJPROP.md) | GODREJPROP | E 20 | 37 | 32 | 40 | 31 | 0 | 0 | a new chairman | 10 |
-| [Gokaldas Exports Ltd.](companies/GOKEX.md) | GOKEX | D 29 | 42 | 3 | 0 | 69 | 19 | 0 | rising selling prices | 10 |
-| [Gokul Agro Resources Ltd.](companies/GOKULAGRO.md) | GOKULAGRO | E 19 | 24 | 0 | 0 | 40 | 0 | 36 | a supply shortage | 4 |
-| [GOLDIAM INTERNATIONAL LTD](companies/GOLDIAM.md) | GOLDIAM | D 25 | 41 | 45 | 40 | 27 | 10 | 0 | a new product selling; a new chairman | 6 |
-| [GOODLUCK INDIA LIMITED](companies/GOODLUCK.md) | GOODLUCK | D 27 | 43 | 23 | 25 | 55 | 0 | 26 | a new chief financial officer; rising selling prices | 10 |
-| [GOPAL SNACKS LIMITED](companies/GOPAL.md) | GOPAL | B 58 | 69 | 42 | 25 | 92 | 17 | 95 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [Godawari Power & Ispat Ltd.](companies/GPIL.md) | GPIL | E 25 | 42 | 38 | 0 | 55 | 6 | 0 | rising selling prices | 10 |
-| [Gujarat Pipavav Port Ltd.](companies/GPPL.md) | GPPL | E 0 | 0 | 0 | 0 | 0 | 0 | 0 | nothing new found | 4 |
-| [Granules India Ltd.](companies/GRANULES.md) | GRANULES | D 39 | 33 | 45 | 0 | 23 | 70 | 0 | a new product selling | 10 |
-| [Graphite India Ltd.](companies/GRAPHITE.md) | GRAPHITE | E 17 | 30 | 26 | 0 | 40 | 0 | 0 | a supply shortage | 1 |
-| [Grasim Industries Ltd.](companies/GRASIM.md) | GRASIM | C 52 | 88 | 21 | 100 | 100 | 12 | 0 | a new chief executive; rising selling prices | 10 |
-| [Gravita India Ltd.](companies/GRAVITA.md) | GRAVITA | E 19 | 30 | 15 | 0 | 43 | 8 | 0 | rising selling prices | 9 |
-| [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | B+ 72 | 92 | 100 | 100 | 47 | 70 | 0 | a new product selling; a new chief executive; rising selling prices | 10 |
-| [GREENLAM INDUSTRIES LTD.](companies/GREENLAM.md) | GREENLAM | D 29 | 39 | 26 | 0 | 55 | 12 | 28 | rising selling prices | 10 |
-| [GREENPANEL INDUSTRIES LTD](companies/GREENPANEL.md) | GREENPANEL | C 45 | 64 | 17 | 0 | 100 | 0 | 66 | rising selling prices | 10 |
-| [GREENPLY INDUSTRIES LTD](companies/GREENPLY.md) | GREENPLY | D 32 | 59 | 10 | 25 | 85 | 0 | 0 | a new chief financial officer; rising selling prices | 9 |
-| [Grindwell Norton Ltd.](companies/GRINDWELL.md) | GRINDWELL | C 41 | 74 | 48 | 100 | 16 | 0 | 0 | a new product selling; a new chief executive | 2 |
-| [G R INFRAPROJECTS LIMITED](companies/GRINFRA.md) | GRINFRA | E 13 | 3 | 0 | 0 | 4 | 0 | 77 | nothing new found | 10 |
-| [GRM OVERSEAS LIMITED](companies/GRMOVER.md) | GRMOVER | D 31 | 57 | 85 | 0 | 23 | 0 | 0 | a new product selling | 5 |
-| [Billionbrains Garage Ventures Ltd.](companies/GROWW.md) | GROWW | C 51 | 44 | 73 | 0 | 0 | 40 | 100 | a new product selling | 10 |
-| [Garden Reach Shipbuilders & Engineers Ltd.](companies/GRSE.md) | GRSE | E 20 | 16 | 6 | 25 | 0 | 8 | 58 | a new chief financial officer | 6 |
-| [Garware Hi-Tech Films Ltd.](companies/GRWRHITECH.md) | GRWRHITECH | C 47 | 86 | 52 | 100 | 72 | 0 | 0 | a new product selling; a new chief executive; rising selling prices | 10 |
-| [Gujarat State Fertilizers & Chemicals Ltd.](companies/GSFC.md) | GSFC | C 44 | 79 | 45 | 100 | 50 | 0 | 0 | a new product selling; a new chief executive; rising selling prices | 6 |
-| [GSP CROP SCIENCE LIMITED](companies/GSPCROP.md) | GSPCROP | C 46 | 57 | 69 | 25 | 48 | 0 | 100 | a new product selling; a new chief financial officer; rising selling prices | 7 |
-| [GUFIC BIOSCIENCES LTD.](companies/GUFICBIO.md) | GUFICBIO | E 20 | 29 | 45 | 0 | 8 | 14 | 0 | a new product selling | 8 |
-| [GUJARAT ALKALIES & CHEM](companies/GUJALKALI.md) | GUJALKALI | C 41 | 74 | 0 | 100 | 55 | 0 | 0 | a new chief executive; rising selling prices | 3 |
-| [GUJARAT ENERGY LIMITED](companies/GUJENERGY.md) | GUJENERGY | C 40 | 64 | 0 | 100 | 16 | 0 | 32 | a new chief executive | 6 |
-| [GUJARAT THEMIS BIOSYN LTD](companies/GUJTHEM.md) | GUJTHEM | B 56 | 67 | 23 | 100 | 8 | 12 | 100 | a new chief executive | 6 |
-| [GULF OIL LUB. IND. LTD.](companies/GULFOILLUB.md) | GULFOILLUB | C 50 | 70 | 45 | 25 | 92 | 28 | 22 | a new product selling; a new chief financial officer; rising selling prices | 6 |
-| [GE POWER INDIA LIMITED](companies/GVPIL.md) | GVPIL | E 10 | 19 | 3 | 25 | 14 | 0 | 0 | a new chief financial officer | 11 |
-| [GE Vernova T&D India Ltd.](companies/GVT&D.md) | GVT&D | E 7 | 9 | 3 | 0 | 14 | 6 | 0 | nothing new found | 10 |
-| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | B 55 | 67 | 26 | 100 | 0 | 36 | 54 | a new chief executive | 2 |
-| [Happiest Minds Technologies Ltd.](companies/HAPPSTMNDS.md) | HAPPSTMNDS | D 28 | 32 | 42 | 25 | 3 | 0 | 72 | a new product selling; a new chief financial officer | 5 |
-| [HAPPY FORGINGS LIMITED](companies/HAPPYFORGE.md) | HAPPYFORGE | C 47 | 52 | 17 | 0 | 80 | 14 | 94 | rising selling prices | 10 |
-| [HARSHA ENGINEERS INT LTD](companies/HARSHA.md) | HARSHA | D 27 | 25 | 36 | 0 | 15 | 0 | 85 | nothing new found | 10 |
-| [HATHWAY CABLE & DATACOM](companies/HATHWAY.md) | HATHWAY | D 37 | 62 | 0 | 100 | 6 | 10 | 0 | a new chief executive | 1 |
-| [HATSUN AGRO PRODUCT LTD.](companies/HATSUN.md) | HATSUN | E 23 | 37 | 32 | 0 | 48 | 0 | 22 | rising selling prices | 2 |
-| [Havells India Ltd.](companies/HAVELLS.md) | HAVELLS | C 43 | 78 | 71 | 0 | 100 | 0 | 0 | a new product selling; rising selling prices | 9 |
-| [HBL Engineering Ltd.](companies/HBLENGINE.md) | HBLENGINE | E 1 | 3 | 4 | 0 | 0 | 0 | 0 | nothing new found | 1 |
-| [Hindustan Construction Co. Ltd.](companies/HCC.md) | HCC | D 34 | 61 | 0 | 100 | 4 | 0 | 0 | a new chief executive | 10 |
-| [Healthcare Global Enterprises Ltd.](companies/HCG.md) | HCG | C 49 | 69 | 0 | 100 | 36 | 17 | 37 | a new chief executive | 10 |
-| [HCL Technologies Ltd.](companies/HCLTECH.md) | HCLTECH | E 17 | 17 | 27 | 0 | 3 | 25 | 0 | nothing new found | 5 |
-| [HDB Financial Services Ltd.](companies/HDBFS.md) | HDBFS | E 19 | 3 | 4 | 0 | 3 | 6 | 100 | nothing new found | 9 |
-| [HDFC Asset Management Company Ltd.](companies/HDFCAMC.md) | HDFCAMC | D 26 | 20 | 33 | 0 | 0 | 22 | 57 | nothing new found | 9 |
-| [HDFC Bank Ltd.](companies/HDFCBANK.md) | HDFCBANK | D 37 | 61 | 3 | 100 | 0 | 12 | 0 | a new chief executive | 10 |
-| [HDFC Life Insurance Company Ltd.](companies/HDFCLIFE.md) | HDFCLIFE | D 35 | 41 | 45 | 50 | 0 | 17 | 51 | a new product selling; an appointment to the chief executive's seat | 5 |
-| [HEG Advanced Materials Ltd.](companies/HEGAM.md) | HEGAM | C 43 | 78 | 15 | 100 | 65 | 0 | 0 | a new chief executive; rising selling prices | 11 |
-| [HEIDELBERGCEMENT (I) LTD](companies/HEIDELBERG.md) | HEIDELBERG | E 13 | 24 | 0 | 0 | 40 | 0 | 0 | a supply shortage | 3 |
-| [Hemisphere Properties India Ltd.](companies/HEMIPROP.md) | HEMIPROP | E 18 | 10 | 0 | 0 | 16 | 7 | 72 | nothing new found | 1 |
-| [Heritage Foods Ltd.](companies/HERITGFOOD.md) | HERITGFOOD | D 38 | 63 | 11 | 0 | 100 | 13 | 0 | rising selling prices | 9 |
-| [Hero MotoCorp Ltd.](companies/HEROMOTOCO.md) | HEROMOTOCO | B 58 | 97 | 79 | 100 | 100 | 16 | 0 | a new product selling; a new chief executive; rising selling prices | 8 |
-| [HERO MOTORS LIMITED](companies/HEROMOTORS.md) | HEROMOTORS | D 32 | 30 | 42 | 0 | 20 | 0 | 100 | a new product selling | 1 |
-| [HESTER BIOSCIENCES LTD](companies/HESTERBIO.md) | HESTERBIO | E 23 | 25 | 29 | 25 | 8 | 16 | 28 | a new chief financial officer | 6 |
-| [Hexaware Technologies Ltd.](companies/HEXT.md) | HEXT | C 55 | 72 | 47 | 100 | 3 | 0 | 100 | a new product selling; a new chief executive | 6 |
-| [HFCL Ltd.](companies/HFCL.md) | HFCL | D 31 | 56 | 45 | 0 | 75 | 0 | 0 | a new product selling; rising selling prices | 9 |
-| [H.G. Infra Engineering Ltd.](companies/HGINFRA.md) | HGINFRA | E 17 | 16 | 0 | 25 | 4 | 0 | 53 | a new chief financial officer | 10 |
-| [HINDUJA GLOBAL SOLS. LTD.](companies/HGS.md) | HGS | D 35 | 63 | 14 | 100 | 0 | 0 | 0 | a new chief executive | 10 |
-| [HIKAL LIMITED](companies/HIKAL.md) | HIKAL | C 44 | 66 | 83 | 50 | 23 | 26 | 0 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [Hindalco Industries Ltd.](companies/HINDALCO.md) | HINDALCO | C 49 | 82 | 22 | 100 | 75 | 12 | 0 | a new chief executive; rising selling prices | 10 |
-| [Hindustan Copper Ltd.](companies/HINDCOPPER.md) | HINDCOPPER | D 35 | 64 | 8 | 100 | 12 | 0 | 0 | a new chief executive | 1 |
-| [HINDUSTAN OIL EXPLORATION](companies/HINDOILEXP.md) | HINDOILEXP | C 42 | 60 | 2 | 100 | 0 | 28 | 0 | a new chief executive | 10 |
-| [Hindustan Petroleum Corporation Ltd.](companies/HINDPETRO.md) | HINDPETRO | E 24 | 34 | 0 | 50 | 16 | 19 | 0 | an appointment to the chief executive's seat | 9 |
-| [Hindustan Unilever Ltd.](companies/HINDUNILVR.md) | HINDUNILVR | C 46 | 75 | 17 | 100 | 50 | 14 | 0 | a new chief executive; rising selling prices | 9 |
-| [Hindustan Zinc Ltd.](companies/HINDZINC.md) | HINDZINC | D 39 | 66 | 22 | 100 | 0 | 9 | 0 | a new chief executive | 9 |
-| [HIRECT LIMITED](companies/HIRECT.md) | HIRECT | D 37 | 67 | 21 | 100 | 9 | 0 | 0 | a new chief executive | 10 |
-| [HLE GLASCOAT LIMITED](companies/HLEGLAS.md) | HLEGLAS | E 21 | 23 | 14 | 25 | 24 | 27 | 0 | a new chief financial officer | 7 |
-| [HINDUSTAN FOODS LIMITED](companies/HNDFDS.md) | HNDFDS | E 16 | 23 | 28 | 0 | 25 | 12 | 0 | nothing new found | 10 |
-| [Home First Finance Company India Ltd.](companies/HOMEFIRST.md) | HOMEFIRST | E 19 | 15 | 0 | 25 | 0 | 0 | 74 | a new chief financial officer | 9 |
-| [Honasa Consumer Ltd.](companies/HONASA.md) | HONASA | B 55 | 58 | 64 | 0 | 70 | 31 | 93 | a new product selling; rising selling prices | 10 |
-| [Honeywell Automation India Ltd.](companies/HONAUT.md) | HONAUT | E 11 | 20 | 13 | 25 | 9 | 0 | 0 | a new chief financial officer | 1 |
-| [HONDA I POWER PRODUCT LTD](companies/HONDAPOWER.md) | HONDAPOWER | E 22 | 33 | 42 | 25 | 9 | 12 | 0 | a new product selling; a new chief financial officer | 1 |
-| [HORIZON INDUSTRIAL PRKS L](companies/HORIZONIND.md) | HORIZONIND | D 25 | 10 | 0 | 0 | 16 | 16 | 100 | nothing new found | 4 |
-| [HPL ELECTRIC & POWER LTD](companies/HPL.md) | HPL | D 28 | 35 | 50 | 0 | 22 | 6 | 41 | a new product selling | 10 |
-| [Himadri Speciality Chemical Ltd.](companies/HSCL.md) | HSCL | E 23 | 30 | 46 | 0 | 12 | 21 | 0 | a new product selling | 9 |
-| [HUBTOWN LIMITED](companies/HUBTOWN.md) | HUBTOWN | E 20 | 26 | 34 | 0 | 24 | 20 | 0 | nothing new found | 8 |
-| [Housing & Urban Development Corporation Ltd.](companies/HUDCO.md) | HUDCO | E 21 | 23 | 38 | 0 | 0 | 6 | 47 | nothing new found | 5 |
-| [HUHTAMAKI INDIA LIMITED](companies/HUHTAMAKI.md) | HUHTAMAKI | C 47 | 81 | 27 | 100 | 70 | 8 | 0 | a new chief executive; rising selling prices | 9 |
-| [Hyundai Motor India Ltd.](companies/HYUNDAI.md) | HYUNDAI | B 56 | 75 | 42 | 100 | 32 | 0 | 99 | a new product selling; a new chief executive | 9 |
-| [INDIABULLS LIMITED](companies/IBULLSLTD.md) | IBULLSLTD | C 40 | 73 | 42 | 100 | 16 | 0 | 0 | a new product selling; a new chief executive | 3 |
-| [ICICI Prudential Asset Management Company Ltd.](companies/ICICIAMC.md) | ICICIAMC | D 31 | 22 | 37 | 0 | 0 | 12 | 100 | nothing new found | 8 |
-| [ICICI Bank Ltd.](companies/ICICIBANK.md) | ICICIBANK | E 13 | 2 | 4 | 0 | 0 | 40 | 0 | nothing new found | 10 |
-| [ICICI Lombard General Insurance Company Ltd.](companies/ICICIGI.md) | ICICIGI | E 23 | 24 | 33 | 0 | 16 | 8 | 50 | nothing new found | 9 |
-| [ICICI Prudential Life Insurance Company Ltd.](companies/ICICIPRULI.md) | ICICIPRULI | C 46 | 65 | 19 | 100 | 0 | 14 | 41 | a new chief executive | 8 |
-| [Indo Count Industries Ltd.](companies/ICIL.md) | ICIL | C 45 | 82 | 42 | 100 | 64 | 0 | 0 | a new product selling; a new chief executive; rising selling prices | 10 |
-| [ICRA LIMITED](companies/ICRA.md) | ICRA | E 18 | 24 | 40 | 0 | 0 | 14 | 0 | a new product selling | 7 |
-| [IDBI Bank Ltd.](companies/IDBI.md) | IDBI | D 29 | 45 | 54 | 50 | 0 | 14 | 0 | a new product selling; an appointment to the chief executive's seat | 1 |
-| [Vodafone Idea Ltd.](companies/IDEA.md) | IDEA | D 39 | 65 | 19 | 100 | 0 | 11 | 0 | a new chief executive | 9 |
-| [IDEAFORGE TECHNO LTD](companies/IDEAFORGE.md) | IDEAFORGE | D 27 | 24 | 39 | 0 | 0 | 0 | 90 | nothing new found | 9 |
-| [IDFC First Bank Ltd.](companies/IDFCFIRSTB.md) | IDFCFIRSTB | E 11 | 0 | 0 | 0 | 0 | 19 | 33 | nothing new found | 11 |
-| [Indian Energy Exchange Ltd.](companies/IEX.md) | IEX | E 21 | 21 | 30 | 0 | 12 | 8 | 50 | nothing new found | 9 |
-| [IFB Industries Ltd.](companies/IFBIND.md) | IFBIND | C 48 | 82 | 28 | 100 | 70 | 12 | 0 | a new chief executive; rising selling prices | 10 |
-| [IFCI Ltd.](companies/IFCI.md) | IFCI | E 17 | 31 | 2 | 50 | 0 | 0 | 0 | an appointment to the chief executive's seat | 1 |
-| [International Gemological Institute Ltd.](companies/IGIL.md) | IGIL | D 37 | 27 | 11 | 0 | 41 | 22 | 100 | rising selling prices | 10 |
-| [Indraprastha Gas Ltd.](companies/IGL.md) | IGL | E 19 | 28 | 0 | 40 | 16 | 11 | 0 | a new chairman | 5 |
-| [I G PETROCHEMICALS LTD](companies/IGPL.md) | IGPL | D 38 | 70 | 0 | 100 | 40 | 0 | 0 | a new chief executive; a supply shortage | 10 |
-| [IIFL Finance Ltd.](companies/IIFL.md) | IIFL | E 21 | 38 | 29 | 50 | 3 | 0 | 0 | an appointment to the chief executive's seat | 9 |
-| [IIFL Capital Services Ltd.](companies/IIFLCAPS.md) | IIFLCAPS | C 46 | 60 | 0 | 100 | 0 | 12 | 65 | a new chief executive | 10 |
-| [Inventurus Knowledge Solutions Ltd.](companies/IKS.md) | IKS | C 55 | 72 | 45 | 100 | 4 | 0 | 100 | a new product selling; a new chief executive | 10 |
-| [IMAGICAAWORLD ENT LTD](companies/IMAGICAA.md) | IMAGICAA | E 13 | 17 | 22 | 0 | 12 | 0 | 28 | nothing new found | 4 |
-| [Indian Metals & Ferro Alloys Ltd.](companies/IMFA.md) | IMFA | D 36 | 66 | 0 | 25 | 100 | 0 | 0 | a new chief financial officer; rising selling prices | 7 |
-| [INSOLATION ENERGY LIMITED](companies/INA.md) | INA | E 15 | 0 | 0 | 0 | 0 | 0 | 100 | nothing new found | 6 |
-| [Indegene Ltd.](companies/INDGN.md) | INDGN | C 51 | 48 | 80 | 0 | 0 | 36 | 96 | a new product selling | 11 |
-| [Indian Hotels Co. Ltd.](companies/INDHOTEL.md) | INDHOTEL | D 30 | 35 | 19 | 0 | 50 | 35 | 0 | rising selling prices | 10 |
-| [India Cements Ltd.](companies/INDIACEM.md) | INDIACEM | C 43 | 79 | 8 | 100 | 70 | 0 | 0 | a new chief executive; rising selling prices | 9 |
-| [India Glycols Ltd.](companies/INDIAGLYCO.md) | INDIAGLYCO | E 16 | 30 | 23 | 0 | 40 | 0 | 0 | a supply shortage | 10 |
-| [Indiamart Intermesh Ltd.](companies/INDIAMART.md) | INDIAMART | D 37 | 44 | 4 | 0 | 72 | 10 | 64 | rising selling prices | 9 |
-| [Indian Bank](companies/INDIANB.md) | INDIANB | C 42 | 62 | 9 | 100 | 0 | 25 | 0 | a new chief executive | 8 |
-| [INDIAN HUME PIPE CO. LTD.](companies/INDIANHUME.md) | INDIANHUME | E 4 | 6 | 9 | 0 | 4 | 0 | 0 | nothing new found | 1 |
-| [India Shelter Finance Corporation Ltd.](companies/INDIASHLTR.md) | INDIASHLTR | E 14 | 0 | 0 | 0 | 0 | 0 | 93 | nothing new found | 10 |
-| [InterGlobe Aviation Ltd.](companies/INDIGO.md) | INDIGO | D 39 | 40 | 39 | 50 | 0 | 40 | 33 | an appointment to the chief executive's seat | 10 |
-| [Indigo Paints Ltd.](companies/INDIGOPNTS.md) | INDIGOPNTS | D 37 | 47 | 22 | 0 | 70 | 0 | 74 | rising selling prices | 10 |
-| [INDIQUBE SPACES LIMITED](companies/INDIQUBE.md) | INDIQUBE | D 25 | 19 | 0 | 0 | 31 | 0 | 100 | nothing new found | 10 |
-| [INDIA NIPPON ELECT LTD](companies/INDNIPPON.md) | INDNIPPON | D 30 | 54 | 75 | 25 | 20 | 0 | 0 | a new product selling; a new chief financial officer | 5 |
-| [INDOCO REMEDIES LTD.](companies/INDOCO.md) | INDOCO | E 19 | 28 | 36 | 0 | 23 | 14 | 0 | nothing new found | 6 |
-| [INDO-MIM LIMITED](companies/INDOMIM.md) | INDOMIM | D 30 | 13 | 18 | 0 | 9 | 25 | 100 | nothing new found | 3 |
-| [INDO RAMA SYNTHETICS LTD](companies/INDORAMA.md) | INDORAMA | E 17 | 32 | 0 | 0 | 53 | 0 | 0 | rising selling prices | 3 |
-| [INDOSTAR CAPITAL FIN LTD](companies/INDOSTAR.md) | INDOSTAR | C 46 | 62 | 7 | 100 | 3 | 13 | 55 | a new chief executive | 9 |
-| [INDO TECH TRANSFORM LTD.](companies/INDOTECH.md) | INDOTECH | D 40 | 72 | 41 | 100 | 14 | 0 | 0 | a new product selling; a new chief executive | 1 |
-| [INDRAPRASTHA MEDICAL CORP](companies/INDRAMEDCO.md) | INDRAMEDCO | E 14 | 17 | 0 | 0 | 29 | 14 | 0 | nothing new found | 1 |
-| [IND SWIFT LABORATORIES LT](companies/INDSWFTLAB.md) | INDSWFTLAB | E 23 | 42 | 68 | 0 | 8 | 0 | 0 | a new product selling | 6 |
-| [IndusInd Bank Ltd.](companies/INDUSINDBK.md) | INDUSINDBK | E 25 | 38 | 33 | 50 | 0 | 12 | 0 | an appointment to the chief executive's seat | 9 |
-| [Indus Towers Ltd.](companies/INDUSTOWER.md) | INDUSTOWER | E 14 | 16 | 3 | 25 | 0 | 14 | 9 | a new chief financial officer | 5 |
-| [Infosys Ltd.](companies/INFY.md) | INFY | E 23 | 41 | 26 | 50 | 30 | 0 | 0 | an appointment to the chief executive's seat | 7 |
-| [INGERSOLL-RAND INDIA LTD](companies/INGERRAND.md) | INGERRAND | E 23 | 34 | 42 | 0 | 36 | 14 | 0 | a new product selling | 1 |
-| [INNOVA CAPTAB LIMITED](companies/INNOVACAP.md) | INNOVACAP | D 36 | 40 | 27 | 50 | 23 | 0 | 94 | an appointment to the chief executive's seat | 10 |
-| [Inox Green Energy Services Ltd.](companies/INOXGREEN.md) | INOXGREEN | E 20 | 12 | 11 | 0 | 16 | 0 | 86 | nothing new found | 10 |
-| [INOX India Ltd.](companies/INOXINDIA.md) | INOXINDIA | D 30 | 8 | 10 | 0 | 8 | 37 | 93 | nothing new found | 10 |
-| [Inox Wind Ltd.](companies/INOXWIND.md) | INOXWIND | E 12 | 14 | 18 | 0 | 14 | 0 | 28 | nothing new found | 10 |
-| [INSECTICIDES (I) LTD](companies/INSECTICID.md) | INSECTICID | D 33 | 57 | 41 | 0 | 77 | 5 | 0 | a new product; rising selling prices | 10 |
-| [Intellect Design Arena Ltd.](companies/INTELLECT.md) | INTELLECT | D 29 | 45 | 54 | 50 | 3 | 0 | 26 | a new product selling; an appointment to the chief executive's seat | 9 |
-| [INTERARCH BLDNG SOLTN LTD](companies/INTERARCH.md) | INTERARCH | D 39 | 40 | 12 | 50 | 32 | 7 | 98 | an appointment to the chief executive's seat | 10 |
-| [Indian Overseas Bank](companies/IOB.md) | IOB | E 14 | 18 | 13 | 25 | 0 | 12 | 0 | a new chief financial officer | 7 |
-| [Indian Oil Corporation Ltd.](companies/IOC.md) | IOC | E 12 | 10 | 0 | 0 | 16 | 22 | 0 | nothing new found | 5 |
-| [IOL CHEM AND PHARMA LTD](companies/IOLCP.md) | IOLCP | E 22 | 41 | 38 | 0 | 52 | 0 | 0 | rising selling prices | 11 |
-| [Ion Exchange (India) Ltd.](companies/IONEXCHANG.md) | IONEXCHANG | E 3 | 6 | 7 | 0 | 8 | 0 | 0 | nothing new found | 10 |
-| [Ipca Laboratories Ltd.](companies/IPCALAB.md) | IPCALAB | E 22 | 32 | 43 | 0 | 23 | 16 | 0 | a new product selling | 6 |
-| [IRB Infrastructure Developers Ltd.](companies/IRB.md) | IRB | E 17 | 31 | 0 | 50 | 4 | 0 | 0 | an appointment to the chief executive's seat | 7 |
-| [IRCON International Ltd.](companies/IRCON.md) | IRCON | C 47 | 65 | 0 | 100 | 19 | 8 | 58 | a new chief executive | 8 |
-| [Indian Railway Catering And Tourism Corporation Ltd.](companies/IRCTC.md) | IRCTC | E 22 | 15 | 0 | 25 | 0 | 12 | 66 | a new chief financial officer | 5 |
-| [Indian Renewable Energy Development Agency Ltd.](companies/IREDA.md) | IREDA | C 50 | 61 | 4 | 100 | 0 | 7 | 93 | a new chief executive | 1 |
-| [Indian Railway Finance Corporation Ltd.](companies/IRFC.md) | IRFC | E 20 | 17 | 6 | 25 | 0 | 0 | 74 | a new chief financial officer | 5 |
-| [ISGEC HEAVY ENG LTD](companies/ISGEC.md) | ISGEC | E 14 | 13 | 7 | 0 | 19 | 23 | 0 | nothing new found | 11 |
-| [ITC Ltd.](companies/ITC.md) | ITC | E 12 | 11 | 18 | 0 | 0 | 20 | 0 | nothing new found | 1 |
-| [ITC Hotels Ltd.](companies/ITCHOTELS.md) | ITCHOTELS | D 36 | 23 | 6 | 0 | 35 | 29 | 100 | nothing new found | 1 |
-| [INDIA TOUR. DEV. CO. LTD.](companies/ITDC.md) | ITDC | C 45 | 70 | 12 | 100 | 35 | 0 | 43 | a new chief executive | 1 |
-| [ITI Ltd.](companies/ITI.md) | ITI | E 10 | 15 | 18 | 0 | 15 | 7 | 0 | nothing new found | 1 |
-| [Le Travenues Technology Ltd.](companies/IXIGO.md) | IXIGO | D 34 | 29 | 48 | 0 | 0 | 12 | 97 | a new product selling | 9 |
-| [Jammu & Kashmir Bank Ltd.](companies/J&KBANK.md) | J&KBANK | D 33 | 60 | 0 | 100 | 0 | 0 | 0 | a new chief executive | 9 |
-| [JAI BALAJI INDUSTRIES Ltd.](companies/JAIBALAJI.md) | JAIBALAJI | E 16 | 28 | 0 | 0 | 47 | 0 | 0 | rising selling prices | 5 |
-| [JAI CORP LIMITED](companies/JAICORPLTD.md) | JAICORPLTD | E 15 | 21 | 0 | 0 | 36 | 11 | 0 | nothing new found | 1 |
-| [Jain Resource Recycling Ltd.](companies/JAINREC.md) | JAINREC | D 35 | 30 | 46 | 0 | 12 | 12 | 100 | a new product selling | 9 |
-| [Jamna Auto Industries Ltd.](companies/JAMNAAUTO.md) | JAMNAAUTO | E 9 | 17 | 20 | 0 | 20 | 0 | 0 | nothing new found | 3 |
-| [JASH ENGINEERING LIMITED](companies/JASH.md) | JASH | D 32 | 30 | 47 | 0 | 9 | 16 | 66 | a new product selling | 10 |
-| [JAYKAY ENTERPRISES LTD](companies/JAYKAY.md) | JAYKAY | E 17 | 4 | 8 | 0 | 0 | 0 | 100 | nothing new found | 1 |
-| [Jayaswal Neco Industries Ltd.](companies/JAYNECOIND.md) | JAYNECOIND | E 22 | 27 | 24 | 0 | 35 | 25 | 0 | nothing new found | 1 |
-| [JBM Auto Ltd.](companies/JBMA.md) | JBMA | E 15 | 27 | 34 | 0 | 27 | 0 | 0 | nothing new found | 1 |
-| [J.G.CHEMICALS LIMITED](companies/JGCHEM.md) | JGCHEM | C 44 | 54 | 48 | 0 | 70 | 0 | 95 | a new product selling; rising selling prices | 10 |
-| [JINDAL POLY FILMS LIMITED](companies/JINDALPOLY.md) | JINDALPOLY | E 16 | 29 | 19 | 0 | 40 | 0 | 0 | a supply shortage | 1 |
-| [Jindal Saw Ltd.](companies/JINDALSAW.md) | JINDALSAW | E 9 | 17 | 0 | 0 | 28 | 0 | 0 | nothing new found | 5 |
-| [Jindal Steel Ltd.](companies/JINDALSTEL.md) | JINDALSTEL | C 45 | 74 | 0 | 100 | 54 | 16 | 0 | a new chief executive; rising selling prices | 9 |
-| [JINDAL DRILLING IND. LTD](companies/JINDRILL.md) | JINDRILL | E 0 | 0 | 0 | 0 | 0 | 0 | 0 | nothing new found | 8 |
-| [JINDAL WORLDWIDE LTD](companies/JINDWORLD.md) | JINDWORLD | E 17 | 32 | 18 | 0 | 45 | 0 | 0 | a new technology | 1 |
-| [Jio Financial Services Ltd.](companies/JIOFIN.md) | JIOFIN | C 43 | 50 | 83 | 0 | 0 | 6 | 91 | a new product selling | 9 |
-| [JAIN IRRIGATION SYSTEMS](companies/JISLJALEQS.md) | JISLJALEQS | E 14 | 21 | 0 | 0 | 36 | 8 | 0 | nothing new found | 5 |
-| [J.K. Cement Ltd.](companies/JKCEMENT.md) | JKCEMENT | D 38 | 60 | 37 | 0 | 85 | 16 | 0 | rising selling prices | 8 |
-| [JKUMAR INFR.LTD.](companies/JKIL.md) | JKIL | E 10 | 12 | 3 | 0 | 19 | 12 | 0 | nothing new found | 7 |
-| [JK Lakshmi Cement Ltd.](companies/JKLAKSHMI.md) | JKLAKSHMI | D 28 | 43 | 5 | 0 | 70 | 14 | 0 | rising selling prices | 7 |
-| [JK Paper Ltd.](companies/JKPAPER.md) | JKPAPER | E 9 | 17 | 23 | 0 | 12 | 0 | 0 | nothing new found | 1 |
-| [JK Tyre & Industries Ltd.](companies/JKTYRE.md) | JKTYRE | E 24 | 43 | 25 | 0 | 62 | 0 | 0 | rising selling prices | 9 |
-| [Jupiter Life Line Hospitals Ltd.](companies/JLHL.md) | JLHL | D 33 | 34 | 29 | 40 | 21 | 0 | 92 | a new chairman | 10 |
-| [JM Financial Ltd.](companies/JMFINANCIL.md) | JMFINANCIL | E 7 | 8 | 2 | 0 | 13 | 8 | 0 | nothing new found | 10 |
-| [JNK INDIA LIMITED](companies/JNKINDIA.md) | JNKINDIA | E 24 | 17 | 0 | 25 | 9 | 0 | 96 | a new chief financial officer | 10 |
-| [JUNIPER GREEN ENERGY LTD](companies/JNPR.md) | JNPR | E 20 | 0 | 0 | 0 | 0 | 16 | 100 | nothing new found | 4 |
-| [Jaiprakash Power Ventures Ltd.](companies/JPPOWER.md) | JPPOWER | E 9 | 17 | 6 | 25 | 0 | 0 | 0 | a new chief financial officer | 1 |
-| [Jana Small Finance Bank Ltd.](companies/JSFB.md) | JSFB | D 31 | 30 | 24 | 40 | 0 | 0 | 94 | a new chairman | 9 |
-| [Jindal Stainless Ltd.](companies/JSL.md) | JSL | E 25 | 39 | 41 | 25 | 40 | 12 | 0 | a new product selling; a new chief financial officer | 10 |
-| [Jeena Sikho Lifecare Ltd.](companies/JSLL.md) | JSLL | C 42 | 49 | 82 | 0 | 0 | 0 | 97 | a new product selling | 10 |
-| [JSW Cement Ltd.](companies/JSWCEMENT.md) | JSWCEMENT | D 38 | 42 | 0 | 50 | 48 | 0 | 100 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [JSW Dulux Ltd.](companies/JSWDULUX.md) | JSWDULUX | C 46 | 84 | 20 | 100 | 85 | 0 | 0 | a new chief executive; rising selling prices | 11 |
-| [JSW Energy Ltd.](companies/JSWENERGY.md) | JSWENERGY | E 15 | 19 | 0 | 25 | 15 | 16 | 0 | a new chief financial officer | 9 |
-| [JSW HOLDINGS LIMITED](companies/JSWHL.md) | JSWHL | E 3 | 0 | 0 | 0 | 0 | 9 | 0 | nothing new found | 1 |
-| [JSW Infrastructure Ltd.](companies/JSWINFRA.md) | JSWINFRA | E 22 | 15 | 0 | 25 | 0 | 0 | 92 | a new chief financial officer | 9 |
-| [JSW Steel Ltd.](companies/JSWSTEEL.md) | JSWSTEEL | E 22 | 23 | 17 | 0 | 32 | 31 | 0 | nothing new found | 8 |
-| [JTEKT INDIA LIMITED](companies/JTEKTINDIA.md) | JTEKTINDIA | C 48 | 84 | 85 | 100 | 20 | 7 | 0 | a new product selling; a new chief executive | 5 |
-| [JTL INDUSTRIES LIMITED](companies/JTLIND.md) | JTLIND | D 29 | 52 | 45 | 50 | 55 | 0 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 10 |
-| [JUBILANT AGRI N CON PRO L](companies/JUBLCPL.md) | JUBLCPL | C 44 | 46 | 49 | 0 | 57 | 12 | 100 | a new product selling; rising selling prices | 1 |
-| [Jubilant Foodworks Ltd.](companies/JUBLFOOD.md) | JUBLFOOD | D 40 | 67 | 28 | 0 | 100 | 10 | 0 | rising selling prices | 9 |
-| [Jubilant Ingrevia Ltd.](companies/JUBLINGREA.md) | JUBLINGREA | C 49 | 63 | 48 | 0 | 85 | 11 | 75 | a new product selling; rising selling prices | 8 |
-| [Jubilant Pharmova Ltd.](companies/JUBLPHARMA.md) | JUBLPHARMA | D 37 | 50 | 60 | 50 | 8 | 32 | 0 | a new product selling; an appointment to the chief executive's seat | 3 |
-| [JUNIPER HOTELS LIMITED](companies/JUNIPER.md) | JUNIPER | D 32 | 27 | 0 | 0 | 45 | 11 | 95 | rising selling prices | 9 |
-| [Justdial Ltd.](companies/JUSTDIAL.md) | JUSTDIAL | C 40 | 70 | 0 | 100 | 40 | 0 | 13 | a new chief executive; a supply shortage | 5 |
-| [Jupiter Wagons Ltd.](companies/JWL.md) | JWL | E 10 | 18 | 14 | 25 | 0 | 0 | 0 | a new chief financial officer | 10 |
-| [Jyothy Labs Ltd.](companies/JYOTHYLAB.md) | JYOTHYLAB | E 24 | 37 | 27 | 0 | 50 | 14 | 0 | rising selling prices | 11 |
-| [Jyoti CNC Automation Ltd.](companies/JYOTICNC.md) | JYOTICNC | D 26 | 8 | 8 | 0 | 9 | 25 | 94 | nothing new found | 10 |
-| [KABRA EXTRUSION TECHNIK L](companies/KABRAEXTRU.md) | KABRAEXTRU | E 21 | 39 | 30 | 50 | 9 | 0 | 0 | an appointment to the chief executive's seat | 1 |
-| [Kajaria Ceramics Ltd.](companies/KAJARIACER.md) | KAJARIACER | D 40 | 72 | 0 | 50 | 100 | 0 | 0 | an appointment to the chief executive's seat; rising selling prices | 6 |
-| [KALPATARU LIMITED](companies/KALPATARU.md) | KALPATARU | D 28 | 18 | 15 | 0 | 24 | 11 | 100 | nothing new found | 10 |
-| [Kalyan Jewellers India Ltd.](companies/KALYANKJIL.md) | KALYANKJIL | D 36 | 31 | 34 | 0 | 38 | 25 | 75 | nothing new found | 10 |
-| [KANOHAR ELECTRICALS LTD](companies/KANOHAR.md) | KANOHAR | E 20 | 8 | 0 | 0 | 14 | 0 | 100 | nothing new found | 4 |
-| [Kansai Nerolac Paints Ltd.](companies/KANSAINER.md) | KANSAINER | C 54 | 89 | 54 | 100 | 85 | 17 | 0 | a new product selling; a new chief executive; rising selling prices | 10 |
-| [KARAMTARA ENGINEERING L](companies/KARAMTARA.md) | KARAMTARA | E 25 | 17 | 0 | 0 | 29 | 0 | 100 | nothing new found | 4 |
-| [Karur Vysya Bank Ltd.](companies/KARURVYSYA.md) | KARURVYSYA | E 19 | 34 | 47 | 25 | 0 | 0 | 0 | a new product selling; a new chief financial officer | 9 |
-| [Kaynes Technology India Ltd.](companies/KAYNES.md) | KAYNES | C 50 | 68 | 21 | 100 | 17 | 0 | 86 | a new chief executive | 10 |
-| [KCP LTD](companies/KCP.md) | KCP | E 19 | 28 | 0 | 0 | 48 | 11 | 0 | rising selling prices | 1 |
-| [KDDL LIMITED](companies/KDDL.md) | KDDL | D 29 | 31 | 47 | 0 | 12 | 22 | 37 | a new product selling | 8 |
-| [Kec International Ltd.](companies/KEC.md) | KEC | E 1 | 3 | 0 | 0 | 4 | 0 | 0 | nothing new found | 10 |
-| [KEI Industries Ltd.](companies/KEI.md) | KEI | E 21 | 32 | 0 | 0 | 54 | 11 | 0 | rising selling prices | 9 |
-| [KERNEX MICROSYS(I) LTD](companies/KERNEX.md) | KERNEX | E 16 | 30 | 0 | 50 | 0 | 0 | 0 | an appointment to the chief executive's seat | 1 |
-| [Kfin Technologies Ltd.](companies/KFINTECH.md) | KFINTECH | C 54 | 62 | 83 | 50 | 0 | 22 | 87 | a new product selling; an appointment to the chief executive's seat | 9 |
-| [KALYANI INVEST CO LTD](companies/KICL.md) | KICL | D 37 | 60 | 0 | 100 | 0 | 12 | 0 | a new chief executive | 1 |
-| [Krishna Institute of Medical Sciences Ltd.](companies/KIMS.md) | KIMS | D 26 | 17 | 0 | 0 | 29 | 18 | 77 | nothing new found | 10 |
-| [KINGFA SCI & TEC IND LTD.](companies/KINGFA.md) | KINGFA | C 48 | 77 | 45 | 100 | 36 | 0 | 42 | a new product selling; a new chief executive | 1 |
-| [KIOCL LIMITED](companies/KIOCL.md) | KIOCL | E 15 | 9 | 6 | 0 | 12 | 12 | 42 | nothing new found | 1 |
-| [KIRI INDUSTRIES LIMITED](companies/KIRIINDUS.md) | KIRIINDUS | E 12 | 21 | 12 | 0 | 30 | 0 | 0 | nothing new found | 10 |
-| [Kirloskar Brothers Ltd.](companies/KIRLOSBROS.md) | KIRLOSBROS | E 22 | 40 | 15 | 50 | 32 | 0 | 0 | an appointment to the chief executive's seat | 10 |
-| [Kirloskar Oil Eng Ltd.](companies/KIRLOSENG.md) | KIRLOSENG | E 23 | 43 | 32 | 40 | 46 | 0 | 0 | a new chairman; rising selling prices | 10 |
-| [KIRLOSKAR INDUSTRIES LTD](companies/KIRLOSIND.md) | KIRLOSIND | C 42 | 70 | 5 | 100 | 35 | 14 | 0 | a new chief executive | 1 |
-| [Kirloskar Pneumatic Company Ltd.](companies/KIRLPNU.md) | KIRLPNU | C 44 | 72 | 25 | 100 | 32 | 14 | 0 | a new chief executive | 8 |
-| [ONEMI TECHNOLOGY SOL LTD](companies/KISSHT.md) | KISSHT | E 18 | 6 | 10 | 0 | 0 | 0 | 100 | nothing new found | 7 |
-| [Kitex Garments Ltd.](companies/KITEX.md) | KITEX | E 17 | 25 | 34 | 0 | 18 | 8 | 7 | nothing new found | 1 |
-| [KEWAL KIRAN CLOTHING LTD](companies/KKCL.md) | KKCL | E 15 | 23 | 12 | 0 | 33 | 9 | 0 | nothing new found | 9 |
-| [KNOWLEDGE MARINE & EN W L](companies/KMEW.md) | KMEW | E 19 | 0 | 0 | 0 | 0 | 25 | 75 | nothing new found | 8 |
-| [KNACK PACKAGING LIMITED](companies/KNACK.md) | KNACK | C 41 | 41 | 49 | 0 | 48 | 13 | 100 | a new product selling; rising selling prices | 4 |
-| [KNR Constructions Ltd.](companies/KNRCON.md) | KNRCON | E 1 | 3 | 0 | 0 | 4 | 0 | 0 | nothing new found | 10 |
-| [KOLTE PATIL DEV. LTD.](companies/KOLTEPATIL.md) | KOLTEPATIL | D 31 | 56 | 45 | 70 | 16 | 0 | 0 | a new product selling; an open offer for the company's shares | 5 |
-| [Kotak Mahindra Bank Ltd.](companies/KOTAKBANK.md) | KOTAKBANK | D 26 | 30 | 0 | 50 | 0 | 30 | 0 | an appointment to the chief executive's seat | 7 |
-| [KPI Green Energy Ltd.](companies/KPIGREEN.md) | KPIGREEN | E 5 | 9 | 15 | 0 | 0 | 0 | 0 | nothing new found | 10 |
-| [Kalpataru Projects International Ltd.](companies/KPIL.md) | KPIL | E 11 | 13 | 20 | 0 | 4 | 12 | 0 | nothing new found | 9 |
-| [KPIT Technologies Ltd.](companies/KPITTECH.md) | KPITTECH | D 29 | 28 | 15 | 40 | 3 | 13 | 62 | a new chairman | 10 |
-| [K.P.R. Mill Ltd.](companies/KPRMILL.md) | KPRMILL | E 20 | 23 | 0 | 0 | 38 | 25 | 0 | nothing new found | 5 |
-| [KRBL Ltd.](companies/KRBL.md) | KRBL | D 30 | 55 | 50 | 0 | 71 | 0 | 0 | a new product selling; rising selling prices | 10 |
-| [KRISHANA PHOSCHEM LIMITED](companies/KRISHANA.md) | KRISHANA | C 41 | 39 | 38 | 0 | 50 | 34 | 65 | rising selling prices | 10 |
-| [KRN HEAT EXCHANGER AND REFRIGERATION Ltd.](companies/KRN.md) | KRN | D 37 | 41 | 58 | 25 | 0 | 0 | 99 | a new product selling; a new chief financial officer | 8 |
-| [KROSS LIMITED](companies/KROSS.md) | KROSS | C 44 | 53 | 58 | 0 | 63 | 0 | 98 | a new product selling; rising selling prices | 10 |
-| [KRSNAA DIAGNOSTICS LTD](companies/KRSNAA.md) | KRSNAA | D 37 | 42 | 11 | 50 | 40 | 10 | 78 | an appointment to the chief executive's seat; a supply shortage | 10 |
-| [KSB Ltd.](companies/KSB.md) | KSB | D 25 | 42 | 54 | 0 | 39 | 8 | 0 | a new product selling | 9 |
-| [Kaveri Seed Company Ltd.](companies/KSCL.md) | KSCL | E 24 | 38 | 41 | 25 | 38 | 10 | 0 | a new product selling; a new chief financial officer | 10 |
-| [KSH INTERNATIONAL LIMITED](companies/KSHINTL.md) | KSHINTL | C 53 | 70 | 12 | 100 | 32 | 0 | 100 | a new chief executive | 10 |
-| [KALYANI STEELS LIMITED](companies/KSL.md) | KSL | E 22 | 41 | 3 | 40 | 50 | 0 | 0 | a new chairman; rising selling prices | 1 |
-| [Karnataka Bank Ltd.](companies/KTKBANK.md) | KTKBANK | C 41 | 74 | 56 | 100 | 0 | 0 | 0 | a new product selling; a new chief executive | 10 |
-| [KUSUMGAR LIMITED](companies/KUSUMGAR.md) | KUSUMGAR | D 34 | 34 | 30 | 25 | 38 | 0 | 100 | a new chief financial officer | 3 |
-| [KWALITY WALL'S (INDIA) L](companies/KWIL.md) | KWIL | C 49 | 56 | 30 | 70 | 40 | 10 | 100 | an open offer for the company's shares; a supply shortage | 1 |
-| [LALITHAA JEWELLERY MART L](companies/LALITHAA.md) | LALITHAA | E 19 | 7 | 0 | 0 | 12 | 0 | 100 | nothing new found | 1 |
-| [Dr. Lal Path Labs Ltd.](companies/LALPATHLAB.md) | LALPATHLAB | B 56 | 71 | 43 | 0 | 100 | 40 | 34 | a new product selling; rising selling prices | 9 |
-| [LANDMARK CARS LIMITED](companies/LANDMARK.md) | LANDMARK | C 45 | 58 | 65 | 40 | 50 | 0 | 87 | a new product selling; a new chairman; rising selling prices | 10 |
-| [LA OPALA RG LIMITED](companies/LAOPALA.md) | LAOPALA | E 8 | 9 | 12 | 0 | 6 | 9 | 0 | nothing new found | 1 |
-| [LASER POWER & INFRA LTD](companies/LASERPOWER.md) | LASERPOWER | D 33 | 32 | 15 | 0 | 47 | 0 | 100 | rising selling prices | 5 |
-| [Latent View Analytics Ltd.](companies/LATENTVIEW.md) | LATENTVIEW | C 46 | 63 | 0 | 100 | 11 | 0 | 80 | a new chief executive | 8 |
-| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | D 34 | 33 | 51 | 0 | 8 | 30 | 43 | a new product selling | 9 |
-| [LCC PROJECTS LIMITED](companies/LCCPROJECT.md) | LCCPROJECT | E 16 | 3 | 0 | 0 | 4 | 0 | 100 | nothing new found | 2 |
-| [LOHIA CORP LIMITED](companies/LCL.md) | LCL | D 37 | 40 | 59 | 0 | 17 | 0 | 100 | a new product selling | 5 |
-| [LEAP INDIA LIMITED](companies/LEAPIND.md) | LEAPIND | D 33 | 19 | 0 | 0 | 31 | 26 | 100 | nothing new found | 5 |
-| [Lemon Tree Hotels Ltd.](companies/LEMONTREE.md) | LEMONTREE | B 60 | 84 | 7 | 100 | 90 | 20 | 54 | a new chief executive; rising selling prices | 11 |
-| [Lenskart Solutions Ltd.](companies/LENSKART.md) | LENSKART | C 54 | 56 | 57 | 0 | 70 | 26 | 100 | a new product selling; rising selling prices | 7 |
-| [LG BALAKRISHNAN & BROS](companies/LGBBROSLTD.md) | LGBBROSLTD | E 10 | 12 | 0 | 0 | 20 | 11 | 0 | nothing new found | 1 |
-| [LG Electronics India Ltd.](companies/LGEINDIA.md) | LGEINDIA | B+ 70 | 78 | 72 | 0 | 100 | 41 | 100 | a new product selling; rising selling prices | 10 |
-| [LIC Housing Finance Ltd.](companies/LICHSGFIN.md) | LICHSGFIN | D 39 | 60 | 2 | 100 | 0 | 19 | 0 | a new chief executive | 10 |
-| [Life Insurance Corporation of India](companies/LICI.md) | LICI | B 58 | 72 | 50 | 100 | 0 | 19 | 83 | a new product; a new chief executive | 8 |
-| [Linde India Ltd.](companies/LINDEINDIA.md) | LINDEINDIA | C 41 | 67 | 0 | 100 | 27 | 16 | 0 | a new chief executive | 1 |
-| [Lloyds Engineering Works Ltd.](companies/LLOYDSENGG.md) | LLOYDSENGG | E 21 | 23 | 34 | 0 | 9 | 9 | 39 | nothing new found | 1 |
-| [Lloyds Enterprises Ltd.](companies/LLOYDSENT.md) | LLOYDSENT | E 2 | 4 | 8 | 0 | 0 | 0 | 0 | nothing new found | 1 |
-| [Lloyds Metals And Energy Ltd.](companies/LLOYDSME.md) | LLOYDSME | E 16 | 29 | 12 | 0 | 43 | 0 | 0 | rising selling prices | 10 |
-| [LMW LIMITED](companies/LMW.md) | LMW | E 21 | 24 | 29 | 0 | 24 | 26 | 0 | nothing new found | 5 |
-| [Lodha Developers Ltd.](companies/LODHA.md) | LODHA | D 37 | 47 | 47 | 50 | 31 | 0 | 76 | a new product selling; an appointment to the chief executive's seat | 9 |
-| [SRI LOTUS DEVELOPERS AND REALTY Ltd.](companies/LOTUSDEV.md) | LOTUSDEV | D 30 | 19 | 24 | 0 | 16 | 16 | 100 | nothing new found | 10 |
-| [Larsen & Toubro Ltd.](companies/LT.md) | LT | E 21 | 19 | 14 | 25 | 4 | 36 | 0 | a new chief financial officer | 5 |
-| [L&T Finance Ltd.](companies/LTF.md) | LTF | E 19 | 32 | 52 | 0 | 3 | 5 | 0 | a new product selling | 10 |
-| [LT Foods Ltd.](companies/LTFOODS.md) | LTFOODS | D 30 | 44 | 40 | 0 | 56 | 19 | 0 | rising selling prices | 9 |
-| [LTM Ltd.](companies/LTM.md) | LTM | C 53 | 75 | 58 | 100 | 3 | 20 | 39 | a new product selling; a new chief executive | 10 |
-| [L&T Technology Services Ltd.](companies/LTTS.md) | LTTS | D 35 | 40 | 55 | 25 | 4 | 24 | 41 | a new product selling; a new chief financial officer | 9 |
-| [LUMAX INDUSTRIES LTD](companies/LUMAXIND.md) | LUMAXIND | D 27 | 40 | 59 | 0 | 20 | 16 | 0 | a new product selling | 10 |
-| [Lumax Auto Technologies Ltd.](companies/LUMAXTECH.md) | LUMAXTECH | C 43 | 57 | 69 | 50 | 20 | 40 | 0 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [LUMINO INDUSTRIES LIMITED](companies/LUMINO.md) | LUMINO | D 26 | 19 | 0 | 0 | 32 | 0 | 100 | nothing new found | 2 |
-| [Lupin Ltd.](companies/LUPIN.md) | LUPIN | E 22 | 33 | 52 | 0 | 8 | 12 | 0 | a new product selling | 10 |
-| [LUX INDUSTRIES LIMITED](companies/LUXIND.md) | LUXIND | E 22 | 22 | 30 | 0 | 18 | 14 | 34 | nothing new found | 5 |
-| [Laxmi Organic Industries Ltd.](companies/LXCHEM.md) | LXCHEM | D 30 | 34 | 22 | 25 | 40 | 0 | 75 | a new chief financial officer; a supply shortage | 9 |
-| [Mahindra & Mahindra Ltd.](companies/M&M.md) | M&M | D 38 | 56 | 42 | 0 | 76 | 22 | 0 | a new product selling; rising selling prices | 9 |
-| [Mahindra & Mahindra Financial Services Ltd.](companies/M&MFIN.md) | M&MFIN | E 12 | 19 | 16 | 25 | 3 | 6 | 0 | a new chief financial officer | 9 |
-| [MACPOWER CNC MACHINES LTD](companies/MACPOWER.md) | MACPOWER | D 27 | 50 | 66 | 25 | 24 | 0 | 0 | a new product selling; a new chief financial officer | 10 |
-| [Bank of Maharashtra](companies/MAHABANK.md) | MAHABANK | D 27 | 24 | 30 | 25 | 0 | 45 | 0 | a new chief financial officer | 9 |
-| [MAHAMAYA STEEL INDS LTD](companies/MAHASTEEL.md) | MAHASTEEL | E 15 | 17 | 0 | 0 | 28 | 0 | 39 | nothing new found | 1 |
-| [MAHINDRA LIFESPACE DEVLTD](companies/MAHLIFE.md) | MAHLIFE | D 38 | 69 | 100 | 25 | 16 | 0 | 0 | a new product selling; a new chief financial officer | 9 |
-| [MAHINDRA LOGISTIC LIMITED](companies/MAHLOG.md) | MAHLOG | C 48 | 74 | 38 | 100 | 32 | 0 | 51 | a new chief executive | 9 |
-| [Maharashtra Scooters Ltd.](companies/MAHSCOOTER.md) | MAHSCOOTER | E 5 | 0 | 0 | 0 | 0 | 16 | 0 | nothing new found | 0 |
-| [Maharashtra Seamless Ltd.](companies/MAHSEAMLES.md) | MAHSEAMLES | E 20 | 37 | 0 | 50 | 28 | 0 | 0 | an appointment to the chief executive's seat | 8 |
-| [MAITHAN ALLOYS LTD](companies/MAITHANALL.md) | MAITHANALL | D 35 | 60 | 0 | 100 | 0 | 8 | 0 | a new chief executive | 1 |
-| [Manappuram Finance Ltd.](companies/MANAPPURAM.md) | MANAPPURAM | C 41 | 68 | 30 | 100 | 3 | 0 | 25 | a new chief executive | 8 |
-| [MANGALAM CEMENT LTD](companies/MANGLMCEM.md) | MANGLMCEM | E 18 | 24 | 0 | 0 | 40 | 16 | 0 | a supply shortage | 1 |
-| [MAN INDUSTRIES (I) LTD.](companies/MANINDS.md) | MANINDS | E 13 | 23 | 0 | 25 | 28 | 0 | 0 | a new chief financial officer | 10 |
-| [MAN INFRA LTD](companies/MANINFRA.md) | MANINFRA | E 25 | 39 | 45 | 40 | 16 | 11 | 0 | a new product selling; a new chairman | 4 |
-| [MANIPAL HEALTH ENTERPRI L](companies/MANIPALHOS.md) | MANIPALHOS | D 29 | 13 | 0 | 0 | 21 | 25 | 100 | nothing new found | 5 |
-| [Mankind Pharma Ltd.](companies/MANKIND.md) | MANKIND | C 53 | 48 | 59 | 0 | 52 | 45 | 89 | a new product selling; rising selling prices | 10 |
-| [Manorama Industries Ltd.](companies/MANORAMA.md) | MANORAMA | C 40 | 73 | 36 | 100 | 25 | 0 | 0 | a new chief executive | 9 |
-| [Vedant Fashions Ltd.](companies/MANYAVAR.md) | MANYAVAR | C 40 | 43 | 10 | 50 | 48 | 14 | 81 | an appointment to the chief executive's seat; rising selling prices | 9 |
-| [C.E. Info Systems Ltd.](companies/MAPMYINDIA.md) | MAPMYINDIA | D 34 | 40 | 38 | 50 | 0 | 0 | 80 | an appointment to the chief executive's seat | 10 |
-| [MARATHON NXTGEN REALT LTD](companies/MARATHON.md) | MARATHON | D 31 | 34 | 30 | 0 | 44 | 19 | 41 | rising selling prices | 10 |
-| [Marico Ltd.](companies/MARICO.md) | MARICO | C 53 | 72 | 47 | 50 | 87 | 45 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 17 |
-| [MARINE ELECTRICAL (I) LTD](companies/MARINE.md) | MARINE | E 23 | 26 | 30 | 25 | 9 | 30 | 0 | a new chief financial officer | 1 |
-| [Marksans Pharma Ltd.](companies/MARKSANS.md) | MARKSANS | D 31 | 56 | 71 | 50 | 8 | 0 | 0 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [MARSONS LIMITED](companies/MARSONS.md) | MARSONS | D 33 | 13 | 0 | 0 | 21 | 36 | 100 | nothing new found | 1 |
-| [Maruti Suzuki India Ltd.](companies/MARUTI.md) | MARUTI | E 23 | 34 | 43 | 0 | 32 | 14 | 0 | a new product selling | 9 |
-| [MAS FINANCIAL SERV LTD](companies/MASFIN.md) | MASFIN | E 15 | 8 | 12 | 0 | 3 | 12 | 50 | nothing new found | 11 |
-| [Mastek Ltd.](companies/MASTEK.md) | MASTEK | E 24 | 36 | 21 | 50 | 3 | 14 | 0 | an appointment to the chief executive's seat | 9 |
-| [MAX ESTATES LIMITED](companies/MAXESTATES.md) | MAXESTATES | D 33 | 25 | 35 | 0 | 16 | 19 | 92 | nothing new found | 9 |
-| [Max Healthcare Institute Ltd.](companies/MAXHEALTH.md) | MAXHEALTH | D 26 | 29 | 4 | 0 | 46 | 0 | 71 | rising selling prices | 11 |
-| [MAYUR UNIQUOTERS LTD](companies/MAYURUNIQ.md) | MAYURUNIQ | D 27 | 48 | 12 | 0 | 75 | 0 | 7 | rising selling prices | 6 |
-| [Mazagoan Dock Shipbuilders Ltd.](companies/MAZDOCK.md) | MAZDOCK | E 11 | 0 | 0 | 0 | 0 | 0 | 72 | nothing new found | 4 |
-| [MADHYA BHARAT AGRO P. LTD](companies/MBAPL.md) | MBAPL | B 62 | 56 | 75 | 0 | 45 | 70 | 65 | a new product selling; rising selling prices | 9 |
-| [Multi Commodity Exchange of India Ltd.](companies/MCX.md) | MCX | E 10 | 0 | 0 | 0 | — | 31 | 2 | nothing new found | 0 |
-| [Global Health Ltd.](companies/MEDANTA.md) | MEDANTA | C 46 | 47 | 42 | 0 | 61 | 25 | 86 | a new product selling; rising selling prices | 10 |
-| [MEDI ASSIST HEALTH SER L](companies/MEDIASSIST.md) | MEDIASSIST | E 20 | 10 | 17 | 0 | 0 | 0 | 94 | nothing new found | 10 |
-| [Medplus Health Services Ltd.](companies/MEDPLUS.md) | MEDPLUS | E 22 | 16 | 26 | 0 | 0 | 5 | 80 | nothing new found | 8 |
-| [Meesho Ltd.](companies/MEESHO.md) | MEESHO | D 38 | 25 | 42 | 0 | 0 | 31 | 100 | a new product selling | 4 |
-| [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | B 57 | 77 | 30 | 100 | 48 | 37 | 28 | a new chief executive; rising selling prices | 9 |
-| [METRO BRANDS LIMITED](companies/METROBRAND.md) | METROBRAND | B 58 | 76 | 25 | 50 | 100 | 12 | 80 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [Metropolis Healthcare Ltd.](companies/METROPOLIS.md) | METROPOLIS | B+ 69 | 54 | 13 | 0 | 85 | 100 | 62 | rising selling prices | 11 |
-| [Max Financial Services Ltd.](companies/MFSL.md) | MFSL | E 20 | 29 | 38 | 25 | 0 | 12 | 0 | a new chief financial officer | 9 |
-| [Mahanagar Gas Ltd.](companies/MGL.md) | MGL | C 46 | 66 | 0 | 100 | 22 | 14 | 39 | a new chief executive | 9 |
-| [MAHINDRA HOLIDAYS LTD](companies/MHRIL.md) | MHRIL | E 20 | 32 | 29 | 25 | 35 | 7 | 0 | a new chief financial officer | 10 |
-| [Mishra Dhatu Nigam Ltd.](companies/MIDHANI.md) | MIDHANI | C 42 | 62 | 6 | 100 | 0 | 0 | 54 | a new chief executive | 6 |
-| [MIDWEST LIMITED](companies/MIDWESTLTD.md) | MIDWESTLTD | D 29 | 26 | 15 | 0 | 38 | 0 | 100 | nothing new found | 10 |
-| [MILKY MIST DAIRY FOOD L](companies/MILKYMIST.md) | MILKYMIST | C 44 | 53 | 45 | 0 | 70 | 0 | 100 | a new product selling; rising selling prices | 6 |
-| [Minda Corporation Ltd.](companies/MINDACORP.md) | MINDACORP | C 49 | 58 | 72 | 50 | 20 | 45 | 24 | a new product selling; an appointment to the chief executive's seat | 6 |
-| [MM FORGINGS LTD](companies/MMFL.md) | MMFL | D 31 | 39 | 24 | 25 | 48 | 33 | 0 | a new chief financial officer; rising selling prices | 7 |
-| [MMTC Ltd.](companies/MMTC.md) | MMTC | E 20 | 30 | 0 | 50 | 0 | 9 | 3 | an appointment to the chief executive's seat | 1 |
-| [MOIL Ltd.](companies/MOIL.md) | MOIL | D 25 | 40 | 0 | 50 | 42 | 10 | 0 | an appointment to the chief executive's seat; rising selling prices | 5 |
-| [MOLBIO DIAGNOSTICS LTD](companies/MOLBIO.md) | MOLBIO | D 36 | 31 | 26 | 0 | 40 | 14 | 100 | a supply shortage | 3 |
-| [MOLD-TEK PACKAGING LTD](companies/MOLDTKPAC.md) | MOLDTKPAC | D 38 | 61 | 41 | 0 | 85 | 0 | 27 | a new product selling; rising selling prices | 9 |
-| [MONARCH NETWORTH CAP LTD](companies/MONARCH.md) | MONARCH | E 15 | 27 | 45 | 0 | 0 | 0 | 0 | a new product selling | 1 |
-| [MOREPEN LAB. LTD](companies/MOREPENLAB.md) | MOREPENLAB | E 21 | 38 | 60 | 0 | 8 | 0 | 0 | a new product selling | 7 |
-| [MOSCHIP TECHNOLOGIES LTD](companies/MOSCHIP.md) | MOSCHIP | D 31 | 30 | 22 | 0 | 40 | 0 | 100 | a supply shortage | 1 |
-| [Samvardhana Motherson International Ltd.](companies/MOTHERSON.md) | MOTHERSON | D 33 | 40 | 29 | 25 | 48 | 36 | 0 | a new chief financial officer; rising selling prices | 6 |
-| [Motilal Oswal Financial Services Ltd.](companies/MOTILALOFS.md) | MOTILALOFS | C 49 | 71 | 46 | 100 | 0 | 32 | 0 | a new product selling; a new chief executive | 9 |
-| [MOTISONS JEWELLERS LTD](companies/MOTISONS.md) | MOTISONS | E 22 | 11 | 7 | 0 | 16 | 6 | 94 | nothing new found | 1 |
-| [MphasiS Ltd.](companies/MPHASIS.md) | MPHASIS | D 29 | 41 | 50 | 40 | 3 | 23 | 0 | a new product selling; a new chairman | 9 |
-| [MANIPAL PAYMENT & IDE S L](companies/MPIMANIPAL.md) | MPIMANIPAL | E 18 | 0 | 0 | 0 | 0 | 11 | 100 | nothing new found | 4 |
-| [MPS LIMITED](companies/MPSLTD.md) | MPSLTD | E 10 | 17 | 9 | 0 | 25 | 0 | 0 | nothing new found | 11 |
-| [MRF Ltd.](companies/MRF.md) | MRF | E 22 | 29 | 20 | 0 | 40 | 19 | 0 | a supply shortage | 1 |
-| [Mangalore Refinery & Petrochemicals Ltd.](companies/MRPL.md) | MRPL | E 22 | 39 | 45 | 40 | 16 | 0 | 0 | a new product selling; a new chairman | 3 |
-| [MSP STEEL & POWER LTD.](companies/MSPL.md) | MSPL | E 9 | 17 | 0 | 0 | 28 | 0 | 0 | nothing new found | 1 |
-| [MSTC Ltd.](companies/MSTCLTD.md) | MSTCLTD | E 20 | 19 | 31 | 0 | 0 | 0 | 62 | nothing new found | 10 |
-| [Motherson Sumi Wiring India Ltd.](companies/MSUMI.md) | MSUMI | C 40 | 39 | 45 | 25 | 35 | 22 | 82 | a new product selling; a new chief financial officer | 11 |
-| [MTAR Technologies Ltd.](companies/MTARTECH.md) | MTARTECH | D 26 | 28 | 40 | 0 | 14 | 0 | 75 | a new product selling | 10 |
-| [MUFIN GREEN FINANCE LTD](companies/MUFIN.md) | MUFIN | E 14 | 26 | 42 | 0 | 3 | 0 | 0 | a new product selling | 7 |
-| [MUKAND LTD.](companies/MUKANDLTD.md) | MUKANDLTD | E 21 | 39 | 13 | 50 | 28 | 0 | 0 | an appointment to the chief executive's seat | 1 |
-| [Muthoot Finance Ltd.](companies/MUTHOOTFIN.md) | MUTHOOTFIN | E 23 | 41 | 0 | 50 | 45 | 0 | 0 | an appointment to the chief executive's seat; rising selling prices | 8 |
-| [MUTHOOT MICROFIN LIMITED](companies/MUTHOOTMF.md) | MUTHOOTMF | E 19 | 9 | 16 | 0 | 0 | 0 | 94 | nothing new found | 10 |
-| [MV ELECTROSYSTEMS LIMITED](companies/MVELECTRO.md) | MVELECTRO | E 20 | 9 | 11 | 0 | 9 | 0 | 100 | nothing new found | 5 |
-| [NACL INDUSTRIES LIMITED](companies/NACLIND.md) | NACLIND | D 38 | 56 | 22 | 70 | 44 | 0 | 46 | an open offer for the company's shares; a new technology | 1 |
-| [Nippon Life India Asset Management Ltd.](companies/NAM-INDIA.md) | NAM-INDIA | D 31 | 39 | 34 | 50 | 0 | 8 | 51 | an appointment to the chief executive's seat | 9 |
-| [NATCO Pharma Ltd.](companies/NATCOPHARM.md) | NATCOPHARM | E 19 | 25 | 30 | 25 | 8 | 16 | 0 | a new chief financial officer | 10 |
-| [National Aluminium Co. Ltd.](companies/NATIONALUM.md) | NATIONALUM | D 28 | 46 | 39 | 40 | 50 | 11 | 0 | a new chairman; rising selling prices | 10 |
-| [Info Edge (India) Ltd.](companies/NAUKRI.md) | NAUKRI | D 32 | 50 | 49 | 25 | 57 | 16 | 0 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [Nava Ltd.](companies/NAVA.md) | NAVA | E 22 | 34 | 0 | 50 | 15 | 11 | 0 | an appointment to the chief executive's seat | 6 |
-| [Navin Fluorine International Ltd.](companies/NAVINFLUOR.md) | NAVINFLUOR | B 59 | 82 | 59 | 50 | 100 | 45 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 9 |
-| [NAVNEET EDUCATION LTD](companies/NAVNETEDUL.md) | NAVNETEDUL | D 28 | 44 | 62 | 0 | 25 | 15 | 0 | a new product selling | 10 |
-| [Nazara Technologies Ltd.](companies/NAZARA.md) | NAZARA | B 56 | 81 | 83 | 100 | 0 | 0 | 75 | a new product selling; a new chief executive | 6 |
-| [NBCC (India) Ltd.](companies/NBCC.md) | NBCC | E 2 | 3 | 0 | 0 | 4 | 0 | 3 | nothing new found | 9 |
-| [NCC Ltd.](companies/NCC.md) | NCC | E 16 | 29 | 0 | 40 | 19 | 0 | 0 | a new chairman | 10 |
-| [NDR AUTO COMPONENTS LTD](companies/NDRAUTO.md) | NDRAUTO | D 33 | 37 | 47 | 25 | 20 | 7 | 71 | a new product selling; a new chief financial officer | 10 |
-| [NELCO LTD](companies/NELCO.md) | NELCO | E 22 | 39 | 6 | 40 | 48 | 0 | 0 | a new chairman; a new technology | 1 |
-| [NEOGEN CHEMICALS LTD.](companies/NEOGEN.md) | NEOGEN | D 29 | 35 | 6 | 40 | 40 | 0 | 63 | a new chairman; a supply shortage | 10 |
-| [NEPHROCARE HEALTH SERV L](companies/NEPHROPLUS.md) | NEPHROPLUS | C 44 | 42 | 0 | 0 | 70 | 21 | 100 | rising selling prices | 8 |
-| [NESCO Ltd.](companies/NESCO.md) | NESCO | E 11 | 10 | 0 | 0 | 16 | 20 | 0 | nothing new found | 3 |
-| [Nestle India Ltd.](companies/NESTLEIND.md) | NESTLEIND | C 40 | 74 | 23 | 100 | 40 | 0 | 0 | a new chief executive; a supply shortage | 3 |
-| [Netweb Technologies India Ltd.](companies/NETWEB.md) | NETWEB | C 45 | 57 | 83 | 0 | 30 | 0 | 91 | a new product selling | 9 |
-| [Network18 Media & Investments Ltd.](companies/NETWORK18.md) | NETWORK18 | E 6 | 11 | 19 | 0 | 0 | 0 | 0 | nothing new found | 1 |
-| [Neuland Laboratories Ltd.](companies/NEULANDLAB.md) | NEULANDLAB | E 20 | 12 | 16 | 0 | 8 | 45 | 0 | nothing new found | 10 |
-| [Newgen Software Technologies Ltd.](companies/NEWGEN.md) | NEWGEN | C 43 | 64 | 13 | 100 | 3 | 0 | 52 | a new chief executive | 9 |
-| [National Fertilizers Ltd.](companies/NFL.md) | NFL | E 17 | 25 | 4 | 25 | 30 | 11 | 0 | a new chief financial officer | 1 |
-| [NGL FINE CHEM LIMITED](companies/NGLFINE.md) | NGLFINE | D 28 | 42 | 35 | 50 | 23 | 16 | 0 | an appointment to the chief executive's seat | 8 |
-| [Narayana Hrudayalaya Ltd.](companies/NH.md) | NH | D 32 | 28 | 0 | 0 | 46 | 40 | 35 | rising selling prices | 10 |
-| [NHPC Ltd.](companies/NHPC.md) | NHPC | E 21 | 30 | 0 | 50 | 0 | 16 | 0 | an appointment to the chief executive's seat | 4 |
-| [The New India Assurance Company Ltd.](companies/NIACL.md) | NIACL | C 44 | 66 | 10 | 100 | 16 | 0 | 51 | a new chief executive | 8 |
-| [NIBE LIMITED](companies/NIBE.md) | NIBE | C 48 | 60 | 0 | 100 | 0 | 0 | 100 | a new chief executive | 1 |
-| [NIIT LEARNING SYSTEMS LTD](companies/NIITMTS.md) | NIITMTS | E 14 | 0 | 0 | 0 | 0 | 0 | 91 | nothing new found | 10 |
-| [NILKAMAL LIMITED](companies/NILKAMAL.md) | NILKAMAL | E 11 | 20 | 30 | 0 | 8 | 0 | 0 | nothing new found | 1 |
-| [NITCO LIMITED](companies/NITCO.md) | NITCO | E 10 | 19 | 15 | 25 | 0 | 0 | 0 | a new chief financial officer | 1 |
-| [NITIN SPINNERS LIMITED](companies/NITINSPIN.md) | NITINSPIN | D 39 | 52 | 20 | 0 | 79 | 35 | 0 | rising selling prices | 9 |
-| [Niva Bupa Health Insurance Company Ltd.](companies/NIVABUPA.md) | NIVABUPA | C 42 | 38 | 38 | 40 | 31 | 19 | 99 | a new chairman | 9 |
-| [NLC India Ltd.](companies/NLCINDIA.md) | NLCINDIA | D 33 | 60 | 0 | 100 | 0 | 0 | 0 | a new chief executive | 8 |
-| [NMDC Ltd.](companies/NMDC.md) | NMDC | E 22 | 37 | 0 | 50 | 27 | 7 | 0 | an appointment to the chief executive's seat | 4 |
-| [NOCIL LIMITED](companies/NOCIL.md) | NOCIL | D 36 | 66 | 23 | 0 | 100 | 0 | 0 | rising selling prices | 11 |
-| [NORTHERN ARC CAPITAL LTD](companies/NORTHARC.md) | NORTHARC | E 18 | 5 | 7 | 0 | 3 | 0 | 99 | nothing new found | 9 |
-| [NETWORK PEOPLE SRV TECH L](companies/NPST.md) | NPST | D 39 | 44 | 73 | 0 | 0 | 0 | 97 | a new product selling | 10 |
-| [NRB BEARING LIMITED](companies/NRBBEARING.md) | NRBBEARING | D 28 | 43 | 50 | 40 | 20 | 14 | 0 | a new product selling; a new chairman | 8 |
-| [NALWA SONS INVESTMENT LTD](companies/NSIL.md) | NSIL | E 0 | 0 | 0 | 0 | 0 | 0 | 0 | nothing new found | 1 |
-| [NMDC Steel Ltd.](companies/NSLNISP.md) | NSLNISP | D 36 | 38 | 0 | 50 | 32 | 6 | 88 | an appointment to the chief executive's seat | 1 |
-| [NTPC Ltd.](companies/NTPC.md) | NTPC | E 16 | 30 | 0 | 50 | 0 | 0 | 0 | an appointment to the chief executive's seat | 6 |
-| [NTPC Green Energy Ltd.](companies/NTPCGREEN.md) | NTPCGREEN | C 53 | 62 | 8 | 100 | 0 | 12 | 100 | a new chief executive | 1 |
-| [NUCLEUS SOFTWARE EXPORTS](companies/NUCLEUS.md) | NUCLEUS | C 41 | 69 | 32 | 100 | 8 | 11 | 0 | a new chief executive | 6 |
-| [Nuvama Wealth Management Ltd.](companies/NUVAMA.md) | NUVAMA | D 29 | 18 | 30 | 0 | 0 | 19 | 92 | nothing new found | 7 |
-| [Nuvoco Vistas Corporation Ltd.](companies/NUVOCO.md) | NUVOCO | C 46 | 62 | 9 | 0 | 100 | 0 | 78 | rising selling prices | 8 |
-| [FSN E-Commerce Ventures Ltd.](companies/NYKAA.md) | NYKAA | C 53 | 50 | 78 | 0 | 15 | 45 | 79 | a new product selling | 10 |
-| [ORIENTAL AROMATICS LTD](companies/OAL.md) | OAL | D 36 | 49 | 27 | 0 | 70 | 0 | 64 | rising selling prices | 10 |
-| [Oberoi Realty Ltd.](companies/OBEROIRLTY.md) | OBEROIRLTY | E 13 | 13 | 14 | 0 | 16 | 19 | 0 | nothing new found | 10 |
-| [Oracle Financial Services Software Ltd.](companies/OFSS.md) | OFSS | D 37 | 60 | 0 | 100 | 0 | 14 | 0 | a new chief executive | 2 |
-| [Oil India Ltd.](companies/OIL.md) | OIL | E 8 | 15 | 0 | 25 | 0 | 0 | 0 | a new chief financial officer | 8 |
-| [Ola Electric Mobility Ltd.](companies/OLAELEC.md) | OLAELEC | D 34 | 35 | 30 | 25 | 40 | 0 | 98 | a new chief financial officer; a supply shortage | 9 |
-| [Olectra Greentech Ltd.](companies/OLECTRA.md) | OLECTRA | D 39 | 68 | 0 | 100 | 32 | 7 | 0 | a new chief executive | 10 |
-| [OMAXE LIMITED](companies/OMAXE.md) | OMAXE | D 38 | 69 | 100 | 25 | 16 | 0 | 0 | a new product selling; a new chief financial officer | 1 |
-| [OMNITECH ENGINEERING LTD](companies/OMNI.md) | OMNI | D 29 | 26 | 39 | 0 | 9 | 0 | 100 | nothing new found | 9 |
-| [ONE POINT ONE SOL LTD](companies/ONEPOINT.md) | ONEPOINT | D 39 | 38 | 30 | 50 | 0 | 31 | 63 | an appointment to the chief executive's seat | 8 |
-| [Onesource Specialty Pharma Ltd.](companies/ONESOURCE.md) | ONESOURCE | D 32 | 31 | 41 | 0 | 23 | 0 | 100 | a new product selling | 10 |
-| [Oil & Natural Gas Corporation Ltd.](companies/ONGC.md) | ONGC | E 17 | 24 | 0 | 40 | 0 | 14 | 0 | a new chairman | 6 |
-| [Optiemus Infracom Ltd.](companies/OPTIEMUS.md) | OPTIEMUS | D 32 | 45 | 75 | 0 | 0 | 0 | 48 | a new product selling | 5 |
-| [ORCHID PHARMA LIMITED](companies/ORCHPHARMA.md) | ORCHPHARMA | E 24 | 24 | 36 | 0 | 8 | 0 | 73 | nothing new found | 10 |
-| [Orient Cement Ltd.](companies/ORIENTCEM.md) | ORIENTCEM | C 42 | 72 | 2 | 100 | 48 | 0 | 13 | a new chief executive; rising selling prices | 9 |
-| [ORIENT ELECTRIC LIMITED](companies/ORIENTELEC.md) | ORIENTELEC | C 52 | 79 | 61 | 25 | 100 | 0 | 55 | a new product selling; a new chief financial officer; rising selling prices | 9 |
-| [ORIENT HOTELS LTD](companies/ORIENTHOT.md) | ORIENTHOT | D 26 | 23 | 6 | 0 | 35 | 45 | 0 | nothing new found | 1 |
-| [ORISSA MIN DEV CO LTD](companies/ORISSAMINE.md) | ORISSAMINE | E 9 | 16 | 0 | 0 | 27 | 0 | 0 | nothing new found | 1 |
-| [Orkla India Ltd.](companies/ORKLAINDIA.md) | ORKLAINDIA | B 61 | 77 | 43 | 40 | 100 | 14 | 100 | a new product selling; a new chairman; rising selling prices | 10 |
-| [Oswal Pumps Ltd.](companies/OSWALPUMPS.md) | OSWALPUMPS | D 37 | 40 | 14 | 50 | 32 | 0 | 100 | an appointment to the chief executive's seat | 10 |
-| [PACE DIGITEK LIMITED](companies/PACEDIGITK.md) | PACEDIGITK | D 29 | 16 | 6 | 0 | 25 | 16 | 100 | nothing new found | 8 |
-| [Page Industries Ltd.](companies/PAGEIND.md) | PAGEIND | D 32 | 58 | 29 | 50 | 69 | 0 | 0 | an appointment to the chief executive's seat; rising selling prices | 6 |
-| [PAISALO DIGITAL LIMITED](companies/PAISALO.md) | PAISALO | E 7 | 13 | 20 | 0 | 3 | 0 | 0 | nothing new found | 10 |
-| [PANACEA BIOTEC LTD](companies/PANACEABIO.md) | PANACEABIO | D 30 | 54 | 78 | 25 | 8 | 0 | 0 | a new product selling; a new chief financial officer | 1 |
-| [PANAMA PETROCHEM LTD](companies/PANAMAPET.md) | PANAMAPET | E 20 | 36 | 15 | 40 | 40 | 0 | 0 | a new chairman; a supply shortage | 1 |
-| [PARAMOUNT COMM LTD](companies/PARACABLES.md) | PARACABLES | E 23 | 41 | 55 | 0 | 32 | 0 | 0 | a new product selling | 6 |
-| [Paradeep Phosphates Ltd.](companies/PARADEEP.md) | PARADEEP | D 40 | 40 | 20 | 50 | 30 | 16 | 83 | an appointment to the chief executive's seat | 10 |
-| [PARAG MILK FOODS LTD.](companies/PARAGMILK.md) | PARAGMILK | C 55 | 75 | 44 | 25 | 100 | 26 | 38 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [Paras Defence and Space Technologies Ltd.](companies/PARAS.md) | PARAS | E 20 | 6 | 8 | 0 | 8 | 16 | 79 | nothing new found | 1 |
-| [Park Medi World Ltd.](companies/PARKHOSPS.md) | PARKHOSPS | C 43 | 52 | 77 | 0 | 21 | 0 | 100 | a new product selling | 9 |
-| [PARKHOTELS](companies/PARKHOTELS.md) | PARKHOTELS | C 49 | 58 | 38 | 25 | 75 | 8 | 94 | a new chief financial officer; a supply shortage | 10 |
-| [Patanjali Foods Ltd.](companies/PATANJALI.md) | PATANJALI | D 33 | 42 | 50 | 0 | 49 | 0 | 67 | a new product selling; rising selling prices | 5 |
-| [PATEL ENGINEERING LTD.](companies/PATELENG.md) | PATELENG | E 1 | 3 | 0 | 0 | 4 | 0 | 0 | nothing new found | 10 |
-| [One 97 Communications Ltd.](companies/PAYTM.md) | PAYTM | C 41 | 53 | 88 | 0 | 0 | 0 | 80 | a new product selling | 5 |
-| [PCBL Chemical Ltd.](companies/PCBL.md) | PCBL | C 50 | 90 | 36 | 100 | 100 | 0 | 0 | a new chief executive; rising selling prices | 7 |
-| [PC Jeweller Ltd.](companies/PCJEWELLER.md) | PCJEWELLER | E 8 | 12 | 0 | 0 | 20 | 0 | 9 | nothing new found | 1 |
-| [PDS LIMITED](companies/PDSL.md) | PDSL | C 41 | 50 | 73 | 0 | 25 | 31 | 24 | a new product selling | 9 |
-| [PENNAR INDUSTRIES LTD](companies/PENIND.md) | PENIND | E 23 | 31 | 0 | 0 | 52 | 19 | 0 | rising selling prices | 8 |
-| [PURPLE STYLE LABS LIMITED](companies/PERNIASPOP.md) | PERNIASPOP | D 34 | 24 | 0 | 0 | 40 | 19 | 100 | a supply shortage | 4 |
-| [Persistent Systems Ltd.](companies/PERSISTENT.md) | PERSISTENT | C 48 | 63 | 83 | 50 | 3 | 45 | 0 | a new product selling; an appointment to the chief executive's seat | 9 |
-| [Petronet LNG Ltd.](companies/PETRONET.md) | PETRONET | C 43 | 64 | 0 | 100 | 16 | 25 | 0 | a new chief executive | 6 |
-| [Power Finance Corporation Ltd.](companies/PFC.md) | PFC | E 11 | 15 | 0 | 25 | 0 | 8 | 0 | a new chief financial officer | 3 |
-| [Pfizer Ltd.](companies/PFIZER.md) | PFIZER | E 17 | 25 | 32 | 0 | 23 | 12 | 0 | nothing new found | 1 |
-| [Prime Focus Ltd.](companies/PFOCUS.md) | PFOCUS | E 8 | 15 | 0 | 25 | 0 | 0 | 0 | a new chief financial officer | 3 |
-| [PTC INDIA FIN SERV LTD](companies/PFS.md) | PFS | E 16 | 25 | 0 | 40 | 3 | 7 | 0 | a new chairman | 7 |
-| [PG Electroplast Ltd.](companies/PGEL.md) | PGEL | C 45 | 69 | 38 | 0 | 100 | 21 | 0 | rising selling prices | 10 |
-| [P&G HYGIENE & HEALTH CARE](companies/PGHH.md) | PGHH | E 21 | 33 | 19 | 25 | 40 | 10 | 0 | a new chief financial officer; a supply shortage | 3 |
-| [PROCTER & GAMBLE HEALTH L](companies/PGHL.md) | PGHL | D 33 | 54 | 68 | 40 | 23 | 9 | 0 | a new product selling; a new chairman | 3 |
-| [Pearl Global Industries Ltd.](companies/PGIL.md) | PGIL | D 32 | 21 | 5 | 0 | 33 | 70 | 0 | nothing new found | 11 |
-| [Phoenix Mills Ltd.](companies/PHOENIXLTD.md) | PHOENIXLTD | E 20 | 19 | 26 | 0 | 16 | 31 | 0 | nothing new found | 9 |
-| [Piccadily Agro Industries Ltd.](companies/PICCADIL.md) | PICCADIL | D 38 | 42 | 54 | 0 | 40 | 0 | 97 | a new product selling; a supply shortage | 8 |
-| [Pidilite Industries Ltd.](companies/PIDILITIND.md) | PIDILITIND | D 34 | 41 | 13 | 0 | 62 | 38 | 0 | rising selling prices | 5 |
-| [PI Industries Ltd.](companies/PIIND.md) | PIIND | E 17 | 32 | 30 | 0 | 40 | 0 | 0 | a supply shortage | 10 |
-| [PILANI INV & IND COR LTD](companies/PILANIINVS.md) | PILANIINVS | E 5 | 0 | 0 | 0 | 0 | 0 | 34 | nothing new found | 1 |
-| [Pine Labs Ltd.](companies/PINELABS.md) | PINELABS | D 35 | 30 | 50 | 0 | 0 | 11 | 100 | a new product selling | 10 |
-| [Piramal Finance Ltd.](companies/PIRAMALFIN.md) | PIRAMALFIN | E 17 | 4 | 7 | 0 | 0 | 0 | 100 | nothing new found | 9 |
-| [PITTI ENGINEERING LIMITED](companies/PITTIENG.md) | PITTIENG | E 12 | 14 | 19 | 0 | 9 | 14 | 0 | nothing new found | 10 |
-| [PIX TRANSMISSIONS LIMITED](companies/PIXTRANS.md) | PIXTRANS | E 3 | 0 | 0 | 0 | 0 | 11 | 0 | nothing new found | 1 |
-| [Punjab National Bank](companies/PNB.md) | PNB | C 43 | 61 | 5 | 100 | 0 | 31 | 0 | a new chief executive | 9 |
-| [PNB Housing Finance Ltd.](companies/PNBHOUSING.md) | PNBHOUSING | C 45 | 61 | 4 | 100 | 0 | 16 | 42 | a new chief executive | 9 |
-| [PNC Infratech Ltd.](companies/PNCINFRA.md) | PNCINFRA | E 13 | 16 | 0 | 25 | 4 | 0 | 30 | a new chief financial officer | 10 |
-| [P N Gadgil Jewellers Ltd.](companies/PNGJL.md) | PNGJL | C 47 | 48 | 66 | 25 | 12 | 19 | 98 | a new product selling; a new chief financial officer | 10 |
-| [PNGS REVA DIAMOND JEWEL L](companies/PNGSREVA.md) | PNGSREVA | D 26 | 20 | 15 | 0 | 27 | 0 | 100 | nothing new found | 7 |
-| [PONDY OXIDES & CHEM LTD](companies/POCL.md) | POCL | E 19 | 34 | 6 | 50 | 12 | 0 | 0 | an appointment to the chief executive's seat | 10 |
-| [POKARNA LIMITED](companies/POKARNA.md) | POKARNA | E 18 | 23 | 33 | 0 | 12 | 0 | 39 | nothing new found | 1 |
-| [PB Fintech Ltd.](companies/POLICYBZR.md) | POLICYBZR | D 36 | 40 | 31 | 50 | 15 | 6 | 79 | an appointment to the chief executive's seat | 7 |
-| [Polycab India Ltd.](companies/POLYCAB.md) | POLYCAB | D 31 | 34 | 22 | 0 | 46 | 10 | 62 | rising selling prices | 5 |
-| [Poly Medicure Ltd.](companies/POLYMED.md) | POLYMED | C 43 | 70 | 83 | 50 | 49 | 14 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 10 |
-| [POLYPLEX CORPORATION LTD](companies/POLYPLEX.md) | POLYPLEX | D 31 | 57 | 78 | 0 | 40 | 0 | 0 | a new product selling; a supply shortage | 3 |
-| [Poonawalla Fincorp Ltd.](companies/POONAWALLA.md) | POONAWALLA | C 43 | 65 | 100 | 0 | 18 | 25 | 0 | a new product selling | 9 |
-| [Power Grid Corporation of India Ltd.](companies/POWERGRID.md) | POWERGRID | D 36 | 60 | 1 | 100 | 0 | 11 | 0 | a new chief executive | 11 |
-| [POWERICA LIMITED](companies/POWERICA.md) | POWERICA | D 29 | 25 | 0 | 0 | 41 | 0 | 100 | rising selling prices | 8 |
-| [Hitachi Energy India Ltd.](companies/POWERINDIA.md) | POWERINDIA | D 35 | 37 | 18 | 50 | 14 | 14 | 69 | an appointment to the chief executive's seat | 10 |
-| [Power Mech Projects Ltd.](companies/POWERMECH.md) | POWERMECH | E 17 | 13 | 5 | 0 | 19 | 19 | 32 | nothing new found | 10 |
-| [Piramal Pharma Ltd.](companies/PPLPHARMA.md) | PPLPHARMA | C 43 | 41 | 40 | 50 | 8 | 25 | 86 | an appointment to the chief executive's seat | 9 |
-| [PRABHA ENERGY LIMITED](companies/PRABHA.md) | PRABHA | E 15 | 0 | 0 | 0 | 0 | 0 | 100 | nothing new found | 3 |
-| [Praj Industries Ltd.](companies/PRAJIND.md) | PRAJIND | D 37 | 68 | 14 | 100 | 24 | 0 | 0 | a new chief executive | 8 |
-| [PRAKASH INDUSTRIES LTD](companies/PRAKASH.md) | PRAKASH | E 14 | 25 | 0 | 25 | 32 | 0 | 0 | a new chief financial officer | 1 |
-| [PRASOL CHEMICALS LIMITED](companies/PRASOLCHEM.md) | PRASOLCHEM | C 51 | 65 | 79 | 0 | 70 | 0 | 100 | a new product selling; rising selling prices | 4 |
-| [PRECISION WIRES INDIA LTD](companies/PRECWIRE.md) | PRECWIRE | E 7 | 8 | 0 | 0 | 12 | 11 | 0 | nothing new found | 1 |
-| [PREMIER EXPLOSIVES LTD](companies/PREMEXPLN.md) | PREMEXPLN | D 32 | 48 | 24 | 70 | 0 | 0 | 39 | an open offer for the company's shares | 10 |
-| [Premier Energies Ltd.](companies/PREMIERENE.md) | PREMIERENE | C 42 | 50 | 75 | 0 | 22 | 0 | 98 | a new product selling | 9 |
-| [Prestige Estates Projects Ltd.](companies/PRESTIGE.md) | PRESTIGE | E 12 | 22 | 30 | 0 | 16 | 0 | 0 | nothing new found | 10 |
-| [Pricol Ltd.](companies/PRICOLLTD.md) | PRICOLLTD | C 52 | 82 | 59 | 100 | 48 | 0 | 44 | a new product selling; a new chief executive; rising selling prices | 11 |
-| [PRINCE PIPES FITTINGS LTD](companies/PRINCEPIPE.md) | PRINCEPIPE | C 53 | 79 | 77 | 50 | 87 | 0 | 67 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 10 |
-| [Privi Speciality Chemicals Ltd.](companies/PRIVISCL.md) | PRIVISCL | C 50 | 59 | 33 | 0 | 85 | 45 | 29 | rising selling prices | 10 |
-| [PROTEAN EGOV TECHNO LTD](companies/PROTEAN.md) | PROTEAN | C 53 | 64 | 12 | 100 | 4 | 12 | 100 | a new chief executive | 11 |
-| [Prism Johnson Ltd.](companies/PRSMJOHNSN.md) | PRSMJOHNSN | C 46 | 81 | 14 | 100 | 78 | 6 | 0 | a new chief executive; rising selling prices | 1 |
-| [Prudent Corporate Advisory Services Ltd.](companies/PRUDENT.md) | PRUDENT | D 25 | 23 | 38 | 0 | 0 | 0 | 83 | nothing new found | 10 |
-| [PUNJAB & SIND BANK](companies/PSB.md) | PSB | E 12 | 18 | 13 | 25 | 0 | 8 | 0 | a new chief financial officer | 9 |
-| [PSP PROJECTS LIMITED](companies/PSPPROJECT.md) | PSPPROJECT | E 24 | 31 | 0 | 50 | 4 | 0 | 47 | an appointment to the chief executive's seat | 9 |
-| [PTC India Ltd.](companies/PTC.md) | PTC | D 33 | 60 | 0 | 100 | 0 | 0 | 0 | a new chief executive | 10 |
-| [PTC Industries Ltd.](companies/PTCIL.md) | PTCIL | E 13 | 24 | 0 | 0 | 40 | 0 | 0 | a supply shortage | 2 |
-| [Puravankara Ltd.](companies/PURVA.md) | PURVA | C 52 | 89 | 100 | 100 | 24 | 12 | 0 | a new product selling; a new chief executive | 10 |
-| [PVR INOX Ltd.](companies/PVRINOX.md) | PVRINOX | E 15 | 9 | 15 | 0 | 0 | 34 | 0 | nothing new found | 7 |
-| [Physicswallah Ltd.](companies/PWL.md) | PWL | D 38 | 32 | 43 | 0 | 25 | 20 | 100 | a new product selling | 7 |
-| [QUALITY POWER ELECTRICAL EQUIPMENTS Ltd.](companies/QPOWER.md) | QPOWER | D 38 | 41 | 28 | 50 | 29 | 0 | 100 | an appointment to the chief executive's seat | 10 |
-| [QUADRANT FUTURE TEK LTD](companies/QUADFUTURE.md) | QUADFUTURE | D 34 | 26 | 3 | 25 | 32 | 16 | 100 | a new chief financial officer | 1 |
-| [Quess Corp Ltd.](companies/QUESS.md) | QUESS | C 48 | 69 | 27 | 100 | 16 | 15 | 39 | a new chief executive | 10 |
-| [RACL GEARTECH LIMITED](companies/RACLGEAR.md) | RACLGEAR | D 37 | 40 | 28 | 50 | 20 | 0 | 100 | an appointment to the chief executive's seat | 10 |
-| [Radico Khaitan Ltd](companies/RADICO.md) | RADICO | D 38 | 58 | 66 | 25 | 60 | 20 | 0 | a new product selling; a new chief financial officer; rising selling prices | 9 |
-| [Railtel Corporation Of India Ltd.](companies/RAILTEL.md) | RAILTEL | E 13 | 0 | 0 | 0 | 0 | 7 | 75 | nothing new found | 6 |
-| [Rain Industries Ltd](companies/RAIN.md) | RAIN | E 18 | 33 | 34 | 0 | 41 | 0 | 0 | rising selling prices | 1 |
-| [Rainbow Childrens Medicare Ltd.](companies/RAINBOW.md) | RAINBOW | C 48 | 65 | 0 | 100 | 21 | 0 | 83 | a new chief executive | 10 |
-| [RAJRATAN GLOBAL WIRE LTD](companies/RAJRATAN.md) | RAJRATAN | E 25 | 45 | 39 | 50 | 33 | 0 | 0 | an appointment to the chief executive's seat | 5 |
-| [Rallis India Ltd.](companies/RALLIS.md) | RALLIS | D 29 | 48 | 29 | 25 | 62 | 9 | 0 | a new chief financial officer; rising selling prices | 9 |
-| [The Ramco Cements Ltd.](companies/RAMCOCEM.md) | RAMCOCEM | E 20 | 32 | 15 | 0 | 48 | 7 | 0 | rising selling prices | 1 |
-| [RAMCO INDUSTRIES LIMITED](companies/RAMCOIND.md) | RAMCOIND | E 9 | 10 | 11 | 0 | 12 | 12 | 0 | nothing new found | 1 |
-| [RAMCO SYSTEMS LTD.](companies/RAMCOSYS.md) | RAMCOSYS | E 19 | 35 | 17 | 50 | 4 | 0 | 0 | an appointment to the chief executive's seat | 1 |
-| [RAMKY INFRA LTD](companies/RAMKY.md) | RAMKY | E 20 | 31 | 0 | 50 | 4 | 11 | 0 | an appointment to the chief executive's seat | 2 |
-| [RAM RATNA WIRES LIMITED](companies/RAMRAT.md) | RAMRAT | E 19 | 35 | 45 | 25 | 14 | 0 | 0 | a new product selling; a new chief financial officer | 5 |
-| [RANE HOLDINGS LIMITED](companies/RANEHOLDIN.md) | RANEHOLDIN | E 7 | 8 | 0 | 0 | 13 | 9 | 0 | nothing new found | 13 |
-| [Rategain Travel Technologies Ltd.](companies/RATEGAIN.md) | RATEGAIN | C 52 | 73 | 100 | 50 | 3 | 0 | 80 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [Ratnamani Metals & Tubes Ltd.](companies/RATNAMANI.md) | RATNAMANI | E 10 | 18 | 6 | 0 | 28 | 0 | 0 | nothing new found | 8 |
-| [RATNAVEER PRECISION ENG L](companies/RATNAVEER.md) | RATNAVEER | C 47 | 44 | 55 | 0 | 43 | 30 | 92 | a new product selling; rising selling prices | 6 |
-| [Raymond Ltd.](companies/RAYMOND.md) | RAYMOND | D 27 | 48 | 68 | 25 | 9 | 0 | 0 | a new product selling; a new chief financial officer | 9 |
-| [Raymond Lifestyle Ltd.](companies/RAYMONDLSL.md) | RAYMONDLSL | B 61 | 79 | 17 | 100 | 64 | 10 | 98 | a new chief executive; rising selling prices | 9 |
-| [RAYMOND REALTY LIMITED](companies/RAYMONDREL.md) | RAYMONDREL | D 26 | 20 | 27 | 0 | 16 | 0 | 100 | nothing new found | 8 |
-| [Restaurant Brands Asia Ltd.](companies/RBA.md) | RBA | C 48 | 54 | 17 | 70 | 40 | 22 | 73 | an open offer for the company's shares; a supply shortage | 9 |
-| [RBL Bank Ltd.](companies/RBLBANK.md) | RBLBANK | C 43 | 42 | 0 | 70 | 0 | 45 | 40 | an open offer for the company's shares | 9 |
-| [Rashtriya Chemicals & Fertilizers Ltd.](companies/RCF.md) | RCF | E 21 | 38 | 4 | 25 | 52 | 0 | 0 | a new chief financial officer; rising selling prices | 1 |
-| [REC Ltd.](companies/RECLTD.md) | RECLTD | D 35 | 60 | 0 | 100 | 0 | 7 | 0 | a new chief executive | 2 |
-| [Redington Ltd.](companies/REDINGTON.md) | REDINGTON | C 44 | 79 | 45 | 50 | 100 | 0 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 11 |
-| [Redtape Ltd.](companies/REDTAPE.md) | REDTAPE | C 41 | 45 | 14 | 0 | 70 | 7 | 91 | rising selling prices | 9 |
-| [Refex Industries Ltd.](companies/REFEX.md) | REFEX | E 2 | 4 | 6 | 0 | 0 | 0 | 0 | nothing new found | 10 |
-| [Relaxo Footwears Ltd.](companies/RELAXO.md) | RELAXO | D 34 | 58 | 23 | 50 | 70 | 9 | 0 | an appointment to the chief executive's seat; rising selling prices | 8 |
-| [Reliance Industries Ltd.](companies/RELIANCE.md) | RELIANCE | E 23 | 35 | 31 | 0 | 45 | 13 | 0 | rising selling prices | 9 |
-| [Religare Enterprises Ltd.](companies/RELIGARE.md) | RELIGARE | D 31 | 48 | 18 | 70 | 8 | 16 | 0 | an open offer for the company's shares | 10 |
-| [RELIANCE INFRASTRUCTU LTD](companies/RELINFRA.md) | RELINFRA | E 24 | 36 | 0 | 50 | 24 | 13 | 0 | an appointment to the chief executive's seat | 1 |
-| [RAVINDRA ENERGY LIMITED](companies/RELTD.md) | RELTD | E 25 | 40 | 60 | 0 | 14 | 11 | 0 | a new product selling | 4 |
-| [RENTOMOJO LIMITED](companies/RENTOMOJO.md) | RENTOMOJO | E 19 | 0 | 0 | 0 | 0 | 14 | 100 | nothing new found | 0 |
-| [Shree Renuka Sugars Ltd.](companies/RENUKA.md) | RENUKA | D 28 | 46 | 0 | 50 | 55 | 10 | 0 | an appointment to the chief executive's seat; a supply shortage | 1 |
-| [REPCO HOME FINANCE LTD](companies/REPCOHOME.md) | REPCOHOME | E 19 | 31 | 6 | 50 | 0 | 0 | 11 | an appointment to the chief executive's seat | 10 |
-| [RESPONSIVE INDUSTRIES LTD](companies/RESPONIND.md) | RESPONIND | E 15 | 27 | 14 | 40 | 0 | 0 | 0 | a new chairman | 1 |
-| [RENAISSANCE GLOBAL LTD](companies/RGL.md) | RGL | D 30 | 46 | 65 | 0 | 27 | 16 | 0 | a new product selling | 9 |
-| [RHI MAGNESITA INDIA LTD.](companies/RHIM.md) | RHIM | C 49 | 82 | 12 | 100 | 80 | 11 | 2 | a new chief executive; rising selling prices | 10 |
-| [RICO AUTO INDUSTRIES LTD](companies/RICOAUTO.md) | RICOAUTO | E 21 | 38 | 41 | 25 | 41 | 0 | 0 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [RISHABH INSTRUMENTS LTD](companies/RISHABH.md) | RISHABH | D 37 | 43 | 39 | 50 | 22 | 0 | 92 | an appointment to the chief executive's seat | 10 |
-| [RITES Ltd.](companies/RITES.md) | RITES | E 10 | 3 | 0 | 0 | 4 | 0 | 56 | nothing new found | 10 |
-| [Ramkrishna Forgings Ltd.](companies/RKFORGE.md) | RKFORGE | C 44 | 58 | 48 | 50 | 63 | 40 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 10 |
-| [RANE (MADRAS) LIMITED](companies/RML.md) | RML | E 19 | 35 | 0 | 50 | 20 | 0 | 0 | an appointment to the chief executive's seat | 13 |
-| [ROLEX RINGS LIMITED](companies/ROLEXRINGS.md) | ROLEXRINGS | D 32 | 30 | 35 | 0 | 35 | 14 | 78 | nothing new found | 10 |
-| [ROSSARI BIOTECH LIMITED](companies/ROSSARI.md) | ROSSARI | D 37 | 42 | 53 | 0 | 40 | 12 | 71 | a new product selling; a supply shortage | 9 |
-| [ROSSELL TECHSYS LIMITED](companies/ROSSTECH.md) | ROSSTECH | C 41 | 34 | 15 | 50 | 0 | 24 | 100 | an appointment to the chief executive's seat | 9 |
-| [Route Mobile Ltd.](companies/ROUTE.md) | ROUTE | C 51 | 70 | 41 | 100 | 0 | 7 | 72 | a new product; a new chief executive | 10 |
-| [RAGHAV PRODUCTIVITY ENH L](companies/RPEL.md) | RPEL | D 34 | 43 | 40 | 0 | 55 | 36 | 0 | a new product selling; rising selling prices | 2 |
-| [RPG LIFE SCIENCES LTD](companies/RPGLIFE.md) | RPGLIFE | C 40 | 66 | 19 | 100 | 8 | 13 | 0 | a new chief executive | 7 |
-| [Reliance Power Ltd.](companies/RPOWER.md) | RPOWER | E 8 | 15 | 0 | 25 | 0 | 0 | 0 | a new chief financial officer | 1 |
-| [RPSG VENTURES LIMITED](companies/RPSGVENT.md) | RPSGVENT | E 23 | 16 | 26 | 0 | 0 | 17 | 61 | nothing new found | 1 |
-| [RASHI PERIPHERALS LIMITED](companies/RPTECH.md) | RPTECH | C 53 | 70 | 40 | 50 | 87 | 0 | 94 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 10 |
-| [R R Kabel Ltd.](companies/RRKABEL.md) | RRKABEL | B 60 | 84 | 45 | 100 | 69 | 0 | 92 | a new product selling; a new chief executive; rising selling prices | 9 |
-| [R SYS INTERNATIONAL LTD](companies/RSYSTEMS.md) | RSYSTEMS | D 27 | 40 | 49 | 40 | 4 | 16 | 0 | a new product selling; a new chairman | 10 |
-| [RattanIndia Enterprises Ltd.](companies/RTNINDIA.md) | RTNINDIA | E 11 | 18 | 28 | 0 | 8 | 0 | 5 | nothing new found | 1 |
-| [RattanIndia Power Ltd.](companies/RTNPOWER.md) | RTNPOWER | E 5 | 9 | 0 | 0 | 15 | 0 | 0 | nothing new found | 1 |
-| [Rubicon Research Ltd.](companies/RUBICON.md) | RUBICON | C 50 | 39 | 52 | 25 | 8 | 45 | 100 | a new product selling; a new chief financial officer | 10 |
-| [KEYSTONE REALTORS LIMITED](companies/RUSTOMJEE.md) | RUSTOMJEE | D 35 | 37 | 16 | 50 | 16 | 8 | 86 | an appointment to the chief executive's seat | 10 |
-| [Rail Vikas Nigam Ltd.](companies/RVNL.md) | RVNL | C 43 | 61 | 0 | 100 | 4 | 0 | 62 | a new chief executive | 7 |
-| [Saatvik Green Energy Ltd.](companies/SAATVIKGL.md) | SAATVIKGL | D 31 | 19 | 4 | 25 | 14 | 19 | 100 | a new chief financial officer | 10 |
-| [Safari Industries (India) Ltd.](companies/SAFARI.md) | SAFARI | D 27 | 31 | 0 | 50 | 4 | 0 | 65 | an appointment to the chief executive's seat | 1 |
-| [SAGAR CEMENTS LIMITED](companies/SAGCEM.md) | SAGCEM | D 27 | 43 | 5 | 0 | 70 | 10 | 0 | rising selling prices | 5 |
-| [Sagility Ltd.](companies/SAGILITY.md) | SAGILITY | D 34 | 25 | 30 | 25 | 4 | 19 | 99 | a new chief financial officer | 10 |
-| [Steel Authority of India Ltd.](companies/SAIL.md) | SAIL | C 45 | 81 | 0 | 100 | 84 | 0 | 0 | a new chief executive; rising selling prices | 9 |
-| [Sai Life Sciences Ltd.](companies/SAILIFE.md) | SAILIFE | C 44 | 32 | 0 | 50 | 8 | 39 | 100 | an appointment to the chief executive's seat | 10 |
-| [SAI PARENTERALS LIMITED](companies/SAIPARENT.md) | SAIPARENT | D 30 | 28 | 42 | 0 | 8 | 0 | 100 | a new product selling | 7 |
-| [SAKAR HEALTHCARE LIMITED](companies/SAKAR.md) | SAKAR | E 21 | 22 | 32 | 0 | 8 | 0 | 62 | nothing new found | 10 |
-| [SAKSOFT LIMITED](companies/SAKSOFT.md) | SAKSOFT | E 4 | 6 | 0 | 0 | 11 | 0 | 0 | nothing new found | 10 |
-| [SAMBHV STEEL TUBES LTD](companies/SAMBHV.md) | SAMBHV | C 47 | 38 | 20 | 0 | 55 | 37 | 100 | rising selling prices | 11 |
-| [Samhi Hotels Ltd.](companies/SAMHI.md) | SAMHI | D 40 | 39 | 13 | 0 | 60 | 14 | 92 | rising selling prices | 11 |
-| [Sammaan Capital Ltd.](companies/SAMMAANCAP.md) | SAMMAANCAP | D 30 | 47 | 18 | 70 | 0 | 8 | 14 | an open offer for the company's shares | 7 |
-| [SANATHAN TEXTILES LIMITED](companies/SANATHAN.md) | SANATHAN | B 62 | 47 | 0 | 0 | 79 | 70 | 100 | rising selling prices | 10 |
-| [SANDHAR TECHNOLOGIES LTD](companies/SANDHAR.md) | SANDHAR | E 19 | 21 | 26 | 0 | 20 | 0 | 54 | nothing new found | 9 |
-| [Sandur Manganese & Iron Ores Ltd.](companies/SANDUMA.md) | SANDUMA | C 49 | 89 | 55 | 100 | 84 | 0 | 0 | a new product selling; a new chief executive; rising selling prices | 5 |
-| [SANGAM (INDIA) LTD](companies/SANGAMIND.md) | SANGAMIND | D 32 | 38 | 0 | 0 | 64 | 36 | 0 | rising selling prices | 8 |
-| [SANGHVI MOVERS LTD](companies/SANGHVIMOV.md) | SANGHVIMOV | E 24 | 37 | 6 | 50 | 24 | 12 | 0 | an appointment to the chief executive's seat | 10 |
-| [Sanofi India Ltd.](companies/SANOFI.md) | SANOFI | C 41 | 65 | 13 | 100 | 8 | 17 | 0 | a new chief executive | 5 |
-| [Sanofi Consumer Healthcare India Ltd.](companies/SANOFICONR.md) | SANOFICONR | D 33 | 26 | 31 | 25 | 8 | 14 | 98 | a new chief financial officer | 3 |
-| [Sansera Engineering Ltd.](companies/SANSERA.md) | SANSERA | C 46 | 38 | 22 | 50 | 20 | 45 | 79 | an appointment to the chief executive's seat | 10 |
-| [SANSTAR LIMITED](companies/SANSTAR.md) | SANSTAR | E 22 | 14 | 0 | 0 | 23 | 0 | 97 | nothing new found | 4 |
-| [Sapphire Foods India Ltd.](companies/SAPPHIRE.md) | SAPPHIRE | C 49 | 59 | 13 | 25 | 85 | 15 | 80 | a new chief financial officer; rising selling prices | 10 |
-| [Sarda Energy and Minerals Ltd.](companies/SARDAEN.md) | SARDAEN | E 16 | 29 | 2 | 0 | 47 | 0 | 0 | a supply shortage | 10 |
-| [Saregama India Ltd](companies/SAREGAMA.md) | SAREGAMA | E 14 | 25 | 31 | 25 | 0 | 0 | 0 | a new chief financial officer | 11 |
-| [SASKEN TECHNOLOGIES LTD](companies/SASKEN.md) | SASKEN | E 13 | 16 | 26 | 0 | 4 | 14 | 0 | nothing new found | 4 |
-| [SATIN CREDIT NET LTD](companies/SATIN.md) | SATIN | E 14 | 3 | 5 | 0 | 0 | 26 | 32 | nothing new found | 9 |
-| [SBC EXPORTS LIMITED](companies/SBC.md) | SBC | E 15 | 13 | 8 | 0 | 18 | 26 | 0 | nothing new found | 1 |
-| [SHIVALIK BIMETAL CON. LTD](companies/SBCL.md) | SBCL | D 31 | 46 | 36 | 50 | 43 | 20 | 0 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [SBFC Finance Ltd.](companies/SBFC.md) | SBFC | C 47 | 61 | 0 | 100 | 3 | 0 | 91 | a new chief executive | 9 |
-| [SBI Cards and Payment Services Ltd.](companies/SBICARD.md) | SBICARD | C 52 | 70 | 37 | 100 | 3 | 11 | 68 | a new chief executive | 9 |
-| [SBI FUNDS MANAGEMENT LTD](companies/SBIFUNDS.md) | SBIFUNDS | D 32 | 24 | 30 | 25 | 0 | 12 | 100 | a new chief financial officer | 4 |
-| [SBI Life Insurance Company Ltd.](companies/SBILIFE.md) | SBILIFE | E 23 | 17 | 29 | 0 | 0 | 20 | 50 | nothing new found | 5 |
-| [State Bank of India](companies/SBIN.md) | SBIN | D 38 | 60 | 2 | 100 | 0 | 16 | 0 | a new chief executive | 10 |
-| [Schaeffler India Ltd.](companies/SCHAEFFLER.md) | SCHAEFFLER | D 35 | 55 | 80 | 0 | 27 | 17 | 0 | a new product selling | 10 |
-| [Schneider Electric Infrastructure Ltd.](companies/SCHNEIDER.md) | SCHNEIDER | E 18 | 33 | 22 | 40 | 21 | 0 | 2 | a new chairman | 10 |
-| [Shipping Corporation of India Ltd.](companies/SCI.md) | SCI | D 33 | 60 | 0 | 100 | 0 | 0 | 0 | a new chief executive | 4 |
-| [SHIPPING CORP OF ILA LTD](companies/SCILAL.md) | SCILAL | C 47 | 60 | 0 | 100 | 0 | 0 | 95 | a new chief executive | 1 |
-| [SEAMEC LIMITED](companies/SEAMECLTD.md) | SEAMECLTD | E 2 | 4 | 6 | 0 | 0 | 0 | 0 | nothing new found | 10 |
-| [SEDEMAC MECHATRONICS LTD](companies/SEDEMAC.md) | SEDEMAC | C 52 | 53 | 80 | 0 | 20 | 25 | 100 | a new product selling | 5 |
-| [Senco Gold Ltd.](companies/SENCO.md) | SENCO | D 31 | 31 | 33 | 0 | 38 | 0 | 91 | nothing new found | 10 |
-| [SENORES PHARMACEUTICALS L](companies/SENORES.md) | SENORES | D 38 | 41 | 65 | 0 | 8 | 0 | 100 | a new product selling | 11 |
-| [STANDARD ENGNG TCNLGY LTD](companies/SETL.md) | SETL | C 42 | 33 | 45 | 0 | 24 | 30 | 100 | a new product selling | 10 |
-| [Sheela Foam Ltd.](companies/SFL.md) | SFL | D 33 | 48 | 40 | 50 | 50 | 0 | 43 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [SG FINSERVE LIMITED](companies/SGFIN.md) | SGFIN | C 54 | 72 | 45 | 100 | 3 | 0 | 100 | a new product selling; a new chief executive | 9 |
-| [SG MART LIMITED](companies/SGMART.md) | SGMART | D 37 | 39 | 22 | 50 | 25 | 0 | 100 | an appointment to the chief executive's seat | 9 |
-| [SHADOWFAX TECHNOLOGIES L](companies/SHADOWFAX.md) | SHADOWFAX | C 47 | 39 | 45 | 0 | 47 | 35 | 100 | a new product selling; a supply shortage | 9 |
-| [Shaily Engineering Plastics Ltd.](companies/SHAILY.md) | SHAILY | E 23 | 23 | 38 | 0 | 0 | 34 | 0 | nothing new found | 10 |
-| [Shakti Pumps (India) Ltd.](companies/SHAKTIPUMP.md) | SHAKTIPUMP | E 15 | 19 | 0 | 0 | 32 | 0 | 27 | nothing new found | 11 |
-| [SHANTHI GEARS LTD](companies/SHANTIGEAR.md) | SHANTIGEAR | E 16 | 21 | 9 | 25 | 20 | 14 | 0 | a new chief financial officer | 1 |
-| [SHANTI GOLD INTERNATION L](companies/SHANTIGOLD.md) | SHANTIGOLD | D 38 | 42 | 62 | 0 | 20 | 0 | 100 | a new product selling | 10 |
-| [Sharda Cropchem Ltd.](companies/SHARDACROP.md) | SHARDACROP | D 30 | 44 | 26 | 0 | 62 | 8 | 24 | rising selling prices | 9 |
-| [SHARDA MOTOR INDS LTD](companies/SHARDAMOTR.md) | SHARDAMOTR | D 34 | 35 | 42 | 25 | 20 | 35 | 32 | a new product selling; a new chief financial officer | 10 |
-| [Share India Securities Ltd.](companies/SHAREINDIA.md) | SHAREINDIA | E 15 | 19 | 32 | 0 | 0 | 14 | 0 | nothing new found | 8 |
-| [SHILCHAR TECHNOLOGIES LTD](companies/SHILCTECH.md) | SHILCTECH | E 23 | 15 | 0 | 0 | 24 | 0 | 100 | nothing new found | 8 |
-| [Shilpa Medicare Ltd.](companies/SHILPAMED.md) | SHILPAMED | D 38 | 62 | 81 | 50 | 8 | 13 | 0 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [SHIPROCKET LIMITED](companies/SHIPROCKET.md) | SHIPROCKET | D 28 | 24 | 40 | 0 | 0 | 0 | 100 | a new product selling | 5 |
-| [S H KELKAR AND CO. LTD.](companies/SHK.md) | SHK | D 34 | 53 | 28 | 25 | 70 | 0 | 34 | a new chief financial officer; rising selling prices | 10 |
-| [SHOPPERS STOP LIMITED](companies/SHOPERSTOP.md) | SHOPERSTOP | D 25 | 46 | 38 | 50 | 40 | 0 | 0 | an appointment to the chief executive's seat; a supply shortage | 9 |
-| [Shree Cement Ltd.](companies/SHREECEM.md) | SHREECEM | E 25 | 39 | 6 | 0 | 62 | 11 | 0 | rising selling prices | 5 |
-| [SHREEJI SHIPPING GLOBAL L](companies/SHREEJISPG.md) | SHREEJISPG | D 32 | 15 | 0 | 25 | 0 | 28 | 100 | a new chief financial officer | 1 |
-| [SHRINGAR HOU OF MANGALS L](companies/SHRINGARMS.md) | SHRINGARMS | D 35 | 30 | 45 | 0 | 12 | 11 | 100 | a new product selling | 7 |
-| [SPR Auto Technologies Ltd.](companies/SHRIPISTON.md) | SHRIPISTON | D 33 | 32 | 45 | 0 | 20 | 34 | 38 | a new product selling | 11 |
-| [Shriram Finance Ltd.](companies/SHRIRAMFIN.md) | SHRIRAMFIN | D 33 | 61 | 0 | 100 | 3 | 0 | 0 | a new chief executive | 11 |
-| [SHUKRA MEDTECH LIMITED](companies/SHUKRAMED.md) | SHUKRAMED | D 34 | 22 | 34 | 0 | 8 | 25 | 97 | nothing new found | 1 |
-| [Shyam Metalics and Energy Ltd.](companies/SHYAMMETL.md) | SHYAMMETL | C 53 | 63 | 56 | 50 | 70 | 22 | 77 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 10 |
-| [Siemens Ltd.](companies/SIEMENS.md) | SIEMENS | E 20 | 25 | 3 | 0 | 41 | 19 | 0 | rising selling prices | 7 |
-| [SIGMA ADVANCED SYSTEM LTD](companies/SIGMAADV.md) | SIGMAADV | E 18 | 24 | 0 | 40 | 0 | 17 | 0 | a new chairman | 3 |
-| [Signatureglobal (India) Ltd.](companies/SIGNATURE.md) | SIGNATURE | C 44 | 49 | 62 | 25 | 31 | 13 | 92 | a new product selling; a new chief financial officer | 10 |
-| [SILVER TOUCH TECHNO LTD](companies/SILVERTUC.md) | SILVERTUC | E 10 | 19 | 30 | 0 | 3 | 0 | 0 | nothing new found | 4 |
-| [SIMPLEX INFRASTRUCTURES L](companies/SIMPLEXINF.md) | SIMPLEXINF | E 1 | 3 | 0 | 0 | 4 | 0 | 0 | nothing new found | 1 |
-| [SINDHU TRADE LINKS LTD](companies/SINDHUTRAD.md) | SINDHUTRAD | D 34 | 62 | 9 | 100 | 0 | 0 | 0 | a new chief executive | 1 |
-| [SIRCA PAINT INDIA LIMITED](companies/SIRCA.md) | SIRCA | D 33 | 35 | 27 | 0 | 48 | 14 | 64 | rising selling prices | 8 |
-| [SIS LIMITED](companies/SIS.md) | SIS | E 24 | 30 | 0 | 50 | 0 | 0 | 48 | an appointment to the chief executive's seat | 7 |
-| [SIYARAM SILK MILLS LTD](companies/SIYSIL.md) | SIYSIL | E 16 | 30 | 28 | 0 | 38 | 0 | 0 | nothing new found | 10 |
-| [SJS ENTERPRISES LIMITED](companies/SJS.md) | SJS | D 39 | 43 | 42 | 50 | 20 | 10 | 79 | a new product selling; an appointment to the chief executive's seat | 9 |
-| [SJVN Ltd.](companies/SJVN.md) | SJVN | E 11 | 15 | 0 | 25 | 0 | 8 | 0 | a new chief financial officer | 3 |
-| [SKF India Ltd.](companies/SKFINDIA.md) | SKFINDIA | C 41 | 68 | 17 | 100 | 24 | 10 | 0 | a new chief executive | 8 |
-| [SKF India (Industrial) Ltd.](companies/SKFINDUS.md) | SKFINDUS | D 28 | 24 | 34 | 0 | 15 | 0 | 100 | nothing new found | 7 |
-| [Skipper Ltd.](companies/SKIPPER.md) | SKIPPER | E 18 | 18 | 3 | 0 | 29 | 12 | 30 | nothing new found | 10 |
-| [SKY GOLD AND DIAMONDS Ltd.](companies/SKYGOLD.md) | SKYGOLD | D 38 | 45 | 45 | 50 | 27 | 11 | 68 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [SKYWAYS AIR SERVICES LTD](companies/SKYWAYS.md) | SKYWAYS | C 42 | 42 | 30 | 50 | 32 | 14 | 100 | an appointment to the chief executive's seat | 6 |
-| [Smartworks Coworking Spaces Ltd.](companies/SMARTWORKS.md) | SMARTWORKS | D 29 | 25 | 35 | 0 | 16 | 0 | 100 | nothing new found | 10 |
-| [SMC GLOBAL SECURITIES LTD](companies/SMCGLOBAL.md) | SMCGLOBAL | E 22 | 19 | 17 | 25 | 0 | 0 | 75 | a new chief financial officer | 9 |
-| [SML Mahindra Ltd.](companies/SMLMAH.md) | SMLMAH | D 31 | 56 | 48 | 70 | 12 | 0 | 0 | a new product selling; an open offer for the company's shares | 4 |
-| [SMS PHARMACEUTICALS LTD.](companies/SMSPHARMA.md) | SMSPHARMA | E 25 | 37 | 52 | 0 | 23 | 15 | 0 | a new product selling | 8 |
-| [Sobha Ltd.](companies/SOBHA.md) | SOBHA | D 29 | 44 | 19 | 50 | 44 | 16 | 0 | an appointment to the chief executive's seat; rising selling prices | 6 |
-| [SOLARA ACTIVE PHA SCI LTD](companies/SOLARA.md) | SOLARA | C 53 | 75 | 37 | 100 | 37 | 12 | 56 | a new chief executive | 6 |
-| [Solar Industries India Ltd.](companies/SOLARINDS.md) | SOLARINDS | E 17 | 19 | 18 | 0 | 25 | 22 | 0 | nothing new found | 8 |
-| [SOMANY CERAMICS LIMITED](companies/SOMANYCERA.md) | SOMANYCERA | D 34 | 61 | 5 | 0 | 100 | 0 | 0 | rising selling prices | 9 |
-| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | A 75 | 61 | 90 | 0 | 27 | 100 | 77 | a new product selling | 9 |
-| [Sonata Software Ltd.](companies/SONATSOFTW.md) | SONATSOFTW | E 13 | 21 | 28 | 0 | 18 | 6 | 0 | nothing new found | 10 |
-| [SAVITA OIL TECHNOLO. LTD](companies/SOTL.md) | SOTL | E 22 | 39 | 42 | 0 | 48 | 0 | 0 | a new product selling; rising selling prices | 1 |
-| [South Indian Bank Ltd.](companies/SOUTHBANK.md) | SOUTHBANK | C 41 | 65 | 19 | 100 | 0 | 19 | 0 | a new chief executive | 9 |
-| [S. P. APPARELS LIMITED](companies/SPAL.md) | SPAL | D 34 | 39 | 8 | 50 | 33 | 20 | 40 | an appointment to the chief executive's seat | 10 |
-| [Sun Pharma Advanced Research Company Ltd.](companies/SPARC.md) | SPARC | E 23 | 41 | 40 | 50 | 8 | 0 | 0 | a new product selling; an appointment to the chief executive's seat | 2 |
-| [SPECTRUM ELECTRIC IND LTD](companies/SPECTRUM.md) | SPECTRUM | D 26 | 20 | 30 | 0 | 9 | 0 | 97 | nothing new found | 1 |
-| [Supreme Petrochem Ltd.](companies/SPLPETRO.md) | SPLPETRO | E 17 | 25 | 0 | 0 | 42 | 12 | 0 | rising selling prices | 9 |
-| [SPORTKING INDIA LIMITED](companies/SPORTKING.md) | SPORTKING | C 50 | 76 | 0 | 100 | 64 | 26 | 0 | a new chief executive; rising selling prices | 10 |
-| [SRF Ltd.](companies/SRF.md) | SRF | D 28 | 41 | 7 | 50 | 40 | 17 | 0 | an appointment to the chief executive's seat; a supply shortage | 9 |
-| [SS RETAIL LIMITED](companies/SSRETAIL.md) | SSRETAIL | D 39 | 44 | 42 | 0 | 55 | 0 | 100 | a new product selling; rising selling prices | 2 |
-| [STEEL STRIPS WHEELS LTD.](companies/SSWL.md) | SSWL | D 30 | 54 | 45 | 25 | 65 | 0 | 0 | a new product selling; a new chief financial officer; a supply shortage | 10 |
-| [STALLION IND FLUOROCHEM L](companies/STALLION.md) | STALLION | D 30 | 21 | 13 | 25 | 15 | 13 | 100 | a new chief financial officer | 9 |
-| [Strides Pharma Science Ltd.](companies/STAR.md) | STAR | C 41 | 74 | 51 | 100 | 8 | 0 | 0 | a new product selling; a new chief executive | 5 |
-| [Star Cement Ltd.](companies/STARCEMENT.md) | STARCEMENT | D 26 | 34 | 3 | 0 | 55 | 0 | 47 | rising selling prices | 9 |
-| [Star Health and Allied Insurance Company Ltd.](companies/STARHEALTH.md) | STARHEALTH | C 47 | 47 | 50 | 40 | 45 | 32 | 80 | a new product selling; a new chairman; rising selling prices | 9 |
-| [STEAMHOUSE INDIA LIMITED](companies/STEAMHOUSE.md) | STEAMHOUSE | D 29 | 26 | 5 | 0 | 42 | 0 | 100 | rising selling prices | 4 |
-| [STEELCAST LIMITED](companies/STEELCAS.md) | STEELCAS | E 20 | 31 | 20 | 0 | 42 | 11 | 0 | rising selling prices | 9 |
-| [STL NETWORKS LIMITED](companies/STLNETWORK.md) | STLNETWORK | C 50 | 64 | 5 | 100 | 12 | 0 | 100 | a new chief executive | 1 |
-| [Sterlite Technologies Ltd.](companies/STLTECH.md) | STLTECH | D 33 | 60 | 75 | 50 | 15 | 0 | 0 | a new product selling; an appointment to the chief executive's seat | 8 |
-| [STOVE KRAFT LIMITED](companies/STOVEKRAFT.md) | STOVEKRAFT | B 55 | 80 | 66 | 25 | 100 | 0 | 74 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [Seshaasai Technologies Ltd.](companies/STYL.md) | STYL | E 23 | 15 | 22 | 0 | 8 | 0 | 100 | nothing new found | 10 |
-| [STYLAM INDUSTRIES LIMITED](companies/STYLAMIND.md) | STYLAMIND | D 38 | 60 | 13 | 70 | 62 | 17 | 0 | an open offer for the company's shares; rising selling prices | 5 |
-| [BAAZAR STYLE RETAIL LTD](companies/STYLEBAAZA.md) | STYLEBAAZA | C 44 | 34 | 0 | 40 | 40 | 36 | 98 | a new chairman; a supply shortage | 7 |
-| [Styrenix Performance Materials Ltd.](companies/STYRENIX.md) | STYRENIX | D 27 | 45 | 31 | 0 | 62 | 8 | 0 | rising selling prices | 10 |
-| [Subros Ltd.](companies/SUBROS.md) | SUBROS | E 21 | 30 | 0 | 50 | 0 | 14 | 0 | an appointment to the chief executive's seat | 10 |
-| [Sudarshan Chemical Industries Ltd.](companies/SUDARSCHEM.md) | SUDARSCHEM | D 29 | 42 | 46 | 40 | 27 | 21 | 0 | a new product selling; a new chairman | 10 |
-| [Sudeep Pharma Ltd.](companies/SUDEEPPHRM.md) | SUDEEPPHRM | D 36 | 37 | 24 | 0 | 52 | 0 | 100 | rising selling prices | 10 |
-| [Sumitomo Chemical India Ltd.](companies/SUMICHEM.md) | SUMICHEM | D 38 | 46 | 30 | 50 | 47 | 8 | 67 | an appointment to the chief executive's seat; rising selling prices | 7 |
-| [SUNDARAM CLAYTON LIMITED](companies/SUNCLAY.md) | SUNCLAY | D 27 | 24 | 22 | 25 | 20 | 0 | 94 | a new chief financial officer | 1 |
-| [Sundaram Finance Ltd.](companies/SUNDARMFIN.md) | SUNDARMFIN | E 17 | 26 | 5 | 40 | 3 | 10 | 0 | a new chairman | 1 |
-| [SUNDRAM FASTENERS LTD](companies/SUNDRMFAST.md) | SUNDRMFAST | D 30 | 45 | 44 | 50 | 27 | 16 | 0 | a new product selling; an appointment to the chief executive's seat | 5 |
-| [SUNDROP BRANDS LIMITED](companies/SUNDROP.md) | SUNDROP | C 47 | 80 | 70 | 50 | 92 | 8 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 10 |
-| [SUNFLAG IRON AND STEEL CO](companies/SUNFLAG.md) | SUNFLAG | C 43 | 69 | 0 | 100 | 35 | 17 | 0 | a new chief executive | 1 |
-| [Sun Pharmaceutical Industries Ltd.](companies/SUNPHARMA.md) | SUNPHARMA | C 48 | 68 | 26 | 100 | 8 | 35 | 0 | a new chief executive | 11 |
-| [Sunteck Realty Ltd.](companies/SUNTECK.md) | SUNTECK | E 20 | 25 | 32 | 0 | 24 | 20 | 0 | nothing new found | 9 |
-| [Sun TV Network Ltd.](companies/SUNTV.md) | SUNTV | E 2 | 4 | 0 | 0 | 6 | 0 | 0 | nothing new found | 1 |
-| [SUPRAJIT ENGINEERING LTD](companies/SUPRAJIT.md) | SUPRAJIT | D 28 | 41 | 54 | 0 | 35 | 20 | 0 | a new product selling | 7 |
-| [Supreme Industries Ltd.](companies/SUPREMEIND.md) | SUPREMEIND | D 29 | 53 | 39 | 0 | 72 | 0 | 0 | rising selling prices | 6 |
-| [Supriya Lifescience Ltd.](companies/SUPRIYA.md) | SUPRIYA | D 27 | 27 | 36 | 0 | 22 | 0 | 80 | nothing new found | 10 |
-| [SURAKSHA DIAGNOSTIC LTD](companies/SURAKSHA.md) | SURAKSHA | C 40 | 46 | 38 | 25 | 55 | 0 | 100 | a new chief financial officer; rising selling prices | 10 |
-| [Surya Roshni Ltd.](companies/SURYAROSNI.md) | SURYAROSNI | C 46 | 84 | 42 | 100 | 70 | 0 | 0 | a new product selling; a new chief executive; rising selling prices | 10 |
-| [SUVEN LIFE SCIENCES LTD](companies/SUVEN.md) | SUVEN | E 3 | 6 | 10 | 0 | 0 | 0 | 0 | nothing new found | 1 |
-| [Suzlon Energy Ltd.](companies/SUZLON.md) | SUZLON | E 17 | 31 | 37 | 25 | 21 | 0 | 0 | a new chief financial officer | 7 |
-| [Swan Corp Ltd.](companies/SWANCORP.md) | SWANCORP | E 16 | 21 | 2 | 0 | 34 | 14 | 4 | nothing new found | 1 |
-| [SWAN DEFENCE N HEVY IND L](companies/SWANDEF.md) | SWANDEF | D 33 | 33 | 45 | 25 | 0 | 0 | 100 | a new product selling; a new chief financial officer | 1 |
-| [SWARAJ ENGINES LTD](companies/SWARAJENG.md) | SWARAJENG | E 22 | 40 | 13 | 50 | 32 | 0 | 0 | an appointment to the chief executive's seat | 1 |
-| [Swiggy Ltd.](companies/SWIGGY.md) | SWIGGY | B 57 | 71 | 43 | 100 | 0 | 10 | 99 | a new product selling; a new chief executive | 7 |
-| [Sterling and Wilson Renewable Energy Ltd.](companies/SWSOLAR.md) | SWSOLAR | E 24 | 26 | 0 | 25 | 32 | 0 | 65 | a new chief financial officer | 9 |
-| [SYMBIOTEC PHARMALAB LTD](companies/SYMBIOTEC.md) | SYMBIOTEC | C 46 | 42 | 68 | 0 | 8 | 27 | 100 | a new product selling | 4 |
-| [SYMPHONY LIMITED](companies/SYMPHONY.md) | SYMPHONY | D 29 | 49 | 59 | 0 | 55 | 7 | 0 | a new product selling; rising selling prices | 10 |
-| [SYNCOM FORMU (I) LTD](companies/SYNCOMF.md) | SYNCOMF | D 26 | 34 | 10 | 50 | 8 | 26 | 0 | an appointment to the chief executive's seat | 1 |
-| [Syngene International Ltd.](companies/SYNGENE.md) | SYNGENE | D 27 | 30 | 0 | 50 | 0 | 18 | 31 | an appointment to the chief executive's seat | 10 |
-| [Syrma SGS Technology Ltd.](companies/SYRMA.md) | SYRMA | D 40 | 41 | 30 | 50 | 24 | 15 | 85 | an appointment to the chief executive's seat | 9 |
-| [TAJ GVK HOTELS & RESORTS](companies/TAJGVK.md) | TAJGVK | E 12 | 21 | 0 | 0 | 35 | 0 | 0 | nothing new found | 2 |
-| [TALBROS AUTO. COMP. LTD](companies/TALBROAUTO.md) | TALBROAUTO | D 28 | 42 | 20 | 40 | 48 | 17 | 0 | a new chairman; rising selling prices | 10 |
-| [Tanla Platforms Ltd.](companies/TANLA.md) | TANLA | E 19 | 34 | 47 | 25 | 0 | 0 | 0 | a new product selling; a new chief financial officer | 7 |
-| [TARC Ltd.](companies/TARC.md) | TARC | D 40 | 47 | 45 | 0 | 59 | 9 | 73 | a new product selling; a supply shortage | 5 |
-| [Transformers And Rectifiers (India) Ltd.](companies/TARIL.md) | TARIL | E 24 | 43 | 45 | 50 | 14 | 0 | 0 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [TARSONS PRODUCTS LIMITED](companies/TARSONS.md) | TARSONS | C 46 | 62 | 70 | 50 | 49 | 0 | 80 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 10 |
-| [TASTY BITE EATABLES LTD](companies/TASTYBITE.md) | TASTYBITE | D 37 | 55 | 65 | 40 | 40 | 0 | 45 | a new product selling; a new chairman; a supply shortage | 3 |
-| [Tata Capital Ltd.](companies/TATACAP.md) | TATACAP | D 29 | 14 | 23 | 0 | 3 | 19 | 100 | nothing new found | 9 |
-| [Tata Chemicals Ltd.](companies/TATACHEM.md) | TATACHEM | D 28 | 43 | 0 | 40 | 55 | 16 | 0 | a new chairman; rising selling prices | 10 |
-| [Tata Communications Ltd.](companies/TATACOMM.md) | TATACOMM | D 39 | 71 | 45 | 100 | 0 | 0 | 0 | a new product; a new chief executive | 7 |
-| [Tata Consumer Products Ltd.](companies/TATACONSUM.md) | TATACONSUM | D 36 | 56 | 44 | 0 | 75 | 19 | 0 | a new product selling; rising selling prices | 9 |
-| [Tata Elxsi Ltd.](companies/TATAELXSI.md) | TATAELXSI | D 25 | 41 | 57 | 25 | 3 | 10 | 0 | a new product selling; a new chief financial officer | 9 |
-| [Tata Investment Corporation Ltd.](companies/TATAINVEST.md) | TATAINVEST | E 14 | 25 | 2 | 40 | 0 | 0 | 0 | a new chairman | 1 |
-| [Tata Power Co. Ltd.](companies/TATAPOWER.md) | TATAPOWER | E 9 | 17 | 19 | 0 | 20 | 0 | 0 | nothing new found | 10 |
-| [Tata Steel Ltd.](companies/TATASTEEL.md) | TATASTEEL | D 28 | 52 | 5 | 0 | 84 | 0 | 0 | rising selling prices | 10 |
-| [Tata Technologies Ltd.](companies/TATATECH.md) | TATATECH | C 40 | 39 | 35 | 50 | 4 | 16 | 93 | an appointment to the chief executive's seat | 9 |
-| [TATVA CHIN PHARM CHEM LTD](companies/TATVA.md) | TATVA | C 49 | 68 | 77 | 25 | 70 | 0 | 77 | a new product selling; a new chief financial officer; rising selling prices | 8 |
-| [TBO Tek Ltd.](companies/TBOTEK.md) | TBOTEK | D 33 | 27 | 45 | 0 | 0 | 14 | 96 | a new product selling | 10 |
-| [TRIB BHIMJI ZAVERI LTD](companies/TBZ.md) | TBZ | D 37 | 66 | 16 | 100 | 12 | 0 | 3 | a new chief executive | 4 |
-| [TRANSPORT CORPN OF INDIA](companies/TCI.md) | TCI | C 42 | 72 | 5 | 100 | 47 | 6 | 0 | a new chief executive; rising selling prices | 9 |
-| [TCI EXPRESS LIMITED](companies/TCIEXP.md) | TCIEXP | D 39 | 59 | 16 | 25 | 84 | 0 | 43 | a new chief financial officer; rising selling prices | 10 |
-| [TCPL PACKAGING LIMITED](companies/TCPLPACK.md) | TCPLPACK | C 45 | 57 | 35 | 40 | 70 | 19 | 50 | a new chairman; rising selling prices | 10 |
-| [Tata Consultancy Services Ltd.](companies/TCS.md) | TCS | E 17 | 20 | 26 | 0 | 18 | 20 | 0 | nothing new found | 7 |
-| [TD Power Systems Ltd.](companies/TDPOWERSYS.md) | TDPOWERSYS | C 41 | 75 | 30 | 100 | 41 | 0 | 0 | a new chief executive; rising selling prices | 9 |
-| [TEAMLEASE SERVICES LTD.](companies/TEAMLEASE.md) | TEAMLEASE | C 44 | 69 | 11 | 100 | 31 | 0 | 36 | a new chief executive | 9 |
-| [Tech Mahindra Ltd.](companies/TECHM.md) | TECHM | E 17 | 7 | 11 | 0 | 3 | 45 | 0 | nothing new found | 8 |
-| [TECHNOCRAFT VENTURES LTD](companies/TECHNOCRAF.md) | TECHNOCRAF | E 22 | 0 | 0 | 0 | 0 | 25 | 100 | nothing new found | 2 |
-| [Techno Electric & Engineering Company Ltd.](companies/TECHNOE.md) | TECHNOE | D 26 | 26 | 41 | 0 | 4 | 11 | 60 | a new product selling | 7 |
-| [Tega Industries Ltd.](companies/TEGA.md) | TEGA | D 27 | 27 | 6 | 40 | 9 | 0 | 80 | a new chairman | 10 |
-| [Tejas Networks Ltd.](companies/TEJASNET.md) | TEJASNET | C 50 | 79 | 75 | 100 | 0 | 0 | 47 | a new product selling; a new chief executive | 9 |
-| [TEMPSENS INST (INDIA) LTD](companies/TEMPSENS.md) | TEMPSENS | C 41 | 40 | 63 | 0 | 9 | 13 | 100 | a new product selling | 4 |
-| [Tenneco Clean Air India Ltd.](companies/TENNIND.md) | TENNIND | D 32 | 23 | 31 | 0 | 20 | 15 | 100 | nothing new found | 10 |
-| [Texmaco Rail & Eng. Ltd.](companies/TEXRAIL.md) | TEXRAIL | E 9 | 4 | 7 | 0 | 0 | 21 | 0 | nothing new found | 6 |
-| [TOURISM FINANCE CORP. OF](companies/TFCILTD.md) | TFCILTD | E 12 | 4 | 0 | 0 | 8 | 32 | 0 | nothing new found | 1 |
-| [Thangamayil Jewellery Ltd.](companies/THANGAMAYL.md) | THANGAMAYL | E 5 | 9 | 0 | 0 | 16 | 0 | 0 | nothing new found | 1 |
-| [THEJO ENGINEERING LIMITED](companies/THEJO.md) | THEJO | E 9 | 5 | 0 | 0 | 9 | 19 | 0 | nothing new found | 3 |
-| [Leela Palaces Hotels & Resorts Ltd.](companies/THELEELA.md) | THELEELA | B 64 | 64 | 42 | 0 | 90 | 45 | 100 | a new product selling; rising selling prices | 9 |
-| [Thermax Ltd.](companies/THERMAX.md) | THERMAX | E 5 | 8 | 0 | 0 | 14 | 0 | 0 | nothing new found | 10 |
-| [Thomas Cook (India) Ltd.](companies/THOMASCOOK.md) | THOMASCOOK | E 22 | 32 | 30 | 40 | 0 | 17 | 0 | a new chairman | 10 |
-| [Thyrocare Technologies Ltd.](companies/THYROCARE.md) | THYROCARE | D 33 | 45 | 33 | 25 | 55 | 9 | 38 | a new chief financial officer; rising selling prices | 9 |
-| [Tilaknagar Industries Ltd.](companies/TI.md) | TI | D 33 | 61 | 63 | 0 | 75 | 0 | 0 | a new product selling; rising selling prices | 10 |
-| [TECHNOCRAFT IND LTD](companies/TIIL.md) | TIIL | E 21 | 30 | 16 | 0 | 43 | 15 | 0 | rising selling prices | 10 |
-| [Tube Investments of India Ltd.](companies/TIINDIA.md) | TIINDIA | D 37 | 48 | 60 | 0 | 48 | 10 | 50 | a new product selling; rising selling prices | 6 |
-| [TIL LTD](companies/TIL.md) | TIL | D 26 | 48 | 63 | 0 | 40 | 0 | 0 | a new product selling; a supply shortage | 3 |
-| [Time Technoplast Ltd.](companies/TIMETECHNO.md) | TIMETECHNO | D 27 | 42 | 55 | 0 | 36 | 14 | 0 | a new product selling | 10 |
-| [Timken India Ltd.](companies/TIMKEN.md) | TIMKEN | E 18 | 25 | 0 | 25 | 31 | 14 | 0 | a new chief financial officer | 5 |
-| [TINNA RUBBER AND INFR LTD](companies/TINNARUBR.md) | TINNARUBR | C 40 | 46 | 50 | 25 | 50 | 0 | 100 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [Tips Music Ltd.](companies/TIPSMUSIC.md) | TIPSMUSIC | E 8 | 0 | 0 | 0 | 0 | 28 | 0 | nothing new found | 9 |
-| [THIRUMALAI CHEMICALS LTD](companies/TIRUMALCHM.md) | TIRUMALCHM | E 18 | 32 | 14 | 0 | 48 | 0 | 0 | rising selling prices | 1 |
-| [Titagarh Rail Systems Ltd.](companies/TITAGARH.md) | TITAGARH | E 20 | 36 | 25 | 50 | 0 | 0 | 0 | an appointment to the chief executive's seat | 10 |
-| [Titan Company Ltd.](companies/TITAN.md) | TITAN | C 44 | 67 | 4 | 100 | 27 | 22 | 0 | a new chief executive | 8 |
-| [Tamilnad Mercantile Bank Ltd.](companies/TMB.md) | TMB | D 29 | 30 | 40 | 25 | 0 | 0 | 85 | a new chief financial officer | 10 |
-| [Tata Motors Ltd.](companies/TMCV.md) | TMCV | B 55 | 73 | 53 | 0 | 100 | 0 | 100 | a new product selling; rising selling prices | 10 |
-| [Tata Motors Passenger Vehicles Ltd.](companies/TMPV.md) | TMPV | C 42 | 76 | 83 | 50 | 76 | 0 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 10 |
-| [Torrent Pharmaceuticals Ltd.](companies/TORNTPHARM.md) | TORNTPHARM | C 41 | 37 | 22 | 50 | 8 | 70 | 0 | an appointment to the chief executive's seat | 8 |
-| [Torrent Power Ltd.](companies/TORNTPOWER.md) | TORNTPOWER | E 11 | 20 | 0 | 25 | 20 | 0 | 0 | a new chief financial officer | 10 |
-| [Transrail Lighting Ltd.](companies/TRANSRAILL.md) | TRANSRAILL | D 26 | 20 | 11 | 25 | 14 | 0 | 100 | a new chief financial officer | 10 |
-| [Travel Food Services Ltd.](companies/TRAVELFOOD.md) | TRAVELFOOD | C 50 | 58 | 27 | 0 | 85 | 10 | 100 | rising selling prices | 10 |
-| [Trent Ltd.](companies/TRENT.md) | TRENT | D 26 | 37 | 17 | 40 | 40 | 20 | 0 | a new chairman; a supply shortage | 5 |
-| [Trident Ltd.](companies/TRIDENT.md) | TRIDENT | C 43 | 69 | 0 | 100 | 38 | 16 | 0 | a new chief executive | 5 |
-| [Triveni Turbine Ltd.](companies/TRITURBINE.md) | TRITURBINE | E 12 | 16 | 22 | 0 | 14 | 9 | 0 | nothing new found | 10 |
-| [Triveni Engineering & Industries Ltd.](companies/TRIVENI.md) | TRIVENI | D 28 | 42 | 21 | 0 | 62 | 17 | 0 | rising selling prices | 10 |
-| [TRUALT BIOENERGY LIMITED](companies/TRUALT.md) | TRUALT | D 33 | 33 | 0 | 40 | 38 | 0 | 100 | a new chairman | 10 |
-| [TSF Investments Ltd.](companies/TSFINV.md) | TSFINV | E 15 | 0 | 0 | 0 | 0 | 22 | 54 | nothing new found | 1 |
-| [TTK PRESTIGE LTD](companies/TTKPRESTIG.md) | TTKPRESTIG | E 24 | 44 | 45 | 0 | 55 | 0 | 0 | a new product selling; rising selling prices | 9 |
-| [Tata Teleservices (Maharashtra) Ltd.](companies/TTML.md) | TTML | E 21 | 38 | 28 | 50 | 8 | 0 | 0 | an appointment to the chief executive's seat | 1 |
-| [TURTLEMINT FINTECH SOLS L](companies/TURTLEMINT.md) | TURTLEMINT | D 29 | 26 | 43 | 0 | 0 | 0 | 100 | a new product selling | 7 |
-| [TVS HOLDINGS LIMITED](companies/TVSHLTD.md) | TVSHLTD | E 11 | 18 | 30 | 0 | 0 | 0 | 7 | nothing new found | 1 |
-| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | B 61 | 92 | 49 | 100 | 100 | 35 | 0 | a new product selling; a new chief executive; rising selling prices | 5 |
-| [TVS Supply Chain Solutions Ltd.](companies/TVSSCS.md) | TVSSCS | C 52 | 69 | 6 | 100 | 32 | 0 | 91 | a new chief executive | 10 |
-| [TVS SRICHAKRA LIMITED](companies/TVSSRICHAK.md) | TVSSRICHAK | D 34 | 55 | 58 | 50 | 48 | 13 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 1 |
-| [United Breweries Ltd.](companies/UBL.md) | UBL | D 36 | 59 | 82 | 0 | 40 | 12 | 0 | a new product selling; a supply shortage | 9 |
-| [UCO Bank](companies/UCOBANK.md) | UCOBANK | E 23 | 35 | 19 | 50 | 0 | 12 | 0 | an appointment to the chief executive's seat | 6 |
-| [UJAAS ENERGY LIMITED](companies/UEL.md) | UEL | D 28 | 25 | 3 | 40 | 0 | 0 | 96 | a new chairman | 1 |
-| [UNITED FOODBRANDS LIMITED](companies/UFBL.md) | UFBL | C 53 | 74 | 24 | 100 | 40 | 5 | 75 | a new chief executive; a supply shortage | 10 |
-| [UFLEX LIMITED](companies/UFLEX.md) | UFLEX | D 27 | 49 | 5 | 25 | 70 | 0 | 0 | a new chief financial officer; rising selling prices | 10 |
-| [Ujjivan Small Finance Bank Ltd.](companies/UJJIVANSFB.md) | UJJIVANSFB | C 46 | 65 | 21 | 100 | 0 | 0 | 67 | a new chief executive | 10 |
-| [UltraTech Cement Ltd.](companies/ULTRACEMCO.md) | ULTRACEMCO | C 48 | 80 | 16 | 100 | 70 | 14 | 0 | a new chief executive; rising selling prices | 9 |
-| [UNICHEM LABORATORIES LTD](companies/UNICHEMLAB.md) | UNICHEMLAB | E 12 | 17 | 22 | 0 | 16 | 11 | 0 | nothing new found | 1 |
-| [UNIMECH AEROSPACE N MFG L](companies/UNIMECH.md) | UNIMECH | D 29 | 16 | 20 | 0 | 15 | 19 | 100 | nothing new found | 11 |
-| [Union Bank of India](companies/UNIONBANK.md) | UNIONBANK | C 41 | 60 | 0 | 100 | 0 | 25 | 0 | a new chief executive | 8 |
-| [UNIPARTS INDIA LIMITED](companies/UNIPARTS.md) | UNIPARTS | B 56 | 72 | 36 | 100 | 20 | 12 | 87 | a new chief executive | 10 |
-| [United Spirits Ltd.](companies/UNITDSPR.md) | UNITDSPR | C 44 | 70 | 0 | 100 | 40 | 18 | 0 | a new chief executive; a supply shortage | 6 |
-| [UNIVERSAL CABLES LTD](companies/UNIVCABLES.md) | UNIVCABLES | E 21 | 37 | 19 | 25 | 47 | 0 | 0 | a new chief financial officer; a supply shortage | 1 |
-| [UNO Minda Ltd.](companies/UNOMINDA.md) | UNOMINDA | B 56 | 83 | 48 | 100 | 63 | 36 | 0 | a new product selling; a new chief executive; rising selling prices | 11 |
-| [UPL Ltd.](companies/UPL.md) | UPL | E 17 | 30 | 0 | 25 | 40 | 0 | 0 | a new chief financial officer; a supply shortage | 10 |
-| [Urban Company Ltd.](companies/URBANCO.md) | URBANCO | C 45 | 38 | 60 | 0 | 8 | 31 | 100 | a new product selling | 6 |
-| [Usha Martin Ltd.](companies/USHAMART.md) | USHAMART | D 33 | 53 | 7 | 0 | 85 | 13 | 0 | rising selling prices | 10 |
-| [UTI Asset Management Company Ltd.](companies/UTIAMC.md) | UTIAMC | C 49 | 63 | 14 | 100 | 0 | 11 | 72 | a new chief executive | 8 |
-| [UTKARSH SMALL FIN BANK L](companies/UTKARSHBNK.md) | UTKARSHBNK | E 22 | 16 | 3 | 25 | 0 | 0 | 91 | a new chief financial officer | 10 |
-| [Fujiyama Power Systems Ltd.](companies/UTLSOLAR.md) | UTLSOLAR | D 26 | 20 | 12 | 0 | 29 | 0 | 100 | nothing new found | 10 |
-| [V2 Retail Ltd.](companies/V2RETAIL.md) | V2RETAIL | C 43 | 78 | 0 | 100 | 70 | 0 | 0 | a new chief executive; rising selling prices | 6 |
-| [VADILAL INDUSTRIES LTD](companies/VADILALIND.md) | VADILALIND | D 38 | 58 | 61 | 50 | 55 | 22 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 3 |
-| [Vaibhav Global Ltd.](companies/VAIBHAVGBL.md) | VAIBHAVGBL | E 13 | 24 | 31 | 0 | 23 | 0 | 0 | nothing new found | 9 |
-| [VEDANTA ALUMINIUM METAL L](companies/VAML.md) | VAML | D 35 | 36 | 60 | 0 | 0 | 0 | 100 | a new product selling | 4 |
-| [Varroc Engineering Ltd.](companies/VARROC.md) | VARROC | D 31 | 30 | 42 | 0 | 20 | 20 | 56 | a new product selling | 11 |
-| [Varun Beverages Ltd.](companies/VBL.md) | VBL | C 43 | 63 | 57 | 25 | 75 | 8 | 42 | a new product selling; a new chief financial officer; rising selling prices | 9 |
-| [Vedanta Ltd.](companies/VEDL.md) | VEDL | E 20 | 30 | 0 | 50 | 0 | 11 | 0 | an appointment to the chief executive's seat | 9 |
-| [VEDANTA POWER LIMITED](companies/VEDPOWER.md) | VEDPOWER | E 19 | 0 | 0 | 0 | 0 | 15 | 100 | nothing new found | 4 |
-| [VEEDOL CORPORATION LTD](companies/VEEDOL.md) | VEEDOL | C 46 | 76 | 39 | 100 | 40 | 16 | 0 | a new chief executive; a supply shortage | 2 |
-| [VENKY S (INDIA) LIMITED](companies/VENKEYS.md) | VENKEYS | E 21 | 39 | 36 | 0 | 50 | 0 | 0 | rising selling prices | 4 |
-| [VENTIVE HOSPITALITY LTD](companies/VENTIVE.md) | VENTIVE | D 36 | 39 | 10 | 0 | 60 | 0 | 100 | rising selling prices | 10 |
-| [VENUS PIPES & TUBES LTD](companies/VENUSPIPES.md) | VENUSPIPES | D 30 | 28 | 15 | 0 | 40 | 9 | 83 | nothing new found | 10 |
-| [VENUS REMEDIES LIMITED](companies/VENUSREM.md) | VENUSREM | E 16 | 24 | 34 | 0 | 16 | 11 | 0 | nothing new found | 1 |
-| [VERANDA LEARNING SOL LTD](companies/VERANDA.md) | VERANDA | D 30 | 31 | 42 | 25 | 0 | 0 | 82 | a new product selling; a new chief financial officer | 9 |
-| [VESUVIUS INDIA LTD](companies/VESUVIUS.md) | VESUVIUS | C 42 | 76 | 30 | 100 | 48 | 0 | 0 | a new chief executive; rising selling prices | 2 |
-| [V-Guard Industries Ltd.](companies/VGUARD.md) | VGUARD | C 47 | 80 | 48 | 50 | 100 | 9 | 0 | a new product selling; an appointment to the chief executive's seat; rising selling prices | 9 |
-| [VIDHI SPCLTY F INGRDNTS L](companies/VIDHIING.md) | VIDHIING | D 36 | 55 | 72 | 0 | 48 | 0 | 36 | a new product selling; rising selling prices | 8 |
-| [VIDYA WIRES LIMITED](companies/VIDYAWIRES.md) | VIDYAWIRES | C 46 | 56 | 82 | 0 | 25 | 0 | 100 | a new product selling | 5 |
-| [Vijaya Diagnostic Centre Ltd.](companies/VIJAYA.md) | VIJAYA | C 54 | 58 | 6 | 25 | 85 | 34 | 78 | a new chief financial officer; rising selling prices | 9 |
-| [Vikram Solar Ltd.](companies/VIKRAMSOLR.md) | VIKRAMSOLR | C 55 | 67 | 14 | 100 | 22 | 10 | 100 | a new chief executive | 9 |
-| [VIMTA LABS LIMITED](companies/VIMTALABS.md) | VIMTALABS | E 11 | 20 | 19 | 25 | 0 | 0 | 0 | a new chief financial officer | 10 |
-| [VINATI ORGANICS LTD](companies/VINATIORGA.md) | VINATIORGA | D 25 | 43 | 48 | 25 | 40 | 6 | 0 | a new product selling; a new chief financial officer; a supply shortage | 3 |
-| [VINTAGE COFFEE N BVRGS L](companies/VINCOFE.md) | VINCOFE | D 38 | 48 | 60 | 0 | 50 | 0 | 72 | a new product selling; rising selling prices | 7 |
-| [VINDHYA TELELINKS LTD](companies/VINDHYATEL.md) | VINDHYATEL | E 7 | 13 | 4 | 0 | 19 | 0 | 0 | nothing new found | 1 |
-| [V.I.P. Industries Ltd.](companies/VIPIND.md) | VIPIND | D 27 | 49 | 28 | 70 | 0 | 0 | 0 | an open offer for the company's shares | 1 |
-| [VISHNU CHEMICALS LIMITED](companies/VISHNU.md) | VISHNU | D 28 | 43 | 4 | 0 | 70 | 0 | 28 | rising selling prices | 8 |
-| [VEDANTA IRON AND STEEL L](companies/VISL.md) | VISL | D 26 | 19 | 0 | 0 | 32 | 0 | 100 | nothing new found | 5 |
-| [Viyash Scientific Ltd.](companies/VIYASH.md) | VIYASH | D 34 | 52 | 65 | 50 | 8 | 0 | 36 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [V-Mart Retail Ltd.](companies/VMART.md) | VMART | C 41 | 62 | 8 | 0 | 100 | 18 | 10 | rising selling prices | 10 |
-| [Vishal Mega Mart Ltd.](companies/VMM.md) | VMM | C 51 | 65 | 11 | 50 | 85 | 0 | 100 | an appointment to the chief executive's seat; rising selling prices | 10 |
-| [VEDANTA OIL AND GAS LTD](companies/VOGL.md) | VOGL | E 20 | 9 | 0 | 0 | 15 | 0 | 100 | nothing new found | 5 |
-| [Voltamp Transformers Ltd](companies/VOLTAMP.md) | VOLTAMP | E 6 | 11 | 0 | 0 | 18 | 0 | 0 | nothing new found | 1 |
-| [Voltas Ltd.](companies/VOLTAS.md) | VOLTAS | C 52 | 89 | 28 | 100 | 100 | 11 | 0 | a new chief executive; rising selling prices | 10 |
-| [VRL LOGISTICS LIMITED](companies/VRLLOG.md) | VRLLOG | D 38 | 41 | 0 | 0 | 69 | 35 | 29 | rising selling prices | 9 |
-| [VARDHMAN SPC STEEL LTD](companies/VSSL.md) | VSSL | E 25 | 44 | 7 | 0 | 70 | 0 | 4 | rising selling prices | 9 |
-| [VST INDUSTRIES LTD](companies/VSTIND.md) | VSTIND | D 39 | 64 | 13 | 100 | 6 | 13 | 0 | a new chief executive | 1 |
-| [VST TILLERS TRACTORS LTD](companies/VSTTILLERS.md) | VSTTILLERS | E 16 | 30 | 29 | 0 | 38 | 0 | 0 | nothing new found | 11 |
-| [Vardhman Textiles Ltd.](companies/VTL.md) | VTL | D 29 | 52 | 21 | 0 | 79 | 0 | 0 | rising selling prices | 9 |
-| [Waaree Energies Ltd.](companies/WAAREEENER.md) | WAAREEENER | B 57 | 72 | 25 | 100 | 32 | 9 | 99 | a new chief executive | 10 |
-| [Waaree Renewable Technologies Ltd.](companies/WAAREERTL.md) | WAAREERTL | D 33 | 34 | 0 | 50 | 14 | 0 | 97 | an appointment to the chief executive's seat | 9 |
-| [Va Tech Wabag Ltd.](companies/WABAG.md) | WABAG | E 11 | 20 | 33 | 0 | 0 | 0 | 0 | nothing new found | 11 |
-| [Wakefit Innovations Ltd.](companies/WAKEFIT.md) | WAKEFIT | C 48 | 55 | 24 | 25 | 75 | 10 | 100 | a new chief financial officer; rising selling prices | 9 |
-| [Websol Energy System Ltd.](companies/WEBELSOLAR.md) | WEBELSOLAR | E 8 | 15 | 8 | 0 | 22 | 0 | 0 | nothing new found | 9 |
-| [Welspun Corp Ltd.](companies/WELCORP.md) | WELCORP | E 9 | 17 | 0 | 0 | 28 | 0 | 0 | nothing new found | 9 |
-| [Welspun Enterprises Ltd.](companies/WELENT.md) | WELENT | E 22 | 32 | 6 | 50 | 4 | 14 | 0 | an appointment to the chief executive's seat | 10 |
-| [Welspun Living Ltd.](companies/WELSPUNLIV.md) | WELSPUNLIV | D 27 | 29 | 0 | 25 | 38 | 36 | 0 | a new chief financial officer | 10 |
-| [WENDT (INDIA) LIMITED](companies/WENDT.md) | WENDT | C 44 | 80 | 68 | 100 | 24 | 0 | 0 | a new product selling; a new chief executive | 1 |
-| [Westlife Foodworld Ltd.](companies/WESTLIFE.md) | WESTLIFE | D 36 | 65 | 21 | 0 | 100 | 0 | 0 | rising selling prices | 8 |
-| [WeWork India Management Ltd.](companies/WEWORK.md) | WEWORK | C 43 | 38 | 56 | 0 | 16 | 25 | 100 | a new product selling | 10 |
-| [WHEELS INDIA LTD](companies/WHEELS.md) | WHEELS | E 9 | 12 | 0 | 0 | 20 | 9 | 0 | nothing new found | 6 |
-| [Whirlpool of India Ltd.](companies/WHIRLPOOL.md) | WHIRLPOOL | D 28 | 45 | 48 | 0 | 55 | 12 | 0 | a new product selling; rising selling prices | 9 |
-| [WINDLAS BIOTECH LIMITED](companies/WINDLAS.md) | WINDLAS | C 41 | 45 | 48 | 50 | 22 | 14 | 78 | a new product selling; an appointment to the chief executive's seat | 10 |
-| [WINDSOR MACHINES LIMITED](companies/WINDMACHIN.md) | WINDMACHIN | D 34 | 62 | 0 | 100 | 9 | 0 | 0 | a new chief executive | 3 |
-| [Wipro Ltd.](companies/WIPRO.md) | WIPRO | E 8 | 15 | 24 | 0 | 3 | 0 | 0 | nothing new found | 6 |
-| [Wockhardt Ltd.](companies/WOCKPHARMA.md) | WOCKPHARMA | D 26 | 48 | 77 | 0 | 8 | 0 | 0 | a new product selling | 3 |
-| [WONDERLA HOLIDAYS LTD.](companies/WONDERLA.md) | WONDERLA | D 26 | 42 | 60 | 0 | 25 | 0 | 21 | a new product selling | 10 |
-| [WEST COAST PAPER MILLS LT](companies/WSTCSTPAPR.md) | WSTCSTPAPR | E 15 | 28 | 36 | 0 | 25 | 0 | 0 | nothing new found | 1 |
-| [XPRO INDIA LIMITED](companies/XPROINDIA.md) | XPROINDIA | D 34 | 57 | 15 | 50 | 70 | 11 | 0 | an appointment to the chief executive's seat; rising selling prices | 3 |
-| [YASHO INDUSTRIES LIMITED](companies/YASHO.md) | YASHO | D 39 | 62 | 67 | 25 | 70 | 14 | 0 | a new product selling; a new chief financial officer; rising selling prices | 10 |
-| [Yatharth Hospital & Trauma Care Services Ltd.](companies/YATHARTH.md) | YATHARTH | D 26 | 23 | 6 | 0 | 36 | 0 | 91 | nothing new found | 10 |
-| [Yes Bank Ltd.](companies/YESBANK.md) | YESBANK | D 34 | 62 | 10 | 100 | 0 | 0 | 0 | a new chief executive | 5 |
-| [Zaggle Prepaid Ocean Services Ltd.](companies/ZAGGLE.md) | ZAGGLE | D 33 | 35 | 45 | 25 | 12 | 0 | 92 | a new product selling; a new chief financial officer | 10 |
-| [Zee Entertainment Enterprises Ltd.](companies/ZEEL.md) | ZEEL | E 10 | 19 | 26 | 0 | 12 | 0 | 0 | nothing new found | 7 |
-| [Zensar Technolgies Ltd.](companies/ZENSARTECH.md) | ZENSARTECH | E 8 | 5 | 6 | 0 | 3 | 17 | 0 | nothing new found | 10 |
-| [Zen Technologies Ltd.](companies/ZENTEC.md) | ZENTEC | C 42 | 56 | 83 | 25 | 0 | 24 | 28 | a new product selling; a new chief financial officer | 9 |
-| [ZF Commercial Vehicle Control Systems India Ltd.](companies/ZFCVINDIA.md) | ZFCVINDIA | C 48 | 84 | 65 | 100 | 48 | 6 | 0 | a new product selling; a new chief executive; rising selling prices | 9 |
-| [ZOTA HEALTH CARE LIMITED](companies/ZOTA.md) | ZOTA | D 32 | 31 | 45 | 0 | 16 | 17 | 65 | a new product selling | 9 |
-| [Zydus Lifesciences Ltd.](companies/ZYDUSLIFE.md) | ZYDUSLIFE | C 49 | 34 | 45 | 25 | 8 | 100 | 0 | a new product selling; a new chief financial officer | 10 |
-| [Zydus Wellness Ltd.](companies/ZYDUSWELL.md) | ZYDUSWELL | D 30 | 54 | 68 | 0 | 55 | 0 | 0 | a new product selling; rising selling prices | 11 |
+| Company | Symbol | Rating | New business | Mgmt | Conditions | New high | Newer | What is new |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| [360 ONE WAM Ltd.](companies/360ONE.md) | 360ONE | C 51 | — | 100 | — | 27 | 65 | a new chief executive from outside |
+| [3M India Ltd.](companies/3MINDIA.md) | 3MINDIA | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [63 MOONS TECHNOLOGIES LTD](companies/63MOONS.md) | 63MOONS | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Aadhar Housing Finance Ltd.](companies/AADHARHFC.md) | AADHARHFC | E 17 | — | 0 | — | 9 | 96 | not read |
+| [Aarti Drugs Ltd.](companies/AARTIDRUGS.md) | AARTIDRUGS | C 53 | — | 80 | 100 | 31 | 0 | a new chief executive from inside |
+| [Aarti Industries Ltd.](companies/AARTIIND.md) | AARTIIND | C 49 | — | 80 | 100 | 16 | 0 | a new chief executive from inside |
+| [Aarti Pharmalabs Ltd.](companies/AARTIPHARM.md) | AARTIPHARM | B+ 67 | — | 80 | 100 | 32 | 88 | a new chief executive from inside |
+| [Aavas Financiers Ltd.](companies/AAVAS.md) | AAVAS | C 44 | — | 100 | — | 8 | 58 | a new chief executive from outside |
+| [ABB India Ltd.](companies/ABB.md) | ABB | C 45 | 83 | 80 | 76 | 0 | 0 | Data-centre demand (hyperscale and co-location) (growing fast); US$75 million capacity programme and second Nelamangala factory (being built); a new chief executive from inside; industry: Data-centre … |
+| [Abbott India Ltd.](companies/ABBOTINDIA.md) | ABBOTINDIA | D 38 | — | 0 | 100 | 17 | 0 | not read |
+| [Aditya Birla Capital Ltd.](companies/ABCAPITAL.md) | ABCAPITAL | E 21 | — | 0 | — | 45 | 49 | not read |
+| [Allied Blenders and Distillers Ltd.](companies/ABDL.md) | ABDL | B 56 | — | 100 | — | 28 | 97 | a new chief executive from outside |
+| [Aditya Birla Fashion and Retail Ltd.](companies/ABFRL.md) | ABFRL | E 10 | — | 25 | — | 0 | 14 | not read |
+| [Aditya Birla Lifestyle Brands Ltd.](companies/ABLBL.md) | ABLBL | E 18 | — | 0 | — | 9 | 100 | not read |
+| [Aditya Birla Real Estate Ltd.](companies/ABREL.md) | ABREL | E 13 | — | 25 | — | 16 | 0 | not read |
+| [Aditya Birla Sun Life AMC Ltd.](companies/ABSLAMC.md) | ABSLAMC | E 12 | — | 0 | — | 0 | 79 | not read |
+| [ACC Ltd.](companies/ACC.md) | ACC | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Action Construction Equipment Ltd.](companies/ACE.md) | ACE | E 10 | — | 0 | — | 34 | 0 | not read |
+| [Archean Chemical Industries Ltd.](companies/ACI.md) | ACI | B 64 | — | 100 | 100 | 14 | 86 | a new chief executive from outside |
+| [ACME Solar Holdings Ltd.](companies/ACMESOLAR.md) | ACMESOLAR | D 28 | — | 25 | — | 16 | 99 | not read |
+| [Acutaas Chemicals Ltd.](companies/ACUTAAS.md) | ACUTAAS | B 60 | — | 0 | 100 | 50 | 78 | not read |
+| [Adani Energy Solutions Ltd.](companies/ADANIENSOL.md) | ADANIENSOL | C 53 | 100 | 25 | 100 | 0 | 31 | Energy Solutions Platform (power aggregation, C&I supply and trading) (already significant); Mumbai HVDC link (Kudus-Aarey, 1,000 MW) (launched, still small); industry: A large transmission tender … |
+| [Adani Enterprises Ltd.](companies/ADANIENT.md) | ADANIENT | C 47 | 100 | 0 | 100 | 0 | 0 | Copper smelter at Mundra (Kutch Copper) ramping up (already significant); Airport non-aeronautical businesses brought in-house (growing fast); industry: Global commodity prices have risen, lifting … |
+| [Adani Green Energy Ltd.](companies/ADANIGREEN.md) | ADANIGREEN | C 50 | 100 | 0 | 60 | 0 | 56 | Battery energy storage (BESS) at Khavda (growing fast); Long-term sale of merchant capacity to Adani Energy Solutions (AESL) (growing fast); industry: Demand is rising for firm, dispatchable … |
+| [Adani Ports and Special Economic Zone Ltd.](companies/ADANIPORTS.md) | ADANIPORTS | B 56 | 100 | 25 | 100 | 24 | 0 | International ports (Australia, Colombo, Haifa) (already significant); Marine services (offshore vessels, European subsea, Argentina LNG) (growing fast); industry: Cargo demand across the network is … |
+| [Adani Power Ltd.](companies/ADANIPOWER.md) | ADANIPOWER | D 39 | 43 | 0 | 100 | 0 | 0 | 23.7 GW thermal expansion pipeline (first unit at Korba Phase-II synchronised) (being built); Open and revived capacity moved into medium-term PPAs (Butibori, Tuticorin, Raipur) (growing fast); … |
+| [ADF FOODS LIMITED](companies/ADFFOODS.md) | ADFFOODS | E 8 | — | 25 | — | 0 | 0 | not read |
+| [ADOR WELDING LTD](companies/ADOR.md) | ADOR | E 11 | — | 25 | — | 10 | 0 | not read |
+| [ADVAIT ENRGY TRANSITION L](companies/ADVAIT.md) | ADVAIT | E 18 | — | 0 | — | 11 | 100 | not read |
+| [Advanced Enzyme Tech Ltd.](companies/ADVENZYMES.md) | ADVENZYMES | E 8 | — | 0 | — | 8 | 40 | not read |
+| [Aegis Logistics Ltd.](companies/AEGISLOG.md) | AEGISLOG | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Aegis Vopak Terminals Ltd.](companies/AEGISVOPAK.md) | AEGISVOPAK | E 23 | — | 0 | — | 27 | 100 | not read |
+| [Aequs Ltd.](companies/AEQUS.md) | AEQUS | B 55 | — | 25 | 100 | 13 | 100 | not read |
+| [AEROFLEX INDUSTRIES LTD](companies/AEROFLEX.md) | AEROFLEX | E 22 | — | 25 | — | 0 | 91 | not read |
+| [AMIR CHAND JAG KUM (E) L](companies/AEROPLANE.md) | AEROPLANE | D 28 | — | 0 | — | 44 | 100 | not read |
+| [Aether Industries Ltd.](companies/AETHER.md) | AETHER | C 45 | — | 0 | 100 | 0 | 83 | not read |
+| [Afcons Infrastructure Ltd.](companies/AFCONS.md) | AFCONS | C 48 | — | 0 | 100 | 0 | 99 | not read |
+| [Affle 3i Ltd.](companies/AFFLE.md) | AFFLE | E 10 | — | 0 | — | 0 | 64 | not read |
+| [Dr. Agarwal's Health Care Ltd.](companies/AGARWALEYE.md) | AGARWALEYE | E 23 | — | 0 | — | 25 | 100 | not read |
+| [AGI GREENPAC LIMITED](companies/AGI.md) | AGI | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [AGI INFRA LIMITED](companies/AGIIL.md) | AGIIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [ANLON HEALTHCARE LIMITED](companies/AHCL.md) | AHCL | B 59 | 100 | 25 | 62 | 0 | 100 | Apiqo Organics – industrial and fine chemicals (already significant); Bizotic Lifescience – second API and intermediate site (growing fast) |
+| [Ahluwalia Contracts (India) Ltd.](companies/AHLUCONT.md) | AHLUCONT | D 35 | — | 0 | 100 | 7 | 0 | not read |
+| [AIA Engineering Ltd.](companies/AIAENG.md) | AIAENG | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Authum Investment & Infrastructure Ltd.](companies/AIIL.md) | AIIL | D 39 | — | 25 | 100 | 9 | 0 | not read |
+| [Ajanta Pharmaceuticals Ltd.](companies/AJANTPHARM.md) | AJANTPHARM | D 39 | — | 0 | 100 | 20 | 0 | not read |
+| [AJAX ENGINEERING LIMITED](companies/AJAXENGG.md) | AJAXENGG | D 35 | — | 25 | — | 38 | 100 | not read |
+| [AJMERA REALTY & INF I LTD](companies/AJMERA.md) | AJMERA | E 6 | — | 0 | — | 21 | 0 | not read |
+| [Akums Drugs and Pharmaceuticals Ltd.](companies/AKUMS.md) | AKUMS | B 61 | — | 0 | 100 | 45 | 98 | not read |
+| [ALEMBIC LIMITED](companies/ALEMBICLTD.md) | ALEMBICLTD | D 40 | — | 100 | — | 22 | 0 | a new chief executive |
+| [ALGOQUANT FINTECH LIMITED](companies/ALGOQUANT.md) | ALGOQUANT | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Alivus Life Sciences Ltd.](companies/ALIVUS.md) | ALIVUS | C 45 | — | 0 | 100 | 0 | 78 | not read |
+| [Alkem Laboratories Ltd.](companies/ALKEM.md) | ALKEM | C 53 | — | 80 | 100 | 14 | 34 | a new chief executive from inside |
+| [Alkyl Amines Chemicals Ltd.](companies/ALKYLAMINE.md) | ALKYLAMINE | C 44 | — | 80 | 100 | 0 | 0 | a new chief executive from inside |
+| [Alok Industries Ltd.](companies/ALOKINDS.md) | ALOKINDS | E 4 | — | 0 | — | 12 | 0 | not read |
+| [AMAGI MEDIA LABS LIMITED](companies/AMAGI.md) | AMAGI | E 20 | — | 0 | — | 17 | 100 | not read |
+| [Amber Enterprises India Ltd.](companies/AMBER.md) | AMBER | E 8 | — | 0 | — | 0 | 53 | not read |
+| [Ambuja Cements Ltd.](companies/AMBUJACEM.md) | AMBUJACEM | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Anand Rathi Wealth Ltd.](companies/ANANDRATHI.md) | ANANDRATHI | E 23 | — | 0 | — | 36 | 80 | not read |
+| [Anant Raj Ltd.](companies/ANANTRAJ.md) | ANANTRAJ | E 2 | — | 0 | — | 7 | 0 | not read |
+| [Angel One Ltd.](companies/ANGELONE.md) | ANGELONE | E 23 | — | 0 | — | 40 | 72 | not read |
+| [ANTELOPUS SELAN ENRGY LTD](companies/ANTELOPUS.md) | ANTELOPUS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Anthem Biosciences Ltd.](companies/ANTHEM.md) | ANTHEM | B 63 | 95 | 50 | 36 | 22 | 100 | Unit 3 (Neo Anthem) ramp-up: peptides, high-potent/oncology and pilot plant (growing fast); Five newly commercialised customer molecules (15 commercial, up from 10 at IPO) (launched, still small); a … |
+| [The Anup Engineering Ltd.](companies/ANUP.md) | ANUP | E 20 | — | 25 | — | 10 | 61 | not read |
+| [Anupam Rasayan India Ltd.](companies/ANURAS.md) | ANURAS | C 54 | — | 0 | 100 | 34 | 75 | not read |
+| [Apar Industries Ltd.](companies/APARINDS.md) | APARINDS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [APCOTEX INDUSTRIES LIMITE](companies/APCOTEXIND.md) | APCOTEXIND | E 8 | — | 25 | — | 0 | 0 | not read |
+| [APL Apollo Tubes Ltd.](companies/APLAPOLLO.md) | APLAPOLLO | D 33 | — | 100 | — | 0 | 0 | a new controlling owner |
+| [Alembic Pharmaceuticals Ltd.](companies/APLLTD.md) | APLLTD | C 44 | — | 0 | 100 | 36 | 0 | not read |
+| [Apollo Micro Systems Ltd.](companies/APOLLO.md) | APOLLO | C 45 | — | 0 | 100 | 15 | 52 | not read |
+| [Apollo Hospitals Enterprise Ltd.](companies/APOLLOHOSP.md) | APOLLOHOSP | C 41 | 59 | 0 | 60 | 45 | 0 | Apollo 24/7 digital platform and online pharmacy turning cash positive (growing fast); New hospital capacity: 5 hospitals commissioned and a 4,718-census-bed expansion plan (launched, still small) |
+| [APOLLO PIPES LIMITED](companies/APOLLOPIPE.md) | APOLLOPIPE | E 23 | — | 40 | — | 0 | 66 | a new chairman |
+| [Apollo Tyres Ltd.](companies/APOLLOTYRE.md) | APOLLOTYRE | E 15 | — | 25 | — | 22 | 0 | not read |
+| [Aptus Value Housing Finance India Ltd.](companies/APTUS.md) | APTUS | D 28 | — | 50 | — | 0 | 78 | a promoter's exit |
+| [ASSET RECONSTRUC CO (I) L](companies/ARCIL.md) | ARCIL | E 20 | — | 0 | — | 16 | 100 | not read |
+| [Amara Raja Energy & Mobility Ltd.](companies/ARE&M.md) | ARE&M | D 36 | — | 0 | 100 | 10 | 0 | not read |
+| [ARKADE DEVELOPERS LIMITED](companies/ARKADE.md) | ARKADE | E 15 | — | 0 | — | 0 | 99 | not read |
+| [ARMAN FIN SERV LTD](companies/ARMANFIN.md) | ARMANFIN | C 48 | — | 50 | 100 | 6 | 39 | an appointment to the chief executive's seat |
+| [ANAND RATHI SH N STK BR L](companies/ARSSBL.md) | ARSSBL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [ARTEMIS MED SERVICE LTD](companies/ARTEMISMED.md) | ARTEMISMED | E 17 | — | 0 | — | 22 | 67 | not read |
+| [Arvind Ltd.](companies/ARVIND.md) | ARVIND | D 32 | — | 80 | — | 19 | 0 | a new chief executive from inside |
+| [Arvind Fashions Ltd.](companies/ARVINDFASN.md) | ARVINDFASN | E 11 | — | 0 | — | 6 | 62 | not read |
+| [ARVIND SMARTSPACES LTD](companies/ARVSMART.md) | ARVSMART | C 45 | — | 100 | — | 24 | 32 | a new chief executive |
+| [Asahi India Glass Ltd.](companies/ASAHIINDIA.md) | ASAHIINDIA | B 63 | — | 0 | 100 | 100 | 0 | not read |
+| [Ashapura Minechem Ltd.](companies/ASHAPURMIN.md) | ASHAPURMIN | E 20 | — | 60 | — | 0 | 0 | a hand-over in the promoter family |
+| [ASHIANA HOUSING LTD](companies/ASHIANA.md) | ASHIANA | E 5 | — | 0 | — | 16 | 0 | not read |
+| [Ashoka Buildcon Ltd.](companies/ASHOKA.md) | ASHOKA | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Ashok Leyland Ltd.](companies/ASHOKLEY.md) | ASHOKLEY | E 0 | — | 0 | — | 0 | 0 | not read |
+| [ASIAN ENERGY SERVICES LTD](companies/ASIANENE.md) | ASIANENE | E 0 | — | 0 | — | 0 | 0 | not read |
+| [ASIAN HOTELS (NORTH) LTD](companies/ASIANHOTNR.md) | ASIANHOTNR | E 19 | 15 | 40 | 0 | 13 | 0 | a new chairman |
+| [Asian Paints Ltd.](companies/ASIANPAINT.md) | ASIANPAINT | D 27 | 50 | 0 | 36 | 19 | 0 | New products launched in the last three years (about 18% of revenue) (already significant); Service platforms (Beautiful Homes Painting Service, Total Assure, Smart Assure, MetaCare) (growing fast) |
+| [ASK Automotive Ltd.](companies/ASKAUTOLTD.md) | ASKAUTOLTD | C 53 | — | 0 | 100 | 22 | 93 | not read |
+| [Aster DM Quality Care Ltd.](companies/ASTERDM.md) | ASTERDM | C 52 | — | 100 | — | 37 | 53 | a new chief executive from outside |
+| [Astral Ltd.](companies/ASTRAL.md) | ASTRAL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Astra Microwave Products Ltd.](companies/ASTRAMICRO.md) | ASTRAMICRO | C 51 | — | 80 | 100 | 22 | 0 | a new chief executive from inside |
+| [ASTRAZENECA PHARMA IND LT](companies/ASTRAZEN.md) | ASTRAZEN | C 50 | — | 100 | 100 | 9 | 0 | a new chief executive |
+| [Adani Total Gas Ltd.](companies/ATGL.md) | ATGL | C 42 | — | 100 | — | 0 | 59 | a new chief executive from outside |
+| [Ather Energy Ltd.](companies/ATHERENERG.md) | ATHERENERG | B 57 | — | 0 | 100 | 30 | 100 | not read |
+| [Atlanta Electricals Ltd.](companies/ATLANTAELE.md) | ATLANTAELE | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Atul Ltd.](companies/ATUL.md) | ATUL | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [AU Small Finance Bank Ltd.](companies/AUBANK.md) | AUBANK | E 18 | — | 25 | — | 9 | 48 | not read |
+| [AUGMONT ENTERPRISES LTD](companies/AUGMONT.md) | AUGMONT | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Aurionpro Solution Ltd.](companies/AURIONPRO.md) | AURIONPRO | D 36 | — | 0 | 100 | 12 | 0 | not read |
+| [Aurobindo Pharma Ltd.](companies/AUROPHARMA.md) | AUROPHARMA | C 44 | — | 0 | 100 | 36 | 0 | not read |
+| [AURUM PROPTECH LIMITED](companies/AURUM.md) | AURUM | C 43 | 100 | 0 | 36 | 0 | 32 | Housing.com acquisition (property listing marketplace) (already significant); PropTiger (home-buying advisory and transaction business) (growing fast) |
+| [AUTOMOTIVE AXLES LIMITED](companies/AUTOAXLES.md) | AUTOAXLES | D 40 | — | 25 | 100 | 10 | 0 | not read |
+| [Avalon Technologies Ltd.](companies/AVALON.md) | AVALON | D 30 | — | 50 | — | 0 | 89 | a promoter's exit |
+| [AVANTEL LIMITED](companies/AVANTEL.md) | AVANTEL | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Avanti Feeds Ltd.](companies/AVANTIFEED.md) | AVANTIFEED | E 16 | — | 25 | — | 12 | 29 | not read |
+| [Aditya Vision Ltd.](companies/AVL.md) | AVL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Awfis Space Solutions Ltd.](companies/AWFIS.md) | AWFIS | B+ 66 | 100 | 25 | 100 | 11 | 96 | Gold and Elite premium centres (growing fast); Awfis Transform as a third-party design-and-build business (already significant); industry: Flexible workspace operators now take close to a quarter of … |
+| [AWL Agri Business Ltd.](companies/AWL.md) | AWL | D 29 | — | 50 | — | 0 | 81 | a promoter's exit |
+| [Axis Bank Ltd.](companies/AXISBANK.md) | AXISBANK | C 53 | 32 | 25 | 100 | 45 | 0 | FCNR (B) deposits raised under the RBI special swap window (already significant); AXIOM enterprise AI platform (growing fast); industry: The RBI opened a special swap window for FCNR (B) deposits, … |
+| [AXISCADES Technologies Ltd.](companies/AXISCADES.md) | AXISCADES | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [AYE FINANCE LIMITED](companies/AYE.md) | AYE | C 51 | — | 25 | 100 | 0 | 100 | not read |
+| [AYM SYNTEX LIMITED](companies/AYMSYNTEX.md) | AYMSYNTEX | C 42 | 99 | 0 | 36 | 0 | 31 | Replacing the last commodity textile yarns with specialised yarns (already significant) |
+| [Azad Engineering Ltd.](companies/AZAD.md) | AZAD | C 47 | — | 0 | 100 | 0 | 94 | not read |
+| [Bajaj Auto Ltd.](companies/BAJAJ-AUTO.md) | BAJAJ-AUTO | C 46 | 100 | 0 | 60 | 17 | 0 | Electric vehicles: Chetak scooters and electric three-wheelers (WEGO) (already significant); Control of KTM (Bajaj Mobility AG, Austria) (already significant); industry: Buyers are shifting rapidly … |
+| [BAJAJ CONSUMER CARE LTD](companies/BAJAJCON.md) | BAJAJCON | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [Bajaj Electricals Ltd](companies/BAJAJELEC.md) | BAJAJELEC | E 8 | — | 25 | — | 0 | 0 | not read |
+| [Bajaj Finserv Ltd.](companies/BAJAJFINSV.md) | BAJAJFINSV | E 21 | 30 | 0 | 36 | 16 | 0 | AI across the group (FinAI and InsurAI) and Bajaj Finserv Intelligence (growing fast) |
+| [Bajaj Housing Finance Ltd.](companies/BAJAJHFL.md) | BAJAJHFL | E 19 | — | 0 | — | 14 | 98 | not read |
+| [BAJAJ HINDUSTHAN SUGAR LT](companies/BAJAJHIND.md) | BAJAJHIND | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Bajaj Holdings & Investment Ltd.](companies/BAJAJHLDNG.md) | BAJAJHLDNG | E 15 | 29 | 0 | 0 | 20 | 0 | Direct stakes in Bajaj General Insurance and Bajaj Life Insurance (bought from Allianz SE) (already significant) |
+| [BAJEL PROJECTS LIMITED](companies/BAJEL.md) | BAJEL | C 50 | — | 25 | 100 | 0 | 93 | not read |
+| [Bajaj Finance Ltd.](companies/BAJFINANCE.md) | BAJFINANCE | D 38 | 69 | 0 | 62 | 21 | 0 | Gold loans through stand-alone branches (growing fast); Vehicle finance lines: new car, commercial vehicle, tractor and open-market two-wheeler loans (growing fast) |
+| [Balaji Amines Ltd.](companies/BALAMINES.md) | BALAMINES | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Balkrishna Industries Ltd.](companies/BALKRISIND.md) | BALKRISIND | E 13 | — | 25 | — | 16 | 0 | not read |
+| [BALMER LAWRIE & CO LTD](companies/BALMLAWRIE.md) | BALMLAWRIE | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Balrampur Chini Mills Ltd.](companies/BALRAMCHIN.md) | BALRAMCHIN | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Balu Forge Industries Ltd.](companies/BALUFORGE.md) | BALUFORGE | E 12 | — | 25 | — | 14 | 0 | not read |
+| [BANNARI AMMAN SUGARS LTD](companies/BANARISUG.md) | BANARISUG | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Banco Products (India) Ltd.](companies/BANCOINDIA.md) | BANCOINDIA | C 40 | — | 0 | 100 | 24 | 0 | not read |
+| [Bandhan Bank Ltd.](companies/BANDHANBNK.md) | BANDHANBNK | C 45 | — | 25 | 100 | 0 | 54 | not read |
+| [Bank of Baroda](companies/BANKBARODA.md) | BANKBARODA | C 47 | 52 | 0 | 100 | 22 | 0 | International loan book expansion (already significant); FCNR(B) deposit mobilisation under the RBI swap window, with leveraged NRI loans (growing fast); industry: The special FCNR(B) deposit scheme … |
+| [Bank of India](companies/BANKINDIA.md) | BANKINDIA | C 43 | — | 25 | 100 | 22 | 0 | not read |
+| [BANSAL WIRE INDUSTRIES L](companies/BANSALWIRE.md) | BANSALWIRE | E 15 | — | 0 | — | 0 | 97 | not read |
+| [BASF INDIA LTD](companies/BASF.md) | BASF | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Bata India Ltd.](companies/BATAINDIA.md) | BATAINDIA | D 36 | — | 100 | — | 11 | 0 | a new chief executive from outside |
+| [Bayer Cropscience Ltd.](companies/BAYERCROP.md) | BAYERCROP | E 4 | — | 0 | — | 12 | 0 | not read |
+| [BHARAT BIJLEE LTD](companies/BBL.md) | BBL | D 36 | — | 0 | 100 | 11 | 0 | not read |
+| [Black Box Ltd.](companies/BBOX.md) | BBOX | E 7 | — | 0 | — | 22 | 0 | not read |
+| [Bombay Burmah Trading Corporation Ltd.](companies/BBTC.md) | BBTC | E 10 | — | 25 | — | 6 | 0 | not read |
+| [BRIGHTCOM GROUP LIMITED](companies/BCG.md) | BCG | E 6 | — | 0 | — | 7 | 29 | not read |
+| [Bharat Dynamics Ltd.](companies/BDL.md) | BDL | B 58 | — | 100 | 100 | 12 | 54 | a new chief executive from outside |
+| [Mrs. Bectors Food Specialities Ltd.](companies/BECTORFOOD.md) | BECTORFOOD | E 19 | — | 25 | — | 0 | 74 | not read |
+| [Bharat Electronics Ltd.](companies/BEL.md) | BEL | C 47 | 56 | 0 | 100 | 20 | 0 | Exports (software-defined radios, satcom, counter-drone, modules) (launched, still small); QRSAM air-defence system (first order, expected, not yet received) (being built); industry: Recent conflicts … |
+| [Belrise Industries Ltd.](companies/BELRISE.md) | BELRISE | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [BEML Ltd.](companies/BEML.md) | BEML | E 16 | — | 25 | — | 24 | 0 | not read |
+| [BHANSALI ENG. POLYMERS LT](companies/BEPL.md) | BEPL | E 4 | — | 0 | — | 14 | 0 | not read |
+| [Berger Paints India Ltd.](companies/BERGEPAINT.md) | BERGEPAINT | E 1 | — | 0 | — | 4 | 0 | not read |
+| [BETA DRUGS LIMITED](companies/BETA.md) | BETA | C 48 | — | 0 | 100 | 0 | 97 | not read |
+| [BF INVESTMENT LIMITED](companies/BFINVEST.md) | BFINVEST | E 6 | 0 | 0 | 18 | 0 | 0 | nothing new found |
+| [BF UTILITIES LIMITED](companies/BFUTILITIE.md) | BFUTILITIE | E 3 | — | 0 | — | 9 | 0 | not read |
+| [BGR ENERGY SYSTEMS LTD](companies/BGRENERGY.md) | BGRENERGY | E 24 | 45 | 25 | 0 | 18 | 0 | First disclosed new orders after the order freeze: ₹48.96 crore from MEIL and NTPC (first orders) |
+| [BHAGIRADHA CHEM & INDS L](companies/BHAGCHEM.md) | BHAGCHEM | E 8 | — | 25 | — | 0 | 0 | not read |
+| [BHAGERIA INDUSTRIES LTD](companies/BHAGERIA.md) | BHAGERIA | C 46 | 58 | 0 | 100 | 0 | 36 | Export sales to Southeast Asia and Europe (already significant); industry: Strong export demand for dye intermediates from Southeast Asian and … |
+| [BHARAT COKING COAL LTD](companies/BHARATCOAL.md) | BHARATCOAL | E 23 | — | 25 | — | 0 | 100 | not read |
+| [Bharat Forge Ltd.](companies/BHARATFORG.md) | BHARATFORG | D 38 | — | 0 | 100 | 17 | 0 | not read |
+| [BHARAT RASAYAN LTD](companies/BHARATRAS.md) | BHARATRAS | E 14 | 15 | 0 | 36 | 0 | 0 | nothing new found |
+| [Bharti Airtel Ltd.](companies/BHARTIARTL.md) | BHARTIARTL | C 42 | 59 | 80 | 36 | 16 | 0 | Airtel Money Africa (mobile money), now separately listed in London (already significant); Fast Lane / Priority Postpaid (5G network slicing for postpaid customers) (growing fast); a new chief … |
+| [Bharti Hexacom Ltd.](companies/BHARTIHEXA.md) | BHARTIHEXA | C 47 | — | 100 | — | 0 | 96 | a new chief executive from outside |
+| [Bharat Heavy Electricals Ltd.](companies/BHEL.md) | BHEL | C 45 | 38 | 0 | 100 | 22 | 0 | Coal gasification (coal-to-chemicals) EPC (first orders); Export gas turbine generator packages (Dangote, Nigeria and Ethiopia) (first orders); industry: Coal-based power ordering has revived in … |
+| [Bikaji Foods International Ltd.](companies/BIKAJI.md) | BIKAJI | E 13 | — | 0 | — | 0 | 86 | not read |
+| [Biocon Ltd.](companies/BIOCON.md) | BIOCON | C 52 | — | 100 | 100 | 16 | 0 | a new chief executive from outside |
+| [Birla Corporation Ltd.](companies/BIRLACORPN.md) | BIRLACORPN | E 2 | — | 0 | — | 6 | 0 | not read |
+| [Blackbuck Ltd.](companies/BLACKBUCK.md) | BLACKBUCK | E 15 | — | 0 | — | 0 | 100 | not read |
+| [BEHARI LAL ENGINEERING L](companies/BLEL.md) | BLEL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [BLISS GVS PHARMA LTD](companies/BLISSGVS.md) | BLISSGVS | C 55 | — | 100 | 100 | 27 | 0 | a new chief executive |
+| [BLS International Services Ltd.](companies/BLS.md) | BLS | E 10 | — | 0 | — | 14 | 39 | not read |
+| [BLS E-SERVICES LIMITED](companies/BLSE.md) | BLSE | E 22 | — | 0 | — | 26 | 94 | not read |
+| [Blue Dart Express Ltd.](companies/BLUEDART.md) | BLUEDART | D 33 | — | 100 | — | 0 | 0 | a new chief executive from outside |
+| [Blue Jet Healthcare Ltd.](companies/BLUEJET.md) | BLUEJET | C 50 | — | 0 | 100 | 9 | 93 | not read |
+| [Blue Star Ltd.](companies/BLUESTARCO.md) | BLUESTARCO | E 6 | — | 0 | — | 20 | 0 | not read |
+| [BlueStone Jewellery and Lifestyle Ltd.](companies/BLUESTONE.md) | BLUESTONE | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [BLUSPRING ENTERPRISES LTD](companies/BLUSPRING.md) | BLUSPRING | E 15 | — | 0 | — | 0 | 100 | not read |
+| [BODAL CHEMICALS LTD](companies/BODALCHEM.md) | BODALCHEM | E 0 | — | 0 | — | 0 | 0 | not read |
+| [BOMBAY DYEING & MFG. CO L](companies/BOMDYEING.md) | BOMDYEING | E 11 | — | 25 | — | 8 | 0 | not read |
+| [BOROSIL LIMITED](companies/BOROLTD.md) | BOROLTD | D 32 | — | 50 | — | 16 | 71 | an appointment to the chief executive's seat |
+| [Borosil Renewables Ltd.](companies/BORORENEW.md) | BORORENEW | E 11 | — | 0 | — | 9 | 55 | not read |
+| [BOSCH HOME COMFRT IND LTD](companies/BOSCH-HCIL.md) | BOSCH-HCIL | D 27 | — | 70 | — | 14 | 0 | an open offer for the company's shares |
+| [Bosch Ltd.](companies/BOSCHLTD.md) | BOSCHLTD | B+ 70 | 90 | 25 | 62 | 100 | 0 | Bosch Chassis Systems India (RBIC) – Vehicle Motion: braking and safety systems (already significant); Two-wheeler exhaust gas sensors and engine-management/ABS content (OBD-II driven) (growing fast) |
+| [Bharat Petroleum Corporation Ltd.](companies/BPCL.md) | BPCL | D 27 | 28 | 0 | 60 | 11 | 0 | Green hydrogen through NeuEN Green Energy (JV with Sembcorp) (first orders); industry: Gross refining margins have jumped: US$32.53 a barrel in … |
+| [Brigade Enterprises Ltd.](companies/BRIGADE.md) | BRIGADE | E 14 | — | 25 | — | 19 | 0 | not read |
+| [BRIGADE HOTEL VENTURE LTD](companies/BRIGHOTEL.md) | BRIGHOTEL | D 36 | — | 50 | — | 14 | 100 | an appointment to the chief executive's seat |
+| [Britannia Industries Ltd.](companies/BRITANNIA.md) | BRITANNIA | C 51 | 81 | 100 | 60 | 6 | 0 | E-commerce and quick commerce channel (growing fast); a new chief executive from outside; industry: Strong consumption in general trade, especially semi-urban and rural. … |
+| [BSE Ltd.](companies/BSE.md) | BSE | B 58 | 100 | 0 | 100 | 16 | 44 | Sensex index options (equity derivatives relaunched May 2023) (already significant); Co-location racks and throttle (order-flow) charges (growing fast); industry: Domestic institutions, mutual funds … |
+| [Birlasoft Ltd.](companies/BSOFT.md) | BSOFT | C 47 | — | 100 | 100 | 0 | 0 | a new chief executive from outside |
+| [SHANKARA BUILDPRO LIMITED](companies/BUILDPRO.md) | BUILDPRO | C 48 | — | 100 | — | 0 | 100 | a new chief executive |
+| [CAMLIN FINE SCIENCES LTD](companies/CAMLINFINE.md) | CAMLINFINE | C 45 | 91 | 25 | 62 | 0 | 27 | Vanillin (Aroma segment) for the US and Europe (already significant); Vinpai (France) – functional food ingredients (launched, still small) |
+| [Campus Activewear Ltd.](companies/CAMPUS.md) | CAMPUS | E 24 | — | 25 | — | 12 | 83 | not read |
+| [Computer Age Management Services Ltd.](companies/CAMS.md) | CAMS | E 14 | — | 0 | — | 12 | 72 | not read |
+| [Canara Bank](companies/CANBK.md) | CANBK | C 50 | — | 100 | 100 | 10 | 0 | a new chief executive from outside |
+| [Can Fin Homes Ltd.](companies/CANFINHOME.md) | CANFINHOME | E 6 | — | 0 | — | 19 | 0 | not read |
+| [Canara HSBC Life Insurance Company Ltd.](companies/CANHLIFE.md) | CANHLIFE | D 26 | — | 25 | — | 9 | 100 | not read |
+| [CANTABIL RETAIL LTD](companies/CANTABIL.md) | CANTABIL | E 22 | — | 50 | — | 20 | 0 | an appointment to the chief executive's seat |
+| [Capillary Technologies India Ltd.](companies/CAPILLARY.md) | CAPILLARY | E 17 | — | 0 | — | 8 | 100 | not read |
+| [Caplin Point Laboratories Ltd.](companies/CAPLIPOINT.md) | CAPLIPOINT | D 36 | — | 0 | 100 | 0 | 22 | not read |
+| [Carborundum Universal Ltd.](companies/CARBORUNIV.md) | CARBORUNIV | E 13 | — | 25 | — | 17 | 0 | not read |
+| [CARE RATINGS LIMITED](companies/CARERATING.md) | CARERATING | E 9 | — | 0 | — | 25 | 9 | not read |
+| [CARRARO INDIA LIMITED](companies/CARRARO.md) | CARRARO | B 56 | — | 0 | 100 | 25 | 100 | not read |
+| [Cartrade Tech Ltd.](companies/CARTRADE.md) | CARTRADE | E 12 | — | 0 | — | 0 | 78 | not read |
+| [CARYSIL LIMITED](companies/CARYSIL.md) | CARYSIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Castrol India Ltd.](companies/CASTROLIND.md) | CASTROLIND | C 42 | — | 100 | — | 19 | 19 | a new controlling owner |
+| [AvenuesAI Ltd.](companies/CCAVENUE.md) | CCAVENUE | D 32 | — | 80 | — | 0 | 37 | a new chief executive from inside |
+| [CCL Products (I) Ltd.](companies/CCL.md) | CCL | E 4 | — | 0 | — | 14 | 0 | not read |
+| [Central Depository Services (India) Ltd.](companies/CDSL.md) | CDSL | E 14 | — | 0 | — | 22 | 47 | not read |
+| [Ceat Ltd.](companies/CEATLTD.md) | CEATLTD | E 7 | — | 0 | — | 22 | 0 | not read |
+| [CEIGALL INDIA LIMITED](companies/CEIGALL.md) | CEIGALL | B+ 68 | — | 100 | 100 | 22 | 98 | a new chief executive |
+| [Cello World Ltd.](companies/CELLO.md) | CELLO | E 14 | — | 0 | — | 0 | 93 | not read |
+| [Cemindia Projects Ltd.](companies/CEMPRO.md) | CEMPRO | D 38 | — | 0 | 100 | 16 | 0 | not read |
+| [Central Bank of India](companies/CENTRALBK.md) | CENTRALBK | C 42 | — | 25 | 100 | 17 | 0 | not read |
+| [CENTUM ELECTRONICS LTD](companies/CENTUM.md) | CENTUM | B 57 | 100 | 40 | 100 | 22 | 0 | Semiconductor-equipment EMS for an anchor global customer (growing fast); Three new marquee EMS customers (rail tier-1, German industrial OEM, Middle East drone maker) (first orders); a new chairman; … |
+| [Century Plyboards (India) Ltd.](companies/CENTURYPLY.md) | CENTURYPLY | E 3 | — | 0 | — | 11 | 0 | not read |
+| [Cera Sanitaryware Ltd](companies/CERA.md) | CERA | E 0 | — | 0 | — | 0 | 0 | not read |
+| [CESC Ltd.](companies/CESC.md) | CESC | E 2 | — | 0 | — | 8 | 0 | not read |
+| [Capri Global Capital Ltd.](companies/CGCL.md) | CGCL | D 36 | — | 0 | 100 | 10 | 0 | not read |
+| [CG Power and Industrial Solutions Ltd.](companies/CGPOWER.md) | CGPOWER | C 42 | 36 | 0 | 100 | 14 | 0 | Entry into data-centre power transformers (Tallgrass, USA) (first orders); KAVACH 4.0 train-collision-avoidance systems (G.G. Tronics) (first orders); industry: Demand for the company's equipment is … |
+| [Chalet Hotels Ltd.](companies/CHALET.md) | CHALET | C 43 | — | 80 | — | 25 | 61 | a new chief executive from inside |
+| [Chambal Fertilizers & Chemicals Ltd.](companies/CHAMBLFERT.md) | CHAMBLFERT | E 0 | — | 0 | — | 0 | 0 | not read |
+| [CHEMPLAST SANMAR LIMITED](companies/CHEMPLASTS.md) | CHEMPLASTS | B 57 | — | 50 | 100 | 20 | 78 | an appointment to the chief executive's seat |
+| [Chennai Petroleum Corporation Ltd.](companies/CHENNPETRO.md) | CHENNPETRO | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Choice International Ltd.](companies/CHOICEIN.md) | CHOICEIN | D 31 | — | 25 | 67 | 20 | 0 | not read |
+| [Cholamandalam Investment and Finance Company Ltd.](companies/CHOLAFIN.md) | CHOLAFIN | C 50 | 70 | 0 | 100 | 23 | 0 | Consumer durable and mobile-phone financing plus in-house digital lending (within CSEL) (growing fast); SME lending and Secured Business & Personal Loans (SBPL) (growing fast); industry: Vehicle … |
+| [Cholamandalam Financial Holdings Ltd.](companies/CHOLAHLDNG.md) | CHOLAHLDNG | D 36 | — | 80 | — | 8 | 50 | a new chief executive from inside |
+| [CIE Automotive India Ltd.](companies/CIEINDIA.md) | CIEINDIA | D 37 | — | 0 | 100 | 12 | 0 | not read |
+| [Cipla Ltd.](companies/CIPLA.md) | CIPLA | C 54 | — | 80 | 100 | 32 | 0 | a new chief executive from inside |
+| [Clean Science and Technology Ltd.](companies/CLEAN.md) | CLEAN | B 56 | — | 80 | 100 | 0 | 77 | a new chief executive from inside |
+| [CLEAN MAX ENVIRO EN SOL L](companies/CLEANMAX.md) | CLEANMAX | E 19 | — | 0 | — | 12 | 100 | not read |
+| [CALIBER MINING AND LOG L](companies/CMLL.md) | CMLL | E 20 | — | 0 | — | 17 | 100 | not read |
+| [CENTRAL MINE P N D INST L](companies/CMPDI.md) | CMPDI | C 52 | — | 0 | 100 | 12 | 100 | not read |
+| [CMR GREEN TECHNOLOGIES L](companies/CMRGREEN.md) | CMRGREEN | E 23 | — | 25 | — | 0 | 100 | not read |
+| [CMS Info Systems Ltd.](companies/CMSINFO.md) | CMSINFO | E 15 | — | 0 | — | 10 | 80 | not read |
+| [Coal India Ltd.](companies/COALINDIA.md) | COALINDIA | C 53 | 28 | 100 | 100 | 14 | 0 | Standalone battery storage plant, Telangana (first orders); a new chief executive from outside; industry: Coal demand from power stations rose through FY 2026-27, with record … |
+| [Cochin Shipyard Ltd.](companies/COCHINSHIP.md) | COCHINSHIP | D 34 | — | 80 | — | 0 | 48 | a new chief executive from inside |
+| [Coforge Ltd.](companies/COFORGE.md) | COFORGE | C 45 | — | 0 | 100 | 39 | 0 | not read |
+| [Cohance Lifesciences Ltd.](companies/COHANCE.md) | COHANCE | B 64 | — | 100 | 100 | 22 | 68 | a new chief executive from outside |
+| [Colgate Palmolive (India) Ltd.](companies/COLPAL.md) | COLPAL | D 33 | — | 100 | — | 0 | 0 | a new chief executive from outside |
+| [Container Corporation of India Ltd.](companies/CONCOR.md) | CONCOR | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [Concord Biotech Ltd.](companies/CONCORDBIO.md) | CONCORDBIO | C 50 | — | 25 | 100 | 0 | 91 | not read |
+| [CONFIDENCE PETRO IND LTD.](companies/CONFIPET.md) | CONFIPET | E 9 | — | 0 | — | 0 | 63 | not read |
+| [WATERWAYS LEISURE TOUR L](companies/CORDELIA.md) | CORDELIA | D 28 | — | 25 | — | 17 | 100 | not read |
+| [Coromandel International Ltd.](companies/COROMANDEL.md) | COROMANDEL | E 7 | — | 0 | — | 22 | 0 | not read |
+| [CORONA Remedies Ltd.](companies/CORONA.md) | CORONA | A 78 | — | 0 | 100 | 100 | 100 | not read |
+| [COSMO FIRST LIMITED](companies/COSMOFIRST.md) | COSMOFIRST | E 4 | — | 0 | — | 12 | 0 | not read |
+| [Aditya Infotech Ltd.](companies/CPPLUS.md) | CPPLUS | E 23 | — | 0 | — | 28 | 100 | not read |
+| [Craftsman Automation Ltd.](companies/CRAFTSMAN.md) | CRAFTSMAN | C 54 | — | 0 | 100 | 31 | 75 | not read |
+| [Canara Robeco Asset Management Company Ltd.](companies/CRAMC.md) | CRAMC | E 19 | — | 0 | — | 12 | 100 | not read |
+| [CreditAccess Grameen Ltd.](companies/CREDITACC.md) | CREDITACC | E 9 | — | 0 | — | 0 | 57 | not read |
+| [CRISIL Ltd.](companies/CRISIL.md) | CRISIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Crizac Ltd.](companies/CRIZAC.md) | CRIZAC | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Crompton Greaves Consumer Electricals Ltd.](companies/CROMPTON.md) | CROMPTON | E 7 | — | 0 | — | 5 | 38 | not read |
+| [CSB Bank Ltd.](companies/CSBBANK.md) | CSBBANK | C 43 | — | 0 | 100 | 0 | 66 | not read |
+| [City Union Bank Ltd.](companies/CUB.md) | CUB | C 44 | — | 80 | 100 | 0 | 0 | a new chief executive from inside |
+| [Cummins India Ltd.](companies/CUMMINSIND.md) | CUMMINSIND | C 52 | 81 | 100 | 60 | 10 | 0 | Data-centre backup gensets (high-horsepower, QSK60-based) (already significant); Battery energy storage systems (BESS) (launched, still small); a new chief executive from outside; industry: AI-driven … |
+| [Cupid Ltd.](companies/CUPID.md) | CUPID | E 13 | — | 0 | — | 22 | 41 | not read |
+| [Cyient Ltd.](companies/CYIENT.md) | CYIENT | E 20 | — | 25 | — | 40 | 0 | not read |
+| [CYIENT DLM LIMITED](companies/CYIENTDLM.md) | CYIENTDLM | B 63 | — | 100 | 100 | 10 | 90 | a new chief executive |
+| [Dabur India Ltd.](companies/DABUR.md) | DABUR | E 5 | — | 0 | — | 17 | 0 | not read |
+| [Dalmia Bharat Ltd.](companies/DALBHARAT.md) | DALBHARAT | E 17 | — | 25 | — | 0 | 61 | not read |
+| [DALMIA BHARAT SUG IN LTD](companies/DALMIASUG.md) | DALMIASUG | D 28 | — | 50 | — | 38 | 0 | an appointment to the chief executive's seat |
+| [Datamatics Global Services Ltd.](companies/DATAMATICS.md) | DATAMATICS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Data Patterns (India) Ltd.](companies/DATAPATTNS.md) | DATAPATTNS | C 45 | — | 0 | 100 | 0 | 80 | not read |
+| [D.B.CORP LTD](companies/DBCORP.md) | DBCORP | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Dilip Buildcon Ltd.](companies/DBL.md) | DBL | C 41 | — | 0 | 100 | 7 | 40 | not read |
+| [VALOR ESTATE Ltd.](companies/DBREALTY.md) | DBREALTY | E 0 | — | 0 | — | 0 | 0 | not read |
+| [DISHMAN CARBO AMCIS LTD](companies/DCAL.md) | DCAL | C 54 | — | 100 | 100 | 0 | 49 | a new chief executive |
+| [DCB Bank Ltd.](companies/DCBBANK.md) | DCBBANK | D 36 | — | 0 | 100 | 11 | 0 | not read |
+| [DCM Shriram Ltd.](companies/DCMSHRIRAM.md) | DCMSHRIRAM | E 0 | — | 0 | — | 0 | 0 | not read |
+| [DCX SYSTEMS LIMITED](companies/DCXINDIA.md) | DCXINDIA | B 56 | 87 | 25 | 76 | 8 | 86 | Maritime Patrol Radar Systems order (₹563.45 crore) (first orders); Large export orders for electronic kits (₹409.40 crore and ₹53.55 crore) (first orders) |
+| [DDEV PLASTIKS IND LTD](companies/DDEVPLSTIK.md) | DDEVPLSTIK | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [DEE DEVELOPMENT ENG LTD](companies/DEEDEV.md) | DEEDEV | D 28 | — | 40 | — | 0 | 97 | a new chairman |
+| [DEEPA JEWELLERS LIMITED](companies/DEEPA.md) | DEEPA | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Deepak Fertilisers & Petrochemicals Corp. Ltd.](companies/DEEPAKFERT.md) | DEEPAKFERT | E 6 | — | 0 | — | 21 | 0 | not read |
+| [Deepak Nitrite Ltd.](companies/DEEPAKNTR.md) | DEEPAKNTR | D 38 | — | 0 | 100 | 16 | 0 | not read |
+| [DEEP INDUSTRIES LIMITED](companies/DEEPINDS.md) | DEEPINDS | D 28 | — | 50 | — | 0 | 76 | an appointment to the chief executive's seat |
+| [Delhivery Ltd.](companies/DELHIVERY.md) | DELHIVERY | E 21 | — | 25 | — | 0 | 83 | not read |
+| [DELTA CORP LIMITED](companies/DELTACORP.md) | DELTACORP | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Devyani International Ltd.](companies/DEVYANI.md) | DEVYANI | C 43 | — | 80 | — | 17 | 78 | a new chief executive from inside |
+| [DHANUKA AGRITECH LTD](companies/DHANUKA.md) | DHANUKA | E 2 | — | 0 | — | 7 | 0 | not read |
+| [DHOOT TRANSMISSION LTD](companies/DHOOTTRANS.md) | DHOOTTRANS | B 56 | — | 0 | 100 | 27 | 100 | not read |
+| [Diamond Power Infrastructure Ltd.](companies/DIACABS.md) | DIACABS | E 17 | — | 25 | — | 31 | 0 | not read |
+| [PRATAAP SNACKS LIMITED](companies/DIAMONDYD.md) | DIAMONDYD | D 34 | — | 70 | — | 11 | 50 | an open offer for the company's shares |
+| [DIVGI TORQTRANSFER SYST L](companies/DIVGIITTS.md) | DIVGIITTS | C 46 | — | 0 | 100 | 0 | 88 | not read |
+| [Divi's Laboratories Ltd.](companies/DIVISLAB.md) | DIVISLAB | C 54 | 66 | 0 | 100 | 39 | 0 | Three dedicated custom synthesis projects backed by long-term supply commitments (first orders); industry: Innovator demand for contract manufacturing is rising, with more … |
+| [Dixon Technologies (India) Ltd.](companies/DIXON.md) | DIXON | E 7 | — | 0 | — | 0 | 49 | not read |
+| [DLF Ltd.](companies/DLF.md) | DLF | C 54 | 72 | 0 | 100 | 36 | 0 | The Dahlias super-luxury project, DLF 5 Gurugram (growing fast); Arbour and Privana completions (start of revenue recognition) (growing fast); industry: Super-luxury home prices in Gurugram keep … |
+| [Avenue Supermarts Ltd.](companies/DMART.md) | DMART | B 58 | 58 | 80 | 100 | 9 | 45 | DMart Ready refocused on 11 cities with delivery within six hours (already significant); a new chief executive from inside; industry: Organised retail is still a small part of Indian retail, which … |
+| [DODLA DAIRY LIMITED](companies/DODLA.md) | DODLA | E 12 | — | 0 | — | 0 | 77 | not read |
+| [DOLPHIN OFF ENT (IND) L](companies/DOLPHIN.md) | DOLPHIN | D 27 | — | 50 | — | 0 | 67 | an appointment to the chief executive's seat |
+| [DOMS Industries Ltd.](companies/DOMS.md) | DOMS | E 19 | — | 0 | — | 18 | 93 | not read |
+| [D. P. ABHUSHAN LIMITED](companies/DPABHUSHAN.md) | DPABHUSHAN | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [DREDGING CORP OF INDIA](companies/DREDGECORP.md) | DREDGECORP | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [Dr. Reddy's Laboratories Ltd.](companies/DRREDDY.md) | DRREDDY | C 40 | — | 0 | 100 | 25 | 0 | not read |
+| [DYNAMIC CABLES LIMITED](companies/DYCL.md) | DYCL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Dynamatic Technologies Ltd.](companies/DYNAMATECH.md) | DYNAMATECH | E 14 | — | 0 | — | 45 | 0 | not read |
+| [E2E NETWORKS LIMITED](companies/E2E.md) | E2E | E 0 | — | 0 | — | 0 | 0 | not read |
+| [EASY TRIP PLANNERS LTD](companies/EASEMYTRIP.md) | EASEMYTRIP | C 47 | — | 100 | — | 9 | 75 | a new chief executive |
+| [GNG ELECTRONICS LIMITED](companies/EBGNG.md) | EBGNG | E 15 | — | 0 | — | 0 | 100 | not read |
+| [eClerx Services Ltd.](companies/ECLERX.md) | ECLERX | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Edelweiss Financial Services Ltd.](companies/EDELWEISS.md) | EDELWEISS | D 29 | — | 50 | 67 | 0 | 0 | a promoter's exit |
+| [EFC (I) LIMITED](companies/EFCIL.md) | EFCIL | E 19 | — | 0 | — | 15 | 100 | not read |
+| [Eicher Motors Ltd.](companies/EICHERMOT.md) | EICHERMOT | C 55 | 60 | 0 | 100 | 45 | 0 | Brazil and Latin America as a second home market (growing fast); Royal Enfield capacity expansion (Cheyyar brownfield and Andhra Pradesh greenfield) (being built); industry: The September 2025 GST … |
+| [E.I.D. Parry (India) Ltd.](companies/EIDPARRY.md) | EIDPARRY | E 3 | — | 0 | — | 11 | 0 | not read |
+| [Enviro Infra Engineers Ltd.](companies/EIEL.md) | EIEL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [EIH ASSOCIATED HOTELS LTD](companies/EIHAHOTELS.md) | EIHAHOTELS | D 40 | 20 | 0 | 100 | 14 | 0 | industry: Industry revenue per available room rose 13-15% year on year in the … |
+| [EIH Ltd.](companies/EIHOTEL.md) | EIHOTEL | E 5 | — | 0 | — | 17 | 0 | not read |
+| [Elecon Engineering Co. Ltd.](companies/ELECON.md) | ELECON | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [Electrosteel Castings Ltd.](companies/ELECTCAST.md) | ELECTCAST | E 8 | — | 25 | — | 0 | 0 | not read |
+| [Elgi Equipments Ltd.](companies/ELGIEQUIP.md) | ELGIEQUIP | E 4 | — | 0 | — | 12 | 0 | not read |
+| [Ellenbarrie Industrial Gases Ltd.](companies/ELLEN.md) | ELLEN | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Emami Ltd.](companies/EMAMILTD.md) | EMAMILTD | E 4 | — | 0 | — | 15 | 0 | not read |
+| [Embassy Developments Ltd.](companies/EMBDL.md) | EMBDL | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [Emcure Pharmaceuticals Ltd.](companies/EMCURE.md) | EMCURE | B 58 | — | 0 | 100 | 35 | 97 | not read |
+| [Electronics Mart India Ltd.](companies/EMIL.md) | EMIL | E 13 | — | 0 | — | 0 | 86 | not read |
+| [Emmvee Photovoltaic Power Ltd.](companies/EMMVEE.md) | EMMVEE | E 15 | — | 0 | — | 0 | 100 | not read |
+| [EMS LIMITED](companies/EMSLIMITED.md) | EMSLIMITED | D 33 | — | 50 | — | 9 | 92 | an appointment to the chief executive's seat |
+| [EMUDHRA LIMITED](companies/EMUDHRA.md) | EMUDHRA | B 63 | 100 | 40 | 100 | 0 | 83 | Cryptas / PrimeSign (Europe) acquisition and cross-sell of eMudhra products (already significant); US product business (CertiNext certificate lifecycle management and private PKI) (growing fast); a … |
+| [Endurance Technologies Ltd.](companies/ENDURANCE.md) | ENDURANCE | C 47 | — | 0 | 100 | 26 | 42 | not read |
+| [Engineers India Ltd.](companies/ENGINERSIN.md) | ENGINERSIN | C 53 | — | 100 | 100 | 19 | 0 | a new chief executive from outside |
+| [Siemens Energy India Ltd.](companies/ENRIN.md) | ENRIN | C 53 | — | 0 | 100 | 16 | 100 | not read |
+| [Entero Healthcare Solutions Ltd.](companies/ENTERO.md) | ENTERO | E 14 | — | 0 | — | 0 | 94 | not read |
+| [EPACK DURABLE LIMITED](companies/EPACK.md) | EPACK | C 50 | 85 | 0 | 60 | 0 | 94 | Hisense manufacturing tie-up and dedicated Sri City plant (EMTPL) (launched, still small); Washing machines (top-load in production; front-load for Hisense from December 2026) (growing fast); … |
+| [EPACK PREFAB TECHN LTD](companies/EPACKPEB.md) | EPACKPEB | E 23 | — | 25 | — | 0 | 100 | not read |
+| [EPIGRAL LIMITED](companies/EPIGRAL.md) | EPIGRAL | C 52 | — | 25 | 100 | 14 | 78 | not read |
+| [EPL Ltd.](companies/EPL.md) | EPL | D 33 | — | 100 | — | 0 | 0 | a new chief executive from outside |
+| [Equitas Small Finance Bank Ltd.](companies/EQUITASBNK.md) | EQUITASBNK | D 37 | — | 80 | — | 0 | 73 | a new chief executive from inside |
+| [Eris Lifesciences Ltd.](companies/ERIS.md) | ERIS | C 44 | — | 0 | 100 | 12 | 47 | not read |
+| [ESAB INDIA LTD](companies/ESABINDIA.md) | ESABINDIA | E 4 | — | 0 | — | 12 | 0 | not read |
+| [ESAF SMALL FINANCE BANK L](companies/ESAFSFB.md) | ESAFSFB | D 30 | — | 40 | — | 11 | 93 | a new chairman |
+| [Escorts Kubota Ltd.](companies/ESCORTS.md) | ESCORTS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [ESDS SOFTWARE SOLUTION L](companies/ESDS.md) | ESDS | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Eternal Ltd.](companies/ETERNAL.md) | ETERNAL | B+ 68 | 100 | 80 | 0 | 40 | 77 | Blinkit shift to owning inventory (1P model) (already significant); Blinkit accelerated expansion into smaller cities (growing fast); a new chief executive from inside |
+| [Ethos Ltd.](companies/ETHOSLTD.md) | ETHOSLTD | C 51 | — | 0 | 100 | 19 | 83 | not read |
+| [Eureka Forbes Ltd.](companies/EUREKAFORB.md) | EUREKAFORB | E 15 | — | 0 | — | 8 | 82 | not read |
+| [EURO PRATIK SALES LIMITED](companies/EUROPRATIK.md) | EUROPRATIK | E 15 | — | 0 | — | 0 | 100 | not read |
+| [EVEREADY INDS. IND. LTD.](companies/EVEREADY.md) | EVEREADY | E 21 | — | 50 | — | 14 | 0 | an appointment to the chief executive's seat |
+| [EXICOM TELE SYSTEMS LTD](companies/EXICOM.md) | EXICOM | C 51 | — | 0 | 100 | 14 | 95 | not read |
+| [Exide Industries Ltd.](companies/EXIDEIND.md) | EXIDEIND | D 35 | — | 0 | 100 | 8 | 0 | not read |
+| [Fertilisers and Chemicals Travancore Ltd.](companies/FACT.md) | FACT | D 31 | — | 80 | — | 16 | 0 | a new chief executive from inside |
+| [FINEOTEX CHEMICAL LIMITED](companies/FCL.md) | FCL | D 37 | — | 0 | 100 | 0 | 26 | not read |
+| [FDC LIMITED](companies/FDC.md) | FDC | C 42 | — | 50 | 100 | 7 | 0 | an appointment to the chief executive's seat |
+| [Federal Bank Ltd.](companies/FEDERALBNK.md) | FEDERALBNK | C 42 | — | 25 | 100 | 19 | 0 | not read |
+| [Fedbank Financial Services Ltd.](companies/FEDFINA.md) | FEDFINA | C 47 | — | 0 | 100 | 0 | 93 | not read |
+| [Fiem Industries Ltd](companies/FIEMIND.md) | FIEMIND | C 48 | — | 80 | 100 | 14 | 0 | a new chief executive from inside |
+| [FILATEX INDIA LTD](companies/FILATEX.md) | FILATEX | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Finolex Cables Ltd.](companies/FINCABLES.md) | FINCABLES | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [FINE ORGANIC IND. LTD.](companies/FINEORG.md) | FINEORG | B+ 71 | — | 0 | 100 | 100 | 56 | not read |
+| [Finolex Industries Ltd.](companies/FINPIPE.md) | FINPIPE | E 3 | — | 0 | — | 11 | 0 | not read |
+| [Brainbees Solutions Ltd.](companies/FIRSTCRY.md) | FIRSTCRY | E 17 | — | 0 | — | 9 | 98 | not read |
+| [FISCHER MEDICAL VENTURE L](companies/FISCHER.md) | FISCHER | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Five-Star Business Finance Ltd.](companies/FIVESTAR.md) | FIVESTAR | C 46 | — | 0 | 100 | 0 | 86 | not read |
+| [FLAIR WRITING INDUST LTD](companies/FLAIR.md) | FLAIR | E 14 | — | 0 | — | 0 | 93 | not read |
+| [Gujarat Fluorochemicals Ltd.](companies/FLUOROCHEM.md) | FLUOROCHEM | B 56 | — | 0 | 100 | 45 | 66 | not read |
+| [FEDERAL-MOGUL GOETZE (IND](companies/FMGOETZE.md) | FMGOETZE | C 47 | — | 100 | 100 | 0 | 0 | a new chief executive |
+| [Force Motors Ltd.](companies/FORCEMOT.md) | FORCEMOT | C 45 | — | 0 | 100 | 40 | 0 | not read |
+| [Fortis Healthcare Ltd.](companies/FORTIS.md) | FORTIS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [FOSECO INDIA LTD](companies/FOSECOIND.md) | FOSECOIND | C 48 | — | 70 | 100 | 16 | 0 | an open offer for the company's shares |
+| [FRACTAL ANALYTICS LIMITED](companies/FRACTAL.md) | FRACTAL | B 60 | — | 50 | 100 | 17 | 100 | an appointment to the chief executive's seat |
+| [Fredun Pharmaceuticals Limited](companies/FREDUN.md) | FREDUN | B 55 | — | 0 | 100 | 25 | 97 | not read |
+| [Firstsource Solutions Ltd.](companies/FSL.md) | FSL | E 6 | — | 0 | — | 19 | 0 | not read |
+| [FUSION FINANCE LIMITED](companies/FUSION.md) | FUSION | E 24 | — | 25 | — | 9 | 86 | not read |
+| [Gabriel India Ltd.](companies/GABRIEL.md) | GABRIEL | C 52 | — | 100 | 100 | 18 | 0 | a new chief executive from outside |
+| [Gujarat Ambuja Exports Ltd.](companies/GAEL.md) | GAEL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [GAIL (India) Ltd.](companies/GAIL.md) | GAIL | D 37 | — | 80 | — | 35 | 0 | a new chief executive from inside |
+| [GAJA ALT ASSET MGT LTD](companies/GAJA.md) | GAJA | E 15 | — | 0 | — | 0 | 100 | not read |
+| [GALAXY SURFACTANTS LTD](companies/GALAXYSURF.md) | GALAXYSURF | C 46 | — | 0 | 100 | 16 | 53 | not read |
+| [Gallantt Ispat Ltd.](companies/GALLANTT.md) | GALLANTT | E 8 | — | 25 | — | 0 | 0 | not read |
+| [GANDHAR OIL REFINE IND L](companies/GANDHAR.md) | GANDHAR | D 27 | — | 40 | — | 0 | 93 | a new chairman |
+| [GANESHA ECOSPHERE LIMITED](companies/GANECOS.md) | GANECOS | E 4 | — | 0 | — | 0 | 28 | not read |
+| [GANESH HOUSING LIMITED](companies/GANESHHOU.md) | GANESHHOU | E 0 | — | 0 | — | 0 | 0 | not read |
+| [GARWARE TECH FIBRES LTD](companies/GARFIBRES.md) | GARFIBRES | E 21 | — | 50 | — | 16 | 0 | an appointment to the chief executive's seat |
+| [GATEWAY DISTRIPARKS LTD](companies/GATEWAY.md) | GATEWAY | D 29 | — | 50 | — | 0 | 82 | an appointment to the chief executive's seat |
+| [GENESYS INTL CORPN LTD](companies/GENESYS.md) | GENESYS | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [GENUS POWER INFRASTRU LTD](companies/GENUSPOWER.md) | GENUSPOWER | E 8 | — | 25 | — | 0 | 0 | not read |
+| [GEOJIT FINANCIAL SER L](companies/GEOJITFSL.md) | GEOJITFSL | D 33 | — | 100 | — | 0 | 0 | a new chief executive |
+| [Great Eastern Shipping Co. Ltd.](companies/GESHIP.md) | GESHIP | E 0 | — | 0 | — | 0 | 0 | not read |
+| [GHCL Ltd.](companies/GHCL.md) | GHCL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [General Insurance Corporation of India](companies/GICRE.md) | GICRE | D 34 | — | 80 | — | 0 | 50 | a new chief executive from inside |
+| [Gillette India Ltd.](companies/GILLETTE.md) | GILLETTE | E 8 | — | 25 | — | 0 | 0 | not read |
+| [GUJ IND POW CO. LTD](companies/GIPCL.md) | GIPCL | E 13 | — | 40 | — | 0 | 0 | a new chairman |
+| [GK ENERGY LIMITED](companies/GKENERGY.md) | GKENERGY | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Gland Pharma Ltd.](companies/GLAND.md) | GLAND | B+ 65 | — | 100 | 100 | 25 | 73 | a new chief executive from outside |
+| [GLASS WALL SYSTEM (I) LTD](companies/GLASSWALL.md) | GLASSWALL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Glaxosmithkline Pharmaceuticals Ltd.](companies/GLAXO.md) | GLAXO | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [Glenmark Pharmaceuticals Ltd.](companies/GLENMARK.md) | GLENMARK | B 63 | — | 0 | 100 | 100 | 0 | not read |
+| [GLOBUS SPIRITS LTD](companies/GLOBUSSPR.md) | GLOBUSSPR | E 0 | — | 0 | — | 0 | 0 | not read |
+| [G M BREWERIES LTD](companies/GMBREW.md) | GMBREW | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Gujarat Mineral Development Corporation Ltd.](companies/GMDCLTD.md) | GMDCLTD | D 33 | — | 100 | — | 0 | 0 | a new chief executive from outside |
+| [GMM Pfaudler Ltd.](companies/GMMPFAUDLR.md) | GMMPFAUDLR | C 47 | — | 80 | — | 41 | 53 | a new chief executive from inside |
+| [GMR Airports Ltd.](companies/GMRAIRPORT.md) | GMRAIRPORT | E 3 | — | 0 | — | 10 | 0 | not read |
+| [GMR Power and Urban Infra Ltd.](companies/GMRP&UI.md) | GMRP&UI | E 12 | — | 0 | — | 0 | 82 | not read |
+| [GNA AXLES LIMITED](companies/GNA.md) | GNA | C 43 | — | 0 | 100 | 13 | 41 | not read |
+| [Gujarat Narmada Valley Fertilizers and Chemicals Ltd.](companies/GNFC.md) | GNFC | D 33 | — | 100 | — | 0 | 0 | a new chief executive from outside |
+| [GOCL CORPORATION LIMITED](companies/GOCLCORP.md) | GOCLCORP | E 3 | — | 0 | — | 0 | 22 | not read |
+| [GO FASHION INDIA LTD](companies/GOCOLORS.md) | GOCOLORS | D 30 | 40 | 0 | 36 | 0 | 80 | Daily Wear concept stores (women's top wear and menswear alongside bottom wear) (launched, still small); Quick commerce and Amazon sale-or-return (online channel) (launched, still small) |
+| [Godfrey Phillips India Ltd.](companies/GODFRYPHLP.md) | GODFRYPHLP | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Go Digit General Insurance Ltd.](companies/GODIGIT.md) | GODIGIT | E 14 | — | 0 | — | 0 | 96 | not read |
+| [Godrej Agrovet Ltd.](companies/GODREJAGRO.md) | GODREJAGRO | E 16 | — | 25 | — | 0 | 50 | not read |
+| [Godrej Consumer Products Ltd.](companies/GODREJCP.md) | GODREJCP | D 29 | — | 80 | — | 10 | 0 | a new chief executive from inside |
+| [Godrej Industries Ltd.](companies/GODREJIND.md) | GODREJIND | D 31 | — | 80 | — | 16 | 0 | a new chief executive from inside |
+| [Godrej Properties Ltd.](companies/GODREJPROP.md) | GODREJPROP | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Gokaldas Exports Ltd.](companies/GOKEX.md) | GOKEX | E 6 | — | 0 | — | 19 | 0 | not read |
+| [Gokul Agro Resources Ltd.](companies/GOKULAGRO.md) | GOKULAGRO | E 5 | — | 0 | — | 0 | 36 | not read |
+| [GOLDIAM INTERNATIONAL LTD](companies/GOLDIAM.md) | GOLDIAM | C 41 | — | 40 | 100 | 10 | 0 | a new chairman |
+| [GOODLUCK INDIA LIMITED](companies/GOODLUCK.md) | GOODLUCK | E 12 | — | 25 | — | 0 | 26 | not read |
+| [GOPAL SNACKS LIMITED](companies/GOPAL.md) | GOPAL | D 28 | — | 25 | — | 17 | 95 | not read |
+| [Godawari Power & Ispat Ltd.](companies/GPIL.md) | GPIL | E 2 | — | 0 | — | 6 | 0 | not read |
+| [Gujarat Pipavav Port Ltd.](companies/GPPL.md) | GPPL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Granules India Ltd.](companies/GRANULES.md) | GRANULES | B+ 73 | 100 | 60 | 100 | 70 | 0 | Complex generics, led by US controlled substances (ADHD) (already significant); Europe as a fast-growing second market (growing fast); a hand-over in the promoter family; industry: US … |
+| [Graphite India Ltd.](companies/GRAPHITE.md) | GRAPHITE | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Grasim Industries Ltd.](companies/GRASIM.md) | GRASIM | D 31 | 67 | 0 | 36 | 12 | 0 | Birla Pivot B2B e-commerce (already significant); Birla Opus decorative paints (growing fast) |
+| [Gravita India Ltd.](companies/GRAVITA.md) | GRAVITA | E 2 | — | 0 | — | 8 | 0 | not read |
+| [Greaves Cotton Ltd.](companies/GREAVESCOT.md) | GREAVESCOT | B 64 | 100 | 25 | 60 | 70 | 0 | Greaves Electric Mobility (Ampere electric two-wheelers and L5 three-wheelers) reaching scale (already significant); Excel Controlinkage (engineered components) – now 100% owned and growing again … |
+| [GREENLAM INDUSTRIES LTD.](companies/GREENLAM.md) | GREENLAM | E 8 | — | 0 | — | 12 | 28 | not read |
+| [GREENPANEL INDUSTRIES LTD](companies/GREENPANEL.md) | GREENPANEL | E 10 | — | 0 | — | 0 | 66 | not read |
+| [GREENPLY INDUSTRIES LTD](companies/GREENPLY.md) | GREENPLY | E 8 | — | 25 | — | 0 | 0 | not read |
+| [Grindwell Norton Ltd.](companies/GRINDWELL.md) | GRINDWELL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [G R INFRAPROJECTS LIMITED](companies/GRINFRA.md) | GRINFRA | C 45 | — | 0 | 100 | 0 | 77 | not read |
+| [GRM OVERSEAS LIMITED](companies/GRMOVER.md) | GRMOVER | C 41 | 100 | 0 | 60 | 0 | 0 | India packaged-staples business under the 10X brand (already significant); Own brands abroad: 10X in 12 international markets and new Tanoush distributors (launched, still small) |
+| [Billionbrains Garage Ventures Ltd.](companies/GROWW.md) | GROWW | D 27 | — | 0 | — | 40 | 100 | not read |
+| [Garden Reach Shipbuilders & Engineers Ltd.](companies/GRSE.md) | GRSE | C 44 | — | 0 | 100 | 8 | 58 | not read |
+| [Garware Hi-Tech Films Ltd.](companies/GRWRHITECH.md) | GRWRHITECH | E 8 | — | 25 | — | 0 | 0 | not read |
+| [Gujarat State Fertilizers & Chemicals Ltd.](companies/GSFC.md) | GSFC | D 33 | — | 100 | — | 0 | 0 | a new chief executive from outside |
+| [GSP CROP SCIENCE LIMITED](companies/GSPCROP.md) | GSPCROP | E 23 | — | 25 | — | 0 | 100 | not read |
+| [GUFIC BIOSCIENCES LTD.](companies/GUFICBIO.md) | GUFICBIO | D 37 | — | 0 | 100 | 14 | 0 | not read |
+| [GUJARAT ALKALIES & CHEM](companies/GUJALKALI.md) | GUJALKALI | D 33 | — | 100 | — | 0 | 0 | a new chief executive |
+| [GUJARAT ENERGY LIMITED](companies/GUJENERGY.md) | GUJENERGY | D 38 | — | 100 | — | 0 | 32 | a new chief executive |
+| [GUJARAT THEMIS BIOSYN LTD](companies/GUJTHEM.md) | GUJTHEM | B+ 65 | — | 100 | 100 | 12 | 100 | a new chief executive |
+| [GULF OIL LUB. IND. LTD.](companies/GULFOILLUB.md) | GULFOILLUB | E 20 | — | 25 | — | 28 | 22 | not read |
+| [GE POWER INDIA LIMITED](companies/GVPIL.md) | GVPIL | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [GE Vernova T&D India Ltd.](companies/GVT&D.md) | GVT&D | D 35 | — | 0 | 100 | 6 | 0 | not read |
+| [Hindustan Aeronautics Ltd.](companies/HAL.md) | HAL | B 61 | 68 | 80 | 76 | 36 | 54 | LCA Tejas Mk-1A fighter: first deliveries and the 97-aircraft follow-on order (first orders); Civil helicopters: Dhruv NG and the Pawan Hans order (first orders); a new chief executive from inside; … |
+| [Happiest Minds Technologies Ltd.](companies/HAPPSTMNDS.md) | HAPPSTMNDS | C 44 | — | 0 | 100 | 0 | 72 | not read |
+| [HAPPY FORGINGS LIMITED](companies/HAPPYFORGE.md) | HAPPYFORGE | E 18 | — | 0 | — | 14 | 94 | not read |
+| [HARSHA ENGINEERS INT LTD](companies/HARSHA.md) | HARSHA | E 13 | — | 0 | — | 0 | 85 | not read |
+| [HATHWAY CABLE & DATACOM](companies/HATHWAY.md) | HATHWAY | C 40 | 19 | 100 | 18 | 10 | 0 | a new chief executive |
+| [HATSUN AGRO PRODUCT LTD.](companies/HATSUN.md) | HATSUN | E 3 | — | 0 | — | 0 | 22 | not read |
+| [Havells India Ltd.](companies/HAVELLS.md) | HAVELLS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [HBL Engineering Ltd.](companies/HBLENGINE.md) | HBLENGINE | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Hindustan Construction Co. Ltd.](companies/HCC.md) | HCC | C 47 | — | 100 | 100 | 0 | 0 | a new chief executive from outside |
+| [Healthcare Global Enterprises Ltd.](companies/HCG.md) | HCG | E 19 | — | 25 | — | 17 | 37 | not read |
+| [HCL Technologies Ltd.](companies/HCLTECH.md) | HCLTECH | C 45 | 82 | 0 | 76 | 25 | 0 | Advanced AI services (agentic AI, AI Factory, physical AI, custom silicon, AI advisory, AI IP) (growing fast); AI Factory (design, build and operation of AI data centres for clients) (growing fast); … |
+| [HDB Financial Services Ltd.](companies/HDBFS.md) | HDBFS | C 50 | — | 0 | 100 | 6 | 100 | not read |
+| [HDFC Asset Management Company Ltd.](companies/HDFCAMC.md) | HDFCAMC | E 15 | — | 0 | — | 22 | 57 | not read |
+| [HDFC Bank Ltd.](companies/HDFCBANK.md) | HDFCBANK | C 48 | 31 | 100 | 62 | 12 | 0 | Special FCNR(B) swap-window deposits (growing fast); a new chief executive from outside |
+| [HDFC Life Insurance Company Ltd.](companies/HDFCLIFE.md) | HDFCLIFE | E 13 | — | 0 | — | 17 | 51 | not read |
+| [HEG Advanced Materials Ltd.](companies/HEGAM.md) | HEGAM | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [HEIDELBERGCEMENT (I) LTD](companies/HEIDELBERG.md) | HEIDELBERG | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Hemisphere Properties India Ltd.](companies/HEMIPROP.md) | HEMIPROP | E 13 | — | 0 | — | 7 | 72 | not read |
+| [Heritage Foods Ltd.](companies/HERITGFOOD.md) | HERITGFOOD | E 4 | — | 0 | — | 13 | 0 | not read |
+| [Hero MotoCorp Ltd.](companies/HEROMOTOCO.md) | HEROMOTOCO | C 52 | — | 100 | 100 | 16 | 0 | a new chief executive from outside |
+| [HERO MOTORS LIMITED](companies/HEROMOTORS.md) | HEROMOTORS | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [HESTER BIOSCIENCES LTD](companies/HESTERBIO.md) | HESTERBIO | D 36 | 32 | 25 | 62 | 16 | 28 | Hester Africa: new country registrations and restructured Gates Foundation loan (launched, still small) |
+| [Hexaware Technologies Ltd.](companies/HEXT.md) | HEXT | B 62 | — | 100 | 100 | 0 | 100 | a new chief executive from outside |
+| [HFCL Ltd.](companies/HFCL.md) | HFCL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [H.G. Infra Engineering Ltd.](companies/HGINFRA.md) | HGINFRA | C 44 | — | 25 | 100 | 0 | 53 | not read |
+| [HINDUJA GLOBAL SOLS. LTD.](companies/HGS.md) | HGS | C 43 | 53 | 100 | 36 | 0 | 0 | Shift to technology-led and AI-embedded services ('Intelligent Experience') (launched, still small); Canadian public-sector technology work (Canoe framework and embedded consulting) (first orders); a … |
+| [HIKAL LIMITED](companies/HIKAL.md) | HIKAL | C 48 | — | 50 | 100 | 26 | 0 | an appointment to the chief executive's seat |
+| [Hindalco Industries Ltd.](companies/HINDALCO.md) | HINDALCO | C 42 | 42 | 0 | 100 | 12 | 0 | Aditya FRP plant and new aluminium downstream products (battery foil, AC fins, battery enclosures) (growing fast); Copper and e-waste recycling plant (Pakhajan, 50 kt) (being built); industry: … |
+| [Hindustan Copper Ltd.](companies/HINDCOPPER.md) | HINDCOPPER | D 33 | — | 100 | — | 0 | 0 | a new chief executive from outside |
+| [HINDUSTAN OIL EXPLORATION](companies/HINDOILEXP.md) | HINDOILEXP | C 41 | — | 100 | — | 28 | 0 | a new chief executive |
+| [Hindustan Petroleum Corporation Ltd.](companies/HINDPETRO.md) | HINDPETRO | C 42 | — | 25 | 100 | 19 | 0 | not read |
+| [Hindustan Unilever Ltd.](companies/HINDUNILVR.md) | HINDUNILVR | D 32 | 69 | 0 | 36 | 14 | 0 | Quick commerce as a sales channel (growing fast); Home Care liquids (laundry liquids, fabric conditioners, dishwash liquids) (already significant) |
+| [Hindustan Zinc Ltd.](companies/HINDZINC.md) | HINDZINC | C 55 | 61 | 100 | 100 | 9 | 0 | Silver as a profit driver (already significant); HZL 2.0: doubling capacity to 2.0 MTPA metal and 1,500 TPA silver (being built); a new chief executive from outside; industry: Refined zinc is … |
+| [HIRECT LIMITED](companies/HIRECT.md) | HIRECT | D 33 | — | 100 | — | 0 | 0 | a new chief executive |
+| [HLE GLASCOAT LIMITED](companies/HLEGLAS.md) | HLEGLAS | E 16 | — | 25 | — | 27 | 0 | not read |
+| [HINDUSTAN FOODS LIMITED](companies/HNDFDS.md) | HNDFDS | E 4 | — | 0 | — | 12 | 0 | not read |
+| [Home First Finance Company India Ltd.](companies/HOMEFIRST.md) | HOMEFIRST | E 19 | — | 25 | — | 0 | 74 | not read |
+| [Honasa Consumer Ltd.](companies/HONASA.md) | HONASA | E 23 | — | 0 | — | 31 | 93 | not read |
+| [Honeywell Automation India Ltd.](companies/HONAUT.md) | HONAUT | E 8 | — | 25 | — | 0 | 0 | not read |
+| [HONDA I POWER PRODUCT LTD](companies/HONDAPOWER.md) | HONDAPOWER | E 12 | — | 25 | — | 12 | 0 | not read |
+| [HORIZON INDUSTRIAL PRKS L](companies/HORIZONIND.md) | HORIZONIND | E 20 | — | 0 | — | 16 | 100 | not read |
+| [HPL ELECTRIC & POWER LTD](companies/HPL.md) | HPL | D 32 | 58 | 0 | 36 | 6 | 41 | Wires & Cables scale-up (already significant) |
+| [Himadri Speciality Chemical Ltd.](companies/HSCL.md) | HSCL | E 6 | — | 0 | — | 21 | 0 | not read |
+| [HUBTOWN LIMITED](companies/HUBTOWN.md) | HUBTOWN | E 6 | — | 0 | — | 20 | 0 | not read |
+| [Housing & Urban Development Corporation Ltd.](companies/HUDCO.md) | HUDCO | E 9 | — | 0 | — | 6 | 47 | not read |
+| [HUHTAMAKI INDIA LIMITED](companies/HUHTAMAKI.md) | HUHTAMAKI | C 42 | 25 | 100 | 36 | 8 | 0 | a new chief executive |
+| [Hyundai Motor India Ltd.](companies/HYUNDAI.md) | HYUNDAI | C 52 | 27 | 80 | 60 | 0 | 99 | a new chief executive from inside; industry: The GST 2.0 tax change lifted domestic car demand: the company … |
+| [INDIABULLS LIMITED](companies/IBULLSLTD.md) | IBULLSLTD | D 33 | — | 100 | — | 0 | 0 | a new chief executive |
+| [ICICI Prudential Asset Management Company Ltd.](companies/ICICIAMC.md) | ICICIAMC | C 50 | 81 | 0 | 36 | 12 | 100 | Alternates business (PMS and AIF across listed equity, private credit, real estate, private equity) (already significant) |
+| [ICICI Bank Ltd.](companies/ICICIBANK.md) | ICICIBANK | C 53 | 61 | 0 | 100 | 40 | 0 | FCNR (B) deposit mobilisation and loans against those deposits (already significant); Jewel (gold) loans (growing fast); industry: The RBI's swap facility for FCNR (B) deposits let banks raise … |
+| [ICICI Lombard General Insurance Company Ltd.](companies/ICICIGI.md) | ICICIGI | E 10 | — | 0 | — | 8 | 50 | not read |
+| [ICICI Prudential Life Insurance Company Ltd.](companies/ICICIPRULI.md) | ICICIPRULI | E 10 | — | 0 | — | 14 | 41 | not read |
+| [Indo Count Industries Ltd.](companies/ICIL.md) | ICIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [ICRA LIMITED](companies/ICRA.md) | ICRA | E 4 | — | 0 | — | 14 | 0 | not read |
+| [IDBI Bank Ltd.](companies/IDBI.md) | IDBI | D 37 | — | 0 | 100 | 14 | 0 | not read |
+| [Vodafone Idea Ltd.](companies/IDEA.md) | IDEA | C 43 | 50 | 0 | 100 | 11 | 0 | Rs 45,000 crore network rollout (4G coverage parity in 17 circles) (growing fast); IoT / machine-to-machine connections (smart meters, connected cars) (growing fast); industry: The government … |
+| [IDEAFORGE TECHNO LTD](companies/IDEAFORGE.md) | IDEAFORGE | C 47 | — | 0 | 100 | 0 | 90 | not read |
+| [IDFC First Bank Ltd.](companies/IDFCFIRSTB.md) | IDFCFIRSTB | C 44 | — | 0 | 100 | 19 | 33 | not read |
+| [Indian Energy Exchange Ltd.](companies/IEX.md) | IEX | E 10 | — | 0 | — | 8 | 50 | not read |
+| [IFB Industries Ltd.](companies/IFBIND.md) | IFBIND | D 37 | — | 100 | — | 12 | 0 | a new chief executive from outside |
+| [IFCI Ltd.](companies/IFCI.md) | IFCI | E 0 | — | 0 | — | 0 | 0 | not read |
+| [International Gemological Institute Ltd.](companies/IGIL.md) | IGIL | E 22 | — | 0 | — | 22 | 100 | not read |
+| [Indraprastha Gas Ltd.](companies/IGL.md) | IGL | D 36 | — | 100 | — | 11 | 0 | a new chief executive from outside |
+| [I G PETROCHEMICALS LTD](companies/IGPL.md) | IGPL | C 50 | 36 | 100 | 100 | 0 | 0 | DEP debottlenecking (non-phthalic business) (already significant); a new chief executive; industry: Realizations improved across all of the company's products in FY27, … |
+| [IIFL Finance Ltd.](companies/IIFL.md) | IIFL | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [IIFL Capital Services Ltd.](companies/IIFLCAPS.md) | IIFLCAPS | D 40 | — | 80 | — | 12 | 65 | a new chief executive from inside |
+| [Inventurus Knowledge Solutions Ltd.](companies/IKS.md) | IKS | E 15 | — | 0 | — | 0 | 100 | not read |
+| [IMAGICAAWORLD ENT LTD](companies/IMAGICAA.md) | IMAGICAA | E 4 | — | 0 | — | 0 | 28 | not read |
+| [Indian Metals & Ferro Alloys Ltd.](companies/IMFA.md) | IMFA | E 0 | — | 0 | — | 0 | 0 | not read |
+| [INSOLATION ENERGY LIMITED](companies/INA.md) | INA | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Indegene Ltd.](companies/INDGN.md) | INDGN | D 25 | — | 0 | — | 36 | 96 | not read |
+| [Indian Hotels Co. Ltd.](companies/INDHOTEL.md) | INDHOTEL | E 10 | — | 0 | — | 35 | 0 | not read |
+| [India Cements Ltd.](companies/INDIACEM.md) | INDIACEM | E 0 | — | 0 | — | 0 | 0 | not read |
+| [India Glycols Ltd.](companies/INDIAGLYCO.md) | INDIAGLYCO | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Indiamart Intermesh Ltd.](companies/INDIAMART.md) | INDIAMART | E 12 | — | 0 | — | 10 | 64 | not read |
+| [Indian Bank](companies/INDIANB.md) | INDIANB | C 41 | — | 0 | 100 | 25 | 0 | not read |
+| [INDIAN HUME PIPE CO. LTD.](companies/INDIANHUME.md) | INDIANHUME | E 22 | 52 | 0 | 36 | 0 | 0 | Land development: revenue-share housing projects on old factory land (launched, still small) |
+| [India Shelter Finance Corporation Ltd.](companies/INDIASHLTR.md) | INDIASHLTR | D 31 | — | 50 | — | 0 | 93 | a promoter's exit |
+| [InterGlobe Aviation Ltd.](companies/INDIGO.md) | INDIGO | B 61 | 29 | 100 | 60 | 40 | 33 | IndiGo BluChip loyalty programme (launched, still small); a new chief executive from outside; industry: Industry-wide capacity cuts and fare increases: yield rose 34% and … |
+| [Indigo Paints Ltd.](companies/INDIGOPNTS.md) | INDIGOPNTS | E 11 | — | 0 | — | 0 | 74 | not read |
+| [INDIQUBE SPACES LIMITED](companies/INDIQUBE.md) | INDIQUBE | E 15 | — | 0 | — | 0 | 100 | not read |
+| [INDIA NIPPON ELECT LTD](companies/INDNIPPON.md) | INDNIPPON | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [INDOCO REMEDIES LTD.](companies/INDOCO.md) | INDOCO | D 37 | — | 0 | 100 | 14 | 0 | not read |
+| [INDO-MIM LIMITED](companies/INDOMIM.md) | INDOMIM | E 22 | — | 0 | — | 25 | 100 | not read |
+| [INDO RAMA SYNTHETICS LTD](companies/INDORAMA.md) | INDORAMA | E 0 | — | 0 | — | 0 | 0 | not read |
+| [INDOSTAR CAPITAL FIN LTD](companies/INDOSTAR.md) | INDOSTAR | B 59 | — | 100 | 100 | 13 | 55 | a new chief executive |
+| [INDO TECH TRANSFORM LTD.](companies/INDOTECH.md) | INDOTECH | C 47 | — | 100 | 100 | 0 | 0 | a new chief executive |
+| [INDRAPRASTHA MEDICAL CORP](companies/INDRAMEDCO.md) | INDRAMEDCO | E 4 | — | 0 | — | 14 | 0 | not read |
+| [IND SWIFT LABORATORIES LT](companies/INDSWFTLAB.md) | INDSWFTLAB | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [IndusInd Bank Ltd.](companies/INDUSINDBK.md) | INDUSINDBK | D 37 | — | 0 | 100 | 12 | 0 | not read |
+| [Indus Towers Ltd.](companies/INDUSTOWER.md) | INDUSTOWER | E 14 | — | 25 | — | 14 | 9 | not read |
+| [Infosys Ltd.](companies/INFY.md) | INFY | C 50 | 100 | 80 | 76 | 0 | 0 | AI services revenue (Hexagon strategy, Topaz Fabric platform) (growing fast); Healthcare and insurance acquisitions (Optimum Healthcare IT, Stratus) and the Versent joint venture (launched, still … |
+| [INGERSOLL-RAND INDIA LTD](companies/INGERRAND.md) | INGERRAND | E 4 | — | 0 | — | 14 | 0 | not read |
+| [INNOVA CAPTAB LIMITED](companies/INNOVACAP.md) | INNOVACAP | C 54 | — | 50 | 100 | 0 | 94 | an appointment to the chief executive's seat |
+| [Inox Green Energy Services Ltd.](companies/INOXGREEN.md) | INOXGREEN | E 13 | — | 0 | — | 0 | 86 | not read |
+| [INOX India Ltd.](companies/INOXINDIA.md) | INOXINDIA | C 45 | — | 60 | — | 37 | 93 | a hand-over in the promoter family |
+| [Inox Wind Ltd.](companies/INOXWIND.md) | INOXWIND | D 37 | — | 0 | 100 | 0 | 28 | not read |
+| [INSECTICIDES (I) LTD](companies/INSECTICID.md) | INSECTICID | D 35 | 88 | 0 | 36 | 5 | 0 | Kaeros Research (second brand and parallel distribution network) (growing fast); Technical exports and contract manufacturing (CDMO) for overseas companies (first orders) |
+| [Intellect Design Arena Ltd.](companies/INTELLECT.md) | INTELLECT | D 37 | — | 0 | 100 | 0 | 26 | not read |
+| [INTERARCH BLDNG SOLTN LTD](companies/INTERARCH.md) | INTERARCH | B 57 | — | 50 | 100 | 7 | 98 | an appointment to the chief executive's seat |
+| [Indian Overseas Bank](companies/IOB.md) | IOB | C 40 | — | 25 | 100 | 12 | 0 | not read |
+| [Indian Oil Corporation Ltd.](companies/IOC.md) | IOC | E 20 | 33 | 0 | 18 | 22 | 0 | Refinery expansions at Panipat, Gujarat and Barauni (being built) |
+| [IOL CHEM AND PHARMA LTD](companies/IOLCP.md) | IOLCP | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Ion Exchange (India) Ltd.](companies/IONEXCHANG.md) | IONEXCHANG | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Ipca Laboratories Ltd.](companies/IPCALAB.md) | IPCALAB | D 38 | — | 0 | 100 | 16 | 0 | not read |
+| [IRB Infrastructure Developers Ltd.](companies/IRB.md) | IRB | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [IRCON International Ltd.](companies/IRCON.md) | IRCON | B 58 | — | 100 | 100 | 8 | 58 | a new chief executive from outside |
+| [Indian Railway Catering And Tourism Corporation Ltd.](companies/IRCTC.md) | IRCTC | D 40 | — | 80 | — | 12 | 66 | a new chief executive from inside |
+| [Indian Renewable Energy Development Agency Ltd.](companies/IREDA.md) | IREDA | C 49 | — | 100 | — | 7 | 93 | a new chief executive from outside |
+| [Indian Railway Finance Corporation Ltd.](companies/IRFC.md) | IRFC | E 19 | — | 25 | — | 0 | 74 | not read |
+| [ISGEC HEAVY ENG LTD](companies/ISGEC.md) | ISGEC | D 40 | — | 0 | 100 | 23 | 0 | not read |
+| [ITC Ltd.](companies/ITC.md) | ITC | E 24 | 41 | 0 | 36 | 20 | 0 | Acquired digital-first and organic food and baby-care brands (24 Mantra Organic, Yoga Bar, Mother Sparsh, Prasuma & Meatigo) (growing fast); ITCMAARS farm services platform (growing fast) |
+| [ITC Hotels Ltd.](companies/ITCHOTELS.md) | ITCHOTELS | E 24 | — | 0 | — | 29 | 100 | not read |
+| [INDIA TOUR. DEV. CO. LTD.](companies/ITDC.md) | ITDC | D 39 | — | 100 | — | 0 | 43 | a new chief executive |
+| [ITI Ltd.](companies/ITI.md) | ITI | E 10 | — | 25 | — | 7 | 0 | not read |
+| [Le Travenues Technology Ltd.](companies/IXIGO.md) | IXIGO | E 18 | — | 0 | — | 12 | 97 | not read |
+| [Jammu & Kashmir Bank Ltd.](companies/J&KBANK.md) | J&KBANK | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [JAI BALAJI INDUSTRIES Ltd.](companies/JAIBALAJI.md) | JAIBALAJI | E 0 | — | 0 | — | 0 | 0 | not read |
+| [JAI CORP LIMITED](companies/JAICORPLTD.md) | JAICORPLTD | E 23 | 0 | 0 | 60 | 11 | 0 | nothing new found |
+| [Jain Resource Recycling Ltd.](companies/JAINREC.md) | JAINREC | E 19 | — | 0 | — | 12 | 100 | not read |
+| [Jamna Auto Industries Ltd.](companies/JAMNAAUTO.md) | JAMNAAUTO | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [JASH ENGINEERING LIMITED](companies/JASH.md) | JASH | E 15 | — | 0 | — | 16 | 66 | not read |
+| [JAYKAY ENTERPRISES LTD](companies/JAYKAY.md) | JAYKAY | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Jayaswal Neco Industries Ltd.](companies/JAYNECOIND.md) | JAYNECOIND | E 7 | — | 0 | — | 25 | 0 | not read |
+| [JBM Auto Ltd.](companies/JBMA.md) | JBMA | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [J.G.CHEMICALS LIMITED](companies/JGCHEM.md) | JGCHEM | E 14 | — | 0 | — | 0 | 95 | not read |
+| [JINDAL POLY FILMS LIMITED](companies/JINDALPOLY.md) | JINDALPOLY | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Jindal Saw Ltd.](companies/JINDALSAW.md) | JINDALSAW | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Jindal Steel Ltd.](companies/JINDALSTEL.md) | JINDALSTEL | D 38 | — | 100 | — | 16 | 0 | a new chief executive from outside |
+| [JINDAL DRILLING IND. LTD](companies/JINDRILL.md) | JINDRILL | D 40 | 51 | 0 | 100 | 0 | 0 | Re-contracting of three rigs (Discovery-I, Jindal Star, Virtue-I) with ONGC at reset day rates (first orders); Jindal Pioneer: owned rig returning to work on a new 3-year ONGC contract (first … |
+| [JINDAL WORLDWIDE LTD](companies/JINDWORLD.md) | JINDWORLD | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Jio Financial Services Ltd.](companies/JIOFIN.md) | JIOFIN | B 56 | 100 | 25 | 36 | 6 | 91 | Jio Credit (secured lending NBFC) (already significant); Jio Payment Solutions (merchant payments, cross-border collections) (growing fast) |
+| [JAIN IRRIGATION SYSTEMS](companies/JISLJALEQS.md) | JISLJALEQS | E 2 | — | 0 | — | 8 | 0 | not read |
+| [J.K. Cement Ltd.](companies/JKCEMENT.md) | JKCEMENT | E 5 | — | 0 | — | 16 | 0 | not read |
+| [JKUMAR INFR.LTD.](companies/JKIL.md) | JKIL | D 37 | — | 0 | 100 | 12 | 0 | not read |
+| [JK Lakshmi Cement Ltd.](companies/JKLAKSHMI.md) | JKLAKSHMI | E 4 | — | 0 | — | 14 | 0 | not read |
+| [JK Paper Ltd.](companies/JKPAPER.md) | JKPAPER | E 0 | — | 0 | — | 0 | 0 | not read |
+| [JK Tyre & Industries Ltd.](companies/JKTYRE.md) | JKTYRE | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Jupiter Life Line Hospitals Ltd.](companies/JLHL.md) | JLHL | E 22 | — | 25 | — | 0 | 92 | not read |
+| [JM Financial Ltd.](companies/JMFINANCIL.md) | JMFINANCIL | E 24 | — | 0 | 67 | 8 | 0 | not read |
+| [JNK INDIA LIMITED](companies/JNKINDIA.md) | JNKINDIA | E 23 | — | 25 | — | 0 | 96 | not read |
+| [JUNIPER GREEN ENERGY LTD](companies/JNPR.md) | JNPR | E 20 | — | 0 | — | 16 | 100 | not read |
+| [Jaiprakash Power Ventures Ltd.](companies/JPPOWER.md) | JPPOWER | D 33 | — | 100 | — | 0 | 0 | a new controlling owner |
+| [Jana Small Finance Bank Ltd.](companies/JSFB.md) | JSFB | E 14 | — | 0 | — | 0 | 94 | not read |
+| [Jindal Stainless Ltd.](companies/JSL.md) | JSL | E 12 | — | 25 | — | 12 | 0 | not read |
+| [Jeena Sikho Lifecare Ltd.](companies/JSLL.md) | JSLL | E 15 | — | 0 | — | 0 | 97 | not read |
+| [JSW Cement Ltd.](companies/JSWCEMENT.md) | JSWCEMENT | E 15 | — | 0 | — | 0 | 100 | not read |
+| [JSW Dulux Ltd.](companies/JSWDULUX.md) | JSWDULUX | D 33 | — | 100 | — | 0 | 0 | a new controlling owner |
+| [JSW Energy Ltd.](companies/JSWENERGY.md) | JSWENERGY | E 13 | — | 25 | — | 16 | 0 | not read |
+| [JSW HOLDINGS LIMITED](companies/JSWHL.md) | JSWHL | E 3 | — | 0 | — | 9 | 0 | not read |
+| [JSW Infrastructure Ltd.](companies/JSWINFRA.md) | JSWINFRA | E 14 | — | 0 | — | 0 | 92 | not read |
+| [JSW Steel Ltd.](companies/JSWSTEEL.md) | JSWSTEEL | C 48 | 44 | 0 | 100 | 31 | 0 | Downstream value-added lines: CRNO electrical steel, automotive galvanising, ZAM coatings, tinplate, and a structural and rail mill (being built); Blast Furnace 3 upgrade at Vijayanagar (3.0 to 4.5 … |
+| [JTEKT INDIA LIMITED](companies/JTEKTINDIA.md) | JTEKTINDIA | C 49 | — | 100 | 100 | 7 | 0 | a new chief executive |
+| [JTL INDUSTRIES LIMITED](companies/JTLIND.md) | JTLIND | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [JUBILANT AGRI N CON PRO L](companies/JUBLCPL.md) | JUBLCPL | B 57 | — | 40 | 100 | 12 | 100 | a new chairman |
+| [Jubilant Foodworks Ltd.](companies/JUBLFOOD.md) | JUBLFOOD | E 3 | — | 0 | — | 10 | 0 | not read |
+| [Jubilant Ingrevia Ltd.](companies/JUBLINGREA.md) | JUBLINGREA | C 48 | — | 0 | 100 | 11 | 75 | not read |
+| [Jubilant Pharmova Ltd.](companies/JUBLPHARMA.md) | JUBLPHARMA | C 46 | — | 25 | 100 | 32 | 0 | not read |
+| [JUNIPER HOTELS LIMITED](companies/JUNIPER.md) | JUNIPER | E 17 | — | 0 | — | 11 | 95 | not read |
+| [Justdial Ltd.](companies/JUSTDIAL.md) | JUSTDIAL | D 35 | — | 100 | — | 0 | 13 | a new chief executive from outside |
+| [Jupiter Wagons Ltd.](companies/JWL.md) | JWL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Jyothy Labs Ltd.](companies/JYOTHYLAB.md) | JYOTHYLAB | E 4 | — | 0 | — | 14 | 0 | not read |
+| [Jyoti CNC Automation Ltd.](companies/JYOTICNC.md) | JYOTICNC | E 22 | — | 0 | — | 25 | 94 | not read |
+| [KABRA EXTRUSION TECHNIK L](companies/KABRAEXTRU.md) | KABRAEXTRU | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [Kajaria Ceramics Ltd.](companies/KAJARIACER.md) | KAJARIACER | E 0 | — | 0 | — | 0 | 0 | not read |
+| [KALPATARU LIMITED](companies/KALPATARU.md) | KALPATARU | E 18 | — | 0 | — | 11 | 100 | not read |
+| [Kalyan Jewellers India Ltd.](companies/KALYANKJIL.md) | KALYANKJIL | C 52 | — | 0 | 100 | 25 | 75 | not read |
+| [KANOHAR ELECTRICALS LTD](companies/KANOHAR.md) | KANOHAR | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Kansai Nerolac Paints Ltd.](companies/KANSAINER.md) | KANSAINER | E 5 | — | 0 | — | 17 | 0 | not read |
+| [KARAMTARA ENGINEERING L](companies/KARAMTARA.md) | KARAMTARA | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Karur Vysya Bank Ltd.](companies/KARURVYSYA.md) | KARURVYSYA | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [Kaynes Technology India Ltd.](companies/KAYNES.md) | KAYNES | E 13 | — | 0 | — | 0 | 86 | not read |
+| [KCP LTD](companies/KCP.md) | KCP | E 20 | — | 50 | — | 11 | 0 | an appointment to the chief executive's seat |
+| [KDDL LIMITED](companies/KDDL.md) | KDDL | C 45 | — | 0 | 100 | 22 | 37 | not read |
+| [Kec International Ltd.](companies/KEC.md) | KEC | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [KEI Industries Ltd.](companies/KEI.md) | KEI | E 3 | — | 0 | — | 11 | 0 | not read |
+| [KERNEX MICROSYS(I) LTD](companies/KERNEX.md) | KERNEX | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [Kfin Technologies Ltd.](companies/KFINTECH.md) | KFINTECH | E 20 | — | 0 | — | 22 | 87 | not read |
+| [KALYANI INVEST CO LTD](companies/KICL.md) | KICL | D 37 | — | 100 | — | 12 | 0 | a new chief executive |
+| [Krishna Institute of Medical Sciences Ltd.](companies/KIMS.md) | KIMS | E 17 | — | 0 | — | 18 | 77 | not read |
+| [KINGFA SCI & TEC IND LTD.](companies/KINGFA.md) | KINGFA | D 39 | — | 100 | — | 0 | 42 | a new chief executive |
+| [KIOCL LIMITED](companies/KIOCL.md) | KIOCL | E 10 | — | 0 | — | 12 | 42 | not read |
+| [KIRI INDUSTRIES LIMITED](companies/KIRIINDUS.md) | KIRIINDUS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Kirloskar Brothers Ltd.](companies/KIRLOSBROS.md) | KIRLOSBROS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Kirloskar Oil Eng Ltd.](companies/KIRLOSENG.md) | KIRLOSENG | E 0 | — | 0 | — | 0 | 0 | not read |
+| [KIRLOSKAR INDUSTRIES LTD](companies/KIRLOSIND.md) | KIRLOSIND | D 37 | — | 100 | — | 14 | 0 | a new chief executive |
+| [Kirloskar Pneumatic Company Ltd.](companies/KIRLPNU.md) | KIRLPNU | D 31 | — | 80 | — | 14 | 0 | a new chief executive from inside |
+| [ONEMI TECHNOLOGY SOL LTD](companies/KISSHT.md) | KISSHT | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Kitex Garments Ltd.](companies/KITEX.md) | KITEX | E 3 | — | 0 | — | 8 | 7 | not read |
+| [KEWAL KIRAN CLOTHING LTD](companies/KKCL.md) | KKCL | E 3 | — | 0 | — | 9 | 0 | not read |
+| [KNOWLEDGE MARINE & EN W L](companies/KMEW.md) | KMEW | E 19 | — | 0 | — | 25 | 75 | not read |
+| [KNACK PACKAGING LIMITED](companies/KNACK.md) | KNACK | E 19 | — | 0 | — | 13 | 100 | not read |
+| [KNR Constructions Ltd.](companies/KNRCON.md) | KNRCON | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [KOLTE PATIL DEV. LTD.](companies/KOLTEPATIL.md) | KOLTEPATIL | E 23 | — | 70 | — | 0 | 0 | an open offer for the company's shares |
+| [Kotak Mahindra Bank Ltd.](companies/KOTAKBANK.md) | KOTAKBANK | B 56 | 31 | 80 | 100 | 30 | 0 | FCNR(B) deposits under the RBI swap facility, and loans against them from international branches (growing fast); Solitaire programme for affluent and high-net-worth families (growing fast); a new … |
+| [KPI Green Energy Ltd.](companies/KPIGREEN.md) | KPIGREEN | E 8 | — | 25 | — | 0 | 0 | not read |
+| [Kalpataru Projects International Ltd.](companies/KPIL.md) | KPIL | C 48 | — | 80 | 100 | 12 | 0 | a new chief executive from inside |
+| [KPIT Technologies Ltd.](companies/KPITTECH.md) | KPITTECH | C 53 | — | 50 | 100 | 13 | 62 | a promoter's exit |
+| [K.P.R. Mill Ltd.](companies/KPRMILL.md) | KPRMILL | E 8 | — | 0 | — | 25 | 0 | not read |
+| [KRBL Ltd.](companies/KRBL.md) | KRBL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [KRISHANA PHOSCHEM LIMITED](companies/KRISHANA.md) | KRISHANA | E 20 | — | 0 | — | 34 | 65 | not read |
+| [KRN HEAT EXCHANGER AND REFRIGERATION Ltd.](companies/KRN.md) | KRN | E 23 | — | 25 | — | 0 | 99 | not read |
+| [KROSS LIMITED](companies/KROSS.md) | KROSS | B 62 | 100 | 0 | 100 | 0 | 98 | Single-piece extruded axle beam (India's first axle beam extrusion plant) (growing fast); Exports to European Tier-1 customers (growing fast); industry: Commercial vehicle demand has recovered … |
+| [KRSNAA DIAGNOSTICS LTD](companies/KRSNAA.md) | KRSNAA | B 57 | 100 | 50 | 36 | 10 | 78 | Shift to cash-collection PPP contracts (already significant); Retail (direct-to-consumer) diagnostics (growing fast); an appointment to the chief executive's seat |
+| [KSB Ltd.](companies/KSB.md) | KSB | E 2 | — | 0 | — | 8 | 0 | not read |
+| [Kaveri Seed Company Ltd.](companies/KSCL.md) | KSCL | E 11 | — | 25 | — | 10 | 0 | not read |
+| [KSH INTERNATIONAL LIMITED](companies/KSHINTL.md) | KSHINTL | C 48 | — | 100 | — | 0 | 100 | a new chief executive |
+| [KALYANI STEELS LIMITED](companies/KSL.md) | KSL | E 13 | — | 40 | — | 0 | 0 | a new chairman |
+| [Karnataka Bank Ltd.](companies/KTKBANK.md) | KTKBANK | C 47 | — | 100 | 100 | 0 | 0 | a new chief executive from outside |
+| [KUSUMGAR LIMITED](companies/KUSUMGAR.md) | KUSUMGAR | E 23 | — | 25 | — | 0 | 100 | not read |
+| [KWALITY WALL'S (INDIA) L](companies/KWIL.md) | KWIL | C 41 | — | 70 | — | 10 | 100 | an open offer for the company's shares |
+| [LALITHAA JEWELLERY MART L](companies/LALITHAA.md) | LALITHAA | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Dr. Lal Path Labs Ltd.](companies/LALPATHLAB.md) | LALPATHLAB | E 17 | — | 0 | — | 40 | 34 | not read |
+| [LANDMARK CARS LIMITED](companies/LANDMARK.md) | LANDMARK | D 26 | — | 40 | — | 0 | 87 | a new chairman |
+| [LA OPALA RG LIMITED](companies/LAOPALA.md) | LAOPALA | E 18 | 27 | 0 | 36 | 9 | 0 | nothing new found |
+| [LASER POWER & INFRA LTD](companies/LASERPOWER.md) | LASERPOWER | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Latent View Analytics Ltd.](companies/LATENTVIEW.md) | LATENTVIEW | B 59 | — | 100 | 100 | 0 | 80 | a new chief executive from outside |
+| [Laurus Labs Ltd.](companies/LAURUSLABS.md) | LAURUSLABS | B 62 | 100 | 0 | 100 | 30 | 43 | Small-molecule CDMO moving into commercial supply (already significant); Finished-dose capacity expansion and integrated CMO for a European partner (growing fast); industry: Innovator drug companies … |
+| [LCC PROJECTS LIMITED](companies/LCCPROJECT.md) | LCCPROJECT | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [LOHIA CORP LIMITED](companies/LCL.md) | LCL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [LEAP INDIA LIMITED](companies/LEAPIND.md) | LEAPIND | E 23 | — | 0 | — | 26 | 100 | not read |
+| [Lemon Tree Hotels Ltd.](companies/LEMONTREE.md) | LEMONTREE | E 14 | — | 0 | — | 20 | 54 | not read |
+| [Lenskart Solutions Ltd.](companies/LENSKART.md) | LENSKART | E 23 | — | 0 | — | 26 | 100 | not read |
+| [LG BALAKRISHNAN & BROS](companies/LGBBROSLTD.md) | LGBBROSLTD | D 36 | — | 0 | 100 | 11 | 0 | not read |
+| [LG Electronics India Ltd.](companies/LGEINDIA.md) | LGEINDIA | D 27 | — | 0 | — | 41 | 100 | not read |
+| [LIC Housing Finance Ltd.](companies/LICHSGFIN.md) | LICHSGFIN | D 39 | — | 100 | — | 19 | 0 | a new chief executive from outside |
+| [Life Insurance Corporation of India](companies/LICI.md) | LICI | D 36 | 28 | 25 | 36 | 19 | 83 | nothing new found |
+| [Linde India Ltd.](companies/LINDEINDIA.md) | LINDEINDIA | D 38 | — | 100 | — | 16 | 0 | a new chief executive from outside |
+| [Lloyds Engineering Works Ltd.](companies/LLOYDSENGG.md) | LLOYDSENGG | E 9 | — | 0 | — | 9 | 39 | not read |
+| [Lloyds Enterprises Ltd.](companies/LLOYDSENT.md) | LLOYDSENT | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Lloyds Metals And Energy Ltd.](companies/LLOYDSME.md) | LLOYDSME | E 0 | — | 0 | — | 0 | 0 | not read |
+| [LMW LIMITED](companies/LMW.md) | LMW | E 8 | — | 0 | — | 26 | 0 | not read |
+| [Lodha Developers Ltd.](companies/LODHA.md) | LODHA | E 11 | — | 0 | — | 0 | 76 | not read |
+| [SRI LOTUS DEVELOPERS AND REALTY Ltd.](companies/LOTUSDEV.md) | LOTUSDEV | E 20 | — | 0 | — | 16 | 100 | not read |
+| [Larsen & Toubro Ltd.](companies/LT.md) | LT | C 50 | 28 | 25 | 100 | 36 | 0 | Offshore wind (TenneT 2 GW framework agreement) (first orders); industry: A run of very large hydrocarbon and offshore awards in the Middle … |
+| [L&T Finance Ltd.](companies/LTF.md) | LTF | D 34 | — | 0 | 100 | 5 | 0 | not read |
+| [LT Foods Ltd.](companies/LTFOODS.md) | LTFOODS | E 6 | — | 0 | — | 19 | 0 | not read |
+| [LTM Ltd.](companies/LTM.md) | LTM | C 45 | — | 0 | 100 | 20 | 39 | not read |
+| [L&T Technology Services Ltd.](companies/LTTS.md) | LTTS | E 13 | — | 0 | — | 24 | 41 | not read |
+| [LUMAX INDUSTRIES LTD](companies/LUMAXIND.md) | LUMAXIND | D 38 | — | 0 | 100 | 16 | 0 | not read |
+| [Lumax Auto Technologies Ltd.](companies/LUMAXTECH.md) | LUMAXTECH | C 45 | — | 0 | 100 | 40 | 0 | not read |
+| [LUMINO INDUSTRIES LIMITED](companies/LUMINO.md) | LUMINO | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Lupin Ltd.](companies/LUPIN.md) | LUPIN | D 37 | — | 0 | 100 | 12 | 0 | not read |
+| [LUX INDUSTRIES LIMITED](companies/LUXIND.md) | LUXIND | E 9 | — | 0 | — | 14 | 34 | not read |
+| [Laxmi Organic Industries Ltd.](companies/LXCHEM.md) | LXCHEM | B 55 | — | 80 | 100 | 0 | 75 | a new chief executive from inside |
+| [Mahindra & Mahindra Ltd.](companies/M&M.md) | M&M | C 43 | 85 | 0 | 60 | 22 | 0 | Electric Origin SUVs (BE 6, XEV 9e, XEV 9S) with charging network and Battery-as-a-Service (already significant); NU_IQ platform — new sub-4-metre 'core' SUVs, petrol/diesel and electric (being … |
+| [Mahindra & Mahindra Financial Services Ltd.](companies/M&MFIN.md) | M&MFIN | D 35 | — | 0 | 100 | 6 | 0 | not read |
+| [MACPOWER CNC MACHINES LTD](companies/MACPOWER.md) | MACPOWER | E 8 | — | 25 | — | 0 | 0 | not read |
+| [Bank of Maharashtra](companies/MAHABANK.md) | MAHABANK | C 46 | — | 0 | 100 | 45 | 0 | not read |
+| [MAHAMAYA STEEL INDS LTD](companies/MAHASTEEL.md) | MAHASTEEL | E 6 | — | 0 | — | 0 | 39 | not read |
+| [MAHINDRA LIFESPACE DEVLTD](companies/MAHLIFE.md) | MAHLIFE | E 8 | — | 25 | — | 0 | 0 | not read |
+| [MAHINDRA LOGISTIC LIMITED](companies/MAHLOG.md) | MAHLOG | C 41 | — | 100 | — | 0 | 51 | a new chief executive |
+| [Maharashtra Scooters Ltd.](companies/MAHSCOOTER.md) | MAHSCOOTER | E 5 | — | 0 | — | 16 | 0 | not read |
+| [Maharashtra Seamless Ltd.](companies/MAHSEAMLES.md) | MAHSEAMLES | E 8 | — | 25 | — | 0 | 0 | not read |
+| [MAITHAN ALLOYS LTD](companies/MAITHANALL.md) | MAITHANALL | D 35 | — | 100 | — | 8 | 0 | a new chief executive |
+| [Manappuram Finance Ltd.](companies/MANAPPURAM.md) | MANAPPURAM | C 51 | — | 100 | 100 | 0 | 25 | a new chief executive from outside |
+| [MANGALAM CEMENT LTD](companies/MANGLMCEM.md) | MANGLMCEM | E 13 | — | 25 | — | 16 | 0 | not read |
+| [MAN INDUSTRIES (I) LTD.](companies/MANINDS.md) | MANINDS | E 8 | — | 25 | — | 0 | 0 | not read |
+| [MAN INFRA LTD](companies/MANINFRA.md) | MANINFRA | E 16 | — | 40 | — | 11 | 0 | a new chairman |
+| [MANIPAL HEALTH ENTERPRI L](companies/MANIPALHOS.md) | MANIPALHOS | E 22 | — | 0 | — | 25 | 100 | not read |
+| [Mankind Pharma Ltd.](companies/MANKIND.md) | MANKIND | B 60 | — | 0 | 100 | 45 | 89 | not read |
+| [Manorama Industries Ltd.](companies/MANORAMA.md) | MANORAMA | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [Vedant Fashions Ltd.](companies/MANYAVAR.md) | MANYAVAR | E 25 | — | 25 | — | 14 | 81 | not read |
+| [C.E. Info Systems Ltd.](companies/MAPMYINDIA.md) | MAPMYINDIA | E 12 | — | 0 | — | 0 | 80 | not read |
+| [MARATHON NXTGEN REALT LTD](companies/MARATHON.md) | MARATHON | E 12 | — | 0 | — | 19 | 41 | not read |
+| [Marico Ltd.](companies/MARICO.md) | MARICO | E 14 | — | 0 | — | 45 | 0 | not read |
+| [MARINE ELECTRICAL (I) LTD](companies/MARINE.md) | MARINE | E 17 | — | 25 | — | 30 | 0 | not read |
+| [Marksans Pharma Ltd.](companies/MARKSANS.md) | MARKSANS | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [MARSONS LIMITED](companies/MARSONS.md) | MARSONS | B 59 | — | 0 | 100 | 36 | 100 | not read |
+| [Maruti Suzuki India Ltd.](companies/MARUTI.md) | MARUTI | D 34 | 66 | 0 | 60 | 14 | 0 | VICTORIS SUV (exported as 'Across') (growing fast); New plants at Kharkhoda (second plant) and Hansalpur (fourth plant) (growing fast); industry: A GST reduction revived the Indian car market, led by … |
+| [MAS FINANCIAL SERV LTD](companies/MASFIN.md) | MASFIN | C 44 | — | 0 | 100 | 12 | 50 | not read |
+| [Mastek Ltd.](companies/MASTEK.md) | MASTEK | D 37 | — | 0 | 100 | 14 | 0 | not read |
+| [MAX ESTATES LIMITED](companies/MAXESTATES.md) | MAXESTATES | E 20 | — | 0 | — | 19 | 92 | not read |
+| [Max Healthcare Institute Ltd.](companies/MAXHEALTH.md) | MAXHEALTH | E 11 | — | 0 | — | 0 | 71 | not read |
+| [MAYUR UNIQUOTERS LTD](companies/MAYURUNIQ.md) | MAYURUNIQ | E 1 | — | 0 | — | 0 | 7 | not read |
+| [Mazagoan Dock Shipbuilders Ltd.](companies/MAZDOCK.md) | MAZDOCK | E 11 | — | 0 | — | 0 | 72 | not read |
+| [MADHYA BHARAT AGRO P. LTD](companies/MBAPL.md) | MBAPL | D 31 | — | 0 | — | 70 | 65 | not read |
+| [Multi Commodity Exchange of India Ltd.](companies/MCX.md) | MCX | E 10 | — | 0 | — | 31 | 2 | not read |
+| [Global Health Ltd.](companies/MEDANTA.md) | MEDANTA | E 20 | — | 0 | — | 25 | 86 | not read |
+| [MEDI ASSIST HEALTH SER L](companies/MEDIASSIST.md) | MEDIASSIST | E 14 | — | 0 | — | 0 | 94 | not read |
+| [Medplus Health Services Ltd.](companies/MEDPLUS.md) | MEDPLUS | E 13 | — | 0 | — | 5 | 80 | not read |
+| [Meesho Ltd.](companies/MEESHO.md) | MEESHO | E 24 | — | 0 | — | 31 | 100 | not read |
+| [MENON BEARINGS LIMITED](companies/MENONBE.md) | MENONBE | B+ 70 | 100 | 100 | 100 | 37 | 28 | Alkop: new high-value aluminium parts for John Deere, Honeywell, Eaton, TACO Prestolite and others (growing fast); North America export ramp: Allison Transmission and new Canadian/US accounts … |
+| [METRO BRANDS LIMITED](companies/METROBRAND.md) | METROBRAND | D 32 | — | 50 | — | 12 | 80 | an appointment to the chief executive's seat |
+| [Metropolis Healthcare Ltd.](companies/METROPOLIS.md) | METROPOLIS | D 39 | — | 0 | — | 100 | 62 | not read |
+| [Max Financial Services Ltd.](companies/MFSL.md) | MFSL | E 4 | — | 0 | — | 12 | 0 | not read |
+| [Mahanagar Gas Ltd.](companies/MGL.md) | MGL | C 43 | — | 100 | — | 14 | 39 | a new chief executive from outside |
+| [MAHINDRA HOLIDAYS LTD](companies/MHRIL.md) | MHRIL | E 10 | — | 25 | — | 7 | 0 | not read |
+| [Mishra Dhatu Nigam Ltd.](companies/MIDHANI.md) | MIDHANI | C 41 | — | 0 | 100 | 0 | 54 | not read |
+| [MIDWEST LIMITED](companies/MIDWESTLTD.md) | MIDWESTLTD | E 15 | — | 0 | — | 0 | 100 | not read |
+| [MILKY MIST DAIRY FOOD L](companies/MILKYMIST.md) | MILKYMIST | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Minda Corporation Ltd.](companies/MINDACORP.md) | MINDACORP | C 53 | — | 25 | 100 | 45 | 24 | not read |
+| [MM FORGINGS LTD](companies/MMFL.md) | MMFL | C 46 | — | 25 | 100 | 33 | 0 | not read |
+| [MMTC Ltd.](companies/MMTC.md) | MMTC | E 11 | — | 25 | — | 9 | 3 | not read |
+| [MOIL Ltd.](companies/MOIL.md) | MOIL | D 36 | — | 100 | — | 10 | 0 | a new chief executive from outside |
+| [MOLBIO DIAGNOSTICS LTD](companies/MOLBIO.md) | MOLBIO | E 19 | — | 0 | — | 14 | 100 | not read |
+| [MOLD-TEK PACKAGING LTD](companies/MOLDTKPAC.md) | MOLDTKPAC | E 4 | — | 0 | — | 0 | 27 | not read |
+| [MONARCH NETWORTH CAP LTD](companies/MONARCH.md) | MONARCH | E 0 | — | 0 | — | 0 | 0 | not read |
+| [MOREPEN LAB. LTD](companies/MOREPENLAB.md) | MOREPENLAB | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [MOSCHIP TECHNOLOGIES LTD](companies/MOSCHIP.md) | MOSCHIP | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Samvardhana Motherson International Ltd.](companies/MOTHERSON.md) | MOTHERSON | C 54 | 77 | 0 | 100 | 36 | 0 | Consumer electronics (glass components, GF1–GF3 plants, joint venture with BIEL) (growing fast); Yutaka Giken – new 'Vehicle Systems' vertical (exhaust systems, brake discs) (already significant); … |
+| [Motilal Oswal Financial Services Ltd.](companies/MOTILALOFS.md) | MOTILALOFS | E 10 | — | 0 | — | 32 | 0 | not read |
+| [MOTISONS JEWELLERS LTD](companies/MOTISONS.md) | MOTISONS | C 49 | — | 0 | 100 | 6 | 94 | not read |
+| [MphasiS Ltd.](companies/MPHASIS.md) | MPHASIS | D 40 | — | 0 | 100 | 23 | 0 | not read |
+| [MANIPAL PAYMENT & IDE S L](companies/MPIMANIPAL.md) | MPIMANIPAL | E 18 | — | 0 | — | 11 | 100 | not read |
+| [MPS LIMITED](companies/MPSLTD.md) | MPSLTD | E 13 | — | 40 | — | 0 | 0 | a new chairman |
+| [MRF Ltd.](companies/MRF.md) | MRF | E 6 | — | 0 | — | 19 | 0 | not read |
+| [Mangalore Refinery & Petrochemicals Ltd.](companies/MRPL.md) | MRPL | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [MSP STEEL & POWER LTD.](companies/MSPL.md) | MSPL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [MSTC Ltd.](companies/MSTCLTD.md) | MSTCLTD | E 9 | — | 0 | — | 0 | 62 | not read |
+| [Motherson Sumi Wiring India Ltd.](companies/MSUMI.md) | MSUMI | C 52 | — | 0 | 100 | 22 | 82 | not read |
+| [MTAR Technologies Ltd.](companies/MTARTECH.md) | MTARTECH | E 11 | — | 0 | — | 0 | 75 | not read |
+| [MUFIN GREEN FINANCE LTD](companies/MUFIN.md) | MUFIN | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [MUKAND LTD.](companies/MUKANDLTD.md) | MUKANDLTD | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [Muthoot Finance Ltd.](companies/MUTHOOTFIN.md) | MUTHOOTFIN | C 44 | — | 80 | 100 | 0 | 0 | a new chief executive from inside |
+| [MUTHOOT MICROFIN LIMITED](companies/MUTHOOTMF.md) | MUTHOOTMF | E 14 | — | 0 | — | 0 | 94 | not read |
+| [MV ELECTROSYSTEMS LIMITED](companies/MVELECTRO.md) | MVELECTRO | E 15 | — | 0 | — | 0 | 100 | not read |
+| [NACL INDUSTRIES LIMITED](companies/NACLIND.md) | NACLIND | D 30 | — | 70 | — | 0 | 46 | an open offer for the company's shares |
+| [Nippon Life India Asset Management Ltd.](companies/NAM-INDIA.md) | NAM-INDIA | E 10 | — | 0 | — | 8 | 51 | not read |
+| [NATCO Pharma Ltd.](companies/NATCOPHARM.md) | NATCOPHARM | C 41 | — | 25 | 100 | 16 | 0 | not read |
+| [National Aluminium Co. Ltd.](companies/NATIONALUM.md) | NATIONALUM | E 3 | — | 0 | — | 11 | 0 | not read |
+| [Info Edge (India) Ltd.](companies/NAUKRI.md) | NAUKRI | D 31 | — | 80 | — | 16 | 0 | a new chief executive from inside |
+| [Nava Ltd.](companies/NAVA.md) | NAVA | E 11 | — | 25 | — | 11 | 0 | not read |
+| [Navin Fluorine International Ltd.](companies/NAVINFLUOR.md) | NAVINFLUOR | C 46 | — | 0 | 100 | 45 | 0 | not read |
+| [NAVNEET EDUCATION LTD](companies/NAVNETEDUL.md) | NAVNETEDUL | E 4 | — | 0 | — | 15 | 0 | not read |
+| [Nazara Technologies Ltd.](companies/NAZARA.md) | NAZARA | C 44 | — | 100 | — | 0 | 75 | a new chief executive from outside |
+| [NBCC (India) Ltd.](companies/NBCC.md) | NBCC | D 33 | — | 0 | 100 | 0 | 3 | not read |
+| [NCC Ltd.](companies/NCC.md) | NCC | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [NDR AUTO COMPONENTS LTD](companies/NDRAUTO.md) | NDRAUTO | C 46 | 69 | 25 | 62 | 7 | 71 | Joint venture with DYA (Korea) for complete seats for Kia and Hyundai (announced); NDR Auto Components South plant at Anantapur, for Kia (launched, still small) |
+| [NELCO LTD](companies/NELCO.md) | NELCO | E 13 | — | 40 | — | 0 | 0 | a new chairman |
+| [NEOGEN CHEMICALS LTD.](companies/NEOGEN.md) | NEOGEN | C 42 | — | 0 | 100 | 0 | 63 | not read |
+| [NEPHROCARE HEALTH SERV L](companies/NEPHROPLUS.md) | NEPHROPLUS | E 21 | — | 0 | — | 21 | 100 | not read |
+| [NESCO Ltd.](companies/NESCO.md) | NESCO | E 6 | — | 0 | — | 20 | 0 | not read |
+| [Nestle India Ltd.](companies/NESTLEIND.md) | NESTLEIND | C 46 | 82 | 25 | 100 | 0 | 0 | Premium portfolio (KITKAT Delight, NESCAFÉ Roastery and cans, Pro Plan, NESPRESSO) (already significant); E-commerce and quick-commerce channel (growing fast); industry: The GST change in the second … |
+| [Netweb Technologies India Ltd.](companies/NETWEB.md) | NETWEB | E 14 | — | 0 | — | 0 | 91 | not read |
+| [Network18 Media & Investments Ltd.](companies/NETWORK18.md) | NETWORK18 | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Neuland Laboratories Ltd.](companies/NEULANDLAB.md) | NEULANDLAB | B 62 | 58 | 80 | 100 | 45 | 0 | Commercial CMS (innovator CDMO) molecules becoming the main business (already significant); a new chief executive from inside; industry: The number of synthetic peptide drugs in development has … |
+| [Newgen Software Technologies Ltd.](companies/NEWGEN.md) | NEWGEN | C 52 | — | 80 | 100 | 0 | 52 | a new chief executive from inside |
+| [National Fertilizers Ltd.](companies/NFL.md) | NFL | E 11 | — | 25 | — | 11 | 0 | not read |
+| [NGL FINE CHEM LIMITED](companies/NGLFINE.md) | NGLFINE | C 54 | 92 | 50 | 100 | 16 | 0 | Tarapur greenfield plant (Phase II commissioned September 2026) (launched, still small); European regulated-market registrations (CEPs and ASMFs) (launched, still small); an appointment to the chief … |
+| [Narayana Hrudayalaya Ltd.](companies/NH.md) | NH | E 17 | — | 0 | — | 40 | 35 | not read |
+| [NHPC Ltd.](companies/NHPC.md) | NHPC | E 5 | — | 0 | — | 16 | 0 | not read |
+| [The New India Assurance Company Ltd.](companies/NIACL.md) | NIACL | C 41 | — | 100 | — | 0 | 51 | a new chief executive from outside |
+| [NIBE LIMITED](companies/NIBE.md) | NIBE | B+ 70 | 100 | 100 | 100 | 0 | 100 | Vayuastra loitering munition system (first orders); Suryastra Universal Rocket Launcher System (150 km and 300 km) (first orders); a new chief executive; industry: Government procurement rules favour … |
+| [NIIT LEARNING SYSTEMS LTD](companies/NIITMTS.md) | NIITMTS | E 14 | — | 0 | — | 0 | 91 | not read |
+| [NILKAMAL LIMITED](companies/NILKAMAL.md) | NILKAMAL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [NITCO LIMITED](companies/NITCO.md) | NITCO | E 8 | — | 25 | — | 0 | 0 | not read |
+| [NITIN SPINNERS LIMITED](companies/NITINSPIN.md) | NITINSPIN | E 10 | — | 0 | — | 35 | 0 | not read |
+| [Niva Bupa Health Insurance Company Ltd.](companies/NIVABUPA.md) | NIVABUPA | E 21 | — | 0 | — | 19 | 99 | not read |
+| [NLC India Ltd.](companies/NLCINDIA.md) | NLCINDIA | D 33 | — | 100 | — | 0 | 0 | a new chief executive from outside |
+| [NMDC Ltd.](companies/NMDC.md) | NMDC | E 10 | — | 25 | — | 7 | 0 | not read |
+| [NOCIL LIMITED](companies/NOCIL.md) | NOCIL | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [NORTHERN ARC CAPITAL LTD](companies/NORTHARC.md) | NORTHARC | C 48 | — | 0 | 100 | 0 | 99 | not read |
+| [NETWORK PEOPLE SRV TECH L](companies/NPST.md) | NPST | E 15 | — | 0 | — | 0 | 97 | not read |
+| [NRB BEARING LIMITED](companies/NRBBEARING.md) | NRBBEARING | C 43 | — | 40 | 100 | 14 | 0 | a new chairman |
+| [NALWA SONS INVESTMENT LTD](companies/NSIL.md) | NSIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [NMDC Steel Ltd.](companies/NSLNISP.md) | NSLNISP | E 23 | — | 25 | — | 6 | 88 | not read |
+| [NTPC Ltd.](companies/NTPC.md) | NTPC | D 38 | 39 | 0 | 100 | 0 | 0 | Renewables scale-up through NTPC Green Energy (NGEL) (growing fast); industry: Electricity demand has surged in FY27: generation up about 11% and … |
+| [NTPC Green Energy Ltd.](companies/NTPCGREEN.md) | NTPCGREEN | E 18 | — | 0 | — | 12 | 100 | not read |
+| [NUCLEUS SOFTWARE EXPORTS](companies/NUCLEUS.md) | NUCLEUS | C 45 | 40 | 100 | 36 | 11 | 0 | Doubling of the order book on new customer wins (first orders); a new chief executive |
+| [Nuvama Wealth Management Ltd.](companies/NUVAMA.md) | NUVAMA | E 20 | — | 0 | — | 19 | 92 | not read |
+| [Nuvoco Vistas Corporation Ltd.](companies/NUVOCO.md) | NUVOCO | E 12 | — | 0 | — | 0 | 78 | not read |
+| [FSN E-Commerce Ventures Ltd.](companies/NYKAA.md) | NYKAA | D 25 | — | 0 | — | 45 | 79 | not read |
+| [ORIENTAL AROMATICS LTD](companies/OAL.md) | OAL | D 37 | 52 | 0 | 62 | 0 | 64 | Mahad greenfield specialty aroma ingredients plant (subsidiary, Phase 1) (launched, still small); Hydrogenation plant at Vadodara (Baroda) (growing fast) |
+| [Oberoi Realty Ltd.](companies/OBEROIRLTY.md) | OBEROIRLTY | E 6 | — | 0 | — | 19 | 0 | not read |
+| [Oracle Financial Services Software Ltd.](companies/OFSS.md) | OFSS | D 31 | — | 80 | — | 14 | 0 | a new chief executive from inside |
+| [Oil India Ltd.](companies/OIL.md) | OIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Ola Electric Mobility Ltd.](companies/OLAELEC.md) | OLAELEC | C 51 | — | 25 | 100 | 0 | 98 | not read |
+| [Olectra Greentech Ltd.](companies/OLECTRA.md) | OLECTRA | D 35 | — | 0 | 100 | 7 | 0 | not read |
+| [OMAXE LIMITED](companies/OMAXE.md) | OMAXE | E 8 | — | 25 | — | 0 | 0 | not read |
+| [OMNITECH ENGINEERING LTD](companies/OMNI.md) | OMNI | E 15 | — | 0 | — | 0 | 100 | not read |
+| [ONE POINT ONE SOL LTD](companies/ONEPOINT.md) | ONEPOINT | B 61 | 100 | 50 | 36 | 31 | 63 | Netcom BCC acquisition (Costa Rica, Colombia, Panama) (already significant); ResolX agentic AI platform (Resolution-as-a-Service) (launched, still small); an appointment to the chief executive's seat |
+| [Onesource Specialty Pharma Ltd.](companies/ONESOURCE.md) | ONESOURCE | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Oil & Natural Gas Corporation Ltd.](companies/ONGC.md) | ONGC | C 42 | 21 | 25 | 100 | 14 | 0 | industry: Oil and gas prices have risen sharply on geopolitical tensions. The … |
+| [Optiemus Infracom Ltd.](companies/OPTIEMUS.md) | OPTIEMUS | E 7 | — | 0 | — | 0 | 48 | not read |
+| [ORCHID PHARMA LIMITED](companies/ORCHPHARMA.md) | ORCHPHARMA | C 44 | — | 0 | 100 | 0 | 73 | not read |
+| [Orient Cement Ltd.](companies/ORIENTCEM.md) | ORIENTCEM | E 2 | — | 0 | — | 0 | 13 | not read |
+| [ORIENT ELECTRIC LIMITED](companies/ORIENTELEC.md) | ORIENTELEC | E 16 | — | 25 | — | 0 | 55 | not read |
+| [ORIENT HOTELS LTD](companies/ORIENTHOT.md) | ORIENTHOT | E 13 | — | 0 | — | 45 | 0 | not read |
+| [ORISSA MIN DEV CO LTD](companies/ORISSAMINE.md) | ORISSAMINE | E 13 | — | 40 | — | 0 | 0 | a new chairman |
+| [Orkla India Ltd.](companies/ORKLAINDIA.md) | ORKLAINDIA | E 19 | — | 0 | — | 14 | 100 | not read |
+| [Oswal Pumps Ltd.](companies/OSWALPUMPS.md) | OSWALPUMPS | E 23 | — | 25 | — | 0 | 100 | not read |
+| [PACE DIGITEK LIMITED](companies/PACEDIGITK.md) | PACEDIGITK | E 20 | — | 0 | — | 16 | 100 | not read |
+| [Page Industries Ltd.](companies/PAGEIND.md) | PAGEIND | E 0 | — | 0 | — | 0 | 0 | not read |
+| [PAISALO DIGITAL LIMITED](companies/PAISALO.md) | PAISALO | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [PANACEA BIOTEC LTD](companies/PANACEABIO.md) | PANACEABIO | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [PANAMA PETROCHEM LTD](companies/PANAMAPET.md) | PANAMAPET | E 13 | — | 40 | — | 0 | 0 | a new chairman |
+| [PARAMOUNT COMM LTD](companies/PARACABLES.md) | PARACABLES | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Paradeep Phosphates Ltd.](companies/PARADEEP.md) | PARADEEP | E 17 | — | 0 | — | 16 | 83 | not read |
+| [PARAG MILK FOODS LTD.](companies/PARAGMILK.md) | PARAGMILK | B 57 | 100 | 25 | 60 | 26 | 38 | New Age business: Avvatar whey protein and Pride of Cows (growing fast); Value-added dairy ingredients: milk protein concentrate and lactose (already significant); industry: Regulators are … |
+| [Paras Defence and Space Technologies Ltd.](companies/PARAS.md) | PARAS | C 50 | — | 0 | 100 | 16 | 79 | not read |
+| [Park Medi World Ltd.](companies/PARKHOSPS.md) | PARKHOSPS | E 15 | — | 0 | — | 0 | 100 | not read |
+| [PARKHOTELS](companies/PARKHOTELS.md) | PARKHOTELS | E 25 | — | 25 | — | 8 | 94 | not read |
+| [Patanjali Foods Ltd.](companies/PATANJALI.md) | PATANJALI | E 10 | — | 0 | — | 0 | 67 | not read |
+| [PATEL ENGINEERING LTD.](companies/PATELENG.md) | PATELENG | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [One 97 Communications Ltd.](companies/PAYTM.md) | PAYTM | E 12 | — | 0 | — | 0 | 80 | not read |
+| [PCBL Chemical Ltd.](companies/PCBL.md) | PCBL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [PC Jeweller Ltd.](companies/PCJEWELLER.md) | PCJEWELLER | D 34 | — | 0 | 100 | 0 | 9 | not read |
+| [PDS LIMITED](companies/PDSL.md) | PDSL | E 13 | — | 0 | — | 31 | 24 | not read |
+| [PENNAR INDUSTRIES LTD](companies/PENIND.md) | PENIND | E 6 | — | 0 | — | 19 | 0 | not read |
+| [PURPLE STYLE LABS LIMITED](companies/PERNIASPOP.md) | PERNIASPOP | E 21 | — | 0 | — | 19 | 100 | not read |
+| [Persistent Systems Ltd.](companies/PERSISTENT.md) | PERSISTENT | C 46 | — | 0 | 100 | 45 | 0 | not read |
+| [Petronet LNG Ltd.](companies/PETRONET.md) | PETRONET | C 41 | — | 100 | — | 25 | 0 | a new chief executive from outside |
+| [Power Finance Corporation Ltd.](companies/PFC.md) | PFC | E 11 | — | 25 | — | 8 | 0 | not read |
+| [Pfizer Ltd.](companies/PFIZER.md) | PFIZER | D 37 | — | 0 | 100 | 12 | 0 | not read |
+| [Prime Focus Ltd.](companies/PFOCUS.md) | PFOCUS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [PTC INDIA FIN SERV LTD](companies/PFS.md) | PFS | D 37 | 69 | 40 | 62 | 7 | 0 | Restart of infrastructure lending at scale (growing fast); Renewable energy and energy transition share of the book rising to 45% (already significant); a new chairman |
+| [PG Electroplast Ltd.](companies/PGEL.md) | PGEL | E 6 | — | 0 | — | 21 | 0 | not read |
+| [P&G HYGIENE & HEALTH CARE](companies/PGHH.md) | PGHH | E 11 | — | 25 | — | 10 | 0 | not read |
+| [PROCTER & GAMBLE HEALTH L](companies/PGHL.md) | PGHL | C 41 | — | 40 | 100 | 9 | 0 | a new chairman |
+| [Pearl Global Industries Ltd.](companies/PGIL.md) | PGIL | E 21 | — | 0 | — | 70 | 0 | not read |
+| [Phoenix Mills Ltd.](companies/PHOENIXLTD.md) | PHOENIXLTD | E 9 | — | 0 | — | 31 | 0 | not read |
+| [Piccadily Agro Industries Ltd.](companies/PICCADIL.md) | PICCADIL | E 15 | — | 0 | — | 0 | 97 | not read |
+| [Pidilite Industries Ltd.](companies/PIDILITIND.md) | PIDILITIND | C 43 | 32 | 25 | 76 | 38 | 0 | Projects business reorganised by customer segment (Pidilite Projects Group / Professional Solutions) (growing fast); Haisha Paints (decorative paints for rural and small-town India) (launched, still … |
+| [PI Industries Ltd.](companies/PIIND.md) | PIIND | E 0 | — | 0 | — | 0 | 0 | not read |
+| [PILANI INV & IND COR LTD](companies/PILANIINVS.md) | PILANIINVS | E 5 | — | 0 | — | 0 | 34 | not read |
+| [Pine Labs Ltd.](companies/PINELABS.md) | PINELABS | E 18 | — | 0 | — | 11 | 100 | not read |
+| [Piramal Finance Ltd.](companies/PIRAMALFIN.md) | PIRAMALFIN | E 15 | — | 0 | — | 0 | 100 | not read |
+| [PITTI ENGINEERING LIMITED](companies/PITTIENG.md) | PITTIENG | E 4 | — | 0 | — | 14 | 0 | not read |
+| [PIX TRANSMISSIONS LIMITED](companies/PIXTRANS.md) | PIXTRANS | E 3 | — | 0 | — | 11 | 0 | not read |
+| [Punjab National Bank](companies/PNB.md) | PNB | C 48 | 42 | 0 | 100 | 31 | 0 | Gold loans (mostly agricultural) (growing fast); End-to-end digital lending (growing fast); industry: RBI has turned to raising rates: the repo rate rose 25 basis points … |
+| [PNB Housing Finance Ltd.](companies/PNBHOUSING.md) | PNBHOUSING | C 44 | — | 100 | — | 16 | 42 | a new chief executive from outside |
+| [PNC Infratech Ltd.](companies/PNCINFRA.md) | PNCINFRA | C 46 | — | 60 | 100 | 0 | 30 | a hand-over in the promoter family |
+| [P N Gadgil Jewellers Ltd.](companies/PNGJL.md) | PNGJL | B 57 | — | 25 | 100 | 19 | 98 | not read |
+| [PNGS REVA DIAMOND JEWEL L](companies/PNGSREVA.md) | PNGSREVA | B 58 | 76 | 0 | 100 | 0 | 100 | Company-owned exclusive brand outlets (EBO / COCO stores) (launched, still small); Entry into North India, starting with Jaipur (launched, still small); industry: Customers are moving from plain gold … |
+| [PONDY OXIDES & CHEM LTD](companies/POCL.md) | POCL | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [POKARNA LIMITED](companies/POKARNA.md) | POKARNA | E 6 | — | 0 | — | 0 | 39 | not read |
+| [PB Fintech Ltd.](companies/POLICYBZR.md) | POLICYBZR | E 14 | — | 0 | — | 6 | 79 | not read |
+| [Polycab India Ltd.](companies/POLYCAB.md) | POLYCAB | C 54 | 62 | 0 | 100 | 10 | 62 | Exports push with re-established US distribution (growing fast); BharatNet project execution (EPC) (growing fast); industry: Copper prices are about 40-45% higher than a year ago and are passed … |
+| [Poly Medicure Ltd.](companies/POLYMED.md) | POLYMED | E 4 | — | 0 | — | 14 | 0 | not read |
+| [POLYPLEX CORPORATION LTD](companies/POLYPLEX.md) | POLYPLEX | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Poonawalla Fincorp Ltd.](companies/POONAWALLA.md) | POONAWALLA | C 40 | — | 0 | 100 | 25 | 0 | not read |
+| [Power Grid Corporation of India Ltd.](companies/POWERGRID.md) | POWERGRID | C 41 | 34 | 80 | 60 | 11 | 0 | Record FY27 TBCB project wins (11 projects, about ₹8,107 crore annual tariff) (being built); a new chief executive from inside; industry: Renewable integration is driving a large pipeline of … |
+| [POWERICA LIMITED](companies/POWERICA.md) | POWERICA | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Hitachi Energy India Ltd.](companies/POWERINDIA.md) | POWERINDIA | B 57 | 72 | 0 | 100 | 14 | 69 | Two large domestic HVDC projects moving into execution (Bhadla-Fatehpur and Khavda-Nagpur) (growing fast); Exports at 25-30% of revenue (already significant); industry: Government approvals are … |
+| [Power Mech Projects Ltd.](companies/POWERMECH.md) | POWERMECH | C 43 | — | 0 | 100 | 19 | 32 | not read |
+| [Piramal Pharma Ltd.](companies/PPLPHARMA.md) | PPLPHARMA | C 53 | — | 0 | 100 | 25 | 86 | not read |
+| [PRABHA ENERGY LIMITED](companies/PRABHA.md) | PRABHA | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Praj Industries Ltd.](companies/PRAJIND.md) | PRAJIND | E 0 | — | 0 | — | 0 | 0 | not read |
+| [PRAKASH INDUSTRIES LTD](companies/PRAKASH.md) | PRAKASH | E 8 | — | 25 | — | 0 | 0 | not read |
+| [PRASOL CHEMICALS LIMITED](companies/PRASOLCHEM.md) | PRASOLCHEM | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [PRECISION WIRES INDIA LTD](companies/PRECWIRE.md) | PRECWIRE | E 3 | — | 0 | — | 11 | 0 | not read |
+| [PREMIER EXPLOSIVES LTD](companies/PREMEXPLN.md) | PREMEXPLN | D 29 | — | 70 | — | 0 | 39 | an open offer for the company's shares |
+| [Premier Energies Ltd.](companies/PREMIERENE.md) | PREMIERENE | E 15 | — | 0 | — | 0 | 98 | not read |
+| [Prestige Estates Projects Ltd.](companies/PRESTIGE.md) | PRESTIGE | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Pricol Ltd.](companies/PRICOLLTD.md) | PRICOLLTD | D 40 | — | 0 | 100 | 0 | 44 | not read |
+| [PRINCE PIPES FITTINGS LTD](companies/PRINCEPIPE.md) | PRINCEPIPE | D 27 | — | 50 | — | 0 | 67 | an appointment to the chief executive's seat |
+| [Privi Speciality Chemicals Ltd.](companies/PRIVISCL.md) | PRIVISCL | C 51 | — | 0 | 100 | 45 | 29 | not read |
+| [PROTEAN EGOV TECHNO LTD](companies/PROTEAN.md) | PROTEAN | C 52 | — | 100 | — | 12 | 100 | a new chief executive |
+| [Prism Johnson Ltd.](companies/PRSMJOHNSN.md) | PRSMJOHNSN | E 2 | — | 0 | — | 6 | 0 | not read |
+| [Prudent Corporate Advisory Services Ltd.](companies/PRUDENT.md) | PRUDENT | E 12 | — | 0 | — | 0 | 83 | not read |
+| [PUNJAB & SIND BANK](companies/PSB.md) | PSB | D 39 | — | 25 | 100 | 8 | 0 | not read |
+| [PSP PROJECTS LIMITED](companies/PSPPROJECT.md) | PSPPROJECT | C 47 | — | 50 | 100 | 0 | 47 | an appointment to the chief executive's seat |
+| [PTC India Ltd.](companies/PTC.md) | PTC | E 0 | — | 0 | — | 0 | 0 | not read |
+| [PTC Industries Ltd.](companies/PTCIL.md) | PTCIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Puravankara Ltd.](companies/PURVA.md) | PURVA | E 4 | — | 0 | — | 12 | 0 | not read |
+| [PVR INOX Ltd.](companies/PVRINOX.md) | PVRINOX | E 10 | — | 0 | — | 34 | 0 | not read |
+| [Physicswallah Ltd.](companies/PWL.md) | PWL | E 21 | — | 0 | — | 20 | 100 | not read |
+| [QUALITY POWER ELECTRICAL EQUIPMENTS Ltd.](companies/QPOWER.md) | QPOWER | B 59 | — | 80 | 100 | 0 | 100 | a new chief executive from inside |
+| [QUADRANT FUTURE TEK LTD](companies/QUADFUTURE.md) | QUADFUTURE | D 28 | — | 25 | — | 16 | 100 | not read |
+| [Quess Corp Ltd.](companies/QUESS.md) | QUESS | D 37 | — | 80 | — | 15 | 39 | a new chief executive from inside |
+| [RACL GEARTECH LIMITED](companies/RACLGEAR.md) | RACLGEAR | C 55 | — | 50 | 100 | 0 | 100 | an appointment to the chief executive's seat |
+| [Radico Khaitan Ltd](companies/RADICO.md) | RADICO | E 6 | — | 0 | — | 20 | 0 | not read |
+| [Railtel Corporation Of India Ltd.](companies/RAILTEL.md) | RAILTEL | E 13 | — | 0 | — | 7 | 75 | not read |
+| [Rain Industries Ltd](companies/RAIN.md) | RAIN | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Rainbow Childrens Medicare Ltd.](companies/RAINBOW.md) | RAINBOW | C 45 | — | 100 | — | 0 | 83 | a new chief executive from outside |
+| [RAJRATAN GLOBAL WIRE LTD](companies/RAJRATAN.md) | RAJRATAN | D 40 | — | 50 | 100 | 0 | 0 | an appointment to the chief executive's seat |
+| [Rallis India Ltd.](companies/RALLIS.md) | RALLIS | E 11 | — | 25 | — | 9 | 0 | not read |
+| [The Ramco Cements Ltd.](companies/RAMCOCEM.md) | RAMCOCEM | E 2 | — | 0 | — | 7 | 0 | not read |
+| [RAMCO INDUSTRIES LIMITED](companies/RAMCOIND.md) | RAMCOIND | E 4 | — | 0 | — | 12 | 0 | not read |
+| [RAMCO SYSTEMS LTD.](companies/RAMCOSYS.md) | RAMCOSYS | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [RAMKY INFRA LTD](companies/RAMKY.md) | RAMKY | C 43 | — | 50 | 100 | 11 | 0 | an appointment to the chief executive's seat |
+| [RAM RATNA WIRES LIMITED](companies/RAMRAT.md) | RAMRAT | E 8 | — | 25 | — | 0 | 0 | not read |
+| [RANE HOLDINGS LIMITED](companies/RANEHOLDIN.md) | RANEHOLDIN | E 25 | — | 0 | 67 | 9 | 0 | not read |
+| [Rategain Travel Technologies Ltd.](companies/RATEGAIN.md) | RATEGAIN | C 48 | — | 25 | 100 | 0 | 80 | not read |
+| [Ratnamani Metals & Tubes Ltd.](companies/RATNAMANI.md) | RATNAMANI | E 0 | — | 0 | — | 0 | 0 | not read |
+| [RATNAVEER PRECISION ENG L](companies/RATNAVEER.md) | RATNAVEER | E 23 | — | 0 | — | 30 | 92 | not read |
+| [Raymond Ltd.](companies/RAYMOND.md) | RAYMOND | E 8 | — | 25 | — | 0 | 0 | not read |
+| [Raymond Lifestyle Ltd.](companies/RAYMONDLSL.md) | RAYMONDLSL | C 51 | — | 100 | — | 10 | 98 | a new chief executive from outside |
+| [RAYMOND REALTY LIMITED](companies/RAYMONDREL.md) | RAYMONDREL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Restaurant Brands Asia Ltd.](companies/RBA.md) | RBA | C 51 | — | 100 | — | 22 | 73 | a new controlling owner |
+| [RBL Bank Ltd.](companies/RBLBANK.md) | RBLBANK | B+ 66 | — | 100 | 100 | 45 | 40 | a new controlling owner |
+| [Rashtriya Chemicals & Fertilizers Ltd.](companies/RCF.md) | RCF | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [REC Ltd.](companies/RECLTD.md) | RECLTD | E 10 | — | 25 | — | 7 | 0 | not read |
+| [Redington Ltd.](companies/REDINGTON.md) | REDINGTON | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Redtape Ltd.](companies/REDTAPE.md) | REDTAPE | D 36 | — | 60 | — | 7 | 91 | a hand-over in the promoter family |
+| [Refex Industries Ltd.](companies/REFEX.md) | REFEX | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Relaxo Footwears Ltd.](companies/RELAXO.md) | RELAXO | E 11 | — | 25 | — | 9 | 0 | not read |
+| [Reliance Industries Ltd.](companies/RELIANCE.md) | RELIANCE | C 46 | 69 | 0 | 100 | 13 | 0 | Reliance Consumer Products (FMCG brands: Campa, Independence and others) (growing fast); Jio digital services beyond connectivity (cloud, managed services, IoT, content, technology exports) (growing … |
+| [Religare Enterprises Ltd.](companies/RELIGARE.md) | RELIGARE | D 31 | — | 80 | — | 16 | 0 | a new chief executive from inside |
+| [RELIANCE INFRASTRUCTU LTD](companies/RELINFRA.md) | RELINFRA | D 32 | 21 | 50 | 60 | 13 | 0 | an appointment to the chief executive's seat; industry: The Supreme Court has ordered that the Delhi distributors' … |
+| [RAVINDRA ENERGY LIMITED](companies/RELTD.md) | RELTD | E 3 | — | 0 | — | 11 | 0 | not read |
+| [RENTOMOJO LIMITED](companies/RENTOMOJO.md) | RENTOMOJO | E 19 | — | 0 | — | 14 | 100 | not read |
+| [Shree Renuka Sugars Ltd.](companies/RENUKA.md) | RENUKA | D 36 | — | 100 | — | 10 | 0 | a new chief executive from outside |
+| [REPCO HOME FINANCE LTD](companies/REPCOHOME.md) | REPCOHOME | E 18 | — | 50 | — | 0 | 11 | an appointment to the chief executive's seat |
+| [RESPONSIVE INDUSTRIES LTD](companies/RESPONIND.md) | RESPONIND | E 13 | — | 40 | — | 0 | 0 | a new chairman |
+| [RENAISSANCE GLOBAL LTD](companies/RGL.md) | RGL | C 43 | 100 | 0 | 36 | 16 | 0 | Jean Dousset luxury lab-grown diamond brand and US boutique rollout (growing fast); With Clarity digital-first fine jewellery brand (already significant) |
+| [RHI MAGNESITA INDIA LTD.](companies/RHIM.md) | RHIM | D 37 | — | 100 | — | 11 | 2 | a new chief executive from outside |
+| [RICO AUTO INDUSTRIES LTD](companies/RICOAUTO.md) | RICOAUTO | D 34 | 51 | 25 | 76 | 0 | 0 | Wave of about 55 new single-source programmes for Toyota, BMW and Ford (growing fast); Railways business vertical (launched, still small); industry: Domestic vehicle demand is strong, which … |
+| [RISHABH INSTRUMENTS LTD](companies/RISHABH.md) | RISHABH | D 30 | — | 50 | — | 0 | 92 | an appointment to the chief executive's seat |
+| [RITES Ltd.](companies/RITES.md) | RITES | C 41 | — | 0 | 100 | 0 | 56 | not read |
+| [Ramkrishna Forgings Ltd.](companies/RKFORGE.md) | RKFORGE | C 52 | — | 50 | 100 | 40 | 0 | a promoter's exit |
+| [RANE (MADRAS) LIMITED](companies/RML.md) | RML | D 40 | — | 50 | 100 | 0 | 0 | an appointment to the chief executive's seat |
+| [ROLEX RINGS LIMITED](companies/ROLEXRINGS.md) | ROLEXRINGS | C 49 | — | 0 | 100 | 14 | 78 | not read |
+| [ROSSARI BIOTECH LIMITED](companies/ROSSARI.md) | ROSSARI | C 47 | — | 0 | 100 | 12 | 71 | not read |
+| [ROSSELL TECHSYS LIMITED](companies/ROSSTECH.md) | ROSSTECH | B 62 | — | 50 | 100 | 24 | 100 | an appointment to the chief executive's seat |
+| [Route Mobile Ltd.](companies/ROUTE.md) | ROUTE | D 39 | — | 80 | — | 7 | 72 | a new chief executive from inside |
+| [RAGHAV PRODUCTIVITY ENH L](companies/RPEL.md) | RPEL | E 11 | — | 0 | — | 36 | 0 | not read |
+| [RPG LIFE SCIENCES LTD](companies/RPGLIFE.md) | RPGLIFE | C 51 | — | 100 | 100 | 13 | 0 | a new chief executive |
+| [Reliance Power Ltd.](companies/RPOWER.md) | RPOWER | E 8 | — | 25 | — | 0 | 0 | not read |
+| [RPSG VENTURES LIMITED](companies/RPSGVENT.md) | RPSGVENT | E 14 | — | 0 | — | 17 | 61 | not read |
+| [RASHI PERIPHERALS LIMITED](companies/RPTECH.md) | RPTECH | D 31 | — | 50 | — | 0 | 94 | an appointment to the chief executive's seat |
+| [R R Kabel Ltd.](companies/RRKABEL.md) | RRKABEL | E 14 | — | 0 | — | 0 | 92 | not read |
+| [R SYS INTERNATIONAL LTD](companies/RSYSTEMS.md) | RSYSTEMS | E 18 | — | 40 | — | 16 | 0 | a new chairman |
+| [RattanIndia Enterprises Ltd.](companies/RTNINDIA.md) | RTNINDIA | E 1 | — | 0 | — | 0 | 5 | not read |
+| [RattanIndia Power Ltd.](companies/RTNPOWER.md) | RTNPOWER | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Rubicon Research Ltd.](companies/RUBICON.md) | RUBICON | B 65 | — | 25 | 100 | 45 | 100 | not read |
+| [KEYSTONE REALTORS LIMITED](companies/RUSTOMJEE.md) | RUSTOMJEE | D 32 | — | 50 | — | 8 | 86 | an appointment to the chief executive's seat |
+| [Rail Vikas Nigam Ltd.](companies/RVNL.md) | RVNL | B 56 | — | 100 | 100 | 0 | 62 | a new chief executive from outside |
+| [Saatvik Green Energy Ltd.](companies/SAATVIKGL.md) | SAATVIKGL | D 29 | — | 25 | — | 19 | 100 | not read |
+| [Safari Industries (India) Ltd.](companies/SAFARI.md) | SAFARI | E 18 | — | 25 | — | 0 | 65 | not read |
+| [SAGAR CEMENTS LIMITED](companies/SAGCEM.md) | SAGCEM | E 3 | — | 0 | — | 10 | 0 | not read |
+| [Sagility Ltd.](companies/SAGILITY.md) | SAGILITY | D 29 | — | 25 | — | 19 | 99 | not read |
+| [Steel Authority of India Ltd.](companies/SAIL.md) | SAIL | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [Sai Life Sciences Ltd.](companies/SAILIFE.md) | SAILIFE | B 60 | — | 0 | 100 | 39 | 100 | not read |
+| [SAI PARENTERALS LIMITED](companies/SAIPARENT.md) | SAIPARENT | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [SAKAR HEALTHCARE LIMITED](companies/SAKAR.md) | SAKAR | C 42 | — | 0 | 100 | 0 | 62 | not read |
+| [SAKSOFT LIMITED](companies/SAKSOFT.md) | SAKSOFT | D 31 | 69 | 0 | 62 | 0 | 0 | AI-first delivery and the shift to outcome-based contracts (launched, still small) |
+| [SAMBHV STEEL TUBES LTD](companies/SAMBHV.md) | SAMBHV | D 26 | — | 0 | — | 37 | 100 | not read |
+| [Samhi Hotels Ltd.](companies/SAMHI.md) | SAMHI | E 18 | — | 0 | — | 14 | 92 | not read |
+| [Sammaan Capital Ltd.](companies/SAMMAANCAP.md) | SAMMAANCAP | D 37 | — | 100 | — | 8 | 14 | a new controlling owner |
+| [SANATHAN TEXTILES LIMITED](companies/SANATHAN.md) | SANATHAN | D 36 | — | 0 | — | 70 | 100 | not read |
+| [SANDHAR TECHNOLOGIES LTD](companies/SANDHAR.md) | SANDHAR | C 41 | — | 0 | 100 | 0 | 54 | not read |
+| [Sandur Manganese & Iron Ores Ltd.](companies/SANDUMA.md) | SANDUMA | E 8 | — | 25 | — | 0 | 0 | not read |
+| [SANGAM (INDIA) LTD](companies/SANGAMIND.md) | SANGAMIND | E 11 | — | 0 | — | 36 | 0 | not read |
+| [SANGHVI MOVERS LTD](companies/SANGHVIMOV.md) | SANGHVIMOV | E 20 | — | 50 | — | 12 | 0 | an appointment to the chief executive's seat |
+| [Sanofi India Ltd.](companies/SANOFI.md) | SANOFI | D 38 | — | 0 | 100 | 17 | 0 | not read |
+| [Sanofi Consumer Healthcare India Ltd.](companies/SANOFICONR.md) | SANOFICONR | C 52 | — | 0 | 100 | 14 | 98 | not read |
+| [Sansera Engineering Ltd.](companies/SANSERA.md) | SANSERA | B 58 | — | 0 | 100 | 45 | 79 | not read |
+| [SANSTAR LIMITED](companies/SANSTAR.md) | SANSTAR | E 15 | — | 0 | — | 0 | 97 | not read |
+| [Sapphire Foods India Ltd.](companies/SAPPHIRE.md) | SAPPHIRE | E 16 | — | 0 | — | 15 | 80 | not read |
+| [Sarda Energy and Minerals Ltd.](companies/SARDAEN.md) | SARDAEN | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Saregama India Ltd](companies/SAREGAMA.md) | SAREGAMA | E 8 | — | 25 | — | 0 | 0 | not read |
+| [SASKEN TECHNOLOGIES LTD](companies/SASKEN.md) | SASKEN | E 4 | — | 0 | — | 14 | 0 | not read |
+| [SATIN CREDIT NET LTD](companies/SATIN.md) | SATIN | E 13 | — | 0 | — | 26 | 32 | not read |
+| [SBC EXPORTS LIMITED](companies/SBC.md) | SBC | E 8 | — | 0 | — | 26 | 0 | not read |
+| [SHIVALIK BIMETAL CON. LTD](companies/SBCL.md) | SBCL | E 22 | — | 50 | — | 20 | 0 | an appointment to the chief executive's seat |
+| [SBFC Finance Ltd.](companies/SBFC.md) | SBFC | B 58 | — | 80 | 100 | 0 | 91 | a new chief executive from inside |
+| [SBI Cards and Payment Services Ltd.](companies/SBICARD.md) | SBICARD | C 46 | — | 0 | 100 | 11 | 68 | not read |
+| [SBI FUNDS MANAGEMENT LTD](companies/SBIFUNDS.md) | SBIFUNDS | D 27 | — | 25 | — | 12 | 100 | not read |
+| [SBI Life Insurance Company Ltd.](companies/SBILIFE.md) | SBILIFE | D 39 | 63 | 0 | 36 | 20 | 50 | Guaranteed non-par savings products (growing fast); Non-SBI distribution: other banks, direct and online channels (growing fast) |
+| [State Bank of India](companies/SBIN.md) | SBIN | D 32 | 37 | 25 | 62 | 16 | 0 | Gold loans (personal and agri) growing very fast (growing fast); New YONO digital platform, YONO Bharat and YONO Ji (growing fast) |
+| [Schaeffler India Ltd.](companies/SCHAEFFLER.md) | SCHAEFFLER | D 38 | — | 0 | 100 | 17 | 0 | not read |
+| [Schneider Electric Infrastructure Ltd.](companies/SCHNEIDER.md) | SCHNEIDER | D 33 | — | 0 | 100 | 0 | 2 | not read |
+| [Shipping Corporation of India Ltd.](companies/SCI.md) | SCI | E 8 | — | 25 | — | 0 | 0 | not read |
+| [SHIPPING CORP OF ILA LTD](companies/SCILAL.md) | SCILAL | C 54 | 25 | 100 | 36 | 0 | 95 | a new chief executive |
+| [SEAMEC LIMITED](companies/SEAMECLTD.md) | SEAMECLTD | E 0 | — | 0 | — | 0 | 0 | not read |
+| [SEDEMAC MECHATRONICS LTD](companies/SEDEMAC.md) | SEDEMAC | B 62 | — | 50 | 100 | 25 | 100 | an appointment to the chief executive's seat |
+| [Senco Gold Ltd.](companies/SENCO.md) | SENCO | C 47 | — | 0 | 100 | 0 | 91 | not read |
+| [SENORES PHARMACEUTICALS L](companies/SENORES.md) | SENORES | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [STANDARD ENGNG TCNLGY LTD](companies/SETL.md) | SETL | E 24 | — | 0 | — | 30 | 100 | not read |
+| [Sheela Foam Ltd.](companies/SFL.md) | SFL | E 6 | — | 0 | — | 0 | 43 | not read |
+| [SG FINSERVE LIMITED](companies/SGFIN.md) | SGFIN | B+ 65 | 87 | 100 | 62 | 0 | 100 | Factoring and TReDS (growing fast); Digital merchant lending with BharatPe (launched, still small); a new chief executive |
+| [SG MART LIMITED](companies/SGMART.md) | SGMART | D 32 | — | 50 | — | 0 | 100 | an appointment to the chief executive's seat |
+| [SHADOWFAX TECHNOLOGIES L](companies/SHADOWFAX.md) | SHADOWFAX | D 25 | — | 0 | — | 35 | 100 | not read |
+| [Shaily Engineering Plastics Ltd.](companies/SHAILY.md) | SHAILY | E 10 | — | 0 | — | 34 | 0 | not read |
+| [Shakti Pumps (India) Ltd.](companies/SHAKTIPUMP.md) | SHAKTIPUMP | E 4 | — | 0 | — | 0 | 27 | not read |
+| [SHANTHI GEARS LTD](companies/SHANTIGEAR.md) | SHANTIGEAR | E 12 | — | 25 | — | 14 | 0 | not read |
+| [SHANTI GOLD INTERNATION L](companies/SHANTIGOLD.md) | SHANTIGOLD | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Sharda Cropchem Ltd.](companies/SHARDACROP.md) | SHARDACROP | E 6 | — | 0 | — | 8 | 24 | not read |
+| [SHARDA MOTOR INDS LTD](companies/SHARDAMOTR.md) | SHARDAMOTR | C 52 | — | 25 | 100 | 35 | 32 | not read |
+| [Share India Securities Ltd.](companies/SHAREINDIA.md) | SHAREINDIA | E 4 | — | 0 | — | 14 | 0 | not read |
+| [SHILCHAR TECHNOLOGIES LTD](companies/SHILCTECH.md) | SHILCTECH | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Shilpa Medicare Ltd.](companies/SHILPAMED.md) | SHILPAMED | C 44 | — | 50 | 100 | 13 | 0 | a promoter's exit |
+| [SHIPROCKET LIMITED](companies/SHIPROCKET.md) | SHIPROCKET | E 15 | — | 0 | — | 0 | 100 | not read |
+| [S H KELKAR AND CO. LTD.](companies/SHK.md) | SHK | C 41 | — | 25 | 100 | 0 | 34 | not read |
+| [SHOPPERS STOP LIMITED](companies/SHOPERSTOP.md) | SHOPERSTOP | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [Shree Cement Ltd.](companies/SHREECEM.md) | SHREECEM | E 3 | — | 0 | — | 11 | 0 | not read |
+| [SHREEJI SHIPPING GLOBAL L](companies/SHREEJISPG.md) | SHREEJISPG | D 32 | — | 25 | — | 28 | 100 | not read |
+| [SHRINGAR HOU OF MANGALS L](companies/SHRINGARMS.md) | SHRINGARMS | C 51 | — | 0 | 100 | 11 | 100 | not read |
+| [SPR Auto Technologies Ltd.](companies/SHRIPISTON.md) | SHRIPISTON | C 49 | — | 0 | 100 | 34 | 38 | not read |
+| [Shriram Finance Ltd.](companies/SHRIRAMFIN.md) | SHRIRAMFIN | C 53 | 99 | 80 | 100 | 0 | 0 | New-vehicle financing to retain upgrading customers (growing fast); MSME lending rolled out across India (already significant); a new chief executive from inside; industry: The GST rate cut has … |
+| [SHUKRA MEDTECH LIMITED](companies/SHUKRAMED.md) | SHUKRAMED | B 55 | — | 0 | 100 | 25 | 97 | not read |
+| [Shyam Metalics and Energy Ltd.](companies/SHYAMMETL.md) | SHYAMMETL | E 18 | — | 0 | — | 22 | 77 | not read |
+| [Siemens Ltd.](companies/SIEMENS.md) | SIEMENS | C 45 | 73 | 50 | 76 | 19 | 0 | 9,000 HP electric locomotive project (rolling stock for Indian Railways) (growing fast); Data centres as a customer class for Smart Infrastructure (growing fast); a promoter's exit; industry: … |
+| [SIGMA ADVANCED SYSTEM LTD](companies/SIGMAADV.md) | SIGMAADV | C 44 | — | 40 | 100 | 17 | 0 | a new chairman |
+| [Signatureglobal (India) Ltd.](companies/SIGNATURE.md) | SIGNATURE | E 18 | — | 0 | — | 13 | 92 | not read |
+| [SILVER TOUCH TECHNO LTD](companies/SILVERTUC.md) | SILVERTUC | D 37 | 29 | 0 | 100 | 0 | 0 | Ai4Pharma Tech Ltd (AI compliance software for pharma plants) (first orders); industry: Clients, mainly government, increasingly want AI-enabled platforms … |
+| [SIMPLEX INFRASTRUCTURES L](companies/SIMPLEXINF.md) | SIMPLEXINF | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [SINDHU TRADE LINKS LTD](companies/SINDHUTRAD.md) | SINDHUTRAD | D 33 | — | 100 | — | 0 | 0 | a new chief executive |
+| [SIRCA PAINT INDIA LIMITED](companies/SIRCA.md) | SIRCA | E 14 | — | 0 | — | 14 | 64 | not read |
+| [SIS LIMITED](companies/SIS.md) | SIS | E 24 | — | 50 | — | 0 | 48 | an appointment to the chief executive's seat |
+| [SIYARAM SILK MILLS LTD](companies/SIYSIL.md) | SIYSIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [SJS ENTERPRISES LIMITED](companies/SJS.md) | SJS | C 55 | — | 50 | 100 | 10 | 79 | an appointment to the chief executive's seat |
+| [SJVN Ltd.](companies/SJVN.md) | SJVN | E 11 | — | 25 | — | 8 | 0 | not read |
+| [SKF India Ltd.](companies/SKFINDIA.md) | SKFINDIA | E 11 | — | 25 | — | 10 | 0 | not read |
+| [SKF India (Industrial) Ltd.](companies/SKFINDUS.md) | SKFINDUS | C 41 | — | 80 | — | 0 | 100 | a new chief executive from inside |
+| [Skipper Ltd.](companies/SKIPPER.md) | SKIPPER | C 41 | — | 0 | 100 | 12 | 30 | not read |
+| [SKY GOLD AND DIAMONDS Ltd.](companies/SKYGOLD.md) | SKYGOLD | B 57 | — | 80 | 100 | 11 | 68 | a new chief executive from inside |
+| [SKYWAYS AIR SERVICES LTD](companies/SKYWAYS.md) | SKYWAYS | B+ 69 | 92 | 50 | 100 | 14 | 100 | Pharmaceutical logistics through the Odyssey Logistics acquisition (already significant); Import business (growing fast); an appointment to the chief executive's seat; industry: Freight rates per … |
+| [Smartworks Coworking Spaces Ltd.](companies/SMARTWORKS.md) | SMARTWORKS | E 15 | — | 0 | — | 0 | 100 | not read |
+| [SMC GLOBAL SECURITIES LTD](companies/SMCGLOBAL.md) | SMCGLOBAL | C 42 | 63 | 25 | 60 | 0 | 75 | StoxKart subscription-led discount broking (growing fast); NBFC shift to micro-LAP, gold loans and asset finance (growing fast); industry: Domestic retail participation keeps widening: record demat … |
+| [SML Mahindra Ltd.](companies/SMLMAH.md) | SMLMAH | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [SMS PHARMACEUTICALS LTD.](companies/SMSPHARMA.md) | SMSPHARMA | D 37 | — | 0 | 100 | 15 | 0 | not read |
+| [Sobha Ltd.](companies/SOBHA.md) | SOBHA | E 5 | — | 0 | — | 16 | 0 | not read |
+| [SOLARA ACTIVE PHA SCI LTD](companies/SOLARA.md) | SOLARA | B 59 | — | 100 | 100 | 12 | 56 | a new chief executive |
+| [Solar Industries India Ltd.](companies/SOLARINDS.md) | SOLARINDS | C 53 | 100 | 0 | 100 | 22 | 0 | Defence business reaching scale (already significant); New domestic explosives plants outside Nagpur (growing fast); industry: Higher ammonium nitrate and commodity prices are being passed through … |
+| [SOMANY CERAMICS LIMITED](companies/SOMANYCERA.md) | SOMANYCERA | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Sona BLW Precision Forgings Ltd.](companies/SONACOMS.md) | SONACOMS | A+ 88 | 100 | 0 | 100 | 100 | 77 | EV suspension motors (predictive active suspension) (growing fast); Railway business (acquired) and its new products (already significant); industry: EV demand is accelerating, led by electric two- … |
+| [Sonata Software Ltd.](companies/SONATSOFTW.md) | SONATSOFTW | C 46 | — | 80 | 100 | 6 | 0 | a new chief executive from inside |
+| [SAVITA OIL TECHNOLO. LTD](companies/SOTL.md) | SOTL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [South Indian Bank Ltd.](companies/SOUTHBANK.md) | SOUTHBANK | C 52 | — | 100 | 100 | 19 | 0 | a new chief executive from outside |
+| [S. P. APPARELS LIMITED](companies/SPAL.md) | SPAL | D 28 | — | 50 | — | 20 | 40 | an appointment to the chief executive's seat |
+| [Sun Pharma Advanced Research Company Ltd.](companies/SPARC.md) | SPARC | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [SPECTRUM ELECTRIC IND LTD](companies/SPECTRUM.md) | SPECTRUM | E 15 | — | 0 | — | 0 | 97 | not read |
+| [Supreme Petrochem Ltd.](companies/SPLPETRO.md) | SPLPETRO | E 4 | — | 0 | — | 12 | 0 | not read |
+| [SPORTKING INDIA LIMITED](companies/SPORTKING.md) | SPORTKING | C 41 | — | 100 | — | 26 | 0 | a new chief executive |
+| [SRF Ltd.](companies/SRF.md) | SRF | E 13 | — | 25 | — | 17 | 0 | not read |
+| [SS RETAIL LIMITED](companies/SSRETAIL.md) | SSRETAIL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [STEEL STRIPS WHEELS LTD.](companies/SSWL.md) | SSWL | D 36 | — | 25 | 100 | 0 | 0 | not read |
+| [STALLION IND FLUOROCHEM L](companies/STALLION.md) | STALLION | D 27 | — | 25 | — | 13 | 100 | not read |
+| [Strides Pharma Science Ltd.](companies/STAR.md) | STAR | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Star Cement Ltd.](companies/STARCEMENT.md) | STARCEMENT | D 33 | — | 80 | — | 0 | 47 | a new chief executive from inside |
+| [Star Health and Allied Insurance Company Ltd.](companies/STARHEALTH.md) | STARHEALTH | C 41 | — | 60 | — | 32 | 80 | a hand-over in the promoter family |
+| [STEAMHOUSE INDIA LIMITED](companies/STEAMHOUSE.md) | STEAMHOUSE | E 15 | — | 0 | — | 0 | 100 | not read |
+| [STEELCAST LIMITED](companies/STEELCAS.md) | STEELCAS | E 3 | — | 0 | — | 11 | 0 | not read |
+| [STL NETWORKS LIMITED](companies/STLNETWORK.md) | STLNETWORK | C 48 | — | 100 | — | 0 | 100 | a new chief executive |
+| [Sterlite Technologies Ltd.](companies/STLTECH.md) | STLTECH | E 0 | — | 0 | — | 0 | 0 | not read |
+| [STOVE KRAFT LIMITED](companies/STOVEKRAFT.md) | STOVEKRAFT | E 19 | — | 25 | — | 0 | 74 | not read |
+| [Seshaasai Technologies Ltd.](companies/STYL.md) | STYL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [STYLAM INDUSTRIES LIMITED](companies/STYLAMIND.md) | STYLAMIND | D 28 | — | 70 | — | 17 | 0 | an open offer for the company's shares |
+| [BAAZAR STYLE RETAIL LTD](companies/STYLEBAAZA.md) | STYLEBAAZA | D 39 | — | 40 | — | 36 | 98 | a new chairman |
+| [Styrenix Performance Materials Ltd.](companies/STYRENIX.md) | STYRENIX | D 35 | — | 0 | 100 | 8 | 0 | not read |
+| [Subros Ltd.](companies/SUBROS.md) | SUBROS | E 4 | — | 0 | — | 14 | 0 | not read |
+| [Sudarshan Chemical Industries Ltd.](companies/SUDARSCHEM.md) | SUDARSCHEM | E 6 | — | 0 | — | 21 | 0 | not read |
+| [Sudeep Pharma Ltd.](companies/SUDEEPPHRM.md) | SUDEEPPHRM | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Sumitomo Chemical India Ltd.](companies/SUMICHEM.md) | SUMICHEM | D 39 | — | 80 | — | 8 | 67 | a new chief executive from inside |
+| [SUNDARAM CLAYTON LIMITED](companies/SUNCLAY.md) | SUNCLAY | C 50 | — | 25 | 100 | 0 | 94 | not read |
+| [Sundaram Finance Ltd.](companies/SUNDARMFIN.md) | SUNDARMFIN | D 36 | — | 0 | 100 | 10 | 0 | not read |
+| [SUNDRAM FASTENERS LTD](companies/SUNDRMFAST.md) | SUNDRMFAST | C 45 | — | 50 | 100 | 16 | 0 | an appointment to the chief executive's seat |
+| [SUNDROP BRANDS LIMITED](companies/SUNDROP.md) | SUNDROP | E 19 | — | 50 | — | 8 | 0 | an appointment to the chief executive's seat |
+| [SUNFLAG IRON AND STEEL CO](companies/SUNFLAG.md) | SUNFLAG | D 38 | — | 100 | — | 17 | 0 | a new chief executive |
+| [Sun Pharmaceutical Industries Ltd.](companies/SUNPHARMA.md) | SUNPHARMA | B 56 | 100 | 50 | 62 | 35 | 0 | Acquisition of Organon & Co. (already significant); Biosimilars platform (via Organon) (already significant); a promoter's exit |
+| [Sunteck Realty Ltd.](companies/SUNTECK.md) | SUNTECK | E 6 | — | 0 | — | 20 | 0 | not read |
+| [Sun TV Network Ltd.](companies/SUNTV.md) | SUNTV | E 0 | — | 0 | — | 0 | 0 | not read |
+| [SUPRAJIT ENGINEERING LTD](companies/SUPRAJIT.md) | SUPRAJIT | D 39 | — | 0 | 100 | 20 | 0 | not read |
+| [Supreme Industries Ltd.](companies/SUPREMEIND.md) | SUPREMEIND | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Supriya Lifescience Ltd.](companies/SUPRIYA.md) | SUPRIYA | C 45 | — | 0 | 100 | 0 | 80 | not read |
+| [SURAKSHA DIAGNOSTIC LTD](companies/SURAKSHA.md) | SURAKSHA | C 40 | 55 | 25 | 36 | 0 | 100 | Entry into Jharkhand and Tripura, and build-out in Assam and Bihar (launched, still small); Suraksha Genomics (genetic and molecular testing) (growing fast) |
+| [Surya Roshni Ltd.](companies/SURYAROSNI.md) | SURYAROSNI | E 0 | — | 0 | — | 0 | 0 | not read |
+| [SUVEN LIFE SCIENCES LTD](companies/SUVEN.md) | SUVEN | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Suzlon Energy Ltd.](companies/SUZLON.md) | SUZLON | C 47 | — | 100 | 100 | 0 | 0 | a new chief executive from outside |
+| [Swan Corp Ltd.](companies/SWANCORP.md) | SWANCORP | E 5 | — | 0 | — | 14 | 4 | not read |
+| [SWAN DEFENCE N HEVY IND L](companies/SWANDEF.md) | SWANDEF | E 23 | — | 25 | — | 0 | 100 | not read |
+| [SWARAJ ENGINES LTD](companies/SWARAJENG.md) | SWARAJENG | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [Swiggy Ltd.](companies/SWIGGY.md) | SWIGGY | E 18 | — | 0 | — | 10 | 99 | not read |
+| [Sterling and Wilson Renewable Energy Ltd.](companies/SWSOLAR.md) | SWSOLAR | C 43 | — | 0 | 100 | 0 | 65 | not read |
+| [SYMBIOTEC PHARMALAB LTD](companies/SYMBIOTEC.md) | SYMBIOTEC | B 56 | — | 0 | 100 | 27 | 100 | not read |
+| [SYMPHONY LIMITED](companies/SYMPHONY.md) | SYMPHONY | E 2 | — | 0 | — | 7 | 0 | not read |
+| [SYNCOM FORMU (I) LTD](companies/SYNCOMF.md) | SYNCOMF | D 33 | 18 | 50 | 51 | 26 | 0 | an appointment to the chief executive's seat |
+| [Syngene International Ltd.](companies/SYNGENE.md) | SYNGENE | C 43 | — | 100 | — | 18 | 31 | a new chief executive from outside |
+| [Syrma SGS Technology Ltd.](companies/SYRMA.md) | SYRMA | C 50 | — | 100 | — | 15 | 85 | a new chief executive from outside |
+| [TAJ GVK HOTELS & RESORTS](companies/TAJGVK.md) | TAJGVK | E 0 | — | 0 | — | 0 | 0 | not read |
+| [TALBROS AUTO. COMP. LTD](companies/TALBROAUTO.md) | TALBROAUTO | C 45 | — | 50 | 100 | 17 | 0 | an appointment to the chief executive's seat |
+| [Tanla Platforms Ltd.](companies/TANLA.md) | TANLA | E 0 | — | 0 | — | 0 | 0 | not read |
+| [TARC Ltd.](companies/TARC.md) | TARC | E 14 | — | 0 | — | 9 | 73 | not read |
+| [Transformers And Rectifiers (India) Ltd.](companies/TARIL.md) | TARIL | C 44 | — | 80 | 100 | 0 | 0 | a new chief executive from inside |
+| [TARSONS PRODUCTS LIMITED](companies/TARSONS.md) | TARSONS | B 55 | 94 | 50 | 60 | 0 | 80 | New Panchla and Amta plants (roughly doubling revenue capacity) (growing fast); Export rebound and white-label (ODM) push (growing fast); an appointment to the chief executive's seat; industry: … |
+| [TASTY BITE EATABLES LTD](companies/TASTYBITE.md) | TASTYBITE | E 20 | — | 40 | — | 0 | 45 | a new chairman |
+| [Tata Capital Ltd.](companies/TATACAP.md) | TATACAP | B 63 | 68 | 0 | 100 | 19 | 100 | Re-acceleration of high-margin retail lending (personal, business, microfinance, two-wheeler, affordable housing, vehicle loans) (already significant); Motor finance turnaround (former Tata Motors … |
+| [Tata Chemicals Ltd.](companies/TATACHEM.md) | TATACHEM | E 5 | — | 0 | — | 16 | 0 | not read |
+| [Tata Communications Ltd.](companies/TATACOMM.md) | TATACOMM | D 33 | — | 100 | — | 0 | 0 | a new chief executive from outside |
+| [Tata Consumer Products Ltd.](companies/TATACONSUM.md) | TATACONSUM | E 6 | — | 0 | — | 19 | 0 | not read |
+| [Tata Elxsi Ltd.](companies/TATAELXSI.md) | TATAELXSI | D 39 | — | 25 | 100 | 10 | 0 | not read |
+| [Tata Investment Corporation Ltd.](companies/TATAINVEST.md) | TATAINVEST | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Tata Power Co. Ltd.](companies/TATAPOWER.md) | TATAPOWER | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [Tata Steel Ltd.](companies/TATASTEEL.md) | TATASTEEL | D 26 | 63 | 0 | 36 | 0 | 0 | Kalinganagar cold rolling and galvanising complex (advanced auto grades) (growing fast); Colour-coated steel: Tata Steel Colors and the Colorcoat brand in India (growing fast) |
+| [Tata Technologies Ltd.](companies/TATATECH.md) | TATATECH | D 27 | — | 25 | — | 16 | 93 | not read |
+| [TATVA CHIN PHARM CHEM LTD](companies/TATVA.md) | TATVA | C 48 | — | 25 | 100 | 0 | 77 | not read |
+| [TBO Tek Ltd.](companies/TBOTEK.md) | TBOTEK | E 19 | — | 0 | — | 14 | 96 | not read |
+| [TRIB BHIMJI ZAVERI LTD](companies/TBZ.md) | TBZ | C 47 | — | 100 | 100 | 0 | 3 | a new chief executive |
+| [TRANSPORT CORPN OF INDIA](companies/TCI.md) | TCI | D 35 | — | 100 | — | 6 | 0 | a new chief executive |
+| [TCI EXPRESS LIMITED](companies/TCIEXP.md) | TCIEXP | E 15 | — | 25 | — | 0 | 43 | not read |
+| [TCPL PACKAGING LIMITED](companies/TCPLPACK.md) | TCPLPACK | C 46 | — | 100 | — | 19 | 50 | a new chief executive |
+| [Tata Consultancy Services Ltd.](companies/TCS.md) | TCS | C 50 | 82 | 0 | 100 | 20 | 0 | AI services revenue (AI-led business transformation and AI-led modernisation) (already significant); Salesforce consulting practice (Coastal Cloud and ListEngage acquisitions) (growing fast); … |
+| [TD Power Systems Ltd.](companies/TDPOWERSYS.md) | TDPOWERSYS | C 47 | — | 100 | 100 | 0 | 0 | a new chief executive from outside |
+| [TEAMLEASE SERVICES LTD.](companies/TEAMLEASE.md) | TEAMLEASE | C 51 | 58 | 100 | 60 | 0 | 36 | GCC-led specialised staffing (CapCube full-stack offering and build-operate-transfer model) (growing fast); a new chief executive; industry: Global capability centres keep setting up and hiring in … |
+| [Tech Mahindra Ltd.](companies/TECHM.md) | TECHM | C 52 | 41 | 0 | 100 | 45 | 0 | AI operations and AI-training services inside BPS (growing fast); Aerospace and defence within manufacturing (growing fast); industry: Clients, especially telcos in Europe and Asia, are consolidating … |
+| [TECHNOCRAFT VENTURES LTD](companies/TECHNOCRAF.md) | TECHNOCRAF | E 22 | — | 0 | — | 25 | 100 | not read |
+| [Techno Electric & Engineering Company Ltd.](companies/TECHNOE.md) | TECHNOE | C 45 | — | 0 | 100 | 11 | 60 | not read |
+| [Tega Industries Ltd.](companies/TEGA.md) | TEGA | D 32 | — | 60 | — | 0 | 80 | a hand-over in the promoter family |
+| [Tejas Networks Ltd.](companies/TEJASNET.md) | TEJASNET | D 34 | — | 80 | — | 0 | 47 | a new chief executive from inside |
+| [TEMPSENS INST (INDIA) LTD](companies/TEMPSENS.md) | TEMPSENS | E 19 | — | 0 | — | 13 | 100 | not read |
+| [Tenneco Clean Air India Ltd.](companies/TENNIND.md) | TENNIND | C 52 | — | 0 | 100 | 15 | 100 | not read |
+| [Texmaco Rail & Eng. Ltd.](companies/TEXRAIL.md) | TEXRAIL | E 15 | — | 25 | — | 21 | 0 | not read |
+| [TOURISM FINANCE CORP. OF](companies/TFCILTD.md) | TFCILTD | E 10 | — | 0 | — | 32 | 0 | not read |
+| [Thangamayil Jewellery Ltd.](companies/THANGAMAYL.md) | THANGAMAYL | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [THEJO ENGINEERING LIMITED](companies/THEJO.md) | THEJO | E 19 | — | 40 | — | 19 | 0 | a new chairman |
+| [Leela Palaces Hotels & Resorts Ltd.](companies/THELEELA.md) | THELEELA | D 28 | — | 0 | — | 45 | 100 | not read |
+| [Thermax Ltd.](companies/THERMAX.md) | THERMAX | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Thomas Cook (India) Ltd.](companies/THOMASCOOK.md) | THOMASCOOK | E 5 | — | 0 | — | 17 | 0 | not read |
+| [Thyrocare Technologies Ltd.](companies/THYROCARE.md) | THYROCARE | E 8 | — | 0 | — | 9 | 38 | not read |
+| [Tilaknagar Industries Ltd.](companies/TI.md) | TI | E 8 | — | 25 | — | 0 | 0 | not read |
+| [TECHNOCRAFT IND LTD](companies/TIIL.md) | TIIL | E 4 | — | 0 | — | 15 | 0 | not read |
+| [Tube Investments of India Ltd.](companies/TIINDIA.md) | TIINDIA | C 43 | — | 0 | 100 | 10 | 50 | not read |
+| [TIL LTD](companies/TIL.md) | TIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Time Technoplast Ltd.](companies/TIMETECHNO.md) | TIMETECHNO | E 4 | — | 0 | — | 14 | 0 | not read |
+| [Timken India Ltd.](companies/TIMKEN.md) | TIMKEN | E 4 | — | 0 | — | 14 | 0 | not read |
+| [TINNA RUBBER AND INFR LTD](companies/TINNARUBR.md) | TINNARUBR | B 64 | 100 | 25 | 100 | 0 | 100 | Polymer Composites & Masterbatch (PCMB) – recycled plastics compounding (growing fast); Andhra Pradesh 40-acre integrated rubber and plastics recycling complex (being built); industry: Natural and … |
+| [Tips Music Ltd.](companies/TIPSMUSIC.md) | TIPSMUSIC | E 8 | — | 0 | — | 28 | 0 | not read |
+| [THIRUMALAI CHEMICALS LTD](companies/TIRUMALCHM.md) | TIRUMALCHM | E 16 | — | 50 | — | 0 | 0 | an appointment to the chief executive's seat |
+| [Titagarh Rail Systems Ltd.](companies/TITAGARH.md) | TITAGARH | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Titan Company Ltd.](companies/TITAN.md) | TITAN | C 55 | 49 | 80 | 100 | 22 | 0 | Damas jewellery (Gulf) – 67% acquisition (already significant); Tanishq, Mia and CaratLane stores abroad (North America and the Gulf) (growing fast); a new chief executive from inside; industry: Gold … |
+| [Tamilnad Mercantile Bank Ltd.](companies/TMB.md) | TMB | C 46 | — | 0 | 100 | 0 | 85 | not read |
+| [Tata Motors Ltd.](companies/TMCV.md) | TMCV | C 41 | 45 | 0 | 60 | 0 | 100 | Indonesia order for 70,000 vehicles and the step-up in international business (growing fast); Electric commercial vehicles (Ace Pro EV, Intra EV, electric trucks, e-buses) (growing fast); industry: … |
+| [Tata Motors Passenger Vehicles Ltd.](companies/TMPV.md) | TMPV | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Torrent Pharmaceuticals Ltd.](companies/TORNTPHARM.md) | TORNTPHARM | C 52 | 78 | 0 | 40 | 70 | 0 | Acquisition and merger of J.B. Chemicals & Pharmaceuticals (already significant) |
+| [Torrent Power Ltd.](companies/TORNTPOWER.md) | TORNTPOWER | E 8 | — | 25 | — | 0 | 0 | not read |
+| [Transrail Lighting Ltd.](companies/TRANSRAILL.md) | TRANSRAILL | C 48 | — | 0 | 100 | 0 | 100 | not read |
+| [Travel Food Services Ltd.](companies/TRAVELFOOD.md) | TRAVELFOOD | E 18 | — | 0 | — | 10 | 100 | not read |
+| [Trent Ltd.](companies/TRENT.md) | TRENT | D 38 | 81 | 0 | 36 | 20 | 0 | Emerging categories: beauty and personal care, innerwear, footwear (already significant) |
+| [Trident Ltd.](companies/TRIDENT.md) | TRIDENT | E 13 | — | 25 | — | 16 | 0 | not read |
+| [Triveni Turbine Ltd.](companies/TRITURBINE.md) | TRITURBINE | D 36 | — | 0 | 100 | 9 | 0 | not read |
+| [Triveni Engineering & Industries Ltd.](companies/TRIVENI.md) | TRIVENI | E 25 | — | 60 | — | 17 | 0 | a hand-over in the promoter family |
+| [TRUALT BIOENERGY LIMITED](companies/TRUALT.md) | TRUALT | D 28 | — | 40 | — | 0 | 100 | a new chairman |
+| [TSF Investments Ltd.](companies/TSFINV.md) | TSFINV | E 15 | — | 0 | — | 22 | 54 | not read |
+| [TTK PRESTIGE LTD](companies/TTKPRESTIG.md) | TTKPRESTIG | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Tata Teleservices (Maharashtra) Ltd.](companies/TTML.md) | TTML | E 0 | — | 0 | — | 0 | 0 | not read |
+| [TURTLEMINT FINTECH SOLS L](companies/TURTLEMINT.md) | TURTLEMINT | E 15 | — | 0 | — | 0 | 100 | not read |
+| [TVS HOLDINGS LIMITED](companies/TVSHLTD.md) | TVSHLTD | E 1 | — | 0 | — | 0 | 7 | not read |
+| [TVS Motor Company Ltd.](companies/TVSMOTOR.md) | TVSMOTOR | B 64 | 100 | 80 | 100 | 35 | 0 | International push: Latin America, new African markets and EV exports (growing fast); Electric two-wheelers (iQube and the newer Orbiter) (growing fast); a new chief executive from inside; industry: … |
+| [TVS Supply Chain Solutions Ltd.](companies/TVSSCS.md) | TVSSCS | C 47 | — | 100 | — | 0 | 91 | a new chief executive from outside |
+| [TVS SRICHAKRA LIMITED](companies/TVSSRICHAK.md) | TVSSRICHAK | E 20 | — | 50 | — | 13 | 0 | an appointment to the chief executive's seat |
+| [United Breweries Ltd.](companies/UBL.md) | UBL | E 4 | — | 0 | — | 12 | 0 | not read |
+| [UCO Bank](companies/UCOBANK.md) | UCOBANK | C 48 | — | 80 | 100 | 12 | 0 | a new chief executive from inside |
+| [UJAAS ENERGY LIMITED](companies/UEL.md) | UEL | D 28 | — | 40 | — | 0 | 96 | a new chairman |
+| [UNITED FOODBRANDS LIMITED](companies/UFBL.md) | UFBL | C 46 | — | 100 | — | 5 | 75 | a new chief executive |
+| [UFLEX LIMITED](companies/UFLEX.md) | UFLEX | E 8 | — | 25 | — | 0 | 0 | not read |
+| [Ujjivan Small Finance Bank Ltd.](companies/UJJIVANSFB.md) | UJJIVANSFB | D 36 | — | 80 | — | 0 | 67 | a new chief executive from inside |
+| [UltraTech Cement Ltd.](companies/ULTRACEMCO.md) | ULTRACEMCO | C 54 | 84 | 100 | 60 | 14 | 0 | Ultravolt wires and cables (launched, still small); Cement capacity build-out to about 243 mtpa by FY28 (including Petnikota greenfield in the South) (growing fast); a new chief executive from … |
+| [UNICHEM LABORATORIES LTD](companies/UNICHEMLAB.md) | UNICHEMLAB | D 36 | — | 0 | 100 | 11 | 0 | not read |
+| [UNIMECH AEROSPACE N MFG L](companies/UNIMECH.md) | UNIMECH | C 54 | — | 0 | 100 | 19 | 100 | not read |
+| [Union Bank of India](companies/UNIONBANK.md) | UNIONBANK | C 48 | 41 | 25 | 100 | 25 | 0 | Overseas lending push funded by first US dollar notes and a US$2 billion MTN programme (growing fast); Ecosystem Banking vertical for low-cost deposits (growing fast); industry: System credit growth … |
+| [UNIPARTS INDIA LIMITED](companies/UNIPARTS.md) | UNIPARTS | B 63 | — | 100 | 100 | 12 | 87 | a new chief executive |
+| [United Spirits Ltd.](companies/UNITDSPR.md) | UNITDSPR | E 5 | — | 0 | — | 18 | 0 | not read |
+| [UNIVERSAL CABLES LTD](companies/UNIVCABLES.md) | UNIVCABLES | E 8 | — | 25 | — | 0 | 0 | not read |
+| [UNO Minda Ltd.](companies/UNOMINDA.md) | UNOMINDA | C 44 | — | 0 | 100 | 36 | 0 | not read |
+| [UPL Ltd.](companies/UPL.md) | UPL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Urban Company Ltd.](companies/URBANCO.md) | URBANCO | E 24 | — | 0 | — | 31 | 100 | not read |
+| [Usha Martin Ltd.](companies/USHAMART.md) | USHAMART | E 4 | — | 0 | — | 13 | 0 | not read |
+| [UTI Asset Management Company Ltd.](companies/UTIAMC.md) | UTIAMC | C 40 | — | 80 | — | 11 | 72 | a new chief executive from inside |
+| [UTKARSH SMALL FIN BANK L](companies/UTKARSHBNK.md) | UTKARSHBNK | E 22 | — | 25 | — | 0 | 91 | not read |
+| [Fujiyama Power Systems Ltd.](companies/UTLSOLAR.md) | UTLSOLAR | E 15 | — | 0 | — | 0 | 100 | not read |
+| [V2 Retail Ltd.](companies/V2RETAIL.md) | V2RETAIL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [VADILAL INDUSTRIES LTD](companies/VADILALIND.md) | VADILALIND | E 23 | — | 50 | — | 22 | 0 | an appointment to the chief executive's seat |
+| [Vaibhav Global Ltd.](companies/VAIBHAVGBL.md) | VAIBHAVGBL | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [VEDANTA ALUMINIUM METAL L](companies/VAML.md) | VAML | B 62 | 100 | 0 | 100 | 0 | 100 | Value-added products (billets, automotive alloys) taking over from ingots (already significant); BALCO 435 KTPA smelter expansion (growing fast); industry: The aluminium price on the London Metal … |
+| [Varroc Engineering Ltd.](companies/VARROC.md) | VARROC | C 47 | — | 0 | 100 | 20 | 56 | not read |
+| [Varun Beverages Ltd.](companies/VBL.md) | VBL | D 31 | 53 | 0 | 36 | 8 | 42 | Four new India greenfield plants (Prayagraj, Buxar, Damtal, Meghalaya) (already significant); Snack foods in Africa (PepsiCo snacks in Morocco, Zimbabwe, Zambia) (growing fast) |
+| [Vedanta Ltd.](companies/VEDL.md) | VEDL | D 30 | — | 80 | — | 11 | 0 | a new chief executive from inside |
+| [VEDANTA POWER LIMITED](companies/VEDPOWER.md) | VEDPOWER | E 19 | — | 0 | — | 15 | 100 | not read |
+| [VEEDOL CORPORATION LTD](companies/VEEDOL.md) | VEEDOL | D 38 | — | 100 | — | 16 | 0 | a new chief executive |
+| [VENKY S (INDIA) LIMITED](companies/VENKEYS.md) | VENKEYS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [VENTIVE HOSPITALITY LTD](companies/VENTIVE.md) | VENTIVE | E 15 | — | 0 | — | 0 | 100 | not read |
+| [VENUS PIPES & TUBES LTD](companies/VENUSPIPES.md) | VENUSPIPES | E 15 | — | 0 | — | 9 | 83 | not read |
+| [VENUS REMEDIES LIMITED](companies/VENUSREM.md) | VENUSREM | D 36 | — | 0 | 100 | 11 | 0 | not read |
+| [VERANDA LEARNING SOL LTD](companies/VERANDA.md) | VERANDA | D 26 | — | 40 | — | 0 | 82 | a new chairman |
+| [VESUVIUS INDIA LTD](companies/VESUVIUS.md) | VESUVIUS | D 33 | — | 100 | — | 0 | 0 | a new chief executive |
+| [V-Guard Industries Ltd.](companies/VGUARD.md) | VGUARD | E 3 | — | 0 | — | 9 | 0 | not read |
+| [VIDHI SPCLTY F INGRDNTS L](companies/VIDHIING.md) | VIDHIING | C 46 | 97 | 0 | 62 | 0 | 36 | Higher-value colours in the existing portfolio (drug and cosmetic dyes, fluorescent, solvent and salt-free dyes, co-blended lakes) (growing fast); New Dahej speciality product line (Project 2) (being … |
+| [VIDYA WIRES LIMITED](companies/VIDYAWIRES.md) | VIDYAWIRES | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Vijaya Diagnostic Centre Ltd.](companies/VIJAYA.md) | VIJAYA | D 30 | — | 25 | — | 34 | 78 | not read |
+| [Vikram Solar Ltd.](companies/VIKRAMSOLR.md) | VIKRAMSOLR | C 51 | — | 100 | — | 10 | 100 | a new chief executive from outside |
+| [VIMTA LABS LIMITED](companies/VIMTALABS.md) | VIMTALABS | E 8 | — | 25 | — | 0 | 0 | not read |
+| [VINATI ORGANICS LTD](companies/VINATIORGA.md) | VINATIORGA | D 38 | — | 25 | 100 | 6 | 0 | not read |
+| [VINTAGE COFFEE N BVRGS L](companies/VINCOFE.md) | VINCOFE | E 11 | — | 0 | — | 0 | 72 | not read |
+| [VINDHYA TELELINKS LTD](companies/VINDHYATEL.md) | VINDHYATEL | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [V.I.P. Industries Ltd.](companies/VIPIND.md) | VIPIND | E 23 | — | 70 | — | 0 | 0 | a new co-promoter |
+| [VISHNU CHEMICALS LIMITED](companies/VISHNU.md) | VISHNU | D 37 | — | 0 | 100 | 0 | 28 | not read |
+| [VEDANTA IRON AND STEEL L](companies/VISL.md) | VISL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Viyash Scientific Ltd.](companies/VIYASH.md) | VIYASH | C 52 | — | 100 | 100 | 0 | 36 | a new chief executive from outside |
+| [V-Mart Retail Ltd.](companies/VMART.md) | VMART | D 27 | — | 60 | — | 18 | 10 | a hand-over in the promoter family |
+| [Vishal Mega Mart Ltd.](companies/VMM.md) | VMM | E 15 | — | 0 | — | 0 | 100 | not read |
+| [VEDANTA OIL AND GAS LTD](companies/VOGL.md) | VOGL | E 15 | — | 0 | — | 0 | 100 | not read |
+| [Voltamp Transformers Ltd](companies/VOLTAMP.md) | VOLTAMP | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [Voltas Ltd.](companies/VOLTAS.md) | VOLTAS | D 30 | — | 80 | — | 11 | 0 | a new chief executive from inside |
+| [VRL LOGISTICS LIMITED](companies/VRLLOG.md) | VRLLOG | E 15 | — | 0 | — | 35 | 29 | not read |
+| [VARDHMAN SPC STEEL LTD](companies/VSSL.md) | VSSL | E 1 | — | 0 | — | 0 | 4 | not read |
+| [VST INDUSTRIES LTD](companies/VSTIND.md) | VSTIND | D 37 | — | 100 | — | 13 | 0 | a new chief executive |
+| [VST TILLERS TRACTORS LTD](companies/VSTTILLERS.md) | VSTTILLERS | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Vardhman Textiles Ltd.](companies/VTL.md) | VTL | D 26 | — | 80 | — | 0 | 0 | a new chief executive from inside |
+| [Waaree Energies Ltd.](companies/WAAREEENER.md) | WAAREEENER | C 44 | — | 80 | — | 9 | 99 | a new chief executive from inside |
+| [Waaree Renewable Technologies Ltd.](companies/WAAREERTL.md) | WAAREERTL | E 15 | — | 0 | — | 0 | 97 | not read |
+| [Va Tech Wabag Ltd.](companies/WABAG.md) | WABAG | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Wakefit Innovations Ltd.](companies/WAKEFIT.md) | WAKEFIT | D 26 | — | 25 | — | 10 | 100 | not read |
+| [Websol Energy System Ltd.](companies/WEBELSOLAR.md) | WEBELSOLAR | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Welspun Corp Ltd.](companies/WELCORP.md) | WELCORP | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Welspun Enterprises Ltd.](companies/WELENT.md) | WELENT | D 37 | — | 0 | 100 | 14 | 0 | not read |
+| [Welspun Living Ltd.](companies/WELSPUNLIV.md) | WELSPUNLIV | E 19 | — | 25 | — | 36 | 0 | not read |
+| [WENDT (INDIA) LIMITED](companies/WENDT.md) | WENDT | C 41 | 34 | 100 | 36 | 0 | 0 | Wendt GmbH, Germany – own sales and service subsidiary for Europe (launched, still small); a new chief executive |
+| [Westlife Foodworld Ltd.](companies/WESTLIFE.md) | WESTLIFE | E 8 | — | 25 | — | 0 | 0 | not read |
+| [WeWork India Management Ltd.](companies/WEWORK.md) | WEWORK | E 23 | — | 0 | — | 25 | 100 | not read |
+| [WHEELS INDIA LTD](companies/WHEELS.md) | WHEELS | D 36 | — | 0 | 100 | 9 | 0 | not read |
+| [Whirlpool of India Ltd.](companies/WHIRLPOOL.md) | WHIRLPOOL | E 4 | — | 0 | — | 12 | 0 | not read |
+| [WINDLAS BIOTECH LIMITED](companies/WINDLAS.md) | WINDLAS | C 54 | — | 40 | 100 | 14 | 78 | a new chairman |
+| [WINDSOR MACHINES LIMITED](companies/WINDMACHIN.md) | WINDMACHIN | D 33 | — | 100 | — | 0 | 0 | a new chief executive |
+| [Wipro Ltd.](companies/WIPRO.md) | WIPRO | D 25 | 36 | 0 | 62 | 0 | 0 | HARMAN Digital Transformation Solutions (DTS) acquisition (launched, still small); AI-Native Business & Platforms Unit (first orders) |
+| [Wockhardt Ltd.](companies/WOCKPHARMA.md) | WOCKPHARMA | D 33 | — | 0 | 100 | 0 | 0 | not read |
+| [WONDERLA HOLIDAYS LTD.](companies/WONDERLA.md) | WONDERLA | E 3 | — | 0 | — | 0 | 21 | not read |
+| [WEST COAST PAPER MILLS LT](companies/WSTCSTPAPR.md) | WSTCSTPAPR | E 0 | — | 0 | — | 0 | 0 | not read |
+| [XPRO INDIA LIMITED](companies/XPROINDIA.md) | XPROINDIA | E 20 | — | 50 | — | 11 | 0 | an appointment to the chief executive's seat |
+| [YASHO INDUSTRIES LIMITED](companies/YASHO.md) | YASHO | C 41 | — | 25 | 100 | 14 | 0 | not read |
+| [Yatharth Hospital & Trauma Care Services Ltd.](companies/YATHARTH.md) | YATHARTH | E 14 | — | 0 | — | 0 | 91 | not read |
+| [Yes Bank Ltd.](companies/YESBANK.md) | YESBANK | C 47 | — | 100 | 100 | 0 | 0 | a new chief executive from outside |
+| [Zaggle Prepaid Ocean Services Ltd.](companies/ZAGGLE.md) | ZAGGLE | E 22 | — | 25 | — | 0 | 92 | not read |
+| [Zee Entertainment Enterprises Ltd.](companies/ZEEL.md) | ZEEL | E 0 | — | 0 | — | 0 | 0 | not read |
+| [Zensar Technolgies Ltd.](companies/ZENSARTECH.md) | ZENSARTECH | D 38 | — | 0 | 100 | 17 | 0 | not read |
+| [Zen Technologies Ltd.](companies/ZENTEC.md) | ZENTEC | C 48 | — | 25 | 100 | 24 | 28 | not read |
+| [ZF Commercial Vehicle Control Systems India Ltd.](companies/ZFCVINDIA.md) | ZFCVINDIA | D 38 | — | 25 | 100 | 6 | 0 | not read |
+| [ZOTA HEALTH CARE LIMITED](companies/ZOTA.md) | ZOTA | C 48 | — | 0 | 100 | 17 | 65 | not read |
+| [Zydus Lifesciences Ltd.](companies/ZYDUSLIFE.md) | ZYDUSLIFE | B 63 | — | 0 | 100 | 100 | 0 | not read |
+| [Zydus Wellness Ltd.](companies/ZYDUSWELL.md) | ZYDUSWELL | E 0 | — | 0 | — | 0 | 0 | not read |

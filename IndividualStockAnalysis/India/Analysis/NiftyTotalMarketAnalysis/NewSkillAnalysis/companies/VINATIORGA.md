@@ -1,63 +1,40 @@
 # VINATI ORGANICS LTD (VINATIORGA) — what is new
 
-**Rating: D 25** — something new 43 · new high off a proper base 6 · newer company 0. **A new product selling; a new chief financial officer; a supply shortage.**
+Industry: Specialty Chemicals · rank 529 by market value · sales of the last four quarters ₹2,511 cr (latest quarter +23.6% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Specialty Chemicals · rank 529 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 137 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 3 call transcripts, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 48 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 40 |  |
-| **1. Something new** | **43** | 55% of the rating |
-| **3. New high off a proper base** | **6** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **25 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 48 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 2 call transcripts of the last year speak of new products in 3.5 sentences each on average (score 59).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 9 Nov 2026* — “My first question is about the new product line that we are adding or new products that we are introducing.”
-- *call transcript, 9 Nov 2026* — “talking about three more product areas as a kind of new business, new product, new projects.”
-- *call transcript, 9 Nov 2026* — “Also, if you can talk about the applications of these three new products, ma'am.”
-- *call transcript, 29 May 2026* — “In FY 2026, we incurred approximately INR270 crores in capex, including investments in VOPL towards capacity expansion, new product development and operational scalability.”
-- *call transcript, 29 May 2026* — “The R&D team is currently working on new products, which upon successful trials could form the basis for the next phase of capital investment in the coming quarters.”
-- *call transcript, 29 May 2026* — “First question is in terms of the new products that we are planning to introduce.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +23.6% on a year earlier — the evidence (59) counts 82%.
+Not read.
 
-## 2. A new management — 25 of 100
+**Across the industry** (Specialty Chemicals): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
 
-| What | Who | Seat | Filed | Note | Score |
+## Management
+
+*This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
+
+| What | Who | Seat | Filed | Note | Counts |
 |---|---|---|---|---|---:|
 | a new chief financial officer | Gulshan Kumar Sakhuja | Chief Financial Officer | 5 Nov 2025 |  | 25 |
 
-## 3. New industry conditions — 40 of 100
-
-**The company's own words** — of its 2 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is lower than a year ago (18% against 30%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “This structural stickiness enabled us to defend pricing power without engaging in a race to the bottom.”
-- *annual report, 31 Mar 2026* — “The focus is now on capacity-engineered, hyper-specialised molecular solutions that command strong pricing power, regardless of underlying geopolitical friction.”
-- *annual report, 31 Mar 2026* — “Due to this critical role, the sector enjoys strong pricing power and near-total immunity to the cyclical downturns that impact bulk commodities.”
-
-**Across the industry** (Specialty Chemicals; 36 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 61%; a new technology 0% (score 100).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 28 Jul 2009: 17.4 years ago.
 
-## 5. A new high off a properly formed base — 6 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹1,075.40 on 15 Dec 2026, 34.2% below the 52-week high of ₹1,635.70.
 
@@ -65,5 +42,19 @@ The base: **Flat base** — Flat base forming for 18 sessions; pivot ₹1,187.95
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/VINATIORGA.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **66** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **6** | 30% of the rating |
+| **Rating** | **38 — D** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

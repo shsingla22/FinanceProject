@@ -1,44 +1,36 @@
 # Multi Commodity Exchange of India Ltd. (MCX) — what is new
 
-**Rating: E 10** — something new 0 · new high off a proper base 31 · newer company 2. **Nothing new found.**
+Industry: Exchange and Data Platform · rank — by market value · sales of the last four quarters ₹3,057 cr (latest quarter +113.9% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Exchange and Data Platform · rank — by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** Nothing of this company is on file as text from NSE — no call transcript, presentation, annual report or filing (its filings may go to BSE alone, which could not be read). This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 0 filings with NSE from 15 Dec 2024 to 15 Dec 2026; no call transcript, presentation or annual report (none was filed with NSE as a readable PDF).
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | — |  |
-| **1. Something new** | **0** | 55% of the rating |
-| **3. New high off a proper base** | **31** | 30% of the rating |
-| **2. Newer company** | **2** | 15% of the rating |
-| **Rating** | **10 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** no call transcript, presentation or annual report to read, so this rests on the filings alone.
+## Joint ventures, partnerships and acquisitions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +113.9% on a year earlier — the evidence (0) counts 100%.
+Not read.
 
-## 2. A new management — 0 of 100
+## Industry conditions
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+Not read.
 
-## 3. New industry conditions — — of 100
+## Management
 
-**The company's own words:** nothing to read (no call transcript, presentation or annual report).
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-**Across the industry** (Exchange and Data Platform): fewer than 3 other companies with documents, so no breadth is read.
+No change of owner, chief executive or chief financial officer in that window.
 
-## 4. A newer company — 2 of 100
+## A newer company
 
 Listed on NSE on 9 Mar 2012: 14.8 years ago.
 
-## 5. A new high off a properly formed base — 31 of 100
+## The chart: a new high off a properly formed base?
 
 **A breakout from a base that fails a core rule.** Last close ₹3,963.00 on 15 Dec 2026, 5.2% below the 52-week high of ₹4,178.90.
 
@@ -48,5 +40,19 @@ The breakout was 29 sessions ago; the close is +13.8% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/MCX.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **2** | 15% of the rating |
+| **3. New high off a proper base** | **31** | 30% of the rating |
+| **Rating** | **10 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

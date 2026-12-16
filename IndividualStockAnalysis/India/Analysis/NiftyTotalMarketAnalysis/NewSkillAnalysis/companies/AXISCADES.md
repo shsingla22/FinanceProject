@@ -1,80 +1,61 @@
 # AXISCADES Technologies Ltd. (AXISCADES) — what is new
 
-**Rating: C 40** — something new 74 · new high off a proper base 0 · newer company 0. **A new product selling; a new chief executive.**
+Industry: Aerospace & Defense · rank 647 by market value · sales of the last four quarters ₹831 cr (latest quarter +30.7% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Aerospace & Defense · rank 647 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 252 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 9 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 54 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 100 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **74** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **40 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 54 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 2** (score 60).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 24 Jan 2025 | Press Release | a press release dated January 24, 2025, titled "Mistral Unveils AI Enabled Direct RF family of Products Powered by Altera s latest Agilex 9 FPGAs and SoCs". |
-| 21 Mar 2025 | Press Release | a press release dated March 21, 2025, titled "AXISCADES subsidiary Mistral Unveils DCP1000 Module based on Lattice CertusPro-NX FPGA". |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 6 call transcripts of the last year speak of new products in 0.2 sentences each on average (score 5).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *investor presentation, 13 Aug 2026* — “Your Company is moving with clarity, focus and momentum — the portfolio simplified, the core growth engines strengthened, and new platforms built for the future.”
-- *annual report, 31 Mar 2026* — “It also introduced the intent to move towards non-linear, product-led growth.”
-- *annual report, 31 Mar 2026* — “The third will show how transactions, retained businesses and new Platform accountabilities alter the continuing enterprise.”
-- *annual report, 31 Mar 2026* — “Institutionalising XiDA Inc: Formally launched the US-driven electronics and semiconductor platform to serve as the mirroring vehicle for international M&A and AI-native engineering integration.”
-- *annual report, 31 Mar 2026* — “The stated strategic priority is for India to become a global hub for small satellites while achieving self-reliance in large satellites, with private manufacture of small launch vehicles and public-private partnership models for the larger ones.”
-- *call transcript, 14 Feb 2026* — “Our new infrastructure, the fully operational Devanahalli Aero Land facility and the progressing Devanahalli Atmanirbhar Complex is already acting as a growth multiplier, enabling advanced manufacturing systems integration and new product development for global OEMs.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +30.7% on a year earlier — the evidence (60) counts 91%.
+**Across the industry** (Aerospace & Defense): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
-## 2. A new management — 100 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief executive | Sampath Ravinarayanan | Chairman and Managing Director | 22 Aug 2025 | after Arun Krishnamurthi | 100 |
-| a new chairman | Sampath Ravinarayanan | Chairman | 28 Jan 2025 |  | 40 |
-| a new chief financial officer | Uttam Kumar Bhageria | Chief Financial Officer | 16 Oct 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-Seen leaving the chief executive's seat: Arun Krishnamurthi (2 Jan 2025); Alfonso Martinez Fernandez (22 Aug 2025); Sampath Ravinarayanan (22 Aug 2025); Alfonso Martinez Fernandez (22 Aug 2025).
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 8 Jul 2026 | ownership: stake change no control change | Promoter Jupiter Capital Private Limited sold about 13.21% of the capital in two tranches (2.35% disclosed in July 2026 and 10.86% disclosed in October 2026). Promoter-group holding fell from 58.03% to 44.82%. Jupiter Capital remains the promoter with 39.29%; no new promoter arrived. | not counted |
+| 16 Oct 2026 | CFO: announced, not yet effective | Uttam Kumar Bhageria takes over from Shashidhar SK; Chief Financial Officer (CFO) - Designate; to assume the office of Chief Financial Officer and Key Managerial Personnel (KMP), succeeding the Group Chief Financial Officer (KMP). retirement | 25 |
 
-From the filing of 22 Aug 2025: “om closing hours of August 22, 2025. b. Re-designation of Dr. Sampath Ravinarayanan (DIN: 00208793) as “Chairman and Managing Director” of the Company Pursuant to resignation of Mr. Alfonso Martinez Fernandez, the”
+From the filings: “Jupiter Capital Private Limited, Promoter, sold 10,00,000 shares on June 30, 2026.”
 
-## 3. New industry conditions — 0 of 100
-
-**The company's own words** — of its 6 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is lower than a year ago (3% against 13%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “AXISCADES is positioned at the intersection of global aerospace scarcity and India’s indigenous defence surge.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2025* — “The fast pace of industry change, disruptive technologies, evolving customer needs in changing the operating environment, etc., may lead to a mismatch between the solutions needed by customers and those offered by AXISCADES, which causes slippage in performance.”
-
-**Across the industry** (Aerospace & Defense; 21 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 21 Dec 2000: 26.0 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹1,803.50 on 15 Dec 2026, 23.6% below the 52-week high of ₹2,360.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/AXISCADES.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **66** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **36 — D** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

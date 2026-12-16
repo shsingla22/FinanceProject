@@ -1,65 +1,60 @@
 # Belrise Industries Ltd. (BELRISE) — what is new
 
-**Rating: D 31** — something new 29 · new high off a proper base 0 · newer company 100. **Nothing new found.**
+Industry: Auto Components & Equipments · rank 330 by market value · sales of the last four quarters ₹10,186 cr (latest quarter +16.7% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Auto Components & Equipments · rank 330 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 181 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 33 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 35 |  |
-| **1. Something new** | **29** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **100** | 15% of the rating |
-| **Rating** | **31 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 33 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 2.6 sentences each on average (score 50).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 20 Nov 2026* — “With six OEMs now onboard in our suspension category, we see growing acceptance across the industry, and we remain confident of deepening these relationships while adding new platforms as well as new customers.”
-- *call transcript, 20 Nov 2026* — “These fixtures need to be replaced very frequently, particularly as smartphone manufacturing introduce new models and make changes to their manufacturing processes.”
-- *call transcript, 20 Nov 2026* — “That is what allows us to have a continuity of business over here, because the OEM is not only launching multiple models, but also multiple variants of multiple different models.”
-- *call transcript, 20 Nov 2026* — “OEM commentaries have been pretty strong, and also you seem to have gained market share for multiple new products.”
-- *investor presentation, 13 Nov 2026* — “Creating new verticals Building momentum in Steering Columns (4 customers), High-Tensile Products (6 customers), Suspensions (6 customers) & more”
-- *investor presentation, 13 Nov 2026* — “Members in the New Product Development (NPD) team”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +16.7% on a year earlier — the evidence (50) counts 66%.
+Not read.
 
-## 2. A new management — 0 of 100
+**Across the industry** (Auto Components & Equipments): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+## Management
 
-## 3. New industry conditions — 35 of 100
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 1; a new technology 0 (score 25).
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 23 Dec 2025 | ownership: stake change no control change | Promoter-group entity Sumedh Tools Private Limited sold its entire 6.56% stake through a block deal on 23 December 2025. Promoter holding fell from 73.01% to 66.46%, and later to 61.15% in July 2026 for reasons not stated. The existing promoters still control the company. | not counted |
 
-Its operating margin is 12% against 13% a year ago.
+From the filings: “The aforesaid sale is part of promoter group stake rationalisation and does not result in any change in control or management of the Company.”
 
-On rising selling prices:
-
-- *call transcript, 20 Nov 2026* — “Importantly, the contract also comes with improved commercial terms, including price increases, which further strengthens the economics of the program.”
-- *call transcript, 20 Nov 2026* — “This is an order extension, volume increase, as well as price increase that has been awarded to us.”
-- *annual report, 31 Mar 2026* — “This scale-up was complemented by a favorable shift in product mix toward premium motorcycles and higher-margin four-wheeler components, resulting in improved realizations.”
-
-**Across the industry** (Auto Components & Equipments; 61 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 2%; rising selling prices 25%; a new technology 0% (score 49).
-
-## 4. A newer company — 100 of 100
+## A newer company
 
 Listed on NSE on 28 May 2025: 1.5 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹241.90 on 15 Dec 2026, 9.8% below the 52-week high of ₹268.20.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/BELRISE.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **48 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

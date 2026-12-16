@@ -1,59 +1,41 @@
 # NMDC Ltd. (NMDC) — what is new
 
-**Rating: E 22** — something new 37 · new high off a proper base 7 · newer company 0. **An appointment to the chief executive's seat.**
+Industry: Industrial Minerals · rank 160 by market value · sales of the last four quarters ₹32,387 cr (latest quarter +4.1% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Industrial Minerals · rank 160 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 181 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 3 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 50 |  |
-| 1c. New industry conditions | 27 |  |
-| **1. Something new** | **37** | 55% of the rating |
-| **3. New high off a proper base** | **7** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **22 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 1 call transcript of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *annual report, 31 Mar 2026* — “Development of New Products Geopolymer Bricks from Mine Waste The R&D Centre successfully developed high-strength geopolymer bricks utilizing iron ore tailings, overburden and mine waste.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +4.1% on a year earlier — the evidence (0) counts 38%.
+Not read.
 
-## 2. A new management — 50 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| an appointment to the chief executive's seat | Vishwanath Suresh | Chairman & Managing Director | 7 Jan 2026 | nobody is seen leaving the seat: a new post, or the same person under a new title | 50 |
-| a new chief financial officer | Anurag Kapil | Director (Finance) | 18 Mar 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-From the filing of 7 Jan 2026: “d 07.01.2026 has communicated about the appointment of Shri Vishwanath Suresh, Director (Commercial), NMDC as Chairman & Managing Director, MOIL Limited from the date of his assumption of charge of the post. Accordingl”
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 18 Mar 2026 | CFO: effective | Anurag Kapil takes over from G Anupama (government appointee); Director (Finance) / Chief Financial Officer (CFO) and Key Managerial Person (KMP). interim holder replaced | 25 |
+| 28 Jan 2026 | CFO: effective | Amitava Mukherjee takes over (internal); additional charge of the post of Director (Finance), NMDC Limited. | 25 |
 
-## 3. New industry conditions — 27 of 100
+From the filings: “Accordingly, Shri Anurag Kapil shall be deemed to be Chief Financial Officer (CFO) and Key Managerial Person (KMP) of the Company w.e.f. 31st March 2026 (A/N) for a period of five (5) years or until further orders, whichever is earlier.”
 
-**The company's own words** — of its 1 call transcript of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is lower than a year ago (29% against 31%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On a new technology:
-
-- *annual report, 31 Mar 2025* — “Through the implementation of SAP S/4 HANA under Project Kalpataru, we established a first-of-its-kind ERP platform in the Indian mining industry.”
-
-**Across the industry** (Industrial Minerals; 6 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 33%; a new technology 0% (score 67).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 3 Mar 2008: 18.8 years ago.
 
-## 5. A new high off a properly formed base — 7 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹66.05 on 15 Dec 2026, 32.2% below the 52-week high of ₹97.49.
 
@@ -61,5 +43,19 @@ The base: **Double bottom** — Right side of the W forming for 24 sessions; piv
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/NMDC.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **7** | 30% of the rating |
+| **Rating** | **10 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

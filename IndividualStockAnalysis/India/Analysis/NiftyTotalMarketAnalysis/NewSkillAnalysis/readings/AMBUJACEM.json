@@ -1,0 +1,934 @@
+{
+ "symbol": "AMBUJACEM",
+ "stamp": "b3dbbd348c39f14ae44143f56d9c9b60",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:55:24",
+ "usage": {
+  "input": 169597,
+  "output": 16861,
+  "seconds": 152
+ },
+ "cost_usd": 2.031216,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 39890.0,
+   "sales_prev_ttm_cr": 38856.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 9197.0,
+   "sales_growth_latest_quarter": 0.002397820163487774,
+   "opm_pct": 14.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 125
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842089",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722789",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616176",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520389",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834142",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713511",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled Adani Cement and Coolbrook to deploy world s first commercial RotoDynamic Heater to advance cement decarbonization\".",
+    "doc_id": "106438563",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Adani Cement is the First Indian Cement Company to become a Taskforce on Nature-related Financial Disclosures (TNFD) Adopter\".",
+    "doc_id": "106443381",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Scheme of Arrangement — update on NCLT Order date 31st October 2025: Corrigendum to the Order dated 19th November 2025",
+    "doc_id": "106450987",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Change in Management — changes in Chief Financial Officer (Key Managerial Personnel) of the Company..",
+    "doc_id": "106452226",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106455212",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Revised",
+    "doc_id": "106455233",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Capacity addition — Capacity addition of Clinker Unit in Bhatapara, Chhattisgarh.",
+    "doc_id": "106458447",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Resignation — Resignation of Mr. Navin Malhotra as Chief sales and Marketing Officer, Senior Management Personnel (SMP)of the company w.e.f. December 06, 2025.",
+    "doc_id": "106462494",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Update on ESG Ratings by NSE Sustainability Ratings and Analytics Limited for the Financial year 2025.",
+    "doc_id": "106465341",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Amalgamation/Merger — Approval of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited and Orient Cement Limited with Ambuja Cements Limited",
+    "doc_id": "106474239",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Press Release — Approval of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited and Orient Cement Limited with Ambuja Cements Limited",
+    "doc_id": "106474244",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Capital Market Q&A on - Amalgamation of ACC Limited and Orient Cement Limited with Ambuja Cements Limited",
+    "doc_id": "106474252",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Commissioning of Project",
+    "doc_id": "106499561",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Ambuja Cements Limited has submitted to the Exchange, the unaudited financial results of the Company for the quarter and nine months ended on 31st December 2025.",
+    "doc_id": "106512969",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Ambuja Cements Posts Strong Q3 FY26 Performance\".",
+    "doc_id": "106512977",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106512987",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Cessation — Cessation of Mr. Ajay Kapur as Managing Director of the Company w.e.f. January 31, 2026.",
+    "doc_id": "106512997",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI(LODR) for change in KMP for determining material events.",
+    "doc_id": "106514577",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Resignation — We are Submitting herewith the copy of resignation letter of Mr. Ajay Kapur",
+    "doc_id": "106518113",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — the specimen copy of the notice sent to the shareholders of the Company",
+    "doc_id": "106521786",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Scheme of Arrangement — Sanction of Scheme of Arrangement between Sanghi Industries Limited and Ambuja Cements Limited and their respective shareholders",
+    "doc_id": "106526365",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Scheme of Arrangement — Effectiveness of Scheme of Arrangement between Sanghi Industries Limited and Ambuja Cements Limited and their respective shareholders and fixing of record date",
+    "doc_id": "106556188",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Scheme of Arrangement — Effectiveness of Scheme of Arrangement between Sanghi Industries Limited and Ambuja Cements Limited and their respective shareholders and fixing of record date",
+    "doc_id": "106556193",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — update on ESG Ratings.",
+    "doc_id": "106566380",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "News Verification — The Exchange has sought clarification from Ambuja Cements Limited with respect to recent news item captioned Ambuja Cements-Penna Cement Merger Gets Green Light from NCLT Ahmedabad.. The response from the Company is awaited.",
+    "doc_id": "106574636",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Scheme of Arrangement — Sanction of Scheme of Arrangement between Penna Cement Industries Limited and Ambuja Cements Limited and their respective shareholders.",
+    "doc_id": "106574975",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "News Verification — The Exchange has sought clarification from Ambuja Cements Limited with respect to recent news item captioned Ambuja Cements-Penna Cement Merger Gets Green Light from NCLT Ahmedabad.. The response from the Company is attached.",
+    "doc_id": "106578714",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Ambuja Cements Limited has submitted a disclosure to the Exchange under the SEBI (LODR) Regulations, 2015, with respect to the Scheme of Arrangement involving Sanghi Industries Limited",
+    "doc_id": "106580636",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Scheme of Arrangement — Intimation of Allotment of shares pursuant to the Scheme of Arrangement between Sanghi Industries Limited and Ambuja Cements Limited and their respective shareholders",
+    "doc_id": "106587081",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Scheme of Arrangement — effectiveness of Scheme of Arrangement between Penna Cement Industries Limited (Transferor Company) and Ambuja Cements Limited (Transferee Company) and their respective shareholders.",
+    "doc_id": "106587160",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106587407",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — ' Intimation Regarding Second 100 Days Campaign - ''''Saksham Niveshak'''''.",
+    "doc_id": "106598595",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Ambuja Cements Limited has submitted to the Exchange, the financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106608072",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \" Ambuja Delivered Highest Ever Annual Volume of 73.7 MnT with Annual EBITDA of Rs. 887 PMT \".",
+    "doc_id": "106608082",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Intimation of violation under Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015, as amended ( SEBI PIT Regulations ).",
+    "doc_id": "106611329",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for financial year 2025-26'.",
+    "doc_id": "106649710",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Amalgamation/Merger — receipt of Observation Letters with ''no adverse observations'' from the BSE Limited and ''No Objection'' from The National Stock Exchange of India Limited in relation to the Scheme of Amalgamation of ACC Limited (Amalgamating Company) with Ambuja Cements Limited (Amalgamated Company)",
+    "doc_id": "106655218",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Amalgamation/Merger — Receipt of Observation Letters with \"no adverse objection\" from the BSE Limited and \"no objection\" from the National Stock Exchange of India Limited in relation to the Scheme of Amalgamation of Orient Cement Limited (\"Transferor Company\") with Ambuja Cements Limited (\"Transferee Company\").",
+    "doc_id": "106655223",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation — Resignation of Ms Madhavi Isanaka as Chief Digital Officer (Senior Management Personnel) of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106682222",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106682319",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106686225",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — the update in respect of Scheme of Amalgamation of Orient Cement Limited \"Transferor Company\" with Ambuja Cements Limited \"Transferee Company\".",
+    "doc_id": "106704167",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — the outcome of the Board Meeting held on July 28, 2026, inter alia, approving the Unaudited Financial Results of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106713476",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a media release dated July 28, 2026, titled \"Ambuja Delivers Sustainable Q1 FY'27 Performance Driven by Value-Led Growth and Operational Excellence\".",
+    "doc_id": "106713498",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — the update in respect of Scheme of Amalgamation of ACC Limited \"Amalgamating Company\" with Ambuja Cements Limited \"Amalgamated Company\".",
+    "doc_id": "106716071",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Commissioning of Project'.",
+    "doc_id": "106735446",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — - Commissioning of Projects.",
+    "doc_id": "106803674",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Ambuja Cements Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834118",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Acquisition — acquisition of 26% equity shares of SWE Renewables Limited.",
+    "doc_id": "106834125",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Ambuja Strengthens Trade and Premium Mix in Q2 amid Seasonal & External Headwinds\".",
+    "doc_id": "106834137",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Ambuja Cements Firms Up its Next Growth Phase with Approx 30 MTPA Expansion\".",
+    "doc_id": "106839240",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Adani Cement Flags Off Heavy-Duty Electric Trucks for Clinker & Cement Transport\".",
+    "doc_id": "106864578",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ambuja Cements, the Adani group's cement company, makes and sells grey cement and clinker across India under the Ambuja and ACC brands (with Orient, Sanghi and Penna as acquired assets), plus ready-mix concrete from about 125 plants. It has 113.5 MTPA of cement capacity across 24 integrated plants and 24 grinding units, and sold 16.5 million tonnes in the September 2026 quarter for revenue of ₹9,197 crore. About 74% of volume goes through the trade (dealer) channel and the rest to institutional buyers; premium products are 37% of trade sales and blended cement 82% of volume. By region, management put volume at roughly 30% West, 25% North, 25% East, 10% Central and 10% South.",
+  "new": [
+   {
+    "name": "Next expansion phase: 14 projects adding about 30 MTPA of cement and 10.3 MTPA of clinker",
+    "kind": "capacity",
+    "what": "In October 2026 the company firmed up 14 projects that add 29.7 MTPA of grinding capacity (15.2 West, 11.6 East, 2.9 North) and 10.3 MTPA of clinker (Maratha Line 2, Umrangso in Assam, Mundra), with completions between May 2027 and December 2028. Management says equipment is ordered, a project management consultant is appointed and work is awarded. This reverses the May 2026 stance of pausing new capex; the 155 MTPA goal, which in January 2026 was set for March 2028, is now FY30, with 149 MTPA by FY29.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced on the Q2 FY27 call (29 October 2026) and in a release of 2 November 2026; Maratha Line 2 was already under construction",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 14500,
+     "target": "149 MTPA by FY29 and 155 MTPA by FY30 (the last step by debottlenecking); about 14 months to complete a grinding unit and 18 months for an integrated unit; capex of about ₹7,500 crore a year in FY28 and FY29",
+     "market": null
+    },
+    "numbers_note": "₹14,500 crore is the stated growth capex for the 30 MTPA programme; part of it (Amravati) falls in H2 FY27. The documents give no revenue figure for the new capacity.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "29.7 MTPA is 26% on top of today's 113.5 MTPA. At the roughly 75% utilisation management targets and the H1 FY27 revenue of about ₹5,560 per tonne (₹18,697 crore on 33.6 MnT), that is about 22 MnT or ₹12,000 crore, near a quarter of the enlarged company. This is my arithmetic from stated figures; most units only complete by March to December 2028, and 2-3 MTPA of old capacity may be retired.",
+    "earnings_effect": "Management says the units are mostly brownfield, sit in its highest-EBITDA markets, use clinker it already has, should lower freight by grinding closer to markets and mostly qualify for state incentives. It also expects the capex to be self-funded with no lasting debt. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am happy to share we have 14 expansion projects to add approximately 30 million tons of cement and 10.3 million tons of clinker capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "Coming to your second question about the capex plan, closer to INR14,500 crores will be what we require for this 30 million tons, which has a combination of IUs and GUs."
+     },
+     {
+      "doc": "T1",
+      "quote": "So you're right, by FY29, 149 million metric tons and by FY '30, 155 million metric tons."
+     }
+    ],
+    "watch": "The company runs at only 61-62% utilisation today, its earlier projects ran late by its own admission, and about 20 MTPA is bunched for completion around March-May 2028 in regions where peers are also adding capacity."
+   },
+   {
+    "name": "Entry into Assam and the Northeast",
+    "kind": "geography",
+    "what": "The company won a limestone block in Assam and signed an agreement with the state government; management called it a completely new territory. The plan is a 4 MTPA clinker line at Umrangso and two 2.9 MTPA grinding units at Rangia and Hojai, all due by December 2028. In January 2026 management said land was secured and site work had started.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement with the Assam government disclosed on the January 2026 call; projects firmed up in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "4.0 MTPA clinker at Umrangso and 2.9 MTPA grinding each at Rangia and Hojai, completion by December 2028",
+     "market": null
+    },
+    "numbers_note": "Management declined to give the Assam capex separately; it is inside the ₹14,500 crore programme.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "5.8 MTPA of grinding is about 4% of the 149 MTPA planned for FY29, and it is due only in December 2028, so three years out it would have about one year of ramp-up. The documents give no revenue or volume target for it.",
+    "earnings_effect": "Management says Northeast projects get a higher degree of state incentives than elsewhere and calls the region one with huge potential; no margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "as you know, that we have won a limestone block in Assam. Again, that's a completely new territory for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the East cluster, we are adding capacities at Rangia and Hojai in Assam 2.9 million tons each,"
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, when it comes to Northeast, you will have a little higher degree of incentives, and so is when it comes to UP."
+     }
+    ],
+    "watch": "It is a greenfield project in a market the company has not served, the latest-dated of the 14 projects, and the documents give no cost or demand figures for it."
+   },
+   {
+    "name": "First-wave capacity commissioned and ramping in FY27 (about 10 MTPA)",
+    "kind": "capacity",
+    "what": "In Q2 FY27 the company commissioned 4.6 MTPA: Dahej (1.2), a new greenfield unit at Salai Banwa in Uttar Pradesh (2.4) and Kalamboli (1.0). Bathinda (1.2) and Jodhpur Penna (2.0) have stabilised, and Warisaliganj in Bihar (2.4) is due in H2 FY27, taking capacity from 109 to about 119 MTPA by March 2027. Clinker lines at Bhatapara and Jodhpur also came on stream.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Trial runs began in Q1 FY27; commercial production of 4.6 MTPA in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "119 MTPA by March 2027; exit FY27 utilisation closer to 75% against 61-62% in Q2; H2 FY27 volume growth in high single digits, ahead of the industry",
+     "market": null
+    },
+    "numbers_note": "FY27 capex guidance of ₹6,500-7,000 crore covers these projects and other spending; it is not split out.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "10.2 MTPA is about 9% of the 119 MTPA expected by March 2027. With company utilisation at 61-62%, the new units partly replace longer-haul supply from older plants, so the net addition to sales may be smaller.",
+    "earnings_effect": "Management expects lower freight (primary lead fell from 265 km to 254 km and should fall further), efficient-cost production and state incentives from these units; no figure is given for them alone.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During second quarter, we commissioned 4.6 million tons of capacity across Dahej, Salai Banwa and Kalamboli."
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition, the 2.4 million tons capacity at Warisaliganj in Bihar will be commissioned in second half of FY27."
+     }
+    ],
+    "watch": "Volume was down 4% in H1 FY27 and some high-cost older units are temporarily shut, so the promised H2 growth and 75% utilisation still have to be shown."
+   },
+   {
+    "name": "Captive green power build-out and sale of surplus power",
+    "kind": "business_line",
+    "what": "Renewable capacity has reached 973 MW (up about 500 MW in a year) and waste-heat recovery 228 MW. Because some plants are not yet connected to the grid, surplus green power is being sold outside, bringing about ₹136 crore in Q2 FY27 and ₹140 crore in Q1, booked as other operating income. Fly ash sales add about ₹25 crore a quarter, and the two together contributed about ₹97 per tonne of EBITDA in Q2 against total EBITDA of ₹770 per tonne.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Power sales were first described on the January 2026 call; about ₹70 crore in Q4 FY26",
+    "numbers": {
+     "revenue_cr": 136,
+     "revenue_period": "Q2 FY27 (quarter ended September 2026)",
+     "share_of_sales_pct": 1.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Renewable capacity of 1,122 MW and waste-heat recovery of 376 MW, with a 60% green power share, by FY28; not more than 10% of green power to be sold, the rest consumed in-house",
+     "market": null
+    },
+    "numbers_note": "The 1.5% share is ₹136 crore over Q2 revenue of ₹9,197 crore. The 61% green share reported for Q2 counts power consumed plus power sold; Q1's 34% was consumption only (48% on the same basis).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Sales were ₹136 crore in a quarter of ₹9,197 crore, and management intends to consume the power itself and sell no more than 10%, so outside sales should shrink, not grow.",
+    "earnings_effect": "Operating cost on power sold is about 5% of its revenue, so it is nearly all profit. Used in-house it replaces grid power costing ₹7-8 a unit; net power cost was ₹4.8 a unit in Q2 FY27 against ₹6 a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The revenue coming from the green power sales is closer to INR136 crores for the second quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Green power share stood at 61%, while the net power cost was INR4.8 per unit compared with this INR6 per unit in Q2 of FY26 and INR4.3 per unit in Q1 of FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "So let us say that at any stage, not more than 10% will be used for selling and rest we will be actually consuming for our own requirement."
+     }
+    ],
+    "watch": "Power and fly ash sales supplied roughly an eighth of Q2 EBITDA per tonne, and that income will move into lower cost only once plants are connected to the grid, which management says takes two to three more quarters."
+   },
+   {
+    "name": "One Cement Platform: merging ACC and Orient Cement into Ambuja",
+    "kind": "acquisition",
+    "what": "The board approved merging the listed subsidiaries ACC and Orient Cement into Ambuja on 22 December 2025, with 328 Ambuja shares issued for every 100 ACC shares. Exchange clearances came in June 2026 and shareholders approved in September 2026; final tribunal approval is pending, with completion expected in FY27. Sanghi (March 2026) and Penna (April 2026) have already been merged.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 22 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Completion within FY27, subject to tribunal approval; margin improvement of at least ₹100 per tonne",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "ACC and Orient are already consolidated in Ambuja's reported sales, so the merger adds no new revenue; its effect is on cost, tax and the share of profit going to minority holders.",
+    "earnings_effect": "The company says the merger should improve margin by at least ₹100 per tonne through simpler network, branding and sales-promotion spends, and be EPS accretive, partly through tax shields from Penna and Sanghi losses.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "This will help to optimise costs and improve margin by at least Rs. 100 PMT."
+     },
+     {
+      "doc": "T1",
+      "quote": "Subject to the requisite regulatory, statutory and NCLT approvals, we expect completion of the mergers within this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition, to simplify the corporate structure, the proposed merger is expected to be earnings per share accretive."
+     }
+    ],
+    "watch": "Final tribunal sanction is still awaited, and the ₹100 per tonne saving is a company estimate not yet visible in results."
+   },
+   {
+    "name": "Heavy-duty electric trucks for clinker and cement haulage",
+    "kind": "technology",
+    "what": "The company flagged off its first electric trucks at the Sanghi plant in November 2026. It plans 410 by March 2027 and more than 2,000 by 2030 to carry 10% of road volume, powered by its own renewable energy.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First deployment on 18 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "410 EV trucks by March 2027; 10% of road logistics volume through 2,000+ EV trucks by 2030",
+     "market": null
+    },
+    "numbers_note": "The October 2026 presentation gives a different figure of 150 EV trucks by end of December 2027; the November release and the Q2 call say about 400-410 by March 2027.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a logistics cost measure and produces no revenue of its own.",
+    "earnings_effect": "Management lists it among its freight-saving measures (freight is about ₹1,290 per tonne); no saving is quantified.",
+    "evidence": [
+     {
+      "doc": "F052",
+      "quote": "Adani Cement to deploy 410 EV trucks by March 2027 as 1st Phase plan for cement & clinker"
+     },
+     {
+      "doc": "T1",
+      "quote": "I'm expecting almost 400 electric vehicles, which will start operating by March of '27."
+     }
+    ],
+    "watch": "No cost or saving per tonne is disclosed, and the fleet-size targets differ between documents."
+   },
+   {
+    "name": "RotoDynamic Heater kiln electrification with Coolbrook",
+    "kind": "technology",
+    "what": "The company signed a delivery agreement with Coolbrook of Finland to install what it calls the world's first commercial RotoDynamic Heater at its Boyareddypalli plant in Andhra Pradesh. The unit uses renewable electricity to supply kiln heat, and the release expects about 60,000 tonnes of CO2 a year to be avoided.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement announced 12 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Alternative fuel share of 30% and green power share of 60% by FY28, as stated in the release",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a process technology at one plant and produces no revenue of its own.",
+    "earnings_effect": "Not stated; management says it will help raise use of alternative fuels, where the thermal substitution rate is only about 7%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we have been the first in the universe in terms of the commercial scale installation of Coolbrooks RDH, which is RotoDynamic Heater technology for the kiln electrification."
+     }
+    ],
+    "watch": "It is a first-of-its-kind installation with no cost, timing or savings disclosed, and it was not mentioned on the two latest calls."
+   },
+   {
+    "name": "Ready-mix concrete growth",
+    "kind": "business_line",
+    "what": "The existing ready-mix business sold 1.07 million cubic metres in Q2 FY27, up 19% on a year earlier, from about 125 plants (119 in June 2026). Management expects growth to accelerate.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "An existing business; the 19% growth is for Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 19,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect the pace of growth in the ready-mix concrete business to accelerate in the coming quarters.",
+     "market": null
+    },
+    "numbers_note": "The 19% is volume growth, not revenue growth. The documents give no ready-mix revenue; they give EBITDA of about ₹33 crore in Q1 FY27 and about ₹300 crore for FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Revenue is not disclosed. Q1 EBITDA of about ₹33 crore at the roughly 7% margin discussed implies quarterly revenue near ₹470 crore, about 5% of sales, but that is an inference, not a stated figure.",
+    "earnings_effect": "The margin is about 7%, well below the cement business, and an analyst noted it had fallen from 14-15% in FY26; management gave no specific reason.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our ready-mix concrete business achieved quarterly volume of 1.07 million cubic meters, up 19% Y-on-Y with current network of almost 125 plants."
+     }
+    ],
+    "watch": "Margins halved in FY27 without a clear explanation, so faster growth here may dilute overall margin."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-22",
+    "kind": "acquisition",
+    "with": "ACC Limited and Orient Cement Limited (listed subsidiaries)",
+    "what": "Schemes to merge both subsidiaries into Ambuja, approved by the board, stock exchanges and shareholders; final tribunal sanction pending.",
+    "opens": "A single listed cement company with one network, one balance sheet and no minority leakage at ACC and Orient.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "The merger will create a Pan-India Cement Powerhouse."
+   },
+   {
+    "date": "2026-03-12",
+    "kind": "acquisition",
+    "with": "Sanghi Industries Limited",
+    "what": "Merger of Sanghi into Ambuja became effective, with an appointed date of 1 April 2024.",
+    "opens": "Full ownership of the Sanghi clinker and marine base in Gujarat, and use of its tax losses.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "Accordingly, the Scheme has become effective today, i.e. March 12, 2026"
+   },
+   {
+    "date": "2026-04-10",
+    "kind": "acquisition",
+    "with": "Penna Cement Industries Limited",
+    "what": "Merger of Penna into Ambuja became effective, with an appointed date of 16 August 2024.",
+    "opens": "Full integration of Penna's southern plants and the Jodhpur unit, and use of its tax losses.",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Accordingly, the Scheme has become effective today, i.e. April 10, 2026"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Adani group thermal power plants",
+    "what": "Long-term agreement for fly ash supply, moved by dedicated rail rakes.",
+    "opens": "Low-cost fly ash for a higher blended-cement share, plus fly ash to sell outside (about ₹25 crore in Q2 FY27).",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "For right now, for example, 20 million tons of fly ash is what I have tied up with the group thermal power plants."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of Assam",
+    "what": "Agreement to set up a 4 MTPA clinker line in Assam.",
+    "opens": "Entry into Assam and the Northeast, a territory new to the company.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we have entered into agreement with the government in terms of setting up another 1 line of 4 million tons in Assam"
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "technology_tie_up",
+    "with": "Coolbrook",
+    "what": "Delivery agreement for a commercial RotoDynamic Heater at the Boyareddypalli plant.",
+    "opens": "Electrified kiln heat run on renewable power, to cut fuel emissions.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we have been the first in the universe in terms of the commercial scale installation of Coolbrooks RDH, which is RotoDynamic Heater technology for the kiln electrification."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "acquisition",
+    "with": "SWE Renewables Limited",
+    "what": "Acquisition of a 26% equity stake; the filing text gives no further detail or value.",
+    "opens": "Not stated in the documents.",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "acquisition of 26% equity shares of SWE Renewables Limited."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Loesche",
+    "what": "Debottlenecking work on about four existing assets, expected to complete in four to five months from October 2026.",
+    "opens": "Extra capacity from existing plants at low capex, part of the path from 149 to 155 MTPA.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we are already working with Loesche, and those are progressing very well."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "CONCOR",
+    "what": "Tie-up for bulk and container rail movement of cement.",
+    "opens": "Bulk cement terminals in place of some grinding units, which management said could lower capex.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Good thing is railways have also come out with the bulk movement discount policies, our tie-up with CONCOR."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "IIT Bombay and the Government of Sweden",
+    "what": "Pilot carbon capture unit.",
+    "opens": "Early work on carbon capture; no commercial terms stated.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Additionally, the Indo-Swedish carbon capture unit pilot project in partnership with IIT Bombay and the Government of Sweden is already in the process."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has pushed up imported fuel, diesel and packing-bag costs; management puts the hit at about ₹228 per tonne in Q2 FY27, and spot imported fuel is far above the blended cost it booked.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The total cost stood at INR4,410 per metric ton. However, if I exclude the impact of geopolitical conflict, it comes to around INR4,182 per ton on a normalized basis."
+   },
+   {
+    "condition": "Cement prices have started to rise after a flat monsoon quarter at ₹255 a bag, and management expects further hikes as the industry passes on costs.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Meanwhile, we have seen a good traction this month where we already have realized INR10 per bag."
+   },
+   {
+    "condition": "A deficient monsoon has led several states to declare drought, which management says may slow construction with a lag.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And you are right, the states have actually declared drought."
+   },
+   {
+    "condition": "Governments are promoting blended and green cement, which suits a company with tied-up fly ash and an 82% blended share.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "many of the governments now are actually promoting blended cement"
+   },
+   {
+    "condition": "GST on cement was cut from 28% to 18%.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "GST: Reduced from 28% to 18% on cement, supporting affordability and demand"
+   }
+  ],
+  "summary": "Little here is new in kind: Ambuja is a large cement maker adding more cement capacity, and nearly everything else is a cost or structure measure. The biggest new step is the ₹14,500 crore, 30 MTPA expansion firmed up in October 2026, which reverses the capex pause of May 2026 and includes entry into Assam, a territory new to the company. On my arithmetic from stated figures it could add around a fifth to a quarter to volume once ramped, but most of it completes only in 2028. About 10 MTPA from the first wave is being commissioned in FY27, and the ACC and Orient mergers, due this financial year, are expected by the company to add at least ₹100 per tonne of margin without adding any sales. The one new revenue stream, surplus green power and fly ash sales of about ₹160 crore a quarter, is small and meant to shrink as the power is used in-house, though it supplied about ₹97 of the ₹770 EBITDA per tonne in Q2 FY27. Today's numbers are weak: Q2 revenue was flat, EBITDA per tonne fell from ₹1,061 to ₹770, utilisation was 61-62% and the acquired Penna and Sanghi plants ran near 50%. Still unproven are the promised H2 volume growth, the cost targets of ₹4,250 per tonne for FY27 and ₹4,000 for FY28 (the earlier ₹3,650 goal has been dropped), and on-time execution after earlier project delays.",
+  "nothing_new_because": null
+ }
+}

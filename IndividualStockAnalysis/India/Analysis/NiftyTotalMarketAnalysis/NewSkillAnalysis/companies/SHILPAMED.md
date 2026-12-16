@@ -1,76 +1,42 @@
 # Shilpa Medicare Ltd. (SHILPAMED) — what is new
 
-**Rating: D 38** — something new 62 · new high off a proper base 13 · newer company 0. **A new product selling; an appointment to the chief executive's seat.**
+Industry: Pharmaceuticals · rank 376 by market value · sales of the last four quarters ₹1,842 cr (latest quarter +43.0% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Pharmaceuticals · rank 376 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 188 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 81 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 50 |  |
-| 1c. New industry conditions | 8 |  |
-| **1. Something new** | **62** | 55% of the rating |
-| **3. New high off a proper base** | **13** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **38 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 81 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 3** (score 75).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 3 Apr 2025 | General Updates | Launch of 2nd NDA Bortezomib for injection3.5mg/1.4ml in US |
-| 9 Aug 2025 | Product launch | announces the approval of Nor Ursodeoxycholic Acid Tablets 500 mg for the treatment of Non-Alcoholic Fatty Liver Disease in India |
-| 17 Nov 2025 | General Updates | Shilpa announces the launch of NODUCATM for the first time in India to treat metabolic dysfunction associated fatty liver disease (MAFLD) |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 6.4 sentences each on average (score 81).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *call transcript, 11 Nov 2026* — “It has now been a year since launch, and we have had 0 recalls on the product, and we have seen some excellent results in patients.”
-- *call transcript, 11 Nov 2026* — “Three important upcoming launches, Enzalutamide, Abraxane and the Rotigotine patch, are on track for FY '28, and we remain confident that with the launch of all these 3 products, we can have good growth.”
-- *call transcript, 11 Nov 2026* — “My first question is on the newly launched Shilpa CDMO platform.”
-- *call transcript, 11 Nov 2026* — “FDA, I think we have already mentioned in my previous calls also that for anything on the U.S., we are currently getting it manufactured majorly at contract manufacturing sites, because every year, we will have hardly 2 to 3 U.S. new products for registration batches or for”
-- *investor presentation, 5 Nov 2026* — “▪ New oncology block expansion on track for completion by end-FY27, enabling new product launches”
-- *investor presentation, 5 Nov 2026* — “EU/EMEA GCC & ROW MFDS Canada Australia China PMDA Japan Russia NZ New product introduction and increase in geographical coverage reflected in 292 DMF filings with major regulatory authorities Added 9 New DMF filings across markets in 1HFY27”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +43.0% on a year earlier — the evidence (81) counts 100%.
+**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
 
-## 2. A new management — 50 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| an appointment to the chief executive's seat | Uday N. Harle | Chief Executive Officer | 3 Aug 2026 | nobody is seen leaving the seat: a new post, or the same person under a new title | 50 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-Seen leaving the chief executive's seat: Uday N. Harle (3 Aug 2026).
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 13 Aug 2025 | ownership: promoter exit | Two promoter-group members, Suraj Kumar Inani and Priya Inani, holding 4.09% together, asked to be reclassified as public shareholders. The exchange register shows promoter holding falling from 44.23% to 40.13% by 31 December 2025. No shares were sold and nobody arrived. | 50 |
 
-From the filing of 3 Aug 2026: “gulations, 2015, we wish to inform that Dr. Uday N. Harle has been appointed as the Chief Executive Officer (CEO) - Shilpa Biologicals Private Limited, a Wholly Owned Subsidiary of Shilpa”
+From the filings: “This is to inform you that in compliance of Regulation 31A(8)(c) of SEBI (LODR) Regulations, 2015 and amendment(s) thereto, we wish to inform you that the Company has made an application on 13th August, 2025 , for approval of BSE Limited (BSE) and National Stock Exchange (NSE) for reclassification from “Promoter Group” category to "Public” category in respect of the following Promoters of the Company:”
 
-## 3. New industry conditions — 8 of 100
-
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is lower than a year ago (27% against 29%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On a supply shortage:
-
-- *call transcript, 26 May 2026* — “Albumin, everyone knows it's a very good and decent opportunity, and there is always scarcity in the market.”
-- *call transcript, 19 Nov 2025* — “So to tell you, yes, there are shortages in market, but there is a severe competition for me-too generics in European market.”
-
-On rising selling prices:
-
-- *call transcript, 26 May 2026* — “And on second question on the raw material and solvent availability, yes, we don't see any major challenges on that, but only the prices have gone up significantly.”
-
-**Across the industry** (Pharmaceuticals; 80 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 3 Dec 2009: 17.0 years ago.
 
-## 5. A new high off a properly formed base — 13 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹977.20 on 15 Dec 2026, 10.8% below the 52-week high of ₹1,095.00.
 
@@ -78,5 +44,19 @@ The base: **Double bottom** — Right side of the W forming for 51 sessions; piv
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/SHILPAMED.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 50 | a promoter's exit |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **72** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **13** | 30% of the rating |
+| **Rating** | **44 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

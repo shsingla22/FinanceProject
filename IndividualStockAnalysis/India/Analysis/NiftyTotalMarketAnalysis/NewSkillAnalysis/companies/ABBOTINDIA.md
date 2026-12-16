@@ -1,44 +1,38 @@
 # Abbott India Ltd. (ABBOTINDIA) — what is new
 
-**Rating: E 12** — something new 12 · new high off a proper base 17 · newer company 0. **Nothing new found.**
+Industry: Pharmaceuticals · rank — by market value · sales of the last four quarters ₹7,199 cr (latest quarter +11.0% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Pharmaceuticals · rank — by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** Nothing of this company is on file as text from NSE — no call transcript, presentation, annual report or filing (its filings may go to BSE alone, which could not be read). This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 0 filings with NSE from 15 Dec 2024 to 15 Dec 2026; no call transcript, presentation or annual report (none was filed with NSE as a readable PDF).
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 20 |  |
-| **1. Something new** | **12** | 55% of the rating |
-| **3. New high off a proper base** | **17** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **12 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** no call transcript, presentation or annual report to read, so this rests on the filings alone.
+## Joint ventures, partnerships and acquisitions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +11.0% on a year earlier — the evidence (0) counts 52%.
+Not read.
 
-## 2. A new management — 0 of 100
+## Industry conditions
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+Not read.
 
-## 3. New industry conditions — 20 of 100
+**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
 
-**The company's own words:** nothing to read (no call transcript, presentation or annual report).
+## Management
 
-**Across the industry** (Pharmaceuticals; 81 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 4. A newer company — 0 of 100
+No change of owner, chief executive or chief financial officer in that window.
+
+## A newer company
 
 Listed on NSE on 8 Jan 2010: 16.9 years ago.
 
-## 5. A new high off a properly formed base — 17 of 100
+## The chart: a new high off a properly formed base?
 
 **A breakout from a base that fails a core rule.** Last close ₹27,005.00 on 15 Dec 2026, 7.7% below the 52-week high of ₹29,250.00.
 
@@ -48,5 +42,19 @@ The breakout was 28 sessions ago; the close is +1.7% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/ABBOTINDIA.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **17** | 30% of the rating |
+| **Rating** | **38 — D** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

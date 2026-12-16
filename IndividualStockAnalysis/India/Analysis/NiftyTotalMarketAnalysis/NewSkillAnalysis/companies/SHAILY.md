@@ -1,70 +1,38 @@
 # Shaily Engineering Plastics Ltd. (SHAILY) — what is new
 
-**Rating: E 23** — something new 23 · new high off a proper base 34 · newer company 0. **Nothing new found.**
+Industry: Plastic Products - Consumer · rank 469 by market value · sales of the last four quarters ₹1,088 cr (latest quarter +24.5% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Plastic Products - Consumer · rank 469 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 133 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 38 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **23** | 55% of the rating |
-| **3. New high off a proper base** | **34** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **23 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 38 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 1** (score 45).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 20 May 2026 | Press Release | a press release dated May 20, 2026, titled " Shaily Engineering Plastics Limited Announces Regulatory Approval & Launch of Customer Combination Product Incorporating its ShailyPen Neo Device Technology ". |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 1.8 sentences each on average (score 40).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *call transcript, 6 Nov 2026* — “During the quarter, we received business confirmation for a new product from an existing customer and for higher volumes of an existing product from another customer.”
-- *call transcript, 6 Nov 2026* — “But the early launch was with the purpose that if there is interest in the product, which through the 3 exhibitions that happened in October, we know there is a lot of interest in the product.”
-- *call transcript, 6 Nov 2026* — “So what you do is you participate on a new molecule.”
-- *call transcript, 6 Nov 2026* — “When you participate on a new molecule, you're entering at about Phase II, Phase III of the customer.”
-- *investor presentation, 29 Oct 2026* — “New product from an existing home furnishing customer”
-- *call transcript, 17 Aug 2026* — “In addition, we have also signed 2 new platform projects, further strengthening our long-term product pipeline.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +24.5% on a year earlier — the evidence (45) counts 84%.
+## Management
 
-## 2. A new management — 0 of 100
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 24 Jun 2026 | ownership: stake change no control change | Promoter-group member Vanita L Nagda sold her entire 2.27% holding in the open market, disclosed on 24 June 2026. Promoter-group holding fell from 43.4% to 41.09%. No new promoter arrived and the remaining promoter group still controls the company. | not counted |
 
-## 3. New industry conditions — 0 of 100
-
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is 30% against 31% a year ago.
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “Moving from manufacturing to technology platforms will enable the following to transpire: ownership of intellectual property, higher margins derived from pricing power, stronger customer stickiness and a participation in innovation cycles (not just production cycles).”
-- *annual report, 31 Mar 2026* — “Moving from manufacturing to technology platforms delivers four outcomes: ownership of intellectual property, higher margins through pricing power, stronger customer retention, and participation in the innovation cycle rather than only the production cycle.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “Increasing the digitalisation of manufacturing and business processes creates an exposure to cyber incidents and technology disruption.”
-- *annual report, 31 Mar 2026* — “Continuous upgradation and adoption of new technology for better productivity and yield.”
-- *annual report, 31 Mar 2025* — “The rising number of surgical procedures, including cardiac, orthopaedic, neurological, and others globally, is expected to contribute to market expansion The growing initiatives by various major companies and healthcare agencies operating in the market to raise awareness regarding these novel therapies and treatment options among patients are further supporting the increasing product demand The key manufacturers …”
-
-**Across the industry** (Plastic Products - Consumer; 3 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 4 Apr 2022 — but its shares were already trading (on BSE, or on NSE without a listing) when the price history on file begins, in January 2020. An older listing, of a date not on file: not counted as newer.
 
-## 5. A new high off a properly formed base — 34 of 100
+## The chart: a new high off a properly formed base?
 
 **Above an older breakout, at a new high.** Last close ₹3,538.60 on 15 Dec 2026, 2.1% below the 52-week high of ₹3,615.20 — at a new high.
 
@@ -74,5 +42,19 @@ The breakout was 157 sessions ago; the close is +41.3% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/SHAILY.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **34** | 30% of the rating |
+| **Rating** | **10 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

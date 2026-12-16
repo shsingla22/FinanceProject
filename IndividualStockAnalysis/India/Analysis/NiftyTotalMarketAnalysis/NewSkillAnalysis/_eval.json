@@ -13,90 +13,71 @@
   "ok": true
  },
  "N3": {
-  "launches": 1135,
-  "faults": [],
+  "quotes": 61,
+  "not_found": [],
+  "n_not_found": 0,
+  "not_in_reading": [],
   "ok": true
  },
  "N4": {
-  "sentences": 48617,
-  "documents": 8818,
-  "not_in_document": [],
-  "n_missing": 0,
-  "no_document": [],
+  "faults": [],
+  "figures_not_matched": 0,
   "ok": true
  },
  "N5": {
-  "documents": 21245,
-  "count_faults": [],
-  "talk_faults": [],
+  "covered": 752,
+  "with_a_change": 279,
+  "skill_run": "2026-11-26",
+  "faults": [],
   "ok": true
  },
  "N6": {
-  "moves": 3140,
-  "quote_faults": [],
-  "n_quote_faults": 0,
-  "new_chiefs": 214,
-  "unsupported": [],
-  "ok": true
- },
- "N7": {
   "with_listing_date": 1254,
   "counted_from_an_earlier_first_day": 14,
   "older_than_the_price_history": 55,
   "faults": [],
   "ok": true
  },
- "N8": {
+ "N7": {
   "checked": 1254,
   "faults": [],
   "n_faults": 0,
   "ok": true
  },
- "N9": {
+ "N8": {
   "as_of": "2026-12-15",
   "chart_scan": "2026-12-15",
   "earnings_scan_price_day": "2026-12-15",
-  "filings_to": "2026-12-16",
   "ok": true
  },
+ "N9": {
+  "read": 2,
+  "not_read": 1252,
+  "failed_last_try": [],
+  "older_than_their_documents": 0,
+  "input_tokens_millions": 0.2,
+  "output_tokens_millions": 0.0
+ },
  "N10": {
-  "listed_by_them": 157,
-  "found_as_new_chief": 81,
-  "found_as_appointment": 23,
-  "found_other_person": 26,
-  "not_found": 27
+  "things_with_a_stated_share": 3,
+  "above_their_band": 0,
+  "examples": []
  },
  "N11": {
-  "product": {
-   "labelled": 30,
-   "still_kept": 29,
-   "right": 22,
-   "precision": 0.759
-  },
-  "price": {
-   "labelled": 30,
-   "still_kept": 30,
-   "right": 22,
-   "precision": 0.733
-  },
-  "shortage": {
-   "labelled": 30,
-   "still_kept": 30,
-   "right": 21,
-   "precision": 0.7
-  },
-  "share": {
-   "labelled": 20,
-   "still_kept": 20,
-   "right": 16,
-   "precision": 0.8
-  },
-  "technology": {
-   "labelled": 20,
-   "still_kept": 20,
-   "right": 14,
-   "precision": 0.7
-  }
+  "sona_blw_robotics": true,
+  "parag_milk_avvatar_pride_of_cows": true,
+  "calls_dwell_on_peptides": 28,
+  "of_them_read": 0,
+  "with_a_peptide_thing": 0,
+  "read_without_one": [],
+  "peptide_theme_companies": 0
+ },
+ "tally": {
+  "kept_new": 12,
+  "kept_orders": 10,
+  "kept_partnerships": 5,
+  "kept_industry": 10,
+  "exact": 60
  },
  "hard_failures": []
 }

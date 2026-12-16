@@ -1,72 +1,61 @@
 # Bandhan Bank Ltd. (BANDHANBNK) — what is new
 
-**Rating: E 13** — something new 10 · new high off a proper base 0 · newer company 54. **Nothing new found.**
+Industry: Private Sector Bank · rank 287 by market value · sales of the last four quarters ₹22,244 cr (latest quarter +7.5% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Private Sector Bank · rank 287 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 288 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 16 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **10** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **54** | 15% of the rating |
-| **Rating** | **13 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 16 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 4 call transcripts of the last year speak of new products in 1.5 sentences each on average (score 36).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 3 Nov 2026* — “And we are making some new products also for Gen Z and the affluent segment.”
-- *call transcript, 3 Nov 2026* — “New forex products have been launched, and new wholesale products are being introduced.”
-- *call transcript, 3 Nov 2026* — “We are increasingly focused on fee income in wholesale, rather than just interest income, and are launching products to support that.”
-- *call transcript, 27 Jul 2026* — “Completely, I can say a new model has been put into place with a lot of guardrails and also new credit underwriting system.”
-- *call transcript, 27 Jul 2026* — “So as I explained that given that last 3 years, we have invested on multiple other technology front in terms of building some of the new products for wholesale, retail, housing and also improving our governance standard in terms of getting some of these product monitoring and other tools.”
-- *call transcript, 5 May 2026* — “We are also broad basing and introducing more products within the table of current accounts and savings that will help us in terms of improving the CASA further.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +7.5% on a year earlier — the evidence (36) counts 45%.
+Not read.
 
-## 2. A new management — 0 of 100
+**Across the industry** (Private Sector Bank): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+## Management
 
-Seen leaving the chief executive's seat: Lake City (25 Nov 2025); Partha Pratim Sengupta (29 Jun 2026).
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 0 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 15 May 2026 | ownership: stake change no control change | Promoter Bandhan Financial Holdings Limited sold 2.06% of the capital in the open market, disclosed on 15 May 2026, and held 37.93% afterwards. The promoter-group holding fell from 40.29% to 37.0% over the year. No promoter arrived or left. | not counted |
+| 29 Jun 2026 | CFO: effective | Vinay Jain takes over from Rajeev Mantri (internal); Chief Financial Officer ('CFO') and Key Managerial Personnel ('KMP'). resignation | 25 |
 
-**The company's own words** — of its 4 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “In this regard, please note that the Board, at its meeting held today, has approved the appointment of Mr. Vi nay Jain, as the (Interim) CFO and KMP of the Bank, effective September 26, 2026, till March 31, 2027.”
 
-Its operating margin is 2% against -7% a year ago.
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “The West Asia war has disrupted global energy supplies and have resulted in higher price rise across crude and gas segments.”
-- *annual report, 31 Mar 2026* — “Potential threats Spill-overs from external sectors- The West Asia war has disrupted global energy supplies and have resulted in heightened price rise across crude and gas segments.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “Technological disruption, evolving customer expectations and regulatory intensification are reshaping the contours of banking.”
-- *annual report, 31 Mar 2026* — “Disruptive Technologies – The rapid evolution of AI and Machine Learning (‘ML’) is fundamentally altering the financial services landscape, posing a significant threat to traditional banking.”
-- *annual report, 31 Mar 2026* — “A range of factors influences this adjustment, including changes in climate-related policies and regulations, the emergence of newer technologies, shifting sentiments and behaviour of customers.”
-
-**Across the industry** (Private Sector Bank; 18 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 54 of 100
+## A newer company
 
 Listed on NSE on 27 Mar 2018: 8.7 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹154.60 on 15 Dec 2026, 30.0% below the 52-week high of ₹220.76.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/BANDHANBNK.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **66** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **54** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **45 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

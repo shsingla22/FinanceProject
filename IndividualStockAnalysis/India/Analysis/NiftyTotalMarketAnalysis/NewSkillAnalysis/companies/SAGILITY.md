@@ -1,67 +1,41 @@
 # Sagility Ltd. (SAGILITY) — what is new
 
-**Rating: D 34** — something new 25 · new high off a proper base 19 · newer company 99. **A new chief financial officer.**
+Industry: IT Enabled Services · rank 361 by market value · sales of the last four quarters ₹7,990 cr (latest quarter +22.6% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: IT Enabled Services · rank 361 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 200 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 9 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 30 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 4 |  |
-| **1. Something new** | **25** | 55% of the rating |
-| **3. New high off a proper base** | **19** | 30% of the rating |
-| **2. Newer company** | **99** | 15% of the rating |
-| **Rating** | **34 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 30 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 1.6 sentences each on average (score 38).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 15 May 2026* — “Lastly, CMS launched what's called ACCESS Model, which is advancing chronic care with effective, scalable solutions.”
-- *call transcript, 15 May 2026* — “This quarter, we also launched a brand evolution.”
-- *call transcript, 2 Apr 2026* — “Today this is something that we have launched as a productised offering and we are ready for next open enrolment which is the next season coming up in 2026.”
-- *call transcript, 2 Apr 2026* — “And then third, our new services, new offerings, some examples of what's in the works right now.”
-- *call transcript, 2 Apr 2026* — “It's a new offering that we are now going to the Sagility book of business and expect a lot of success there.”
-- *annual report, 31 Mar 2026* — “Anchored in decades of deep domain expertise, powered by scalable technology and AI, and built on trusted collaboration, the new brand reinforces greater clarity, confidence and credibility in the market.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +22.6% on a year earlier — the evidence (38) counts 79%.
+Not read.
 
-## 2. A new management — 25 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief financial officer | Srinivas Rathnam Mattapalli | Chief Financial Officer | 14 Feb 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-Seen leaving the chief executive's seat: Gopalan (3 Nov 2025); Gopalan (1 Oct 2026).
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 19 Nov 2026 | ownership: stake change no control change | Promoter Sagility B.V. sold 11.96% of the capital in the open market, disclosed on 19 November 2026, cutting its holding from 50.95% to 38.99%. It remains the promoter. No new promoter arrived. The register also shows promoter holding at 67.38% on 30 September 2025. | not counted |
+| 14 Feb 2026 | CFO: effective | Srinivas Rathnam Mattapalli takes over from Sarvabhouman Doraiswamy Srinivasan (external); Group Chief Financial Officer, designated as Key Managerial Personnel (KMP). resignation | 25 |
 
-## 3. New industry conditions — 4 of 100
+From the filings: “With reference to the captioned matter and in compliance with Regulation 30 read with Schedule III of the SEBI LODR Regulations, we wish to inform you that based on the recommendation of the Nomination & Remuneration Committee and the Audit Committee, the Board has approved the appointment of Mr. Srinivas Rathnam Mattapalli, who will take over as Group Chief Financial Officer , designated as Key Managerial Personnel …”
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is 25% against 25% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “Resource scarcity and To manage procurementsupplier risks threaten related risks, Sagility engages with existing and potential business continuity. vendors on their sustainability 2.”
-
-On rising selling prices:
-
-- *call transcript, 28 Jul 2026* — “So there's more pricing pressure than any price increases that we would get.”
-
-**Across the industry** (IT Enabled Services; 20 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 5%; a new technology 0% (score 10).
-
-## 4. A newer company — 99 of 100
+## A newer company
 
 Listed on NSE on 12 Nov 2024: 2.1 years ago.
 
-## 5. A new high off a properly formed base — 19 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹44.42 on 15 Dec 2026, 18.2% below the 52-week high of ₹54.30.
 
@@ -69,5 +43,19 @@ The base: **Base on top of base** — Second base forming for 73 sessions; pivot
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/SAGILITY.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **99** | 15% of the rating |
+| **3. New high off a proper base** | **19** | 30% of the rating |
+| **Rating** | **29 — D** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

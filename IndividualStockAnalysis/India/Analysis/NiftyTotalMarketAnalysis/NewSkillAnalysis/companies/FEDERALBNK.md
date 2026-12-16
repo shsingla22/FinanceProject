@@ -1,76 +1,42 @@
 # Federal Bank Ltd. (FEDERALBNK) — what is new
 
-**Rating: D 32** — something new 49 · new high off a proper base 19 · newer company 0. **A new product selling; a new chairman.**
+Industry: Private Sector Bank · rank 138 by market value · sales of the last four quarters ₹31,552 cr (latest quarter +16.2% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Private Sector Bank · rank 138 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 489 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 64 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 40 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **49** | 55% of the rating |
-| **3. New high off a proper base** | **19** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **32 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 64 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 6** (score 100).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 14 Feb 2025 | Product launch | Product launch |
-| 4 Jul 2025 | Product launch | Product launch |
-| 24 Feb 2026 | Product launch | Product launch |
-| 13 Mar 2026 | Product launch | Product launch |
-| 11 Jun 2026 | Product launch | Product launch |
-| 7 Oct 2026 | Product launch | Product launch |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 4 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *investor presentation, 16 Oct 2026* — “Fed DigiTrade– Trade Finance Solution Introduced Advance Digital Trade Finance Platform Fed DigiTrade is designed to digitize the end-to-end trade finance journey, enabling customers to seamlessly initiate, track, and manage their trade finance transactions through a secure self-service platform.”
-- *investor presentation, 8 Sep 2026* — “FedWealth launched as a dedicated business vertical in FY26”
-- *investor presentation, 8 Sep 2026* — “FedWealth, launched in FY26 as a dedicated business vertical, combines an in-house wealth platform with enhanced RM coverage and improving customer analytics - a strong foundation to deepen wallet share.”
-- *investor presentation, 8 Sep 2026* — “Proof point: FedWealth launched as a dedicated crossfranchise vertical, FY26”
-- *investor presentation, 29 Apr 2026* — “Launched an in-house digital investment platform, enabling direct mutual fund investments on FedMobile and FedNet under Federal Bank’s ARN.”
-- *investor presentation, 29 Apr 2026* — “Federal Bank officially launched FedWealth, the wealth management platform, a key milestone in our strategy to build a strong in-house wealth management franchise”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +16.2% on a year earlier — the evidence (100) counts 64%.
+**Across the industry** (Private Sector Bank): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
 
-## 2. A new management — 40 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chairman | Elias George | Part Time Chairman | 23 May 2026 |  | 40 |
-| a new chief financial officer | Manikandan M | Chief Financial Officer | 29 Apr 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 0 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 29 Apr 2026 | CFO: effective | Manikandan M takes over from Venkatraman Venkateswaran (internal); Chief Financial Officer and Key Managerial Personnel of the Bank. moved to another role in the company or group | 25 |
 
-**The company's own words** — of its 4 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “Appointment of Mr Manikandan M as the Chief Financial Officer of the Bank with effect from May 01 , 2026.”
 
-Its operating margin is 7% against 4% a year ago.
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “Intensifying competition from private banks, NBFCs, fintech companies and digital-first financial institutions may impact market share and pricing power.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “It is a reflection of the extraordinary confluence of forces that have shaped the global landscape—economic and geopolitical realignment, technological disruption and evolving capital allocation paradigms.”
-- *annual report, 31 Mar 2026* — “Digital, Technology and Innovation Digital Banking Transformation Digital transformation continues to be the defining strategic pillar of your Bank and FY 2025-26 stands as a landmark year of measurable impact, ecosystem leadership and breakthrough innovation.”
-
-**Across the industry** (Private Sector Bank; 18 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 8 Feb 1995: 31.8 years ago.
 
-## 5. A new high off a properly formed base — 19 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹350.25 on 15 Dec 2026, 7.3% below the 52-week high of ₹378.05.
 
@@ -78,5 +44,19 @@ The base: **Base on top of base** — Second base forming for 12 sessions; pivot
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/FEDERALBNK.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **66** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **19** | 30% of the rating |
+| **Rating** | **42 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

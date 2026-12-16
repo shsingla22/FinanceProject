@@ -1,70 +1,41 @@
 # Welspun Living Ltd. (WELSPUNLIV) — what is new
 
-**Rating: D 27** — something new 29 · new high off a proper base 36 · newer company 0. **A new chief financial officer.**
+Industry: Other Textile Products · rank 354 by market value · sales of the last four quarters ₹10,330 cr (latest quarter +16.3% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Other Textile Products · rank 354 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 161 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 38 |  |
-| **1. Something new** | **29** | 55% of the rating |
-| **3. New high off a proper base** | **36** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **27 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *investor presentation, 23 Nov 2026* — “Strong focus on R&D and New Product Development.”
-- *investor presentation, 23 Nov 2026* — “Sintex: Opportunity Focus on New Launches”
-- *annual report, 31 Mar 2026* — “• Strengthened brand presence through digital first campaigns • Launched comfort centric and influencer led brand campaigns, reaching over 6.6 crore consumers across 15 cities • Focused on relevant themes, including festive home décor, everyday living, self-care, and eco-conscious choices, helping drive stronger consumer resonance and engagement”
-- *annual report, 31 Mar 2026* — “Celebrating the personal nature of comfort During the year, SPACES launched a new brand campaign centred on the insight that comfort is personal and experienced differently by each individual.”
-- *annual report, 31 Mar 2026* — “BRANDS (DOMESTIC AND GLOBAL) New products”
-- *annual report, 31 Mar 2026* — “Classic Bedding - AW25 Introduced Ditsy Gingham in the Classic Bedding range, offering playful patterns with everyday comfort and accessibility.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +16.3% on a year earlier — the evidence (0) counts 65%.
+Not read.
 
-## 2. A new management — 25 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief financial officer | Manish Bansal | Chief Financial Officer | 12 Nov 2025 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 38 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 18 Jun 2026 | ownership: stake change no control change | The promoter, Welspun Group Master Trust, disposed of 0.88% in June 2026 and 2.59% in September 2026, 3.47% in all. Promoter-group holding fell from 66.24% to 63.77%. The same promoter still holds a majority and controls the company. | not counted |
+| 12 Nov 2025 | CFO: effective | Manish Bansal takes over from Sanjay Gupta (internal); President & Chief Financial Officer. resignation | 25 |
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “Approved the appointment of Mr. Manish Bansal as President & Chief Financial Officer of the Company effective January 1, 2026;”
 
-Its operating margin is 12% against 6% a year ago.
-
-On a supply shortage:
-
-- *investor presentation, 23 Nov 2026* — “USA – Capacity booked till FY29 ; Visibility until 2032 Oil & Gas Demand – Largest Producer • Resurgence of oil and natural gas pipeline requirements – new refineries”
-- *annual report, 31 Mar 2025* — ““I believe that in response to complex global challenges—ranging from climate change and resource scarcity to widening social inequalities—businesses have an urgent and transformative role to play, not just in driving economic growth, but in shaping a sustainable and inclusive future.”
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “In a parallel, categories such as utility bedding, fashion bedding, and design-led terry, including fashion towels, are gaining traction, supporting improved realisations and a structurally stronger product mix.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “We drive innovation through new technologies, breakthrough solutions, and forward-looking ideas that enhance efficiency, productivity, and customer-centricity across operations.”
-
-**Across the industry** (Other Textile Products; 19 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 5%; rising selling prices 47%; a new technology 0% (score 95).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 4 Dec 2003: 23.0 years ago.
 
-## 5. A new high off a properly formed base — 36 of 100
+## The chart: a new high off a properly formed base?
 
 **A breakout from a base that fails a core rule.** Last close ₹291.10 on 15 Dec 2026, 3.9% below the 52-week high of ₹302.85 — at a new high.
 
@@ -74,5 +45,19 @@ The breakout was 16 sessions ago; the close is +8.8% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/WELSPUNLIV.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **36** | 30% of the rating |
+| **Rating** | **19 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

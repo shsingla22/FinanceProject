@@ -1,0 +1,470 @@
+{
+ "symbol": "AEROPLANE",
+ "stamp": "6005dbb1b4a8db343af8bcda8e6774e8",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:55:28",
+ "usage": {
+  "input": 37912,
+  "output": 7298,
+  "seconds": 65
+ },
+ "cost_usd": 0.595216,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2624.0,
+   "sales_prev_ttm_cr": 2098.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 694.0,
+   "sales_growth_latest_quarter": 0.1703204047217537,
+   "opm_pct": 11.0,
+   "industry": "Other Agricultural Products",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 1154
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-05",
+    "title": "Investor presentation",
+    "doc_id": "106879697",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106732592",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Disclosure Under Regulation 30(5) Of SEBI(Listing Obligation And Disclosure Requirements) Regulations 2015.",
+    "doc_id": "106580862",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Intimation Under Regulation 8(2) Of SEBI (Prohibition Of Insider Trading), Regulations 2015'.",
+    "doc_id": "106583850",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015. Discussion in the Meeting of the Board of Directors held today w.r.t to the proposal to establish a subsidiary in Singapore, and in this regard, Mr Rahul Suri has been authorised to pursue the establishment of subsidiaries",
+    "doc_id": "106583904",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Press Release: ACJKEL Expands its Global Footprint- Plans Wholly Owned Subsidiary in Singapore'.",
+    "doc_id": "106583951",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Reply of Clarification sought by BSE on Price Movement of the security of the Company vide Email dated April 09 2026, bearing reference No. NSE/CM/Surveillance/16788'.",
+    "doc_id": "106586533",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Amir Chand Jagdish Kumar (Exports) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106591151",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'Revised Outcome of Board meeting Held on April 16 2026'.",
+    "doc_id": "106591194",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Press Release of Financial Results for Quarter 3 (Q3) of Financial Year 2025-26.\".",
+    "doc_id": "106593022",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — ' Change Of Corporate Identification Number (CIN) Of The Company'.",
+    "doc_id": "106599718",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — Incorporation of Wholly owned subsidiary in Singapore",
+    "doc_id": "106607463",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 02, 2026. for approval of incorporation of wholly owned subsidiary in Singapore",
+    "doc_id": "106607473",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — intimation today, about incorporation of a wholly owned subsidiary in Singapore",
+    "doc_id": "106624667",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Amir Chand Jagdish Kumar (Exports) Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106627372",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Amir Chand Jagdish Kumar (Exports) Limited has informed the Exchange that the board of directors of the Company at their meeting held today have re-appointed M/s. KARS & Co., Chartered Accountants, (FRN: 0277745C), as the Internal Auditor of the Company for the financial year 2026-27",
+    "doc_id": "106627472",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Amir Chand Jagdish Kumar (Exports) Ltd reports stellar FY26 performanceFor FY26 Revenue grew by 14% YoY and PAT grew by 70% YoY\".",
+    "doc_id": "106628436",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — appointment of M/s. Collective Artists Network as its official celebrity engagement partner to onboard Bollywood and Tollywood talent. This strategic collaboration is aimed at strengthening brand visibility, enhancing consumer engagement, and supporting the Company's long-term growth and market expansion initiatives",
+    "doc_id": "106661390",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Amir Chand Jagdish Kumar (Exports) Limited has informed the Exchange that Al Tasnim Group, one of the leading food distribution companies in the Sultanate of Oman, will distribute Aeroplane Rice products in the Sultanate of Oman.",
+    "doc_id": "106664250",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106690996",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106691009",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Symbol Change of company — AMIRCHAND: Members of the Exchange are hereby informed that the symbol of Amir Chand Jagdish Kumar (Exports) Limited shall be changed from AMIRCHAND to AEROPLANE w.e.f. July 20, 2026.",
+    "doc_id": "106697363",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — change in Trading symbol and scrip ID (in the BOLT Plus system) from AMIRCHAND to AEROPLANE , effective from July 20, 2026.",
+    "doc_id": "106699283",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Amir Chand Jagdish Kumar (Exports) Limited has submitted to the Exchange, the unaudited consolidated and standalone financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106722079",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Amir Chand Jagdish Kumar (Exports) Ltd reports stellar Q1 FY27 performanceRevenue grew by 55% YoY and PAT grew by 128% YoY\".",
+    "doc_id": "106724698",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — appointment of Ms. Rashmika Mandanna as its Brand Ambassador for its Food Portfolio",
+    "doc_id": "106729616",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release (Revised) — a revised press release dated August 07, 2026, titled \"Amir Chand Jagdish Kumar (Exports) Ltd reports stellar Q1 FY27 performanceRevenue grew by 55% YoY and PAT grew by 128% YoY\".",
+    "doc_id": "106732543",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — Letter to Members for weblink and path of the Integrated Annual Report for the financial year 2025-26 including Notice of 23rd Annual General Meeting of the Company.",
+    "doc_id": "106773484",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Amir Chand Jagdish Kumar (Exports) Limited has informed the Exchange that the Company has today remitted the funds towards initial subscription to the share capital of Amir Chand Trading Company, the wholly owned subsidiary company, in Saudi Arabia",
+    "doc_id": "106792292",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Amir Chand Jagdish Kumar (Exports) Limited has submitted to the Exchange, the unaudited consolidated and standalone financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106840295",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Amir Chand Jagdish Kumar (Exports) Ltd reports stellar H1 FY27 performance Revenue grew by 32.9% YoY and PAT grew by 59.7% YoY\".",
+    "doc_id": "106851168",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Press Release — a press release dated November 27, 2026, titled \"Rashmika Mandanna becomes brand ambassador for Aeroplane Rice & FMCG\".",
+    "doc_id": "106873268",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"Amir Chand Jagdish Kumar (Exports) Limited appoints Avinash Choudhary to provide strategic guidance in building Aeroplane into a multi-category FMCG brand\".",
+    "doc_id": "106876892",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Amir Chand Jagdish Kumar (Exports) Limited processes and sells basmati rice and other speciality rice under its flagship AEROPLANE brand, in India and for export. It describes itself as one of India's top three basmati producers and exporters, selling through 450+ domestic and 54 international distributors in 39 countries. Rice was 99% of FY26 revenue of ₹2,287 crore; the remainder is a small, domestic-focused FMCG staples segment (atta, maida, besan, salt, sugar, sooji, instant phirni, idli rice flour). It runs two mills in Punjab and Haryana and a packaging unit in Delhi, with about 550,800 MTPA of capacity used at about 61%.",
+  "new": [
+   {
+    "name": "Aeroplane FMCG kitchen staples",
+    "kind": "business_line",
+    "what": "The company is taking the Aeroplane rice brand into packaged kitchen staples: atta, maida, besan, salt, sugar, sooji, instant phirni and idli rice flour, sold in India only. Production and packaging of these began in 2022, but rice was still 99% of FY26 revenue, so the segment is very small. In 2026 the company put marketing behind it: a celebrity engagement partner (June), Rashmika Mandanna as brand ambassador for two years (August), a campaign announced in November, and an adviser appointed in December to help build a multi-category FMCG brand.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Production and packaging of FMCG products started in 2022; the brand ambassador and campaign push came in June to December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no FMCG revenue figure. They state only that rice was 99% of FY26 revenue, which implies FMCG was at most about 1% of ₹2,287 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Rice was 99% of FY26 revenue, so FMCG is at most about 1% of sales today. The documents give no FMCG revenue, growth rate, target or capacity to size it three years out.",
+    "earnings_effect": "Management presents FMCG as a route to higher-margin categories and margin expansion, but gives no margin or profit figure for the segment. The cost of the celebrity-led marketing is not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Unlock cross-selling + higher-margin categories"
+     },
+     {
+      "doc": "F030",
+      "quote": "Rashmika Mandanna becomes brand ambassador for Aeroplane Rice & FMCG"
+     },
+     {
+      "doc": "F031",
+      "quote": "Amir Chand Jagdish Kumar (Exports) Limited appoints Avinash Choudhary to provide strategic guidance in building Aeroplane into a multi-category FMCG brand"
+     }
+    ],
+    "watch": "Four years after launch the segment is still about 1% of sales or less, and no revenue, target or margin has been disclosed to show the new marketing spend will change that."
+   },
+   {
+    "name": "Wholly owned subsidiary in Saudi Arabia (Amir Chand Trading Company)",
+    "kind": "geography",
+    "what": "The company has set up a wholly owned subsidiary in Saudi Arabia and on 24 September 2026 remitted the initial share capital so that it can commence business operations. The company already exports to the Middle East through distributors, so this is a local presence in an existing export region, not a new market. The documents do not say what it will sell or how much.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Established in 2026; initial capital remitted on 24 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The initial share capital was SAR 1,00,000 (USD 26,630), about ₹25.5 lakh or ₹0.26 crore at the filing's rate of ₹95.90 per USD. This is an equity subscription, not capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure given is the ₹0.26 crore of initial capital. The documents state no revenue, target or plan for the subsidiary.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "the Company has today remitted the funds towards initial subscription to the share capital of Amir Chand Trading Company, the wholly owned subsidiary company, in Saudi Arabia"
+     }
+    ],
+    "watch": "The subsidiary had not started operations at the time of the filing, and the capital committed is tiny against sales of ₹2,624 crore."
+   },
+   {
+    "name": "Wholly owned subsidiary in Singapore (AEROPLANE FMCG PTE. LTD)",
+    "kind": "geography",
+    "what": "The board discussed a Singapore subsidiary in April 2026, approved it on 2 May 2026, and the company was told of its incorporation on 15 May 2026. The company's press release framed it as expanding its global footprint. The filings as supplied do not state its business plan, capital or expected sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Proposed on 8 April 2026; incorporation intimated on 15 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capital, revenue, target or stated purpose for the Singapore subsidiary beyond its incorporation.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "intimation today, about incorporation of a wholly owned subsidiary in Singapore"
+     },
+     {
+      "doc": "F004",
+      "quote": "Press Release: ACJKEL Expands its Global Footprint- Plans Wholly Owned Subsidiary in Singapore"
+     }
+    ],
+    "watch": "Nothing in the documents shows the subsidiary has started trading or what it is meant to do."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-16",
+    "kind": "partnership",
+    "with": "Al Tasnim Group (Oman)",
+    "what": "Al Tasnim Group, a food distribution company in Oman, will distribute Aeroplane Rice products there.",
+    "opens": "A distributor for the Sultanate of Oman; the documents do not say whether Oman is a new country for the company, and give no volume or value.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "Al Tasnim Group, one of the leading food distribution companies in the Sultanate of Oman, will distribute Aeroplane Rice products in the Sultanate of Oman."
+   },
+   {
+    "date": "2026-06-11",
+    "kind": "partnership",
+    "with": "Collective Artists Network",
+    "what": "Appointed as the company's official celebrity engagement partner to bring film talent on board for brand marketing.",
+    "opens": "Celebrity-led marketing for the Aeroplane brand; it supports the brand but is not a new line of business.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "appointment of M/s. Collective Artists Network as its official celebrity engagement partner to onboard Bollywood and Tollywood talent"
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "Rashmika Mandanna",
+    "what": "Appointed as brand ambassador for the company's food portfolio for a period of two years; a campaign with her was announced on 27 November 2026.",
+    "opens": "A national advertising face for Aeroplane rice and its FMCG staples; the fee is not stated.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "appointment of Ms. Rashmika Mandanna as its Brand Ambassador for its Food Portfolio"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Consumers in India are moving towards branded, quality food products, which the company plans to capitalise on with its brand marketing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Capitalize on shift toward branded, quality food products"
+   },
+   {
+    "condition": "India is the world's largest rice exporter, with the Middle East the main destination for basmati; the company describes Middle East demand as strong.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India accounted for 40% of world exports in MY* 2024-25"
+   },
+   {
+    "condition": "Rice supply and prices are exposed to weather and to government intervention.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Rice cultivation is highly susceptible to changes in weather patterns and government interventions impacting prices and thus affecting yields"
+   }
+  ],
+  "summary": "Little here is genuinely new: this is still a basmati rice company, with rice at 99% of FY26 revenue. No call transcript was supplied, so this reading rests on two investor presentations and the year's filings. The one new business is the Aeroplane FMCG staples range, which dates from 2022 and is at most about 1% of sales; the company gives no revenue, target or margin for it. In 2026 it backed the range with a celebrity brand ambassador, a new campaign and an FMCG adviser, and management says it expects higher-margin categories. The other new steps are wholly owned subsidiaries in Singapore and Saudi Arabia (initial capital about ₹0.26 crore) and a distributor in Oman, none with any stated sales. The strong recent numbers (H1 FY27 revenue up 32.9% and profit after tax up 59.7%) are not attributed in the documents to any of these new things. Finance cost fell to ₹32.8 crore from ₹42.6 crore after the IPO year, in which equity rose to ₹924 crore and debt-to-equity fell to 0.8. Unproven: whether FMCG can become a meaningful share of sales, and what the marketing will cost.",
+  "nothing_new_because": null
+ }
+}

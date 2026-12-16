@@ -1,59 +1,54 @@
 # IFCI Ltd. (IFCI) — what is new
 
-**Rating: E 17** — something new 31 · new high off a proper base 0 · newer company 0. **An appointment to the chief executive's seat.**
+Industry: Financial Institution · rank 374 by market value · sales of the last four quarters ₹1,986 cr (latest quarter -0.3% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Financial Institution · rank 374 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 115 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 2 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 50 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **31** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **17 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 2 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 1 annual report of the last year speak of new products in 1.0 sentences each on average (score 8).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *annual report, 31 Mar 2026* — “There has also been focus on self-sufficiency in healthcare for which the Government of India launched Bulk Drugs and Medical Device Parks.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were -0.3% on a year earlier — the evidence (8) counts 30%.
+Not read.
 
-## 2. A new management — 50 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| an appointment to the chief executive's seat | Rahul Bhave | Managing Director & Chief Executive Officer | 21 Mar 2025 | nobody is seen leaving the seat: a new post, or the same person under a new title | 50 |
-| a new chief financial officer | Chirag Sapra | Chief Financial Officer | 11 Nov 2025 | the letter speaks of a succession | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-From the filing of 21 Mar 2025: “1, 2025 (Copy enclosed as Annexure — I) Shri Rahul Bhave (DIN 09077979) has been appointed as Managing Director & Chief Executive Officer (MD & CEO) on the Board of the Company, for a period of three (3) years, from t”
+No change of owner, chief executive or chief financial officer in that window.
 
-## 3. New industry conditions — 0 of 100
-
-**The company's own words** — its latest annual report (it has no call transcript or presentation on file) has 0 sentences on a supply shortage; 0 sentences on rising selling prices; 0 sentences on a new technology (score 0).
-
-Its operating margin is 58% against 52% a year ago.
-
-**Across the industry** (Financial Institution; 6 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 26 Apr 1995: 31.6 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹53.06 on 15 Dec 2026, 50.6% below the 52-week high of ₹107.50.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/IFCI.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **0 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

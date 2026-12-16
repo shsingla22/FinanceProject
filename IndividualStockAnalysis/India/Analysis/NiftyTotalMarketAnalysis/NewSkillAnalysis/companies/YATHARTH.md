@@ -1,60 +1,56 @@
 # Yatharth Hospital & Trauma Care Services Ltd. (YATHARTH) — what is new
 
-**Rating: D 26** — something new 23 · new high off a proper base 0 · newer company 91. **Nothing new found.**
+Industry: Hospital · rank 563 by market value · sales of the last four quarters ₹1,486 cr (latest quarter +54.5% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Hospital · rank 563 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 191 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 6 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 36 |  |
-| **1. Something new** | **23** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **91** | 15% of the rating |
-| **Rating** | **26 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 6 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.2 sentences each on average (score 6).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 13 Feb 2026* — “I mean, in our territory, 2, 3 new hospital has come with the new brands and the new entry.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +54.5% on a year earlier — the evidence (6) counts 100%.
+Not read.
 
-## 2. A new management — 0 of 100
+## Management
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 36 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 8 Dec 2025 | ownership: stake change no control change | Promoter Dr. Neena Tyagi sold 5.85% of the capital on the open market on 8 December 2025, keeping 0.62%. Promoter-group holding fell from 61.64% to 55.8% and has been unchanged since. The same promoters still hold a majority. | not counted |
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 1; a new technology 0 (score 25).
-
-Its operating margin is 24% against 23% a year ago.
-
-On rising selling prices:
-
-- *call transcript, 18 Aug 2026* — “So, as of now, there's no comment, but see, price increase -- there are various regions and various factors on the price increase there.”
-- *call transcript, 4 Jun 2026* — “The improvement in profitability was driven by strong revenue growth, operating efficiencies, better realizations, and a scale-up of newer hospitals.”
-- *call transcript, 4 Jun 2026* — “1.7% was in the quarter when the scheme, the price increase was implemented.”
-
-**Across the industry** (Hospital; 15 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 27%; a new technology 0% (score 53).
-
-## 4. A newer company — 91 of 100
+## A newer company
 
 Listed on NSE on 7 Aug 2023: 3.4 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹1,084.00 on 15 Dec 2026, 8.5% below the 52-week high of ₹1,184.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/YATHARTH.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **91** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **14 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

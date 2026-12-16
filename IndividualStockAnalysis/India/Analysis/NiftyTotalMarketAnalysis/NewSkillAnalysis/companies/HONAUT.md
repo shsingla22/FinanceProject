@@ -1,59 +1,58 @@
 # Honeywell Automation India Ltd. (HONAUT) — what is new
 
-**Rating: E 11** — something new 20 · new high off a proper base 0 · newer company 0. **A new chief financial officer.**
+Industry: Industrial Products · rank 289 by market value · sales of the last four quarters ₹4,778 cr (latest quarter +6.5% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Industrial Products · rank 289 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 102 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 13 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 9 |  |
-| **1. Something new** | **20** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **11 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 13 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 1 annual report of the last year speak of new products in 4.0 sentences each on average (score 30).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *annual report, 31 Mar 2026* — “This commitment is evident through a focus on commercial excellence, including optimized sales deployment, efficient onboarding processes, channel partner excellence, robust pipeline expansion and the introduction of innovative new products.”
-- *annual report, 31 Mar 2026* — “HSS business did a good job in marketing products for upcoming new verticals and on-time supply to customers by efficient operations management.”
-- *annual report, 31 Mar 2026* — “There is continuous focus on strategic investments in new product development, meaningful automation, capacity enhancement, and localization efforts.”
-- *annual report, 31 Mar 2026* — “60 Percentage of Honeywell’s investment in new product research and development directed toward ESG-oriented outcomes is ~------I Capex (%) - ~60% (See additional details in Honeywell’s 2025 Impact Report)”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +6.5% on a year earlier — the evidence (30) counts 43%.
+Not read.
 
-## 2. A new management — 25 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief financial officer | Satish Agarwal | Chief Financial Officer | 20 May 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 9 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 2 Feb 2026 | CFO: effective | Satish Agarwal takes over from Pulkit Goyal (group company); Chief Financial Officer of the Company and Key Managerial Personnel under the Companies Act, 2013. resignation | 25 |
 
-**The company's own words** — its latest annual report (it has no call transcript or presentation on file) has 0 sentences on a supply shortage; 0 sentences on rising selling prices; 0 sentences on a new technology (score 0).
+From the filings: “Based on the recommendation of the Nomination and Remuneration Committee and the Audit Committee, the Board of Directors of the Company has approved appointment of Mr. Satish Agarwal as the Chief Financial Officer of the Company and Key Managerial Personnel under the Companies Act, 2013, w.e.f. June 1, 2026.”
 
-Its operating margin is 13% against 11% a year ago.
-
-**Across the industry** (Industrial Products; 35 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 11%; a new technology 0% (score 23).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 18 Jul 2003: 23.4 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹28,400.00 on 15 Dec 2026, 31.6% below the 52-week high of ₹41,495.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/HONAUT.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **8 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,66 +1,42 @@
 # Jubilant Ingrevia Ltd. (JUBLINGREA) — what is new
 
-**Rating: C 49** — something new 63 · new high off a proper base 11 · newer company 75. **A new product selling; rising selling prices.**
+Industry: Specialty Chemicals · rank 570 by market value · sales of the last four quarters ₹4,924 cr (latest quarter +24.4% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Specialty Chemicals · rank 570 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 241 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 9 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 48 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 85 |  |
-| **1. Something new** | **63** | 55% of the rating |
-| **3. New high off a proper base** | **11** | 30% of the rating |
-| **2. Newer company** | **75** | 15% of the rating |
-| **Rating** | **49 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 48 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 4 call transcripts of the last year speak of new products in 3.2 sentences each on average (score 57).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 2 Nov 2026* — “We continue to see strong growth in our new molecule pipeline with encouraging customer traction, particularly in Japan.”
-- *call transcript, 2 Nov 2026* — “And hence, you see, you see some uplift coming from new products while existing products, let us say, not having deliveries scheduled in the first two quarters.”
-- *call transcript, 2 Nov 2026* — “So it is not a, not a straight math that you just add revenue of new molecules on the back of last year revenue and you get to this year revenue.”
-- *call transcript, 2 Nov 2026* — “So all those factors are playing out, and hence my comment that it is a very dynamic portfolio with so many forces acting on it, on old products, new products, on the volume side, and of course on the pricing side also.”
-- *investor presentation, 27 Oct 2026* — “In Semiconductors and Electronics, we are witnessing a strong growth in the new-molecule pipeline, with encouraging customer traction, particularly from Japan.”
-- *investor presentation, 27 Oct 2026* — “• Pyridine business remained stable despite pricing softness • CDMO and Fine Chemicals gained momentum, aided by new launches and improved realizations %”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +24.4% on a year earlier — the evidence (57) counts 83%.
+Not read.
 
-## 2. A new management — 0 of 100
+**Across the industry** (Specialty Chemicals): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+## Management
 
-## 3. New industry conditions — 85 of 100
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-**The company's own words** — of its 4 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 3; a new technology 0 (score 75).
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 19 Nov 2026 | CFO: announced, not yet effective | no successor named from Varun Gupta; Chief Financial Officer and Key Managerial Personnel. resignation | not counted |
 
-Its operating margin is 15% against 12% a year ago.
+From the filings: “Pursuant to Regulation 30 of the SEBI Listing Regulations , we hereby inform that Mr. Varun Gupta , Chief Financial Officer and Key Managerial Personnel of the Company , has tendered his resignation effective from the close of business hours of November 30, 2026.”
 
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “Demand for Niacinamide remained resilient across feed, food and cosmetic applications; however, pricing in certain categories remained under pressure due to global supply-demand imbalance and competitive intensity.”
-- *call transcript, 9 Feb 2026* — “However, the demand supply imbalance persists, exerting short-term price pressures that we expect to ease in the coming quarters.”
-
-On rising selling prices:
-
-- *call transcript, 2 Nov 2026* — “Acetyls Amid continued geopolitical uncertainties, volumes remain stable while pharma crude prices supported improved realization.”
-- *call transcript, 2 Nov 2026* — “Revenue reached an all-time high of INR1,394 crore, up 24% year-on-year, supported by stronger realizations and stable volumes.”
-- *call transcript, 2 Nov 2026* — “In chemical intermediates business, it delivered another strong quarter with steady volumes and improved realizations amid higher input costs arising from elevated crude prices.”
-
-**Across the industry** (Specialty Chemicals; 36 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 58%; a new technology 0% (score 100).
-
-## 4. A newer company — 75 of 100
+## A newer company
 
 Listed on NSE on 19 Mar 2021: 5.7 years ago.
 
-## 5. A new high off a properly formed base — 11 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹565.50 on 15 Dec 2026, 28.9% below the 52-week high of ₹795.00.
 
@@ -68,5 +44,19 @@ The base: **Double bottom** — Right side of the W forming for 35 sessions; piv
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/JUBLINGREA.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **75** | 15% of the rating |
+| **3. New high off a proper base** | **11** | 30% of the rating |
+| **Rating** | **48 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

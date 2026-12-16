@@ -1,65 +1,40 @@
 # Saatvik Green Energy Ltd. (SAATVIKGL) — what is new
 
-**Rating: D 31** — something new 19 · new high off a proper base 19 · newer company 100. **A new chief financial officer.**
+Industry: Other Electrical Equipment · rank 800 by market value · sales of the last four quarters ₹4,279 cr (latest quarter +17.6% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Other Electrical Equipment · rank 800 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 144 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 6 call transcripts, 4 investor presentations, 1 annual report.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 4 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 14 |  |
-| **1. Something new** | **19** | 55% of the rating |
-| **3. New high off a proper base** | **19** | 30% of the rating |
-| **2. Newer company** | **100** | 15% of the rating |
-| **Rating** | **31 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 4 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.2 sentences each on average (score 6).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 11 Nov 2026* — “This is now being supported by new products, including the Quad-Cut TOPCon bifacial module, unveiled at the REI Expo, and our new hybrid inverter range.”
-- *investor presentation, 20 May 2026* — “Since joining Saatvik Green Energy in April 2021, he has driven significant growth by launching new verticals, securing over 300 MW of EPC orders, and scaling manufacturing capacity from 1.2 GW to 4.8 GW, while leading further expansion initiatives.”
-- *annual report, 31 Mar 2026* — “During the year, the Company broadened its product portfolio through the introduction of new offerings across power electronics and distributed solar solutions, enhancing its ability to address a wider spectrum of customer requirements.”
-- *annual report, 31 Mar 2026* — “UDAY Series On-Grid Inverters: The Company launched the UDAY Series of on-grid solar inverters, offering capacities ranging from 1.1 kW to 50 kW.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +17.6% on a year earlier — the evidence (6) counts 68%.
+Not read.
 
-## 2. A new management — 25 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief financial officer | Rishabh Mehtta | Chief Financial Officer | 23 Apr 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 14 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 8 Apr 2026 | CFO: effective | Rishabh Mehtta takes over from Abani Kant Jha; Chief Financial Officer (Key Managerial Personnel). resignation | 25 |
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “We wish to inform you that Mr. Abani Kant Jha, has tendered his resignation from the position of Chief Financial Officer (Key Managerial Personnel) of the Company to explore the professional opportunities outside the Saatvik Group with effect from April 07, 2026.”
 
-Its operating margin is lower than a year ago (5% against 14%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On rising selling prices:
-
-- *call transcript, 18 Aug 2026* — “Also raw material costs, there has been some policy changes in US because of that the cell and the polysilicon prices have also gone up in the last two weeks.”
-- *call transcript, 25 May 2026* — “So, encapsulant cost is around 7% to 10% of the module cost, now oil prices have also gone up.”
-- *annual report, 31 Mar 2026* — “US being one of the world’s largest solar market with typically higher realisations than at domestic market, it is expected to play a growing role in diversifying the Group’s revenue base as manufacturing capacity scales up.”
-
-On a new technology:
-
-- *call transcript, 13 Nov 2025* — “The other thing is that there is a technology transition which is happening in the industry.”
-
-**Across the industry** (Other Electrical Equipment; 17 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 18%; a new technology 0% (score 35).
-
-## 4. A newer company — 100 of 100
+## A newer company
 
 Listed on NSE on 26 Sep 2025: 1.2 years ago.
 
-## 5. A new high off a properly formed base — 19 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹424.30 on 15 Dec 2026, 15.6% below the 52-week high of ₹502.80.
 
@@ -67,5 +42,19 @@ The base: **Cup with handle** — Handle forming for 5 sessions; pivot ₹455.10
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/SAATVIKGL.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
+| **3. New high off a proper base** | **19** | 30% of the rating |
+| **Rating** | **29 — D** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

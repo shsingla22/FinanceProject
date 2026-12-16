@@ -1,65 +1,40 @@
 # Tenneco Clean Air India Ltd. (TENNIND) — what is new
 
-**Rating: D 32** — something new 23 · new high off a proper base 15 · newer company 100. **Nothing new found.**
+Industry: Auto Components & Equipments · rank 363 by market value · sales of the last four quarters ₹6,100 cr (latest quarter +34.1% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Auto Components & Equipments · rank 363 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 97 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 5 call transcripts, 4 investor presentations, 1 annual report.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 31 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 20 |  |
-| **1. Something new** | **23** | 55% of the rating |
-| **3. New high off a proper base** | **15** | 30% of the rating |
-| **2. Newer company** | **100** | 15% of the rating |
-| **Rating** | **32 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 31 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 1.2 sentences each on average (score 32).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 10 Nov 2026* — “We also secured two next-generation models with an existing leading Japanese passenger vehicle OEM and are further expanding our engagement with a Vietnamese OEM with the introduction of three new platforms.”
-- *call transcript, 12 Aug 2026* — “Some of them could be strategic depending on new products that have been set up or new technologies that are being pursued by our other divisions.”
-- *call transcript, 12 Aug 2026* — “So, if the market grew by 16%, we've grown through content per vehicle and through new launches.”
-- *call transcript, 12 Aug 2026* — “In fact, this coming year, as we're sitting here today, going into next year, let's say through March 31st of 2027, we do plan to have a lot of new launches, especially from the DaVinci win, semi-active, there's also on the Clean Air Powertrain side, a lot of the business wins will start bearing fruit.”
-- *call transcript, 12 Aug 2026* — “Tenneco Clean Air India Limited August 06, 2026 So somewhere between, like, early calendar year '27 through '28 and through '29, so the next couple of years are going to be very heavy for new product launches across the board.”
-- *call transcript, 9 Jun 2026* — “Just second question is on the suspension demand, like in the 1.5liter category, one of the mainstream OEM has launched a model with your suspension and it is gaining quite a traction and there's one more OEM coming next year.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +34.1% on a year earlier — the evidence (32) counts 94%.
+Not read.
 
-## 2. A new management — 0 of 100
+**Across the industry** (Auto Components & Equipments): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+## Management
 
-## 3. New industry conditions — 20 of 100
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 18 Aug 2026 | ownership: stake change no control change | The Tenneco promoter entities sold 15.0% of the capital on the open market in August 2026. Tenneco Mauritius Holdings sold 12.53% and Tenneco (Mauritius) sold 2.47%. Promoter holding fell from 74.79% to 59.79%. The same promoters still control the company. | not counted |
 
-Its operating margin is lower than a year ago (15% against 17%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On rising selling prices:
-
-- *call transcript, 12 Aug 2026* — “So my first question is on the margin, like, margin since the RM cost increases are pass-through for you, and what we are seeing that OEMs are now kind of taking the actual price hike to, to pass through the RM cost inflation to the customers.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “RISKS AND CONCERNS The automotive industry continues to operate in an environment shaped by evolving regulatory frameworks, technology transitions, changing customer demands, supply-chain realignments and macroeconomic uncertainties.”
-- *call transcript, 20 Feb 2026* — “Because this obviously seems to be a game changer from suspension technology is concerned.”
-- *call transcript, 10 Dec 2025* — “So, look, the technology disruption is already set in motion.”
-
-**Across the industry** (Auto Components & Equipments; 61 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 2%; rising selling prices 25%; a new technology 0% (score 49).
-
-## 4. A newer company — 100 of 100
+## A newer company
 
 Listed on NSE on 19 Nov 2025: 1.1 years ago.
 
-## 5. A new high off a properly formed base — 15 of 100
+## The chart: a new high off a properly formed base?
 
 **A breakout from a base that fails a core rule.** Last close ₹495.75 on 15 Dec 2026, 24.5% below the 52-week high of ₹657.00.
 
@@ -69,5 +44,19 @@ The breakout was 2 sessions ago; the close is +1.0% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/TENNIND.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
+| **3. New high off a proper base** | **15** | 30% of the rating |
+| **Rating** | **52 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,68 +1,54 @@
 # Lloyds Metals And Energy Ltd. (LLOYDSME) — what is new
 
-**Rating: E 16** — something new 29 · new high off a proper base 0 · newer company 0. **Rising selling prices.**
+Industry: Industrial Minerals · rank 110 by market value · sales of the last four quarters ₹23,901 cr (latest quarter +55.3% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Industrial Minerals · rank 110 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 307 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 9 call transcripts, 4 investor presentations, 1 annual report.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 12 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 43 |  |
-| **1. Something new** | **29** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **16 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 12 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.4 sentences each on average (score 12).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 11 May 2026* — “Pricing parity with competition is maintained along with the volume increase of 120% and new products like pellet started.”
-- *investor presentation, 5 May 2026* — “STEEL & LOW CARBON Evaluation of integrated steel projects, new product development, and opportunities for low-carbon iron and steelmaking, including export-oriented valueadded products from India’s West Coast.”
-- *call transcript, 18 Nov 2025* — “It keeps on increasing as we add on the new products.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +55.3% on a year earlier — the evidence (12) counts 100%.
+Not read.
 
-## 2. A new management — 0 of 100
+## Management
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 43 of 100
+No change of owner, chief executive or chief financial officer in that window.
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 2; a new technology 0 (score 50).
-
-Its operating margin is 31% against 28% a year ago.
-
-On a supply shortage:
-
-- *call transcript, 9 Feb 2026* — “So, the overall supply-demand gap is very, very favourable in supply of iron ore, number one.”
-- *annual report, 31 Mar 2025* — “However, potential supply-demand imbalances may arise, particularly in regions where demand exceeds supply.”
-- *annual report, 31 Mar 2025* — “Furthermore, resource scarcity and shifting environmental standards may disrupt supply chains and long-term operational viability.”
-
-On rising selling prices:
-
-- *call transcript, 9 Nov 2026* — “Second, higher realizations across products strengthened the overall mix.”
-- *investor presentation, 3 Nov 2026* — “➢ Commissioning of the slurry pipeline lowered logistics and freight costs for iron ore ➢ Higher realisations across products strengthened overall margins. ➢ A better product mix, with higher contribution from value-added products like pellets, led to meaningful margin expansion. • Demand for products remain strong and buoyant with domestic demand maintaining positive momentum”
-- *call transcript, 17 Aug 2026* — “The second is higher realization across products strengthen the overall mix.”
-
-**Across the industry** (Industrial Minerals; 6 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 17%; a new technology 0% (score 33).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 17 Jul 2023 — but its shares were already trading (on BSE, or on NSE without a listing) when the price history on file begins, in January 2020. An older listing, of a date not on file: not counted as newer.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹1,588.70 on 15 Dec 2026, 25.2% below the 52-week high of ₹2,125.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/LLOYDSME.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **0 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

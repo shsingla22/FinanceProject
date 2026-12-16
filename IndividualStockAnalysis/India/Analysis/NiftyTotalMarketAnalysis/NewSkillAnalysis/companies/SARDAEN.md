@@ -1,73 +1,54 @@
 # Sarda Energy and Minerals Ltd. (SARDAEN) — what is new
 
-**Rating: E 16** — something new 29 · new high off a proper base 0 · newer company 0. **A supply shortage.**
+Industry: Iron & Steel · rank 405 by market value · sales of the last four quarters ₹5,591 cr (latest quarter -4.9% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Iron & Steel · rank 405 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 172 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 2 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 47 |  |
-| **1. Something new** | **29** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **16 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 2 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.2 sentences each on average (score 6).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 2 Jun 2026* — “While China steel production fell to a 6-year low, its export increased, China also introduced export licensing requirements for a wide range of steel products starting in 2026.”
-- *annual report, 31 Mar 2026* — “New products introduced during the year including 6 mm ribbed TMT in coil form.”
-- *annual report, 31 Mar 2026* — “To expand the product basket, the Ferro Alloys Plant introduced a special-grade product, Silico Manganese (SiMn) Low Phosphorus, to cater to specific market requirements and enhance overall profitability through product diversification and value addition.”
-- *annual report, 31 Mar 2026* — “The improvement reflected stronger export competitiveness, favourable overseas demand and safeguard measures introduced on selected flat steel products, while lower imports also eased pricing pressure in the domestic market.”
-- *annual report, 31 Mar 2025* — “New product successfully developed in wire rod mill – 6 mm ribbed wire in coil form by inhouse modiﬁcation in mill roll and cooling system to produce ribbed wire in coil form.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were -4.9% on a year earlier — the evidence (6) counts 30%.
+Not read.
 
-## 2. A new management — 0 of 100
+## Management
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 47 of 100
+No change of owner, chief executive or chief financial officer in that window.
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 1; rising selling prices 1; a new technology 0 (score 25).
-
-Its operating margin is 35% against 34% a year ago.
-
-On a supply shortage:
-
-- *call transcript, 20 Nov 2025* — “And it's a demand-supply gap that should meet up in some time.”
-- *call transcript, 20 Nov 2025* — “While you have answered the question that we are at a cyclically low in terms of demand-supply mismatch.”
-
-On rising selling prices:
-
-- *call transcript, 7 Nov 2026* — “So, the improved realization, particularly from the hydropower and thermal power, have been contributing factor in the improved profitability.”
-- *call transcript, 10 Aug 2026* — “Steel prices remained range bound during this quarter, while ferro alloy prices had improved modestly.”
-- *investor presentation, 3 Aug 2026* — “Energy Segment contributed nearly 70% to consol EBITDA, driven by stable PLF and improved realization QoQ.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2025* — “The steel sector faces threats of volatile raw material prices, geopolitical uncertainties and protectionism, evolving environmental regulations and technological disruptions, among others.”
-
-**Across the industry** (Iron & Steel; 10 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 40%; a new technology 0% (score 80).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 3 Dec 2009: 17.0 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹449.90 on 15 Dec 2026, 27.9% below the 52-week high of ₹624.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/SARDAEN.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **0 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

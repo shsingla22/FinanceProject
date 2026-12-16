@@ -1,80 +1,40 @@
 # Triveni Engineering & Industries Ltd. (TRIVENI) — what is new
 
-**Rating: D 28** — something new 42 · new high off a proper base 17 · newer company 0. **Rising selling prices.**
+Industry: Sugar · rank 803 by market value · sales of the last four quarters ₹6,198 cr (latest quarter +8.4% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Sugar · rank 803 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 191 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 21 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 62 |  |
-| **1. Something new** | **42** | 55% of the rating |
-| **3. New high off a proper base** | **17** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **28 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 21 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 1** (score 45).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 22 Dec 2025 | Press Release | a press release dated December 22, 2025, titled "With reference to the subject matter, please find enclosed a Press Release being issued by the Company titled Triveni Engineering &amp; Industries Ltd. Expands its IMFL Portfolio … |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.4 sentences each on average (score 12).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *investor presentation, 29 May 2026* — “Strong focus on value engineering, low-cost manufacturing, R&D for new product and expertise in reverse engineering & replacement solutions”
-- *annual report, 31 Mar 2026* — “The new category is “non-residents not having a PAN and not required to have PAN”, which enables such nonresidents to register on the Income Tax portal without PAN and file Form 41 electronically.”
-- *annual report, 31 Mar 2026* — “2021: Re-launched Shagun with new packaging and planned to launch additional brand as Triveni Sugar; also expanded private label business with new customers, becoming North India’s No. 1 sugar contract manufacturer.”
-- *annual report, 31 Mar 2026* — “Launch of super-premium whisky brands – Matsaya, The Crafters Stamp – to elevate portfolio positioning, aligned with premiumisation trends in the alco‑beverage segment.”
-- *annual report, 31 Mar 2026* — “To augment these efforts, TEIL has introduced an AI-powered agricultural assistant via WhatsApp, offering: •”
-- *annual report, 31 Mar 2026* — “The company has also upgraded existing infrastructure by replacing worn-out platforms and handrails, introduced an aerial work platform for height-related tasks, and installed turbo ventilators to enhance air circulation.”
+Not read.
 
-**What new products add to sales** (sentences that put a figure on it — shown, not scored):
+## Management
 
-- *annual report, 31 Mar 2025* — “FY 25 performance snapshot • 2,00,083 KL production ( 8.5%); 52% Ethanol/ENA produced from grain-based feedstocks and 48% from sugarcane-based feedstocks. • 2,01,568 KL sales ( 10.3%) with average realisation of ` 62.6/ltr ( 6.1%). • Ethanol constituted 92% of alcohol sales as compared to 93% last year. • 55.7 lakh cases IMIL sales ( 24.5%). • Commissioned 200 KLPD multi-feed Rani Nangal facility. • Initiated …”
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +8.4% on a year earlier — the evidence (45) counts 47%.
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 6 Feb 2026 | ownership: within promoter family | Rati Sawhney gifted her 26.60% of STFL Trading and Finance, the promoter company holding 36.40% of Triveni, to the Tarun Sawhney Trust. The Trust now holds 63.30% of STFL and controls it. The Sawhney family remains promoter; a merger share issue later diluted it to 60.58%. | 60 |
 
-## 2. A new management — 0 of 100
+From the filings: “Post this acquisition, the Acquirer Trust holds 63.30% of the shareholding of STFL, as a result of which, the Acquirer Trust controls STFL.”
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
-
-Seen leaving the chief executive's seat: Tarun Sawhney (29 Jul 2026).
-
-## 3. New industry conditions — 62 of 100
-
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 2; a new technology 0 (score 50).
-
-Its operating margin is 8% against 1% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “Additionally emerging indicators of an adverse El Niño pattern or weather disruptions threaten to extend the supply deficit into the next year.”
-
-On rising selling prices:
-
-- *call transcript, 10 Nov 2026* — “The Sugar revenues were higher because of improved realisations and slightly higher sales.”
-- *call transcript, 10 Nov 2026* — “The improvement in profitability was primarily driven by higher sugar margins on account of the significantly higher realisation, a higher proportion of grain-based ethanol in the mix and as I mentioned, stronger DDGS realisations.”
-- *call transcript, 10 Nov 2026* — “The average sugar realisation improved by 9% to ₹4,428 per metric tonne while dispatches were broadly stable at 5.33 lakh metric tonnes.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “This framework is built on detailed risk assessments that cover a range of scenarios, including natural disasters, technological disruptions, and pandemics.”
-- *annual report, 31 Mar 2025* — “The plan covers risk assessments for situations such as natural disasters, technological disruptions, and pandemics.”
-
-**Across the industry** (Sugar; 5 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 40%; a new technology 0% (score 80).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 13 Dec 2005: 21.0 years ago.
 
-## 5. A new high off a properly formed base — 17 of 100
+## The chart: a new high off a properly formed base?
 
 **A breakout from a base that fails a core rule.** Last close ₹259.95 on 15 Dec 2026, 17.4% below the 52-week high of ₹314.90.
 
@@ -84,5 +44,19 @@ The breakout was 7 sessions ago; the close is +1.2% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/TRIVENI.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 60 | a hand-over in the promoter family |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **36** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **17** | 30% of the rating |
+| **Rating** | **25 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

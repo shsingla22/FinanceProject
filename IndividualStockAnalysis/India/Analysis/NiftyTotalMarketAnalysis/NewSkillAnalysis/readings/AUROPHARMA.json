@@ -1,0 +1,1538 @@
+{
+ "symbol": "AUROPHARMA",
+ "stamp": "d008f0278a827c2dbec1c6219e18d831",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:55:15",
+ "usage": {
+  "input": 163159,
+  "output": 23748,
+  "seconds": 215
+ },
+ "cost_usd": 2.255192,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 36912.0,
+   "sales_prev_ttm_cr": 32515.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 10263.0,
+   "sales_growth_latest_quarter": 0.23859522085445328,
+   "opm_pct": 21.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 119
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 20 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854988",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742343",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643938",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536497",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437364",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845693",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727355",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — classification of US FDA Inspection at Unit-I of Apitoria Pharma Private Limited as VAI",
+    "doc_id": "106443553",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — completion of US FDA Inspection at Unit II of Eugia Pharma Specialities Ltd.",
+    "doc_id": "106444331",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — completion of US FDA Inspection at Unit-V of Apitoria Pharma Private Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106467181",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — completion of US FDA Inspection at Unit-IV of APL Healthcare Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106471066",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Acquisition — acquisition of additional 20% stake in Luoxin Aurovitas Pharma (Chengdu) Co. Ltd, China, a joint venture company",
+    "doc_id": "106474977",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106479582",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Acquisition — update on acquisition of 26% stake in Swarnaakshu Solar Power Private Limited",
+    "doc_id": "106482270",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Acquisition — acquisition of the branded non-oncology prescription formulations business of Khandelwal Laboratories Private Limited as a going concern, including without limitation inventory, intellectual property, employees, contracts etc. on a slump sale basis is being acquired by Auro Pharma Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106485318",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — receipt of Notice of Compliance from Health Canada for Dyrupeg biosimilar",
+    "doc_id": "106492846",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Incorporation — This is to inform you that Helix Healthcare B.V., a wholly owned subsidiary of the Company, has incorporated a new wholly owned subsidiary in Philippines by the name of Aurobindo Pharma Philippines Inc. on 23rd January 2026.",
+    "doc_id": "106506449",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'Clarification on Significant Volume Movement in Company s Shares sought vide letter No..:NSE/CM/Surveillance/16398 dated January 30, 2026.",
+    "doc_id": "106514281",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Submission of Clarification Significant Volume Movement in Company s Shares'.",
+    "doc_id": "106515406",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — completion of US FDA Inspection at Unit III of Eugia Pharma Specialities Ltd., a wholly owned subsidiary company",
+    "doc_id": "106524141",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on February 09, 2026.",
+    "doc_id": "106526906",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Aurobindo Pharma Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526937",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release on Unaudited Financial Results of the Company for the third quarter and nine months period ended December 31, 2025.\".",
+    "doc_id": "106526970",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106526980",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Acquisition — Acquisition of 26% stake in Garuda Renewables Private Limited",
+    "doc_id": "106527016",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Amalgamation/Merger — Amalgamation of two wholly owned subsidiaries of the Company.",
+    "doc_id": "106527022",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106529029",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release - Acrotech Biopharma Inc., Announces FDA Approval of ADQUEY (difamilast 1%) Ointment for the Treatment of Mild-to-Moderate Atopic Dermatitis\".",
+    "doc_id": "106534546",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "News Verification — The Exchange has sought clarification from Aurobindo Pharma Limited with respect to recent news item captioned Aurobindo Pharma Shares Fall After USFDA Flags Quality Concerns At Telangana Plant.. The response from the Company is awaited.",
+    "doc_id": "106538895",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "News Verification — The Exchange has sought clarification from Aurobindo Pharma Limited with respect to recent news item captioned Aurobindo Pharma Shares Fall After USFDA Flags Quality Concerns At Telangana Plant.. The response from the Company is attached.",
+    "doc_id": "106539020",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Action(s) taken or orders passed — orders passed by under Central Goods and Services Tax Act",
+    "doc_id": "106540139",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Incorporation — Incorporation of new wholly owned subsidiary in India",
+    "doc_id": "106543528",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Submission of press release that Eugia Pharma receives USFDA Approval for Everolimus Tablets.\".",
+    "doc_id": "106545381",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Completion of US FDA Inspection at Unit I of Eugia Pharma Specialities Ltd",
+    "doc_id": "106546656",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "News Verification — The Exchange has sought clarification from Aurobindo Pharma Limited with respect to recent news item captioned Aurobindo Pharma's P Sarath Chandra Reddy acquitted in Delhi Liquor Scam case.. The response from the Company is awaited.",
+    "doc_id": "106546835",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "News Verification — The Exchange has sought clarification from Aurobindo Pharma Limited with respect to recent news item captioned Aurobindo Pharma's P Sarath Chandra Reddy acquitted in Delhi Liquor Scam case.. The response from the Company is attached.",
+    "doc_id": "106547850",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"Eugia Pharma announces launch of Pomalidomide Capsules in the US\".",
+    "doc_id": "106549396",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106555524",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106556771",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106559347",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106561964",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Entry into Marketing and Distribution Agreement for Biosimilars in EU Territories by CuraTeQ Biologics Private Limited.",
+    "doc_id": "106567952",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Update on solar power purchase agreement and acquisition upto 26% stake in Swarnaakshu Solar Power Private Limited.",
+    "doc_id": "106574553",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 06, 2026.",
+    "doc_id": "106579840",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Disclosure of material issue — Aurobindo Pharma Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106579842",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"Press Release - CuraTeQ Biologics Announces Positive Top-Line Results for Phase 3 Study of Omalizumab Biosimilar BP11\".",
+    "doc_id": "106580555",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Aurobindo Pharma receives USFDA approval for Dapagliflozin Tablets, 5 mg and 10 mg\".",
+    "doc_id": "106582486",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Aurobindo Pharma receives USFDA approval for Dapagliflozin and Metformin Hydrochloride Extended-Release Tablets\".",
+    "doc_id": "106582498",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — expanding existing CMO operations with Merck Sharpe & Dohme Singapore Trading Pte. Ltd by TheraNym Biologics Private Limited, a subsidiary of the Company",
+    "doc_id": "106590294",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Aurobindo Pharma receives USFDA approval for Glycerol Phenylbutyrate Oral Liquid,1.1 grams per mL\".",
+    "doc_id": "106592382",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Aurobindo Pharma receives USFDA approval for Dextromethorphan Polistirex Extended-Release Oral Suspension, 30 mg/5 mL (OTC)\".",
+    "doc_id": "106592939",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Buyback — Buyback",
+    "doc_id": "106595603",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Retirement — Retirement of Mr. N. Ravikiran, Chief Business Officer, Emerging Markets, a Senior Management person of the Company.",
+    "doc_id": "106605929",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Aurobindo Pharma Limited has informed the Exchange that CuraTeQ Biologics Private Limited, a wholly owned subsidiary of the Company Secures Health Canada NOC for Bevqolva Bevacizumab Biosimilar",
+    "doc_id": "106606836",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — resignation of Dr. Sanjay Chaturvedi, CEO of Apitoria Pharma Private Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106608482",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — classification of Unit-VII of Aurobindo Pharma Limited, as Voluntary Action Indicated (VAI)",
+    "doc_id": "106610536",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Closure of Buy Back — Closure of Buy Back with effect from May 15, 2026",
+    "doc_id": "106625422",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106625997",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106626739",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Aurobindo Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634586",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Press Release on Audited Financial Results of the Company for the fourth quarter and year ended March 31, 2026.\".",
+    "doc_id": "106634742",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Cessation — Cessation of MRR Assocaites as Other of the company w.e.f. May 22, 2026.",
+    "doc_id": "106634761",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Appointment of RPR & Associates as Secretarial Auditor of the company w.e.f. May 21, 2026.",
+    "doc_id": "106634776",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Reappointment of Ernst & Young LLP as Internal Auditors of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106634782",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106635615",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "General Updates — Classification of Unit-I of Eugia Pharma Specialities Limited, wholly owned subsidiary of the Company as OAI.",
+    "doc_id": "106638376",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Aurobindo Pharma Inaugurates TheraNym - Pioneering India s Large-Scale Biologics Contract Manufacturing Facility\".",
+    "doc_id": "106653867",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Aurobindo Pharma receives final US FDA approval for Tofacitinib Tablets, 5 mg and 10 mg\".",
+    "doc_id": "106655073",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662253",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Aurobindo Pharma Limited has informed that the necessary approval from US Federal Trade Commission (FTC) for the acquisition of the Lannett business has been obtained today.",
+    "doc_id": "106667475",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668410",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Press Release — a press release dated Jun 22, 2026, titled \"Aurobindo Pharma USA Receives FTC Approval to Acquire Lannett Company\".",
+    "doc_id": "106669052",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106675630",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Completion of US FDA Inspection at Auroactive Pharma Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106678157",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — Intimation of completion of Lannett acquisition by Aurobindo Pharma USA Inc., a wholly owned subsidiary of the Company.",
+    "doc_id": "106680618",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — completion of of transfer of Company s domestic branded generic pharmaceutical formulations products business to Auropharm Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106684180",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Acquisition — incorporation of a new wholly owned stepdown subsidiary in Indonesia.",
+    "doc_id": "106693343",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Intimation of receipt of ANVISA Approval for Biosimilars Manufacturing Facility of CuraTeQ Biologics Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106705088",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Acquisition — Aurobindo Pharma Limited has informed the Acquisition of majority ownership control in A1 Biochem Labs (India) Private Limited, India and A1 Biochem Labs LLC, USA .",
+    "doc_id": "106708782",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Aurobindo Pharma signs non-exclusive voluntary license agreement with MSD\".",
+    "doc_id": "106710543",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Aurobindo Pharma Limited has iIntimated the date of 39th Annual General Meeting of Aurobindo Pharma Limited.",
+    "doc_id": "106715497",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — dispatch of a letter providing a web-link of the Integrated Annual Report 2025-26 to those Members who have not registered their e-mail addresses.",
+    "doc_id": "106723372",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Aurobindo Pharma Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106727326",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release on Unaudited Financial Results of the Company for the first quarter ended June 30, 2026.\".",
+    "doc_id": "106727363",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Amalgamation/Merger — proposal of merger of the two wholly owned stepdown subsidiaries with a wholly owned subsidiary of the Company.",
+    "doc_id": "106727400",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Acquisition — Intimation of incorporation of a new wholly owned subsidiary.",
+    "doc_id": "106741845",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Aurobindo Pharma Limited has informed the Exchange that Unit I of Eugia Pharma Specialities Ltd., received a Warning Letter from US FDA",
+    "doc_id": "106743438",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Classification of US FDA Inspection at Raleigh Plant, North Carolina, owned by Aurolife Pharma LLC, a wholly owned step-down subsidiary of the Company, as Voluntary Action Indicated (VAI).",
+    "doc_id": "106746372",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Completion of US FDA Inspection at Auro Peptides Ltd, a subsidiary/business arm of the Company.",
+    "doc_id": "106752413",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Completion of US FDA Inspection at Lannett Company LLC, a wholly owned subsidiary of Aurobindo Pharma USA, Inc.",
+    "doc_id": "106753715",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Completion of US FDA Inspection at Unit-VI of Apitoria Pharma Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106760472",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Lannett Company LLC, a wholly owned step down subsidiary of the Company announces launch of generic version of Advair Diskus® in the US\".",
+    "doc_id": "106761912",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Acquisition — incorporation of a new wholly owned subsidiary by the name of Avogent Lifesciences Private Limited in India by Apitoria Pharma Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106763611",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Completion of US FDA Inspection at Unit-IV of Apitoria Pharma Private Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106779103",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106779651",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Aurobindo Pharma receives USFDA Final Approval for Beclomethasone Dipropionate HFA Inhalation Aerosol, 40 mcg and 80 mcg\".",
+    "doc_id": "106780484",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Completion of US FDA Inspection at Unit-II of Apitoria Pharma Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106780889",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106800287",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"Acrotech Biopharma Launches ADQUEY in the U.S. and Establishes Dedicated Dermatology Business\".",
+    "doc_id": "106803864",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106804554",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106806067",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — completion of acquisition.",
+    "doc_id": "106806077",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Press Release — a press release dated October 03, 2026, titled \"Aurobindo Pharma receives USFDA Final Approval for Perampanel Tablets, 2 mg, 4 mg, 6 mg, 8 mg, 10 mg, and 12 mg\".",
+    "doc_id": "106806297",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Aurobindo Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845644",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press release on Q2 FY27 Financial Results.\".",
+    "doc_id": "106845686",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Amalgamation/Merger — Amalgamation/Merger of Auroactive Pharma Private Limited with Apitoria Pharma Private Limited wholly owned subsidiaries of the Company.",
+    "doc_id": "106845725",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Acquisition — transfer ownership of Auro Pharma LLC, Russia, from Auro Active Pharma Private Limited to Auropharm Overseas Limited, wholly owned subsidiaries of the Company",
+    "doc_id": "106845736",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106845753",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — Aurobindo Pharma Limited has informed the Exchange that Apitoria Unit 2, an API manufacturing facility of Apitoria Pharma Private Limited., a subsidiary of the Company, receives Establishment Inspection Report from US FDA with classification as Voluntary Action Indicated",
+    "doc_id": "106854780",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — Classification of US FDA Inspection at Lannett Company LLC, a wholly owned subsidiary of Aurobindo Pharma USA, Inc.",
+    "doc_id": "106855729",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — Classification of US FDA Inspection at Unit-VI of Apitoria Pharma Private Limited, a wholly owned subsidiary of the Company as VAI.",
+    "doc_id": "106868069",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — change in address of corporate office of RTA.",
+    "doc_id": "106870223",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — receipt of Establishment Inspection Report (EIR) from US FDA for Auroactive Pharma Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106877596",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Acquisition — Aurobindo Pharma Limited has informed the Exchange thatAuropharm Overseas Limited, a wholly owned subsidiary of the Company, has incorporated a new wholly owned subsidiary by the name of AUROGEN PHARMA ZAMBIA LIMITED, in Zambia.",
+    "doc_id": "106879712",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — successful completion of Pre-approval Inspection (PAI) by US FDA at Unit-IV of APL Healthcare Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106883440",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Press Release - CuraTeQ Biologics receives positive opinion from CHMP / EMA for Bevqolva , a bevacizumab biosimilar\".",
+    "doc_id": "106885358",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aurobindo Pharma makes and sells generic medicines worldwide and the active ingredients (APIs) that go into them. In the September 2026 quarter, formulations were ₹9,102 crore, about 89% of revenue of ₹10,263 crore, and APIs ₹1,162 crore, about 11%. By market, the US brought ₹4,555 crore (44% of revenue), Europe ₹3,161 crore, growth markets ₹1,026 crore and antiretroviral (ARV) formulations ₹359 crore. Its Eugia arm sells specialty and injectable products (about US$513 million in FY26), and it has smaller biosimilar, branded-specialty (Acrotech) and Indian branded businesses.",
+  "new": [
+   {
+    "name": "Lannett acquisition (US controlled substances and a US plant)",
+    "kind": "acquisition",
+    "what": "Aurobindo's US subsidiary completed the purchase of Lannett on 29 June 2026, after US Federal Trade Commission approval. Lannett brings non-opioid controlled-substance generics (including ADHD products), a plant in Seymour, Indiana running at about 40% utilisation, some contract manufacturing and an inhalation pipeline. The September 2026 quarter was the first with Lannett included, and US revenue rose to US$477 million from US$399 million the quarter before. The company does not disclose Lannett's contribution.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Agreement signed July 2025; completed 29 June 2026; first consolidated in the September 2026 quarter",
+    "numbers": {
+     "revenue_cr": 2867,
+     "revenue_period": "annual size of Lannett as management described it in May 2026, before completion (about US$300 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2334,
+     "target": "Net sales of at least US$60 million a quarter before new launches; US business aiming for the US$2 billion revenue milestone in the next one to two years",
+     "market": null
+    },
+    "numbers_note": "Revenue is US$300 million converted at the ₹95.55 average rate shown in the Q2 FY27 presentation; it is management's description of Lannett's size, not a reported contribution. The capex figure is the US$247 million cash paid, converted at about ₹94.5 per US$ (the rate implied in the Q1 FY27 call). About ₹200 crore of Lannett operating cost was included in the September 2026 quarter.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About US$300 million a year is roughly ₹2,870 crore, or about 8% of trailing sales of ₹36,912 crore. Management's floor of US$60 million a quarter would be about ₹2,290 crore a year, about 6%, before new launches and higher plant utilisation.",
+    "earnings_effect": "Management says Lannett is profitable and its EBITDA margin is in line with or better than the company's overall margin of about 21%. Staff overlaps have been cut, and procurement savings and higher utilisation are expected to add more.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And you are already aware that Lannett is about $300 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "EBITDA is either in line with overall EBITDA or better"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we have about 40 percent utilization"
+     }
+    ],
+    "watch": "The US FDA classified its August 2026 inspection of Lannett's Seymour plant as official action indicated (filing of 11 November 2026), controlled-substance volumes are capped by quotas, and raising utilisation needs product filings that take time."
+   },
+   {
+    "name": "US respiratory / inhalation products (generic Advair, generic QVAR, partnered inhalers)",
+    "kind": "business_line",
+    "what": "Aurobindo had no inhaler sales in the US until August 2026, when Lannett launched a generic of Advair Diskus, the first product from its inhalation pipeline. In September 2026 it received final approval for its first metered-dose inhaler, a generic of QVAR, to be made at its Raleigh, North Carolina plant; the FDA closed that plant's inspection as voluntary action indicated in August 2026. At least four more inhalation products are in development, and one is partnered with a major pharmaceutical company.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Generic Advair launched August 2026; generic QVAR approved September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management agreed that around mid-2029 is a fair time to expect a scaled-up respiratory business across three or four products",
+     "market": "Management says the market for these products is 'several billions' of dollars"
+    },
+    "numbers_note": "No revenue figure is given; generic Advair was launched mid-quarter and management said the full benefit was not in the September 2026 quarter.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only a market described as several billion dollars and no revenue, share or sales target. Raleigh's utilisation is described as nominal and the larger products wait on loss of exclusivity more than 18 months out.",
+    "earnings_effect": "Not stated in figures; management describes respiratory as a high-value segment that should improve the product mix.",
+    "evidence": [
+     {
+      "doc": "F085",
+      "quote": "This launch marks the first product from our inhalation pipeline to be commercialized in the US,"
+     },
+     {
+      "doc": "F089",
+      "quote": "This represents Aurobindo’s first metered-dose inhaler (MDI) product"
+     },
+     {
+      "doc": "T1",
+      "quote": "It is several billions, I would say."
+     }
+    ],
+    "watch": "Only one product is selling, the Raleigh plant has not yet started making inhalers, and the larger products depend on development, approvals and loss-of-exclusivity dates that management says can move."
+   },
+   {
+    "name": "ADQUEY (difamilast) and a dedicated US dermatology business",
+    "kind": "product",
+    "what": "ADQUEY is a non-steroidal ointment for mild-to-moderate atopic dermatitis, licensed from Otsuka and sold in the US by Aurobindo's subsidiary Acrotech. It was approved by the FDA in February 2026 and launched around the start of October 2026. It is the company's first new chemical entity, and a separate dermatology field force was put in place for it.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "FDA approval 13 February 2026; US launch announced 30 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management declined to give a market-share or peak-sales target and asked to revisit after a few quarters",
+     "market": "An analyst put the non-steroidal topical market at around US$1 billion; management's understanding is that it is growing at around 20%"
+    },
+    "numbers_note": "The US$1 billion market size is the analyst's figure on the call, not the company's.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales, share or peak-sales figure is given. The only sizing is an analyst's roughly US$1 billion market (about ₹9,500 crore at the Q2 rate), against company sales of ₹36,912 crore.",
+    "earnings_effect": "Not stated; the company has taken on the cost of a field force ahead of sales, and the terms with Otsuka were not disclosed.",
+    "evidence": [
+     {
+      "doc": "F092",
+      "quote": "The launch marks Acrotech’s entry into the U.S. dermatology market"
+     },
+     {
+      "doc": "T1",
+      "quote": "Swami Iyer: Yes, we have set up field force for the ADQUEY launch, and they are all in place."
+     }
+    ],
+    "watch": "This is the company's first branded dermatology launch, and management says establishing market access and physician adoption will take a long time."
+   },
+   {
+    "name": "Biosimilars (CuraTeQ) moving from development to selling",
+    "kind": "business_line",
+    "what": "After about US$450 million of investment since 2018, CuraTeQ has four biosimilars on the market: pegfilgrastim, filgrastim, bevacizumab and trastuzumab. They are sold in the UK, several EU countries and Mexico, directly and through partners Orion and STADA. Denosumab and omalizumab are filed with the European regulator, first US filings are planned this financial year, and a 10,000-litre capacity addition is in progress.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First European biosimilar batch invoiced by November 2025; commercial supplies described as two quarters old in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Seven to eight products in the EU, UK and Canada by 2028-29 and at least three products in the US by 2030; management calls 2029-2030 the inflection point",
+     "market": "Omalizumab is described as a potential US$4 billion global market; next-wave products target reference-drug sales of US$4.2 billion to US$17.6 billion each (2025)"
+    },
+    "numbers_note": "The US$450 million is cumulative capital and operating spend to May 2026, so it is not entered as capex. No biosimilar revenue is disclosed; the Europe head called the UK contribution not substantial.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management refuses to give revenue guidance. The only sizing remark is that US$50-60 million of revenue on a product such as pegfilgrastim in the US would keep the company 'in the game', and US approvals are not expected before 2028-2030.",
+    "earnings_effect": "Management expects gross margins of 65-75% in the US even after 70-80% price erosion. R&D spend has already eased as Phase 3 trials finish, which helps margins now.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Satakarni Makkapati: About $450 million is the overall investment including CapEx and OpEx"
+     },
+     {
+      "doc": "T2",
+      "quote": "Canada by 28-29 is on track with four approvals already received."
+     },
+     {
+      "doc": "T1",
+      "quote": "V. Muralidharan: I would not say it is substantial, but it is encouraging."
+     }
+    ],
+    "watch": "The company is a late entrant with 8 to 11 competitors per molecule, sales so far are small, and the US filings and FDA plant inspection have yet to happen."
+   },
+   {
+    "name": "TheraNym biologics contract manufacturing for MSD",
+    "kind": "business_line",
+    "what": "TheraNym is a new subsidiary that will make commercial biologic drugs under contract for one anchor customer, MSD (Merck Sharp & Dohme). Three product schedules have been signed. Unit 1 (60 kilolitres) was inaugurated on 3 June 2026 and is to be qualified by March 2027; Unit 2 (another 60 kilolitres) is a greenfield plant due to be ready for qualification in 2030. It is a business the company was not in before.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First MSD product schedule signed May 2024; Unit 1 inaugurated 3 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "Steady revenue from Unit 1 from calendar 2028 and from Unit 2 from 2031; around US$150 to US$200 million from 2032 across both units",
+     "market": "The global biologics CDMO/CMO market is stated to be growing at over 12% a year"
+    },
+    "numbers_note": "The ₹1,000 crore is the commitment for the first two bioreactor lines as stated in November 2025; the February 2026 call put spend for the first two products at US$120-130 million. Unit 2 is a further US$180 million (about ₹1,725 crore at the ₹95.825 rate in the Q2 FY27 presentation).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Revenue only begins in calendar 2028 with customer stockpiling from Unit 1. The US$150-200 million target (about ₹1,430-1,910 crore, or 4-5% of current sales) is for 2032, beyond a three-year view.",
+    "earnings_effect": "Investment phase now with no revenue. Management expects EBITDA margins of around 35 to 50% once running, well above the company's 21%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "1 and Unit 2, 2032, you should be looking at around US$150 to $200 million as a good case"
+     },
+     {
+      "doc": "T2",
+      "quote": "the EBITDA margins will be around 35 to 50%"
+     },
+     {
+      "doc": "F060",
+      "quote": "inauguration of TheraNym, one of India's largest dedicated biologics contract manufacturing organisations (CMO)."
+     }
+    ],
+    "watch": "The whole business rests on a single customer, and revenue depends on plant qualification, validation batches and regulatory approvals that are still ahead."
+   },
+   {
+    "name": "Penicillin-G / 6-APA plant (Lyfius) and the minimum import price",
+    "kind": "capacity",
+    "what": "A new fermentation plant makes Penicillin-G and converts it into 6-APA and amoxicillin, replacing imported raw material for the company's own antibiotics and selling the surplus to other Indian makers. It started operations on 1 July 2025 and now produces about 10,000 tonnes a year against a capability of 15,000 tonnes. In January 2026 the government set a one-year minimum import price on these products, and an anti-dumping case has been filed.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Operations began 1 July 2025; minimum import price notified 29 January 2026",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "external sales of Pen-G and 6-APA in Q4 FY26 (stated as 'more than'); most output is used in-house",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around 12,000 tonnes by next year would be 'a great achievement'; a government production-linked incentive of ₹240 crore for every 10,000 tonnes",
+     "market": "Indian demand of around 9,000 to 10,000 tonnes"
+    },
+    "numbers_note": "The plant lost over ₹200 crore at EBITDA level in FY26 and is now slightly EBITDA-positive before the incentive.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Most output is consumed internally and management gives no price or external revenue target; the only external figure is more than ₹100 crore in one quarter against quarterly sales of about ₹10,000 crore.",
+    "earnings_effect": "A swing from an EBITDA loss of over ₹200 crore in FY26 to a small positive now, expected to rise significantly; it lowers raw-material cost (gross margin up about a percentage point) while raising power and fuel cost.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Last year as a whole, we would have incurred around ₹200 crores plus EBITDA loss on account"
+     },
+     {
+      "doc": "T1",
+      "quote": "Already we are in a positive EBITDA, but it’s a very low number"
+     },
+     {
+      "doc": "T3",
+      "quote": "have sold more than ₹100 crores worth of material in the last quarter"
+     }
+    ],
+    "watch": "Profitability depends on government policy (the minimum import price is for one year only) and on import prices for 6-APA, which management called predatory."
+   },
+   {
+    "name": "China oral-solid plant supplying Europe and the US",
+    "kind": "capacity",
+    "what": "A tablet plant in China with capacity of more than 2 billion units began invoicing in April 2025 and supplies upwards of 15 products, mainly to Europe and now also to the US. Production doubled over the 12 months to mid-2026. In December 2025 the company agreed to buy a further 20% of its Chinese joint venture, Luoxin Aurovitas.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Invoicing since April 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Output beyond 2 billion tablets by end of the year or mid next year; 'triple digit' turnover in two to three years (said in November 2025); low double-digit EBITDA margin for FY27",
+     "market": null
+    },
+    "numbers_note": "The currency of 'triple digit' is not stated; an analyst's follow-up suggested about US$150 million and the CFO replied 'Could be'. The plant lost about US$7 million at EBITDA level in FY26 and US$3-4 million in the first half of FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "If 'triple digit' means US$100 million or more, that is ₹950 crore and upward, about 2.6% or more of ₹36,912 crore; part of this is captive supply that shows up in Europe's sales.",
+    "earnings_effect": "Loss-making so far; management expects break-even in the December 2026 quarter and then a contribution, and credits captive supply with lifting Europe's margin to about 20%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "S. Subramanian: So, the China plant, we are having a capacity of more than 2 billion tablets."
+     },
+     {
+      "doc": "T1",
+      "quote": "S. Subramanian: We’ll be achieving the breakeven this quarter, Damayanti."
+     },
+     {
+      "doc": "T5",
+      "quote": "time we will be able to achieve triple digit turnover number."
+     }
+    ],
+    "watch": "Break-even has slipped from the Q3-Q4 FY26 target given in November 2025 to the December 2026 quarter, so the ramp is slower than first guided."
+   },
+   {
+    "name": "A1 Biochem acquisition (contract research, to build a small-molecule CRDMO)",
+    "kind": "acquisition",
+    "what": "The API subsidiary Apitoria bought 80% of A1 Biochem, a contract research organisation doing chemistry services mainly for US clients, at an enterprise value of US$17 million; the deal closed on 2 October 2026. Aurobindo plans to combine it with its API plants to offer contract research, development and manufacturing, which it did not offer before.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Approved 23 July 2026; completed 2 October 2026",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "A1 Biochem's turnover 'as on date', stated August 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 144.5,
+     "target": "The founder, who stays as CEO with 20%, aims for three to five times the current size over three to five years",
+     "market": null
+    },
+    "numbers_note": "The capex figure is the US$17 million enterprise value converted at ₹85 per US$, as the filing gives no rate.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Three to five times ₹100 crore is ₹300-500 crore, about 1% of trailing sales of ₹36,912 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "is having a turnover of around 100 crores"
+     },
+     {
+      "doc": "T2",
+      "quote": "And he has a very big vision of taking it to at least three to five X in over a"
+     },
+     {
+      "doc": "F072",
+      "quote": "in the Contract Research Services business of A1 Biochem Group, at an enterprise value of USD 17 million,"
+     }
+    ],
+    "watch": "It is very small against the group and the manufacturing leg of the plan has not yet been built."
+   },
+   {
+    "name": "Vizag injectables plant (Eugia Steriles) with a GLP-1 cartridge line",
+    "kind": "capacity",
+    "what": "A new injectables plant near Visakhapatnam will have eight lines, including pre-filled syringes and a cartridge line on which the company plans to make its GLP-1 products in-house. Three products had been filed from it by February 2026 with about ten more under filing, and the FDA did a pre-approval inspection in June 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Filings under way by February 2026; FDA pre-approval inspection 10-19 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Slow commercialisation in FY27 and full benefit from FY28",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity value or target for this plant or for GLP-1 products.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we have a cartridge line where like we will be taking all the GLP-1 products from"
+     },
+     {
+      "doc": "T4",
+      "quote": "We expect a slow commercialization to happen in next year"
+     },
+     {
+      "doc": "F064",
+      "quote": "The inspection concluded with 5 observations and will be responded to within the stipulated time."
+     }
+    ],
+    "watch": "The FDA pre-approval inspection ended with five observations and no clearance is reported, and the company says it will be in the second phase of GLP-1 launches."
+   },
+   {
+    "name": "India branded formulations business (Khandelwal acquisition, Auropharm)",
+    "kind": "geography",
+    "what": "Aurobindo has historically sold little in India. In January 2026 it bought the non-oncology prescription business of Khandelwal Laboratories for about US$32 million, and on 1 July 2026 it moved its whole domestic branded business into a separate subsidiary, Auropharm. Domestic sales were ₹104 crore in the June 2026 quarter against ₹75 crore the quarter before.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Khandelwal purchase approved 1 January 2026; transfer to Auropharm effective 1 July 2026",
+    "numbers": {
+     "revenue_cr": 104,
+     "revenue_period": "Q1 FY27 (June 2026 quarter)",
+     "share_of_sales_pct": 1.1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double-digit growth for the domestic formulation business in FY27",
+     "market": null
+    },
+    "numbers_note": "Share of sales is ₹104 crore over Q1 FY27 revenue of ₹9,150 crore. Before the acquisition the India business was ₹275-300 crore a year.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹104 crore a quarter is about ₹416 crore a year, about 1.1% of sales, and management guides only to double-digit growth and says it will not go aggressive in India.",
+    "earnings_effect": "Management says the Khandelwal business is contributing to the EBITDA margin; no figure is given.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "*includes domestic sales of ₹ 104 Cr in Q1 FY27 against ₹ 75 Cr in Q4 FY26"
+     },
+     {
+      "doc": "T3",
+      "quote": "India business is evolving into a new growth engine for the company"
+     }
+    ],
+    "watch": "The business is about 1% of sales and management has said it will make only small acquisitions in India."
+   },
+   {
+    "name": "First-to-file US generic launches (pomalidomide, dapagliflozin)",
+    "kind": "product",
+    "what": "Eugia launched generic pomalidomide capsules in the US in March 2026 as one of several first-to-file applicants. In April 2026 the company received approval for generic dapagliflozin tablets with eligibility for 180 days of shared exclusivity. These are ordinary generics in kind, but the reference brands are large.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Pomalidomide launched 4 March 2026; dapagliflozin approved 7 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Brand market size per IQVIA: pomalidomide about US$3.3 billion; dapagliflozin US$10.2 billion"
+    },
+    "numbers_note": "Market sizes are for the branded reference products before generic price erosion; the company gives no sales figure for either.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed; management calls pomalidomide a decent contributor in the September 2026 quarter but shared among many first-to-file players.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "an estimated market size of approximately US$ 3.3 billion in the U.S."
+     },
+     {
+      "doc": "T1",
+      "quote": "it’s a decent product, but it is not that great out-of-the-sky opportunity"
+     },
+     {
+      "doc": "F040",
+      "quote": "The approved product has an estimated market size of US$ 10.2 billion for the twelve months ending"
+     }
+    ],
+    "watch": "Exclusivity is shared and temporary, so the contribution can fade quickly as more generics enter."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-15",
+    "what": "Third product schedule with MSD for contract manufacture of biologics at TheraNym, which leads to the 60-kilolitre Unit 2 plant",
+    "customer": "MSD (Merck Sharp & Dohme)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "MSD is all centered around one anchor customer."
+   },
+   {
+    "date": null,
+    "what": "Biosimilar tender won in Mexico, the first commercial foothold in Latin America",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "just won a tender in Mexico, which we have to service in this year"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-30",
+    "kind": "acquisition",
+    "with": "Lannett Company (bought from Lannett Seller Holdco, Inc.)",
+    "what": "Purchase of 100% of Lannett, a US generic company, for US$250 million on a cash-free, debt-free basis; US$247 million cash was paid.",
+    "opens": "Non-opioid controlled-substance generics, a US manufacturing plant in Indiana, an inhalation pipeline and some contract manufacturing.",
+    "value_cr": 2334,
+    "doc": "T2",
+    "quote": "after payment of $85 million towards buyback and $247 million for Lannett acquisition"
+   },
+   {
+    "date": "2026-07-23",
+    "kind": "acquisition",
+    "with": "A1 Biochem Group (founder Dr. Rajendra Gadikota keeps 20%)",
+    "what": "Purchase of 80% of a contract research business in India and the US, completed 2 October 2026.",
+    "opens": "A contract research platform with 50+ clients, to be combined with API plants into a research, development and manufacturing service.",
+    "value_cr": 144.5,
+    "doc": "F072",
+    "quote": "in the Contract Research Services business of A1 Biochem Group, at an enterprise value of USD 17 million,"
+   },
+   {
+    "date": "2026-04-15",
+    "kind": "partnership",
+    "with": "MSD (Merck Sharp & Dohme)",
+    "what": "Third product schedule under the TheraNym contract manufacturing arrangement; a greenfield drug-substance plant (Unit 2) is being built for it at an estimated US$180 million.",
+    "opens": "A second 60-kilolitre block of contracted biologics capacity, with revenue expected from 2031.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "As part of the third product schedule with MSD, ground-breaking"
+   },
+   {
+    "date": "2026-07-24",
+    "kind": "licence",
+    "with": "MSD (Merck & Co., Inc.)",
+    "what": "Non-exclusive, royalty-free voluntary licence to make and supply generic alimatravir, an HIV-prevention drug still in Phase 3, to 129 low- and middle-income countries.",
+    "opens": "A future product for the antiretroviral business, subject to trial results and regulatory approvals.",
+    "value_cr": null,
+    "doc": "F073",
+    "quote": "Aurobindo Pharma signs non-exclusive voluntary license agreement with MSD"
+   },
+   {
+    "date": "2026-03-25",
+    "kind": "partnership",
+    "with": "STADA (EU) and Orion (Nordics)",
+    "what": "Marketing and distribution agreements for CuraTeQ's biosimilars in European territories where Aurobindo has no presence of its own.",
+    "opens": "Wider European coverage for biosimilars through partner brands; first STADA supplies are due in the December 2026 quarter.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Distribution agreements with STADA (EU) and"
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "licence",
+    "with": "Otsuka Pharmaceutical",
+    "what": "US commercialisation licence for difamilast, sold as ADQUEY ointment for atopic dermatitis.",
+    "opens": "The company's first new chemical entity and its entry into US branded dermatology.",
+    "value_cr": null,
+    "doc": "F092",
+    "quote": "Difamilast was originally discovered by Otsuka Pharmaceutical and licensed to Acrotech Biopharma for U.S."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "An unnamed major pharmaceutical company",
+    "what": "Partnership for a high-value inhalation product for the US, expected in the future; development payments are being capitalised.",
+    "opens": "A large respiratory product beyond the company's own pipeline.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "actually we have already partnered with them, and we expect the product in the"
+   },
+   {
+    "date": "2025-12-22",
+    "kind": "joint_venture",
+    "with": "Shandong Luoxin Pharmaceutical Group",
+    "what": "Binding agreement to buy a further 20% of the Chinese joint venture Luoxin Aurovitas Pharma (Chengdu).",
+    "opens": "A larger stake in its China business.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "(Luoxin Aurovitas), a 30:70 joint venture company between Helix and Shandong Luoxin, to acquire 20%"
+   },
+   {
+    "date": "2026-01-01",
+    "kind": "acquisition",
+    "with": "Khandelwal Laboratories Private Limited",
+    "what": "Purchase of its branded non-oncology prescription formulations business in India on a slump-sale basis; the May 2026 call put the consideration at around US$32 million.",
+    "opens": "A larger Indian branded prescription business.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "non-oncology prescription formulations business (the “Business”) of Khandelwal Laboratories Private Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Indian government set a one-year minimum import price on Penicillin-G, 6-APA and amoxicillin in January 2026; the company has since also filed an anti-dumping case and says 6-APA prices have recently risen.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F011",
+    "quote": "Import Price (MIP) on Penicillin-G, 6-Aminopenicillanic Acid (6-APA) and Amoxicillin Trihydrate, applicable to imports"
+   },
+   {
+    "condition": "Raw material, solvent and freight costs have risen because of the Gulf / Middle East situation, and management says the full cost effect has not yet passed into consumption.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "despite increase in input cost and freight rate"
+   },
+   {
+    "condition": "US FDA compliance actions: Eugia Unit III and Unit I were classified official action indicated in 2026, Unit I then received a warning letter, and the newly bought Lannett plant was classified official action indicated in November 2026. This holds back new injectable approvals.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F062",
+    "quote": "FDA has now determined that the inspection classification of this facility is “official action indicated”"
+   },
+   {
+    "condition": "A US policy push to manufacture medicines in the US; management says its Lannett and Aurolife plants leave it better placed than most if this becomes mandatory.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "somebody is prepared to handle it, Aurobindo is the one, because we already have a"
+   },
+   {
+    "condition": "Regulators in Europe, the UK and Canada, and a US FDA draft guidance of October 2025, are reducing the need for large Phase 3 efficacy trials for biosimilars, which cuts development cost and time.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "the key regulatory shifts include reducing the reliance on comparative efficacy"
+   }
+  ],
+  "summary": "The largest new thing is the Lannett acquisition, completed in June 2026: a US business of about US$300 million a year (roughly 8% of Aurobindo's ₹36,912 crore of trailing sales), which helped lift September-quarter revenue 24% to ₹10,263 crore. Several other new things are real but still small or undisclosed: a first US inhaler launch (generic Advair) with a first metered-dose inhaler approved, the first new chemical entity (ADQUEY) with a new dermatology sales force, four biosimilars now selling in Europe, the UK and Mexico, and a small contract-research acquisition. The Penicillin-G plant has moved from an EBITDA loss of over ₹200 crore in FY26 to a small profit, and the China tablet plant is expected to break even in the December 2026 quarter; both are mainly about margin. Biologics contract manufacturing for MSD is new to the company and could carry 35-50% EBITDA margins, but revenue only starts in 2028 and the US$150-200 million target is for 2032. Management guides to FY27 EBITDA above ₹8,000 crore at a margin above 21%, rising to above 22% in FY28. Unproven are the sales of every new product line (none is disclosed), the US filings for biosimilars, and FDA compliance, where two Eugia plants and the Lannett plant carry adverse classifications.",
+  "nothing_new_because": null
+ }
+}

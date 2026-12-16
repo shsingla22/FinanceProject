@@ -1,70 +1,60 @@
 # Concord Biotech Ltd. (CONCORDBIO) — what is new
 
-**Rating: C 41** — something new 50 · new high off a proper base 0 · newer company 91. **A new product selling; a new chief financial officer.**
+Industry: Pharmaceuticals · rank 451 by market value · sales of the last four quarters ₹1,170 cr (latest quarter +25.1% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Pharmaceuticals · rank 451 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 149 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 70 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 8 |  |
-| **1. Something new** | **50** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **91** | 15% of the rating |
-| **Rating** | **41 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 70 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 2** (score 60).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 2 Jun 2026 | Updates | Abbreviated New Drug Application (ANDA) Approval for Mycophenolate Mofetil for Oral Suspension USP, 200 mg/mL'. |
-| 10 Jun 2026 | General Updates | Concord Biotech Secures Abbreviated New Drug Application (ANDA) Approval for Tofacitinib Tablets, 5 mg and 10 mg |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 6.8 sentences each on average (score 83).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *call transcript, 3 Nov 2026* — “We have launched Inspira, our dermatology division.”
-- *call transcript, 3 Nov 2026* — “When it comes to oncology products like Romidepsin has picked up well because of some of the customers launching the products in the U.S. market and products like Everolimus continue to see traction.”
-- *call transcript, 3 Nov 2026* — “We have added quite a few customers as new product additions are happening, particularly in the antiinfectives, antifungal segments.”
-- *call transcript, 3 Nov 2026* — “And with the new launch in Oncology products, there have been several new customers that have been added in the last 6 months and as we continue to build on some of the new products that we expect to launch in the coming quarters, they are also mostly in the Anti-infectives, Antifungal segment.”
-- *call transcript, 3 Nov 2026* — “So, Stellon continues to make inroads for all the products that it has as approved and commercial, and the new launches, the team is working to kind of gain market share when it comes to the oral solid dosages in the U.S.”
-- *call transcript, 3 Nov 2026* — “And I think this is something that we continue to do not only for the new products, but also for the existing products where we hold a significant market share.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +25.1% on a year earlier — the evidence (83) counts 85%.
+**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
 
-## 2. A new management — 25 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief financial officer | Raviraj Karia | Chief Financial Officer | 18 Dec 2025 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 8 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 8 Dec 2025 | CFO: effective | Raviraj Karia takes over from Lalit Sethi (external); Chief Financial Officer (CFO) and Key Managerial Personnel (KMP). retirement | 25 |
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “On the recommendation of the Nomination and Remuneration Committee, Audit Committee and the Board of Directors of the Company in their respective meetings held today , approved appoint ment of Mr. Raviraj Karia as Chief Financial officer of the Company, as a (Key Managerial Personnel) of the Company in terms of Section 203 of the Companies Act, 2013 with effect from December 18, 2025.”
 
-Its operating margin is lower than a year ago (34% against 36%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On rising selling prices:
-
-- *call transcript, 18 Feb 2026* — “So it has been mostly or majorly a volume game rather than a price increase way of growing.”
-
-**Across the industry** (Pharmaceuticals; 80 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
-
-## 4. A newer company — 91 of 100
+## A newer company
 
 Listed on NSE on 18 Aug 2023: 3.3 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹582.10 on 15 Dec 2026, 27.9% below the 52-week high of ₹807.50.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/CONCORDBIO.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **66** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **91** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **50 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,89 +1,43 @@
 # Alkem Laboratories Ltd. (ALKEM) — what is new
 
-**Rating: D 38** — something new 51 · new high off a proper base 14 · newer company 34. **A new product selling; an appointment to the chief executive's seat.**
+Industry: Pharmaceuticals · rank 176 by market value · sales of the last four quarters ₹15,632 cr (latest quarter +13.8% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Pharmaceuticals · rank 176 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 286 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 59 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 50 |  |
-| 1c. New industry conditions | 23 |  |
-| **1. Something new** | **51** | 55% of the rating |
-| **3. New high off a proper base** | **14** | 30% of the rating |
-| **2. Newer company** | **34** | 15% of the rating |
-| **Rating** | **38 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 59 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 12** (score 100).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 4 Feb 2025 | Press Release | a press release dated February 04, 2025, titled "Alkem Laboratories Limited has announced the launch of Kojiglo serum in India for managing facial hyperpigmentation.". |
-| 12 Mar 2025 | Press Release | a press release dated March 12, 2025, titled "Alkem launches generic empagliflozin and its combinations in India under the brand name Empanorm .". |
-| 19 Aug 2025 | Press Release | a press release dated August 19, 2025, titled "Alkem launches Olesoft Trucera, an advanced ceramide-boostingmoisturizing lotion for skin barrier repair.". |
-| 22 Sep 2025 | Press Release | a press release dated September 22, 2025, titled "Alkem launches Pertuza, a pertuzumab biosimilar, in India for treatment of HER2-positive breast cancer.". |
-| 20 Nov 2025 | Press Release | a press release dated November 20, 2025, titled "Press Release Alkem launches probiotic DSS , the original De Simone formulation, in India for gut health management". |
-| 8 Jan 2026 | Press Release | a press release dated January 08, 2026, titled "Alkem launches Renocia cyclical therapy, a nutritional supplements kit, to support hair growth". |
-| 21 Mar 2026 | Press Release | a press release dated March 21, 2026, titled "Alkem Laboratories launches Semaglutide injection in India, with weekly therapy starting at INR 450/- ". |
-| 7 Apr 2026 | Press Release | a press release dated April 07, 2026, titled "Alkem launches A to Z Daily, an everyday multivitamin supplement for body and mind". |
-| 2 Jun 2026 | Press Release | a press release dated Jun 02, 2026, titled "Alkem Laboratories Limited becomes first in India to launch semaglutide in single-shot pre-filled syringes at price starting INR350.". |
-| 8 Sep 2026 | Press Release | a press release dated September 08, 2026, titled "Press Release Alkem Laboratories Limited launches Renocia Exo , India s first patented Ginsenoside Exosome-based hair growth serum". |
-| 16 Sep 2026 | Press Release | a press release dated September 16, 2026, titled "Press Release Alkem Laboratories Limited launches NeuCeno (cenobamate) for the treatment of partial-onset seizures in adult patients.". |
-| 15 Dec 2026 | Press Release | a press release dated December 15, 2026, titled "Alkem Wellness Limited, wholly owned subsidiary of the Company announces launch of Alkem Vet, expanding into India s Animal Health Market.". |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 6.0 sentences each on average (score 80).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *call transcript, 18 Nov 2026* — “However, the price erosion was to an extent of about 16%, which was partially offset by new product launches to an extent of 3%.”
-- *call transcript, 18 Nov 2026* — “It does impact our new launches, I mean, new approvals primarily.”
-- *call transcript, 18 Nov 2026* — “We are also expected to ramp up in the tolvaptan launch, plus some new launches expected.”
-- *call transcript, 18 Nov 2026* — “One overhang at the moment is the site remedial measure that the site is undergoing, and therefore new product approvals have been stalled.”
-- *call transcript, 18 Nov 2026* — “Therefore, new product launches that are likely to happen are not really going to meaningfully raise the revenue guidance for us.”
-- *call transcript, 18 Nov 2026* — “The big delta would be in U.S. whenever we launch our products in U.S.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +13.8% on a year earlier — the evidence (100) counts 59%.
+**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
 
-## 2. A new management — 50 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| an appointment to the chief executive's seat | Amrut Naik | Chief Executive Officer | 3 Nov 2026 | nobody is seen leaving the seat: a new post, or the same person under a new title | 50 |
-| a new chief financial officer | Gopal Kothari | Chief Financial Officer | 12 Nov 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-From the filing of 3 Nov 2026: “ted has informed the Exchange regarding Appointment of Dr. Amrut Naik as Chief Executive Officer (CEO) and Key Managerial Personnel of the company with effect from November 11,”
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 24 Apr 2026 | CEO: effective | Amrut Naik takes over from Vikas Gupta; Chief Executive Officer (CEO) and Key Managerial Personnel. resignation | 80 |
+| 24 Sep 2026 | CFO: effective | Gopal Kothari takes over from Nitin Agrawal; Chief Financial Officer (CFO) and Key Managerial Personnel. resignation | 25 |
 
-## 3. New industry conditions — 23 of 100
+From the filings: “Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to inform you that Dr. Vikas Gupta has resigned from the position of Chief Executive Officer & Key Managerial Personnel of the Company to pursue new professional opportunities.”
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 1; a new technology 0 (score 25).
-
-Its operating margin is 23% against 23% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2025* — “This scarcity may increase costs and affect supply chains.”
-
-On rising selling prices:
-
-- *call transcript, 18 Nov 2026* — “First, two or three quarters back, we had this price increase in penicillin because of the government import price imposition.”
-- *call transcript, 20 Aug 2026* — “And also, we have increased our prices because of increase in API prices.”
-- *call transcript, 20 Aug 2026* — “For the full year, we maintained the same guidance because there may be some impact on account of API price increases, which we have already seen.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2025* — “This innovative platform enables Enzene to offer integrated services and disruptive technologies that have attracted significant interest across global markets.”
-
-**Across the industry** (Pharmaceuticals; 80 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
-
-## 4. A newer company — 34 of 100
+## A newer company
 
 Listed on NSE on 23 Dec 2015: 11.0 years ago.
 
-## 5. A new high off a properly formed base — 14 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹5,170.00 on 15 Dec 2026, 12.9% below the 52-week high of ₹5,933.50.
 
@@ -91,5 +45,19 @@ The base: **Cup with handle** — Handle forming for 25 sessions; pivot ₹5,475
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/ALKEM.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 80 | a new chief executive from inside |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **80** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **34** | 15% of the rating |
+| **3. New high off a proper base** | **14** | 30% of the rating |
+| **Rating** | **53 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

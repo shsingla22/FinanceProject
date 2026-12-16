@@ -1,65 +1,42 @@
 # Aequs Ltd. (AEQUS) — what is new
 
-**Rating: D 37** — something new 33 · new high off a proper base 13 · newer company 100. **A new product selling; a new chief financial officer.**
+Industry: Aerospace & Defense · rank 420 by market value · sales of the last four quarters ₹1,498 cr (latest quarter +45.0% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Aerospace & Defense · rank 420 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 141 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 4 call transcripts, 4 investor presentations, 1 annual report.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 45 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **33** | 55% of the rating |
-| **3. New high off a proper base** | **13** | 30% of the rating |
-| **2. Newer company** | **100** | 15% of the rating |
-| **Rating** | **37 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 45 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 1** (score 45).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 15 May 2026 | Press Release | a press release, titled "Aequs and IIT Dharwad Roll Out Advanced Materials R&D Ecosystem". |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 4 call transcripts of the last year speak of new products in 1.8 sentences each on average (score 39).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *call transcript, 29 Oct 2026* — “Scaling work with Mattel involved developing new products to their specification and then ramping up production, which naturally takes time.”
-- *call transcript, 29 Oct 2026* — “In summary, when we set the Q4 milestone, we assumed a shorter learning curve at our new facilities and faster knowledge transfer as we ramped up new products and customers.”
-- *call transcript, 29 Oct 2026* — “Second, the business incurred costs associated with the introduction of new product variants, along with higher head count to support the ramp-up.”
-- *call transcript, 29 Oct 2026* — “But typically, as customer forecasts come, the ramp and also the ramp of the new product when we are introducing the new product introductions, what we parts want, the scaling up of that.”
-- *call transcript, 29 Oct 2026* — “But over a period, basically, as we go, products will keep moving -- new products will keep coming in.”
-- *investor presentation, 26 Oct 2026* — “Our advanced manufacturing capabilities have enabled entry into new business segments by leveraging existing strengths, supported by large installed capacity and utilisation headroom”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +45.0% on a year earlier — the evidence (45) counts 100%.
+**Across the industry** (Aerospace & Defense): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
-## 2. A new management — 25 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief financial officer | Reenah Simon Joseph | Chief Financial Officer | 29 Aug 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 0 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 24 Mar 2026 | CFO: effective | Reenah Simon Joseph takes over from Dinesh Iyer (external); Chief Financial Officer (CFO) and Key Managerial Personnel (KMP). resignation | 25 |
 
-**The company's own words** — of its 4 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “I hereby tender my resignation from the position of Chief Financial Officer of Aequs Limited with effect from the closing of business on 30 June 2026.”
 
-Its operating margin is lower than a year ago (3% against 10%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On rising selling prices:
-
-- *call transcript, 4 Feb 2026* — “So, I would expect that the EBITDA margin you would have some sort of a pricing power, like, that's how we understand the industry.”
-
-**Across the industry** (Aerospace & Defense; 21 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 100 of 100
+## A newer company
 
 Listed on NSE on 10 Dec 2025: 1.0 years ago.
 
-## 5. A new high off a properly formed base — 13 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹222.79 on 15 Dec 2026, 24.4% below the 52-week high of ₹294.70.
 
@@ -67,5 +44,19 @@ The base: **Double bottom** — Right side of the W forming for 22 sessions; piv
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/AEQUS.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **66** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
+| **3. New high off a proper base** | **13** | 30% of the rating |
+| **Rating** | **55 — B** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

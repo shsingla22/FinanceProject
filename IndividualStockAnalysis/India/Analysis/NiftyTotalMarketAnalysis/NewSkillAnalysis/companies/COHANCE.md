@@ -1,65 +1,43 @@
 # Cohance Lifesciences Ltd. (COHANCE) — what is new
 
-**Rating: D 30** — something new 23 · new high off a proper base 22 · newer company 68. **A new chief financial officer.**
+Industry: Pharmaceuticals · rank 401 by market value · sales of the last four quarters ₹2,063 cr (latest quarter -14.2% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Pharmaceuticals · rank 401 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 209 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 9 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 22 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 16 |  |
-| **1. Something new** | **23** | 55% of the rating |
-| **3. New high off a proper base** | **22** | 30% of the rating |
-| **2. Newer company** | **68** | 15% of the rating |
-| **Rating** | **30 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 22 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 5.4 sentences each on average (score 75).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 11 Nov 2026* — “Alongside the long-term opportunities, we are creating through new products, regulated market development, and greater participation across the pharmaceutical value chain.”
-- *call transcript, 11 Nov 2026* — “On R&D, we are on track with our targets for the new product development and validation work across selected niche products.”
-- *call transcript, 11 Nov 2026* — “We are encouraged by the level of customer engagement, the progress through new product development opportunities, and our ability to participate more broadly across the value chain.”
-- *call transcript, 11 Nov 2026* — “We continue to focus on our medium-term strategy of two new product launch qualification per annum and adding one new customer each geography like U.S., Europe, and Japan.”
-- *investor presentation, 7 Nov 2026* — “Amongst few CDMOs globally specialized in Oligonucleotide and mRNA building blocks including specific delivery systems and Tri-cyclo-DNA Focus is on operationalising cGMP facility and progressively commercialising selected product families”
-- *investor presentation, 7 Nov 2026* — “Strategic Business Unit to focus on growth acceleration by adding new customers and new products”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were -14.2% on a year earlier — the evidence (75) counts 30%.
+Not read.
 
-## 2. A new management — 25 of 100
+**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief financial officer | Himanshu Agarwal | Chief Financial Officer | 28 Oct 2025 |  | 25 |
+## Management
 
-Seen leaving the chief executive's seat: Sudhir Kumar Singh (28 Jul 2025); V Prasada Raju (28 Oct 2025).
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 16 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 27 Apr 2026 | Executive Chairman: effective | Umang Vohra takes over from Vivek Sharma (external); Executive Chairman & Group CEO (Additional Director designated as Chairman from 1 May 2026, and Group Chief Executive Officer from 20 May 2026). resignation | 100 |
+| 17 Jun 2026 | CFO: effective | Abhimanyu Ojha takes over from Himanshu Agarwal (external); Chief Financial Officer and Key Managerial Personnel (outgoing: Whole-time Director and Chief Financial Officer). resignation | 25 |
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 1; a new technology 0 (score 12).
+From the filings: “Mr. Vohra succeeds Mr. Vivek Sharma, who steps down as Executive Chairman for personal reasons .”
 
-Its operating margin is lower than a year ago (7% against 22%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On rising selling prices:
-
-- *call transcript, 11 Nov 2026* — “But I think Gunjan’s strategy was a little bit more about going a few extra steps beyond generic API, as well as moving from one stage to the other, which creates some amount of pricing power for ourselves.”
-- *call transcript, 11 Aug 2026* — “The price increase which happened during the last quarter, largely due to the larger raw material price escalations which we witnessed because of the geopolitical situation, we tried our level best in terms of transferring a decent portion of that increase to our customers.”
-- *call transcript, 11 Aug 2026* — “However, we were able to pass on a major chunk of the cost escalation in terms of price increases.”
-
-**Across the industry** (Pharmaceuticals; 80 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
-
-## 4. A newer company — 68 of 100
+## A newer company
 
 Listed on NSE on 9 Mar 2020: 6.8 years ago.
 
-## 5. A new high off a properly formed base — 22 of 100
+## The chart: a new high off a properly formed base?
 
 **A breakout from a base that fails a core rule.** Last close ₹545.75 on 15 Dec 2026, 6.7% below the 52-week high of ₹585.15.
 
@@ -69,5 +47,19 @@ The breakout was 8 sessions ago; the close is +5.0% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/COHANCE.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 100 | a new chief executive from outside |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **85** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **68** | 15% of the rating |
+| **3. New high off a proper base** | **22** | 30% of the rating |
+| **Rating** | **64 — B** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

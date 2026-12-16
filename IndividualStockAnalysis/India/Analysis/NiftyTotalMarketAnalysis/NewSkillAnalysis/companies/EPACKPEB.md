@@ -1,66 +1,56 @@
 # EPACK PREFAB TECHN LTD (EPACKPEB) — what is new
 
-**Rating: D 33** — something new 33 · new high off a proper base 0 · newer company 100. **A new chief financial officer.**
+Industry: Industrial Products · rank 1096 by market value · sales of the last four quarters ₹1,663 cr (latest quarter +15.4% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Industrial Products · rank 1096 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 124 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 5 call transcripts, 4 investor presentations, 1 annual report.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 28 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 37 |  |
-| **1. Something new** | **33** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **100** | 15% of the rating |
-| **Rating** | **33 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 28 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 1** (score 45).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 1 Aug 2026 | Adoption of new line(s) of business | Adoption of new line(s) of business |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 4 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +15.4% on a year earlier — the evidence (45) counts 63%.
+## Industry conditions
 
-## 2. A new management — 25 of 100
+Not read.
 
-| What | Who | Seat | Filed | Note | Score |
+## Management
+
+*This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
+
+| What | Who | Seat | Filed | Note | Counts |
 |---|---|---|---|---|---:|
 | a new chief financial officer | VIKRAM KUMAR KHAITAN | Chief Financial Officer | 14 Nov 2026 |  | 25 |
 
-## 3. New industry conditions — 37 of 100
-
-**The company's own words** — of its 4 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 4; a new technology 0 (score 50).
-
-Its operating margin is lower than a year ago (10% against 12%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “Logistics & Warehousing E-commerce and 3PL driving structural demand Grade-A warehousing in India is structurally undersupplied.”
-
-On rising selling prices:
-
-- *call transcript, 7 Nov 2026* — “And during our first investor call of this financial year, I had already spoken about the impact of steel price increase on our earnings.”
-- *call transcript, 7 Nov 2026* — “So while that results in the increase of working capital, but that also protects us against further price increase and secures our steel availability for the entire quarter.”
-- *call transcript, 7 Nov 2026* — “I mentioned that the existing orders that we have in hand, we got the price increase, and yes, we were able to get the price increase.”
-
-**Across the industry** (Industrial Products; 35 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 9%; a new technology 0% (score 17).
-
-## 4. A newer company — 100 of 100
+## A newer company
 
 Listed on NSE on 1 Oct 2025: 1.2 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹202.97 on 15 Dec 2026, 35.8% below the 52-week high of ₹316.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/EPACKPEB.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **23 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

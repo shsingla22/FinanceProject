@@ -1,73 +1,56 @@
 # JK Paper Ltd. (JKPAPER) — what is new
 
-**Rating: E 9** — something new 17 · new high off a proper base 0 · newer company 0. **Nothing new found.**
+Industry: Paper & Paper Products · rank 683 by market value · sales of the last four quarters ₹7,509 cr (latest quarter +12.0% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Paper & Paper Products · rank 683 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 123 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 23 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 12 |  |
-| **1. Something new** | **17** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **9 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 23 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 1 annual report of the last year speak of new products in 7.0 sentences each on average (score 42).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *annual report, 31 Mar 2026* — “(ii) & (iii) Steps taken or proposed to be taken for improvement and expected increase in productivity and profits in measurable terms: The Company is continually taking several initiatives in all spheres of its operations which, inter alia, include increasing the installed capacity by setting up new plants, product innovation, launch of value added products, improvement of efficiency parameters, cost reduction, …”
-- *annual report, 31 Mar 2026* — “To further strengthen its innovation capabilities, we partnered with IIT-Delhi under a Centre of Excellence initiative to develop advanced speciality coatings, new products for food packaging and several other segments.”
-- *annual report, 31 Mar 2026* — “During the year, JK Paper successfully sold new products, such as aqueousbased grades and further strengthened its focus on value-added offerings.”
-- *annual report, 31 Mar 2026* — “JK Paper Ltd. has actively responded to this transition by developing and launching a range of innovative, sustainable fibre-based products under its AQUA brand (aqueous barrier), certified by the Central Pollution Control Board (CPCB).”
-- *annual report, 31 Mar 2026* — “The Company actively pursues growing segments, maintains a robust pipeline of new products, strengthens its distribution channel and pursues international markets, supported by manufacturing flexibility to produce a diverse range of grades.”
-- *annual report, 31 Mar 2026* — “Eco-friendly products such as aqueous-barrier coated cupstock board, paper straws and paper carry bags have been commercialised, with further plastic-replacement products under development to support the transition to a low-carbon, circular economy.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +12.0% on a year earlier — the evidence (42) counts 55%.
+Not read.
 
-## 2. A new management — 0 of 100
+## Management
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 12 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 27 Mar 2026 | ownership: stake change no control change | Promoter-group holding rose from 49.63% to 52.94% by 20 March 2026. Promoter entities Accurate Finman Services and JK Credit reported acquisitions in March 2026 and YPL Enterprises in October 2026, all by an unspecified route. The same promoter group still controls the company. | not counted |
 
-**The company's own words** — its latest annual report (it has no call transcript or presentation on file) has 1 sentence on a supply shortage; 1 sentence on rising selling prices; 0 sentences on a new technology (score 12).
-
-Its operating margin is 15% against 13% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “During the year, India experienced acute pulpwood scarcity, resulting in wood prices increasing by over 80% compared to normal levels.”
-- *annual report, 31 Mar 2025* — “India once again witnessed a year of acute pulpwood scarcity, driving wood prices to surge by over 80% compared to normal levels.”
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “Price volatility moderated during the year, although hardwood pulp prices increased recently, driven largely by higher wood and logistics costs rather than a demandled recovery.”
-- *annual report, 31 Mar 2025* — “The increased prices of imported pulp, especially BCTMP-SW (softwood) and BCTMP-HW (hardwood), impacted profitability.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2025* — “The Company conducted training sessions, simplified processes, and ensured smooth adoption of new technologies to enhance efficiency in recruitment and performance tracking.”
-
-**Across the industry** (Paper & Paper Products): fewer than 3 other companies with documents, so no breadth is read.
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 16 Jun 2005: 21.5 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹349.20 on 15 Dec 2026, 21.0% below the 52-week high of ₹442.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/JKPAPER.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **0 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

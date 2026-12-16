@@ -1,74 +1,61 @@
 # Transformers And Rectifiers (India) Ltd. (TARIL) — what is new
 
-**Rating: E 24** — something new 43 · new high off a proper base 0 · newer company 0. **A new product selling; an appointment to the chief executive's seat.**
+Industry: Heavy Electrical Equipment · rank 642 by market value · sales of the last four quarters ₹2,831 cr (latest quarter +60.7% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Heavy Electrical Equipment · rank 642 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 187 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 45 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 50 |  |
-| 1c. New industry conditions | 14 |  |
-| **1. Something new** | **43** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **24 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 45 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 1** (score 45).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 17 Feb 2025 | General Updates | Launch of the 245 kV High Voltage Bushings and Successful completion of Short Circuit Test on Inverter Duty Transformer |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *annual report, 31 Mar 2025* — “To ensure that every new hire feels heard and supported, we introduced HR Pulse Connect, a platform for open and honest conversations.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +60.7% on a year earlier — the evidence (45) counts 100%.
+**Across the industry** (Heavy Electrical Equipment): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
-## 2. A new management — 50 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| an appointment to the chief executive's seat | Mukul Srivastava | Chief Executive Officer | 8 Jul 2025 | nobody is seen leaving the seat: a new post, or the same person under a new title | 50 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-From the filing of 8 Jul 2025: “considered, discussed and approved the appointment of Mr. Mukul Srivastava as the Chief Executive Officer (Key Managerial Personnel) of the Company with effect from 08th July, 2025 on r”
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 8 Jan 2026 | CEO: effective | Satyen J. Mamtora takes over from Mukul Srivastava (internal); Chief Executive Officer (CEO). resignation | 80 |
+| 5 Mar 2026 | CFO: effective | Mehul Shah takes over from Chanchal Singh Satyandra Rajora (external); Chief Financial Officer (Key Managerial Personnel). resignation | 25 |
 
-## 3. New industry conditions — 14 of 100
+From the filings: “The Board took note of resignation of Mr. Mukul Srivastava as the Chief Executive Officer (CEO) of the Company with effect from close of business hours of 07th January, 2026, due to his personal reasons.”
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is 17% against 11% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “This means Chinese capacity is unavailable to ease the global supply tightness, and Indian manufacturers The world’s three largest economies moved at different speeds in FY 2025-26.”
-- *annual report, 31 Mar 2026* — “positioning is strong: it competes in the highestvalue, most supply-constrained segments; it holds technology credentials (Fuji licence, ZTR alliance, NABL accreditation, HVDC repair order) that create genuine barriers to entry; and it has invested ₹600 crore in capacity expansion at exactly the right moment in the cycle.”
-- *annual report, 31 Mar 2026* — “supply is tight and margins are richest.”
-
-On rising selling prices:
-
-- *call transcript, 21 Oct 2026* — “And within high voltage, we are seeing pricing power being played by the limited supply dynamics.”
-- *call transcript, 27 Apr 2026* — “So I'm trying to understand like how this gross margin improved in terms of RIP bushing internalization, CTC internalization, CRGO sourcing efficiency and price increases.”
-- *annual report, 31 Mar 2025* — “Given that tank fabrication has emerged as a signiﬁcant bottleneck—with market prices rising sharply by 60–70% due to heightened demand-this strategic expansion will alleviate supply constraints, mitigate cost pressures, and allow TARIL to effectively capitalize on current market opportunities.”
-
-**Across the industry** (Heavy Electrical Equipment; 29 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 17%; a new technology 0% (score 34).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 28 Dec 2007: 19.0 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹284.40 on 15 Dec 2026, 23.5% below the 52-week high of ₹372.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/TARIL.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 80 | a new chief executive from inside |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **80** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **44 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

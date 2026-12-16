@@ -1,67 +1,59 @@
 # Tilaknagar Industries Ltd. (TI) — what is new
 
-**Rating: D 33** — something new 61 · new high off a proper base 0 · newer company 0. **A new product selling; rising selling prices.**
+Industry: Breweries & Distilleries · rank 473 by market value · sales of the last four quarters ₹3,653 cr (latest quarter +160.1% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Breweries & Distilleries · rank 473 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 267 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 63 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 75 |  |
-| **1. Something new** | **61** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **33 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 63 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 4.0 sentences each on average (score 63).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 6 Nov 2026* — “We have continued to introduce Imperial Blue in newer markets by launching the brand in Kerala during October 2026.”
-- *call transcript, 6 Nov 2026* — “We will soon be launching the brand in Tamil Nadu as well.”
-- *call transcript, 6 Nov 2026* — “The NSR growth will be driven by favourable state mix, price increases and expected new launches FY28 onwards.”
-- *call transcript, 6 Nov 2026* — “And beyond FY27, including new launches planned for FY28 onwards, we maintain our volume growth guidance of mid-teens and revenue guidance of mid-to-high teens over the next couple of years.”
-- *call transcript, 6 Nov 2026* — “we are working with a new brand in the form of Imperial Blue.”
-- *investor presentation, 30 Oct 2026* — “The NSR growth will be driven by favourable state-mix, price increases and expected new launches (FY28 onwards).”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +160.1% on a year earlier — the evidence (63) counts 100%.
+Not read.
 
-## 2. A new management — 0 of 100
+## Management
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-Seen leaving the chief executive's seat: Amit Dahanukar (14 May 2025); Amit Dahanukar (14 May 2025).
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 27 Jan 2026 | CFO: effective | Rajesh Choudhary takes over from Abhinav Gupta (internal); Chief Financial Officer. moved to another role in the company or group | 25 |
+| 8 Oct 2026 | CFO: seat vacant — no successor named | no successor named from Rajesh Choudhary; Chief Financial Officer. resignation | not counted |
 
-## 3. New industry conditions — 75 of 100
+From the filings: “Mr. Rajesh Choudhary, presently serving as Senior Vice President - Finance & Accounts is appointed as Chief Financial Officer of the Company, a Key Managerial Personnel (KMP) and a Senior Management Personnel (SMP), with immediate effect.”
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 3; a new technology 0 (score 75).
-
-Its operating margin is 14% against 15% a year ago.
-
-On rising selling prices:
-
-- *call transcript, 6 Nov 2026* — “The NSR growth will be driven by favourable state mix, price increases and expected new launches FY28 onwards.”
-- *call transcript, 6 Nov 2026* — “So, many of the Eastern states, we have already taken a price increase, like”
-- *call transcript, 6 Nov 2026* — “In two of the large states, Telangana and Andhra Paresh, we are discussing with the government for a price increase.”
-
-**Across the industry** (Breweries & Distilleries; 8 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 38%; a new technology 0% (score 75).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 16 Jul 2010: 16.4 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹556.00 on 15 Dec 2026, 8.9% below the 52-week high of ₹610.20.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/TI.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **8 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

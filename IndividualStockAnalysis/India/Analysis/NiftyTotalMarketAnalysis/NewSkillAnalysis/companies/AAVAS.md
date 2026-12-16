@@ -1,59 +1,41 @@
 # Aavas Financiers Ltd. (AAVAS) — what is new
 
-**Rating: C 44** — something new 60 · new high off a proper base 8 · newer company 58. **A new chief executive.**
+Industry: Housing Finance Company · rank 576 by market value · sales of the last four quarters ₹2,834 cr (latest quarter +10.3% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Housing Finance Company · rank 576 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 294 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 100 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **60** | 55% of the rating |
-| **3. New high off a proper base** | **8** | 30% of the rating |
-| **2. Newer company** | **58** | 15% of the rating |
-| **Rating** | **44 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *annual report, 31 Mar 2026* — “PMAY-Urban 2.0 (U 2.0) was also officially launched, aiming for `1 crore additional houses and offering interest subsidies of up to `1.80 lakh spread equally across 5 years.”
-- *annual report, 31 Mar 2026* — “Besides this, the Committee also reviews the conduct of business and operations to consider new products and parameters and suggests business reorientation.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +10.3% on a year earlier — the evidence (0) counts 51%.
+Not read.
 
-## 2. A new management — 100 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief executive | Manu Yeshpal Singh | Managing Director | 18 Sep 2026 | after Sachinderpalsingh Jitendrasingh Bhinder | 100 |
-| an open offer for the company's shares | — | — | 24 Mar 2025 | JM Financial Limited has Submitted to he Exchange a copy of post offer advertisement in accordance with Regulation 18(12) of the Securities and Exchange Board of India (Substantial Acquisition of … | 70 |
-| a new chairman | Vellur Gopalaraghavan Kannan | Chairperson | 31 Jul 2026 |  | 40 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-Seen leaving the chief executive's seat: Sachinderpalsingh Jitendrasingh Bhinder (20 Apr 2026); Manu Yeshpal Singh (18 Sep 2026).
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 20 Apr 2026 | MD & CEO: effective | Manu Yeshpal Singh takes over from Sachinderpalsingh Jitendrasingh Bhinder (external); Managing Director & Chief Executive Officer. resignation | 100 |
+| 21 Jun 2026 | CFO: effective | Ghanshyam Gupta takes over from Ghanshyam Rawat (internal); Interim Chief Financial Officer, Key Managerial Personnel (“KMP”); outgoing: President and Chief Financial Officer. resignation | 25 |
 
-From the filing of 18 Sep 2026: “ed and approved/noted the following: 1. Appointment of Mr. Manu Yeshpal Singh (DIN: 11687234) as Managing Director of the Company. Pursuant to receipt of approval from the Reserve Bank of India”
+From the filings: “Taken note of, and accepted, the resignation of Mr. Sachinderpalsingh Jitendrasingh Bhinder (DIN:08697657) from the position of Managing Director & Chief Executive Officer of the Company, with effect from close of business hours on April 20, 2026.”
 
-## 3. New industry conditions — 0 of 100
-
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is 34% against 33% a year ago.
-
-**Across the industry** (Housing Finance Company; 11 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 58 of 100
+## A newer company
 
 Listed on NSE on 8 Oct 2018: 8.2 years ago.
 
-## 5. A new high off a properly formed base — 8 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹1,079.40 on 15 Dec 2026, 31.5% below the 52-week high of ₹1,574.90.
 
@@ -61,5 +43,19 @@ The base: **Flat base** — Flat base forming for 24 sessions; pivot ₹1,161.80
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/AAVAS.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 100 | a new chief executive from outside |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **58** | 15% of the rating |
+| **3. New high off a proper base** | **8** | 30% of the rating |
+| **Rating** | **44 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

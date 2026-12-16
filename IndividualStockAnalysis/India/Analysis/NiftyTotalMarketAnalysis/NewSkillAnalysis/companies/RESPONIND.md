@@ -1,65 +1,57 @@
 # RESPONSIVE INDUSTRIES LTD (RESPONIND) — what is new
 
-**Rating: E 15** — something new 27 · new high off a proper base 0 · newer company 0. **A new chairman.**
+Industry: Furniture, Home Furnishing · rank 896 by market value · sales of the last four quarters ₹1,139 cr (latest quarter -34.7% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Furniture, Home Furnishing · rank 896 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 144 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 14 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 40 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **27** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **15 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 14 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 1** (score 45).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 21 Jan 2025 | Press Release | a press release dated January 21, 2025, titled "The Company to Diversify its Product Portfolio with the Introduction of Wood Plastic Composite (WPC) Flooring". |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 1 annual report of the last year speak of new products in 1.0 sentences each on average (score 8).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *annual report, 31 Mar 2026* — “In addition, companies are introducing innovative products with better performance features which will further propel market growth.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were -34.7% on a year earlier — the evidence (45) counts 30%.
+## Management
 
-## 2. A new management — 40 of 100
+*This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
 
-| What | Who | Seat | Filed | Note | Score |
+| What | Who | Seat | Filed | Note | Counts |
 |---|---|---|---|---|---:|
 | a new chairman | Aayush Agarwal | Chairman | 26 May 2026 |  | 40 |
 | a new chief financial officer | Ruvi Bhansali | Chief Financial Officer | 13 Apr 2026 |  | 25 |
 
-## 3. New industry conditions — 0 of 100
-
-**The company's own words** — its latest annual report (it has no call transcript or presentation on file) has 0 sentences on a supply shortage; 0 sentences on rising selling prices; 0 sentences on a new technology (score 0).
-
-Its operating margin is lower than a year ago (14% against 24%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On a new technology:
-
-- *annual report, 31 Mar 2025* — “• Our aim is to strive for quality excellence and our core values i.e. we listen, we’re responsive. • Your Company is the only manufacturer in India to produce LVT, A revolutionary product taking over market share of traditional flooring methods across the globe.”
-
-**Across the industry** (Furniture, Home Furnishing): fewer than 3 other companies with documents, so no breadth is read.
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 29 Oct 2010: 16.1 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹132.46 on 15 Dec 2026, 45.0% below the 52-week high of ₹240.90.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/RESPONIND.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 40 | a new chairman |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **24** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **13 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

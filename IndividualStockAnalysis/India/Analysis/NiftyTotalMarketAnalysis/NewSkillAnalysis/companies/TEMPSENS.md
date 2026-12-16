@@ -1,59 +1,36 @@
 # TEMPSENS INST (INDIA) LTD (TEMPSENS) — what is new
 
-**Rating: C 41** — something new 40 · new high off a proper base 13 · newer company 100. **A new product selling.**
+Industry: Industrial Products · rank 884 by market value · sales of the last four quarters ₹490 cr (latest quarter +33.3% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Industrial Products · rank 884 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 27 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 2 call transcripts, 2 investor presentations.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 63 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 9 |  |
-| **1. Something new** | **40** | 55% of the rating |
-| **3. New high off a proper base** | **13** | 30% of the rating |
-| **2. Newer company** | **100** | 15% of the rating |
-| **Rating** | **41 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 63 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 2 call transcripts of the last year speak of new products in 4.5 sentences each on average (score 68).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 13 Nov 2026* — “To sum up, in the first half revenue grew by a third, export more than doubled, EBITDA grew almost 12%, our balance sheet is stronger after IPO and several new products and projects being supply in the second half of this year.”
-- *call transcript, 13 Nov 2026* — “Mid-Voltage is a new product which you'll be launching mostly by the next year.”
-- *call transcript, 13 Nov 2026* — “So, we don't have exact number of how much would be on enhancement and how much would be a new product.”
-- *call transcript, 22 Sep 2026* — “The new products will be supported by a new 50,000 square foot plant within Unit 6 that is expected to be completed by Q1 FY28, which will carry a peak revenue potential of about INR200 crores.”
-- *call transcript, 22 Sep 2026* — “So, we believe this new product line will help us get into newer use cases, as well.”
-- *call transcript, 22 Sep 2026* — “And lastly, fourth is new products and partnerships.”
+## Industry conditions
 
-**What new products add to sales** (sentences that put a figure on it — shown, not scored):
+Not read.
 
-- *call transcript, 22 Sep 2026* — “So, all in all, we expect, I mean, especially the OEM part plus the new product part, to start contributing significantly, I mean, more than 25% of our revenue starting FY28.”
+## Management
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +33.3% on a year earlier — the evidence (68) counts 93%.
+*This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
 
-## 2. A new management — 0 of 100
+No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in two years' filings.
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
-
-## 3. New industry conditions — 9 of 100
-
-**The company's own words** — of its 2 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is lower than a year ago (18% against 22%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-**Across the industry** (Industrial Products; 35 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 11%; a new technology 0% (score 23).
-
-## 4. A newer company — 100 of 100
+## A newer company
 
 Listed on NSE on 28 Aug 2026: 0.3 years ago.
 
-## 5. A new high off a properly formed base — 13 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹539.70 on 15 Dec 2026, 15.0% below the 52-week high of ₹634.85.
 
@@ -61,5 +38,19 @@ The base: **Ascending base** — Ascending base forming for 33 sessions; pivot �
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/TEMPSENS.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
+| **3. New high off a proper base** | **13** | 30% of the rating |
+| **Rating** | **19 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,81 +1,54 @@
 # PCBL Chemical Ltd. (PCBL) — what is new
 
-**Rating: C 50** — something new 90 · new high off a proper base 0 · newer company 0. **A new chief executive; rising selling prices.**
+Industry: Carbon Black · rank 502 by market value · sales of the last four quarters ₹8,859 cr (latest quarter +14.3% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Carbon Black · rank 502 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 261 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 36 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 100 |  |
-| 1c. New industry conditions | 100 |  |
-| **1. Something new** | **90** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **50 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 36 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 4 call transcripts of the last year speak of new products in 3.5 sentences each on average (score 59).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 6 Nov 2026* — “We are working towards double-digit revenue growth for FY27, supported by executions, customer deployment, and new products.”
-- *call transcript, 6 Nov 2026* — “So the business typically picks up in the Q4 of the financial year and you see a dip in Q3. So all those impacts in the past have, on a sequential basis, taken the Q3 volumes down and then some recovery in Q4. So that's where H2 was always lower than H1. This time around, what is different is the commercialization of new products, especially in PBTC, GLDA, we are seeing strong demand.”
-- *call transcript, 6 Nov 2026* — “But as I said, the new products that we are selling that we were not selling in the last year H2 -- PBTC, GLDA, Green Chelates -- that's driving the volume growth as well.”
-- *call transcript, 5 Aug 2026* — “With a strong new product pipeline and growth in distribution network, we are confident of delivering a better number in FY27, led by volume growth.”
-- *call transcript, 5 Aug 2026* — “PCBL Chemical Limited July 29, 2026 Over the next 1 to 3 years, our growth will be built around a few clear pillars, introducing new products across polymers, phosphonates and adjacent categories, sharpening our focus on the U.S. market, qualifying green chelates with our key accounts, expanding our oil and gas portfolio through biocides and paraffin inhibitors and securing new customer qualification in desalination.”
-- *call transcript, 5 Aug 2026* — “On the volume growth, on Aquapharm India side, on the phosphonates portfolio, we are actively launching commercial products right now.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +14.3% on a year earlier — the evidence (59) counts 60%.
+Not read.
 
-## 2. A new management — 100 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief executive | Nilesh Koul | Managing Director | 3 Nov 2025 | after Kaushik Roy | 100 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-Seen leaving the chief executive's seat: Kaushik Roy (3 Nov 2025); Kaushik Roy (3 Nov 2025); Kaushik Roy (3 Nov 2025); Kaushik Roy (3 Nov 2025).
+No change of owner, chief executive or chief financial officer in that window.
 
-From the filing of 3 Nov 2025: “n Committee, the Board has approved the appointment of Mr. Nilesh Koul (DIN – 10963815) as Managing Director of the Company for a period of 5 years, with effect from 3rd November, 2025, su”
-
-## 3. New industry conditions — 100 of 100
-
-**The company's own words** — of its 4 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 4; a new technology 0 (score 100).
-
-Its operating margin is 12% against 12% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “A >4°C scenario marked by heightened physical risks, including extreme weather events, flooding, and resource scarcity.”
-
-On rising selling prices:
-
-- *call transcript, 6 Nov 2026* — “Coal tar prices have firmed up in China, increasing production costs for carbon black manufacturers.”
-- *call transcript, 6 Nov 2026* — “This should hopefully also support the higher realization in the market.”
-- *call transcript, 6 Nov 2026* — “That said, we have already announced the price increase in the spot market as well, which should be getting through.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “The rapid technological shift in advanced materials demands ongoing innovation and successful commercialisation to stay competitive.”
-- *annual report, 31 Mar 2026* — “Risk of technology disruption impacting competitive position”
-- *annual report, 31 Mar 2026* — “Description Risk of higher costs of transition to lower emissions technology Risk of technology disruption impacting competitive position”
-
-**Across the industry** (Carbon Black): fewer than 3 other companies with documents, so no breadth is read.
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 29 Mar 1995: 31.7 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹260.90 on 15 Dec 2026, 30.2% below the 52-week high of ₹374.00.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/PCBL.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **0 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

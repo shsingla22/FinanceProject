@@ -1,84 +1,43 @@
 # Biocon Ltd. (BIOCON) — what is new
 
-**Rating: C 43** — something new 70 · new high off a proper base 16 · newer company 0. **A new chief executive.**
+Industry: Pharmaceuticals · rank 180 by market value · sales of the last four quarters ₹17,415 cr (latest quarter +2.2% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Pharmaceuticals · rank 180 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 366 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 34 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 100 |  |
-| 1c. New industry conditions | 8 |  |
-| **1. Something new** | **70** | 55% of the rating |
-| **3. New high off a proper base** | **16** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **43 — C** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 34 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 6** (score 100).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 24 Feb 2025 | Press Release | a press release dated February 24, 2025, titled "Biocon Biologics Launches Yesintek (ustekinumab-kfce) Biosimilar to Stelara? in the United States". |
-| 28 Feb 2025 | Press Release | a press release dated February 28, 2025, titled "Biocon Limited launches its Glucagon-like peptide-1 (GLP -1), Liraglutide, in the United Kingdom". |
-| 27 Jun 2025 | Press Release | a press release dated Jun 27, 2025, titled "Biocon Biologics Receives Health Canada Approval for Yesafili (aflibercept); First Global Launch Scheduled for July 2025". |
-| 15 Dec 2025 | Press Release | a press release dated December 15, 2025, titled "Biocon Limited launches its Glucagon-like Peptide-1 (GLP -1), Liraglutide, in the Netherlands". |
-| 7 Apr 2026 | Press Release | a press release dated April 07, 2026, titled "Biocon Announces U.S. Commercial Launch of Bosaya and Aukelso , Denosumab Biosimilars". |
-| 3 Aug 2026 | General Updates | Commercial Launch of Product |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 9.8 sentences each on average (score 93).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *call transcript, 11 Nov 2026* — “While competitors are only beginning their capital-intensive journey in pursuing biosimilars, Biocon has already done so and commands a substantial global commercial portfolio, a competitive pipeline of future biosimilar launches and a scalable CDMO platform through Syngene.”
-- *call transcript, 11 Nov 2026* — “A significant milestone during the quarter was the global settlement and license agreement with Genentech for Pebrilzo, our biosimilar Pertuzumab, and this agreement secures the earliest licensed launch dates for our product across key global markets, including the EU and U.K. from early calendar 2027, and the U.S. from Q3 calendar 2028.”
-- *call transcript, 11 Nov 2026* — “During the quarter, we launched 13 new products across APAC, Latin America, and AFMET-CIS, while continuing to expand our portfolio through regulatory approvals and market access initiatives.”
-- *call transcript, 11 Nov 2026* — “I think the $100 million from new product launches that Kiran referred to in her opening comments is, we've had new products launching in several markets.”
-- *call transcript, 11 Nov 2026* — “So new product launches have also started to show in the numbers.”
-- *call transcript, 11 Nov 2026* — “Typically, when you have a launch of a product like this, we are in a very good place for Yesafili because you're right, we are the second biosimilar to have launched, and we have a relatively uncrowded space today because there hasn't been another launch since we've launched it.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +2.2% on a year earlier — the evidence (100) counts 34%.
+**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
 
-## 2. A new management — 100 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief executive | Shreehas Tambe | Chief Executive Officer & Managing Director | 27 Mar 2026 | the letter speaks of a succession | 100 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-From the filing of 27 Mar 2026: “32523; NSE: BIOCON) today announced the appointment of Shreehas Tambe as its Chief Executive Officer & Managing Director, effective April 1, 2026, following approvals from the Nomination & Remuneratio”
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 27 Mar 2026 | MD & CEO: effective | Shreehas Pradeep Tambe takes over from Siddharth Mittal (group company); Chief Executive Officer and Managing Director. moved to another role in the company or group | 100 |
+| 27 Mar 2026 | CFO: effective | Kedar Narayan Upadhye takes over from Mukesh Kamath (group company); Chief Financial Officer (Key Managerial Personnel and Senior Management Personnel). moved to another role in the company or group | 25 |
 
-## 3. New industry conditions — 8 of 100
+From the filings: “The Board accepted the resignation of Mr. Siddharth Mittal (DIN: 03230757) , tendered vide his letter dated March 20, 2026, from the position of Chief Executive Officer and Managing Director of the Company w.e.f. close of business hours of March 31, 2026 to transit into another leadership role within the Biocon Group .”
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is 19% against 19% a year ago.
-
-On a supply shortage:
-
-- *call transcript, 17 Feb 2026* — “Is it now a supply-constrained market, particularly when innovators moved their capacity towards weight-loss drug.”
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “RSU Plan 2025 also provides for certain market and non-market conditions for vesting which are measured through revenue, profit, achievement of key milestones and share price increase.”
-- *annual report, 31 Mar 2025* — “ Increased pricing pressure and competition in select markets.”
-- *annual report, 31 Mar 2025* — “While demand for generics continues to increase globally and there will be an increase in number of blockbusters and other small molecule drugs going off-patent globally in next 5 years, buyers consolidation/ consortia may further add to the existing price pressure and limit generics manufacturers pricing power, reduce profitability and force to exit markets.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “Against the target, a reduction of 4% was achieved in FY25 through adoption of new technologies and process improvements.”
-- *annual report, 31 Mar 2026* — “The rapid emergence of new technologies and a growing pipeline of complex assets, which require specialized skills and infrastructure, are further favoring outsourcing models with CRDMOs that offer integrated services.”
-- *annual report, 31 Mar 2025* — “By fostering a culture rooted in innovation, inclusion, and wellbeing, we enable our workforce to navigate challenges, embrace opportunities, and deliver breakthrough solutions that create lasting value.”
-
-**Across the industry** (Pharmaceuticals; 80 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 7 Apr 2004: 22.7 years ago.
 
-## 5. A new high off a properly formed base — 16 of 100
+## The chart: a new high off a properly formed base?
 
 **A breakout from a base that fails a core rule.** Last close ₹421.00 on 15 Dec 2026, 5.9% below the 52-week high of ₹447.15.
 
@@ -88,5 +47,19 @@ The breakout was 8 sessions ago; the close is +12.1% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/BIOCON.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 100 | a new chief executive from outside |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **85** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **16** | 30% of the rating |
+| **Rating** | **52 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

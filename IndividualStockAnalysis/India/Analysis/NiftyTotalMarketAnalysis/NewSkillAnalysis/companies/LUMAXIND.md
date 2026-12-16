@@ -1,75 +1,38 @@
 # LUMAX INDUSTRIES LTD (LUMAXIND) — what is new
 
-**Rating: D 27** — something new 40 · new high off a proper base 16 · newer company 0. **A new product selling.**
+Industry: Auto Components & Equipments · rank 808 by market value · sales of the last four quarters ₹4,818 cr (latest quarter +33.0% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Auto Components & Equipments · rank 808 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 155 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 59 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 20 |  |
-| **1. Something new** | **40** | 55% of the rating |
-| **3. New high off a proper base** | **16** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **27 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 59 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 4.0 sentences each on average (score 63).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 3 Nov 2026* — “Passenger Vehicle (PV) production rose 25% y-o-y to about 17 lakh units, aided by better affordability after GST 2.0 and multiple new model launches.”
-- *call transcript, 3 Nov 2026* — “Number one, I don't think the content per vehicle has anything to do with a new model versus old model.”
-- *call transcript, 3 Nov 2026* — “It really depends on the kind of technology the new model is coming with.”
-- *call transcript, 3 Nov 2026* — “If the new model is launched with an older technology, the content per vehicle will remain essentially the same or lower than the present level and vice versa if the new technologies were to be brought in, in a facelift or a full model change.”
-- *call transcript, 3 Nov 2026* — “And at least most of the models today, which are coming and being launched, there is a vertical difference in the variants the offering has.”
-- *call transcript, 3 Nov 2026* — “But again, lamp being very, very specific, it differs hugely with respect to new models and present models.”
+## Industry conditions
 
-**What new products add to sales** (sentences that put a figure on it — shown, not scored):
+Not read.
 
-- *annual report, 31 Mar 2026* — “LED technology already accounted for approximately 57.2% of India’s automotive lighting revenues in CY 2025 and continues to expand rapidly across new model specifications.19”
+**Across the industry** (Auto Components & Equipments): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +33.0% on a year earlier — the evidence (63) counts 93%.
+## Management
 
-## 2. A new management — 0 of 100
+*This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in two years' filings.
 
-## 3. New industry conditions — 20 of 100
-
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is 8% against 9% a year ago.
-
-On a supply shortage:
-
-- *call transcript, 18 Aug 2026* — “And I think the laminates, if you have heard recently, is on an acute shortage.”
-
-On rising selling prices:
-
-- *call transcript, 3 Nov 2026* — “Number three, there is also a huge price increase on account of the raw material cost escalations, which have kicked in, in Q1 and some of it in Q2, which also raises the top line, but it actually has a negative effect on the EBITDA margin because the numerator and denominator is growing at the same rate.”
-- *call transcript, 18 Aug 2026* — “And, as a result of that, as Ravi mentioned, when it comes to the margin, there is almost a 150 bps margin reduction in Q1, primarily due to these recoveries not having realized in Q1. So, we have obviously passed on the price increase to our suppliers, but we are hoping this realization comes in, in Q2. And if you look at that, then the margins would be close to about 10.5% to 11% at a total EBITDA level, which is …”
-- *call transcript, 5 Jun 2026* — “Yes and also to mention that at the beginning in Q4 we have received the higher price recoveries from our customers as well in terms of the past price increases which have happened in the past quarters.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “1 Investing in Research and Development (R&D) is essential for the Company, as it drives product innovation, enhances customer satisfaction, improves cost efficiency, and supports the adoption of new technologies.”
-- *call transcript, 15 Nov 2025* — “Again it is a mixed bag but I would say largely it will be the introduction of new technologies as well as the operating leverage which will expand the margins.”
-- *annual report, 31 Mar 2025* — “We have stood the test of time, weathered economic cycles, and adapted to technological disruptions with resilience and agility.”
-
-**Across the industry** (Auto Components & Equipments; 61 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 2%; rising selling prices 25%; a new technology 0% (score 49).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 6 Sep 1995: 31.3 years ago.
 
-## 5. A new high off a properly formed base — 16 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹5,507.00 on 15 Dec 2026, 20.6% below the 52-week high of ₹6,934.50.
 
@@ -77,5 +40,19 @@ The base: **Cup with handle** — Handle forming for 20 sessions; pivot ₹5,988
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/LUMAXIND.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **16** | 30% of the rating |
+| **Rating** | **38 — D** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,85 +1,62 @@
 # Nazara Technologies Ltd. (NAZARA) — what is new
 
-**Rating: B 56** — something new 81 · new high off a proper base 0 · newer company 75. **A new product selling; a new chief executive.**
+Industry: Digital Entertainment · rank 490 by market value · sales of the last four quarters ₹2,036 cr (latest quarter +52.7% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Digital Entertainment · rank 490 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 356 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 83 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 100 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **81** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **75** | 15% of the rating |
-| **Rating** | **56 — B** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 83 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 4** (score 83).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 1 May 2025 | Press Release | Nazara Technologies Limited informs the Exchange regarding a press release dated May 01, 2025, titled "Nazara Publishing launches FAU-G: Domination at WAVES 2025". |
-| 16 Jun 2025 | Press Release | Nazara Technologies Limited informs the Exchange regarding a press release dated Jun 16, 2025, titled "Nazara Publishing Launches Pokerverse VR". |
-| 8 Oct 2025 | Press Release | Nazara Technologies Limited informs the Exchange regarding a press release dated October 08, 2025, titled "Nazara Subsidiary Fusebox Games and All3media International to Launch New Interactive Mobile Game for The Traitors In … |
-| 11 Sep 2026 | Press Release | Nazara Technologies Limited informs the Exchange regarding a press release dated September 11, 2026, titled "Nazara launches Bodycam in Fortnite through an official UEFN adaptation." |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 3.4 sentences each on average (score 58).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *call transcript, 30 Oct 2026* — “So, the teams, all our studios are launching high-quality games in their respective verticals.”
-- *call transcript, 30 Oct 2026* — “But we’re very excited about the team’s capability to keep on launching these IPs, specifically now with the platform enhancing those development times and marketing capabilities.”
-- *call transcript, 19 May 2026* — “We are also rolling out additional products through the acquisition that Datawrkz in turn had made of Space and Time in the UK.”
-- *call transcript, 19 May 2026* — “I do think they will sustain, especially as we are launching new IPs across many platforms.”
-- *call transcript, 19 May 2026* — “In the coming financial year, we expect to launch a few more apps as well in the adjacent category, which will continue to drive growth in this business, as well as more IP integrations, organic traffic growth, and CRM will help us to monetize and retain our traffic better.”
-- *call transcript, 19 May 2026* — “Expansion of our IP to new platforms is important.”
+Not read.
 
-**What new products add to sales** (sentences that put a figure on it — shown, not scored):
+## Management
 
-- *annual report, 31 Mar 2026* — “FY 2025-26 Onwards THE LEVEL UP Delivered record EBITDA of ` 255 Crores in FY 2025-26, with gaming contributing nearly 90% of Group EBITDA Unveiled a refreshed brand identity and a new corporate headquarters Expanded central capabilities and instituted a gaming operating system layer through the formalisation of CoEs across UA, Data, AI, Growth and Product The proposed acquisition of Bluetile and BestPlay, the …”
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +52.7% on a year earlier — the evidence (83) counts 100%.
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 20 May 2026 | ownership: stake change no control change | On 20 May 2026 promoter Mitter Infotech LLP sold 5.19% in the open market and promoter Axana Estates LLP bought 3.99%, a net promoter sale of about 1.2%. Warrant conversion and a preferential issue to non-promoters then diluted promoters from 35.46% to 32.0%. | not counted |
+| 3 Aug 2026 | CEO: effective | Raymond Albaladejo Stauffer takes over from Nitish Mittersain (group company); Chief Executive Officer (CEO) and Key Managerial Personnel (KMP). moved to another role in the company or group | 100 |
+| 12 Oct 2026 | CFO: effective | Arun Agarwal takes over from Rakesh Shah (external); Chief Financial Officer and Key Managerial Personnel. resignation | 25 |
+| 12 Oct 2026 | MD: seat vacant — no successor named | no successor named from Nitish Mittersain; Managing Director. moved to another role in the company or group | not counted |
+| 12 May 2026 | CMD: effective | Nitish Mittersain takes over from Vikash Mittersain (internal); Chairman & Managing Director. moved to another role in the company or group | 80 |
 
-## 2. A new management — 100 of 100
+From the filings: “Accordingly, the Board of Directors of the Company, by way of a resolution passed through circulation today, i.e., September 16, 2026, has determined and recorded September 16, 2026 as the effective date of appointment of Mr. Raymond Albaladejo Stauffer as the CEO and KMP of the Company.”
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief executive | Raymond Albaladejo Stauffer | CEO | 3 Aug 2026 | after Nitish Mittersain | 100 |
-| an open offer for the company's shares | — | — | 11 Jun 2025 | Choice Capital Advisors Private Ltd has submitted to the Exchange a copy of open offer | 70 |
-| a new chairman | Vikash Mittersain | Chairman | 12 May 2026 |  | 40 |
-| a new chief financial officer | Arun Agrawal | Chief Financial Officer | 12 Oct 2026 | the letter speaks of a succession | 25 |
-
-Seen leaving the chief executive's seat: Nitish Mittersain (3 Aug 2026); Nitish Mittersain (3 Aug 2026); Nitish Mittersain (3 Aug 2026).
-
-From the filing of 3 Aug 2026: “September 01, 2026, concurrent with the assumption of office by Mr. Raymond Albaladejo Stauffer as the CEO appointed by the Board of the Company. Mr. Mittersain will continue in his exis”
-
-## 3. New industry conditions — 0 of 100
-
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is 11% against -31% a year ago.
-
-On rising selling prices:
-
-- *call transcript, 30 Oct 2026* — “Kiddopia revenue grew 21% year-on-year as subscribers rose to 5% and ARPU increased to $7.94, growing 8% year-on-year.”
-- *annual report, 31 Mar 2025* — “Implemented a January 2025 price increase for monthly plans to US$ 12.99 from US$ 9.99, contributing to ARPU reaching a five-quarter high of US$ 7.13.”
-- *annual report, 31 Mar 2025* — “This turn of events positions us well to reinvest in upcoming IP launches and reinvigorate subscriber growth in FY 2025-26.​ Kiddopia undertook a price increase in January 2025 for its monthly plans, raising it to US$ 12.99 from US$ 9.99, which contributed to the Average Revenue Per User (ARPU) uplift.”
-
-**Across the industry** (Digital Entertainment): fewer than 3 other companies with documents, so no breadth is read.
-
-## 4. A newer company — 75 of 100
+## A newer company
 
 Listed on NSE on 30 Mar 2021: 5.7 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹373.85 on 15 Dec 2026, 14.1% below the 52-week high of ₹435.25.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/NAZARA.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 100 | a new chief executive from outside |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **75** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **44 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

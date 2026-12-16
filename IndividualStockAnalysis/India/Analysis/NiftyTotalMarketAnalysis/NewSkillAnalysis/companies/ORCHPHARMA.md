@@ -1,65 +1,56 @@
 # ORCHID PHARMA LIMITED (ORCHPHARMA) — what is new
 
-**Rating: E 24** — something new 24 · new high off a proper base 0 · newer company 73. **Nothing new found.**
+Industry: Pharmaceuticals · rank 807 by market value · sales of the last four quarters ₹1,220 cr (latest quarter +14.4% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Pharmaceuticals · rank 807 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 142 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 1 annual report.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 36 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 8 |  |
-| **1. Something new** | **24** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **73** | 15% of the rating |
-| **Rating** | **24 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 36 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 3.6 sentences each on average (score 60).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 20 Nov 2026* — “I think in last or one quarter before the last one, we explained that we launched a product called ceftaroline, which was only supplied by Pfizer, and Orchid only manufactures that API, and we are promoting that product on the AMS portal, on the AMS platform.”
-- *call transcript, 20 Nov 2026* — “We are going to introduce -- we have just recently introduced a new product that became off patent just three months back.”
-- *call transcript, 20 Nov 2026* — “We will continue to introduce new products which go off patent, and our overall objective is to become a very significant player in the antibiotics or antimicrobials segment and cater to the intensivists or infectious disease specialists and the clinicians who service the infectious diseases in the ICUs.”
-- *call transcript, 20 Nov 2026* — “As it will be a new drug, I am expecting at least six months for getting the license, and I am hoping we get the clinical trial waiver.”
-- *call transcript, 24 Aug 2026* — “So, it's Cefta-avi, Ceftaroline, Ceftolozane-tazobactam, 3 new molecules, and three older molecules in Cefepime, Ceftriaxone, and Cefazolin.”
-- *call transcript, 24 Aug 2026* — “Some of the new molecules might be filed by end of next year, but nothing before that.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +14.4% on a year earlier — the evidence (60) counts 60%.
+Not read.
 
-## 2. A new management — 0 of 100
+**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+## Management
 
-## 3. New industry conditions — 8 of 100
+*This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in two years' filings.
 
-Its operating margin is 7% against 1% a year ago.
-
-On rising selling prices:
-
-- *call transcript, 20 Nov 2026* — “Some of your peers have started to report some price increases on the overall cephalosporin market.”
-- *call transcript, 24 Aug 2026* — “And because they increased the prices from USD10, USD12 to USD30, USD40, they had that opportunity to crash the price.”
-- *annual report, 31 Mar 2025* — “The global push for price caps, reference pricing, and generic substitution limits pricing power and squeezes margins, making it difficult for firms to reinvest in innovation.”
-
-**Across the industry** (Pharmaceuticals; 80 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
-
-## 4. A newer company — 73 of 100
+## A newer company
 
 Listed on NSE on 2 Nov 2020: 6.1 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹1,116.95 on 15 Dec 2026, 5.6% below the 52-week high of ₹1,182.75.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/ORCHPHARMA.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **73** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **44 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

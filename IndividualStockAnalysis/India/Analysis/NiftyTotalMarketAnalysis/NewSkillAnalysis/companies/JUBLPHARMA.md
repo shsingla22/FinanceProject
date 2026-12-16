@@ -1,77 +1,42 @@
 # Jubilant Pharmova Ltd. (JUBLPHARMA) — what is new
 
-**Rating: D 37** — something new 50 · new high off a proper base 32 · newer company 0. **A new product selling; an appointment to the chief executive's seat.**
+Industry: Pharmaceuticals · rank 408 by market value · sales of the last four quarters ₹9,011 cr (latest quarter +20.5% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Pharmaceuticals · rank 408 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 184 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 3 call transcripts, 1 investor presentation, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 60 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 50 |  |
-| 1c. New industry conditions | 8 |  |
-| **1. Something new** | **50** | 55% of the rating |
-| **3. New high off a proper base** | **32** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **37 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 60 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 2 call transcripts of the last year speak of new products in 6.0 sentences each on average (score 80).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *call transcript, 20 Nov 2026* — “Jubilant Pharmova Limited November 16, 2026 traction with tech transfer of new products on Line 3 with 13 tech transfer programs currently ongoing.”
-- *call transcript, 20 Nov 2026* — “We are expecting significant progress in the development of new products, which are planned to be launched in FY2028 and FY2029.”
-- *call transcript, 20 Nov 2026* — “In the Sterile Injectables segment, continued traction on new lines should help us with revenue growth in H2. And in generics, some margin improvement will continue on the back of new product launches which are planned in Q3 and in Q4. In the Proprietary Novel Drugs business, we will present the JBI-802 initial data at the American Society of Hematology conference schedule in December 2026.”
-- *call transcript, 20 Nov 2026* — “Shrikant, in second half, as I said, there are some new launches which are happening in our generics business, which will help us improve margins.”
-- *call transcript, 20 Nov 2026* — “So typically, what kind of margins we make on tech transfer and now that we are very close to commercializing first product from there, how should we think about next year once again once we have commercial opportunity starting, Montreal cost coming down.”
-- *call transcript, 20 Nov 2026* — “Starting FY2028, we expect our capex should reduce plus the new launches that we are seeing in radiopharma, new PET pharmacies that will start operating starting next year and our Line 3, Line 4, get into commercialized revenue starting FY2028.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +20.5% on a year earlier — the evidence (80) counts 75%.
+Not read.
 
-## 2. A new management — 50 of 100
+**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| an appointment to the chief executive's seat | Priyavrat Bhartia | Managing Director | 22 May 2026 | nobody is seen leaving the seat: a new post, or the same person under a new title | 50 |
-| a new chief financial officer | Ashish Mukkirwar | Chief Financial Officer | 22 May 2026 |  | 25 |
+## Management
 
-From the filing of 22 May 2026: “ted has informed the Exchange regarding Appointment of Mr. Priyavrat Bhartia as Managing Director of the company w.e.f. Jun 01, 2026.”
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 8 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 22 May 2026 | CFO: effective | Ashish Mukkirwar takes over from Arun Kumar Sharma (external); Chief Financial Officer (CFO) and Key Managerial Personnel (KMP). interim holder replaced | 25 |
 
-**The company's own words** — of its 2 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “We wish to further inform that the Board of Directors of the Company, at its meeting held today i.e. on May 22, 2026, on the recommendation of Nomination, Remuneration and Compensation Committee and the Audit Committee, had considered and approved the appointment of Mr. Ashish Mukkirwar as a Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company with effect from May 23, 2026.”
 
-Its operating margin is lower than a year ago (10% against 17%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
-
-On a supply shortage:
-
-- *call transcript, 27 May 2026* — “Number one, we have got a depressed FY2027 because in the first half, our highest margin products are in short supply.”
-- *annual report, 31 Mar 2026* — “Furthermore, consolidation in the industry will widen the demand-supply gap.”
-- *annual report, 31 Mar 2025* — “However, due to US market shortages, we plan to ﬁll the new capacity in about 3 years.”
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “This will significantly enhance our revenue quality and pricing power.”
-- *annual report, 31 Mar 2026* — “(vi) Appreciation in Share Price Increase in Number of Shares”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “The R&D organisation emphasises rapid knowledge sharing across centres, enabling faster technology absorption, acceleration of innovation cycles, and the development of future-ready, disruptive platforms.”
-- *annual report, 31 Mar 2025* — “From shifting macroeconomic indicators and rising geopolitical risks to disruptive technologies and structural supply chain realignments, companies must navigate an environment marked by both opportunity and volatility.”
-- *annual report, 31 Mar 2025* — “R&D supports the activities of our various businesses by developing breakthrough technologies in new products, process chemistry, analytical chemistry, process intensiﬁcation and establishing these technologies at a commercial scale.”
-
-**Across the industry** (Pharmaceuticals; 80 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 16 Jun 2003: 23.5 years ago.
 
-## 5. A new high off a properly formed base — 32 of 100
+## The chart: a new high off a properly formed base?
 
 **A breakout from a base that fails a core rule.** Last close ₹1,129.00 on 15 Dec 2026, 1.9% below the 52-week high of ₹1,151.25 — at a new high.
 
@@ -81,5 +46,19 @@ The breakout was 2 sessions ago; the close is +3.4% from the pivot.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/JUBLPHARMA.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **66** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **32** | 30% of the rating |
+| **Rating** | **46 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,53 +1,38 @@
 # WATERWAYS LEISURE TOUR L (CORDELIA) — what is new
 
-**Rating: D 28** — something new 15 · new high off a proper base 17 · newer company 100. **A new chief financial officer.**
+Industry: Tour, Travel Related Services · rank 672 by market value · sales of the last four quarters ₹579 cr (latest quarter +30.4% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Tour, Travel Related Services · rank 672 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 43 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 2 call transcripts, 2 investor presentations.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **15** | 55% of the rating |
-| **3. New high off a proper base** | **17** | 30% of the rating |
-| **2. Newer company** | **100** | 15% of the rating |
-| **Rating** | **28 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 2 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +30.4% on a year earlier — the evidence (0) counts 90%.
+Not read.
 
-## 2. A new management — 25 of 100
+## Industry conditions
 
-| What | Who | Seat | Filed | Note | Score |
+Not read.
+
+## Management
+
+*This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
+
+| What | Who | Seat | Filed | Note | Counts |
 |---|---|---|---|---|---:|
 | a new chief financial officer | Nishikant Upadhyay | CFO | 20 Nov 2026 |  | 25 |
 
-## 3. New industry conditions — 0 of 100
-
-**The company's own words** — of its 2 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
-
-Its operating margin is 7% against -6% a year ago.
-
-On rising selling prices:
-
-- *call transcript, 15 Oct 2026* — “Now gentlemen coming to the average ticket price for Quarter 2 Financial Year ‘27 stood at Rs. 10,300 as compared to Rs. 9,529, while the half year Financial Year ‘27, average ticket price increased to Rs. 11,082 from Rs. 10,468 in half yearly, Financial Year ‘26.”
-- *call transcript, 28 Jul 2026* — “Our load factor has increased from last year from 99.9% to 105% this year and as I mentioned earlier, our ticket price has increased by 4% as an average price moving forward.”
-
-**Across the industry** (Tour, Travel Related Services; 6 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 100 of 100
+## A newer company
 
 Listed on NSE on 1 Jul 2026: 0.5 years ago.
 
-## 5. A new high off a properly formed base — 17 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹91.81 on 15 Dec 2026, 22.5% below the 52-week high of ₹118.53.
 
@@ -55,5 +40,19 @@ The base: **Flat base** — Flat base forming for 25 sessions; pivot ₹98.00 is
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/CORDELIA.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
+| **3. New high off a proper base** | **17** | 30% of the rating |
+| **Rating** | **28 — D** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,79 +1,92 @@
 # Torrent Pharmaceuticals Ltd. (TORNTPHARM) — what is new
 
-**Rating: C 41** — something new 37 · new high off a proper base 70 · newer company 0. **An appointment to the chief executive's seat.**
+**In short.** Two things are new at Torrent Pharma in these documents: the acquisition and merger of JB Chemicals, and the launch of semaglutide in oral and injectable forms. JB is by far the larger: control came on 21 January 2026 and the merger took effect on 8 July 2026, and reported growth rose from 18% in the December 2025 quarter to 42% and then 50.8% in the following quarters. The company does not state JB's revenue anywhere in these documents, so my reading that it is roughly a fifth of sales is an inference from that step-up. Semaglutide was launched in March 2026, but no sales, target or market size is given, so its potential cannot be sized. The effect on earnings is not stated for either; the merger added 4,19,22,416 shares, and the board has also sought enabling approval to raise up to ₹5,000 crore through a share or convertible issue. The five earnings-call filings are cover letters linking to transcripts on the company's website, so no management commentary, guidance or industry view was available. Also unexplained are the 68% growth in 'Others' markets in the March 2026 quarter and the content of the July 2026 Semalix pen update.
 
-Industry: Pharmaceuticals · rank 48 by market value · judged on 15 Dec 2026.
+Industry: Pharmaceuticals · rank 48 by market value · sales of the last four quarters ₹17,400 cr (latest quarter +50.8% on a year earlier) · judged on 15 Dec 2026.
 
-**Read for this page:** 199 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+**Read by claude-fable-5-2 on 16 Dec 2026:** 5 call transcripts, 2 investor presentations, 49 filings of the year (35 letters opened).
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 22 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 50 |  |
-| 1c. New industry conditions | 8 |  |
-| **1. Something new** | **37** | 55% of the rating |
-| **3. New high off a proper base** | **70** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **41 — C** |  |
+## What the company does today
 
-## 1. A new product that sells rapidly — 22 of 100
+Torrent Pharmaceuticals sells medicines in India and abroad. In FY 2025-26 its revenue was ₹13,980 crore: India ₹7,645 crore (about 55%), the United States ₹1,363 crore (about 10%), Brazil ₹1,362 crore (about 10%), Germany ₹1,249 crore (about 9%) and other markets ₹2,361 crore (about 17%). Sales of the last four quarters to September 2026 were ₹17,400 crore against ₹12,248 crore in the four quarters before. The documents do not break sales down by therapy or product.
 
-**Launches told to the exchange in the two years: 1** (score 45).
+## What is new
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 21 Mar 2026 | Press Release | a press release dated March 21, 2026, titled " Torrent Pharma launches oral and injectable formulations of Semaglutide". |
+| # | What | Kind | How new | Stage | Size today | Can become, in about three years |
+|---:|---|---|---|---|---|---|
+| 1 | Acquisition and merger of J.B. Chemicals & Pharmaceuticals | acquisition | next to what it does | already significant | no figure given | 10–25% of sales |
+| 2 | Semaglutide (oral and injectable) launch, including Semalix disposable pens | new product | next to what it does | launched, still small | no figure given | cannot be sized from the documents |
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+### 1. Acquisition and merger of J.B. Chemicals & Pharmaceuticals
 
-The newest of those sentences:
+Torrent bought 46.39% of JB Chemicals from Tau Investment Holdings on 21 January 2026 and took control, then bought further shares from JB employees to reach 48.75%. The NCLT sanctioned the merger and JB Chemicals was amalgamated into Torrent on 8 July 2026, with 4,19,22,416 new Torrent shares issued to JB's other shareholders. It is the only event in the documents that coincides with the jump in reported growth, from 18% in the December 2025 quarter to 42% in the March 2026 quarter and 50.8% in the September 2026 quarter. The documents do not describe JB's products or state its revenue.
 
-- *annual report, 31 Mar 2026* — “We maintained leadership in the covered branded generics segment while improving our market presence through new launches, productivity initiatives and expansion plans in newer therapies.”
-- *annual report, 31 Mar 2026* — “Going forward, we will focus on increasing market share across key therapies, enhancing new product launch performance, improving field force productivity, and building larger brands through various initiatives, alongside scaling and seamlessly integrating the JB Pharma business.”
-- *annual report, 31 Mar 2026* — “New product launches, supported by strong regulatory compliance and supply capabilities, are expected to drive sustained and profitable growth in the US market.”
-- *annual report, 31 Mar 2026* — “In parallel, we will steadily expand our market coverage through new product launches.”
-- *annual report, 31 Mar 2026* — “At the same time, focused expansion into new therapeutic segments, coupled with a consistent pipeline of new product launches, strengthened the Company’s overall growth trajectory.”
-- *annual report, 31 Mar 2026* — “At Bileshwarpura, we commissioned spray drying technology to improve solubility and bioavailability for complex molecules and introduced wallet packaging systems to support oncology-focused offerings.”
+- **Since:** Share purchase agreement dated 29 June 2025; control acquired 21 January 2026; merger effective 8 July 2026
+- **Figures the documents give:** none. The documents give no revenue, profit or total purchase price for JB Chemicals. The only price stated is the open offer price of ₹1,639.18 per share, under which just 1,317 shares were acquired. The newness label is a judgement, because the documents do not say what JB sells.
+- **How big it can become:** 10–25% of sales (sales of the last four quarters: ₹17,400 cr). This band is my inference, not a company figure. Total revenue growth was 18% in Q3 FY26 (before control) and 42% in Q4 FY26 (₹4,197 crore against ₹2,959 crore), then 50.8% in the September 2026 quarter (₹4,979 crore); if the roughly 30 points of extra growth are JB, that is about a fifth of current sales.
+- **What it does to earnings:** Not stated. The latest quarter's operating margin was 33%, but the documents do not say how JB's margin compares; the merger also added 4,19,22,416 shares to the share count.
+- **Not yet proven:** The documents never state how much of the growth step-up is JB rather than the existing business, so the size and profitability of the acquired business are unproven here.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +50.8% on a year earlier — the evidence (45) counts 100%.
+From the documents:
 
-**A mammoth older company:** rank 48 by market value and listed 24 years — "the new product's contribution to the overall sales might be less", so the score is halved.
+- *filing of 21 Jan 2026* — “Accordingly, the Company has acquired control of JB Chemicals and has been classified as a ‘promoter’ w.e.f. 21st January, 2026.”
+- *filing of 8 Jul 2026* — “Accordingly, the Scheme has become effective today i.e., 8th July, 2026 (“Effective Date”) and consequently JB Chemicals stands amalgamated into and with Torrent Pharma and dissolved without being wound up.”
+- *filing of 20 Jul 2026* — “Allotment of 4,19,22,416 fully paid-up Equity shares of the Company to the eligible shareholders of J. B. Chemicals & Pharmaceuticals Limited as on the Record Date i.e. 17th July, 2026”
 
-## 2. A new management — 50 of 100
+### 2. Semaglutide (oral and injectable) launch, including Semalix disposable pens
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| an appointment to the chief executive's seat | Aman Mehta | Managing Director | 28 Jul 2025 | nobody is seen leaving the seat: a new post, or the same person under a new title | 50 |
+Torrent issued a press release on 21 March 2026 announcing the launch of oral and injectable formulations of semaglutide. A further press release on 9 July 2026 gave an update on Semalix Injection Disposable Pens. Only the titles are in the documents, so the markets, prices and sales are not stated.
 
-From the filing of 28 Jul 2025: “Scrip Code: TORNTPHARM) Dear Sir, Sub.: Appointment of Aman Mehta as Managing Director of the Company Pursuant to Regulation 30 of the SEBI (Listing Obligations and D”
+- **Since:** Press release dated 21 March 2026
+- **Figures the documents give:** none. No figures are given; the body of both press releases is not in the documents.
+- **How big it can become:** cannot be sized from the documents (sales of the last four quarters: ₹17,400 cr). The documents give no revenue, target, capacity or market size for semaglutide, so it cannot be sized against the ₹17,400 crore of trailing sales.
+- **What it does to earnings:** not stated
+- **Not yet proven:** The July 2026 pen 'update' is not explained, so it could be good or bad news, and no sales figure shows whether the product is selling.
 
-## 3. New industry conditions — 8 of 100
+From the documents:
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+- *filing of 21 Mar 2026* — “Torrent Pharma launches oral and injectable formulations of Semaglutide”
+- *filing of 9 Jul 2026* — “Semalix Injection Disposable Pens – Update”
 
-Its operating margin is 33% against 33% a year ago.
+## Orders
 
-On a supply shortage:
+The documents state no order book.
 
-- *annual report, 31 Mar 2025* — “The Company recognises that integrating sustainability into its core operations is imperative for addressing critical global challenges, including climate change, resource scarcity, social inequality, and biodiversity loss.”
+No order win large enough to name was found in the year's calls and filings.
 
-On rising selling prices:
+## Joint ventures, partnerships and acquisitions
 
-- *annual report, 31 Mar 2026* — “The Company also has Risk Management framework to pro-actively mitigate the impact through measures like cost based price increases, cost reduction measures, portfolio rationalisation, renegotiating procurement contracts etc. Additionally, the Company also develops on an ongoing basis alternate supply sources for key products subject to economic justification.”
+| When | Kind | With | What | What it opens | Value |
+|---|---|---|---|---|---|
+| 21 Jan 2026 | acquisition | J.B. Chemicals & Pharmaceuticals Limited (seller: Tau Investment Holdings Pte. Ltd.) | Torrent completed the purchase of 7,44,81,519 shares, 46.39% of JB Chemicals, and acquired control. | Control of another listed drug company; the documents do not describe its products or markets. | — |
+| 23 Jan 2026 | acquisition | Certain employees of J.B. Chemicals & Pharmaceuticals Limited | Torrent bought a further 37,82,566 shares (2.36%) from JB employees, taking its holding to 48.75%; a final 92,490 shares followed on 3 February 2026. | A larger stake in JB Chemicals ahead of the merger. | — |
+| 8 Jul 2026 | acquisition | J.B. Chemicals & Pharmaceuticals Limited | The NCLT-sanctioned scheme became effective and JB Chemicals was merged into Torrent, with 4,19,22,416 Torrent shares later issued to JB shareholders. | Full ownership of the JB Chemicals business inside Torrent. | — |
+| 28 Sep 2026 | partnership | Torrent Urja 27 Private Limited | Torrent raised its planned investment for a 26% stake in a captive solar-plus-wind power project in Gujarat from about ₹7.92 crore to about ₹11.88 crore because the project capacity increased. | A larger share of renewable power for its own operations; it is not a sales line. | ₹12 cr |
 
-On a new technology:
+From the documents:
 
-- *annual report, 31 Mar 2026* — “Digital and Advanced Analytics: Major technological shifts including AI, IoT, and data analytics are transforming drug discovery, manufacturing, supply chain management, and patient engagement.”
-- *annual report, 31 Mar 2026* — “The pharmaceutical sector in 2026 is at a pivotal juncture defined by disruptive innovation, digital transformation, evolving global health needs, and regulatory modernisation.”
-- *annual report, 31 Mar 2025* — “We are resilient in our ability to adapt to dynamic external environments, market fluctuations, and technological breakthroughs underscore our enduring strength.”
+- *filing of 21 Jan 2026* — “on 21st January 2026, the Company has completed the acquisition of 7,44,81,519 equity shares of JB Chemicals, representing 46.39% of the equity share capital of JB Chemicals on a fully diluted basis, from Tau Investment Holdings Pte. Ltd.”
+- *filing of 23 Jan 2026* — “Following the aforesaid acquisition, the Company holds an aggregate of 7,82,65,402 equity shares of JB Chemicals, representing 48.75% of the equity share capital of JB Chemicals on a fully diluted basis.”
+- *filing of 8 Jul 2026* — “Accordingly, the Scheme has become effective today i.e., 8th July, 2026 (“Effective Date”) and consequently JB Chemicals stands amalgamated into and with Torrent Pharma and dissolved without being wound up.”
+- *filing of 28 Sep 2026* — “the Amendment Agreement to SSSA dated 28th September, 2026 has been executed to enhance the investment of the Company in Torrent Urja from INR 7,91,93,400 to INR 11,87,90,100 as a result of increase in the project capacity.”
 
-**Across the industry** (Pharmaceuticals; 80 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
+## Industry conditions
 
-## 4. A newer company — 0 of 100
+The documents speak of no condition in the industry that changes the company's prices, demand or supply.
+
+**Across the industry** (Pharmaceuticals): of the 9 other companies read, 89% have a condition working for them that is at least moderate.
+
+## Management
+
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+
+No change of owner, chief executive or chief financial officer in that window.
+
+## A newer company
 
 Listed on NSE on 25 Nov 2002: 24.1 years ago.
 
-## 5. A new high off a properly formed base — 70 of 100
+## The chart: a new high off a properly formed base?
 
 **A properly formed base, still forming.** Last close ₹5,106.50 on 15 Dec 2026, 2.7% below the 52-week high of ₹5,250.00 — at a new high.
 
@@ -81,5 +94,19 @@ The base: **Flat base** — Flat base forming for 93 sessions; pivot ₹5,250.00
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/TORNTPHARM.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | 78 | 1 × 72 + 0.3 × 19 (each: the size it can reach × its stage × how new it is) |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 40 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **57** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **70** | 30% of the rating |
+| **Rating** | **52 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

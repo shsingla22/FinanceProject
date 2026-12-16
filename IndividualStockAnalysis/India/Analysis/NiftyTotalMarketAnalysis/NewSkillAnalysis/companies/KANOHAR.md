@@ -1,58 +1,56 @@
 # KANOHAR ELECTRICALS LTD (KANOHAR) — what is new
 
-**Rating: E 20** — something new 8 · new high off a proper base 0 · newer company 100. **Nothing new found.**
+Industry: Heavy Electrical Equipment · rank 716 by market value · sales of the last four quarters ₹743 cr (latest quarter +113.3% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Heavy Electrical Equipment · rank 716 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 25 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 2 call transcripts, 2 investor presentations.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 14 |  |
-| **1. Something new** | **8** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **100** | 15% of the rating |
-| **Rating** | **20 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 2 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *investor presentation, 2 Nov 2026* — “Focus on New Product Development & Technology Moving onto higher-value products such as 765 kV transformers, shunt reactors and other special transformers for railways”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +113.3% on a year earlier — the evidence (0) counts 100%.
+Not read.
 
-## 2. A new management — 0 of 100
+**Across the industry** (Heavy Electrical Equipment): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+## Management
 
-## 3. New industry conditions — 14 of 100
+*This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
 
-**The company's own words** — of its 2 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in two years' filings.
 
-Its operating margin is 35% against 28% a year ago.
-
-On a supply shortage:
-
-- *call transcript, 14 Oct 2026* — “Beyond that, there might be some short-term supply-demand mismatch and short-term kind of a margin pressure as well.”
-
-**Across the industry** (Heavy Electrical Equipment; 29 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 17%; a new technology 0% (score 34).
-
-## 4. A newer company — 100 of 100
+## A newer company
 
 Listed on NSE on 16 Sep 2026: 0.2 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹913.60 on 15 Dec 2026, 24.3% below the 52-week high of ₹1,207.70.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/KANOHAR.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **100** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **48 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,65 +1,38 @@
 # Ipca Laboratories Ltd. (IPCALAB) — what is new
 
-**Rating: E 22** — something new 32 · new high off a proper base 16 · newer company 0. **A new product selling.**
+Industry: Pharmaceuticals · rank 202 by market value · sales of the last four quarters ₹10,478 cr (latest quarter +13.8% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Pharmaceuticals · rank 202 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 123 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 43 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 0 |  |
-| 1c. New industry conditions | 23 |  |
-| **1. Something new** | **32** | 55% of the rating |
-| **3. New high off a proper base** | **16** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **22 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 43 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 1** (score 45).
+Not read.
 
-| Day | NSE's subject | What was filed |
-|---|---|---|
-| 12 Jun 2026 | Press Release | a press release dated Jun 12, 2026, titled "Licensing agreement granting Ipca access to BRL's proprietary high-concentration subcutaneous biologics delivery platform for the development and commercialization of multiple … |
+## Joint ventures, partnerships and acquisitions
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 5.2 sentences each on average (score 73).
+Not read.
 
-The newest of those sentences:
+## Industry conditions
 
-- *call transcript, 17 Aug 2026* — “Normal Ipca launches will be almost around 3 to 4 products and Unichem will also launch similar kind of products almost in a year where I think there will be around 7 to 8 kind of launches, both Ipca and Unichem put together will be there.”
-- *call transcript, 17 Aug 2026* — “So that 7,000 believe that, I think in the mid of the year, we may include around -almost around 200 people more in some of the new divisions, which we'll be launching in the current year.”
-- *call transcript, 17 Aug 2026* — “And as they start, they have whole program of filing new products in all these markets like Europe, Australia, New Zealand, Canada, Chile and all those.”
-- *call transcript, 17 Aug 2026* — “There are new product launches are also there.”
-- *call transcript, 17 Aug 2026* — “Price growth is almost around another, I think, 4.5% to 5% and new product launches may be around 2% or so.”
-- *call transcript, 4 Jun 2026* — “Sir, if you want to grow at 15% to 20% for the next 2 to 3 years, how many molecules do you think we should be launching at a yearly level because old molecules will have higher competition and price erosion is also happening there.”
+Not read.
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +13.8% on a year earlier — the evidence (73) counts 59%.
+**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
 
-## 2. A new management — 0 of 100
+## Management
 
-No appointment to the seat of the chief executive, the chairman or the chief financial officer, and no open offer, was found in the two years' filings.
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 23 of 100
+No change of owner, chief executive or chief financial officer in that window.
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 1; a new technology 0 (score 25).
-
-Its operating margin is 23% against 21% a year ago.
-
-On rising selling prices:
-
-- *call transcript, 6 Nov 2026* — “For Q2 FY '27, we continue to see significant price increase on inputs, logistic cost, shipping cost and even fuel and your -- energy cost.”
-- *call transcript, 17 Aug 2026* — “I think there are no such renegotiations of the prices where the prices are to be reduced, no. Rather we are increasing the prices everywhere because your costs are also moving up.”
-- *call transcript, 4 Jun 2026* — “And normally, our policy is to take the price rise of around 5% to 6% in a year, depending on what kind of price rise competitors are also taking at the marketplace.”
-
-**Across the industry** (Pharmaceuticals; 80 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 10%; a new technology 0% (score 20).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 8 Feb 1995: 31.8 years ago.
 
-## 5. A new high off a properly formed base — 16 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹1,784.30 on 15 Dec 2026, 12.4% below the 52-week high of ₹2,038.00.
 
@@ -67,5 +40,19 @@ The base: **Cup with handle** — Handle forming for 8 sessions; pivot ₹1,865.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/IPCALAB.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **16** | 30% of the rating |
+| **Rating** | **38 — D** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

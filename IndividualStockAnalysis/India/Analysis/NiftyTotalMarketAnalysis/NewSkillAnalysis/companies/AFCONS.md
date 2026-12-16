@@ -1,65 +1,56 @@
 # Afcons Infrastructure Ltd. (AFCONS) — what is new
 
-**Rating: D 33** — something new 33 · new high off a proper base 0 · newer company 99. **An appointment to the chief executive's seat.**
+Industry: Civil Construction · rank 603 by market value · sales of the last four quarters ₹10,896 cr (latest quarter -11.8% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Civil Construction · rank 603 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 290 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 50 |  |
-| 1c. New industry conditions | 12 |  |
-| **1. Something new** | **33** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **99** | 15% of the rating |
-| **Rating** | **33 — D** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 5 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were -11.8% on a year earlier — the evidence (0) counts 30%.
+Not read.
 
-## 2. A new management — 50 of 100
+## Industry conditions
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| an appointment to the chief executive's seat | Subramanian Krishnamurthy | Executive Chairman | 28 Aug 2025 | nobody is seen leaving the seat: a new post, or the same person under a new title | 50 |
-| a new chairman | Shapoorji Mistry | Chairman | 28 Aug 2025 |  | 40 |
+Not read.
 
-From the filing of 28 Aug 2025: “tion without any remuneration/ fees. 2. Elevation of Mr. Subramanian Krishnamurthy (DIN: 00047592) as Executive Chairman of the Company Mr. Subramanian Krishnamurthy (DIN: 00047592) has been elevated”
+**Across the industry** (Civil Construction): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
 
-## 3. New industry conditions — 12 of 100
+## Management
 
-**The company's own words** — of its 5 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 1; a new technology 0 (score 12).
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-Its operating margin is lower than a year ago (4% against 11%): whatever the conditions are, they are not lifting this company's prices over its costs, so its own statements count half.
+No change of owner, chief executive or chief financial officer in that window.
 
-On rising selling prices:
-
-- *call transcript, 22 May 2026* — “In the month of March, April, the prices have gone up.”
-- *call transcript, 22 May 2026* — “But after the results, the prices had gone up.”
-- *call transcript, 22 May 2026* — “Normal price increases get absorbed over to that formula, which we put internally in the pricing itself, we do that.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “Alongside this, the year witnessed a significant acceleration in technological disruption, driven by rapid advancements in AI.”
-
-**Across the industry** (Civil Construction; 37 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 5%; a new technology 0% (score 11).
-
-## 4. A newer company — 99 of 100
+## A newer company
 
 Listed on NSE on 4 Nov 2024: 2.1 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹197.57 on 15 Dec 2026, 51.7% below the 52-week high of ₹408.75.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/AFCONS.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 0 | none found |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **99** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **48 — C** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

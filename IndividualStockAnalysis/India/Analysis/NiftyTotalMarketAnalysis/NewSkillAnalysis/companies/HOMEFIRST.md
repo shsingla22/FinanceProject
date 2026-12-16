@@ -1,74 +1,59 @@
 # Home First Finance Company India Ltd. (HOMEFIRST) — what is new
 
-**Rating: E 19** — something new 15 · new high off a proper base 0 · newer company 74. **A new chief financial officer.**
+Industry: Housing Finance Company · rank 548 by market value · sales of the last four quarters ₹2,088 cr (latest quarter +18.9% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Housing Finance Company · rank 548 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 302 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 8 call transcripts, 4 investor presentations, 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 0 |  |
-| **1. Something new** | **15** | 55% of the rating |
-| **3. New high off a proper base** | **0** | 30% of the rating |
-| **2. Newer company** | **74** | 15% of the rating |
-| **Rating** | **19 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 4 call transcripts of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *investor presentation, 27 Oct 2026* — “Modular services that let new products plug into the same decision layer.”
-- *investor presentation, 27 Jul 2026* — “Rapid experimentation and deployment of new models with minimal manual intervention”
-- *annual report, 31 Mar 2026* — “Voice enablement is being introduced across platforms,”
-- *annual report, 31 Mar 2026* — “India’s digital infrastructure has not just improved financial access - it has created an entirely new category of assessable borrower.”
-- *annual report, 31 Mar 2026* — “This progress is the result of a well-calibrated, comprehensive strategy focused on the disciplined expansion of our branch network into high-potential markets, the introduction of innovative and customercentric financial products, and the integration of modern technology platforms to enhance operational efficiency and deliver a superior customer experience.”
-- *annual report, 31 Mar 2026* — “The classification and measurement requirements of the new category apply prospectively from the first day of the first reporting period following the change in business model that result in reclassifying the Company’s financial assets.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +18.9% on a year earlier — the evidence (0) counts 71%.
+Not read.
 
-## 2. A new management — 25 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief financial officer | Rinkoo Somani | Chief Financial Officer | 27 Oct 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 0 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 4 Mar 2026 | ownership: stake change no control change | The two promoters, True North Fund V LLP and Aether (Mauritius) Ltd, sold 2.71% and 2.63% of the capital on the open market in March 2026. Both remain promoters. Promoter holding fell from 12.35% to 6.99%. No new promoter arrived. | not counted |
+| 25 Jun 2026 | CFO: effective | Rinkoo Somani takes over from Nutan Gaba Patwari; Chief Financial Officer (“CFO”), Key Managerial Personnel (“KMP”) and Senior Management Personnel (“SMP”). resignation | 25 |
 
-**The company's own words** — of its 4 call transcripts of the last year, those that speak of (2 or more sentences): a supply shortage 0; rising selling prices 0; a new technology 0 (score 0).
+From the filings: “Based on the recommendations of Audit Committee and Nomination & Remuneration Committee, approved the appointment of Ms. Rinkoo Somani as the Chief Financial Officer (“CFO”) of the Company [designated as Key Managerial Personnel (“KMP”) and Senior Management Personnel (“SMP”)].”
 
-Its operating margin is 40% against 37% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2026* — “The diagnosed supply crunch is primarily a developer-side constraint and does not affect the selfconstruction segment.”
-
-On rising selling prices:
-
-- *call transcript, 12 May 2026* — “What we had done essentially was that we were looking forward to the cost of borrowing hike that was coming our way, and we had led with the price increase at that point in time, which led to a slightly higher spread.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2026* — “These risks may arise from technological disruption (e.g., cyber threats, AI misuse), climate change, evolving regulatory landscapes, or geopolitical tensions.”
-- *annual report, 31 Mar 2025* — “Technological and Digital penetration bringing in new opportunities and challenges Technology, in today’s world, is not just omnipresent but is bringing in disruptive innovation and it is of utmost importance to move with the pace of technological advances to maintain relevance and eﬀectiveness of the business model.”
-
-**Across the industry** (Housing Finance Company; 11 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 0%; a new technology 0% (score 0).
-
-## 4. A newer company — 74 of 100
+## A newer company
 
 Listed on NSE on 3 Feb 2021: 5.9 years ago.
 
-## 5. A new high off a properly formed base — 0 of 100
+## The chart: a new high off a properly formed base?
 
 **No new high and no base within reach.** Last close ₹906.30 on 15 Dec 2026, 31.2% below the 52-week high of ₹1,317.70.
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/HOMEFIRST.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **74** | 15% of the rating |
+| **3. New high off a proper base** | **0** | 30% of the rating |
+| **Rating** | **19 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

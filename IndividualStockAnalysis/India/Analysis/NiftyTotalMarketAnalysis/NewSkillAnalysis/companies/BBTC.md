@@ -1,66 +1,41 @@
 # Bombay Burmah Trading Corporation Ltd. (BBTC) — what is new
 
-**Rating: E 23** — something new 39 · new high off a proper base 6 · newer company 0. **A new chief financial officer; rising selling prices.**
+Industry: Packaged Foods · rank 579 by market value · sales of the last four quarters ₹20,671 cr (latest quarter +15.3% on a year earlier) · judged on 15 Dec 2026.
 
-Industry: Packaged Foods · rank 579 by market value · judged on 15 Dec 2026.
+**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
 
-**Read for this page:** 136 filings with NSE from 15 Dec 2024 to 15 Dec 2026; 2 annual reports.
+## What is new
 
-| Part | Score | How it counts |
-|---|---:|---|
-| 1a. A new product that sells rapidly | 0 | the best of the three counts 60%, the second 25%, the third 15% |
-| 1b. A new management | 25 |  |
-| 1c. New industry conditions | 55 |  |
-| **1. Something new** | **39** | 55% of the rating |
-| **3. New high off a proper base** | **6** | 30% of the rating |
-| **2. Newer company** | **0** | 15% of the rating |
-| **Rating** | **23 — E** |  |
+Not read.
 
-## 1. A new product that sells rapidly — 0 of 100
+## Orders
 
-**Launches told to the exchange in the two years: 0** (score 0).
+Not read.
 
-**What the company says:** its 1 annual report of the last year speak of new products in 0.0 sentences each on average (score 0).
+## Joint ventures, partnerships and acquisitions
 
-The newest of those sentences:
+Not read.
 
-- *annual report, 31 Mar 2025* — “New Product range of brush gear assembly with automation line setup implemented for customer comstar.”
+## Industry conditions
 
-**Does it sell?** Sales of the latest quarter (Sep 2026) were +15.3% on a year earlier — the evidence (0) counts 62%.
+Not read.
 
-## 2. A new management — 25 of 100
+## Management
 
-| What | Who | Seat | Filed | Note | Score |
-|---|---|---|---|---|---:|
-| a new chief financial officer | Manoj Agarwal | Chief Financial Officer | 13 Nov 2026 |  | 25 |
+*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
 
-## 3. New industry conditions — 55 of 100
+| Announced | What | The change | Counts |
+|---|---|---|---:|
+| 28 Sep 2026 | ownership: same owner different vehicle | Nusli Neville Wadia moved about 10% of the capital, in four tranches between September and November 2026, to the promoter company Nowrosjee Wadia and Sons Limited. That company now holds 51.94%. Total promoter holding is unchanged at 74.05%. | not counted |
+| 13 Nov 2026 | CFO: effective | Manoj Agarwal takes over from Lalita Rajesh (external); Chief Financial Officer and Key Managerial Personnel. resignation | 25 |
 
-**The company's own words** — its latest annual report (it has no call transcript or presentation on file) has 0 sentences on a supply shortage; 2 sentences on rising selling prices; 0 sentences on a new technology (score 25).
+From the filings: “The Board of Directors, based on the recommendation of the Nomination and Remuneration Committee and approval of Audit Committee, has appointed Mr. Manoj Agarwal as the Chief Financial Officer and Key Managerial Personnel of the Corporation with effect from 26th November, 2026.”
 
-Its operating margin is 18% against 19% a year ago.
-
-On a supply shortage:
-
-- *annual report, 31 Mar 2025* — “Unchecked emissions accelerate climate change, which can severely impact supply chains, intensify resource scarcity, and increase the frequency of extreme weather events that threaten infrastructure and disrupt operations.”
-
-On rising selling prices:
-
-- *annual report, 31 Mar 2026* — “This enabled us with better realization for our CTC leaf grades, which normally have a low ASP and weak markets.”
-- *annual report, 31 Mar 2026* — “Reason for change Decrease in losses due to discontinuation of operations at Singampatti Estates and better realisation in auction market Increase on account of better realisation of alloy products despite high prices of silver.”
-- *annual report, 31 Mar 2025* — “This was primarily driven by improved realization from customers, achieved through a strategic reduction in product discounting and strong operational execution across the business.”
-
-On a new technology:
-
-- *annual report, 31 Mar 2025* — “Technology Transition: Investments in R&D for BLDC motors and intelligent electronic modules are expected to yield highmargin opportunities.”
-
-**Across the industry** (Packaged Foods; 10 other companies with documents) — the share whose documents speak of it in 2 or more of their calls (or 4 sentences of an annual report): a supply shortage 0%; rising selling prices 50%; a new technology 0% (score 100).
-
-## 4. A newer company — 0 of 100
+## A newer company
 
 Listed on NSE on 3 Apr 1996: 30.7 years ago.
 
-## 5. A new high off a properly formed base — 6 of 100
+## The chart: a new high off a properly formed base?
 
 **A base still forming that fails a core rule.** Last close ₹1,248.60 on 15 Dec 2026, 35.6% below the 52-week high of ₹1,938.00.
 
@@ -68,5 +43,19 @@ The base: **Flat base** — Flat base forming for 19 sessions; pivot ₹1,355.00
 
 The chart, with every base found: [chart-pattern page](../../ChartPatternAnalysis/companies/BBTC.md).
 
+## The rating
+
+The rating comes after the findings and is built from them by fixed tables; the reading model gives no score.
+
+| Part | Score | How |
+|---|---:|---|
+| 1a. New business and products | — | not read |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **15** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **2. Newer company** | **0** | 15% of the rating |
+| **3. New high off a proper base** | **6** | 30% of the rating |
+| **Rating** | **10 — E** |  |
+
 ---
-*Sentences and filings are found by patterns over words (text.py, seats.py): they are counted, not understood. Read the quoted lines before relying on a score. See the method in [the report](../NEW_REPORT.md).*
+*What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*
