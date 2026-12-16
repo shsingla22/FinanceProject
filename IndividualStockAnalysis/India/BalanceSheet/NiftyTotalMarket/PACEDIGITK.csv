@@ -1,0 +1,35 @@
+,parent_line_item,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Equity Capital,,5.0,5.0,5.0,36.0,43.0,43.0
+Reserves,,299.0,313.0,535.0,1134.0,2164.0,2335.0
+Borrowings,,133.0,192.0,494.0,162.0,981.0,1387.0
+Other Liabilities,,276.0,330.0,1221.0,1318.0,2126.0,2113.0
+Total Liabilities,,713.0,840.0,2254.0,2649.0,5314.0,5879.0
+Fixed Assets,,142.0,139.0,139.0,146.0,209.0,238.0
+CWIP,,6.0,10.0,10.0,32.0,38.0,87.0
+Investments,,0.0,0.0,0.0,0.0,0.0,0.0
+Other Assets,,565.0,692.0,2105.0,2470.0,5067.0,5553.0
+Total Assets,,713.0,840.0,2254.0,2649.0,5314.0,5879.0
+Land,Fixed Assets,89.7,90.51,90.51,90.51,94.44,
+Building,Fixed Assets,8.78,8.78,8.4,9.13,41.86,
+Plant Machinery,Fixed Assets,10.67,10.67,4.67,3.52,28.63,
+Equipments,Fixed Assets,0.13,0.21,0.3,0.48,3.48,
+Computers,Fixed Assets,0.3,0.54,0.5,1.62,4.65,
+Furniture n fittings,Fixed Assets,0.82,1.12,0.92,1.02,2.92,
+Vehicles,Fixed Assets,5.7,6.23,5.7,15.42,15.34,
+Intangible Assets,Fixed Assets,32.42,32.42,29.57,0.36,0.36,37.0
+Other fixed assets,Fixed Assets,3.98,3.97,3.38,33.77,37.06,
+Gross Block,Fixed Assets,152.5,154.45,143.95,155.83,228.74,
+Accumulated Depreciation,Fixed Assets,10.38,15.95,5.09,9.37,19.45,
+Long term Borrowings,Borrowings,50.0,38.0,25.0,24.0,607.0,945.0
+Short term Borrowings,Borrowings,83.0,154.0,468.0,137.0,354.0,426.0
+Lease Liabilities,Borrowings,0.0,0.0,0.0,1.0,20.0,16.0
+Other Borrowings,Borrowings,0.0,-0.0,0.0,0.0,-0.0,
+Non controlling int,Other Liabilities,15.0,17.0,28.0,39.0,45.0,49.0
+Trade Payables,Other Liabilities,227.0,214.0,1002.0,1015.0,1792.0,1526.0
+Advance from Customers,Other Liabilities,0.0,0.0,1.0,1.0,2.0,
+Other liability items,Other Liabilities,35.0,98.0,190.0,262.0,287.0,537.0
+Inventories,Other Assets,45.0,60.0,272.0,113.0,540.0,514.0
+Trade receivables,Other Assets,335.0,394.0,1076.0,1271.0,2067.0,1792.0
+Cash Equivalents,Other Assets,125.0,124.0,494.0,216.0,769.0,515.0
+Loans n Advances,Other Assets,18.0,52.0,81.0,22.0,54.0,1639.0
+Other asset items,Other Assets,41.0,62.0,182.0,849.0,1636.0,1094.0

@@ -1,0 +1,31 @@
+,parent_line_item,Mar 2015,Mar 2016,Mar 2017,Mar 2018,Mar 2019,Mar 2020,Mar 2021,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Equity Capital,,32.0,32.0,32.0,32.0,32.0,32.0,32.0,32.0,32.0,32.0,32.0,32.0,32.0
+Reserves,,926.0,976.0,1030.0,1097.0,387.0,350.0,419.0,520.0,546.0,549.0,578.0,584.0,660.0
+Borrowings,,0.0,0.0,0.0,0.0,0.0,8.0,10.0,8.0,5.0,6.0,11.0,9.0,8.0
+Other Liabilities,,174.0,153.0,151.0,160.0,181.0,163.0,212.0,276.0,276.0,266.0,312.0,374.0,394.0
+Total Liabilities,,1131.0,1161.0,1212.0,1289.0,599.0,552.0,672.0,836.0,859.0,852.0,932.0,999.0,1093.0
+Fixed Assets,,109.0,78.0,126.0,121.0,117.0,117.0,112.0,111.0,110.0,140.0,137.0,218.0,213.0
+CWIP,,46.0,35.0,2.0,1.0,2.0,1.0,4.0,6.0,4.0,6.0,50.0,30.0,59.0
+Investments,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Other Assets,,976.0,1048.0,1084.0,1167.0,480.0,434.0,556.0,719.0,745.0,706.0,745.0,751.0,821.0
+Total Assets,,1131.0,1161.0,1212.0,1289.0,599.0,552.0,672.0,836.0,859.0,852.0,932.0,999.0,1093.0
+Land,Fixed Assets,,,,,,,,,,,,,
+Building,Fixed Assets,,,,,,,,,,,,,
+Plant Machinery,Fixed Assets,,,,,,,,,,,,,
+Equipments,Fixed Assets,,,,,,,,,,,,,
+Computers,Fixed Assets,,,,,,,,,,,,,
+Furniture n fittings,Fixed Assets,,,,,,,,,,,,,
+Vehicles,Fixed Assets,,,,,,,,,,,,,
+Other fixed assets,Fixed Assets,,,,,,,,,,,,,
+Gross Block,Fixed Assets,,,,,,,,,,,,,
+Accumulated Depreciation,Fixed Assets,,,,,,,,,,,,,
+Lease Liabilities,Borrowings,,,,,,,,,,,,,
+Other Borrowings,Borrowings,,,,,,,,,,,,,
+Trade Payables,Other Liabilities,,,,,,,,,,,,,
+Advance from Customers,Other Liabilities,,,,,,,,,,,,,
+Other liability items,Other Liabilities,,,,,,,,,,,,,
+Inventories,Other Assets,,,,,,,,,,,,,
+Trade receivables,Other Assets,,,,,,,,,,,,,
+Cash Equivalents,Other Assets,,,,,,,,,,,,,
+Loans n Advances,Other Assets,,,,,,,,,,,,,
+Other asset items,Other Assets,,,,,,,,,,,,,
