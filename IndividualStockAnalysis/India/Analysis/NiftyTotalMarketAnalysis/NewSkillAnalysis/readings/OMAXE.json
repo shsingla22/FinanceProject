@@ -1,0 +1,1077 @@
+{
+ "symbol": "OMAXE",
+ "stamp": "eef5ddf80f7c60bfb4170c04a7c045dd",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:55:32",
+ "usage": {
+  "input": 130659,
+  "output": 15475,
+  "seconds": 134
+ },
+ "cost_usd": 1.664272,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1633.0,
+   "sales_prev_ttm_cr": 1433.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 576.0,
+   "sales_growth_latest_quarter": 0.794392523364486,
+   "opm_pct": 0.1,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 1156
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Acquisition — Acquisitions",
+    "doc_id": "106440297",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Omaxe Limited has submitted to the Exchange, the Un-audited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106444826",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Acquisition — the completion of Acquisitions.",
+    "doc_id": "106446344",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Incorporation — subscription of 40% to total equity share capital of Aquarise Developers Pvt. Ltd.",
+    "doc_id": "106458242",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"Omaxe Marks Major Construction Milestones In Chandigarh and Prayagraj; SWAMIH Facility Fully Repaid\".",
+    "doc_id": "106459008",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Product launch — Product launch",
+    "doc_id": "106459137",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — regulatory approvals",
+    "doc_id": "106459140",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Product launch — Product launch",
+    "doc_id": "106462418",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of regulatory approvals.",
+    "doc_id": "106462419",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \"Omaxe Fully Repays &#8377;700+ Crore Debt to Samman Capital (Formerly Indiabulls Housing Finance) Ahead of Schedule\".",
+    "doc_id": "106463039",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Resignation — Resignation of Mr Manoj Kumar Dua from the position of \"President-Corporate Accounts\" of the company w.e.f. close of business hours on December 10, 2025.",
+    "doc_id": "106465018",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Sale or disposal — Sale of its entire 40% Equity Shareholding in M/s Aquarise Developers Private Limited to M/s Dinkar Realcon Private Limited (step down wholly owned subsidiary of Omaxe Limited).",
+    "doc_id": "106471574",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Product launch — Project Launch and Regulatory Approval.",
+    "doc_id": "106476903",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — regulatory approvals",
+    "doc_id": "106476906",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled: \"Omaxe Invests Rs. 500 Crore in Ludhiana to launch Mixed-Use Omaxe Chowk Project\".",
+    "doc_id": "106495639",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Product launch — Project launch.",
+    "doc_id": "106502550",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of regulatory approvals.",
+    "doc_id": "106502560",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Product launch — Product launch.",
+    "doc_id": "106521432",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of regulatory approval.",
+    "doc_id": "106521445",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Omaxe Limited has submitted to the Exchange, the unaudited financial results (Standalone & Consolidated) for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106523985",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Product launch — Product launch.",
+    "doc_id": "106539146",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting regulatory approvals.",
+    "doc_id": "106539152",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of regulatory approval.",
+    "doc_id": "106550120",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Product launch — Product launch.",
+    "doc_id": "106550121",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Press Release — a press release dated March 06, 2026, titled \"Omaxe Achieves Record Sales with Omaxe Residences and The Grand Europe In Faridabad\".",
+    "doc_id": "106551182",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Product launch — Product launch.",
+    "doc_id": "106551680",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approval.",
+    "doc_id": "106551683",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Product launch — Project launch.",
+    "doc_id": "106555057",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approvals.",
+    "doc_id": "106555060",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Product launch — Project launch.",
+    "doc_id": "106558475",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approvals.",
+    "doc_id": "106558478",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Product launch — Project Launch .",
+    "doc_id": "106562225",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approval.",
+    "doc_id": "106562228",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Product launch — Project launch.",
+    "doc_id": "106563068",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approvals.",
+    "doc_id": "106563069",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Omaxe Names First \"Pink Stand\" After Harmanpreet Kaur at The Omaxe State Stadium, Dwarka\".",
+    "doc_id": "106567253",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI LODR Regulations, 2015'.",
+    "doc_id": "106593583",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approval.",
+    "doc_id": "106597081",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Product launch — Project Launch.",
+    "doc_id": "106597084",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approval.",
+    "doc_id": "106597884",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Product launch — Project Launch.",
+    "doc_id": "106597886",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Omaxe Group Announces Rs 250 Crore Investment in 'Omaxe Cassia' at Lucknow; 300 Homes Already Sold\".",
+    "doc_id": "106603887",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approvals.",
+    "doc_id": "106611562",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Product launch — Project Launch.",
+    "doc_id": "106611568",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Omaxe Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625386",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of M/s S.K. Bhatt & Associates as Cost Auditors of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625534",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation — Resignation of M/s Doogar & Associates as Internal Auditors of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625535",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of M/s Aditya V Agarwal & Company as Internal Auditors of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625536",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"WSB Invests Rs. 75 Cr in Omaxe Group, Enters Tier II Markets\".",
+    "doc_id": "106629577",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'De-registration of Rohtas Holding (Gulf) Limited '.",
+    "doc_id": "106652211",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated June 29, 2026, titled \"Omaxe Announces Dedicated Hospitality Vertical with Rs. 6,200 Crore Investment.\"",
+    "doc_id": "106678984",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Resignation — Resignation of Senior Management Personnel of the Company.",
+    "doc_id": "106690624",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106692113",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Resignation — update on Resignation of Senior Management Personnel.",
+    "doc_id": "106692396",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approval.",
+    "doc_id": "106737623",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Product launch — Project Launch.",
+    "doc_id": "106737630",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Omaxe Limited has submitted to the Exchange, the Un-audited financial results (Standalone & Consolidated) for the quarter ended on June 30, 2026.",
+    "doc_id": "106739158",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of regulatory approval.",
+    "doc_id": "106748638",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Product launch — Project launch.",
+    "doc_id": "106748647",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "News Verification — The Exchange has sought clarification from Omaxe Limited with respect to recent news item captioned SAT dismisses Omaxe appeal against SEBI order over financial statement irregularities. The response from the Company is awaited.",
+    "doc_id": "106764251",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — letter to shareholders under regulation 36(1)(b) of SEBI LODR Regulations, 2015 under General Updates",
+    "doc_id": "106765050",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "News Verification — The Exchange has sought clarification from Omaxe Limited with respect to recent news item captioned SAT dismisses Omaxe appeal against SEBI order over financial statement irregularities. The response from the Company is attached.",
+    "doc_id": "106765127",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Business Responsibility and Sustainability Report' for the financial year 2025-26",
+    "doc_id": "106765157",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106766574",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation — Resignation of Senior Management Personnel of the Company.",
+    "doc_id": "106778685",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation — update on resignation of Senior Management Personnel.",
+    "doc_id": "106778986",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106778994",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by Securities and Exchange of Board India.",
+    "doc_id": "106794529",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Sale or disposal — Sale of 40% Equity Shares of M/s Aquarise Developers Private Limited held by M/s Dinkar Realcon Private Limited (step down Wholly Owned Subsidiary of Omaxe Limited).",
+    "doc_id": "106805271",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Omaxe Partners with Lemon Tree Hotels for 10 Hotels with 4,000 Keys Across India\".",
+    "doc_id": "106820000",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approval.",
+    "doc_id": "106820971",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Product launch — Project Launch.",
+    "doc_id": "106820972",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Acquisition — proposed incorporation.",
+    "doc_id": "106829270",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Omaxe Limited has submitted to the Exchange, the financial results for the period ended on September 30, 2026.",
+    "doc_id": "106830417",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Acquisition — update on Incorporation of its Wholly Owned Subsidiary.",
+    "doc_id": "106837952",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Change in Management — Change in Senior Management Personnel.",
+    "doc_id": "106863957",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106863987",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Product launch — Project launch",
+    "doc_id": "106874113",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of Regulatory Approvals",
+    "doc_id": "106874114",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting Regulatory Approval.",
+    "doc_id": "106877854",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Product launch — Project Launch.",
+    "doc_id": "106877855",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Omaxe is a real estate developer that builds and sells integrated townships, group housing, plots, shop-cum-office units, high-street retail and mixed-use projects, mainly in Tier-2 and Tier-3 cities of north and central India (31 cities in 8 states). Consolidated revenue from operations was ₹1,253.40 crore in FY26 (₹1,560.99 crore in FY25), with a loss after tax of ₹696.80 crore. It handed over 5.33 million sq. ft. in FY26, of which 4.76 million was residential and 0.57 million commercial; the documents give no split of sales by segment. It also runs public-private partnership projects with government bodies (DDA, RLDA, UPSRTC).",
+  "new": [
+   {
+    "name": "Indore 450-acre integrated township (entry into Madhya Pradesh, with Ujjain)",
+    "kind": "geography",
+    "what": "Omaxe bought 450 acres in Indore in FY26 and plans to invest ₹1,200 crore in what it calls Madhya Pradesh's first integrated township, to be built in phases. It also entered Ujjain, where a subsidiary registered a project with the state RERA in December 2026 (F080). It is the only new project for which the company states an expected revenue figure.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY26 (land acquired during the year to March 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1200,
+     "target": "expected to generate ₹2,500 crore of revenue in next few years",
+     "market": null
+    },
+    "numbers_note": "The ₹1,200 crore is planned investment, not money spent; the ₹2,500 crore is management's expected total project revenue over an unspecified number of years.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹2,500 crore of expected revenue spread over roughly four to five years would be about ₹500-625 crore a year, against trailing sales of ₹1,633 crore. Because the project is phased and the timing of revenue is not stated, a lower band is used for three years out.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "It acquired 450-acre land for an integrated township project in Indore, further expanding its footprint in Madhya Pradesh state."
+     },
+     {
+      "doc": "R1",
+      "quote": "Indore Township: Acquiring 450 acres for a project anticipated to generate `2500 Crore of revenue over next few years."
+     }
+    ],
+    "watch": "The revenue figure is an expectation with no timeline, and no sales, approvals or launch dates for the Indore township itself are given in the documents."
+   },
+   {
+    "name": "Dedicated hospitality vertical and Lemon Tree Hotels tie-up",
+    "kind": "business_line",
+    "what": "In June 2026 Omaxe announced a dedicated hospitality vertical with a stated investment of ₹6,200 crore, and in October 2026 a partnership with Lemon Tree Hotels for 10 hotels with 4,000 keys. Only the headlines of these two press releases are in the documents, so the period of investment, locations and funding are not known. Owning or developing hotels is a different business from selling homes and shops.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Press release dated June 29, 2026; Lemon Tree partnership announced October 16, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6200,
+     "target": "10 Hotels with 4,000 Keys Across India",
+     "market": null
+    },
+    "numbers_note": "₹6,200 crore is the headline investment figure; the documents do not say over what period or how it will be funded.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give an investment figure (₹6,200 crore, nearly four times trailing sales of ₹1,633 crore) and a count of hotels and keys. They give no revenue, opening dates or room rates to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F051",
+      "quote": "Omaxe Announces Dedicated Hospitality Vertical with Rs. 6,200 Crore Investment"
+     },
+     {
+      "doc": "F070",
+      "quote": "Omaxe Partners with Lemon Tree Hotels for 10 Hotels with 4,000 Keys Across India"
+     }
+    ],
+    "watch": "The stated investment is very large for a company that lost ₹696.80 crore in FY26 and whose borrowings rose 91.66%, and nothing in the documents shows a hotel built or operating."
+   },
+   {
+    "name": "The Omaxe State, Dwarka (stadium, retail and hospitality hub with DDA)",
+    "kind": "product",
+    "what": "A 50.4-acre public-private project with the Delhi Development Authority combining a 30,000-seat cricket stadium, an indoor-outdoor sports centre, 48,000 sq. metres of retail, plus hotel and club components. Construction is under way and the completion date has been brought forward to December 2027 from March 2029. Management calls it its flagship project; a sports stadium is something the company has not built before.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not stated; construction described as under way in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "revised timeline of December 2027 in place of March 2029",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the physical size (30,000 seats, 48,000 sq. metres of retail) and the completion date, but no project cost, bookings or expected revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Omaxe State (Dwarka, Delhi): An ambitious 50.4-acre sports, retail, and entertainment hub featuring a 30,000-seater stadium and 48,000 sq. meters of retail space."
+     },
+     {
+      "doc": "R1",
+      "quote": "The active construction is underway with a revised timeline of December 2027 in place of March 2029."
+     }
+    ],
+    "watch": "No sales, cost or revenue figures are disclosed, and the earlier completion date of December 2027 is still to be met."
+   },
+   {
+    "name": "UPSRTC bus ports (BeTogether transit-oriented developments)",
+    "kind": "business_line",
+    "what": "Through its BeTogether platform Omaxe is developing six bus ports for the Uttar Pradesh State Road Transport Corporation in Lucknow (two), Ghaziabad (two), Ayodhya and Prayagraj, combining bus terminals with retail, commercial and hospitality space. In October 2026 it incorporated a new wholly owned subsidiary, Omaxe Lucknow Bus Terminal Private Limited (F075). Building transport infrastructure around which it sells commercial space is a different model from its township business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not stated; described as actively under way in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the number of bus ports (six) and the cities; no investment, saleable area or revenue is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Under its partnership with the Uttar Pradesh State Road Transport Corporation (UPSRTC), BeTogether is developing six modern Bus Ports across four cities in Uttar Pradesh, comprising two in Lucknow, two in Ghaziabad, one in Ayodhya and one in Prayagraj."
+     },
+     {
+      "doc": "R1",
+      "quote": "We are executing 9 PPP projects, collaborating with government bodies such as the DDA (The Omaxe State), RLDA (Omaxe Chowk in Ludhiana), and the UPSRTC to modernize six state-of-the-art bus ports across Uttar Pradesh."
+     }
+    ],
+    "watch": "No financial terms, timelines or sales for the bus ports are disclosed, so their contribution cannot be sized."
+   },
+   {
+    "name": "Omaxe Chowk, Ludhiana (mixed-use project with RLDA)",
+    "kind": "partnership",
+    "what": "A 5.25-acre retail-cum-residential project at Ghumar Mandi, Ludhiana, on railway land in collaboration with the Rail Land Development Authority, with a stated investment of ₹500 crore. It received its Punjab RERA registration in December 2025 and was announced in January 2026. It extends the Omaxe Chowk format from Delhi to a second city.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "RERA registration December 2025; press release January 13, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "expects to complete it by 2030",
+     "market": null
+    },
+    "numbers_note": "₹500 crore is the announced investment, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the investment (₹500 crore) and completion year (2030) are stated; no expected sales value is given, and completion falls beyond three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Omaxe announced an `500 crore investment in a 5.25-acre mixed-use project at Ghumar Mandi, Ludhiana."
+     },
+     {
+      "doc": "R1",
+      "quote": "It has collaborated with the Rail Land Development Authority (RLDA) and expects to complete it by 2030."
+     }
+    ],
+    "watch": "Completion is not expected until 2030 and no bookings or revenue expectation are disclosed."
+   },
+   {
+    "name": "Omaxe Residences and The Grand Europe, Faridabad (ultra-luxury launch, sold out)",
+    "kind": "product",
+    "what": "Two projects in Sector 79, Faridabad, launched on February 18, 2026 after RERA registration. The company says 173 residential units were sold for ₹800 crore and both projects sold out within three weeks; 120 shop-cum-office units were also sold. The bookings are large against annual sales, but completion is set for 2030.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Launched February 18, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 800,
+     "capex_cr": 1060,
+     "target": "The Completion timeline for Omaxe Residences and The Grand Europe is December 2030",
+     "market": null
+    },
+    "numbers_note": "₹800 crore is the stated sale value of the 173 residential units (bookings, not reported revenue); the value of the 120 commercial units is not given. ₹1,060 crore is the planned phased investment in Faridabad.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹800 crore of bookings equals about 49% of trailing sales of ₹1,633 crore, but completion is December 2030. The documents provided do not say when this revenue will be recognised, so its share three years out cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "These projects were officially launched on February 18, 2026 and the Company sold 173 residential units for `800 crore."
+     },
+     {
+      "doc": "R1",
+      "quote": "It witnessed high demand and complete sellout within three weeks of the launch, i.e. by March 5, 2026."
+     },
+     {
+      "doc": "F025",
+      "quote": "The Grand Europe (SCO Phase 3 Extension) at World Street is completely sold out on the very first day of launch."
+     }
+    ],
+    "watch": "The units must be built and handed over by 2030 before the bookings turn into reported revenue, and the company must fund roughly ₹1,060 crore of investment meanwhile."
+   },
+   {
+    "name": "New Amritsar 260-acre integrated township",
+    "kind": "product",
+    "what": "A 260-acre township on GT Road, Amritsar, with residential plots, commercial space and a school; phase one covers 127 acres. The annual report gives an investment of ₹1,000 crore, funded from internal accruals according to the Managing Director. It is the same township model the company runs elsewhere, in a state where it is already present.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The annual report describes the ₹1,000 crore both as 'infused' and, in the Managing Director's message, as 'committed'; it is not clear how much has actually been spent.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the investment (₹1,000 crore) and the land area (260 acres, 127 in phase one) are stated; no expected revenue or sales are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Omaxe has infused `1,000 crore in the 260acre New Amritsar Township, enhancing its presence in Punjab, during FY26."
+     },
+     {
+      "doc": "R1",
+      "quote": "It estimates to complete phase one of this project by developing a land parcel of 127 acres, in due time."
+     }
+    ],
+    "watch": "No sales, revenue expectation or dated timeline is given for the township."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-06",
+    "what": "Customer bookings (not contracts from a single customer): 173 residential units at Omaxe Residences and The Grand Europe, Faridabad, sold for ₹800 crore within three weeks of launch.",
+    "customer": null,
+    "value_cr": 800,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "These projects were officially launched on February 18, 2026 and the Company sold 173 residential units for `800 crore."
+   },
+   {
+    "date": "2026-04-29",
+    "what": "Customer bookings: 300 homes sold at Omaxe Cassia in Omaxe Metro City, Lucknow, alongside an announced investment of about ₹250 crore; the value of the homes sold is not stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "Omaxe Group Announces Rs 250 Crore Investment in 'Omaxe Cassia' at Lucknow; 300 Homes Already Sold"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-16",
+    "kind": "partnership",
+    "with": "Lemon Tree Hotels",
+    "what": "Partnership for 10 hotels with 4,000 keys across India; only the press release headline is in the documents.",
+    "opens": "Hotels, as part of the hospitality vertical announced in June 2026.",
+    "value_cr": null,
+    "doc": "F070",
+    "quote": "Omaxe Partners with Lemon Tree Hotels for 10 Hotels with 4,000 Keys Across India"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Uttar Pradesh State Road Transport Corporation (UPSRTC)",
+    "what": "Public-private partnership to develop six bus ports in Lucknow, Ghaziabad, Ayodhya and Prayagraj.",
+    "opens": "Transit-oriented developments that combine bus terminals with retail, commercial and hospitality space.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Under its partnership with the Uttar Pradesh State Road Transport Corporation (UPSRTC), BeTogether is developing six modern Bus Ports across four cities in Uttar Pradesh, comprising two in Lucknow, two in Ghaziabad, one in Ayodhya and one in Prayagraj."
+   },
+   {
+    "date": "2026-01-13",
+    "kind": "partnership",
+    "with": "Rail Land Development Authority (RLDA)",
+    "what": "Collaboration on the 5.25-acre Omaxe Chowk mixed-use project in Ludhiana, with an announced investment of ₹500 crore.",
+    "opens": "A second Omaxe Chowk retail destination, on railway land in Ludhiana.",
+    "value_cr": 500,
+    "doc": "R1",
+    "quote": "It has collaborated with the Rail Land Development Authority (RLDA) and expects to complete it by 2030."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Oaktree Capital",
+    "what": "A ₹500 crore funding partnership cited in the annual report.",
+    "opens": "Institutional funding for the project pipeline; the specific use is not stated.",
+    "value_cr": 500,
+    "doc": "R1",
+    "quote": "Secured immense institutional confidence, highlighted by a `500 Crore funding partnership with Oaktree Capital."
+   },
+   {
+    "date": "2026-05-19",
+    "kind": "partnership",
+    "with": "WSB Partners (WSB Real Estate Partners)",
+    "what": "WSB, a real estate-focused investment firm, invested ₹75 crore in the Omaxe Group.",
+    "opens": "Additional project funding from a new investor; the project it funds is not shown in the text provided.",
+    "value_cr": 75,
+    "doc": "F049",
+    "quote": "WSB Invests Rs. 75 Cr in Omaxe Group, Enters Tier II Markets"
+   },
+   {
+    "date": "2025-11-15",
+    "kind": "acquisition",
+    "with": "Next10 Realbuild Private Limited and Next10 Land Developers Private Limited",
+    "what": "Omaxe acquired 100% of both companies, making them wholly owned subsidiaries.",
+    "opens": "Not stated in the text provided.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "regarding the acquisition of 100% equity shareholding of Next10 Realbuild Private Limited and Next10 Land Developers Private Limited, we wish to inform you that the said acquisitions have now been completed."
+   },
+   {
+    "date": "2026-03-25",
+    "kind": "partnership",
+    "with": "Bentel Associates",
+    "what": "Global design firm appointed to masterplan the commercial, retail, hotel and club parts of The Omaxe State.",
+    "opens": "Design capability for the Dwarka stadium and retail project.",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Global design firm Bentel Associates appointed to masterplan the project's commercial, retail, hotel, and club components."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand for homes and commercial space is spreading to Tier-2 and Tier-3 cities as highways and airports connect them; these are Omaxe's core markets.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "New infrastructure is increasingly connecting tier-II and tier-III cities through highways and airports, converting them into preferred locations."
+   },
+   {
+    "condition": "The housing market has shifted towards luxury homes, in line with Omaxe's sold-out ultra-luxury launch in Faridabad.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The residential market has moved from volume delivery to value delivery with the luxury segment, accounting for 50% of the total housing market value."
+   },
+   {
+    "condition": "Government last-mile funding (SWAMIH) is available to developers to finish stalled housing projects; Omaxe has used it and continues to raise debentures from it.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Many developers, including Omaxe, get access to the SWAMIH (Special Window for Affordable and Mid-Income Housing) Investment Fund to complete stalled projects."
+   },
+   {
+    "condition": "More equity and debt capital is flowing into Indian real estate, which helps a developer that is raising project funds.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Equity inflows and debt financing in real estate scaled a new peak with y-o-y growth of 25% and 43%, respectively, in 2025."
+   },
+   {
+    "condition": "Finance costs are a risk for a company whose borrowings and interest cost rose sharply in FY26 while it made losses.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Also, rising interest rates often increase the finance costs, impairing profitability."
+   }
+  ],
+  "summary": "No earnings call transcript or investor presentation was provided, so this rests on the FY26 annual report and a year of exchange filings. The one genuinely new business is hospitality: a dedicated hotel vertical with a headline investment of ₹6,200 crore and a Lemon Tree tie-up for 10 hotels and 4,000 keys, but only the headlines are available and nothing is built. The rest are large new projects in businesses Omaxe already runs: the 450-acre Indore township (the only one with a stated revenue expectation, ₹2,500 crore over the next few years), The Omaxe State in Dwarka due December 2027, six bus ports in Uttar Pradesh, Omaxe Chowk Ludhiana, the New Amritsar township, and the Faridabad launch that booked ₹800 crore. None is shown as contributing reported revenue yet. Against trailing sales of ₹1,633 crore, Indore and the Faridabad bookings could each be material, but Faridabad completes in December 2030 and the other projects have no revenue figures. On earnings the documents say nothing project by project; the company lost ₹696.80 crore after tax in FY26, reported an EBITDA margin of -45%, and total borrowings rose 91.66% to ₹1,425.17 crore. Unproven are funding for the announced investments, delivery on time, and conversion of bookings into profit. There is also a SEBI order over alleged financial-statement irregularities (an exchange filing of September 2026 refers to a news item that the appellate tribunal dismissed the company's appeal) and a separate SEBI show-cause notice on minimum public shareholding.",
+  "nothing_new_because": null
+ }
+}

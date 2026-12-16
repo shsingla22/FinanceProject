@@ -1,0 +1,856 @@
+{
+ "symbol": "NYKAA",
+ "stamp": "2cdab6b19a0745804c0aefe7264fdcde",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:55:37",
+ "usage": {
+  "input": 168176,
+  "output": 19533,
+  "seconds": 173
+ },
+ "cost_usd": 2.126728,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11309.0,
+   "sales_prev_ttm_cr": 8830.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3006.0,
+   "sales_growth_latest_quarter": 0.28132992327365725,
+   "opm_pct": 9.0,
+   "industry": "E-Retail/ E-Commerce",
+   "broad_industry": "Retailing",
+   "market_value_rank": 124
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851781",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731978",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641499",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527015",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440139",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844468",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724160",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Appointment — Appointment of Mr. Chetan Sharma as Company Secretary & Compliance Officer of the company w.e.f. November 26, 2025.",
+    "doc_id": "106455034",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106461003",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-04",
+    "title": "Updates — 'Nykaa Quarterly Revenue Update Q3 FY2026'.",
+    "doc_id": "106487062",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — FSN E Commerce Ventures Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521606",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Nykaa delivers highest ever quarterly GMV; consolidated Net Revenue grows 27% YoY, PAT increases 156% YoY in Q3 FY2026\".",
+    "doc_id": "106521632",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — completion of transaction for acquisition/increase in stake in Nudge Wellness Private Limited ( Nudge ) making it a wholly-owned subsidiary",
+    "doc_id": "106526556",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Nykaa - Quarterly Revenue Update - Q4 FY2026'.",
+    "doc_id": "106579850",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "News Verification — The Exchange has sought clarification from FSN E Commerce Ventures Limited with respect to recent news item captioned Nykaa in talks to buy majority stake in Deepika Padukone's skincare brand 82 E. The response from the Company is awaited.",
+    "doc_id": "106580524",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "News Verification — The Exchange has sought clarification from FSN E Commerce Ventures Limited with respect to recent news item captioned Nykaa in talks to buy majority stake in Deepika Padukone's skincare brand 82 E. The response from the Company is attached.",
+    "doc_id": "106580844",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026 in which the following was considered and approved: i. Re-appointment of Ms. Adwaita Nayar and Mr. Anchit Nayar as Whole-Time Directorsdesignated as Executive Directors of the Companyii. Re-appointment of Ms. Anita Ramachandran and Mr. Milind Sarwate as IndependentDirectors of the Company.",
+    "doc_id": "106625167",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026",
+    "doc_id": "106633762",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Nykaa Crosses USD 1 Billion Revenue Milestone in FY2026; EBITDA Up 59% YoY and PAT Up 183% YoY, Scales to Record Levels\".",
+    "doc_id": "106633905",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "News Verification — The Exchange has sought clarification from FSN E Commerce Ventures Limited with respect to recent news item captioned Nykaa shares rise over 3% after beauty retailer partners with OpenAI for AI-enabled shopping. The response from the Company is awaited.",
+    "doc_id": "106665417",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "News Verification — The Exchange has sought clarification from FSN E Commerce Ventures Limited with respect to recent news item captioned Nykaa shares rise over 3% after beauty retailer partners with OpenAI for AI-enabled shopping. The response from the Company is attached.",
+    "doc_id": "106665564",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 18, 2026, titled \"Nykaa Sets the Course for Its Next Growth Chapter; Targets USD 5 Billion+ GMV Beauty and Lifestyle Business by FY30\".",
+    "doc_id": "106666362",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Updates — 'Nykaa Quarterly Revenue Update Q1 FY2027'.",
+    "doc_id": "106686986",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 23, 2026.",
+    "doc_id": "106708694",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Communication sent to the Members with respect to the Integrated Annual Report including Notice of the Annual General Meeting for FY2025-26'.",
+    "doc_id": "106721106",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — FSN E Commerce Ventures Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026 and details of acquisition.",
+    "doc_id": "106724131",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106724140",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Nykaa begins FY2027 on a strong note with Q1 FY2027 Net Revenue growth accelerating to 29% YoY, and robust PAT Growth of 226% YoY and titled \"Nykaa Acquires Majority Stake in Aminu, Strengthening Its Premium Skincare Portfolio\".",
+    "doc_id": "106724229",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Redemption of Unlisted, Unsecured, Unrated, Redeemable, Non-Convertible Debentures ( NCDs ) by Nykaa E-Retail Limited, a wholly owned subsidiary of the Company.'",
+    "doc_id": "106740151",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — the Chairperson s Speech delivered at the 14th Annual General Meeting held on August 25, 2026.",
+    "doc_id": "106755631",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — the Presentation made at 14th Annual General Meeting (AGM) of the Company.",
+    "doc_id": "106755634",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Completion of transaction for further increase in shareholding in Earth Rhythm Private Limited ( Earth Rhythm ), a subsidiary of the Company",
+    "doc_id": "106770923",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Nykaa & BOLD, L Oréal s Corporate Venture Fund, Join Forces to Empower the Next Generation of Indian Beauty Entrepreneurs.\".",
+    "doc_id": "106791442",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — completion of transaction for acquisition of 51 % shareholding on a fully diluted basis in Aminu Wellness Private Limited (\"Aminu\").",
+    "doc_id": "106791616",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "Updates — 'Nykaa Quarterly Revenue Update Q2 FY2027'.",
+    "doc_id": "106806481",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — FSN E Commerce Ventures Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026 and details of acquisition.",
+    "doc_id": "106844437",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106844449",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"\"Unaudited Standalone and Consolidated Financial Results for the quarter and half year endedSeptember 30, 2026\" and \"Nykaa Accelerates Premium Cosmetics Play, Acquiring Majority Stake in Professional Makeup Brand Simply Nam Beauty Private Limited ( Simply Nam )\".",
+    "doc_id": "106844490",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — completion of transaction for acquisition of 82% shareholding on a fully diluted basis in Simply Nam Beauty Private Limited",
+    "doc_id": "106876651",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 15, 2026 with respect to the acquisition of 55% Stake in DPKA Universal Consumer Ventures Private Limited (\"82 East\").",
+    "doc_id": "106887867",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Acquisition — Acquisition of 55% stake in DPKA Universal Consumer Ventures Private Limited (\"82 East\").",
+    "doc_id": "106887874",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Press release issued by the Company titled \"Nykaa Expands House of Nykaa Portfolio with a majority stake in Deepika Padukone's skincare brand\".",
+    "doc_id": "106887876",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nykaa (FSN E-Commerce Ventures) is an Indian beauty and fashion retailer selling online, through 338 beauty stores in 111 cities, and to about 0.55 million small retailers through its Superstore B2B app. It also owns consumer brands (House of Nykaa: Dot & Key, Kay Beauty, Nykaa Cosmetics and others). In Q2 FY27 revenue was ₹3,006 crore, of which the Beauty vertical reported ₹2,700 crore (about 90%) and Fashion ₹287 crore (about 10%). Beauty earned a 10.5% EBITDA margin on net sales value (NSV) and Fashion was at breakeven (0.2%).",
+  "new": [
+   {
+    "name": "House of Nykaa owned-brands portfolio",
+    "kind": "business_line",
+    "what": "Nykaa is building its own consumer brands as a business in their own right, sold on Nykaa, on other marketplaces, in general and modern trade, and abroad. The portfolio is not new, but it has become a large, fast-growing part of the company: beauty brand NSV rose from about ₹150 crore a quarter in 2024 to ₹535 crore in Q2 FY27. Dot & Key alone runs at ₹1,300 crore annualised NSV, Kay Beauty at ₹350 crore and Nykaa Cosmetics at ₹300 crore.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built over several years; described as growing about 3x in NSV since 2024, with brand acquisitions added in FY27",
+    "numbers": {
+     "revenue_cr": 2300,
+     "revenue_period": "annualised NSV run rate as of Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹2,300 crore is annualised net sales value across beauty and fashion owned brands, not reported revenue; the beauty brands alone did ₹535 crore NSV in Q2 FY27, up 39%. Annualised GMV is ₹4,000 crore. Part of this is sold through Nykaa's own platforms and stores.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Annualised NSV of ₹2,300 crore is about 19% of the company's annualised NSV (Q2 FY27 NSV ₹3,064 crore x 4 = about ₹12,256 crore), my arithmetic. It is growing 36% against 31% for the company, so the share should edge up but the documents give no target.",
+    "earnings_effect": "Management says owned beauty brands carry a higher gross margin than multi-brand retail and are accretive to the Beauty vertical. The CFO attributes the 106 basis point gross margin gain in Q2 FY27 partly to the rising share of House of Nykaa. Dot & Key was described in Q3 FY26 as having high-teens EBITDA margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As of this quarter, the annualized GMV run rate is at INR 4,000 crores and an annualized NSV number of INR 2,300 crores. NSV has grown at 36% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "It remains one of the absolute top skin care brands in the country with INR 1,300 crores of annualized NSV."
+     },
+     {
+      "doc": "T3",
+      "quote": "Beauty owned brands could have even better margin profile than the multi-brand retail business given that they have a higher gross margin."
+     }
+    ],
+    "watch": "More than half the portfolio is one brand, Dot & Key, and management declined to say the past 50-65% growth rates will continue."
+   },
+   {
+    "name": "Nykaa Now quick delivery",
+    "kind": "service",
+    "what": "Nykaa Now delivers beauty and personal care orders in 30 to 60 minutes from small 'rapid stores' and from Nykaa's retail stores. It went from 3 cities in Q1 FY26 to 15 cities in Q2 FY27, with over 1,000 brands, and management plans more than 25 cities by the end of FY27. It matters because it defends Nykaa against quick-commerce apps and opens everyday personal care categories where Nykaa was weak.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Live in 3 cities in Q1 FY26; 15 cities by Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over 25 cities by the end of FY27 and a meaningful percentage of orders through the Nykaa Now fulfillment model",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose sales, order share or margins for Nykaa Now. The Q2 FY27 presentation says Nykaa Now shoppers buy about 15% more often than the platform average.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order share is disclosed. It is largely a faster way of fulfilling orders on the existing platform, so the incremental sales cannot be sized from the documents.",
+    "earnings_effect": "Management says cost to serve and order values are not very different from ordinary orders, and that there has been no EBITDA margin dilution so far. It expects order values could be somewhat lower but purchase frequency higher.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, Nykaa Now offers the largest assortment of beauty and wellness assortment in India on any platform for delivery within 30 to 60 minutes."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are not disclosing separate standalone financials for Nykaa Now, but directionally, what I can tell you is that it is not very different from the mainline order, both in terms of cost of servicing nor in terms of the average order values at this point in time."
+     },
+     {
+      "doc": "T2",
+      "quote": "And as you can see from our results, there is no EBITDA margin dilution even though Nykaa Now has reached a certain size and scale, whereby it is already meaningful in the cities in which it is present."
+     }
+    ],
+    "watch": "The economics are undisclosed, quick-commerce rivals are expanding into smaller towns, and an analyst noted the company has stopped publishing the order-volume table that would let investors track purchase frequency."
+   },
+   {
+    "name": "Running Nike's India direct-to-consumer site and app",
+    "kind": "partnership",
+    "what": "Since February 2026 Nykaa Fashion has built and operated Nike.in and the Nike shopping apps in India end to end, including marketing, fulfilment and customer service. Nike is also listed on the Nykaa Fashion marketplace, where it is among the top three brands. This is a different business model from the marketplace: Nykaa acts as an operator for a global brand, and the sales are reported inside the Fashion vertical.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fashion vertical overall: 3 to 3.5x growth over a 4- to 5-year period",
+     "market": "$55 billion TAM in online fashion"
+    },
+    "numbers_note": "No sales figure is given for the Nike arrangement; management declined to disclose commercial terms. The growth target is for the whole Fashion vertical, not for Nike.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nike sales are not disclosed. The whole Fashion vertical was ₹287 crore of ₹3,006 crore revenue in Q2 FY27 (about 10%), and management says the reported fashion growth is largely the underlying platform, so Nike is some fraction of that 10%.",
+    "earnings_effect": "Management describes it as a retailer-like arrangement with commission-like and service income, with protection against inventory risk; it says unit economics end up similar to its e-commerce business. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As of last quarter, starting February, in fact, we manage Nike.com and the Nike application in India end-to-end."
+     },
+     {
+      "doc": "T2",
+      "quote": "We've already crossed 1.5 million app installs within less than 6 months of launch, and that's a fast-growing number."
+     },
+     {
+      "doc": "T2",
+      "quote": "it's like a retailer-like arrangement where we get commission-like numbers and some other service numbers based on the sales that we achieve."
+     }
+    ],
+    "watch": "Terms and sales are undisclosed, and an analyst pointed out that once Nike enters the base in Q4 FY27 fashion growth may slow unless similar partners are added."
+   },
+   {
+    "name": "Nykaa Global Store and full-stack operations for global beauty brands",
+    "kind": "business_line",
+    "what": "Nykaa Global Store imports, registers, prices, warehouses and markets foreign beauty brands in India, acting as their distributor rather than only their retailer. Over 45 brands use it, including 17 luxury brands, and it has been extended to running brands' own websites and exclusive stores: Nykaa has taken over Kiehl's India operations and operates 14 Kiehl's and 2 Charlotte Tilbury boutiques. It matters because it ties sought-after brands to Nykaa and grows much faster than the platform.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Global Store predates the period; Kiehl's India operations taken over around Q3 FY26; brand boutiques added through FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 60% is year-on-year GMV growth of Global Store brands in Q2 FY27 (stated as 'over 60%'); no sales figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a growth rate (over 60%, more than double the platform) and a brand count (45+), but no revenue or GMV, so its share of sales cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And these brands are growing at over 60% year-over-year, which is more than double the growth rate of the overall platform."
+     },
+     {
+      "doc": "T4",
+      "quote": "And we are happy to say that we're taking over the Kiehl's operations in India, and we will provide end-to-end full stack services for Kiehl's in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "And currently, we are live with this for Kiehl's, which is a skin care brand owned by L'Oreal as well as for Charlotte Tilbury, which is a makeup brand, a highly popular makeup brand that is owned by the Puig Group."
+     }
+    ],
+    "watch": "Acting as importer means carrying inventory and currency exposure, and neither the size nor the margin of this business is disclosed."
+   },
+   {
+    "name": "Global fashion brand wins (H&M, COS) and Nykaa Fashion Luxe",
+    "kind": "product",
+    "what": "Nykaa Fashion added H&M in November 2025, which became its number one brand, then H&M Move, and in Q2 FY27 COS exclusively online. It also opened Nykaa Fashion Luxe, a luxury shop-in-shop inside the app with international labels and Indian designers. Together with Nike these have coincided with fashion NSV growth rising from 27% to 47-54% and the vertical moving from losses to breakeven for three straight quarters.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "H&M launched November 2025 (Q3 FY26); H&M Move Q1 FY27; COS and Fashion Luxe in Q2 FY27",
+    "numbers": {
+     "revenue_cr": 509,
+     "revenue_period": "Q2 FY27 NSV, whole Fashion vertical",
+     "share_of_sales_pct": null,
+     "growth_pct": 47,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fashion EBITDA margin: high single digits by FY '30 and then 10% plus in steady state",
+     "market": "$55 billion TAM in online fashion"
+    },
+    "numbers_note": "The figures are for the whole Fashion vertical (NSV ₹509 crore, reported revenue ₹287 crore in Q2 FY27); the documents do not give sales for H&M, COS or Luxe separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The new brands are not sized separately. The Fashion vertical as a whole was 9.3% of H1 FY27 revenue (₹540 crore of ₹5,788 crore) and is growing 45% against 29% for the company, so the vertical's share is rising, but the part due to these launches is not stated.",
+    "earnings_effect": "Fashion EBITDA margin improved from minus 3.5% to plus 0.2% of NSV year on year, mainly from marketing cost falling from 26.9% to 22.7% of NSV. Management guides to high single digit margins by FY30 but says it will not be next year.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "H&M has been the number one brand on Nykaa Fashion since launch."
+     },
+     {
+      "doc": "T1",
+      "quote": "COS launched in India offline a few months ago. And this time, launches exclusively online through Nykaa Fashion, and we are very excited with launching COS and already initial traction we are seeing in terms of numbers."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the EBITDA margin for fashion for this quarter has improved from minus 3.5% to just breakeven at 0.2%."
+     }
+    ],
+    "watch": "Fashion profit is still about ₹1 crore a quarter, and management says margin gains depend on repeat customers building up over years."
+   },
+   {
+    "name": "Premium brand acquisitions: Aminu, Simply Nam and 82 East",
+    "kind": "acquisition",
+    "what": "In FY27 Nykaa bought majority stakes in three small premium beauty brands to fill gaps above its existing brands' price points. Aminu (51% for ₹32 crore) is a dermocosmetic skincare brand with in-house R&D and salon distribution. Simply Nam (82% for ₹33 crore) is a professional makeup brand by makeup artist Namrata Soni priced at ₹1,250-2,000. On 15 December 2026 the board approved 55% of 82 East, Deepika Padukone's skincare brand, for up to ₹40.4 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Aminu announced 4 August 2026 and completed 24 September 2026; Simply Nam announced 4 November 2026 and completed 2 December 2026; 82 East approved 15 December 2026",
+    "numbers": {
+     "revenue_cr": 36,
+     "revenue_period": "FY26 net revenue of Aminu (₹19 crore) plus Simply Nam (₹17 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 105.4,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹36 crore is my sum of the two stated FY26 revenues; 82 East's revenue is not in the text provided. The ₹105.4 crore is my sum of the three stated considerations (32 + 33 + up to 40.4). Aminu's remaining 49% is to be bought over the next few years on agreed terms.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Aminu and Simply Nam together had ₹36 crore of FY26 revenue against company sales of ₹11,309 crore, about 0.3%. Even several-fold growth in three years would leave them below 2% of sales.",
+    "earnings_effect": "Not stated; Aminu is described in the presentation as bootstrapped and profitable since inception.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And so we are acquiring 51% today. The remaining 49% will be acquired over the next few years as per terms that we've set out in the documents."
+     },
+     {
+      "doc": "T1",
+      "quote": "As of now, this brand in FY '26 had a net revenue of INR 17 crore and has seen 5x growth in the last 4 years."
+     },
+     {
+      "doc": "F034",
+      "quote": "Acquisition of 55% stake in DPKA Universal Consumer Ventures Private Limited (\"82 East\")."
+     }
+    ],
+    "watch": "These are very small, founder-dependent brands, and whether Nykaa can scale them as it did Dot & Key is unproven."
+   },
+   {
+    "name": "Nykaa and L'Oréal BOLD partnership to invest in Indian beauty brands",
+    "kind": "partnership",
+    "what": "In September 2026 Nykaa and BOLD, L'Oréal's corporate venture fund, agreed to invest together in young, fast-growing Indian beauty and personal care brands. Nykaa brings distribution and local knowledge, L'Oréal brings global expertise and R&D. No investment has been reported yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced 24 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no fund size, investment amount or revenue expectation; management itself says the partnership is to 'potentially invest'.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And finally, as we continue to take this relationship deeper, we have signed the partnership to potentially invest in the next generation of high-growth beauty brands in the country."
+     }
+    ],
+    "watch": "It is an intent to invest with no amounts or deals disclosed, and minority stakes would add little to sales."
+   },
+   {
+    "name": "AI shopping tools: Virtual Closet, Nynaa and Ask Nykaa",
+    "kind": "technology",
+    "what": "Nykaa launched Virtual Closet in May 2026, which lets fashion shoppers see clothes on an avatar of themselves; over 200,000 avatars were created in a month. It also runs Nynaa, an AI voice assistant handling nearly half of customer calls, and Ask Nykaa, a beauty advice tool. Management credits AI for better marketing efficiency and conversion.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Virtual Closet launched on May 26 (2026); other tools reported in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are tools that lift conversion and cut service cost on existing sales; the documents give usage figures (200,000 avatars, 2x conversion among users) but no sales attributable to them.",
+    "earnings_effect": "Management says AI is helping both top line and costs; fashion customer acquisition cost is about 30% lower over two years, which it links partly to AI-enabled targeting. No separate profit figure is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This launched on May 26. You're seeing a video that brings that to life. But in just a month, we have seen massive traction. We've seen more than 200,000 virtual Avatars being created."
+     },
+     {
+      "doc": "T2",
+      "quote": "From the customers who are creating their Avatars, we see more than 2x higher conversion."
+     },
+     {
+      "doc": "T2",
+      "quote": "Similarly, we also now have Nynaa, our AI voice assistant, and it is resolving nearly half of the customer calls at human quality."
+     }
+    ],
+    "watch": "Early adopters of a try-on tool may convert better anyway, and analysts are asking whether AI shopping agents could bypass Nykaa's app."
+   },
+   {
+    "name": "Kay Beauty in the United Kingdom",
+    "kind": "geography",
+    "what": "Nykaa took its Kay Beauty makeup brand to the UK through the retailer Space NK in September 2025, starting in 13 stores and online. The brand won Best New Brand at the CEW UK awards within a year, and management says it is deepening its UK effort. It is the first sign that a Nykaa-owned brand can sell outside India and the Gulf.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No UK sales are disclosed. Kay Beauty as a whole runs at over ₹350 crore annualised NSV; exports were 1% of House of Nykaa beauty NSV in Q1 FY27 and 4% in Q2 FY27 per the presentations.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole Kay Beauty brand is about ₹350 crore annualised NSV, roughly 3% of company sales, and the UK is a small part of it; exports were 4% of the ₹535 crore House of Nykaa beauty NSV in Q2 FY27, about ₹21 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Kay Beauty actually won the Best New Brand award at the CEW awards in the U.K."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's also a brand that we continue to focus internationally, and we're deepening our efforts in the U.K. with a visit that Katrina recently made to the market."
+     }
+    ],
+    "watch": "It is one brand with one retailer in one market, and management says it will expand geography by geography rather than widely."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Nike",
+    "what": "Nykaa Fashion builds and operates Nike.in and the Nike shopping apps in India end to end, from February 2026, and also lists Nike on its marketplace.",
+    "opens": "A new operator model for global brands' own direct-to-consumer channels, beyond the marketplace.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "As of last quarter, starting February, in fact, we manage Nike.com and the Nike application in India end-to-end."
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "acquisition",
+    "with": "DPKA Universal Consumer Ventures Private Limited (82 East)",
+    "what": "Board approved buying 55% on a fully diluted basis for up to ₹40.4 crore.",
+    "opens": "A celebrity-founded skincare brand (Deepika Padukone) for the House of Nykaa portfolio.",
+    "value_cr": 40.4,
+    "doc": "F034",
+    "quote": "for a consideration ofupto INR 40.4 Crores"
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "acquisition",
+    "with": "Simply Nam Beauty Private Limited",
+    "what": "Acquired 82% for up to ₹33 crore; completed 2 December 2026. Founder Namrata Soni keeps 18% and stays as Chief Product Officer.",
+    "opens": "Premium professional-grade makeup priced above Kay Beauty and Nykaa Cosmetics.",
+    "value_cr": 33,
+    "doc": "F030",
+    "quote": "Acquisition of 82% equity stake in Simply Nam Beauty Private Limited (\"Simply Nam\")"
+   },
+   {
+    "date": "2026-08-04",
+    "kind": "acquisition",
+    "with": "Aminu Wellness Private Limited",
+    "what": "Acquired 51% for up to ₹32 crore; completed 24 September 2026. The remaining 49% is to be bought over the next few years.",
+    "opens": "Premium dermocosmetic skincare with proprietary formulations and salon and clinic distribution.",
+    "value_cr": 32,
+    "doc": "F020",
+    "quote": "Acquisition of 51 % equity stake in Aminu Wellness Private Limited (\"Aminu\")"
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "partnership",
+    "with": "BOLD, L'Oréal's corporate venture fund",
+    "what": "Agreement to invest together in high-growth Indian beauty and personal care brands.",
+    "opens": "A venture-investing route into young Indian brands alongside the world's largest beauty company.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "And finally, as we continue to take this relationship deeper, we have signed the partnership to potentially invest in the next generation of high-growth beauty brands in the country."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "L'Oréal (Kiehl's)",
+    "what": "Nykaa took over Kiehl's India operations: its website, its freestanding stores and retailing on Nykaa.",
+    "opens": "Operating a global brand's whole India business, including exclusive brand stores.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "And we are happy to say that we're taking over the Kiehl's operations in India, and we will provide end-to-end full stack services for Kiehl's in India."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "H&M Group (H&M, H&M Move, COS)",
+    "what": "H&M launched on Nykaa Fashion in November 2025 as a marketplace listing, followed by H&M Move and, in Q2 FY27, COS exclusively online.",
+    "opens": "A leading global fashion group on the platform; H&M became its number one brand.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "COS launched in India offline a few months ago. And this time, launches exclusively online through Nykaa Fashion, and we are very excited with launching COS and already initial traction we are seeing in terms of numbers."
+   },
+   {
+    "date": "2026-09-05",
+    "kind": "acquisition",
+    "with": "Earth Rhythm Private Limited",
+    "what": "Bought the remaining 24.2% of this clean beauty brand on pre-agreed terms, taking full ownership.",
+    "opens": "Full control of an existing subsidiary brand; nothing new.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we now completed the acquisition by acquiring an additional 24% stake and which happened at pre-agreed terms."
+   },
+   {
+    "date": "2026-02-09",
+    "kind": "acquisition",
+    "with": "Nudge Wellness Private Limited",
+    "what": "Bought the remaining 40% from Onesto Labs on pre-agreed terms.",
+    "opens": "Full ownership of an existing wellness subsidiary; nothing new.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "making Nudge a wholly-owned subsidiary."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "YouTube",
+    "what": "Integration of shopping inside videos on YouTube, announced on the Q3 FY26 call.",
+    "opens": "A content-to-commerce sales route outside Nykaa's own app.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So Nykaa is partnering with YouTube to integrate shopping within the videos on the YouTube platform."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI tools are improving digital marketing efficiency, personalisation and conversion for online retailers; analysts also ask whether AI shopping agents could bypass retail apps.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "But I have to admit that we are definitely seeing benefits of AI-led growth in our business for sure."
+   },
+   {
+    "condition": "Indian beauty buyers are trading up to premium products, which is lifting order values more than price inflation is.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We believe that it's premiumization driving the AOV uplift rather than inflation yet into the prices."
+   },
+   {
+    "condition": "Rapid proliferation of new beauty brands in India and worldwide, which raises the value of a specialist retailer where brands are discovered.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So I think even when Nykaa was first set up, it was with a clear understanding that beauty as a category has a lot of brand proliferation, and that is good for the retailer."
+   },
+   {
+    "condition": "Quick-commerce platforms are expanding their store networks and selling more beauty, including in smaller towns.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "First, it was from the horizontals, then it was from the Indian large conglomerates who had gone into the space, and now it's about quick commerce."
+   },
+   {
+    "condition": "High oil prices and a weaker rupee raising inflation and possibly pushing brands to raise prices; flagged in May 2026, though by November management saw no inflation effect yet.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "high oil prices and depreciating currency and its impact on inflation and through that consumption makes us cautious for the next year."
+   }
+  ],
+  "summary": "Most of what is new at Nykaa is an extension of its existing beauty and fashion business rather than a new business. The largest is House of Nykaa, its owned brands, now running at ₹2,300 crore of annualised net sales value (about 19% of the company's, by my arithmetic), growing 36% and carrying higher gross margins than retail. Nykaa Now quick delivery has gone from 3 to 15 cities in five quarters and management says it has not diluted margins, but its sales are undisclosed. Fashion has re-accelerated to 47-54% growth and reached breakeven after adding H&M, COS, a luxury shop-in-shop and a new role operating Nike's India website and apps; fashion is still only about 10% of revenue and earns about ₹1 crore a quarter. Three small premium brand acquisitions in FY27 (Aminu, Simply Nam, 82 East) cost about ₹105 crore in total and add well under 1% to sales today. The company targets a USD 5 billion+ GMV business by FY30 against a USD 2.6 billion annualised run rate now, and guides fashion margins to high single digits by FY30. Still unproven are the economics of Nykaa Now and the Nike arrangement, whether the tiny acquired brands can scale, and whether House of Nykaa can keep growing with over half of it in one brand.",
+  "nothing_new_because": null
+ }
+}

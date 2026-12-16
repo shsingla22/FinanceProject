@@ -1,0 +1,1350 @@
+{
+ "symbol": "BHARATFORG",
+ "stamp": "835e669181a4c53bc9ad744afdb240a2",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:55:51",
+ "usage": {
+  "input": 115046,
+  "output": 25396,
+  "seconds": 228
+ },
+ "cost_usd": 1.9362079999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 18381.0,
+   "sales_prev_ttm_cr": 15270.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4870.0,
+   "sales_growth_latest_quarter": 0.20783730158730163,
+   "opm_pct": 16.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 121
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850530",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742807",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617120",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534505",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444690",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846822",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-28",
+    "title": "Investor presentation",
+    "doc_id": "106760721",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106436707",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Appointment — Appointment of Mr. Laxmiprasad Jahagirdar as Senior Management Personnel of the company w.e.f. November 11, 2025.",
+    "doc_id": "106436726",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — raising funds not exceeding Rs. 20,000 Million (Rupees Twenty Thousand Million Only) through term loan, non-convertible debentures or any other debt instruments.",
+    "doc_id": "106436735",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Bharat Forge Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436785",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Kalyani Strategic Systems Limited Securing our seas with Unmanned & Marine Systems\".",
+    "doc_id": "106437165",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106464801",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Press Release — a press release dated December 30, 2025, titled \"Bharat Forge Limited (BFL) signs its largest Small Arms Contract with Ministry of Defence for Supply of Indigenously Designed and Developed CQB Carbine (5.56 x 45 mm)\".",
+    "doc_id": "106482984",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106483755",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106489191",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Bharat Forge and Germany-based Agile Robots sign MoU to advance AI led industrial automation. \".",
+    "doc_id": "106491826",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Bharat Forge Limited Secures Contracts under Emergency Procurement for Indigenous Unmanned Systems\".",
+    "doc_id": "106498904",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106512438",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106515818",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"JS Auto Cast, a Bharat Forge subsidiary, secures Rs 300 Crores investment from Premji Invest\".",
+    "doc_id": "106515833",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Agreements — Agreements",
+    "doc_id": "106515871",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106520064",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Bharat Forge Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531535",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106531557",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106531566",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106531568",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106534456",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106537194",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"\"Bharat Forge and VVDN Technologies Sign MoU to Explore Strategic Collaboration Across Automotive, Defence and Data Centre Domains\".\".",
+    "doc_id": "106539096",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — approval by Investment Committee for raising of funds",
+    "doc_id": "106549614",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Forge Limited with respect to recent news item captioned Bharat Forge shares in focus after 159% surge in North American Class 8 truck orders. The response from the Company is awaited.",
+    "doc_id": "106550221",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Forge Limited with respect to recent news item captioned Bharat Forge shares in focus after 159% surge in North American Class 8 truck orders. The response from the Company is attached.",
+    "doc_id": "106550435",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"Boost to Atmanirbharta in Naval/Commercial Shipbuilding for Marine Engineering, as KSSL and GRSE Sign MoU\".",
+    "doc_id": "106550634",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release — a press release dated March 11, 2026, titled \"Bharat Forge and Liebherr-Aerospace Launch Advanced Landing Gear Machining Facility in Pune\".",
+    "doc_id": "106554446",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106555181",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106558257",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 09, 2026.",
+    "doc_id": "106584898",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106592994",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"VRDE (DRDO) and Bharat Forge Flag-off Vikram VT 21: Co-created Advanced Armoured Platforms, Battle-ready in under three years\".",
+    "doc_id": "106600703",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106605897",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Bharat Forge Limited to acquire 30% stake in Fortuna Engineering Private Limited under a strategic partnership\".",
+    "doc_id": "106605906",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Bharat Forge Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612555",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Appointment of Mr Ashish Bharat Ram as Non- Executive Director of the company w.e.f. September 01, 2026.",
+    "doc_id": "106612598",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106614876",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Bharat Forge Secures Long-Term Contract with Embraer for Manufacturing of Landing Gear Forgings\".",
+    "doc_id": "106617099",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106620703",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Agneyastra Energetics BreaksGround on Strategic Defence Facility in Sri Sathya Sai District, Andhra Pradesh\".",
+    "doc_id": "106624595",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Bharat Forge Signs MoU with Andhra Pradesh Government to establish India's first Private-Sector Marine Gas Turbine Facility at Visakhapatnam\".",
+    "doc_id": "106629066",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — a press release dated Jun 15, 2026, titled \"Kalyani Strategic Systems Limited Unveils the MArG Series of 155mm 4×4Mounted Artillery Guns at Eurosatory 2026\".",
+    "doc_id": "106663289",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Press Release — a press release dated Jun 16, 2026, titled \"Kalyani Strategic Systems Limited and Paramount Unveil Simha 4x4 - Next-generation Modular Multipurpose Vehicle for the Global Market\".",
+    "doc_id": "106664513",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 18, 2026, titled \"Kalyani Strategic Systems Ltd andAM General Sign Strategic Partnership to Offer Distinct Mounted Artillery GunSystems for World Armies\".",
+    "doc_id": "106666795",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Press Release — a press release dated Jun 19, 2026, titled \"Bharat Forge Signs Rs425 Crore Contract with Ministry of Defence to Supply Gas Turbine Generators to the Indian Navy\".",
+    "doc_id": "106668226",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668416",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106673031",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Bharat Forge And FLYING WHALES Sign Strategic MoU To Develop And Manufacture Heavy-Lift Airships For Sovereign Applications In India \".",
+    "doc_id": "106706220",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106707462",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Bharat Forge Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734286",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106734295",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106735298",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106765647",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Thales and Kalyani Strategic Systems Limited sign Strategic Alliance Agreement for 70-mm Rocket Systems\".",
+    "doc_id": "106768062",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Kalyani Strategic Systems Partners with FN Herstal to Build Small Arms and Counter-UAS Capability in India\".",
+    "doc_id": "106768099",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106778095",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Bharat Forge and RTX s Pratt & Whitney Canada to Explore Turboprop Engines for India's Indigenous HALE UAV Programme\".",
+    "doc_id": "106780870",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106783510",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Issue of Securities — QIP - closure of Issue",
+    "doc_id": "106788428",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Bharat Forge and RTX s Pratt & Whitney Canada Sign a Long-Term Contract for Critical Aerospace Engine Components\".",
+    "doc_id": "106806743",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Update on Litigation",
+    "doc_id": "106809964",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106820320",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106836964",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Bharat Forge Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846729",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106846797",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106847809",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press release titled Kalyani Strategic Systems Unveils 120mm R.A.M.S, the Rapid Attack Mortar System - Another Step Toward Making Bharat Safe .\".",
+    "doc_id": "106856337",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release (Revised) — a revised press release dated November 12, 2026, titled \"Kalyani Strategic Systems Announces the Advancement of its Program for 120mm Rapid Attack Mortar System Mounted on Vehicle Platform - Another Step Toward Making Bharat Safe\".",
+    "doc_id": "106856783",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Approval of Resolution Plan for Tork Motors Private Limited'.",
+    "doc_id": "106857246",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Hon ble Union Home Minister Shri Amit Shah Visits Bharat Forge's Pune Facility\".",
+    "doc_id": "106862058",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106863932",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106865010",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Forge Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is awaited.",
+    "doc_id": "106881099",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "News Verification — The Exchange has sought clarification from Bharat Forge Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is attached.",
+    "doc_id": "106881264",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106881733",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bharat Forge makes forged and machined metal components (crankshafts, axle beams, connecting rods and similar parts) for commercial and passenger vehicle makers and for industrial users in oil and gas, construction and mining, power generation, aerospace and defence. It sells from India and from plants in Europe and the US. In the September 2026 quarter the Indian manufacturing operations (standalone forgings, defence arm KSSL, castings arm JS Auto Cast and axle maker K Drive) had revenue of ₹3,422 crore out of consolidated ₹4,870 crore, at a 22.2% EBITDA margin. Overseas operations had ₹1,407 crore at a 1.6% margin. Standalone exports were ₹1,309 crore and domestic sales ₹1,080 crore in the quarter.",
+  "new": [
+   {
+    "name": "Defence scale-up: ATAGS artillery guns and CQB carbines",
+    "kind": "business_line",
+    "what": "The defence business (run through subsidiary Kalyani Strategic Systems, KSSL) now has an unexecuted order book of about ₹10,950 crore, several times its yearly revenue. The largest pieces are the ATAGS order for 184 artillery guns and a ₹1,661.9 crore order for 255,128 CQB carbines signed in December 2025. Bulk production clearance for ATAGS has now come, with revenue from Q1 FY28 spread over about four years; the carbine still awaits its clearance. The company has put ₹240 crore and then ₹290.5 crore of QIP money into KSSL.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The September 2026 company presentation dates the defence platform to 2011; the CQB carbine contract was signed on 30 December 2025 and ATAGS bulk production clearance was reported on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": 1562,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 10950,
+     "order_value_cr": 1661.9,
+     "capex_cr": null,
+     "target": "ATAGS: 184 guns delivered over about 4 years with revenue from Q1 FY28; defence margins of 20% to 24-25% depending on mix; in February 2026 management said defence could move from 10-11% of the business to 18-20% or more.",
+     "market": null
+    },
+    "numbers_note": "FY26 defence revenue was stated as ₹1,562 crore on the May 2026 call, but the September 2026 presentation shows INR 17,572 MM (₹1,757 crore) for FY26 and ₹1,772 crore for FY25. The order value shown is the carbine contract only; the ATAGS order value is not stated. The order book is given as ₹10,950 crore on the call and ₹10,960 crore in the presentation. KSSL's own revenue was ₹444 crore in Q2 FY27 and ₹867 crore in H1 FY27, against ₹646 crore in H1 FY26.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY26 defence revenue of ₹1,562 crore is already about 9% of FY26 consolidated sales of ₹16,812 crore. An order book of ₹10,950 crore executed mostly over four to five years implies roughly ₹2,200-2,700 crore a year against trailing sales of ₹18,381 crore, and management itself spoke of 18-20%.",
+    "earnings_effect": "Management guides defence EBITDA margins of 20% to 24-25%, starting at 20-21% and rising 200-300 basis points with more sophisticated products and filled ammunition. ATAGS is called a 20-22% margin product with very high asset turnover. Preparation costs and R&D ahead of ATAGS raised costs in the first half of FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "book for defense stands now at INR10,950 crores as of September."
+     },
+     {
+      "doc": "P1",
+      "quote": "ATAGS manufacturing will begin in FY27, with revenue to be recognized from the beginning of FY28."
+     },
+     {
+      "doc": "T4",
+      "quote": "18-20% if things go right, could be even more than that."
+     }
+    ],
+    "watch": "ATAGS approval was already delayed once, deliveries depend on how fast the army absorbs the guns, and the carbine has not yet received bulk production clearance."
+   },
+   {
+    "name": "Naval power systems: marine gas turbine generators and turbine MRO",
+    "kind": "product",
+    "what": "The company won a ₹425 crore Ministry of Defence contract in June 2026 to supply gas turbine generators for Indian Navy ships, its largest naval order so far. Until now it supplied only shafting and propellers on the naval side. It says the turbine is already developed and going into testing, it has tied up turbine maintenance and overhaul with the navy, and it signed an MoU with Andhra Pradesh for a marine gas turbine facility at Visakhapatnam.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Contract signed June 2026; described on the August 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 425,
+     "capex_cr": null,
+     "target": "Management expects the navy to become a very large customer, citing 140 new ships to be built; turbine range 1.25 to above 25 megawatts.",
+     "market": "140 new naval ships announced, per management."
+    },
+    "numbers_note": "The September 2026 presentation gives the contract as INR 4,258MM for 12 generators.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only figure is one ₹425 crore order, about 2% of trailing sales of ₹18,381 crore before spreading it over its delivery years. The 140-ship opportunity is not sized in the documents.",
+    "earnings_effect": "Not stated for this product. Management says it needs only small investments, and the electrical generator is bought in at first while the turbine is made in-house.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "Bharat Forge Signs Rs425 Crore Contract with Ministry of Defence to Supply Gas Turbine Generators to the Indian Navy"
+     },
+     {
+      "doc": "T2",
+      "quote": "We have already developed this product and it is now going into testing."
+     },
+     {
+      "doc": "T2",
+      "quote": "Also, also I wanted to tell you that we have already tied up the MRO for turbines with the navy."
+     }
+    ],
+    "watch": "The product is still going into testing and follow-on naval orders are an expectation, not contracts."
+   },
+   {
+    "name": "Unmanned systems: underwater vehicles, drones and loitering munitions",
+    "kind": "product",
+    "what": "KSSL won contracts of more than ₹250 crore in November 2025 for underwater systems for the navy, to be delivered within a year. The aerospace division won about ₹300 crore of emergency-procurement contracts in January 2026 for surveillance drones and loitering munitions. The company also says it makes small jet engines for drones in-house.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "KSSL says it built unmanned marine capability over the past five years; the two contracts came in November 2025 and January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 300,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Order value shown is the approximately ₹300 crore emergency-procurement award; the separate underwater systems award was more than ₹250 crore (Rs. 2,500 Mn). Management declined to give unmanned systems as a share of defence revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Two stated awards totalling roughly ₹550 crore, mostly one-year deliveries, against trailing sales of ₹18,381 crore. No recurring revenue figure or target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "securing contracts worth approximately ₹300 crores under the"
+     },
+     {
+      "doc": "F005",
+      "quote": "than Rs. 2,500 Mn for supply of underwater systems."
+     },
+     {
+      "doc": "T3",
+      "quote": "We've already won orders in both the air and the sea domain."
+     }
+    ],
+    "watch": "Emergency-procurement orders are one-off, and no repeat orders or steady revenue are documented."
+   },
+   {
+    "name": "Agneyastra Energetics: explosives and shell-filling plant in Andhra Pradesh",
+    "kind": "capacity",
+    "what": "The company is building a plant to make propellants and explosives and to fill artillery shells, which it currently supplies empty. Ground was broken in May 2026 and KSSL invested ₹163 crore of equity into Agneyastra Energetics in October 2026. Management says filled ammunition would lift defence margins.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Ground-breaking in May 2026; pilot production was put at roughly 24 months from then.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Defence margin profile to rise by at least 200-300 basis points with value-added products and fully filled ammunition.",
+     "market": null
+    },
+    "numbers_note": "The plant's capex is not stated separately; the only figure is ₹163 crore (Rs. 1,630 million) of equity put into Agneyastra Energetics by KSSL.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue target or order for the plant.",
+    "earnings_effect": "Investment phase with no revenue yet. Management says fully filled ammunition should add at least 200-300 basis points to defence margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have we have not yet got the license, we have applied and the process is on."
+     },
+     {
+      "doc": "T1",
+      "quote": "200, 300 basis points, maybe even more."
+     }
+    ],
+    "watch": "The explosives licence had not been granted as of August 2026 and production is about two years away."
+   },
+   {
+    "name": "Vikram VT 21 advanced armoured platforms",
+    "kind": "product",
+    "what": "Bharat Forge, with DRDO's vehicle laboratory and Tata Advanced Systems, co-developed wheeled and tracked armoured platforms that were flagged off in April 2026. Management says they are aimed at replacing the army's old BMP infantry vehicles. No order is documented.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Flagged off in April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management said the market is probably in tens of thousands of vehicles."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no order, price or revenue figure; only a loose statement of market size in units.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "VRDE (DRDO) and Bharat Forge Flag-off Vikram VT 21: Co-created Advanced Armoured Platforms, Battle-ready in under three years"
+     },
+     {
+      "doc": "T3",
+      "quote": "Probably the market is in tens of thousands."
+     }
+    ],
+    "watch": "It is a co-developed prototype with no procurement order, and the work is shared with another company."
+   },
+   {
+    "name": "Aerospace components (engine parts and landing gear)",
+    "kind": "business_line",
+    "what": "Aerospace revenue reached about ₹400 crore in FY26 and was almost 26% of non-auto exports in the March 2026 quarter. In 2026 the company opened an OEM-approved landing-gear machining facility with Liebherr and announced long-term contracts with Embraer and Pratt & Whitney Canada. It is building a dedicated aerospace plant that it says is about 60% sold out and starts in mid-2027, and a ring mill at Baramati.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The presentation dates first aerospace supplies to 2015; management called it a meaningful part of industrial exports from FY26.",
+    "numbers": {
+     "revenue_cr": 400,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double the business in about 2 years; management agreed ₹1,000 crore in about 3 years is easily achievable, even more than that.",
+     "market": null
+    },
+    "numbers_note": "Management put the prior year (FY25) at about ₹250 crore. New wins were described as double-digit million dollars a year, about USD 100-120 million over the life cycle; no rupee order value is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹400 crore in FY26 is 2.4% of FY26 sales of ₹16,812 crore. The stated aim of ₹1,000 crore or more in three years would be about 5% of today's trailing sales of ₹18,381 crore, and less of a larger future base.",
+    "earnings_effect": "Management says aerospace margins are above the company average.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On aerospace, we will double our business in the next 2 years or so."
+     },
+     {
+      "doc": "T1",
+      "quote": "much 60% sold out and that will start from middle of next year."
+     },
+     {
+      "doc": "T3",
+      "quote": "I would say the margins are above company average."
+     }
+    ],
+    "watch": "Growth depends on the new aerospace plant and ring mill starting on time, since management says existing capacity has been running close to full."
+   },
+   {
+    "name": "Semiconductor equipment components",
+    "kind": "business_line",
+    "what": "The company supplies forged components for semiconductor manufacturing equipment and says it is already at a run rate of double-digit million US dollars a year. It is building a new forging facility (shared with aerospace and industrial parts) and plans to add full machining, which it says would raise value per part.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First described as won business on the August 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "USD 30-40 million of business in the next 2 years organically, then almost double with machining; on the November 2026 call, tripling the business over the next 2 years.",
+     "market": null
+    },
+    "numbers_note": "No rupee figure is stated. At an assumed ₹85 per US$ (the documents give no rate), USD 30-40 million is about ₹255-340 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The organic target of USD 30-40 million (about ₹255-340 crore at ₹85 per US$) is 1.4-1.8% of trailing sales of ₹18,381 crore. It could pass 2% only if the later doubling from machining comes through.",
+    "earnings_effect": "Management says adding full machining gives higher value realisation and value add; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, we are already now at a run rate of double-digit USD million per year."
+     },
+     {
+      "doc": "T2",
+      "quote": "40 million of business in the next 2 years organically"
+     }
+    ],
+    "watch": "Customers and contract terms are not named, and growth needs new forging and machining capacity that is not yet running."
+   },
+   {
+    "name": "Data centre and power generation engine components (the energy business)",
+    "kind": "customer_class",
+    "what": "The company supplies components for large engines of roughly 500 to 5,000 horsepower used in standby and backup power, where demand is now being pulled by data centres. Management says it has supplied these parts for 15-18 years, that most long-term contracts are in place, and that it is adding capacity. A separate trial of server manufacturing was played down as small.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Products supplied for 15-18 years; data-centre-led growth discussed from the May 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expect to double in the next four years.",
+     "market": null
+    },
+    "numbers_note": "Management said the data-centre share cannot be separated because the same products go into several sectors.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No current revenue figure is given, so the stated doubling in four years cannot be sized against sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On the data centres we'll actually call it energy business."
+     },
+     {
+      "doc": "T2",
+      "quote": "We already have most of the contracts in place. Long-term contracts in place."
+     }
+    ],
+    "watch": "The size of this business is undisclosed and it is an existing product line seeing new demand, not a new product."
+   },
+   {
+    "name": "K Drive Mobility: axle systems (acquired July 2025)",
+    "kind": "acquisition",
+    "what": "Bharat Forge bought the Indian axle business of American Axle and consolidated it from 1 July 2025. It moves the company from components to complete axle assemblies for commercial vehicles, and management is pushing it into SUVs, pickups, off-highway and electric axles. A new plant in north India is planned for one customer.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Consolidated from 1 July 2025.",
+    "numbers": {
+     "revenue_cr": 380.1,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Grow revenue at least 20% a year, if not 25%, and take EBITDA margin to double digits in the next 2 years; earlier a mid-teens margin goal and doubling in 3 to 4 years.",
+     "market": null
+    },
+    "numbers_note": "Q2 FY27 revenue was Rs 3,801 million against Rs 2,965 million in Q2 FY26; H1 FY27 revenue was ₹690 crore. EBITDA margin was 4.0% in Q2 FY27. It added ₹958 crore of revenue in nine months of FY26. New business of about ₹500 crore was reported for FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Q2 FY27 revenue of ₹380 crore is 7.8% of consolidated quarterly sales of ₹4,870 crore. A 20-25% yearly growth target is close to the company's own recent growth, so the share should stay in the same range.",
+    "earnings_effect": "It dilutes margins today: 4.0% EBITDA margin against 22.2% for Indian operations. Management targets double-digit margins in two years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes. So look, our goal is to take this towards double-digit in the next 2 years, EBITDA, okay,"
+     },
+     {
+      "doc": "T2",
+      "quote": "new plant for K Drive in the northern part of India for one of our most esteemed customers."
+     }
+    ],
+    "watch": "Margins are still about 4%, and a five-year non-compete with the seller limits some markets such as North America."
+   },
+   {
+    "name": "JS Auto Cast: ferrous castings with outside capital",
+    "kind": "business_line",
+    "what": "The castings business bought in 2022 reported revenue of ₹757 crore in FY26 and its highest quarterly revenue and EBITDA in Q2 FY27. In February 2026 Premji Invest put in ₹300 crore for a 23% stake to fund capacity and acquisitions. Management wants it to grow as a self-funded business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired July 2022; outside investment completed March 2026.",
+    "numbers": {
+     "revenue_cr": 757.1,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": 16,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "On track to triple revenue since acquisition on a run-rate basis by the end of this year; JS Auto and K Drive together above ₹2,200-2,300 crore this year and expected to grow to close to double; management sees it becoming a multi-thousand crore business.",
+     "market": null
+    },
+    "numbers_note": "The 16% growth is Q2 FY27 revenue as stated on the call (to ₹220 crore, 14.2% EBITDA margin). The presentation shows the holding entity BFISL at ₹254 crore for the same quarter. New casting orders were ₹292 crore in FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 revenue of ₹757 crore was 4.5% of FY26 sales. Management expects the combined JS Auto and K Drive run rate of about ₹600 crore a quarter to grow to close to double, which would keep castings above 5% of sales.",
+    "earnings_effect": "EBITDA margin of about 14% is below the 22% Indian operations margin but rising; EBITDA grew 35% in Q2 FY27. A 23% minority now shares its profits.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "a revenue growth of 16% to reach INR220 crores and EBITDA grew by 35% translating into"
+     },
+     {
+      "doc": "T2",
+      "quote": "think we're on track to triple the revenue of the business since the time we bought it."
+     },
+     {
+      "doc": "F014",
+      "quote": "JS Auto Cast, a Bharat Forge subsidiary, secures Rs 300 Crores investment from Premji Invest"
+     }
+    ],
+    "watch": "Wind-sector castings exports were weak in FY26, and the doubling target has no stated timeline."
+   },
+   {
+    "name": "Baramati forging and machining expansion, funded by the September 2026 QIP",
+    "kind": "capacity",
+    "what": "The company is adding about 100,000 tons of forging capacity (four forging facilities) and a large machining facility at Baramati for about ₹1,300 crore, inside a growth capex plan of ₹1,800-2,000 crore. Trial production on the first two assets is due January to March 2027. Management says existing plants have run close to full, so this is what allows growth in aerospace, semiconductor and industrial parts. A QIP closed in September 2026 to fund it.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Fundraise of up to ₹2,500 crore announced August 2026; QIP closed September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1300,
+     "target": "More than double output at Baramati over the next 2 to 3 years; asset turnover above 1.5; Indian manufacturing well in excess of ₹5,000 crore of quarterly sales by the end of next year with 200-250 basis points more margin.",
+     "market": null
+    },
+    "numbers_note": "₹1,300 crore is the Baramati figure. Total growth capex is given as about ₹1,800 crore on the August call, INR 18,000MM in the September presentation and Rs 2,000+ crore in the November presentation. The amount actually raised in the QIP is not stated in these documents.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At the stated asset turnover of above 1.5, about ₹1,800 crore of capex implies ₹2,700 crore or more of yearly revenue, about 15% of trailing sales of ₹18,381 crore. This overlaps with the aerospace, semiconductor and energy items above; it is not additional to them.",
+    "earnings_effect": "Management expects good margins and a 200-250 basis point rise in the Indian manufacturing margin from 22%. The November presentation says the capex drives growth from FY29. The QIP has lowered return on capital for now (consolidated RoCE 13.9% against 15.6% in FY26).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This will allow us to more than double our output in Baramati over the next 2 to 3 years"
+     },
+     {
+      "doc": "T2",
+      "quote": "I think it will be above 1.5."
+     },
+     {
+      "doc": "P2",
+      "quote": "INR 18,000MM growth capex planned across businesses"
+     }
+    ],
+    "watch": "Assets come on in phases through 2027 and the presentation puts the growth effect at FY29, so new equity is in place well before the revenue."
+   },
+   {
+    "name": "Fortuna Engineering: 30% stake in a machining company",
+    "kind": "acquisition",
+    "what": "In May 2026 the company bought 30% of Fortuna Engineering, which machines connecting rods and camshafts, for about ₹130 crore, with a right to move to majority. It lets Bharat Forge supply forgings that Fortuna machines and offer large-engine customers more parts. Fortuna is an associate, so its revenue is not in Bharat Forge's sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement 30 April 2026; first tranche completed May 2026.",
+    "numbers": {
+     "revenue_cr": 380,
+     "revenue_period": "Fortuna's own annual revenue as stated in May 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says Fortuna is on a path to increase multiple times by adding machining lines.",
+     "market": null
+    },
+    "numbers_note": "The ₹380 crore is Fortuna's revenue, not Bharat Forge's share; the stake cost ₹129.60 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "As a 30% associate, Fortuna's ₹380 crore of revenue is not consolidated into Bharat Forge's sales unless the company takes a majority.",
+    "earnings_effect": "Fortuna's margin is described as mid-teens and it has net cash; it contributes through share of associate profit only.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So we have acquired 30% for INR 130 crores."
+     },
+     {
+      "doc": "F038",
+      "quote": "Consequent to the above, FEPL has now become the Associate Company of Bharat Forge"
+     }
+    ],
+    "watch": "The move to majority depends on conditions in the agreements that the documents do not spell out."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-30",
+    "what": "Supply of 255,128 CQB carbines (5.56 x 45 mm) to the Indian Army, to be executed within five years",
+    "customer": "Ministry of Defence, Government of India",
+    "value_cr": 1661.9,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "a Rs. 1,661.9 crores contract for supply of 255,128 CQB Carbines (5.56 x 45 mm) to the Indian Army."
+   },
+   {
+    "date": null,
+    "what": "New forging orders within ₹2,100 crore of total new orders won across Indian manufacturing in the first half of FY27",
+    "customer": null,
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Forgings receives a order worth of INR1,000 crores in that."
+   },
+   {
+    "date": "2026-06-19",
+    "what": "Gas turbine generators for Indian Navy ships",
+    "customer": "Ministry of Defence, Government of India",
+    "value_cr": 425,
+    "new_segment": true,
+    "doc": "F046",
+    "quote": "Bharat Forge Signs Rs425 Crore Contract with Ministry of Defence to Supply Gas Turbine Generators to the Indian Navy"
+   },
+   {
+    "date": "2026-01-16",
+    "what": "Emergency-procurement contracts for indigenous unmanned systems, including surveillance platforms and loitering munitions",
+    "customer": "Indian Army, with end use also at the Indian Navy",
+    "value_cr": 300,
+    "new_segment": true,
+    "doc": "F011",
+    "quote": "securing contracts worth approximately ₹300 crores under the"
+   },
+   {
+    "date": "2025-11-10",
+    "what": "Underwater unmanned marine systems, delivery within one year",
+    "customer": "Ministry of Defence, Government of India (for the navy)",
+    "value_cr": 250,
+    "new_segment": true,
+    "doc": "F005",
+    "quote": "than Rs. 2,500 Mn for supply of underwater systems."
+   },
+   {
+    "date": "2026-10-05",
+    "what": "Long-term contract for critical aerospace engine components",
+    "customer": "Pratt & Whitney Canada (RTX)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F061",
+    "quote": "Bharat Forge and RTX s Pratt & Whitney Canada Sign a Long-Term Contract for Critical Aerospace Engine Components"
+   },
+   {
+    "date": "2026-05-11",
+    "what": "Long-term contract to manufacture landing gear forgings",
+    "customer": "Embraer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "Bharat Forge Secures Long-Term Contract with Embraer for Manufacturing of Landing Gear Forgings"
+   }
+  ],
+  "order_book": {
+   "value_cr": 10950,
+   "as_of": "30 September 2026 (defence order book only; the company states no order book for its other businesses)",
+   "doc": "T1",
+   "quote": "book for defense stands now at INR10,950 crores as of September."
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-02",
+    "kind": "partnership",
+    "with": "Premji Invest (PI Opportunities Fund I Scheme II)",
+    "what": "Premji Invest subscribed ₹300 crore of new capital in JS Auto Cast for a 23% stake on a fully diluted basis.",
+    "opens": "Outside funding for casting capacity expansion and acquisitions in the castings industry without further money from Bharat Forge.",
+    "value_cr": 300,
+    "doc": "F014",
+    "quote": "JS Auto Cast, a Bharat Forge subsidiary, secures Rs 300 Crores investment from Premji Invest"
+   },
+   {
+    "date": "2026-04-30",
+    "kind": "acquisition",
+    "with": "Fortuna Engineering Private Limited",
+    "what": "Purchase of a 30% stake in a maker of machined connecting rods, camshafts and fixtures, with a right to move to majority.",
+    "opens": "Machining depth for engine components and a way to sell forgings to be machined by Fortuna for large-engine customers.",
+    "value_cr": 129.6,
+    "doc": "F035",
+    "quote": "Bharat Forge Limited to acquire 30% stake in Fortuna Engineering Private Limited under a strategic partnership"
+   },
+   {
+    "date": "2026-06-24",
+    "kind": "acquisition",
+    "with": "RS Aerostructures Limited",
+    "what": "Subsidiary BF Industrial Solutions acquired 90% of RS Aerostructures by subscribing to new shares.",
+    "opens": "The documents do not describe what the company does beyond its name.",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "equity shares of Rs. 10/- each at par representing 90% of the paid-up share capital of RSAL"
+   },
+   {
+    "date": "2026-03-11",
+    "kind": "partnership",
+    "with": "Liebherr-Aerospace & Transportation SAS",
+    "what": "A landing gear components machining facility opened in Pune, developed with Liebherr.",
+    "opens": "OEM-approved machining of landing gear parts, a step beyond supplying forgings.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "Bharat Forge and Liebherr-Aerospace Launch Advanced Landing Gear Machining Facility in Pune"
+   },
+   {
+    "date": "2026-09-03",
+    "kind": "technology_tie_up",
+    "with": "Thales",
+    "what": "Strategic alliance between Thales and KSSL for technology transfer, local production and distribution of 70-mm unguided and laser-guided rocket systems.",
+    "opens": "Rocket systems manufacture in India for Indian and export demand.",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "The first fully assembled rocket produced in India is targeted for early 2027"
+   },
+   {
+    "date": "2026-09-03",
+    "kind": "partnership",
+    "with": "FN Herstal",
+    "what": "KSSL partnership to build small arms and counter-drone capability in India.",
+    "opens": "A wider small arms range and counter-unmanned-aircraft systems.",
+    "value_cr": null,
+    "doc": "F056",
+    "quote": "Kalyani Strategic Systems Partners with FN Herstal to Build Small Arms and Counter-UAS Capability in India"
+   },
+   {
+    "date": "2026-05-19",
+    "kind": "mou",
+    "with": "Government of Andhra Pradesh",
+    "what": "MoU to set up a marine gas turbine repair, overhaul and development complex at Visakhapatnam on about 80 acres.",
+    "opens": "Naval turbine maintenance and indigenous turbine development.",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "Bharat Forge Signs MoU with Andhra Pradesh Government to establish India's first Private-Sector Marine Gas Turbine Facility at Visakhapatnam"
+   },
+   {
+    "date": "2026-03-05",
+    "kind": "mou",
+    "with": "Garden Reach Shipbuilders & Engineers Ltd. (GRSE)",
+    "what": "MoU between KSSL and the shipyard on marine engineering, including propulsion systems, steering gear and platform management systems.",
+    "opens": "Ship propulsion work for naval and commercial ships.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "Boost to Atmanirbharta in Naval/Commercial Shipbuilding for Marine Engineering, as KSSL and GRSE Sign MoU"
+   },
+   {
+    "date": "2026-09-15",
+    "kind": "mou",
+    "with": "Pratt & Whitney Canada (RTX)",
+    "what": "Agreement to explore turboprop engines for India's indigenous high-altitude long-endurance unmanned aircraft programme.",
+    "opens": "A possible role in propulsion for a large Indian unmanned aircraft programme.",
+    "value_cr": null,
+    "doc": "F058",
+    "quote": "Bharat Forge and RTX s Pratt & Whitney Canada to Explore Turboprop Engines for India's Indigenous HALE UAV Programme"
+   },
+   {
+    "date": "2026-01-08",
+    "kind": "mou",
+    "with": "Agile Robots S.E. (Germany)",
+    "what": "MoU to explore AI-driven robotics and industrial automation for civilian manufacturing in India and Southeast Asia.",
+    "opens": "Robotics and automation solutions, an area the company is not in; no investment or revenue is stated.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Bharat Forge and Germany-based Agile Robots sign MoU to advance AI led industrial automation"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "North American and Indian truck demand has rebounded; customers are asking to block capacity for the next 18 to 20 months. Standalone commercial vehicle exports rose 96% year on year in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "capacity for the next, I would say, 18 to 20 months in a row and that's at high level."
+   },
+   {
+    "condition": "Energy, freight and other input costs have risen and are recovered from customers only with a lag. Standalone EBITDA margin fell to 25.9% from 28.0% a year earlier.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The profitability bore the impact of escalating freight, energy cost and other input cost, which we are"
+   },
+   {
+    "condition": "A 50% US tariff on raw aluminium hurts the US aluminium forging subsidiary; US operations had an EBITDA loss in both quarters of FY27.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "tariff on aluminum, on raw aluminum is 50%, because it all comes from Canada."
+   },
+   {
+    "condition": "Indian defence procurement is expanding, including a programme of 140 new naval ships that management cites as a large opportunity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "And you know, 140 new ships coming is a lot."
+   },
+   {
+    "condition": "Manufacturing of large engine and power generation components is moving to India from Europe and elsewhere, alongside rising infrastructure demand in India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "migration of manufacturing to India from Europe and other locations"
+   }
+  ],
+  "summary": "What is new at Bharat Forge is a set of India-based businesses built around the old forging core. Defence is the largest: about ₹1,562 crore of FY26 revenue with a ₹10,950 crore order book, ATAGS gun revenue starting Q1 FY28, and first orders in naval turbines and unmanned systems. Axle maker K Drive (about ₹380 crore a quarter) and castings arm JS Auto Cast are already each roughly 5-8% of sales, while aerospace (about ₹400 crore in FY26, targeted to double in two years) and semiconductor parts (double-digit million dollars a year) are smaller. Defence could reach 10-25% of sales within three years. The ₹1,800-2,000 crore capacity programme funded by the September 2026 QIP implies ₹2,700 crore or more of revenue at the stated asset turnover, though the company puts its growth effect at FY29. On earnings, defence and aerospace carry margins at or above the 22% Indian average, but K Drive earns about 4%, overseas operations earn almost nothing, and consolidated EBITDA grew only 8.8% on 20.8% sales growth in Q2 FY27. The German steel forging unit CDP is being closed with part of its orders moving to India; the latest call puts completion at mid-2027, earlier than the end of 2027 stated before. The company has also exited failed electric-vehicle investments (REFU Drive, Harbinger, Tork Motors). Still unproven are ATAGS delivery pace, the carbine production clearance, the explosives licence, on-time start of the new plants, margin recovery from cost pass-through, and a turnaround in the loss-making US operations.",
+  "nothing_new_because": null
+ }
+}
