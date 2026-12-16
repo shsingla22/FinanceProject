@@ -19,6 +19,8 @@ WHAT IS READ
   presentations the latest investor presentations of each company (PRESENTATIONS_EACH at most).
   reports       the latest annual reports of each company (REPORTS_EACH at most), from NSE's annual-reports
                 list.
+  letters       the first pages of last year's filings on new business — orders, agreements, joint ventures,
+                acquisitions, new subsidiaries, press releases and general updates (LETTER_SUBJECTS, LETTER_DAYS).
   filings       the first pages of filings under the subjects in FIRST_PAGES (product launch, new line of
                 business, start of commercial production, change in management or directors, …), whose
                 headline is often only the subject repeated; and of the appointments, resignations and
@@ -86,14 +88,19 @@ FILING_FIELDS = ["date", "time", "symbol", "company", "category", "headline", "a
                  "file_size"]
 DOC_FIELDS = ["kind", "symbol", "date", "id", "url", "status", "pages", "chars", "file"]
 
+# … and, for the last LETTER_DAYS, of the filings in which a company tells of new business: orders, agreements, joint
+# ventures, acquisitions, new subsidiaries, press releases and its general updates (stage "letters")
+LETTER_SUBJECTS = ("Bagging/Receiving of orders/contracts", "Awarding of order(s)/contract(s)", "Agreements",
+                   "Memorandum of Understanding/Agreements", "Acquisition", "Incorporation", "Press Release",
+                   "Press Release (Revised)", "Updates", "General Updates", "Amalgamation/Merger", "Scheme of Arrangement",
+                   "Sale or disposal", "Monthly Business Updates", "Disclosure of material issue",
+                   "Diversification/Disinvestment", "Joint Venture")
+LETTER_DAYS = 400
 TOP_SEAT = ("Appointment", "Resignation", "Cessation", "Retirement", "Demise", "Press Release")
 TOP_SEAT_RX = re.compile(r"\bmanaging director\b|\bchief executive\b|\bCEO\b|\bMD\b|\bCMD\b|\bexecutive chair|"
                          r"\bleadership (?:transition|change|succession)", re.I)   # … and filings on who runs the company
 TRANSCRIPT_RX = re.compile(r"\btranscripts?\b", re.I)
-NOT_TOP_SEAT = ("Appointment", "Resignation", "Cessation", "Retirement", "Demise", "Press Release")
-TOP_SEAT_RX = re.compile(r"\bmanaging director\b|\bchief executive\b|\bCEO\b|\bMD\b|\bCMD\b|\bexecutive chair|"
-                         r"\bleadership (?:transition|change|succession)", re.I)   # … and filings on who runs the company
-TRANSCRIPT_RX = re.compile(r"\b(will be|shall be|would be) (made |uploaded |available )", re.I)
+NOT_TRANSCRIPT_RX = re.compile(r"\b(will be|shall be|would be) (made |uploaded |available )", re.I)
 PRESENTATION_RX = re.compile(r"\bpresentation\b", re.I)
 SCHEDULE_RX = re.compile(r"\bschedule\b|\bintimation of\b.*\bmeet", re.I)
 
@@ -383,6 +390,10 @@ def jobs_for(rows: list[dict], stages: set[str], symbols: list[str], end: dt.dat
         jobs += [job("filing", r) for r in rows
                  if (r["category"] in FIRST_PAGES or (r["category"] in TOP_SEAT and TOP_SEAT_RX.search(r["headline"])))
                  and r["attachment"].lower().endswith(".pdf")]
+    if "letters" in stages:
+        first = (end - dt.timedelta(days=LETTER_DAYS)).isoformat()
+        jobs += [job("filing", r) for r in rows
+                 if r["category"] in LETTER_SUBJECTS and r["date"] >= first and r["attachment"].lower().endswith(".pdf")]
     if "reports" in stages:
         jobs += report_jobs(symbols, end, REPORTS_EACH, workers)
     return jobs
@@ -436,7 +447,7 @@ def run(days: int, stages: set[str], only: list[str], workers: int, end: dt.date
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=DAYS)
-    ap.add_argument("--stages", default="feed,transcripts,presentations,reports,filings")
+    ap.add_argument("--stages", default="feed,transcripts,presentations,reports,filings,letters")
     ap.add_argument("--only", default="")
     ap.add_argument("--workers", type=int, default=6)
     a = ap.parse_args()

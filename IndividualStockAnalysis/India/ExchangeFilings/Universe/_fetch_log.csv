@@ -9,3 +9,6 @@ documents,filing:no-text 14; filing:read 5071; filing:skipped 55; presentation:n
 feed,"522 rows read from 2026-12-13 to 2026-12-16; 237571 filings on file for 1250 companies, 2024-11-16 to 2026-12-16",2026-12-16T03:14:48+00:00
 documents,"7998 wanted, 5140 on file, 2856 to read",2026-12-16T03:14:48+00:00
 documents,filing:failed 1; filing:no-text 24; filing:read 7877; filing:skipped 94; presentation:no-text 9; presentation:read 3591; presentation:skipped 2; report:failed 4; report:no-text 56; report:read 2269; report:skipped 8; transcript:no-text 5; transcript:read 7508,2026-12-16T03:19:55+00:00
+feed,"788 rows read from 2026-12-13 to 2026-12-16; 237837 filings on file for 1250 companies, 2024-11-16 to 2026-12-16",2026-12-16T17:11:35+00:00
+documents,"54085 wanted, 19222 on file, 34861 to read",2026-12-16T17:12:14+00:00
+documents,filing:failed 6; filing:no-text 107; filing:read 42342; filing:skipped 392; presentation:no-text 9; presentation:read 3599; presentation:skipped 2; report:failed 4; report:no-text 56; report:read 2269; report:skipped 8; transcript:no-text 5; transcript:read 7509,2026-12-16T18:07:48+00:00

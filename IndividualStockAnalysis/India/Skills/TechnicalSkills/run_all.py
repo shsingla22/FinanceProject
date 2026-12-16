@@ -14,12 +14,14 @@ An analysis is only as current as the files it reads, so the refresh comes first
                   filed since: call transcripts, investor presentations, annual reports, and the first pages of
                   filings on launches and on who runs the company (--no-filings skips it and the NewSkill)
   5. ChartPattern scan + evaluate, EarningsGrowth scan + evaluate, TechnicalAnalysis analyse + verify,
-     NewSkill scan + evaluate (it reads the ChartPattern and EarningsGrowth scans of the same run)
+     NewSkill: the reading model reads each company whose documents have changed (read.py), then scan + evaluate
+     (it also reads the ChartPattern and EarningsGrowth scans of the same run, and the ManagementChange skill's last run)
 
   python3 run_all.py                     # refresh, then all four skills
   python3 run_all.py --no-refresh        # the skills only, on the data as it is
   python3 run_all.py --financials all    # refresh every company's financials too
   python3 run_all.py --no-filings        # leave the filings and the NewSkill out (the first three skills only)
+  python3 run_all.py --no-reading        # the NewSkill from the readings already made (no questions to the reading model)
 
 It stops at the first step that fails. The last line says how old the prices are: a run whose prices end before the
 last trading day says so.
@@ -77,6 +79,7 @@ def main() -> None:
     ap.add_argument("--no-refresh", action="store_true")
     ap.add_argument("--financials", choices=("changed", "all", "none"), default="changed")
     ap.add_argument("--no-filings", action="store_true")
+    ap.add_argument("--no-reading", action="store_true")
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
     if not args.no_refresh:
@@ -100,8 +103,14 @@ def main() -> None:
     step("technical analysis", HERE / "TechnicalAnalysis" / "scripts", "analyse.py", "--workers", w)
     step("technical analysis, evaluation", HERE / "TechnicalAnalysis" / "scripts", "verify.py")
     if not args.no_filings:
-        step("what is new", HERE / "NewSkill" / "scripts", "scan.py", "--workers", w)
-        step("what is new, evaluation", HERE / "NewSkill" / "scripts", "evaluate.py")
+        new = HERE / "NewSkill" / "scripts"
+        step("what is new: top seats from the filings", new, "extract.py")
+        if not args.no_reading:
+            # one question per company to the reading model, for the companies whose documents have changed; it
+            # stops (status 3) when the model refuses for a usage limit — run again later to go on from there
+            step("what is new: the reading model reads each company's year", new, "read.py", "--workers", str(2 * args.workers))
+        step("what is new", new, "scan.py", "--workers", w)
+        step("what is new, evaluation", new, "evaluate.py")
     day, today = last_price_day(), dt.date.today()
     age = (today - dt.date.fromisoformat(day)).days if day else None
     print(f"[run-all] done. Prices on file to {day or '—'}" + (f" ({age} day{'s' if age != 1 else ''} before today, {today})" if age is not None else "")

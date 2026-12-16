@@ -1,33 +1,31 @@
 ---
 name: new-skill
-description: Rate the NiftyTotalMarket companies (and the 1,250 largest outside the index) on what is new about them, by the points of the document "New" — something new (a new product that sells rapidly, a new management, new industry conditions such as shortages, price increases or a new technology), a newer company, a new high off a properly formed chart base, and the caution that a mammoth older company's new product may add little. Reads two years of each company's NSE filings, call transcripts, investor presentations and annual reports, the EarningsGrowth scan (sales growth, margins) and the ChartPattern scan (bases, pivots, highs). Use when asked which companies have something new, a new product, a new chief executive, a shortage or price rises in their industry, for the "N" of a growth-stock screen, or for the top-rated companies on it.
+description: Find what is genuinely new at each NiftyTotalMarket company (and the 1,250 largest outside the index) and how much it can add to the business, by the points of the document "New". A reading model (Claude Fable 5.2) reads each company's year of call transcripts, investor presentations and exchange filings and sets out its new business lines, products, order wins, joint ventures, partnerships, acquisitions and industry conditions — each sized against the company's sales and order book, with quotes that are checked against the documents. New management comes from the ManagementChange skill; new highs off chart bases from the ChartPattern skill. A rating follows from the findings. Use when asked what is new at a company, which companies are entering a new business (robotics, peptides, data centres …), how big a new product or order is against a company's sales, for the "N" of a growth-stock screen, or for the top-rated companies on it.
 ---
 
 # NewSkill
 
-*Every point, exactly how it is measured, how it is tested and a worked example: [HOW_THE_SKILL_WORKS.md](HOW_THE_SKILL_WORKS.md).*
+*Every step, how the reading model is held to the documents, the tests and a worked example: [HOW_THE_SKILL_WORKS.md](HOW_THE_SKILL_WORKS.md).*
 
-The document *New* says: **"It takes something new to produce a startling advance in the price of a stock."** It names
-three kinds of new — a new product that sells rapidly, a new management, new industry conditions — and says more than
-95% of successful growth stocks had one of them. Its title adds two more: **newer companies** and **new highs off
-properly formed chart bases**. And it gives one caution: a mammoth older company's new product may not help, because
-it adds too little to the company's sales.
+The document *New* says: **"It takes something new to produce a startling advance in the price of a stock."** — a new
+product that sells rapidly, a new management, or new industry conditions; newer companies; new highs off properly
+formed chart bases; and a caution: a mammoth older company's new product may add too little to its sales to matter.
 
-The skill measures each point for every company and **rates** the company from 0 to 100, with a grade (A+ to E). There
-is no pass or fail: the document gives no thresholds, only what to look for.
+**First, what is new and how big it can be. Second, a rating.** The skill does not match keywords. A reading model
+reads each company's own documents and builds the picture:
 
-| The document | Measured as | Counts |
+| What it sets out | From | How it is sized |
 |---|---|---|
-| **A new product that sells rapidly** | the launches the company told the exchange of in two years (NSE's subjects *Product launch* and *Adoption of new line(s) of business*, and press releases whose title tells of a launch), and how much its calls, presentations or annual report speak of new products — the better of the two, **scaled by the latest quarter's sales growth** on a year earlier | part 1a |
-| "If a mammoth older company creates a new product it might not help the stock" | among the 100 largest by market value and listed over 15 years: the product score is halved | part 1a |
-| **A new management** that brings new vigor, ideas | an appointment to the chief executive's seat (MD, CEO, chairman & MD, executive chairman) **after someone else left it** — 100; an open offer for the company's shares — 70; an appointment with nobody seen leaving — 50; a new chairman — 40; a new CFO — 25. A subsidiary's seat is not the company's | part 1b |
-| **New industry conditions**: supply shortages, price increases, a revolutionary technology | how many of the company's calls of the last year speak (in two or more sentences) of what it sells being scarce, of selling prices rising, or of a new technology — one call 25, every quarter's call 100; halved when its operating margin is lower than a year ago — and the share of its industry's other companies that say the same | part 1c |
-| "More than 95% … fell into the above 3 categories" | **Something new** = the best of the three parts × 60% + the second × 25% + the third × 15% | 55% of the rating |
-| **New highs off properly formed chart bases** | the ChartPattern skill's bases: a breakout of the last 8 weeks from a base that passes every core rule, holding, at a new high — 100; such a base still forming — 70; a flawed base, an older breakout, a new high without a base — less | 30% of the rating |
-| **Newer companies** | years since the shares first traded (NSE's listing date, or the first day of prices on file where that is earlier): 2 years or less — 100; 8 years — 60; 15 years or more — 0 | 15% of the rating |
+| **New business lines, products, segments, geographies** — what the company is entering or building, launched or still in development; and older things only now becoming a meaningful, fast-growing part of the business | every call transcript of the last year, the two latest presentations, the year's filings | revenue, share of sales, growth, order book, capital spending, management's target and the market, as the documents state them; then a judgement of the share of the company's sales it can reach in about three years, with the reasoning |
+| **Order wins** | the year's filings (the letters opened) and the calls | value against the last four quarters' sales and against the stated order book; whether the order opens a new segment |
+| **Joint ventures, partnerships, technology tie-ups, licences, acquisitions** | the same | what each opens for the company; any stated value |
+| **Industry conditions** — shortages, price increases, new technology, regulation, shifts in demand | the calls | for or against the company; strong, moderate or weak; and how widely the company's industry says the same |
+| **New management** | the **ManagementChange skill** (new owners, new chief executives and CFOs, each verified against its filing) | for companies that skill does not follow, this skill's own reading of filings, marked as less sure |
+| **New high off a properly formed base; a newer company** | the ChartPattern skill; listing dates and price history | as those skills measure them |
 
-What cannot be measured is said so: whether a new management "brings new vigor, ideas" (only that it is new), and
-whether a technology is "revolutionary" (only that the company calls it new or disruptive).
+Every item the model gives carries a sentence **quoted word for word** and the document it is in. Each quote is found
+again in that document before anything is printed or scored; an item with no quote that can be found is dropped. The
+model gives no score: the rating is worked out from its graded findings by the tables in `scripts/config.py`.
 
 ## Run it
 
@@ -36,48 +34,65 @@ cd IndividualStockAnalysis/India/Skills/TechnicalSkills
 python3 run_all.py                      # refresh everything, then all four skills (this one last)
 
 cd NewSkill/scripts                     # or this skill alone, on the data as it is:
-python3 scan.py                         # read the documents, rate every company, write the results
-python3 scan.py --no-extract            # rate again from the sentences already kept
-python3 scan.py --only GREAVESCOT --no-extract     # print one company's page
+python3 read.py                         # the reading model reads every company whose documents have changed (8 at a time)
+python3 read.py --only SONACOMS,PARAGMILK
+python3 read.py --dry                   # how many would be read, and how large
+python3 scan.py                         # hold every reading to its documents, size, rate, write
+python3 scan.py --only SONACOMS         # print one company's page
 python3 evaluate.py                     # check the scan against the files (NEW_EVAL.md)
-python3 -m pytest -q test_skill.py      # 162 tests
-python3 ../evals/mutate.py              # 222 deliberate faults; the tests must catch each
-python3 extract.py --moves-only         # read the top seats again without re-reading the documents
+python3 -m pytest -q test_skill.py      # the tests
+python3 ../evals/mutate.py              # deliberate faults the tests must catch
 ```
 
-The data: `ExchangeFilings/fetch_filings.py` reads NSE's announcements feed for the whole exchange (two years, month by
-month), keeps the universe's filings, and reduces to text — with `pdftotext`, no OCR — every call transcript, the
-latest four investor presentations and the latest two annual reports of each company, and the first pages of the
-filings on launches and on who runs the company. It adds what is new on each run. The skill also reads the latest
-EarningsGrowth and ChartPattern scans, which `run_all.py` makes on the same day.
+**The reading model** is `NEW_READER_MODEL` (default `claude-fable-5-2`), run through the `claude` command with no
+tools: it can only read what it is handed and answer. No key is stored. A company's pack is about 60,000–120,000
+tokens; reading all 1,254 companies takes several hours and a large share of a plan's weekly usage. Each answer is
+kept as it arrives (`readings/{SYMBOL}.json`), so a run stopped by a usage limit loses nothing: `read.py` again
+continues from where it stopped, and later runs ask only about companies whose documents have changed.
+
+**The data**: `ExchangeFilings/fetch_filings.py` — every filing with NSE for two years, the call transcripts,
+presentations and annual reports filed, and the opening of every letter on orders, agreements, joint ventures,
+acquisitions, launches, press releases and updates of the last year.
 
 ## What it writes
 
 In `Analysis/NiftyTotalMarketAnalysis/NewSkillAnalysis/`:
 
-- **`NEW_REPORT.md`** — the ratings, the 50 highest rated, each kind of new in turn (new products that sell, new
-  management, industry conditions by industry and by company, newer companies with something new, new highs off proper
-  bases, mammoth older companies), what was read, the method with every setting, and every company.
-- **`TOP_50.md`** — the 50 highest rated.
-- **`companies/{SYMBOL}.md`** — a page per company: the rating part by part, the launches filed, **the sentences its
-  scores rest on** (with the document and its date), who took and who left the top seat, the industry's breadth, the
-  listing date, the base and where the price stands.
-- `_new.csv`, `new_latest.json.gz` — the results as data; `_evidence.csv.gz`, `_documents_read.csv`,
-  `_seat_moves.csv` — every sentence kept, every document's counts, every move of a top seat.
-- `NEW_EVAL.md` — the evaluation.
+- **`companies/{SYMBOL}.md`** — a page per company, in this order: what is new in short; what the company does today;
+  each new thing with its figures, how big it can become and why, what it does to earnings, what is unproven, and the
+  documents' own words; orders against sales and the order book; joint ventures, partnerships and acquisitions;
+  industry conditions; management; listing; the chart; and last, the rating.
+- **`NEW_REPORT.md`** — across the companies: the largest new things; companies entering something new, early; themes
+  across companies (the same new market at several companies — peptides, data centres …); orders that are large for the
+  company; order books against sales; partnerships; industry conditions by industry; new management; then the
+  ratings, what was read and how far to trust it, the method, and every company.
+- **`TOP_50.md`** — the 50 highest rated, with the new thing each rests on.
+- `_new.csv`, `_new_things.csv`, `_orders.csv`, `_partnerships.csv`, `new_latest.json.gz` — the results as data;
+  `readings/` — the model's answers as given; `_themes.json`; `_reading_log.csv`; `NEW_EVAL.md` — the evaluation.
+
+## The rating (second)
+
+| Part | Score |
+|---|---|
+| 1a. New business and products | each new thing: the share of sales it can reach (over 25% → 100 … under 2% → 15) × how far along it is (growing fast or significant ×1.00 … announced ×0.50) × how new it is to the company (new ×1.00, adjacent ×0.90, more of the same ×0.50). The best thing in full, the next two at 0.30 and 0.15 |
+| 1b. A new management | a new controlling owner or a chief executive from outside 100; from inside 80; a new co-promoter 70; a hand-over in the promoter family 60; a promoter's exit 50; a new CFO 25 |
+| 1c. New industry conditions | the strongest condition for the company (strong 100, moderate 60, weak 30), ×0.60 when one at least as strong is against it; 60% that, 40% the breadth across its industry |
+| **1. Something new** | the best of the three × 60% + the second × 25% + the third × 15% — **55% of the rating** |
+| **2. Newer company** | years since the shares first traded: 2 → 100, 8 → 60, 15 → 0 — **15%** |
+| **3. New high off a proper base** | the ChartPattern skill's bases — **30%** |
+
+Size is always judged against the company's own sales, which is the document's caution about the mammoth older
+company put to work: a launch that cannot move a large company's sales scores little.
 
 ## How far to trust it
 
-The filings, listing dates, sales growth and chart facts are exact. **What a company *says* is found by patterns over
-words: sentences are counted, not understood.** A random draw of the sentences kept, read by hand
-(`evals/labels.csv`), puts the patterns right about three times in four — 76% for new products, 73% for rising
-prices, 70% for shortages, 80% for the share of sales new products make, 70% for a new technology. So:
+- **The facts are the documents'.** That a business exists, what was said of it, and the figures given are checked
+  against the documents, quote by quote (`check.py`; the evaluation counts every quote found and not found).
+- **The judgements are the model's.** How large a thing can become, how far along it is and how new it is are its
+  reading of those documents, with its reasoning printed beside each. They can be wrong, and management's targets are
+  management's.
+- **Only what was filed with NSE as text**, and nothing from outside the documents.
+- The ManagementChange skill follows the Nifty Total Market only; for other companies management is read from
+  filings by patterns and marked as less sure.
 
-- a score that rests on many sentences across several documents is firmer than one that rests on two;
-- **read the quoted sentences on a company's page before relying on its score** — they are there for that;
-- a company that files no transcript and no presentation with NSE has less to be read and tends to score lower;
-- a new chief executive is read from the filings' own words; where the outgoing chief is named nowhere the
-  appointment counts half, and the evaluation says how this compares with the ManagementChange skill's list.
-
-Every number is in `scripts/config.py`, each marked as the document's, the request's or the skill's. Almost all are
-the skill's: the document says what to look for and gives no figures.
+Every number is in `scripts/config.py`, each marked as the document's, the request's or the skill's.

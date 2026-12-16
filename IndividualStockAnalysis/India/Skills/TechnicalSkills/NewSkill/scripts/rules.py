@@ -5,15 +5,16 @@ rules.py — the document's points, measured for one company, and the rating bui
 rapidly, a new management, or new industry conditions; newer companies; new highs off properly formed chart bases;
 and a mammoth older company's new product may add too little to its sales to matter.
 
-  product(co)      1a  a new product that sells rapidly (and the mammoth-older-company caution)
-  management(co)   1b  a new management
-  conditions(co)   1c  new industry conditions (with the breadth across the industry, when given)
-  newer(co)        2   a newer company
-  high(co)         3   a new high off a properly formed base
-  rate(co)         the rating: each part's score (0–100), the score for "something new", the overall score and grade
+What is new is found by the reading model (reader.py) and held to the documents (check.py). Here its findings are
+graded by fixed tables and added up; nothing is read here, and the model gives no score.
 
-Each part returns a dict with its "score" and the measures it was built from, so that a page can show them and an
-evaluation can build the score again. Nothing is read here: a Co carries what was read.
+  new_business(co)  1a  new business lines, products, orders and partnerships, each sized against the company's sales
+  management(co)    1b  a new management — the ManagementChange skill's findings (else the filings' own words)
+  conditions(co)    1c  new industry conditions, with the breadth across the industry
+  newer(co)         2   a newer company
+  high(co)          3   a new high off a properly formed base
+  orders(co)        the year's large orders against the company's sales and its order book (shown, not scored)
+  rate(co)          the rating: each part's score (0–100), the score for "something new", the overall score and grade
 """
 from __future__ import annotations
 
@@ -22,7 +23,6 @@ from dataclasses import dataclass, field
 
 import config as K
 import seats as S
-import text as T
 
 
 @dataclass
@@ -35,14 +35,14 @@ class Co:
     listed: dt.date | None = None           # NSE's listing date
     first_traded: dt.date | None = None     # the first day of prices on file (either exchange)
     history_from: dt.date | None = None     # the day the price history on file begins, for any company
+    sales_ttm: float | None = None          # sales of the last four quarters, ₹ crore
     sales_growth: float | None = None       # the latest quarter's sales against a year earlier
     sales_quarter: str = ""
-    opm: float | None = None                # operating margin of the latest quarter, percent
-    opm_year_ago: float | None = None
+    reading: dict | None = None             # the reading model's answer, held to the documents (check.verify); None: not read
+    reading_meta: dict = field(default_factory=dict)   # when it was read, what it was given, what was dropped
+    mgmt: dict | None = None                # the ManagementChange skill's findings for the company; None: it does not follow it
     filings: list = field(default_factory=list)     # date, category, headline, ann_id
-    read: list = field(default_factory=list)        # documents read: kind, date, id, sentences, a count per topic
-    evidence: list = field(default_factory=list)    # the sentences counted: kind, date, id, topic, sentence
-    moves: list = field(default_factory=list)       # moves of the top seats: date, move, seat, name, role, succession
+    moves: list = field(default_factory=list)       # moves of the top seats read from filings (the fall-back for 1b)
     chart: dict | None = None                       # the ChartPattern skill's record
 
 
@@ -98,67 +98,43 @@ def years_listed(co: Co) -> float | None:
     return None if d is None else (co.as_of - d).days / 365.25
 
 
-# ------------------------------------------------------------------ 1a. a new product that sells rapidly
+# ------------------------------------------------------------------ 1a. new business and products
 
-def launches(co: Co) -> list[dict]:
-    """The launches the company told the exchange of in the window: a filing under one of NSE's launch subjects, or
-    a press release or update whose title tells of one. One a day at most (a launch is often filed twice)."""
-    out, days = [], set()
-    for f in sorted(co.filings, key=lambda f: (f["date"], f.get("ann_id", ""))):
-        if not inside(co, f["date"], K.WINDOW_DAYS) or f["date"] in days:
-            continue
-        if f["category"] in K.LAUNCH_SUBJECTS or (f["category"] in K.LAUNCH_TITLES and T.launch_title(f["headline"])):
-            days.add(f["date"])
-            out.append(f)
-    return out
+def item_points(item: dict) -> float:
+    """One new thing's points: how large it can become against the company's sales × how far along it is × how new
+    it is to the company."""
+    return K.POTENTIAL[item["potential_share_of_sales"]] * K.STAGE[item["stage"]] * K.NEWNESS[item["newness"]]
 
 
-def recent_read(co: Co, kind: str) -> list[dict]:
-    """The documents of a kind that say what the company says now: those of the last year — for annual reports, the
-    latest one of the window (a report covers a year and comes out months after it)."""
-    if kind == "report":
-        rs = sorted((r for r in co.read if r["kind"] == kind and inside(co, r["date"], K.WINDOW_DAYS)),
-                    key=lambda r: r["date"])
-        return rs[-1:]
-    return [r for r in co.read if r["kind"] == kind and inside(co, r["date"], K.TALK_DAYS)]
+def new_business(co: Co) -> dict:
+    """The company's new things, the best first, and their score: the best in full, the second and third in part.
+    None when the company was not read."""
+    if co.reading is None:
+        return {"score": None, "items": [], "read": False}
+    items = sorted(({**it, "points": item_points(it)} for it in co.reading.get("new") or []),
+                   key=lambda it: -it["points"])
+    score = min(100.0, sum(it["points"] * w for it, w in zip(items, K.ITEM_WEIGHTS)))
+    return {"score": score, "items": items, "read": True}
 
 
-def said_in(co: Co) -> tuple[str, list[dict]] | None:
-    """(kind, documents): what the company says now is read from one kind of document — its calls of the last year;
-    with none, its presentations; with neither, its latest annual report (a call and the presentation made for it say
-    the same things: reading both would count them twice). None when the company has none of any kind."""
-    for kind in K.TALK_KINDS:
-        docs = recent_read(co, kind)
-        if docs:
-            return kind, docs
-    return None
-
-
-def talk(co: Co, topic: str) -> tuple[str, float, int] | None:
-    """(kind, sentences on the topic per document, documents); None with nothing to read."""
-    s = said_in(co)
-    if s is None:
-        return None
-    kind, docs = s
-    return kind, sum(int(r[topic]) for r in docs) / len(docs), len(docs)
-
-
-def mammoth_older(co: Co) -> bool:
-    y = years_listed(co)
-    return co.rank is not None and co.rank <= K.MAMMOTH_RANK and (debut(co)[1] or (y is not None and y > K.OLDER_YEARS))
-
-
-def product(co: Co) -> dict:
-    ls = launches(co)
-    filed = scale(len(ls), K.RATE_LAUNCHES)
-    tk = talk(co, T.PRODUCT)
-    said = None if tk is None else scale(tk[1], K.RATE_TALK[tk[0]])
-    evidence = max(filed, said or 0.0)
-    sells = K.SELLS_UNKNOWN if co.sales_growth is None else scale(co.sales_growth, K.SELLS)
-    big = mammoth_older(co)
-    score = evidence * sells * (K.MAMMOTH_FACTOR if big else 1.0)
-    return {"score": score, "launches": len(ls), "filed": filed, "talk": tk, "said": said, "evidence": evidence,
-            "sells": sells, "sales_growth": co.sales_growth, "mammoth_older": big, "launch_list": ls}
+def orders(co: Co) -> dict:
+    """The year's orders the reading found, each set against the company's sales and its order book; and the order
+    book against sales. Shown beside the findings; not scored (an order in a new segment is among the new things)."""
+    r = co.reading or {}
+    book = (r.get("order_book") or {}).get("value_cr")
+    rows, total = [], 0.0
+    for o in r.get("orders") or []:
+        v = o.get("value_cr")
+        v = float(v) if isinstance(v, (int, float)) and o.get("figure_found", True) else None
+        total += v or 0.0
+        rows.append({**o, "value_cr": v,
+                     "of_sales": v / co.sales_ttm if v is not None and co.sales_ttm else None,
+                     "of_book": v / book if v is not None and book else None,
+                     "large": bool(v is not None and co.sales_ttm and v / co.sales_ttm >= K.BIG_ORDER)})
+    return {"orders": rows, "total_cr": total if rows else None,
+            "total_of_sales": total / co.sales_ttm if rows and co.sales_ttm and total else None,
+            "book_cr": book, "book_of_sales": book / co.sales_ttm if book and co.sales_ttm else None,
+            "book": r.get("order_book") or {}}
 
 
 # ------------------------------------------------------------------ 1b. a new management
@@ -169,6 +145,29 @@ def plain_md(m: dict) -> bool:
 
 
 def management(co: Co) -> dict:
+    """A new management. For a company the ManagementChange skill follows, that skill's findings: a new controlling
+    owner, a new chief executive (from outside or inside), a new co-promoter, a hand-over in the promoter family, a
+    promoter's exit, a new CFO — the best found counts. For the others, this skill's own reading of the filings."""
+    if co.mgmt is None:
+        return dict(management_from_filings(co), source="filings")
+    found = {}
+    for c in co.mgmt.get("ownership", []):
+        kind = {"change_of_control": "control", "new_co_promoter": "co_promoter", "within_promoter_family": "family",
+                "promoter_exit": "promoter_exit"}.get(c.get("verdict"))
+        if kind and inside(co, c.get("announced_on"), K.WINDOW_DAYS) and (kind not in found or found[kind]["announced_on"] < c["announced_on"]):
+            found[kind] = c
+    for c in co.mgmt.get("seats", []):
+        if not c.get("incoming") or not inside(co, c.get("announced_on"), K.WINDOW_DAYS):
+            continue
+        kind = "cfo" if c.get("group") == "CFO" else ("chief_outside" if c.get("incoming_from") in K.OUTSIDE else "chief_inside")
+        if kind not in found or found[kind]["announced_on"] < c["announced_on"]:
+            found[kind] = c
+    best = max(found, key=lambda k: K.RATE_MANAGEMENT[k], default=None)
+    return {"score": float(K.RATE_MANAGEMENT[best]) if best else 0.0, "kind": best, "found": found, "left": [],
+            "source": "ManagementChange skill", "shown": co.mgmt}
+
+
+def management_from_filings(co: Co) -> dict:
     """The newest holder of each top seat in the window, and whether the chief's is someone new: an appointment to
     the chief's seat counts in full when someone else is seen leaving it within a year either side, or the letter
     itself says it is a succession; otherwise it is an appointment with nobody seen leaving."""
@@ -210,60 +209,37 @@ def management(co: Co) -> dict:
 
 # ------------------------------------------------------------------ 1c. new industry conditions
 
-def says(co: Co, topic: str) -> int | None:
-    """How much the company speaks of a condition: of its calls of the last year (else its presentations), how many
-    speak of it — CONDITION_SENTENCES sentences or more; with only an annual report to read, the sentences in it."""
-    s = said_in(co)
-    if s is None:
-        return None
-    kind, docs = s
-    if kind == "report":
-        return int(docs[-1][topic])
-    return sum(1 for r in docs if int(r[topic]) >= K.CONDITION_SENTENCES)
+_ORDER = {"strong": 3, "moderate": 2, "weak": 1}
 
 
-def level(co: Co, topic: str) -> float | None:
-    """The company's own score on a condition, before the margin test."""
-    n = says(co, topic)
-    if n is None:
-        return None
-    return scale(n, K.RATE_CONDITION_REPORT if said_in(co)[0] == "report" else K.RATE_CONDITION)
+def tailwind(co: Co) -> dict | None:
+    """The strongest condition working for the company, as the reading found it; None when there is none."""
+    ts = [c for c in (co.reading or {}).get("industry") or [] if c.get("effect") == "tailwind"]
+    return max(ts, key=lambda c: _ORDER[c["strength"]], default=None)
 
 
-def has_documents(co: Co) -> bool:
-    return said_in(co) is not None
-
-
-def margin_lower(co: Co) -> bool:
-    return co.opm is not None and co.opm_year_ago is not None and co.opm < co.opm_year_ago - K.MARGIN_TOLERANCE
+def has_tailwind(co: Co) -> bool:
+    """For its industry's breadth: one of the company's conditions works for it and is at least moderate."""
+    t = tailwind(co)
+    return t is not None and t["strength"] in K.BREADTH_STRENGTHS
 
 
 def conditions(co: Co, breadth: dict | None = None) -> dict:
-    """`breadth` is the industry's: {topic: share of the industry's other companies that say so} (None when the
-    industry has too few companies with documents)."""
-    counts = {t: says(co, t) for t in K.CONDITIONS} if has_documents(co) else None
-    own = which = None
-    if counts is not None:
-        which = max(K.CONDITIONS, key=lambda t: counts[t])
-        own = level(co, which)
-        if margin_lower(co):
-            own *= K.MARGIN_DROP_FACTOR
-    wide = wide_topic = None
-    if breadth:
-        wide_topic = max(K.CONDITIONS, key=lambda t: breadth[t])
-        wide = scale(breadth[wide_topic], K.RATE_BREADTH)
-    parts = [(own, K.CONDITION_WEIGHTS[0]), (wide, K.CONDITION_WEIGHTS[1])]
-    known = [(v, w) for v, w in parts if v is not None]
+    """The company's own conditions — its strongest tailwind, marked down when a headwind at least as strong stands
+    against it — and the breadth across its industry: `breadth` is {"share": the share of the industry's other
+    companies with a tailwind, "peers": how many were read} (None when too few were read)."""
+    own = best = against = None
+    if co.reading is not None:
+        best = tailwind(co)
+        heads = [c for c in co.reading.get("industry") or [] if c.get("effect") == "headwind"]
+        against = max(heads, key=lambda c: _ORDER[c["strength"]], default=None)
+        own = float(K.TAILWIND[best["strength"]]) if best else 0.0
+        if best and against and _ORDER[against["strength"]] >= _ORDER[best["strength"]]:
+            own *= K.HEADWIND_FACTOR
+    wide = scale(breadth["share"], K.RATE_BREADTH) if breadth else None
+    known = [(v, w) for v, w in ((own, K.CONDITION_WEIGHTS[0]), (wide, K.CONDITION_WEIGHTS[1])) if v is not None]
     score = sum(v * w for v, w in known) / sum(w for _, w in known) if known else None
-    return {"score": score, "counts": counts, "kind": said_in(co)[0] if counts is not None else None, "which": which,
-            "own": own, "margin_lower": margin_lower(co), "says_so": {t: says_so(co, t) for t in K.CONDITIONS},
-            "breadth": breadth, "wide": wide, "wide_topic": wide_topic}
-
-
-def says_so(co: Co, topic: str) -> bool:
-    """A company "says so" for its industry's breadth."""
-    lv = level(co, topic)
-    return lv is not None and lv >= K.SAYS_SO
+    return {"score": score, "own": own, "best": best, "against": against, "breadth": breadth, "wide": wide}
 
 
 # ------------------------------------------------------------------ 2. a newer company
@@ -314,14 +290,13 @@ def high(co: Co) -> dict:
 
 def something_new(parts: dict) -> float:
     """The three kinds of new, the best counting most: one is enough to have something new."""
-    vs = sorted((parts[k]["score"] or 0.0 for k in ("product", "management", "conditions")), reverse=True)
+    vs = sorted((parts[k]["score"] or 0.0 for k in ("business", "management", "conditions")), reverse=True)
     return sum(v * w for v, w in zip(vs, K.NEW_WEIGHTS))
 
 
 def rate(co: Co, breadth: dict | None = None) -> dict:
-    parts = {"product": product(co), "management": management(co), "conditions": conditions(co, breadth),
+    parts = {"business": new_business(co), "management": management(co), "conditions": conditions(co, breadth),
              "newer": newer(co), "high": high(co)}
     scores = {"new": something_new(parts), "high": parts["high"]["score"] or 0.0, "newer": parts["newer"]["score"] or 0.0}
     total = sum(scores[k] * w for k, _, w in K.WEIGHTS) / sum(w for _, _, w in K.WEIGHTS)
-    return {"parts": parts, "scores": scores, "score": total, "grade": grade(total),
-            "read": {kind: len(recent_read(co, kind)) for kind in K.TALK_KINDS}}
+    return {"parts": parts, "scores": scores, "score": total, "grade": grade(total), "orders": orders(co)}

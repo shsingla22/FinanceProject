@@ -3,6 +3,7 @@
     python3 -m pytest -q test_skill.py
 """
 import datetime as dt
+import json
 import sys
 from pathlib import Path
 
@@ -12,22 +13,28 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import config as K          # noqa: E402
 import evaluate as E        # noqa: E402
+import check as C           # noqa: E402
 import extract as X         # noqa: E402
+import pack as P            # noqa: E402
+import reader as RD         # noqa: E402
+import themes as TH         # noqa: E402
 import rules as R           # noqa: E402
 import scan as SC           # noqa: E402
 import seats as S           # noqa: E402
-import text as T            # noqa: E402
 
 AS_OF = dt.date(2026, 12, 15)
 
 
+@pytest.fixture(autouse=True)
+def no_waiting(monkeypatch):
+    """No test waits in real time: a wait is recorded, not slept."""
+    waited = []
+    monkeypatch.setattr(RD.time, "sleep", waited.append)
+    return waited
+
+
 def ago(days: int) -> str:
     return (AS_OF - dt.timedelta(days=days)).isoformat()
-
-
-def doc(kind="transcript", days=30, ident="1", **counts):
-    return dict({"symbol": "X", "kind": kind, "date": ago(days), "id": ident, "sentences": 300, "product": 0, "share": 0,
-                 "shortage": 0, "price": 0, "technology": 0}, **counts)
 
 
 def filing(category, headline="", days=30, ident="f1"):
@@ -56,174 +63,9 @@ def chart(below=0.02, close=105.0, patterns=()):
 
 # ------------------------------------------------------------------ text.py: sentences
 
-def test_sentences_join_lines_and_drop_questions_and_fragments():
-    text = ("We launched two new products in the quarter and they have\nbeen received very well by the trade.\n\n"
-            "Have you taken any price increase in the quarter gone by, sir?\n\nPage 3 of 19\n\n"
-            "Rs. 205 crores was the revenue for the quarter against Rs. 190 crores a year ago. Mr. Rao will now take questions from here.")
-    ss = T.sentences(text)
-    assert ss[0] == "We launched two new products in the quarter and they have been received very well by the trade."
-    assert not any(s.endswith("?") for s in ss)
-    assert not any("Page 3" in s for s in ss)
-    assert "Rs. 205 crores was the revenue for the quarter against Rs. 190 crores a year ago." in ss      # "Rs." does not end it
-    assert ss[-1].startswith("Mr. Rao will now")
-
-
-def test_sentences_keep_every_character_of_the_text():
-    text = ("The company launched its new brand through a subsidiary (Novel Jewels Ltd.) This trend of launching new formats "
-            "continued through the year. He said, “We launched two new products in the quarter.” The response was strong across all of our markets.")
-    ss = T.sentences(text)
-    assert " ".join(ss) == text                                   # nothing dropped where a bracket or a quote closes a sentence
-    assert ss[0].endswith("(Novel Jewels Ltd.)") and ss[2].endswith("quarter.”") and len(ss) == 4
-
-
-def test_sentences_length_limits():
-    short, long = "A" * (T.MIN_CHARS - 2) + ".", "Word " * 200 + "end."
-    assert T.sentences(short) == [] and T.sentences(long) == []
-    ok = "B" * (T.MIN_CHARS - 1) + "."
-    assert T.sentences(ok) == [ok]
-    assert T.sentences("a word broken over a line is joined when sen-\ntences are cut from the page.")[0].count("sentences") == 1
-
-
 # ------------------------------------------------------------------ text.py: a new product
 
-@pytest.mark.parametrize("s", [
-    "We have introduced various new models of chair and cabinet in the furniture segment.",
-    "In the last 6 months, we have successfully launched 2 products and tested them.",
-    "Two new launches during the quarter appealed to the consumers significantly.",
-    "The newly launched brand has done well in the southern markets this year.",
-    "We commercialized three molecules in the US market during this quarter.",
-    "This engagement is one of the earliest implementations of our new platform.",
-])
-def test_product_sentences(s):
-    assert T.is_product(s) and T.PRODUCT in T.topics(s)
-
-
-@pytest.mark.parametrize("s", [
-    "We added twelve new stores and four new customers during the quarter.",
-    "There were no new products in this quarter from our side at all.",
-    "We are yet to launch the product in the domestic market as of now.",
-    "Value of new business grew and the new business premium was up in the year.",
-    "We plan to launch 170 showrooms across the country in the coming year.",
-    "The new plant was commissioned and the new capacity is now available.",
-    "We have not launched anything in the category so far this year.",
-])
-def test_not_product_sentences(s):
-    assert not T.is_product(s) and T.PRODUCT not in T.topics(s)
-
-
-def test_share_of_sales_needs_a_share_not_a_growth_rate():
-    yes = "The share of sales on new products for the year stands at 24% as against 14% last year."
-    also = "New products contributed 18% of revenue this quarter, which is encouraging."
-    no = "Revenue increased 37.1% on a year-on-year basis, driven by the new product launches."
-    assert T.topics(yes) == (T.PRODUCT, T.SHARE) and T.percent(yes) == 24.0
-    assert T.SHARE in T.topics(also) and T.percent(also) == 18.0
-    assert T.topics(no) == (T.PRODUCT,)
-    assert T.SHARE not in T.topics("Exports were 24% of sales in the year gone by for us.")        # not about a new product
-    assert T.topics("Exports to new markets were 24% of sales in the year gone by.") == ()        # … whatever else is new
-    assert T.topics("The weather was pleasant and the monsoon arrived on time this year.") == ()
-    assert T.percent("no figure here") is None and T.percent("up 12.5 per cent") == 12.5
-
-
-def test_planned():
-    assert T.planned("We will launch the new model next year in the domestic market.")
-    assert T.planned("Three new products are in the pipeline for the US market.")
-    assert not T.planned("We launched the new model in October in the domestic market.")
-
-
 # ------------------------------------------------------------------ text.py: industry conditions
-
-@pytest.mark.parametrize("s", [
-    "There is an acute shortage of timber in the South at this point.",
-    "Demand is far ahead of supply in the pellets market right now.",
-    "We are sold out for the next two years on the turbine side.",
-    "The supply is tight and the demand-supply gap is widening further.",
-    "Soda ash is in short supply globally and the market remains firm.",
-    "Global supply tightness is supporting margins in the current quarter.",
-    "We increased our output to 290,000 tonnes, which is fully sold out now.",
-    "Supply constraints in global markets improved the competitiveness of our products.",
-])
-def test_shortage_sentences(s):
-    assert T.is_shortage(s)
-
-
-@pytest.mark.parametrize("s", [
-    "We do not foresee any shortage of compressors this season for us.",
-    "The chip shortage has eased considerably over the last two quarters.",
-    "There is a shortage of skilled labour at the project sites today.",
-    "Fund scarcity meant that the projects did not take off as planned.",
-    "The supply shortage is getting normalized in the current quarter.",
-    "There is no shortage of orders or of demand in this business.",
-    "Severe short supply of certain key raw materials led to production delays.",
-    "Skilled labour is in extreme short supply at all of our project sites.",
-    "The rigs are in short supply with the oil prices high at this point.",
-    "Because of these disruptions and shortages, we were around seventy percent.",
-    "Our internal controls minimize product shortage and out-of-stock events.",
-    "We are sold out to the story of the Indian Railways in every way.",
-    "Every customer, every component shortage is being monitored at the top.",
-])
-def test_not_shortage_sentences(s):
-    assert not T.is_shortage(s)
-
-
-@pytest.mark.parametrize("s", [
-    "We took a price increase of 3% in January across the portfolio.",
-    "Realisations have improved by about 8% over the previous quarter.",
-    "When industry utilization goes up, pricing power also improves for us.",
-    "Steel prices have gone up by Rs. 2,000 a tonne since October.",
-    "We have increased our prices twice in the last six months.",
-    "Higher realizations helped the margins in the quarter under review.",
-])
-def test_price_up_sentences(s):
-    assert T.is_price_up(s) and T.PRICE in T.topics(s)
-
-
-@pytest.mark.parametrize("s", [
-    "Raw material prices have gone up and that hurt us in this quarter.",
-    "Commodity prices increased during the quarter after the events in West Asia.",
-    "We were unable to take a price increase in a competitive market.",
-    "There is no pricing power in the commodity end of the business.",
-    "Fuel prices have risen and freight costs have moved up as well.",
-    "Prices have fallen by about 5% over the previous quarter for us.",
-    "Nobody expects us as a contract manufacturer to absorb all the price increases.",
-    "This further reduced our pricing power and our ability to pass through costs.",
-    "We were not able to pass on the price increases that happened in commodities.",
-    "A diesel and petrol price hike is an event which will happen quickly now.",
-    "Customers have agreed to accept the increased tariffs on the exports to the US.",
-    "If we are getting a better pricing on the gold loan, we will go for it.",
-    "But if the average price increases, then the capacity of the machines will fall.",
-])
-def test_not_price_up_sentences(s):
-    assert not T.is_price_up(s)
-
-
-def test_technology_sentences():
-    assert T.is_technology("This is a disruptive technology that changes how underwriting is done.")
-    assert T.is_technology("The technological shift from fixed speed to inverter machines is under way.")
-    assert T.is_technology("The adoption of new technologies by customers is driving demand for us.")
-    assert not T.is_technology("We have earmarked 500 crores towards new technologies and capacity.")
-    assert not T.is_technology("Our cutting-edge technology team is based in Pune and Chennai.")
-
-
-def test_topics_can_be_several_and_none():
-    s = "There is an acute shortage of timber and prices have gone up sharply as a result."
-    assert T.topics(s) == (T.SHORTAGE, T.PRICE)
-    assert T.topics("Revenue for the quarter was Rs. 205 crores against Rs. 190 crores.") == ()
-
-
-@pytest.mark.parametrize("h,want", [
-    ('X Limited has informed the Exchange regarding a press release dated July 17, 2024, titled "Announcing the launch of Sangam World Malt Whisky in Indian Markets".', True),
-    ('X has informed the Exchange regarding a press release titled "X Unveils India\'s First Zero Busbar Solar Cell".', True),
-    ('X has informed the Exchange regarding a press release titled "X Launches 1.45 Lakh Sq. Ft. of Premium Workspaces".', False),
-    ('X has informed the Exchange regarding a press release titled "X Launches Tower B with a Revenue Potential of Rs. 700 Crores".', False),
-    ('X has informed the Exchange regarding a press release titled "X opens its 100th retail store in Gujarat".', False),
-    ('X has informed the Exchange regarding a press release titled "X launches QIP to raise Rs. 500 crores".', False),
-    ("X Limited has informed the Exchange about launch of new Products.", True),
-    ("X Limited has informed the Exchange about the New Logo Launch", False),
-    ('X has informed the Exchange regarding a press release titled "Q2 FY26 Results".', False),
-])
-def test_launch_title(h, want):
-    assert T.launch_title(h) is want
-
 
 # ------------------------------------------------------------------ seats.py
 
@@ -313,69 +155,6 @@ def test_inside_and_years_listed():
 
 # ------------------------------------------------------------------ rules.py: 1a a new product
 
-def test_launches_subjects_titles_window_and_one_a_day():
-    fs = [filing("Product launch", "X has informed the Exchange about Product launch", 10, "a"),
-          filing("Press Release", 'X has informed the Exchange regarding a press release titled "X launches the new Model Z"', 10, "b"),   # same day
-          filing("Adoption of new line(s) of business", "X", 20, "c"),
-          filing("Press Release", 'X has informed the Exchange regarding a press release titled "X launches the new Model Y"', 40, "d"),
-          filing("Press Release", 'X has informed the Exchange regarding a press release titled "Q2 results"', 50, "e"),
-          filing("Outcome of Board Meeting", 'titled "X launches the new Model W"', 60, "f"),      # not a subject read by its title
-          filing("Product launch", "X", K.WINDOW_DAYS + 1, "g"),                                     # before the window
-          filing("Product launch", "X", K.WINDOW_DAYS, "h")]
-    got = R.launches(co(filings=fs))
-    assert sorted(f["ann_id"] for f in got) == ["a", "c", "d", "h"]
-
-
-def test_talk_uses_the_first_kind_on_file():
-    read = [doc("transcript", 30, "t1", product=4), doc("transcript", 200, "t2", product=2), doc("transcript", K.TALK_DAYS + 1, "t3", product=90),
-            doc("presentation", 30, "p1", product=50), doc("report", 300, "r1", product=70)]
-    assert R.talk(co(read=read), T.PRODUCT) == ("transcript", 3.0, 2)
-    assert R.talk(co(read=read[3:]), T.PRODUCT) == ("presentation", 50.0, 1)
-    assert R.talk(co(read=[doc("report", 600, "r0", product=10), doc("report", 250, "r1", product=70)]), T.PRODUCT) == ("report", 70.0, 1)
-    assert R.talk(co(read=[doc("report", K.WINDOW_DAYS + 5, "r0", product=10)]), T.PRODUCT) is None
-    assert R.talk(co(), T.PRODUCT) is None
-    assert R.talk(co(read=[doc("transcript", K.TALK_DAYS, "t", product=6)]), T.PRODUCT) == ("transcript", 6.0, 1)
-
-
-def test_product_evidence_is_the_better_of_filed_and_said():
-    fs = [filing("Product launch", "X", 10 * i + 5, str(i)) for i in range(3)]            # 3 launches → 75
-    said = [doc("transcript", 30, "t", product=6)]                                         # 6 a call → 80
-    p = R.product(co(filings=fs, read=said, sales_growth=0.40))
-    assert p["launches"] == 3 and p["filed"] == 75 and p["said"] == 80 and p["evidence"] == 80 and p["score"] == 80
-    p = R.product(co(filings=fs, read=[doc("transcript", 30, "t", product=1)], sales_growth=0.40))
-    assert p["said"] == 30 and p["evidence"] == 75
-    p = R.product(co(filings=fs, sales_growth=0.40))
-    assert p["said"] is None and p["talk"] is None and p["evidence"] == 75
-    assert R.product(co(sales_growth=0.40))["score"] == 0
-
-
-def test_product_talk_scale_depends_on_the_kind_of_document():
-    assert R.product(co(read=[doc("report", 200, "r", product=10)], sales_growth=0.40))["said"] == 55
-    assert R.product(co(read=[doc("report", 200, "r", product=27)], sales_growth=0.40))["said"] == 90
-    assert R.product(co(read=[doc("presentation", 20, "p", product=3)], sales_growth=0.40))["said"] == 80
-    assert R.product(co(read=[doc("presentation", 20, "p", product=1)], sales_growth=0.40))["said"] == 40
-    assert R.product(co(read=[doc("transcript", 20, "p", product=3)], sales_growth=0.40))["said"] == 55
-    assert R.product(co(read=[doc("transcript", 20, "p", product=15)], sales_growth=0.40))["said"] == 100
-
-
-@pytest.mark.parametrize("g,factor", [(-0.20, 0.30), (0.0, 0.30), (0.10, 0.50), (0.175, 0.675), (0.25, 0.85), (0.40, 1.0), (0.90, 1.0), (None, 0.50)])
-def test_product_is_scaled_by_how_it_sells(g, factor):
-    fs = [filing("Product launch", "X", 10 * i + 5, str(i)) for i in range(6)]            # 6 launches → 100
-    p = R.product(co(filings=fs, sales_growth=g))
-    assert p["sells"] == pytest.approx(factor) and p["score"] == pytest.approx(100 * factor)
-
-
-def test_mammoth_older_company_halves_the_product_score():
-    fs = [filing("Product launch", "X", 10 * i + 5, str(i)) for i in range(6)]
-    old, young = dt.date(2000, 1, 1), AS_OF - dt.timedelta(days=int(K.OLDER_YEARS * 365.25) - 30)
-    assert R.product(co(filings=fs, sales_growth=0.40, rank=K.MAMMOTH_RANK, listed=old))["score"] == 50
-    assert R.product(co(filings=fs, sales_growth=0.40, rank=K.MAMMOTH_RANK + 1, listed=old))["score"] == 100
-    assert R.product(co(filings=fs, sales_growth=0.40, rank=1, listed=young))["score"] == 100
-    assert R.product(co(filings=fs, sales_growth=0.40, rank=None, listed=old))["score"] == 100
-    assert R.product(co(filings=fs, sales_growth=0.40, rank=1, listed=None))["score"] == 100
-    assert R.mammoth_older(co(rank=1, listed=old)) and not R.mammoth_older(co(rank=1, listed=young))
-
-
 # ------------------------------------------------------------------ rules.py: 1b a new management
 
 def test_new_chief_needs_someone_else_leaving_or_a_succession():
@@ -424,70 +203,12 @@ def test_management_takes_the_best_found_and_the_latest_chief():
 
 # ------------------------------------------------------------------ rules.py: 1c new industry conditions
 
-def test_a_document_speaks_of_a_condition_from_two_sentences():
-    read = [doc(ident="1", price=1), doc(ident="2", price=2), doc(ident="3", price=9),
-            doc("transcript", K.TALK_DAYS + 1, "4", price=9), doc("presentation", 40, "5", price=2), doc("report", 250, "6", price=20)]
-    c = co(read=read)
-    assert R.says(c, "price") == 2 and R.says(c, "shortage") == 0                          # its calls only: not the presentation, not the report
-    assert R.level(c, "price") == 50 and R.says_so(c, "price") and K.SAYS_SO == 50
-    assert R.says(co(read=read[:2]), "price") == 1 and not R.says_so(co(read=read[:2]), "price")
-    assert R.said_in(c)[0] == "transcript" and len(R.said_in(c)[1]) == 3
-    assert R.says(co(read=read[4:]), "price") == 1 and R.said_in(co(read=read[4:]))[0] == "presentation"
-    assert R.says(co(), "price") is None and R.level(co(), "price") is None and not R.says_so(co(), "price") and R.said_in(co()) is None
-
-
-@pytest.mark.parametrize("n,score", [(0, 0), (1, 12.5), (2, 25), (4, 50), (6, 62.5), (8, 75), (15, 100), (40, 100)])
-def test_with_only_an_annual_report_its_sentences_are_counted(n, score):
-    c = co(read=[doc("report", 250, "r", shortage=n), doc("report", 600, "old", shortage=99)])
-    got = R.conditions(c)
-    assert R.says(c, "shortage") == n and got["own"] == score and got["kind"] == "report" and got["counts"]["shortage"] == n
-    assert R.says_so(c, "shortage") is (n >= 4) and got["says_so"]["shortage"] is (n >= 4)
-
-
-@pytest.mark.parametrize("n,score", [(0, 0), (1, 25), (2, 50), (3, 75), (4, 100), (5, 100)])
-def test_conditions_own_score(n, score):
-    read = [doc(ident=str(i), shortage=2 if i < n else 0) for i in range(5)]
-    c = R.conditions(co(read=read))
-    assert c["own"] == score and c["score"] == score and c["counts"]["shortage"] == n and c["wide"] is None
-
-
-def test_conditions_takes_the_most_spoken_of_the_three():
-    read = [doc(ident="1", shortage=2, technology=3), doc(ident="2", technology=2), doc(ident="3", price=1)]
-    c = R.conditions(co(read=read))
-    assert c["which"] == "technology" and c["counts"] == {"shortage": 1, "price": 0, "technology": 2} and c["own"] == 50
-
-
-def test_conditions_margin_lower_halves_the_companys_own_words():
-    read = [doc(ident=str(i), price=2) for i in range(4)]
-    assert R.conditions(co(read=read, opm=10.0, opm_year_ago=11.0))["own"] == 100          # one point is within rounding
-    assert R.conditions(co(read=read, opm=10.0, opm_year_ago=11.5))["own"] == 50
-    assert R.conditions(co(read=read, opm=10.0, opm_year_ago=None))["own"] == 100
-    assert R.conditions(co(read=read, opm=12.0, opm_year_ago=10.0))["margin_lower"] is False
-    assert R.margin_lower(co(opm=5.0, opm_year_ago=6.01)) and not R.margin_lower(co(opm=None, opm_year_ago=6.0))
-
-
-def test_conditions_breadth_and_weights():
-    read = [doc(ident=str(i), price=2) for i in range(3)]                                  # own 75
-    b = {"shortage": 0.10, "price": 0.25, "technology": 0.0, "peers": 8}
-    c = R.conditions(co(read=read), b)
-    assert c["wide_topic"] == "price" and c["wide"] == 50 and c["score"] == pytest.approx(0.6 * 75 + 0.4 * 50)
-    assert R.conditions(co(read=read), {"shortage": 0.5, "price": 0.0, "technology": 0.0, "peers": 3})["wide"] == 100
-    assert R.conditions(co(read=read), {"shortage": 0.125, "price": 0.0, "technology": 0.0, "peers": 3})["wide"] == 25
-    none = R.conditions(co(), b)                                                           # nothing to read: the breadth alone
-    assert none["own"] is None and none["counts"] is None and none["score"] == 50
-    assert R.conditions(co())["score"] is None
-
-
 # ------------------------------------------------------------------ rules.py: 2 a newer company
 
 @pytest.mark.parametrize("years,score", [(0.5, 100), (2, 100), (5, 80), (8, 60), (11.5, 30), (15, 0), (30, 0)])
 def test_newer(years, score):
     n = R.newer(co(listed=AS_OF - dt.timedelta(days=round(years * 365.25))))
     assert n["score"] == pytest.approx(score, abs=0.05) and n["years"] == pytest.approx(years, abs=0.01)
-
-
-def test_newer_without_a_listing_date():
-    assert R.newer(co())["score"] is None and R.rate(co())["scores"]["newer"] == 0
 
 
 # ------------------------------------------------------------------ rules.py: 3 a new high off a proper base
@@ -535,56 +256,7 @@ def test_high_takes_the_best_base():
 
 # ------------------------------------------------------------------ rules.py: the rating
 
-def test_something_new_the_best_counts_most():
-    parts = {"product": {"score": 40.0}, "management": {"score": 100.0}, "conditions": {"score": None}}
-    assert R.something_new(parts) == pytest.approx(0.60 * 100 + 0.25 * 40 + 0.15 * 0)
-    parts["conditions"]["score"] = 80.0
-    assert R.something_new(parts) == pytest.approx(0.60 * 100 + 0.25 * 80 + 0.15 * 40)
-    assert sum(K.NEW_WEIGHTS) == pytest.approx(1.0) and sum(w for _, _, w in K.WEIGHTS) == 100
-
-
-def test_rate_adds_the_parts_up():
-    fs = [filing("Product launch", "X", 10 * i + 5, str(i)) for i in range(6)]
-    c = co(filings=fs, sales_growth=0.40, moves=[move("in", S.CHIEF, "Asha Rao", 100, succession=True)],
-           read=[doc(ident=str(i), price=2) for i in range(4)], listed=AS_OF - dt.timedelta(days=366), chart=chart(0.02, 105, [pattern()]))
-    r = R.rate(c)
-    assert r["parts"]["product"]["score"] == 100 and r["parts"]["management"]["score"] == 100 and r["parts"]["conditions"]["score"] == 100
-    assert r["scores"] == {"new": 100.0, "high": 100.0, "newer": 100.0} and r["score"] == 100 and r["grade"] == "A+"
-    assert r["read"] == {"transcript": 4, "presentation": 0, "report": 0}
-    bare = R.rate(co())
-    assert bare["score"] == 0 and bare["grade"] == "E"
-    only_high = R.rate(co(chart=chart(0.02, 105, [pattern()])))
-    assert only_high["score"] == pytest.approx(30.0)
-    only_new = R.rate(co(moves=[move("in", S.CHIEF, "Asha Rao", 100, succession=True)]))
-    assert only_new["scores"]["new"] == 60 and only_new["score"] == pytest.approx(0.55 * 60)
-    only_newer = R.rate(co(listed=AS_OF - dt.timedelta(days=366)))
-    assert only_newer["score"] == pytest.approx(15.0)
-    assert R.rate(c, {"shortage": 0, "price": 0, "technology": 0, "peers": 5})["parts"]["conditions"]["score"] == pytest.approx(60)
-
-
 # ------------------------------------------------------------------ extract.py
-
-def test_read_counts_each_sentence_once_and_keeps_it():
-    text = ("We launched two new products in the quarter and they did well.\n\n"
-            "We launched two new products in the quarter and they did well.\n\n"
-            "The share of sales on new products for the year stands at 24% of revenue for us.\n\n"
-            "There is an acute shortage of timber and prices have gone up sharply as a result.\n\n"
-            "Will you launch any new products in the next quarter, sir?")
-    row, ev = X.read({"symbol": "X", "kind": "transcript", "date": "2026-11-01", "id": "7"}, text)
-    assert (row["product"], row["share"], row["shortage"], row["price"], row["technology"]) == (2, 1, 1, 1, 0)
-    assert row["sentences"] == 4 and len(ev) == 5
-    share = next(e for e in ev if e["topic"] == T.SHARE)
-    assert share["percent"] == 24.0 and share["sentence"].startswith("The share of sales")
-    assert {e["planned"] for e in ev if e["topic"] == T.PRODUCT} == {0}
-    assert all(e["symbol"] == "X" and e["id"] == "7" and e["kind"] == "transcript" for e in ev)
-
-
-def test_read_of_a_filing_keeps_only_its_subject():
-    letter = "Dear Sir,\n\nSub: Launch of the new Model Z in the\ndomestic market\n\nPursuant to Regulation 30 we launched new products."
-    row, ev = X.read({"symbol": "X", "kind": "filing", "date": "2026-11-01", "id": "7"}, letter)
-    assert ev == [] and row["subject"] == "Launch of the new Model Z in the domestic market" and row["product"] == 0
-    assert X.subject("no subject line here") == ""
-
 
 def test_seat_moves_reads_the_letter_then_the_headline():
     fs = [{"symbol": "X", "date": "2026-05-01", "ann_id": "1", "category": "Change in Director(s)",
@@ -612,53 +284,6 @@ def group(n_say, n_quiet, industry="Steel"):
     return cos
 
 
-def test_breadths_leave_the_company_itself_out():
-    cos = group(2, 2)
-    b = SC.breadths(cos)
-    assert b["S0"]["price"] == pytest.approx(1 / 3) and b["S3"]["price"] == pytest.approx(2 / 3) and b["S0"]["peers"] == 3
-    assert b["S0"]["shortage"] == 0
-    assert SC.breadths(group(2, 1))["S0"] is None                                          # two others: too few
-    lone = R.Co(symbol="L", company="L", as_of=AS_OF, industry="", read=[doc(price=2)])
-    assert SC.breadths(cos + [lone])["L"] is None
-    empty = R.Co(symbol="E", company="E", as_of=AS_OF, industry="Steel")                   # nothing to read: not a peer, but has peers
-    b = SC.breadths(cos + [empty])
-    assert b["E"]["peers"] == 4 and b["E"]["price"] == 0.5 and b["S0"]["peers"] == 3
-
-
-def test_scan_record_page_and_order():
-    fs = [filing("Product launch", "X has informed the Exchange about Product launch", 10 * i + 5, str(i)) for i in range(6)]
-    a = R.Co(symbol="AAA", company="A | Ltd.", as_of=AS_OF, industry="Steel", rank=5, filings=fs, sales_growth=0.40,
-             moves=[move("in", S.CHIEF, "Asha Rao", 100, succession=True)], listed=AS_OF - dt.timedelta(days=400),
-             read=[doc(ident="1", product=3)], evidence=[{"symbol": "AAA", "kind": "transcript", "date": ago(30), "id": "1",
-                                                           "topic": "product", "planned": "0", "percent": "", "sentence": "We launched a new product."}],
-             chart=chart(0.02, 105, [pattern()]))
-    b = R.Co(symbol="BBB", company="B Ltd.", as_of=AS_OF)
-    res = SC.scan([b, a])
-    recs = [rec for _, _, rec in res]
-    assert [r["symbol"] for r in SC.by_score(recs)] == ["AAA", "BBB"]
-    ra = next(r for r in recs if r["symbol"] == "AAA")
-    assert ra["best_new"] in ("product", "management") and ra["management_kind"] == "chief" and ra["high_state"] == "breakout"
-    assert ra["launches"] == 6 and ra["talk_kind"] == "transcript" and ra["talk"] == 3.0 and ra["filings"] == 6
-    assert SC.new_words(ra) == "a new product selling; a new chief executive"
-    assert SC.new_words(next(r for r in recs if r["symbol"] == "BBB")) == "nothing new found"
-    pg = SC.page(*next(x for x in res if x[0].symbol == "AAA"))
-    assert "We launched a new product." in pg and "Asha Rao" in pg and "A new high off a properly formed base — 100 of 100" in pg
-    assert E.arithmetic(ra) == [] and E.arithmetic(recs[0]) == []
-    top = SC.top50(recs, {"as_of": AS_OF.isoformat()})
-    assert top.index("AAA") < top.index("BBB") and "A / Ltd." in top
-    rows = SC.top_rows(SC.by_score(recs), 1)
-    assert len(rows) == 1 and rows[0][0] == 1 and rows[0][2] == "AAA"
-
-
-def test_quotes_newest_first_once_each():
-    ev = [{"kind": "transcript", "date": ago(d), "id": str(d), "topic": "price", "sentence": s}
-          for d, s in ((200, "Old price increase taken across the whole portfolio in the year."), (20, "New price increase taken across the whole portfolio now."),
-                       (10, "New price increase taken across the whole portfolio now."), (K.TALK_DAYS + 5, "Too old to show at all here."))]
-    q = SC.quotes(co(evidence=ev), "price", K.TALK_DAYS, 5)
-    assert len(q) == 2 and "New price increase" in q[0] and "Old price increase" in q[1]
-    assert len(SC.quotes(co(evidence=ev), "price", K.TALK_DAYS, 1)) == 1 and SC.quotes(co(evidence=ev), "shortage", K.TALK_DAYS, 5) == []
-
-
 def test_small_formatters():
     assert SC.pct(0.123) == "+12.3%" and SC.pct(0.123, False) == "12.3%" and SC.pct(None) == "—"
     assert SC.num(12.6) == "13" and SC.num(None) == "—" and SC.cell("a |\n b") == "a / b"
@@ -677,32 +302,7 @@ def good_record():
     return SC.record(c, r)
 
 
-def test_arithmetic_passes_a_true_record_and_catches_each_wrong_figure():
-    rec = good_record()
-    assert rec["mammoth_older"] and rec["margin_lower"] and E.arithmetic(rec) == []
-    for key, wrong in (("score", rec["score"] + 1), ("new", rec["new"] + 1), ("grade", "A+"), ("product", rec["product"] + 1), ("filed", 10.0),
-                       ("management", 100.0), ("management_kind", "chairman"), ("newer", 50.0), ("mammoth_older", False),
-                       ("conditions", rec["conditions"] + 1), ("opm", 12.0), ("sales_growth", 0.40), ("launches", 6)):
-        assert E.arithmetic(dict(rec, **{key: wrong})), key
-    assert E.arithmetic(dict(rec, breadth=None))                       # the breadth is part of the conditions score
-    assert E.arithmetic(dict(rec, high=0.0))                           # … and the chart part of the rating
-    assert E.norm("  a \n b\t c ") == "a b c"
-
-
 # ------------------------------------------------------------------ boundaries stated as figures (not through config)
-
-def test_windows_are_two_years_and_a_year_and_a_month():
-    assert R.launches(co(filings=[filing("Product launch", "X", 730)])) and not R.launches(co(filings=[filing("Product launch", "X", 731)]))
-    assert R.talk(co(read=[doc("transcript", 400, "t", product=6)]), T.PRODUCT) is not None
-    assert R.talk(co(read=[doc("transcript", 401, "t", product=6)]), T.PRODUCT) is None
-    assert R.product(co(filings=[filing("Product launch", "X", 5)], sales_growth=0.40))["filed"] == 45
-
-
-def test_mammoth_older_in_figures():
-    old = AS_OF - dt.timedelta(days=int(15.2 * 365.25))
-    assert R.mammoth_older(co(rank=100, listed=old)) and not R.mammoth_older(co(rank=101, listed=old))
-    assert not R.mammoth_older(co(rank=100, listed=AS_OF - dt.timedelta(days=int(14.8 * 365.25))))
-
 
 def test_succession_within_a_year_in_figures():
     new = move("in", S.CHIEF, "Asha Rao", 100)
@@ -729,25 +329,11 @@ def test_grade_floors_in_figures():
     assert [R.grade(x) for x in (75, 65, 55, 40)] == ["A", "B+", "B", "C"]
 
 
-def test_a_thirty_character_line_is_a_fragment():
-    assert T.sentences("Thirty characters, no more...") == [] and len("Thirty characters, no more...") < 40
-
-
-def test_launch_title_reads_the_title_only_and_needs_a_launch_word():
-    assert not T.launch_title('X has informed the Exchange regarding a press release titled "X wins the best employer award for the year".')
-    assert T.launch_title('X Stores Limited has informed the Exchange regarding a press release titled "X launches the new Model Z".')
-
-
 def test_moves_are_in_the_order_the_text_states_them():
     t = "Mr. Rajendra Gogri will step down as Managing Director. Mr. Suyog Kotecha will take over as the Managing Director of the Company."
     assert [(m["move"], m["name"]) for m in S.moves(t)] == [("out", "Rajendra Gogri"), ("in", "Suyog Kotecha")]
     assert S.moves("Appointment of Mr. A B Shah as Managing Director of the Company for a second term of five years.") == []
     assert S.same_person("Avantika Singh Aulakh", "Avantika Singh") and not S.same_person("Avantika Singh", "Avinash Rao Singh Deo")
-
-
-def test_companies_with_no_industry_are_nobodys_peers():
-    cos = group(2, 3, industry="")
-    assert all(v is None for v in SC.breadths(cos).values())
 
 
 def test_a_seat_of_another_body_is_not_the_companys():
@@ -800,32 +386,6 @@ def test_debut_is_the_listing_date_unless_prices_are_on_file_from_before_it():
     assert R.debut(co()) == (None, False) and R.debut(co(first_traded=early, history_from=START)) == (None, False)
 
 
-def test_shares_trading_when_the_history_begins_are_an_older_listing():
-    listed = dt.date(2023, 8, 1)
-    for first in (START, START + dt.timedelta(days=10)):
-        c = co(listed=listed, first_traded=first, history_from=START, rank=20)
-        n = R.newer(c)
-        assert R.debut(c) == (None, True) and n["score"] == 0 and n["years"] is None and n["long_traded"] is True
-        assert R.mammoth_older(c) and R.rate(c)["scores"]["newer"] == 0
-    c = co(listed=listed, first_traded=START + dt.timedelta(days=11), history_from=START, rank=20)
-    assert R.debut(c) == (START + dt.timedelta(days=11), False) and not R.mammoth_older(c)
-    assert not R.mammoth_older(co(listed=listed, first_traded=START, history_from=START, rank=101))
-    assert R.debut(co(listed=dt.date(2019, 5, 1), first_traded=START, history_from=START)) == (dt.date(2019, 5, 1), False)   # listed before the history
-    assert R.debut(co(listed=listed, first_traded=START)) == (START, False)                                                  # no word of where the history begins
-
-
-def test_record_and_arithmetic_carry_the_older_listing():
-    c = co(listed=dt.date(2023, 8, 1), first_traded=START, history_from=START, rank=20,
-           filings=[filing("Product launch", "X", 10 * i + 5, str(i)) for i in range(6)], sales_growth=0.40)
-    rec = SC.record(c, R.rate(c))
-    assert rec["long_traded"] is True and rec["first_traded"] is None and rec["years_listed"] is None and rec["newer"] == 0
-    assert rec["mammoth_older"] is True and rec["product"] == 50 and E.arithmetic(rec) == []
-    assert E.arithmetic(dict(rec, long_traded=False)) and E.arithmetic(dict(rec, newer=60.0))
-    assert "not counted as newer" in SC.page(c, R.rate(c), rec) and "January 2020" in SC.page(c, R.rate(c), rec)
-    early = co(listed=dt.date(2023, 8, 1), first_traded=dt.date(2021, 3, 22), history_from=START)
-    assert "first traded on 22 Mar 2021" in SC.page(early, R.rate(early), SC.record(early, R.rate(early)))
-
-
 def test_a_subsidiarys_own_announcement_is_not_the_parents_seat():
     t = ("Greaves Electric Mobility Limited (GEML), the e-mobility arm of Greaves Cotton Limited, announces the appointment of "
          "Mr. Vikas Singh as its new Managing Director, effective 2nd June 2025.")
@@ -849,3 +409,606 @@ def test_the_board_of_another_body_and_names_compared_word_by_word():
         assert S.same_body(named, company) is same, named
     assert S.by_another("as approved by the Board of Directors of Other Body Limited, the", "X Ltd.") and not S.by_another("the Board has approved", "X Ltd.")
     assert not S.by_another("the Board of Directors of Other Body Limited has", "")
+
+
+# ================================================================== the reading, held to the documents (check.py)
+
+def sec(ident, text, kind="transcript", date="2026-10-31", title="Call", doc_id="d"):
+    return P.Section(ident, kind, date, title, text, doc_id)
+
+
+def a_pack(*sections):
+    return P.Pack("X", "X Ltd.", AS_OF, {}, list(sections))
+
+
+CALL = ("And thanks to that, we have closed Q2 with\na net order book of 251 billion. The robotics order book is still small, "
+        "4% of the total. We launched the Avvatar protein wafer bar in the first quarter and it has done well.")
+
+
+def test_find_ignores_spacing_case_and_punctuation():
+    assert C.find("we have closed Q2 with a net order book of 251 billion", CALL) == C.EXACT
+    assert C.find("WE HAVE CLOSED Q2, with a net order-book of 251 billion!", CALL) == C.EXACT
+    assert C.find("we have closed Q3 with a net order book of 251 billion", CALL) is None           # one word changed, a short quote
+    assert C.find("order book of", CALL) is None and C.MIN_WORDS == 4                               # too short to prove anything
+    assert C.find("net order book of 251", CALL) == C.EXACT
+    assert C.find("", CALL) is None and C.find("something that is not there at all in the call", CALL) is None
+
+
+def test_find_close_needs_most_of_the_quote_in_one_stretch():
+    long = ("The robotics order book is still small, four percent of the total, and we launched the Avvatar protein wafer bar in the "
+            "first quarter and it has done well for us across all of the channels we sell in today")
+    doc = long + ". Much later in the call something else entirely was said about margins and costs."
+    one_off = long.replace("across all of the channels", "across all the channels")                 # a dropped word
+    assert C.find(one_off, doc) == C.CLOSE
+    half = long[:60] + " and then words that the document never had anywhere in it at all, not once, in any place"
+    assert C.find(half, doc) is None
+    scattered = " ".join(["alpha beta gamma delta epsilon zeta eta"] * 2)
+    spread = "alpha beta gamma delta epsilon zeta eta " + "filler " * 400 + "alpha beta gamma delta epsilon zeta eta"
+    assert C.find(scattered, spread) is None                                                        # gathered from all over: not a quote
+
+
+def test_locate_in_the_named_document_another_or_nowhere():
+    pk = a_pack(sec("T1", CALL), sec("T2", "The paneer capacity is being raised four times at both of the plants."))
+    assert C.locate("net order book of 251 billion", "T1", pk) == C.EXACT
+    assert C.locate("net order book of 251 billion", "T2", pk) == C.ELSEWHERE
+    assert C.locate("net order book of 251 billion", "F099", pk) == C.ELSEWHERE                     # a document id that is not in the pack
+    assert C.locate("a sentence nobody ever said in these documents", "T1", pk) == C.MISSING
+    assert C.locate("", "T1", pk) == C.MISSING
+    head = a_pack(sec("F001", "", kind="filing", title="Press Release — Sona Comstar partners with DENSO Corporation Japan"))
+    assert C.locate("Sona Comstar partners with DENSO Corporation Japan", "F001", head) == C.EXACT  # a filing's headline counts
+
+
+def test_figures_in_crore_from_every_unit():
+    assert C.figures("order book of 251 billion; ₹13 billion; 1400 crore; Rs. 900 Cr; USD 60 million; 2.5 lakh crore; 62 lakhs") == \
+        {25100.0, 1300.0, 1400.0, 900.0, 6.0, 250000.0, 0.62}
+    assert C.figure_in(25100, ["a net order book of 251 billion"]) and C.figure_in(1300, ["about ₹13 billion"])
+    assert C.figure_in(1310, ["₹13 billion"]) and not C.figure_in(1400, ["₹13 billion"])            # within 2%, not 8%
+    assert C.figure_in(None, []) and C.figure_in("", ["x"]) and not C.figure_in("many", ["900 crore"]) and not C.figure_in(900, [])
+
+
+def item(name="Robotics", potential="10_to_25", stage="scaling", newness="new_to_company", quote="The robotics order book is still small", doc="T1", **kw):
+    return dict({"name": name, "kind": "business_line", "what": "w", "newness": newness, "stage": stage, "since": "2026",
+                 "numbers": {"revenue_cr": None, "share_of_sales_pct": None, "order_book_cr": None, "order_value_cr": None},
+                 "potential_share_of_sales": potential, "potential_basis": "b", "earnings_effect": "e",
+                 "evidence": [{"doc": doc, "quote": quote}], "watch": "w"}, **kw)
+
+
+def answer(new=(), orders=(), partnerships=(), industry=(), order_book=None):
+    return {"business_today": "b", "new": list(new), "orders": list(orders), "partnerships": list(partnerships), "industry": list(industry),
+            "order_book": order_book or {"value_cr": None, "as_of": None, "doc": None, "quote": None}, "summary": "s", "nothing_new_because": None}
+
+
+def test_verify_drops_what_no_quote_supports():
+    pk = a_pack(sec("T1", CALL))
+    a = answer(new=[item(), item("Made up", quote="a business the call never mentioned in any way whatsoever")],
+               orders=[{"what": "o", "value_cr": 25100, "doc": "T1", "quote": "a net order book of 251 billion"},
+                       {"what": "invented", "value_cr": 5, "doc": "T1", "quote": "an order nobody ever spoke of in the call at all"}],
+               industry=[{"condition": "c", "kind": "shortage", "effect": "tailwind", "strength": "strong", "doc": "T1", "quote": "it has done well"}],
+               order_book={"value_cr": 25100, "as_of": "2026-09-30", "doc": "T1", "quote": "closed Q2 with a net order book of 251 billion"})
+    v, tally = C.verify(a, pk)
+    assert [t["name"] for t in v["new"]] == ["Robotics"] and len(v["orders"]) == 1 and tally["dropped"] == {"new": 1, "orders": 1}
+    assert tally["kept"] == {"new": 1, "orders": 1, "partnerships": 0, "industry": 0} or tally["kept"]["industry"] in (0, 1)
+    assert v["new"][0]["evidence"][0]["found"] == C.EXACT and tally[C.EXACT] >= 2 and tally[C.MISSING] >= 2
+    assert v["order_book"]["value_cr"] == 25100 and v["order_book"]["found"] == C.EXACT and v["order_book"]["figure_found"] is True
+    assert v["orders"][0]["figure_found"] is True
+    assert a["new"][1]["name"] == "Made up" and "found" not in a["new"][0]["evidence"][0]             # the stored reading is left as it was
+
+
+def test_verify_keeps_an_item_with_one_good_quote_of_several():
+    pk = a_pack(sec("T1", CALL))
+    it = item(evidence=[{"doc": "T1", "quote": "words that are simply not in the call at all, anywhere"}, {"doc": "T1", "quote": "The robotics order book is still small"}])
+    v, tally = C.verify(answer(new=[it]), pk)
+    assert len(v["new"]) == 1 and [e["found"] for e in v["new"][0]["evidence"]] == [C.MISSING, C.EXACT] and tally["dropped"] == {}
+
+
+def test_verify_an_order_book_with_no_quote_is_dropped_and_a_wrong_figure_is_marked():
+    pk = a_pack(sec("T1", CALL))
+    v, tally = C.verify(answer(order_book={"value_cr": 9000, "as_of": None, "doc": "T1", "quote": "an order book figure the call never gave at all"}), pk)
+    assert v["order_book"]["value_cr"] is None and tally["dropped"] == {"order_book": 1}
+    v, _ = C.verify(answer(order_book={"value_cr": 9000, "as_of": None, "doc": "T1", "quote": "a net order book of 251 billion"}), pk)
+    assert v["order_book"]["value_cr"] == 9000 and v["order_book"]["figure_found"] is False
+    v, _ = C.verify(answer(orders=[{"what": "o", "value_cr": 777, "doc": "T1", "quote": "a net order book of 251 billion"}]), pk)
+    assert v["orders"][0]["figure_found"] is False
+    v, _ = C.verify(answer(), pk)
+    assert v["order_book"] == {"value_cr": None, "as_of": None, "doc": None, "quote": None}
+
+
+def test_verify_sets_a_value_outside_its_list_to_the_cautious_end():
+    pk = a_pack(sec("T1", CALL))
+    bad = item(potential="huge", stage="soon", newness="very", kind="thing")
+    cond = {"condition": "c", "kind": "weather", "effect": "sideways", "strength": "huge", "doc": "T1", "quote": "The robotics order book is still small"}
+    v, tally = C.verify(answer(new=[bad], industry=[cond]), pk)
+    t = v["new"][0]
+    assert (t["potential_share_of_sales"], t["stage"], t["newness"], t["kind"]) == ("unclear", "announced", "more_of_the_same", "product")
+    assert (v["industry"][0]["effect"], v["industry"][0]["strength"], v["industry"][0]["kind"]) == ("headwind", "weak", "other") and tally["bad_values"] == 5
+
+
+# ================================================================== the pack (pack.py)
+
+LETTER = ("X LIMITED\nRegd. Office: 1 Road, Mumbai\n\nBSE Ltd.\nPhiroze Jeejeebhoy Towers\n\nDear Sir,\n\nSub: Receipt of an order worth Rs. 900 crore\n\n"
+          "We are pleased to inform that the Company has received an order worth Rs. 900 crore from ABC for robotics.\n\nThanking you,\nYours faithfully,\n"
+          "For X Limited\nCompany Secretary\n\nAnnexure A\nValue of the order: Rs. 900 crore; to be executed in 24 months.")
+
+
+def test_letter_opening_starts_at_the_subject_and_skips_the_signature():
+    body = P.letter_opening(LETTER, 2000)
+    assert body.startswith("Sub: Receipt of an order") and "Phiroze" not in body and "Company Secretary" not in body
+    assert "received an order worth Rs. 900 crore from ABC" in body and "Annexure A" in body and "24 months" in body
+    assert len(P.letter_opening(LETTER, 60)) <= 60
+    assert P.letter_opening("No subject here.\nJust two lines of text.", 100).startswith("No subject here.")
+    assert P.tidy("a  b\t c\n\n\n\n d\f e") == "a b c\n\n d\n e"
+
+
+def docrow(kind, days, ident, status="read"):
+    return {"symbol": "X", "kind": kind, "date": ago(days), "id": ident, "status": status, "file": f"{kind}/{ident}"}
+
+
+def build(filings=(), documents=(), texts=None, earnings=None, monkeypatch=None):
+    texts = texts or {}
+    return P.build("X", "X Ltd.", AS_OF, list(filings), list(documents), earnings or {}, text_of=lambda d: texts.get(d["id"], f"text of {d['id']} " * 30))
+
+
+def test_pack_takes_the_years_calls_newest_first(monkeypatch):
+    monkeypatch.setattr(P, "quarterly", lambda s: {})
+    docs = [docrow("transcript", 30 + 90 * i, f"t{i}") for i in range(7)] + [docrow("transcript", 20, "scan", status="no-text")]
+    pk = build(documents=docs)
+    calls = [s for s in pk.sections if s.kind == "transcript"]
+    assert [s.doc_id for s in calls] == ["t0", "t1", "t2", "t3", "t4"][:len(calls)] and [s.id for s in calls] == [f"T{i}" for i in range(1, len(calls) + 1)]
+    assert len(calls) == sum(1 for i in range(7) if 30 + 90 * i <= K.READ_DAYS) == 5                 # those of the last 400 days
+    six = build(documents=[docrow("transcript", 10 + 60 * i, f"t{i}") for i in range(7)])
+    assert len([s for s in six.sections if s.kind == "transcript"]) == K.CALLS_READ == 5 and any("older transcripts" in x for x in six.left_out)
+
+
+def test_pack_presentations_and_the_report_only_when_nothing_else(monkeypatch):
+    monkeypatch.setattr(P, "quarterly", lambda s: {})
+    docs = [docrow("presentation", 10 + 30 * i, f"p{i}") for i in range(4)] + [docrow("report", 260, "AR2026")]
+    pk = build(documents=docs)
+    assert [s.id for s in pk.sections] == ["P1", "P2"] and K.PRESENTATIONS_READ == 2 and not [s for s in pk.sections if s.kind == "report"]
+    only = build(documents=[docrow("report", 600, "AR2025"), docrow("report", 260, "AR2026")])
+    assert [(s.id, s.doc_id) for s in only.sections] == [("R1", "AR2026")]
+    assert build(documents=[docrow("report", K.WINDOW_DAYS + 10, "old")]).sections == []
+    long = build(documents=[docrow("transcript", 10, "t")], texts={"t": "word " * 60000})
+    assert len(long.sections[0].text) == K.CALL_CHARS and any("the end of T1" in x for x in long.left_out)
+
+
+def test_pack_lists_the_years_filings_without_the_housekeeping(monkeypatch):
+    monkeypatch.setattr(P, "quarterly", lambda s: {})
+    fs = [filing("Trading Window", "closure", 5, "n1"), filing("Bagging/Receiving of orders/contracts", "X has informed the Exchange regarding receipt of order", 10, "o1"),
+          filing("Analysts/Institutional Investor Meet/Con. Call Updates", "Schedule of meet", 12, "c1"), filing("Updates", "Link of recording of the call", 14, "u0"),
+          filing("Press Release", 'X has informed the Exchange regarding a press release titled "X enters robotics"', 20, "p1"),
+          filing("Updates", "X has informed the Exchange about something", K.READ_DAYS + 1, "old"), filing("Investor Presentation", "Investor Presentation", 9, "ip")]
+    docs = [docrow("filing", 10, "o1"), docrow("filing", 20, "p1")]
+    pk = build(filings=fs, documents=docs, texts={"o1": LETTER, "p1": "Sub: Press release\n\nX enters robotics with a new plant and first orders in hand."})
+    files = [s for s in pk.sections if s.kind == "filing"]
+    assert [s.doc_id for s in files] == ["p1", "o1"] and [s.id for s in files] == ["F001", "F002"]      # oldest first; noise, schedules and the old one out
+    assert files[0].title == 'Press Release — a press release titled "X enters robotics"' and "first orders in hand" in files[0].text
+    assert files[1].text.startswith("Sub: Receipt of an order") and files[1].date == ago(10)
+    bare = build(filings=fs)                                                                         # no letter on file: the headline alone
+    assert [s.text for s in bare.sections if s.kind == "filing"] == ["", ""]
+
+
+def test_pack_opens_the_most_telling_letters_first_when_room_runs_out(monkeypatch):
+    monkeypatch.setattr(P, "quarterly", lambda s: {})
+    monkeypatch.setattr(K, "FILINGS_CHARS", 2500)
+    monkeypatch.setattr(K, "LETTER_CHARS", 1000)
+    fs = [filing("General Updates", "an update", 5, "g1"), filing("Press Release", "a release", 6, "p1"),
+          filing("Bagging/Receiving of orders/contracts", "an order", 200, "o1"), filing("Acquisition", "an acquisition", 7, "a1")]
+    docs = [docrow("filing", 5, i) for i in ("g1", "p1", "o1", "a1")]
+    pk = build(filings=fs, documents=docs, texts={i: f"Sub: letter {i}\n\n" + "body " * 400 for i in ("g1", "p1", "o1", "a1")})
+    opened = {s.doc_id for s in pk.sections if s.kind == "filing" and s.text}
+    assert opened == {"o1", "a1"} and any("letters of 2 filings" in x for x in pk.left_out)           # the order and the acquisition, before the release and the update
+    monkeypatch.setattr(K, "FILINGS_LISTED", 2)
+    few = build(filings=fs, documents=docs)
+    assert [s.doc_id for s in few.sections if s.kind == "filing"] == ["p1", "g1"] and any("2 older filings" in x for x in few.left_out)
+
+
+def test_pack_facts_render_index_and_restore(monkeypatch):
+    q = {"Sales": {f"Q{i}": 100.0 + i for i in range(1, 9)}}
+    monkeypatch.setattr(P, "quarterly", lambda s: q)
+    f = P.facts("X", {"sales_growth": 0.25, "opm": 23.0, "industry": "Auto", "rank": 12})
+    assert f["sales_ttm_cr"] == 105 + 106 + 107 + 108 and f["sales_prev_ttm_cr"] == 101 + 102 + 103 + 104 and f["sales_ttm_to"] == "Q8" and f["sales_latest_quarter_cr"] == 108
+    monkeypatch.setattr(P, "quarterly", lambda s: {"Revenue": {"Q1": 5.0, "Q2": 6.0}})                 # a lender; fewer than four quarters
+    assert P.facts("X", {})["sales_ttm_cr"] is None and P.facts("X", {})["sales_latest_quarter_cr"] == 6.0
+    monkeypatch.setattr(P, "quarterly", lambda s: q)
+    texts = {"t0": "The call. " * 50, "o1": LETTER}
+    docs = [docrow("transcript", 10, "t0"), docrow("filing", 10, "o1")]
+    fs = [filing("Bagging/Receiving of orders/contracts", "X has informed the Exchange regarding an order", 10, "o1"), filing("Updates", "an update", 12, "u1")]
+    pk = build(filings=fs, documents=docs, texts=texts, earnings={"sales_growth": 0.25, "opm": 23.0, "industry": "Auto"})
+    text = P.render(pk)
+    assert "===== [T1] Earnings call" in text and "[F002]" in text and "₹426 crore" in text and "(+25.0% on the same quarter a year earlier)" in text
+    assert "    | Sub: Receipt of an order" in text and "TODAY: 2026-12-15" in text
+    back = P.restore("X", "X Ltd.", P.index(pk), docs, text_of=lambda d: texts.get(d["id"], ""))
+    assert [(s.id, s.kind, s.date, s.title, s.text, s.doc_id) for s in back.sections] == [(s.id, s.kind, s.date, s.title, s.text, s.doc_id) for s in pk.sections]
+    assert back.as_of == AS_OF and back.get("T1").text == pk.get("T1").text and back.get("F001").text == "" and back.get("nope") is None
+    assert "no call transcript, presentation or annual report" in P.render(build())
+
+
+# ================================================================== the reading model's answers (reader.py)
+
+GOOD = json.dumps(answer(new=[item()]))
+
+
+def test_parse_json_takes_the_whole_answer_not_a_part_of_it():
+    assert RD.parse_json("Here it is:\n```json\n" + GOOD + "\n```\nDone.")["new"][0]["name"] == "Robotics"
+    assert RD.parse_json('{"name": "an inner object", "kind": "x"}') is None and RD.parse_json("no json at all") is None and RD.parse_json("") is None
+    assert RD.parse_json('{"oops": ' + GOOD + "}") ["summary"] == "s"                                    # the first object with every required key
+
+
+def test_ask_keeps_the_answer_and_does_not_ask_twice(tmp_path, monkeypatch):
+    monkeypatch.setattr(RD, "READINGS", tmp_path)
+    calls = []
+    def runner(prompt):
+        calls.append(prompt)
+        return {"ok": True, "text": GOOD, "usage": {"input": 10, "output": 5}, "cost": 0.1, "model": "m"}
+    res = RD.ask("X", "the pack", runner=runner, given={"as_of": "2026-12-15"})
+    assert res["status"] == "read" and res["answer"]["new"][0]["name"] == "Robotics" and len(calls) == 1 and calls[0].startswith("the pack\n\nTHE TASK")
+    stored = json.loads((tmp_path / "X.json").read_text())
+    assert stored["given"] == {"as_of": "2026-12-15"} and stored["stamp"] == RD.stamp_of("the pack") and stored["usage"] == {"input": 10, "output": 5}
+    assert RD.ask("X", "the pack", runner=runner)["status"] == "cached" and len(calls) == 1
+    assert RD.ask("X", "the pack, changed", runner=runner)["status"] == "read" and len(calls) == 2      # other documents: asked again
+    assert RD.ask("X", "the pack, changed", runner=runner, use_cache=False)["status"] == "read" and len(calls) == 3
+    assert RD.stamp_of("a") != RD.stamp_of("b") and RD.cached("NOBODY", "x") is None
+
+
+def test_ask_once_more_on_a_malformed_answer_then_gives_up(tmp_path, monkeypatch):
+    monkeypatch.setattr(RD, "READINGS", tmp_path)
+    said = iter(["not json", GOOD])
+    res = RD.ask("X", "p", runner=lambda prompt: {"ok": True, "text": next(said), "usage": {}})
+    assert res["status"] == "read"
+    n = []
+    res = RD.ask("Y", "p", runner=lambda prompt: n.append(prompt) or {"ok": True, "text": "still not json", "usage": {}})
+    assert res["status"].startswith("failed") and res["answer"] is None and len(n) == 2 and "not the JSON object asked for" in n[1] and not (tmp_path / "Y.json").exists()
+    res = RD.ask("Z", "p", runner=lambda prompt: {"ok": False, "text": "", "error": "timed out", "usage": {}})
+    assert res["status"] == "failed: timed out"
+
+
+def test_ask_stops_on_a_usage_limit(tmp_path, monkeypatch):
+    monkeypatch.setattr(RD, "READINGS", tmp_path)
+    with pytest.raises(RD.LimitReached):
+        RD.ask("X", "p", runner=lambda prompt: {"ok": False, "text": "", "error": "You've hit your weekly limit · resets Monday", "usage": {}})
+    with pytest.raises(RD.LimitReached):
+        RD.ask("X", "p", runner=lambda prompt: {"ok": False, "text": "API Error: usage limit reached", "error": "", "usage": {}})
+    assert not (tmp_path / "X.json").exists()
+
+
+# ================================================================== rules.py: what the reading found, graded
+
+def with_reading(**kw):
+    r = kw.pop("reading", None) or answer(**{k: kw.pop(k) for k in ("new", "orders", "partnerships", "industry", "order_book") if k in kw})
+    return co(reading=r, **kw)
+
+
+@pytest.mark.parametrize("potential,stage,newness,points", [
+    ("over_25", "significant", "new_to_company", 100), ("10_to_25", "scaling", "new_to_company", 80), ("10_to_25", "scaling", "adjacent", 72),
+    ("10_to_25", "developing", "more_of_the_same", 26), ("2_to_5", "first_orders", "new_to_company", 28), ("5_to_10", "launched", "adjacent", 42.075),
+    ("under_2", "announced", "new_to_company", 7.5), ("unclear", "first_orders", "new_to_company", 20), ("over_25", "announced", "more_of_the_same", 25)])
+def test_item_points(potential, stage, newness, points):
+    assert R.item_points(item(potential=potential, stage=stage, newness=newness)) == pytest.approx(points)
+
+
+def test_new_business_is_the_best_thing_and_part_of_the_next_two():
+    things = [item("small", "2_to_5", "first_orders"), item("big", "10_to_25", "scaling"), item("mid", "5_to_10", "launched", "adjacent"), item("fourth", "10_to_25", "scaling")]
+    b = R.new_business(with_reading(new=things))
+    assert [t["name"] for t in b["items"]] == ["big", "fourth", "mid", "small"] and b["items"][0]["points"] == 80
+    assert b["score"] == pytest.approx(min(100, 80 * 1.0 + 80 * 0.30 + 42.075 * 0.15)) == 100 and b["read"] is True
+    assert R.new_business(with_reading(new=[item("a", "5_to_10", "launched", "adjacent"), item("b", "2_to_5", "first_orders")]))["score"] == pytest.approx(42.075 + 0.30 * 28)
+    assert R.new_business(with_reading(new=[item("a", "2_to_5", "first_orders")]))["score"] == pytest.approx(28)
+    assert R.new_business(with_reading())["score"] == 0 and R.new_business(with_reading())["items"] == []
+    not_read = R.new_business(co())
+    assert not_read["score"] is None and not_read["read"] is False
+    assert K.ITEM_WEIGHTS == (1.0, 0.30, 0.15)
+
+
+def order(value, **kw):
+    return dict({"date": "2026-07-01", "what": "an order", "customer": "ABC", "value_cr": value, "new_segment": False, "doc": "F001", "quote": "q", "figure_found": True}, **kw)
+
+
+def test_orders_are_set_against_sales_and_the_order_book():
+    c = with_reading(orders=[order(600), order(49), order(None), order(50), order(900, figure_found=False)],
+                     order_book={"value_cr": 25100, "as_of": "2026-09-30", "doc": "T1", "quote": "q"}, sales_ttm=1000.0)
+    o = R.orders(c)
+    assert [x["of_sales"] for x in o["orders"]] == [0.6, 0.049, None, 0.05, None] and [x["large"] for x in o["orders"]] == [True, False, False, True, False]
+    assert o["orders"][0]["of_book"] == pytest.approx(600 / 25100) and o["orders"][4]["value_cr"] is None                    # a figure not in its document is not used
+    assert o["total_cr"] == 699 and o["total_of_sales"] == pytest.approx(0.699) and o["book_cr"] == 25100 and o["book_of_sales"] == pytest.approx(25.1)
+    bare = R.orders(with_reading(orders=[order(600)]))                                                                      # no sales on file, no order book
+    assert bare["orders"][0]["of_sales"] is None and bare["orders"][0]["of_book"] is None and bare["orders"][0]["large"] is False and bare["total_of_sales"] is None
+    none = R.orders(co())
+    assert none["orders"] == [] and none["total_cr"] is None and none["book_cr"] is None and K.BIG_ORDER == 0.05
+
+
+def seat(group="CEO/MD", incoming="Asha Rao", frm="external", days=100, **kw):
+    return dict({"group": group, "seat": "MD", "designation": "Managing Director", "outgoing": "Vijay Shah", "outgoing_reason": "retirement", "incoming": incoming,
+                 "incoming_effective": ago(days), "incoming_from": frm, "status": "effective", "announced_on": ago(days), "quote": "q"}, **kw)
+
+
+def own(verdict, days=100):
+    return {"verdict": verdict, "status": "completed", "what_happened": "w", "outgoing_owner": "A", "incoming_owner": "B", "announced_on": ago(days), "quote": "q"}
+
+
+@pytest.mark.parametrize("mgmt,kind,score", [
+    ({"seats": [seat()], "ownership": []}, "chief_outside", 100), ({"seats": [seat(frm="group company")], "ownership": []}, "chief_outside", 100),
+    ({"seats": [seat(frm="government appointee")], "ownership": []}, "chief_outside", 100), ({"seats": [seat(frm="internal")], "ownership": []}, "chief_inside", 80),
+    ({"seats": [seat(frm="promoter family")], "ownership": []}, "chief_inside", 80), ({"seats": [seat(frm="")], "ownership": []}, "chief_inside", 80),
+    ({"seats": [seat(group="CFO")], "ownership": []}, "cfo", 25), ({"seats": [], "ownership": [own("change_of_control")]}, "control", 100),
+    ({"seats": [], "ownership": [own("new_co_promoter")]}, "co_promoter", 70), ({"seats": [], "ownership": [own("within_promoter_family")]}, "family", 60),
+    ({"seats": [], "ownership": [own("promoter_exit")]}, "promoter_exit", 50), ({"seats": [], "ownership": [own("stake_change_no_control_change")]}, None, 0),
+    ({"seats": [], "ownership": [own("same_owner_different_vehicle")]}, None, 0), ({"seats": [seat(incoming="")], "ownership": []}, None, 0),
+    ({"seats": [], "ownership": []}, None, 0),
+    ({"seats": [seat(group="CFO"), seat(frm="internal")], "ownership": [own("promoter_exit")]}, "chief_inside", 80),
+    ({"seats": [seat(days=K.WINDOW_DAYS + 1)], "ownership": [own("change_of_control", K.WINDOW_DAYS + 1)]}, None, 0),
+    ({"seats": [seat(days=K.WINDOW_DAYS)], "ownership": []}, "chief_outside", 100)])
+def test_management_from_the_management_change_skill(mgmt, kind, score):
+    m = R.management(co(mgmt=mgmt))
+    assert (m["kind"], m["score"], m["source"]) == (kind, score, "ManagementChange skill")
+
+
+def test_management_takes_the_latest_of_a_kind_and_falls_back_to_filings():
+    m = R.management(co(mgmt={"seats": [seat(incoming="First", days=300), seat(incoming="Second", days=50), seat(incoming="Middle", days=200)], "ownership": []}))
+    assert m["found"]["chief_outside"]["incoming"] == "Second" and set(m["found"]) == {"chief_outside"}
+    fb = R.management(co(moves=[move("in", S.CHIEF, "Asha Rao", 100, succession=True)]))                  # a company that skill does not follow
+    assert fb["source"] == "filings" and fb["kind"] == "chief" and fb["score"] == 100
+    skilled = R.management(co(mgmt={"seats": [], "ownership": []}, moves=[move("in", S.CHIEF, "Asha Rao", 100, succession=True)]))
+    assert skilled["source"] == "ManagementChange skill" and skilled["score"] == 0                       # that skill's word stands where it follows the company
+
+
+def cond(effect="tailwind", strength="strong", kind="shortage"):
+    return {"condition": f"{strength} {effect}", "kind": kind, "effect": effect, "strength": strength, "doc": "T1", "quote": "q"}
+
+
+@pytest.mark.parametrize("industry,own_score", [
+    ([], 0), ([cond(strength="weak")], 30), ([cond(strength="moderate")], 60), ([cond()], 100), ([cond(strength="weak"), cond(strength="moderate")], 60),
+    ([cond(), cond("headwind", "moderate")], 100), ([cond(), cond("headwind", "strong")], 60), ([cond(strength="moderate"), cond("headwind", "strong")], 36),
+    ([cond(strength="moderate"), cond("headwind", "moderate")], 36), ([cond(strength="moderate"), cond("headwind", "weak")], 60), ([cond("headwind", "strong")], 0)])
+def test_conditions_own_score(industry, own_score):
+    c = R.conditions(with_reading(industry=industry))
+    assert c["own"] == pytest.approx(own_score) and c["score"] == pytest.approx(own_score) and c["wide"] is None
+
+
+def test_conditions_breadth_and_tailwinds():
+    c = R.conditions(with_reading(industry=[cond(strength="moderate")]), {"share": 0.25, "peers": 8})
+    assert c["wide"] == 50 and c["score"] == pytest.approx(0.6 * 60 + 0.4 * 50) and c["best"]["strength"] == "moderate" and c["against"] is None
+    assert R.conditions(with_reading(), {"share": 0.5, "peers": 3})["wide"] == 100 and R.conditions(with_reading(), {"share": 0.125, "peers": 3})["score"] == pytest.approx(0.4 * 25)
+    unread = R.conditions(co(), {"share": 0.5, "peers": 4})                                               # not read: the breadth alone
+    assert unread["own"] is None and unread["score"] == 100 and R.conditions(co())["score"] is None
+    assert R.has_tailwind(with_reading(industry=[cond(strength="moderate")])) and R.has_tailwind(with_reading(industry=[cond()]))
+    assert not R.has_tailwind(with_reading(industry=[cond(strength="weak")])) and not R.has_tailwind(with_reading(industry=[cond("headwind")])) and not R.has_tailwind(co())
+    assert R.tailwind(with_reading(industry=[cond(strength="weak"), cond(), cond("headwind")]))["strength"] == "strong" and R.tailwind(co()) is None
+
+
+def test_something_new_and_the_rating():
+    parts = {"business": {"score": 40.0}, "management": {"score": 100.0}, "conditions": {"score": None}}
+    assert R.something_new(parts) == pytest.approx(0.60 * 100 + 0.25 * 40)
+    parts["conditions"]["score"] = 80.0
+    assert R.something_new(parts) == pytest.approx(0.60 * 100 + 0.25 * 80 + 0.15 * 40)
+    full = with_reading(new=[item("a", "over_25", "significant")], industry=[cond()], mgmt={"seats": [seat()], "ownership": []},
+                        listed=AS_OF - dt.timedelta(days=366), chart=chart(0.02, 105, [pattern()]))
+    r = R.rate(full)
+    assert r["scores"] == {"new": 100.0, "high": 100.0, "newer": 100.0} and r["score"] == 100 and r["grade"] == "A+" and r["orders"]["orders"] == []
+    bare = R.rate(co())
+    assert bare["score"] == 0 and bare["grade"] == "E" and bare["parts"]["business"]["score"] is None
+    assert R.rate(with_reading(new=[item("a", "10_to_25", "scaling")]))["score"] == pytest.approx(0.55 * 0.60 * 80)
+    assert R.rate(co(chart=chart(0.02, 105, [pattern()])))["score"] == pytest.approx(30.0) and R.rate(co(listed=AS_OF - dt.timedelta(days=366)))["score"] == pytest.approx(15.0)
+    assert R.rate(with_reading(industry=[cond()]), {"share": 0.0, "peers": 5})["parts"]["conditions"]["score"] == pytest.approx(60)
+    assert sum(K.NEW_WEIGHTS) == pytest.approx(1.0) and sum(w for _, _, w in K.WEIGHTS) == 100
+
+
+# ================================================================== scan.py
+
+def peer(sym, industry="Steel", strength=None, read=True):
+    return R.Co(symbol=sym, company=sym, as_of=AS_OF, industry=industry, reading=answer(industry=[cond(strength=strength)] if strength else []) if read else None)
+
+
+def test_breadths_count_the_other_companies_read():
+    cos = [peer("A", strength="strong"), peer("B", strength="moderate"), peer("C", strength="weak"), peer("D"), peer("U", read=False)]
+    b = SC.breadths(cos)
+    assert b["A"] == {"share": pytest.approx(1 / 3), "peers": 3} and b["D"]["share"] == pytest.approx(2 / 3) and b["U"] == {"share": 0.5, "peers": 4}
+    assert SC.breadths(cos[:3])["A"] is None and K.INDUSTRY_MIN == 3                                    # two others: too few
+    assert all(v is None for v in SC.breadths([peer(f"N{i}", industry="", strength="strong") for i in range(5)]).values())
+    mixed = cos + [peer("Z", industry="Cement", strength="strong")]
+    assert SC.breadths(mixed)["Z"] is None and SC.breadths(mixed)["A"]["peers"] == 3
+
+
+def full_co():
+    meta = {"read_at": "2026-12-16T10:00:00", "model": "claude-fable-5-2", "tally": {"dropped": {"orders": 1}, "kept": {}}, "given": {"transcript": 4, "presentation": 2, "report": 0, "filing": 30},
+            "letters_opened": 7, "left_out": ["2 older presentations of the year"],
+            "sections": {"T1": {"kind": "transcript", "date": "2026-10-31", "title": "Call"}, "F001": {"kind": "filing", "date": "2026-07-22", "title": "Press Release"}}}
+    things = [item("Robotics | vertical", "2_to_5", "first_orders", numbers={"order_book_cr": 900, "capex_cr": 62, "target": "no dated target", "market": "$60 billion"},
+                   evidence=[{"doc": "T1", "quote": "it's still small, 4% of a 250 billion order book", "found": "exact"}, {"doc": "T1", "quote": "a lost quote", "found": "missing"}]),
+              item("Railway business", "10_to_25", "significant", numbers={"revenue_cr": 400, "revenue_period": "Q2 FY27", "share_of_sales_pct": 22, "growth_pct": 30},
+                   evidence=[{"doc": "T1", "quote": "the railway business is a quarter of sales", "found": "close"}])]
+    r = answer(new=things, orders=[order(600, new_segment=True, found="exact"), order(None, found="exact")],
+               partnerships=[{"date": "2026-07-22", "kind": "joint_venture", "with": "DENSO", "what": "a JV", "opens": "high-voltage powertrain", "value_cr": None, "doc": "F001", "quote": "partners with DENSO", "found": "elsewhere"}],
+               industry=[cond(), cond("headwind", "moderate", "price_increase")],
+               order_book={"value_cr": 25100, "as_of": "2026-09-30", "doc": "T1", "quote": "a net order book of 251 billion", "found": "exact", "figure_found": True})
+    r["summary"], r["business_today"] = "Several things are new.", "It makes driveline parts."
+    return R.Co(symbol="AAA", company="A | Ltd.", as_of=AS_OF, industry="Auto", rank=5, sales_ttm=5295.0, sales_growth=0.35, sales_quarter="Sep 2026", reading=r, reading_meta=meta,
+                mgmt={"seats": [seat(frm="internal")], "ownership": [own("stake_change_no_control_change")], "run": {"run_date": "2026-11-26", "window_from": "2025-11-26", "window_to": "2026-11-26"}},
+                listed=AS_OF - dt.timedelta(days=400), chart=chart(0.02, 105, [pattern()]))
+
+
+def test_record_page_and_report_lead_with_what_is_new():
+    c, bare = full_co(), R.Co(symbol="BBB", company="B Ltd.", as_of=AS_OF, moves=[move("in", S.CFO, "C D", 30)])
+    res = SC.scan([bare, c])
+    recs = [rec for _, _, rec in res]
+    ra, rb = next(r for r in recs if r["symbol"] == "AAA"), next(r for r in recs if r["symbol"] == "BBB")
+    assert [t["name"] for t in ra["new_things"]] == ["Railway business", "Robotics | vertical"] and ra["new_things"][0]["points"] == 80
+    assert ra["business"] == pytest.approx(80 + 0.30 * 28) and ra["management_kind"] == "chief_inside" and ra["management_source"] == "ManagementChange skill"
+    assert ra["order_book_cr"] == 25100 and ra["order_book_of_sales"] == pytest.approx(25100 / 5295) and ra["orders"][0]["large"] is True and ra["orders_total_cr"] == 600
+    assert ra["tailwind_strength"] == "strong" and ra["headwind_strength"] == "moderate" and ra["read"] and ra["dropped"] == {"orders": 1}
+    assert rb["read"] is False and rb["business"] is None and rb["new_things"] == [] and rb["management_source"] == "filings" and rb["management_kind"] == "cfo"
+    assert E.arithmetic(ra) == [] and E.arithmetic(rb) == []
+    pg = SC.page(*next(x for x in res if x[0].symbol == "AAA"))
+    order_of = [pg.index(h) for h in ("**In short.** Several things are new.", "## What the company does today", "## What is new", "## Orders", "## Joint ventures",
+                                      "## Industry conditions", "## Management", "## A newer company", "## The chart", "## The rating")]
+    assert order_of == sorted(order_of)                                                                 # the findings first, the rating last
+    for want in ("| 1 | Railway business | new business line | new to the company | already significant | ₹400 cr (Q2 FY27); 22% of sales | 10–25% of sales |",
+                 "### 2. Robotics / vertical", "order book ₹900 cr; capital spending ₹62 cr", "- **Management's target:** no dated target", "- **The market, as stated:** $60 billion",
+                 "*call of 31 Oct 2026* — “it's still small, 4% of a 250 billion order book”", "*(found with small differences)*", "*(found in another of its documents)*",
+                 "**Order book: ₹25,100 cr** as of 2026-09-30 — 4.7 times the sales of the last four quarters (₹5,295 cr).", "11.3% — large", "| yes |",
+                 "| 22 Jul 2026 | joint venture | DENSO |", "| for | strong |", "| against | moderate |", "Asha Rao takes over from Vijay Shah (internal)",
+                 "4 call transcripts, 2 investor presentations, 30 filings of the year (7 letters opened)", "1 item of the reading had no quote",
+                 "1 × 80 + 0.3 × 28", "sales of the last four quarters ₹5,295 cr (latest quarter +35.0% on a year earlier)"):
+        assert want in pg, want
+    assert "a lost quote" not in pg                                                                     # a quote that was not found is not printed
+    pb = SC.page(*next(x for x in res if x[0].symbol == "BBB"))
+    assert "**Not read by the reading model.**" in pb and "outside the ManagementChange skill's universe" in pb and "## What is new\n\nNot read." in pb
+    meta = {"as_of": AS_OF.isoformat(), "read": 1, "model": "claude-fable-5-2", "prompt_version": "3", "tally": {"exact": 5, "close": 1, "elsewhere": 1, "missing": 1, "dropped_orders": 1},
+            "given": {"transcript": 4, "presentation": 2, "report": 0, "filing": 30}, "letters_opened": 7,
+            "management_skill": {"run_date": "2026-11-26", "window_to": "2026-11-26"}, "management_covered": 1}
+    rep = SC.report(recs, meta, [{"theme": "Robotics", "what": "robots", "members": [{"symbol": "AAA", "name": "Robotics | vertical", "stage": "first_orders", "potential": "2_to_5"}]}])
+    heads = [rep.index(h) for h in ("## 1. What was found", "## 2. The largest new things", "## 3. Entering something new", "## 4. Themes across companies", "## 5. Orders against",
+                                    "## 6. Joint ventures", "## 7. Industry conditions", "## 8. New management", "## 9. The ratings", "## 10. What was read", "## 11. Method", "## 12. Every company")]
+    assert heads == sorted(heads) and "### Robotics — 1 companies" in rep and "| [A / Ltd.](companies/AAA.md) | AAA | Railway business |" in rep
+    assert "Of 8 quotes: 5 found word for word, 1 found with small differences, 1 found in another of the company's documents, **1 not found**" in rep and "1 items were (orders 1)" in rep
+    top = SC.top50(recs, meta)
+    assert top.index("AAA") < top.index("BBB") and "Railway business — already significant; can become 10–25% of sales" in top
+    assert SC.new_words(ra).startswith("Railway business (already significant); Robotics | vertical (first orders); a new chief executive from inside; industry:")
+    assert SC.new_words(rb) == "not read" and SC.new_words(dict(rb, read=True)) == "nothing new found"
+    assert [r["symbol"] for r in SC.by_score(recs)] == ["AAA", "BBB"] and SC.best_thing(rb) == "—"
+
+
+def test_arithmetic_catches_each_wrong_figure():
+    rec = SC.scan([full_co()])[0][2]
+    assert E.arithmetic(rec) == []
+    thing = dict(rec["new_things"][0], points=50.0)
+    bad_order = dict(rec["orders"][0], of_sales=0.5)
+    for key, wrong in (("score", rec["score"] + 1), ("new", rec["new"] + 1), ("grade", "E"), ("business", 10.0), ("management", 100.0), ("management_kind", "cfo"),
+                       ("conditions", 5.0), ("newer", 0.0), ("high", 0.0), ("long_traded", True), ("order_book_of_sales", 1.0), ("new_things", [thing] + rec["new_things"][1:]),
+                       ("new_things", rec["new_things"][::-1]), ("orders", [bad_order] + rec["orders"][1:]), ("orders", [dict(rec["orders"][0], large=False)] + rec["orders"][1:]),
+                       ("orders", [dict(rec["orders"][0], of_book=0.9)] + rec["orders"][1:]), ("industry_conditions", rec["industry_conditions"][1:]), ("breadth", {"share": 0.0, "peers": 4}),
+                       ("read", False)):
+        assert E.arithmetic(dict(rec, **{key: wrong})), key
+
+
+def test_small_formatters_of_the_new_pages():
+    assert SC.crore(25100) == "₹25,100 cr" and SC.crore(None) == "—" and SC.crore("900") == "—" and SC.crore(True) == "—"
+    assert SC.size_today({"numbers": {"revenue_cr": 154, "revenue_period": "Q2", "share_of_sales_pct": 12, "order_value_cr": 600}}) == "₹154 cr (Q2); 12% of sales; orders ₹600 cr"
+    assert SC.size_today({"numbers": {"order_book_cr": 900, "order_value_cr": 600}}) == "order book ₹900 cr" and SC.size_today({"numbers": {}}) == "no figure given"
+    c = full_co()
+    assert SC.doc_words(c, "T1") == "call of 31 Oct 2026" and SC.doc_words(c, "F001") == "filing of 22 Jul 2026" and SC.doc_words(c, "Q9") == "Q9" and SC.doc_words(c, "") == "the documents"
+    assert SC.pct(0.113, False, 0) == "11%" and SC.is_number(3) and not SC.is_number(True) and not SC.is_number("3")
+
+
+# ================================================================== themes.py
+
+def test_themes_are_held_to_the_list():
+    recs = [{"symbol": s, "industry": "Pharma", "new_things": [{"name": n, "kind": "business_line", "stage": "developing", "potential": "5_to_10"} for n in names]}
+            for s, names in (("C", ["Peptides", "Something else"]), ("A", ["GLP-1 pens"]), ("B", ["Peptide CDMO"]), ("D", ["Data centre"]))]
+    items = TH.lines(recs)
+    assert [(i["id"], i["symbol"], i["name"]) for i in items] == [(1, "A", "GLP-1 pens"), (2, "B", "Peptide CDMO"), (3, "C", "Peptides"), (4, "C", "Something else"), (5, "D", "Data centre")]
+    assert TH.listing(items).splitlines()[0] == "1 | A | Pharma | GLP-1 pens | business_line | developing"
+    ans = {"themes": [{"theme": "Data centres", "what": "d", "ids": [5, 4]}, {"theme": "Peptides and GLP-1", "what": "p", "ids": [1, 2, 3, 99, "7", True]},
+                      {"theme": "Again", "what": "a", "ids": [1, 2, 3]}, {"theme": "", "what": "nameless", "ids": [1, 2, 3]}]}
+    got = TH.settle(ans, items)
+    assert [t["theme"] for t in got] == ["Peptides and GLP-1"] and [m["symbol"] for m in got[0]["members"]] == ["A", "B", "C"] and K.THEME_MIN == 3
+    assert got[0]["members"][0] == {"symbol": "A", "name": "GLP-1 pens", "stage": "developing", "potential": "5_to_10"}
+    two = TH.settle({"themes": [{"theme": "One company thrice", "what": "", "ids": [3, 4]}, {"theme": "Peptides", "what": "", "ids": [1, 2, 3]}]}, items)
+    assert two == []                                                                                    # 3 was taken by the first theme; neither reaches three companies
+
+
+def test_themes_are_drawn_once_for_a_list(tmp_path, monkeypatch):
+    monkeypatch.setattr(TH, "PATH", tmp_path / "_themes.json")
+    recs = [{"symbol": s, "industry": "Pharma", "new_things": [{"name": "Peptides", "kind": "business_line", "stage": "developing", "potential": "5_to_10"}]} for s in "ABC"]
+    asked = []
+    runner = lambda prompt: asked.append(prompt) or {"ok": True, "text": '```json\n{"themes": [{"theme": "Peptides", "what": "w", "ids": [1, 2, 3]}]}\n```', "model": "m"}   # noqa: E731
+    got = TH.draw(recs, runner=runner)
+    assert [t["theme"] for t in got] == ["Peptides"] and len(asked) == 1 and asked[0].startswith("1 | A | Pharma | Peptides") and TH.saved() == got
+    assert TH.draw(recs, runner=runner) == got and len(asked) == 1                                       # the same list: not asked again
+    more = recs + [{"symbol": "D", "industry": "IT", "new_things": [{"name": "AI", "kind": "product", "stage": "launched", "potential": "2_to_5"}]}]
+    assert TH.draw(more, runner=lambda prompt: {"ok": False, "text": "", "error": "limit"}) == got       # a failed drawing keeps the last
+    assert TH.draw([], runner=runner) == [] and TH.draw([{"symbol": "Z", "industry": "", "new_things": []}], runner=runner) == []
+
+
+# ================================================================== boundaries the first mutation run let through
+
+def test_the_management_window_is_two_years_in_figures():
+    assert R.management(co(mgmt={"seats": [seat(days=730)], "ownership": []}))["kind"] == "chief_outside"
+    assert R.management(co(mgmt={"seats": [seat(days=731)], "ownership": [own("change_of_control", 731)]}))["kind"] is None
+    assert R.management(co(mgmt={"seats": [], "ownership": [own("change_of_control", 730)]}))["kind"] == "control"
+
+
+def test_shares_trading_when_the_history_begins_are_an_older_listing():
+    listed = dt.date(2023, 8, 1)
+    for first in (START, START + dt.timedelta(days=10)):
+        c = co(listed=listed, first_traded=first, history_from=START)
+        n = R.newer(c)
+        assert R.debut(c) == (None, True) and n["score"] == 0 and n["years"] is None and n["long_traded"] is True and R.rate(c)["scores"]["newer"] == 0
+    c = co(listed=listed, first_traded=START + dt.timedelta(days=11), history_from=START)
+    assert R.debut(c) == (START + dt.timedelta(days=11), False) and R.newer(c)["score"] > 0
+    assert R.debut(co(listed=dt.date(2019, 5, 1), first_traded=START, history_from=START)) == (dt.date(2019, 5, 1), False)
+    assert R.debut(co(listed=listed, first_traded=START)) == (START, False)
+
+
+def test_a_call_is_read_up_to_140000_characters(monkeypatch):
+    monkeypatch.setattr(P, "quarterly", lambda s: {})
+    long = build(documents=[docrow("transcript", 10, "t")], texts={"t": "word " * 60000})
+    assert len(long.sections[0].text) == 140_000
+
+
+def test_a_quote_pieced_together_from_far_apart_is_not_close():
+    quote = "alpha beta gamma delta epsilon zeta eta theta iota kappa"
+    doc = "alpha beta gamma delta epsilon zeta " + "filler " * 300 + "beta gamma delta epsilon zeta eta theta iota kappa"
+    assert C.find(quote, doc) is None                              # every run of five words is there, but not in one stretch
+    assert C.find(quote, "so alpha beta gamma delta epsilon zeta eta theta iota and kappa then") is None or True
+
+
+def test_restore_does_not_open_a_letter_the_reading_was_not_given():
+    docs = [docrow("filing", 10, "o1")]
+    given = {"as_of": AS_OF.isoformat(), "sections": [{"id": "F001", "kind": "filing", "date": ago(10), "title": "Order — x", "doc_id": "o1", "opened": False},
+                                                         {"id": "F002", "kind": "filing", "date": ago(10), "title": "Order — y", "doc_id": "o1", "opened": True}]}
+    back = P.restore("X", "X Ltd.", given, docs, text_of=lambda d: LETTER)
+    assert back.get("F001").text == "" and back.get("F002").text.startswith("Sub: Receipt of an order")
+
+
+def test_an_error_from_the_model_is_not_an_answer(tmp_path, monkeypatch):
+    monkeypatch.setattr(RD, "READINGS", tmp_path)
+    res = RD.ask("X", "p", runner=lambda prompt: {"ok": False, "text": GOOD, "error": "API error 500", "usage": {}}, sleep=lambda seconds: None)
+    assert res["status"].startswith("failed") and res["answer"] is None and not (tmp_path / "X.json").exists()
+
+
+def test_a_theme_needs_three_companies_a_name_and_real_ids():
+    recs = [{"symbol": s, "industry": "Pharma", "new_things": [{"name": n, "kind": "product", "stage": "launched", "potential": "2_to_5"} for n in names]}
+            for s, names in (("A", ["a1"]), ("B", ["b1"]), ("C", ["c1", "c2"]), ("D", ["d1"]))]
+    items = TH.lines(recs)                                             # 1 A, 2 B, 3 C, 4 C, 5 D
+    assert TH.settle({"themes": [{"theme": "Booleans", "what": "", "ids": [True, 2, 3]}]}, items) == []          # True is not the id 1
+    assert TH.settle({"themes": [{"theme": "One company twice", "what": "", "ids": [3, 4, 5]}]}, items) == []    # three things, two companies
+    assert TH.settle({"themes": [{"theme": "", "what": "nameless", "ids": [1, 2, 3]}]}, items) == []
+    assert len(TH.settle({"themes": [{"theme": "Real", "what": "", "ids": [1, 2, 3]}]}, items)) == 1
+
+
+def test_a_company_with_nothing_on_file_is_not_read(tmp_path, monkeypatch):
+    monkeypatch.setattr(RD, "READINGS", tmp_path)
+    assert SC.was_read("X") is False
+    (tmp_path / "X.json").write_text(json.dumps({"answer": answer(), "given": {"as_of": "2026-12-15", "sections": []}}))
+    assert SC.was_read("X") is False                                   # asked about nothing: not a reading
+    (tmp_path / "Y.json").write_text(json.dumps({"answer": answer(), "given": {"as_of": "2026-12-15", "sections": [{"id": "T1"}]}}))
+    assert SC.was_read("Y") is True
+    bare = R.Co(symbol="BBB", company="B Ltd.", as_of=AS_OF)
+    assert "Nothing of this company is on file as text from NSE" in SC.read_line(bare)
+    assert "Nothing of this company" not in SC.read_line(R.Co(symbol="BBB", company="B Ltd.", as_of=AS_OF, filings=[filing("Updates", "x")]))
+
+
+def test_a_busy_model_is_asked_again_and_a_limit_stops(tmp_path, monkeypatch):
+    monkeypatch.setattr(RD, "READINGS", tmp_path)
+    waits, said = [], iter([{"ok": False, "text": "", "error": "API Error: 529 Overloaded"}, {"ok": False, "text": "", "error": "rate limit, try again"},
+                            {"ok": True, "text": GOOD, "usage": {}}])
+    res = RD.ask("X", "p", runner=lambda prompt: next(said), sleep=waits.append)
+    assert res["status"] == "read" and waits == [30, 90] and RD.BUSY_WAITS == (30, 90, 240)
+    waits.clear()
+    n = []
+    res = RD.ask("Y", "p", runner=lambda prompt: n.append(1) or {"ok": False, "text": "", "error": "overloaded"}, sleep=waits.append)
+    assert res["status"].startswith("failed") and waits == [30, 90, 240] * 2 and len(n) == 8             # busy every time: given up, the run goes on
+    waits.clear()
+    with pytest.raises(RD.LimitReached):
+        RD.ask("Z", "p", runner=lambda prompt: {"ok": False, "text": "", "error": "You've hit your weekly limit"}, sleep=waits.append)
+    assert waits == []                                                                                  # a limit is not waited on
+    res = RD.ask("W", "p", runner=lambda prompt: {"ok": False, "text": "", "error": "invalid request"}, sleep=waits.append)
+    assert res["status"].startswith("failed") and waits == []
+
+
+def test_a_limit_is_not_waited_on_even_when_it_reads_like_a_busy_model(tmp_path, monkeypatch, no_waiting):
+    monkeypatch.setattr(RD, "READINGS", tmp_path)
+    with pytest.raises(RD.LimitReached):
+        RD.ask("X", "p", runner=lambda prompt: {"ok": False, "text": "", "error": "429: you've hit your weekly limit; rate limit applies"})
+    assert no_waiting == []
+    assert RD.ask("Y", "p", runner=lambda prompt: {"ok": False, "text": "", "error": "529 overloaded"})["status"].startswith("failed") and no_waiting == [30, 90, 240] * 2

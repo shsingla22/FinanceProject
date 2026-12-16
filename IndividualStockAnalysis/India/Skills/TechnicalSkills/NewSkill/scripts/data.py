@@ -5,7 +5,8 @@ data.py — what the skill reads, and where it is.
   listing dates         PriceVolume/NiftyTotalMarket/_listings.csv
   exchange filings      ExchangeFilings/Universe/_filings.csv.gz, _documents.csv and text/ (fetch_filings.py)
   earnings and charts   the latest scans of the EarningsGrowth and ChartPattern skills, as they wrote them
-  what was read         this skill's own store of the sentences it counted (extract.py), kept with the results
+  the readings          what the reading model found for each company (reader.py), kept with the results
+  management            the ManagementChange skill's last run
 """
 from __future__ import annotations
 
@@ -24,14 +25,9 @@ OUT = ANALYSIS / "NewSkillAnalysis"
 EARNINGS = ANALYSIS / "EarningsGrowthAnalysis" / "earnings_latest.json.gz"
 CHARTS = ANALYSIS / "ChartPatternAnalysis" / "chart_pattern_latest.json.gz"
 SEATS = ANALYSIS / "ManagementChangeAnalysis" / "_seat_changes.csv"
-EVIDENCE = OUT / "_evidence.csv.gz"
-READ = OUT / "_documents_read.csv"
 MOVES = OUT / "_seat_moves.csv"
 
-EVIDENCE_FIELDS = ["symbol", "kind", "date", "id", "topic", "planned", "percent", "sentence"]
 MOVE_FIELDS = ["symbol", "date", "id", "source", "move", "seat", "name", "role", "succession", "quote"]
-READ_FIELDS = ["symbol", "kind", "date", "id", "sentences", "product", "share", "shortage", "price", "technology",
-               "subject"]
 
 
 def rows(path: Path) -> list[dict]:
@@ -114,6 +110,30 @@ def scan_of(path: Path) -> tuple[dict[str, dict], dict]:
     with gzip.open(path, "rt", encoding="utf-8") as f:
         d = json.load(f)
     return {c["symbol"]: c for c in d.pop("companies")}, d
+
+
+MGMT = ANALYSIS / "ManagementChangeAnalysis"
+
+
+def management_skill() -> dict:
+    """The ManagementChange skill's last run, as this skill uses it: {"covered": the companies it follows,
+    "seats": {symbol: its CEO/MD and CFO changes}, "ownership": {symbol: the ownership changes it kept},
+    "meta": its run's dates}. Empty when that skill has not been run."""
+    run = MGMT / "management_change_latest.json"
+    if not run.exists():
+        return {"covered": set(), "seats": {}, "ownership": {}, "meta": {}}
+    with open(run, encoding="utf-8") as f:
+        d = json.load(f)
+    keep = lambda r, ks: {k: r.get(k, "") for k in ks}                                   # noqa: E731
+    seats_ = by_symbol([keep(r, ("symbol", "group", "seat", "designation", "outgoing", "outgoing_reason", "incoming", "incoming_effective",
+                                  "incoming_from", "interim", "status", "announced_on", "quote")) for r in rows(MGMT / "_seat_changes.csv")])
+    own = by_symbol([keep(r, ("symbol", "verdict", "status", "what_happened", "outgoing_owner", "incoming_owner", "mode",
+                               "incoming_final_pct", "announced_on", "quote"))
+                     for r in rows(MGMT / "_ownership_changes.csv") if r.get("kept") == "True" and not r.get("left_out_of_report")])
+    m = d.get("meta", {})
+    return {"covered": {c["symbol"] for c in d.get("companies", [])}, "seats": seats_, "ownership": own,
+            "meta": {"run_date": m.get("run_date"), "window_from": m.get("window_from"), "window_to": m.get("window_to"),
+                     "universe": m.get("universe")}}
 
 
 def seats() -> list[dict]:

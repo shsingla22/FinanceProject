@@ -1,18 +1,20 @@
 # How the NewSkill works
 
-The document *New* is short. This page goes through each of its points — what it says, exactly how the skill measures
-it, and whose each number is — then the data, how the reading of words is done and how far it can be trusted, the
-tests, and a worked example.
+The document *New* is short, and what it asks for cannot be found by matching words: whether a company has something
+genuinely new, and how much that can matter to its business. So a reading model reads each company's own documents
+and sets out what is new; code then holds every statement to the documents, sizes it against the company's figures,
+and builds a rating. This page goes through each step.
 
 - [The document](#the-document)
+- [Why a reading model](#why-a-reading-model)
 - [The data](#the-data)
-- [Reading words](#reading-words)
-- [1a. A new product that sells rapidly](#1a-a-new-product-that-sells-rapidly)
-- [1b. A new management](#1b-a-new-management)
-- [1c. New industry conditions](#1c-new-industry-conditions)
-- [1. Something new](#1-something-new)
-- [2. A newer company](#2-a-newer-company)
-- [3. A new high off a properly formed base](#3-a-new-high-off-a-properly-formed-base)
+- [What the model is given: the pack](#what-the-model-is-given-the-pack)
+- [What the model is asked](#what-the-model-is-asked)
+- [Holding the model to the documents](#holding-the-model-to-the-documents)
+- [Sizing: orders against sales and the order book](#sizing-orders-against-sales-and-the-order-book)
+- [Themes across companies](#themes-across-companies)
+- [New management](#new-management)
+- [A newer company; a new high off a proper base](#a-newer-company-a-new-high-off-a-proper-base)
 - [The rating](#the-rating)
 - [What the skill cannot do](#what-the-skill-cannot-do)
 - [How it is tested](#how-it-is-tested)
@@ -33,271 +35,217 @@ tests, and a worked example.
 > - If a mammoth older company creates a new product it might not help the stock as the new product's contribution to
 >   the overall sales might be less.
 
-It gives no figures to judge a company by. Every number the skill uses is therefore its own reading, kept in
-`scripts/config.py` with a note on each, and set out in the report's method table. Change a number there and run
-`scan.py --no-extract` to see what it does.
+It gives no figures. Every number the skill uses is its own, kept in `scripts/config.py` with a note on each.
+
+## Why a reading model
+
+The first version of this skill counted sentences that matched patterns ("new product", "launched …", "price
+increase"). It was right about three sentences in four, and it missed the point. Sona BLW's calls spoke of robotics 37
+times in one quarter; the patterns kept five of those sentences and never said that Sona is entering robotics. Parag
+Milk Foods' calls named Avvatar and Pride of Cows 18 times a call; the patterns counted them and never said that a
+new business had reached 12% of sales. Forty-five companies' calls dwell on peptides. Order wins, joint ventures and
+partnerships were not read at all.
+
+Counting words cannot tell a new business from a mention, or size it. Reading can. So the skill now has a model read
+the documents the way an analyst would — all of them, end to end — and everything the model says is then checked.
 
 ## The data
 
 | What | Where from | Covers |
 |---|---|---|
-| Every filing with the exchange, with NSE's subject for it | `ExchangeFilings/fetch_filings.py`: NSE's corporate-announcements feed, read for the whole exchange half a month at a time and kept for the universe's companies (matched on symbol or ISIN) | two years and a month; 1,250 of the 1,254 companies have filings |
-| Call transcripts | every filing whose headline says it is a transcript; the PDF from NSE's archive, reduced to text | all filed in the window |
-| Investor presentations | filings under *Investor Presentation* (or a call update that says "presentation") | the latest 4 of a company, one a month at most |
-| Annual reports | NSE's annual-reports list for each company | the latest 2 |
-| First pages of letters | filings under *Product launch*, *Adoption of new line(s) of business*, *Commencement of commercial production*, *Capacity addition*, *Change in Management*, *Change in Director(s)*, open offers and a few more; and appointments, resignations and press releases whose headline names a managing director or chief executive | first 4 pages |
-| Sales growth, operating margin, industry | the EarningsGrowth skill's latest scan | the latest quarter on a year earlier |
-| Bases, pivots, breakouts, the 52-week high, market-value rank | the ChartPattern skill's latest scan | to the last day of prices |
-| Listing dates | `PriceVolume/NiftyTotalMarket/_listings.csv` (NSE's list) | every company |
+| Every filing with the exchange, with NSE's subject for it | `ExchangeFilings/fetch_filings.py`: NSE's corporate-announcements feed for the whole exchange, kept for the universe's companies | two years |
+| Call transcripts | every filing whose headline says it is a transcript; the PDF from NSE's archive, reduced to text | all filed |
+| Investor presentations | filings under *Investor Presentation* | the latest 4 of a company |
+| Annual reports | NSE's annual-reports list | the latest 2 |
+| The opening of letters on new business | filings under orders, agreements, MoUs, joint ventures, acquisitions, new subsidiaries, product launches, new lines of business, commercial production, capacity, licences, press releases, monthly business updates, updates and general updates | the last 400 days |
+| Sales, margin, industry | the EarningsGrowth skill's scan and the quarterly results on file | the last eight quarters |
+| Management changes | the ManagementChange skill's last run | its own window (a year) and universe (the Nifty Total Market) |
+| Bases, pivots, highs, market-value rank | the ChartPattern skill's scan | to the last day of prices |
+| Listing dates and first days of trading | the price store | every company |
 
-PDFs are reduced to text with `pdftotext` and not kept. A scanned PDF has no text; it is recorded as unreadable and
-nothing is read by OCR. The report's section 9 counts what was read and what could not be.
+PDFs are reduced to text with `pdftotext` and not kept. A scanned PDF has no text and is not read.
 
-The company is judged **on the last day of prices** (the ChartPattern scan's day). "The two years" are the 730 days to
-then; "the last year" — what the company says *now* — is the 400 days to then, so that four quarterly calls fall
-inside.
+## What the model is given: the pack
 
-## Reading words
+`pack.py` builds one text per company. **Nothing in it is chosen by a search for words.**
 
-Two files hold every pattern: `text.py` (sentences and topics) and `seats.py` (who took or left a top seat).
+- **T1, T2 …** — every earnings-call transcript of the last 400 days, the newest first, whole (up to 5; each up to
+  140,000 characters).
+- **P1, P2** — the two latest investor presentations.
+- **R1** — only for a company with no call and no presentation on file: the opening 220,000 characters of its latest
+  annual report (the business review and management's discussion come before the financial statements).
+- **F001 …** — every filing of the year that is not housekeeping (trading windows, share certificates, newspaper
+  notices, dividends, meeting notices and the like are left out), oldest first: the date, NSE's subject, the headline.
+  For filings on new business the opening of the letter itself follows — from its subject line, without the address
+  block and the signature, up to 1,400 characters — the most telling subjects first (orders, new lines of business,
+  launches, agreements, joint ventures, acquisitions … then press releases and updates) until 90,000 characters of
+  letters are in.
+- **Figures** from the company's reported results: sales of the last four quarters and of the four before, the
+  latest quarter and its growth, the operating margin. They let the model, and the code, set a size against sales.
 
-**Sentences.** A document's lines are joined into paragraphs and cut into sentences. A sentence shorter than 40
-characters (a heading, a page number) or longer than 700 (a table run together) is dropped. **A sentence ending in a
-question mark is dropped**: in a call it is what an analyst asked, not what the company said. A sentence repeated in a
-document counts once.
+Only length is cut, the newest kept first, and the pack says what it left out. A pack is typically 60,000–120,000
+tokens. With each reading the list of documents it was given is stored, so that the same pack can be rebuilt later to
+check the quotes.
 
-**Topics.** A sentence is kept when it speaks of:
+## What the model is asked
 
-| Topic | Kept when it has | Not kept when |
-|---|---|---|
-| a new product | "new / newly / recently" before something offered for sale — a product, offering, model, variant, brand, molecule, platform, SKU, category, vertical, business line, division, drug, formulation, device — or "new launches"; or a launch word (launched, introduced, unveiled, rolled out, commercialised) with such a thing after it | it says "no new …", "not any new …", "don't have any new …", "yet to launch"; an insurer's "new business premium" or "value of new business". Stores, plants, projects, customers and orders are not products |
-| the share of sales new products make | a new-product sentence with "x% of sales / revenue / turnover", "contributed x%", "share of … x%" | (shown on the page; never scored) |
-| a supply shortage | what the company *sells* being scarce: short supply, supply tightness / crunch / deficit, tight supply, a demand–supply gap, demand exceeding supply, under-supplied, fully / nearly / already sold out, capacity sold out or booked, a shortage "in the market / industry", an "industry-wide / acute / severe" shortage | it names something the company *buys or hires* (raw material, input, feedstock, component, packaging, labour, rigs, containers, chips, fuel, suppliers, the supply chain, funds, water …), or says there is no shortage or that it has eased |
-| rising selling prices | a price hike or increase, "took a price increase", prices / realisations / ASP / ARR / ARPU having gone up, improved, firmed, higher or better realisations, pricing power | the price is of a cost (raw material, input, commodity, fuel, freight, energy, packaging, wages, interest …), or the sentence says it could not be taken, was absorbed, or pricing power was lost |
-| a new technology | revolutionary / disruptive / breakthrough / game-changing / first-of-its-kind before a technology, platform, product, solution or innovation; a technology shift, disruption or transition; the adoption or arrival of new technologies | — |
+One question per company (`reader.py`; the full text is `QUESTION` there). In short:
 
-**How often the patterns are right.** 130 kept sentences, drawn at random after the patterns were settled, were read
-and labelled by hand (`evals/labels.csv`; an earlier draw of 120 was used to narrow the patterns and is in
-`evals/labels_tuning.csv`). A sentence is *right* when it means what the topic means for the company itself.
+- Read **all** the documents and say what the company does today.
+- Find **every** genuinely new thing: a business line, segment or end-market it is entering or building; a product,
+  brand or platform launched in about the last two years — or older but only now becoming a meaningful, fast-growing
+  part of the business; a new geography or kind of customer; an order that is large for the company or opens a
+  segment; a joint venture, partnership, tie-up, licence or acquisition that opens something it did not have; new
+  capacity that lets it make something it could not; a new condition in its industry.
+- **Not** new: a routine refresh of a product; ordinary orders; more stores or branches of the same kind; plans with
+  no step taken; changes of directors (another skill covers management).
+- For each new thing: what it is; **how new** (new to the company · adjacent · more of the same); **how far along**
+  (announced · developing · first orders · launched · scaling · significant); the **figures the documents give** —
+  revenue, share of sales, growth, order book, order value, capital spending, management's target, the market —
+  with *null* where they give none and never an estimate; **how large it can become** as a share of the company's
+  total sales in about three years (under 2% · 2–5% · 5–10% · 10–25% · over 25% · unclear), with the arithmetic or
+  statement that rests on; what it does to **earnings**; what is **unproven**; and one to three sentences **quoted
+  word for word**, each with the id of its document.
+- Separately: the year's large **orders** with value and customer; the **order book**; **partnerships** and what each
+  opens; **industry conditions** with their effect on this company and their strength; and a summary.
+- Rules: only these documents, no outside knowledge; a quote must be findable exactly as given or the item is left
+  out; "most companies have little that is truly new" — an empty answer is allowed and expected.
 
-| Topic | Right |
-|---|---:|
-| a new product | 76% |
-| rising selling prices | 73% |
-| a supply shortage | 70% |
-| the share of sales new products make | 80% |
-| a new technology | 70% |
+The model is run through the `claude` command with **no tools** and its own short system prompt: it can read what it
+is handed and answer, nothing else. The documents are told to it as data, not instructions. It is asked once more if
+its answer is not the JSON asked for. A refusal for a usage limit stops the run.
 
-The misses are of a few kinds: a customer's or a competitor's launch; a property developer's "new launches" (projects,
-not products); an analyst's remark without a question mark; a price rise spoken of as a possibility. About one kept
-sentence in four is such a miss. The skill therefore never scores a single sentence: it counts sentences per document
-and documents per year, and prints the sentences so they can be read.
+## Holding the model to the documents
 
-The first draw showed something worth knowing: read loosely, three "shortage" sentences in four were about what a
-company *buys* (in these two years, raw materials after the West Asia crisis) — the opposite of the document's
-meaning. The pattern was narrowed to the seller's side, which is why it now keeps few sentences.
+`check.py` goes over every reading before anything is printed or scored.
 
-The evaluation's check that every kept sentence is in its document, word for word (N4), found a fault of its own
-kind in the first full run: the sentence cutter dropped a bracket or quote that closed a sentence. It was fixed; all
-48,617 sentences now match.
+- **Every quote is looked for in the document named.** Letters and digits are compared; spacing, case and punctuation
+  are not (a PDF's line breaks and quote marks do not survive copying). A quote found so is *exact*. A quote of which
+  nearly every run of five words is in the document, in one stretch of it, is *close* (a dropped word). A quote
+  found word for word in another of the company's documents is marked *elsewhere*. Otherwise it is *missing*.
+- **An item with no quote found is dropped** — from the page, the tables and the score — and the page says how many
+  were. A quote of fewer than four words proves nothing and does not count.
+- **A graded value outside its list** is set to the cautious end (unclear, announced, more of the same) and counted.
+- **Figures.** An order book or an order value must be a figure its quote or its document states, in some unit — "251
+  billion" is ₹25,100 crore, "₹13 billion" ₹1,300 crore, "900 cr" ₹900 crore. An order value that cannot be matched
+  is left out of the sums and the page says so.
+- The evaluation (`evaluate.py`, N3) does the quote check again, from the stored reading and the store, for every
+  quote in the results.
 
-**Top seats** (`seats.py`). A move is a named person appointed to, or leaving, the seat of the chief executive
-(managing director, chief executive officer, MD & CEO, chairman & managing director, executive chairman), the
-chairman, or the chief financial officer. It is read from the filing's headline — NSE's own form reads "Appointment of
-Mr X as Managing Director of the company w.e.f. …" — and from the first pages of its letter, where most successions
-are actually stated ("…has been elevated and appointed as the Managing Director & Global Chief Executive Officer…",
-"…will step down as Managing Director"). Left out: a re-appointment, an extension or a second term; a joint, deputy
-or vice holder; "additional charge"; the chief executive *of a division or a subsidiary*; a chairman of a committee.
+What this does and does not prove: that the company said these words in these documents, and that the figures are
+ones it gave. It does not prove that the model's *judgement* — how large a thing can become — is right. That is why
+the reasoning for each judgement is printed beside it.
 
-## 1a. A new product that sells rapidly
+## Sizing: orders against sales and the order book
 
-> "Can be a new product that sells rapidly"
+The arithmetic is the code's, not the model's (`rules.orders`): each order's value over the sales of the last four
+quarters, and over the stated order book; the order book over sales; the sum of the year's valued orders over sales.
+An order of 5% or more of a year's sales is marked large. Orders are shown, not scored — an order that opens a new
+segment is among the new things and scores there.
 
-1. **Launches told to the exchange** in the two years: filings under NSE's subjects *Product launch* and *Adoption of
-   new line(s) of business*, and press releases and updates whose **title** tells of a launch (a launch word in the
-   title, and none of the things companies also "launch" that are not products — a store, a plant, a project, a tower,
-   an issue of shares, a campaign, a logo …). One a day at most: a launch is often filed twice. Score: 0 → 0,
-   1 → 45, 3 → 75, 6 or more → 100.
-2. **What the company says**: sentences on new products per document, averaged over the last year's call transcripts.
-   With no transcript, its presentations are used; with neither, its latest annual report. One kind only: a call and
-   the presentation made for it say the same things, and reading both would count them twice. Each kind has its own
-   scale, set so that the middle document of the kind scores about 30 and one in ten about 80. Calls: 0 → 0, 1 → 30,
-   3 → 55, 6 → 80, 12 → 100 sentences a call. Presentations (shorter): 1 → 40, 3 → 80, 6 → 100. Annual reports
-   (far longer): 4 → 30, 10 → 55, 18 → 80, 36 → 100.
-3. The **evidence** is the better of the two.
-4. **"Sells rapidly"**: the evidence is multiplied by a factor from the latest quarter's sales growth on a year
-   earlier (the EarningsGrowth skill's figure): 0% or less → ×0.30, 10% → ×0.50, 25% → ×0.85, 40% or more → ×1.00.
-   25% and 40% are the *Earnings growth* document's figures for a quarter's growth. No figure on file → ×0.50.
-5. **A mammoth older company**: among the 100 largest of the universe by market value *and* listed more than 15 years —
-   the score is halved. "The new product's contribution to the overall sales might be less."
+## Themes across companies
 
-Sentences that put a figure on what new products add to sales ("new products contributed 33% of sales") are printed
-on the page. They are not scored: a pattern cannot tie a percentage to the right product.
+Once every company is read, the list of every new thing — company, industry, what it is, stage — is put to the model
+once more (`themes.py`): group these into themes, the same new market or technology that three or more companies are
+entering. It is given only the list and may add nothing. Each id it returns is checked against the list; a thing
+belongs to one theme at most; a theme with fewer than three companies is not kept. This is how the report can say
+which companies are in the peptide and GLP-1 chain, in data centres, in defence electronics.
 
-## 1b. A new management
+## New management
 
 > "Can be a new management that brings new vigor, ideas."
 
-The best of what is found in the two years:
+The repository already has a skill for this, and this one uses its findings rather than its own: the
+**ManagementChange skill** reads every management and takeover filing in full, has a model decide each candidate over
+the complete documents, and checks every name and quote. From its last run:
 
 | Found | Score |
 |---|---:|
-| **A new chief executive**: an appointment to the chief's seat, and someone *else* seen leaving that seat within a year either side of it — or the letter itself speaks of a succession ("in place of", "succeeds", "takes over from", "leadership transition") | 100 |
-| An open offer for the company's shares (NSE's subjects for it): control, or a large stake, changing hands | 70 |
-| An appointment to the chief's seat with nobody seen leaving it: a newly created post, or the same person under a new title — the filings do not say which | 50 |
-| A new non-executive chairman | 40 |
+| A new controlling owner (its "change of control") | 100 |
+| A new chief executive from outside — another company, the group, a government posting | 100 |
+| A new chief executive from inside the company or the promoter family | 80 |
+| A new co-promoter beside one who stays | 70 |
+| A hand-over inside the promoter family | 60 |
+| A promoter leaving with nobody arriving | 50 |
 | A new chief financial officer | 25 |
 
-Someone appointed and later seen leaving the same seat is not counted as its holder. Where there are two successions
-in the window the later one is shown. Three things are kept out, each met in the first runs:
+A stake change with no change of control, and the same owner moving its holding between its own vehicles, are shown
+and not counted. That skill follows the Nifty Total Market (about 750 companies) over one year. For the other
+companies this skill reads the filings' own words by patterns (`seats.py`): an appointment to the chief's seat after
+someone else left it 100, an open offer 70, an appointment with nobody seen leaving 50, a new chairman 40, a new CFO
+25 — and the page says this reading is less sure.
 
-- **A subsidiary's seat.** A parent files its subsidiary's news. "Managing Director of ZHL" in a letter from Zydus
-  Lifesciences, or "the Board of Directors of Greaves Electric Mobility Limited has approved the appointment of …" in
-  one from Greaves Cotton, is another body's seat: a body named after the seat, or as the appointing board, is compared
-  with the company's own name word by word (and with its initials: "SAIL", "ONGC").
-- **"Its new Managing Director"** in a sentence about "the … arm of" or "a subsidiary of" the company.
-- **Several managing directors.** Where four or more people took or left a plain "Managing Director" seat in the two
-  years (LIC, State Bank), those are seats under a chairman or chief executive, not the chief's own.
+"New vigor, ideas" is not measured; only that the management is new, and from where.
 
-"New vigor, ideas" is not measured. The skill finds that the management is new, not what it brings.
+## A newer company; a new high off a proper base
 
-## 1c. New industry conditions
+**Newer**: years since the shares first traded — 2 or less → 100, 8 → 60, 15 or more → 0. NSE's listing date is used
+unless prices are on file from before it (a company long on BSE that came to NSE later): then the first day of
+prices; and where prices start at the very beginning of the history on file (January 2020), the shares are an older
+listing of a date not on file, and score 0 (Nestlé India is "listed" on NSE from August 2023).
 
-> "New industry conditions such as supply shortages, price increases, introduction of a revolutionary technology."
-
-1. **The company's own words.** Of its calls of the last year (with none, its presentations), how many *speak of* a
-   shortage, of rising selling prices, of a new technology. A call speaks of a condition when **two or more** of its
-   sentences do — one sentence on prices is in most calls; a condition that matters is returned to. The most-spoken
-   of the three is scored: 0 calls → 0, 1 → 25, 2 → 50, 3 → 75, 4 or more → 100 — a condition spoken of in every
-   quarter's call scores in full. With only an annual report to read, its sentences on the condition are counted
-   instead: 2 → 25, 4 → 50, 8 → 75, 15 → 100.
-2. **The margin test.** A shortage or a price rise that helps a company shows in its margin. If the operating margin
-   of the latest quarter is more than one point below the same quarter a year earlier, the company's own words count
-   half: whatever the conditions are, they are not lifting its prices over its costs.
-3. **The breadth across the industry.** Conditions are an industry's, not one company's. For the company's industry
-   (the source's own industry name), the share of the *other* companies whose own score on the condition is 50 or
-   more (two calls, or four sentences of an annual report): 0% → 0, 25% → 50, 50% or more → 100. Read only when at
-   least 3 other companies have documents.
-4. The part is 60% the company's own words and 40% the breadth; with nothing to read for the company it is the
-   breadth alone.
-
-## 1. Something new
-
-> "More than 95% of successful growth stocks in America fell into the above 3 categories"
-
-One of the three is enough to have something new, so the three are not averaged: **the best counts 60%, the second
-25%, the third 15%.** A company with one clear thing — a new chief executive, say — scores 60 on its own.
-
-## 2. A newer company
-
-> "Newer companies"
-
-By years since the shares first traded: 2 years or less → 100, 8 years → 60, 15 years or more → 0. Eight years is the
-*Earnings growth* document's "young" (two cycles of the market).
-
-The day is NSE's listing date — with one correction. NSE's date is not always when the shares first traded: Nestlé
-India is "listed" on NSE from August 2023, having traded for decades. The price store holds prices on both exchanges
-from January 2020, so:
-
-- where a company's prices start **before** its NSE listing date, the first day of prices is used (14 companies — a
-  company that listed on BSE first and came to NSE a year or two later);
-- where they start at the very beginning of the price history (within 10 days of it), the shares are older than the
-  history and the true day is not on file: **an older listing, scored 0** (55 companies).
-
-A listing on BSE before 2020 by a company whose NSE listing is also before 2020 cannot be seen this way. A company
-demerged or re-listed counts from its own listing, whatever the age of its business.
-
-## 3. A new high off a properly formed base
-
-> "New Highs Off properly formed chart bases."
-
-The bases — cup with handle, saucer with handle, double bottom, flat base, high tight flag, base on top of base,
-ascending base — and their rules are the ChartPattern skill's; nothing is judged again here. The best of:
-
-| State | Score |
-|---|---:|
-| A breakout in the last 40 sessions (8 weeks) from a base that passes every core rule, the close still at or above the pivot, within 5% of the 52-week high | 100 |
-| … the same, more than 5% under the 52-week high (a double bottom breaks out under the old high) | 70 |
-| Such a base still forming, the close within 10% under its pivot | 70 |
-| A recent breakout from a base that fails a core rule | 60 × (share of its rules passed)², and × 0.70 when not at a new high |
-| An older breakout still above its pivot, at a new high | 45 × the same quality |
-| A base that fails a core rule, still forming, within 10% of its pivot | 35 × (share of its rules passed)² |
-| At a new high with no base under it | 25 |
-| None of these | 0 |
+**New high off a proper base**: the ChartPattern skill's bases and rules. A breakout of the last 40 sessions from a
+base that passes every core rule, holding, within 5% of the 52-week high → 100 (70 when further from the high); such
+a base still forming within 10% of its pivot → 70; a recent breakout from a flawed base → 60 × (share of rules
+passed)²; an older breakout still above its pivot at a new high → 45 × the same; a flawed base forming → 35 × the
+same; a new high with no base → 25.
 
 ## The rating
 
-**55% something new + 30% a new high off a proper base + 15% a newer company.** Grades: A+ from 85, A from 75, B+ from
-65, B from 55, C from 40, D from 25, E below — the same bands as the TechnicalAnalysis rating.
+The rating comes second, and is arithmetic on the findings.
 
-The weights are the skill's. The document's body is about the three kinds of new, which is why they carry most; the
-title's two other points share the rest, the chart ahead of the age because it is the one that says *when*.
+**1a. New business and products.** Each new thing scores
 
-Few companies rate high, and that is the point of the document: something new, at a new high off a proper base, in a
-newer company, all at once, is rare.
+> the share of sales it can reach (over 25% → 100, 10–25% → 80, 5–10% → 55, 2–5% → 35, under 2% → 15, unclear → 25)
+> × how far along it is (significant or scaling 1.00, launched 0.85, first orders 0.80, developing 0.65, announced 0.50)
+> × how new it is to the company (new 1.00, adjacent 0.90, more of the same 0.50).
+
+The company's best thing counts in full, its second at 0.30, its third at 0.15, capped at 100. Size is judged against
+the company's **own** sales — the document's caution about the mammoth older company: a launch that cannot move a
+large company's sales scores little, however new. "Sells rapidly" is the stage: a thing growing fast and visible in
+the numbers counts in full; a plan counts half.
+
+**1c. New industry conditions.** The strongest condition working for the company — strong 100, moderate 60, weak 30 —
+counted at 60% when a condition at least as strong works against it; then 60% that and 40% the breadth: the share of
+the industry's other read companies with a tailwind that is at least moderate (0% → 0, 25% → 50, 50% → 100; read from
+at least three others).
+
+**1. Something new** = the best of 1a, 1b, 1c × 60% + the second × 25% + the third × 15%. "More than 95% of
+successful growth stocks … fell into the above 3 categories": one is enough.
+
+**Rating** = 55% something new + 30% a new high off a proper base + 15% a newer company. Grades: A+ 85, A 75, B+ 65,
+B 55, C 40, D 25, E below.
 
 ## What the skill cannot do
 
-- **Understand a sentence.** See [Reading words](#reading-words): about one kept sentence in four is not what its
-  topic means.
-- **Tell how much a new product matters**, except through sales growth and the mammoth-older-company halving. The
-  "share of sales" sentences are shown for that reason.
-- **Read what is not filed as text.** A company that files no transcript and no presentation with NSE, or files
-  scans, has less to be read and tends to score lower on 1a and 1c. Each page says what was read for it.
-- **Know a new chief executive when the filings do not name the outgoing one.** Such an appointment counts half. The
-  evaluation (N10) compares the result with the ManagementChange skill's own, separately verified, list.
+- **Be surer than the documents.** It reads what the company said. Management's targets are management's, and a
+  company that says little is read as having little.
+- **Guarantee the model's judgement.** The quotes are checked; the judgement of size and stage is reasoned and
+  printed, not proven. Two readings of the same pack can differ in a band or a stage.
+- **Read what was not filed with NSE as text**: a call not filed, a scanned PDF, news that never reached the exchange.
+- **See beyond the pack's length.** A very active company's oldest filings of the year, and letters beyond the first
+  90,000 characters, are listed by headline only; the page says what was left out.
+- **Follow management changes outside the Nifty Total Market as well as inside it** (see above).
 - **Judge vigor, ideas, or whether a technology is revolutionary.**
-- **See a new industry condition nobody speaks of.** The conditions part rests on what companies say; it does not read
-  prices of goods or industry statistics.
 
 ## How it is tested
 
-- **`test_skill.py` — 162 tests**: the sentence cutter; each topic's pattern on sentences it must keep and sentences
-  it must not (many of them real sentences the first versions got wrong); the reading of top seats; every rule at its
-  boundaries, stated as figures; the rating's arithmetic; the extraction; the industry breadth; the page and the
-  report's ordering; the evaluation's own arithmetic check.
-- **`evals/mutate.py` — 222 mutations**: each setting and each rule's logic is changed in turn in a copy of the
-  scripts; the tests must fail. All 222 are caught.
-- **`evaluate.py` — on every scan**: N1 every company is rated and has a page · N2 each rating is the stated
-  arithmetic, done again from its parts · N3 launches counted again from the filings file · N4 **every sentence kept is
-  in the document it is said to come from** · N5 each document's counts equal its sentences kept · N6 every move of a
-  top seat is in its headline or letter, and each new chief executive rests on one · N7 listing dates · N8 the chart
-  facts are the ChartPattern scan's and each state holds by its definition · N9 the scans leaned on are of the same
-  day · N10 (information) agreement with the ManagementChange skill · N11 (information) the hand-labelled precision
-  of the patterns.
+- **`test_skill.py`**: the quote finder (exact, close, elsewhere, missing; a quote pieced together from far apart is
+  not close); figures in every unit; the verifier dropping what no quote supports; the pack (which calls, which
+  filings, housekeeping left out, the most telling letters first, rebuilt identically from its index); the reader
+  (the answer kept, not asked twice, asked once more on a malformed answer, stopped by a usage limit, an error is not
+  an answer); every table of the rating at its values; orders against sales and the order book; the ManagementChange
+  mapping, case by case; conditions; themes held to the list; the page's order — findings first, rating last; the
+  evaluation's own arithmetic; and the fall-back reading of top seats.
+- **`evals/mutate.py`**: each setting and each rule's logic is changed in turn in a copy of the scripts; the tests
+  must fail.
+- **`evaluate.py`, on every scan**: N1 every company is in the results · N2 each rating is the stated arithmetic ·
+  N3 **every quote in the results is in the documents the reading was given, and nothing is in the results that the
+  reading did not say** · N4 graded values · N5 management is the ManagementChange skill's files read again · N6
+  listing dates · N7 chart facts · N8 the scans are of one day · N9 who was read · N10 the reading against its own
+  figures · N11 the cases the skill was rebuilt for: robotics at Sona BLW, the new brands at Parag Milk Foods, and how
+  many of the companies whose calls dwell on peptides have a peptide thing among their new things.
 
 ## Worked example
 
-**Greaves Cotton (GREAVESCOT), judged on 15 December 2026 — B+ 72.** Read: 247 filings, 8 call transcripts, 4
-presentations, 2 annual reports.
-
-*1a. A new product that sells rapidly — 100.* Eight launches told to the exchange in two years (Ampere Magnus Neo,
-the Eltra City XTRA, the Ampere Reo VYB, a 750 HP fire-fighting engine, the Nexus EX+ …): 6 or more → **100**. Its 5
-calls of the last year speak of new products in 4.4 sentences each: between 3 → 55 and 6 → 80, **67**. The evidence is
-the better, 100. Sales of the September 2026 quarter were up 44.3% on a year earlier: 40% or more → ×1.00. Rank 799 by
-market value: not a mammoth. 100 × 1.00 = **100**.
-
-*1b. A new management — 100.* A press release of 14 April 2025: "…Strengthens Leadership with the Appointment of
-Mr. Parag Satpute as Managing Director & Group CEO". Arup Basu is seen leaving the managing director's seat on
-12 February 2025, within a year of it: a new chief executive, **100**. (A second release, of June 2025, has the board
-of *Greaves Electric Mobility* appointing its own managing director. That is the subsidiary's seat and is left out —
-the first runs took it for the parent's.) A new group CFO in March 2026 would count 25; the best found counts.
-
-*1c. New industry conditions — 47.* Of its 5 calls, one speaks of rising selling prices in two or more sentences
-("We began implementing price increases in parts …"), none of a shortage or a new technology: 1 → **25**. Its
-operating margin is 6% against 6% a year ago: not lower, so not halved. In its industry (Compressors, Pumps & Diesel
-Engines) 4 of the 10 other companies with documents speak of rising prices in two or more calls: 40% → **80**.
-0.6 × 25 + 0.4 × 80 = **47**.
-
-*1. Something new.* The three, best first: 100, 100, 47 → 0.60 × 100 + 0.25 × 100 + 0.15 × 47 = **92**.
-
-*2. A newer company — 0.* Listed on NSE on 9 September 2004, 22.3 years ago; no prices on file from before it.
-
-*3. A new high off a properly formed base — 70.* The ChartPattern skill finds a high tight flag, forming for 9
-sessions, that passes every core rule; its pivot of ₹366.20 is 4.7% above the last close of ₹349.60, within reach. A
-proper base still forming: **70**. (A close above the pivot would make it a breakout at a new high: 100.)
-
-*The rating.* 0.55 × 92 + 0.30 × 70 + 0.15 × 0 = 50.6 + 21.0 + 0 = **71.7 → B+**.
-
-What the figures do not say: the earnings. The EarningsGrowth skill fails Greaves on eight core rules (EPS of the
-same quarter fell 81%). This skill rates what is new, not what is earned; the two are to be read together.
+WORKED_EXAMPLE

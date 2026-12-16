@@ -3,46 +3,47 @@ evaluate.py — check the last scan against the files it was made from, by other
 
     python3 evaluate.py          # writes NEW_EVAL.md and _eval.json beside the results; exit 1 on a hard failure
 
-  N1  every company of the universe is rated and has a page
+  N1  every company of the universe is in the results and has a page
   N2  each rating is the arithmetic the method states, done again from the record's parts
-  N3  the launches counted are in the filings file under the subjects and titles the method names
-  N4  every sentence kept as evidence is in the document it is said to come from
-  N5  each document's counts equal its sentences kept, and the "speaks of new products" figure is their average
-  N6  every move of a top seat is in the headline or the letter it is said to come from; each new chief executive
-      rests on such a move, with someone else leaving (or a succession by the letter)
-  N7  listing dates are the price store's; years listed are counted from them
-  N8  the chart facts are the ChartPattern scan's own, and each chart state holds by its definition
-  N9  the scans this one leans on are of the same day
-  N10 (information) the new chief executives against the ManagementChange skill's own list
-  N11 (information) how often the patterns are right: the sentences labelled by hand in evals/labels.csv
+  N3  every quote in the results is in the documents the reading was given (each stored reading is held to its
+      documents again, and every item the results carry must be one that survived)
+  N4  every graded value is one of the values allowed; the sizes set against sales are the figures divided
+  N5  management: for a company the ManagementChange skill follows, the result is that skill's files read again
+  N6  listing dates and first days of trading are the price store's
+  N7  the chart facts are the ChartPattern scan's own, and each chart state holds by its definition
+  N8  the scans leaned on are of the same day
+  N9  (information) how many companies were read, failed or not reached; readings older than their documents
+  N10 (information) the reading's own judgements against its own figures: a stated share of sales outside the band
+      it was graded into
+  N11 (information) the cases the skill was rebuilt for: robotics at Sona BLW, the new brands at Parag Milk Foods,
+      and the companies whose calls dwell on peptides
 """
 from __future__ import annotations
 
-import csv
+import datetime as dt
 import gzip
 import json
 import re
 import sys
-from pathlib import Path
 
+import check as C
 import config as K
 import data as D
+import pack as P
+import reader as RD
 import rules as R
-import seats as S
-import text as T
+import scan as SC
 
-LABELS = Path(__file__).resolve().parents[1] / "evals" / "labels.csv"
 TOL = 1e-6
+BANDS = {"under_2": (0, 2), "2_to_5": (2, 5), "5_to_10": (5, 10), "10_to_25": (10, 25), "over_25": (25, 1000)}
+PEPTIDE = re.compile(r"peptide|glp[- ]?1|semaglutide|tirzepatide|liraglutide", re.I)
+PEPTIDE_MENTIONS = 20          # a company's calls "dwell on" peptides at 20 mentions in the year
 
 
-def norm(s: str) -> str:
-    return re.sub(r"\s+", " ", s or "").strip()
-
-
-def load() -> tuple[dict, list[dict]]:
+def load() -> tuple[dict, list[dict], list[dict]]:
     with gzip.open(D.OUT / "new_latest.json.gz", "rt", encoding="utf-8") as f:
         d = json.load(f)
-    return d["meta"], d["companies"]
+    return d["meta"], d["companies"], d.get("themes", [])
 
 
 def n1(recs, universe) -> dict:
@@ -55,48 +56,65 @@ def n1(recs, universe) -> dict:
 def arithmetic(r: dict) -> list[str]:
     """What is wrong with one record's rating, done again from its parts."""
     out = []
-    three = sorted((r[k] or 0.0 for k in ("product", "management", "conditions")), reverse=True)
-    new = sum(v * w for v, w in zip(three, K.NEW_WEIGHTS))
-    if abs(new - r["new"]) > TOL:
-        out.append(f"something new {r['new']:.3f} is not {new:.3f}")
-    parts = {"new": new, "high": r["high"] or 0.0, "newer": r["newer"] or 0.0}
-    total = sum(parts[k] * w for k, _, w in K.WEIGHTS) / sum(w for _, _, w in K.WEIGHTS)
-    if abs(total - r["score"]) > TOL:
-        out.append(f"score {r['score']:.3f} is not {total:.3f}")
-    grade = next(g for floor, g in K.GRADES if total >= floor)
-    if grade != r["grade"]:
-        out.append(f"grade {r['grade']} is not {grade}")
-    # the product part: evidence × sells × the mammoth factor
-    said = 0.0 if r["said"] is None else r["said"]
-    ev = max(r["filed"], said)
-    sells = K.SELLS_UNKNOWN if r["sales_growth"] is None else R.scale(r["sales_growth"], K.SELLS)
-    prod = ev * sells * (K.MAMMOTH_FACTOR if r["mammoth_older"] else 1.0)
-    if abs(prod - (r["product"] or 0.0)) > TOL:
-        out.append(f"product {r['product']:.3f} is not {prod:.3f}")
-    if abs(R.scale(r["launches"], K.RATE_LAUNCHES) - r["filed"]) > TOL:
-        out.append("the launches' score is off its line")
+    # 1a: each new thing's points, and their sum
+    pts = []
+    for t in r["new_things"]:
+        p = K.POTENTIAL[t["potential"]] * K.STAGE[t["stage"]] * K.NEWNESS[t["newness"]]
+        if abs(p - t["points"]) > TOL:
+            out.append(f"the points of '{t['name'][:30]}' are {t['points']}, not {p}")
+        pts.append(p)
+    if pts != sorted(pts, reverse=True):
+        out.append("the new things are not in order of points")
+    business = None if not r["read"] else min(100.0, sum(p * w for p, w in zip(sorted(pts, reverse=True), K.ITEM_WEIGHTS)))
+    if (business is None) != (r["business"] is None) or (business is not None and abs(business - r["business"]) > TOL):
+        out.append(f"new business {r['business']} is not {business}")
+    # 1b
     want = float(K.RATE_MANAGEMENT[r["management_kind"]]) if r["management_kind"] else 0.0
     if abs(want - r["management"]) > TOL:
         out.append(f"management {r['management']} is not {want}")
     if r["management_kind"] and r["management_kind"] != max(r["management_found"], key=lambda k: K.RATE_MANAGEMENT[k]):
         out.append("the management kind is not the best found")
-    want = 0.0 if r["long_traded"] else R.scale(r["years_listed"], K.RATE_NEWER)
-    if (want is None) != (r["newer"] is None) or (want is not None and abs(want - r["newer"]) > TOL):
-        out.append("the newer-company score is off its line")
-    big = r["rank"] is not None and r["rank"] <= K.MAMMOTH_RANK and (r["long_traded"] or (r["years_listed"] is not None and r["years_listed"] > K.OLDER_YEARS))
-    if big != r["mammoth_older"]:
-        out.append("mammoth older is not rank and years")
-    # the conditions part
+    # 1c
     own = None
-    if r["condition_counts"] is not None:
-        own = R.scale(max(r["condition_counts"].values()), K.RATE_CONDITION_REPORT if r["condition_kind"] == "report" else K.RATE_CONDITION)
-        lower = r["opm"] is not None and r["opm_year_ago"] is not None and r["opm"] < r["opm_year_ago"] - K.MARGIN_TOLERANCE
-        own *= K.MARGIN_DROP_FACTOR if lower else 1.0
-    wide = R.scale(max(r["breadth"][t] for t in K.CONDITIONS), K.RATE_BREADTH) if r["breadth"] else None
+    if r["read"]:
+        order = {"strong": 3, "moderate": 2, "weak": 1}
+        tails = [c for c in r["industry_conditions"] if c["effect"] == "tailwind"]
+        heads = [c for c in r["industry_conditions"] if c["effect"] == "headwind"]
+        best = max((order[c["strength"]] for c in tails), default=0)
+        worst = max((order[c["strength"]] for c in heads), default=0)
+        own = float({3: K.TAILWIND["strong"], 2: K.TAILWIND["moderate"], 1: K.TAILWIND["weak"], 0: 0}[best])
+        if best and worst >= best:
+            own *= K.HEADWIND_FACTOR
+    wide = R.scale(r["breadth"]["share"], K.RATE_BREADTH) if r["breadth"] else None
     known = [(v, w) for v, w in ((own, K.CONDITION_WEIGHTS[0]), (wide, K.CONDITION_WEIGHTS[1])) if v is not None]
     cond = sum(v * w for v, w in known) / sum(w for _, w in known) if known else None
     if (cond is None) != (r["conditions"] is None) or (cond is not None and abs(cond - r["conditions"]) > TOL):
         out.append(f"conditions {r['conditions']} is not {cond}")
+    # the rating
+    three = sorted(((business or 0.0), r["management"] or 0.0, (cond or 0.0)), reverse=True)
+    new = sum(v * w for v, w in zip(three, K.NEW_WEIGHTS))
+    if abs(new - r["new"]) > TOL:
+        out.append(f"something new {r['new']:.3f} is not {new:.3f}")
+    want = 0.0 if r["long_traded"] else R.scale(r["years_listed"], K.RATE_NEWER)
+    if (want is None) != (r["newer"] is None) or (want is not None and abs(want - r["newer"]) > TOL):
+        out.append("the newer-company score is off its line")
+    parts = {"new": new, "high": r["high"] or 0.0, "newer": r["newer"] or 0.0}
+    total = sum(parts[k] * w for k, _, w in K.WEIGHTS) / sum(w for _, _, w in K.WEIGHTS)
+    if abs(total - r["score"]) > TOL:
+        out.append(f"score {r['score']:.3f} is not {total:.3f}")
+    if next(g for floor, g in K.GRADES if total >= floor) != r["grade"]:
+        out.append(f"grade {r['grade']} is not the score's")
+    # sizes against sales and the order book
+    for o in r["orders"]:
+        v, s, b = o["value_cr"], r["sales_ttm_cr"], r["order_book_cr"]
+        if (o["of_sales"] is None) != (v is None or not s) or (o["of_sales"] is not None and abs(o["of_sales"] - v / s) > TOL):
+            out.append("an order's share of sales is not its value over sales")
+        if (o["of_book"] is None) != (v is None or not b) or (o["of_book"] is not None and abs(o["of_book"] - v / b) > TOL):
+            out.append("an order's share of the order book is not its value over the book")
+        if o["large"] != bool(o["of_sales"] is not None and o["of_sales"] >= K.BIG_ORDER):
+            out.append("an order is marked large against the rule")
+    if r["order_book_cr"] and r["sales_ttm_cr"] and abs(r["order_book_of_sales"] - r["order_book_cr"] / r["sales_ttm_cr"]) > TOL:
+        out.append("the order book against sales is not the one over the other")
     return out
 
 
@@ -105,103 +123,80 @@ def n2(recs) -> dict:
     return {"checked": len(recs), "faults": bad[:10], "n_faults": len(bad), "ok": not bad}
 
 
-def n3(recs, filings, as_of) -> dict:
-    """Launches: counted again, straight from the filings file."""
-    import datetime as dt
-    first = (as_of - dt.timedelta(days=K.WINDOW_DAYS)).isoformat()
-    bad, total = [], 0
+def quotes_of(rec: dict) -> list[tuple[str, str]]:
+    qs = [(e["doc"], e["quote"]) for t in rec["new_things"] for e in t["evidence"] if e.get("found") != C.MISSING]
+    for key in ("orders", "partnerships", "industry_conditions"):
+        qs += [(q["doc"], q["quote"]) for q in rec[key]]
+    if rec["order_book_cr"]:
+        qs.append((rec["order_book"].get("doc"), rec["order_book"].get("quote")))
+    return qs
+
+
+def n3(recs, universe, documents) -> dict:
+    """Each stored reading is held to its documents again; every quote the results carry must be found in the pack
+    it was given — in the document named, or word for word in another of the pack."""
+    names = {u["symbol"]: u["company"] for u in universe}
+    missing, quotes, items_extra, stale_pages = [], 0, [], 0
     for r in recs:
-        days = set()
-        for f in filings.get(r["symbol"], []):
-            if not (first <= f["date"] <= as_of.isoformat()):
-                continue
-            if f["category"] in K.LAUNCH_SUBJECTS or (f["category"] in K.LAUNCH_TITLES and T.launch_title(f["headline"])):
-                days.add(f["date"])
-        total += len(days)
-        if len(days) != r["launches"]:
-            bad.append((r["symbol"], r["launches"], len(days)))
-    return {"launches": total, "faults": bad[:10], "ok": not bad}
-
-
-def n4(evidence, docs) -> dict:
-    """Every sentence kept is in its document, word for word once the white space is evened out."""
-    by = {}
-    for e in evidence:
-        by.setdefault((e["symbol"], e["kind"], e["id"]), []).append(e)
-    files = {(d["symbol"], d["kind"], d["id"]): d for d in docs if d["status"] == "read"}
-    missing, no_file, checked = [], [], 0
-    for key, es in by.items():
-        d = files.get(key)
-        if d is None:
-            no_file.append(key)
+        if not r["read"]:
             continue
-        raw = D.text_of(d)
-        # a word broken over a line is joined when sentences are cut ("-\n" dropped inside a paragraph, kept at its end)
-        joined, plain = norm(re.sub(r"-\n(?!\s*\n)", "", raw)), norm(raw)
-        for e in es:
-            checked += 1
-            if norm(e["sentence"]) not in joined and norm(e["sentence"]) not in plain:
-                missing.append((key, e["sentence"][:80]))
-    return {"sentences": checked, "documents": len(by), "not_in_document": missing[:10], "n_missing": len(missing),
-            "no_document": no_file[:10], "ok": not missing and not no_file}
+        stored = json.loads(RD.path_of(r["symbol"]).read_text(encoding="utf-8"))
+        pk = P.restore(r["symbol"], names[r["symbol"]], stored.get("given") or {"as_of": "2000-01-01"}, documents.get(r["symbol"], []))
+        whole = C.squash("\n".join(s.title + "\n" + s.text for s in pk.sections))
+        for doc, q in quotes_of(r):
+            quotes += 1
+            if C.locate(q or "", doc or "", pk) == C.MISSING:
+                missing.append((r["symbol"], doc, (q or "")[:80]))
+        # … and nothing is in the results that the reading did not say
+        said = {t.get("name") for t in stored["answer"].get("new") or [] if isinstance(t, dict)}
+        items_extra += [(r["symbol"], t["name"]) for t in r["new_things"] if t["name"] not in said]
+        del whole
+    return {"quotes": quotes, "not_found": missing[:10], "n_not_found": len(missing), "not_in_reading": items_extra[:10],
+            "ok": not missing and not items_extra}
 
 
-def n5(recs, read, evidence, as_of) -> dict:
-    count = {}
-    for e in evidence:
-        k = (e["symbol"], e["kind"], e["id"], e["topic"])
-        count[k] = count.get(k, 0) + 1
-    bad = [(r["symbol"], r["id"], t) for r in read if r["kind"] != "filing" for t in T.TOPICS
-           if int(r[t]) != count.get((r["symbol"], r["kind"], r["id"], t), 0)]
-    import datetime as dt
-    by = D.by_symbol(read)
-    off = []
+def n4(recs) -> dict:
+    bad, unmatched = [], 0
     for r in recs:
-        mine = None
-        for kind in K.TALK_KINDS:
-            rs = [x for x in by.get(r["symbol"], []) if x["kind"] == kind]
-            if kind == "report":
-                rs = sorted((x for x in rs if (as_of - dt.timedelta(days=K.WINDOW_DAYS)).isoformat() <= x["date"] <= as_of.isoformat()), key=lambda x: x["date"])[-1:]
-            else:
-                rs = [x for x in rs if (as_of - dt.timedelta(days=K.TALK_DAYS)).isoformat() <= x["date"] <= as_of.isoformat()]
-            if rs:
-                mine = (kind, sum(int(x["product"]) for x in rs) / len(rs), len(rs))
-                break
-        got = None if r["talk_kind"] is None else (r["talk_kind"], r["talk"], r["talk_documents"])
-        if (mine is None) != (got is None) or (mine and (mine[0] != got[0] or abs(mine[1] - got[1]) > TOL or mine[2] != got[2])):
-            off.append((r["symbol"], got, mine))
-    return {"documents": len(read), "count_faults": bad[:10], "talk_faults": off[:10], "ok": not bad and not off}
+        for t in r["new_things"]:
+            for key, field in (("kind", "kind"), ("newness", "newness"), ("stage", "stage"), ("potential_share_of_sales", "potential")):
+                if t[field] not in C.ENUMS[key]:
+                    bad.append((r["symbol"], field, t[field]))
+        for c in r["industry_conditions"]:
+            if c["effect"] not in C.EFFECTS or c["strength"] not in C.STRENGTHS:
+                bad.append((r["symbol"], "condition", c["effect"], c["strength"]))
+        unmatched += sum(1 for o in r["orders"] if o.get("figure_found") is False)
+        unmatched += 1 if (r["order_book"] or {}).get("figure_found") is False else 0
+    return {"faults": bad[:10], "figures_not_matched": unmatched, "ok": not bad}
 
 
-def n6(recs, moves, filings, docs) -> dict:
-    heads = {(f["symbol"], f["ann_id"]): f["headline"] for fs in filings.values() for f in fs}
-    files = {(d["symbol"], d["id"]): d for d in docs if d["kind"] == "filing" and d["status"] == "read"}
-    bad = []
-    for m in moves:
-        key = (m["symbol"], m["id"])
-        where = norm(heads.get(key, "")) if m["source"] == "headline" else norm(D.text_of(files[key])) if key in files else ""
-        if norm(m["quote"]) not in where:
-            bad.append((m["symbol"], m["id"], m["source"]))
-    by = D.by_symbol(moves)
-    loose = []
+def n5(recs) -> dict:
+    """The ManagementChange skill's files, read again by another route."""
+    skill = D.management_skill()
+    owner = {"change_of_control": "control", "new_co_promoter": "co_promoter", "within_promoter_family": "family", "promoter_exit": "promoter_exit"}
+    bad, covered = [], 0
     for r in recs:
-        c = r["management_found"].get("chief")
-        if not c:
+        if r["symbol"] not in skill["covered"]:
+            if r["management_source"] != "filings":
+                bad.append((r["symbol"], "said to be from the skill"))
             continue
-        ms = by.get(r["symbol"], [])
-        took = [m for m in ms if m["move"] == "in" and m["seat"] == S.CHIEF and m["date"] == c["date"] and S.same_person(m["name"], c["name"])]
-        left = [m for m in ms if m["move"] == "out" and m["seat"] == S.CHIEF and not S.same_person(m["name"], c["name"])]
-        if not took or not (left or any(m["succession"] == "1" for m in took)):
-            loose.append(r["symbol"])
-    return {"moves": len(moves), "quote_faults": bad[:10], "n_quote_faults": len(bad),
-            "new_chiefs": sum(1 for r in recs if "chief" in r["management_found"]), "unsupported": loose[:10],
-            "ok": not bad and not loose}
+        covered += 1
+        first = (R.day(load.as_of) - dt.timedelta(days=K.WINDOW_DAYS)).isoformat()
+        kinds = set()
+        for c in skill["ownership"].get(r["symbol"], []):
+            if owner.get(c["verdict"]) and first <= c["announced_on"][:10] <= load.as_of:
+                kinds.add(owner[c["verdict"]])
+        for c in skill["seats"].get(r["symbol"], []):
+            if c["incoming"] and first <= c["announced_on"][:10] <= load.as_of:
+                kinds.add("cfo" if c["group"] == "CFO" else "chief_outside" if c["incoming_from"] in K.OUTSIDE else "chief_inside")
+        best = max(kinds, key=lambda k: K.RATE_MANAGEMENT[k], default=None)
+        if r["management_source"] != "ManagementChange skill" or set(r["management_found"]) != kinds or r["management_kind"] != best:
+            bad.append((r["symbol"], sorted(kinds), r["management_kind"]))
+    return {"covered": covered, "with_a_change": sum(1 for r in recs if r["management_source"] == "ManagementChange skill" and r["management_kind"]),
+            "skill_run": skill["meta"].get("run_date"), "faults": bad[:10], "ok": not bad}
 
 
-def n7(recs, as_of) -> dict:
-    """Listing dates are the price store's; years are counted from the listing date, or from the first day of prices
-    where that is earlier; shares trading when the history begins are an older listing."""
-    import datetime as dt
+def n6(recs, as_of) -> dict:
     listed, traded = D.listings(), D.first_traded()
     start = min(traded.values())
     bad, earlier, older = [], 0, 0
@@ -223,7 +218,7 @@ def n7(recs, as_of) -> dict:
             "older_than_the_price_history": older, "faults": bad[:10], "ok": not bad}
 
 
-def n8(recs, charts) -> dict:
+def n7(recs, charts) -> dict:
     bad = []
     for r in recs:
         c = charts.get(r["symbol"]) or {}
@@ -236,8 +231,7 @@ def n8(recs, charts) -> dict:
             bad.append((r["symbol"], "close or distance from the high differs"))
         at_high = r["below_high"] is not None and r["below_high"] <= K.NEAR_HIGH
         st = r["high_state"]
-        pats = [p for p in c.get("patterns") or [] if p.get("pattern") == r["pattern"] and p.get("pivot") == r["pivot"]
-                and p.get("stage") == r["pattern_stage"]]
+        pats = [p for p in c.get("patterns") or [] if p.get("pattern") == r["pattern"] and p.get("pivot") == r["pivot"] and p.get("stage") == r["pattern_stage"]]
         if st in ("breakout", "breakout_flawed", "forming", "forming_flawed", "extended") and not pats:
             bad.append((r["symbol"], "the base is not in the chart scan"))
             continue
@@ -254,99 +248,115 @@ def n8(recs, charts) -> dict:
     return {"checked": len(recs), "faults": bad[:10], "n_faults": len(bad), "ok": not bad}
 
 
-def n9(meta, chart_meta, earnings) -> dict:
+def n8(meta, chart_meta, earnings) -> dict:
     days = {e.get("price_day") for e in earnings.values() if e.get("price_day")}
-    ok = chart_meta["meta"]["as_of"] == meta["as_of"] and max(days, default="") == meta["as_of"] and meta["filings_to"] >= meta["as_of"]
-    return {"as_of": meta["as_of"], "chart_scan": chart_meta["meta"]["as_of"], "earnings_scan_price_day": max(days, default=""),
-            "filings_to": meta["filings_to"], "ok": ok}
+    ok = chart_meta["meta"]["as_of"] == meta["as_of"] and max(days, default="") == meta["as_of"]
+    return {"as_of": meta["as_of"], "chart_scan": chart_meta["meta"]["as_of"], "earnings_scan_price_day": max(days, default=""), "ok": ok}
+
+
+def n9(recs) -> dict:
+    """Information: who was read. A reading is 'older than its documents' when its pack was built before the last day
+    of prices of this scan (new filings or a new call may have arrived since)."""
+    log = D.rows(D.OUT / "_reading_log.csv")
+    last = {}
+    for row in log:
+        last[row["symbol"]] = row
+    failed = sorted(s for s, row in last.items() if row["status"].startswith("failed"))
+    read = [r for r in recs if r["read"]]
+    older = sum(1 for r in read if (json.loads(RD.path_of(r["symbol"]).read_text()).get("given") or {}).get("as_of", "") < load.as_of)
+    usage = [json.loads(RD.path_of(r["symbol"]).read_text()).get("usage") or {} for r in read]
+    return {"read": len(read), "not_read": len(recs) - len(read), "failed_last_try": [s for s in failed if s not in {r['symbol'] for r in read}][:20],
+            "older_than_their_documents": older, "input_tokens_millions": round(sum(u.get("input", 0) for u in usage) / 1e6, 1),
+            "output_tokens_millions": round(sum(u.get("output", 0) for u in usage) / 1e6, 1)}
 
 
 def n10(recs) -> dict:
-    """Information: of the chief-executive changes the ManagementChange skill lists (the Nifty Total Market, mostly
-    the last year), how many this skill finds — as a new chief, as an appointment with nobody seen leaving, or not."""
+    """Information: where the reading's own figure for a thing's share of sales today already sits above the band it
+    graded the thing into for three years out (it can only be read as a slip of the model's)."""
+    slips, graded = [], 0
+    for r in recs:
+        for t in r["new_things"]:
+            share, band = t.get("share_of_sales_pct"), BANDS.get(t["potential"])
+            if isinstance(share, (int, float)) and band:
+                graded += 1
+                if share > band[1] * 1.5:
+                    slips.append((r["symbol"], t["name"][:50], share, t["potential"]))
+    return {"things_with_a_stated_share": graded, "above_their_band": len(slips), "examples": slips[:10]}
+
+
+def n11(recs, themes) -> dict:
+    """Information: the cases the skill was rebuilt for."""
     by = {r["symbol"]: r for r in recs}
-    theirs = [s for s in D.seats() if s.get("incoming") and s["symbol"] in by]
-    out = {"listed_by_them": len(theirs), "found_as_new_chief": 0, "found_as_appointment": 0, "found_other_person": 0, "not_found": 0}
-    for s in theirs:
-        f = by[s["symbol"]]["management_found"]
-        k = "chief" if "chief" in f else "chief_unconfirmed" if "chief_unconfirmed" in f else None
-        if k is None:
-            out["not_found"] += 1
-        elif not S.same_person(f[k]["name"], s["incoming"]):
-            out["found_other_person"] += 1
-        else:
-            out["found_as_new_chief" if k == "chief" else "found_as_appointment"] += 1
-    return out
-
-
-def n11() -> dict:
-    """Information: the share of hand-labelled sentences (a random draw of those kept from calls and presentations)
-    that are what the pattern means. evals/labels.csv: topic, label (1 right, 0 wrong), symbol, sentence. A
-    sentence the patterns no longer keep (they were narrowed after the draw) is left out of the share."""
-    if not LABELS.exists():
-        return {}
-    out = {}
-    with open(LABELS, newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            t = out.setdefault(r["topic"], {"labelled": 0, "still_kept": 0, "right": 0})
-            t["labelled"] += 1
-            if r["topic"] in T.topics(r["sentence"]):
-                t["still_kept"] += 1
-                t["right"] += int(r["label"])
-    for t in out.values():
-        t["precision"] = round(t["right"] / t["still_kept"], 3) if t["still_kept"] else None
+    has = lambda sym, rx: bool(by.get(sym)) and any(re.search(rx, json.dumps(t, ensure_ascii=False), re.I) for t in by[sym]["new_things"])   # noqa: E731
+    out = {"sona_blw_robotics": has("SONACOMS", r"robot"), "parag_milk_avvatar_pride_of_cows": has("PARAGMILK", r"avvatar|pride of cows")}
+    # the companies whose calls of the year dwell on peptides: how many have a peptide thing among their new things
+    dwell = []
+    for sym, docs in D.by_symbol([d for d in D.documents() if d["kind"] == "transcript" and d["status"] == "read"]).items():
+        first = (R.day(load.as_of) - dt.timedelta(days=K.READ_DAYS)).isoformat()
+        n = sum(len(PEPTIDE.findall(D.text_of(d))) for d in docs if d["date"] >= first)
+        if n >= PEPTIDE_MENTIONS:
+            dwell.append(sym)
+    read = [s for s in dwell if by.get(s, {}).get("read")]
+    found = [s for s in read if has(s, PEPTIDE.pattern)]
+    theme = next((t for t in themes if PEPTIDE.search(t["theme"] + " " + t.get("what", ""))), None)
+    out.update({"calls_dwell_on_peptides": len(dwell), "of_them_read": len(read), "with_a_peptide_thing": len(found),
+                "read_without_one": sorted(set(read) - set(found)), "peptide_theme_companies": len({m["symbol"] for m in theme["members"]}) if theme else 0})
     return out
 
 
 def run() -> dict:
-    meta, recs = load()
+    meta, recs, themes = load()
+    load.as_of = meta["as_of"]
     as_of = R.day(meta["as_of"])
-    filings, docs = D.filings(), D.documents()
-    evidence, read, moves = D.rows(D.EVIDENCE), D.rows(D.READ), D.rows(D.MOVES)
+    universe, documents = D.universe(), D.by_symbol(D.documents())
     charts, chart_meta = D.scan_of(D.CHARTS)
     earnings, _ = D.scan_of(D.EARNINGS)
-    res = {"as_of": meta["as_of"],
-           "N1": n1(recs, D.universe()), "N2": n2(recs), "N3": n3(recs, filings, as_of), "N4": n4(evidence, docs),
-           "N5": n5(recs, read, evidence, as_of), "N6": n6(recs, moves, filings, docs), "N7": n7(recs, as_of),
-           "N8": n8(recs, charts), "N9": n9(meta, chart_meta, earnings), "N10": n10(recs), "N11": n11()}
-    res["hard_failures"] = [k for k in ("N1", "N2", "N3", "N4", "N5", "N6", "N7", "N8", "N9") if not res[k]["ok"]]
+    res = {"as_of": meta["as_of"], "N1": n1(recs, universe), "N2": n2(recs), "N3": n3(recs, universe, documents), "N4": n4(recs),
+           "N5": n5(recs), "N6": n6(recs, as_of), "N7": n7(recs, charts), "N8": n8(meta, chart_meta, earnings),
+           "N9": n9(recs), "N10": n10(recs), "N11": n11(recs, themes), "tally": meta.get("tally", {})}
+    res["hard_failures"] = [k for k in ("N1", "N2", "N3", "N4", "N5", "N6", "N7", "N8") if not res[k]["ok"]]
     return res
 
 
 def write(res: dict) -> None:
+    t = res["tally"]
     L = ["# NewSkill — evaluation of the last scan", "", f"Scan of {res['as_of']}. Each check goes back to the files by a route other than the scan's own.", ""]
     rows = [
-        ("N1", "every company is rated and has a page", f"{res['N1']['companies']:,} rated, {res['N1']['pages']:,} pages"),
+        ("N1", "every company is in the results and has a page", f"{res['N1']['companies']:,} companies, {res['N1']['pages']:,} pages"),
         ("N2", "each rating is the stated arithmetic, done again from its parts", f"{res['N2']['checked']:,} ratings, {res['N2']['n_faults']} faults"),
-        ("N3", "launches counted again from the filings file", f"{res['N3']['launches']:,} launches"),
-        ("N4", "every sentence kept is in its document", f"{res['N4']['sentences']:,} sentences in {res['N4']['documents']:,} documents, {res['N4']['n_missing']} missing"),
-        ("N5", "each document's counts equal its sentences kept; the averages are theirs", f"{res['N5']['documents']:,} documents"),
-        ("N6", "every move of a top seat is in its headline or letter; each new chief rests on one", f"{res['N6']['moves']:,} moves, {res['N6']['n_quote_faults']} not found; {res['N6']['new_chiefs']} new chiefs"),
-        ("N7", "listing dates are the price store's; first days of trading are its prices'", f"{res['N7']['with_listing_date']:,} companies; {res['N7']['counted_from_an_earlier_first_day']} counted from an earlier first day of prices, {res['N7']['older_than_the_price_history']} older than the price history"),
-        ("N8", "chart facts are the ChartPattern scan's; each state holds by its definition", f"{res['N8']['checked']:,} companies, {res['N8']['n_faults']} faults"),
-        ("N9", "the scans leaned on are of the same day", f"charts {res['N9']['chart_scan']}, earnings {res['N9']['earnings_scan_price_day']}, filings to {res['N9']['filings_to']}")]
+        ("N3", "every quote in the results is in the documents the reading was given; nothing is in the results that the reading did not say",
+         f"{res['N3']['quotes']:,} quotes, {res['N3']['n_not_found']} not found"),
+        ("N4", "every graded value is one of the values allowed", f"{res['N4']['figures_not_matched']} order figures could not be matched to a figure in their document (left out of the sums)"),
+        ("N5", "management is the ManagementChange skill's files, read again", f"{res['N5']['covered']:,} companies that skill follows (its run of {res['N5']['skill_run']}); {res['N5']['with_a_change']} with a change"),
+        ("N6", "listing dates and first days of trading are the price store's", f"{res['N6']['with_listing_date']:,} companies"),
+        ("N7", "chart facts are the ChartPattern scan's; each state holds by its definition", f"{res['N7']['checked']:,} companies, {res['N7']['n_faults']} faults"),
+        ("N8", "the scans leaned on are of the same day", f"charts {res['N8']['chart_scan']}, earnings {res['N8']['earnings_scan_price_day']}")]
     L += ["| Check | What | Result | |", "|---|---|---|---|"] + [f"| {k} | {w} | {r} | {'pass' if res[k]['ok'] else '**FAIL**'} |" for k, w, r in rows]
-    t = res["N10"]
-    if t.get("listed_by_them"):
-        L += ["", "## N10 — against the ManagementChange skill (information)", "",
-              f"That skill lists {t['listed_by_them']} changes of chief executive with a named successor (the Nifty Total Market only, mostly the last year, "
-              f"each verified against its filing). Of them this skill finds {t['found_as_new_chief']} as a new chief executive, {t['found_as_appointment']} as an "
-              f"appointment with nobody seen leaving (counted half), {t['found_other_person']} with a different person in the seat (a later or an earlier change), "
-              f"and misses {t['not_found']}."]
-    if res["N11"]:
-        L += ["", "## N11 — how often the patterns are right (information)", "",
-              "A random draw of the sentences kept, read and labelled by hand (`evals/labels.csv`): right when the sentence says what the topic means.", "",
-              "| Topic | Labelled | Still kept by the patterns | Of those, right | Share right |", "|---|---:|---:|---:|---:|"]
-        L += [f"| {k} | {v['labelled']} | {v['still_kept']} | {v['right']} | {v['precision'] * 100:.0f}% |" for k, v in res["N11"].items()]
-        L += ["", "A sentence is *right* when it speaks of the company's own new product (not a customer's, a competitor's, a store or a "
-              "project); of selling prices or realisations going up (not costs); of what the company sells being scarce (not what it buys); "
-              "of the share of sales new products make; of a new or disruptive technology. Roughly one sentence in four is not what the "
-              "pattern means, so a score that rests on a few sentences should be read with the sentences."]
+    q = sum(t.get(k, 0) for k in (C.EXACT, C.CLOSE, C.ELSEWHERE, C.MISSING))
+    c9, c10, c11 = res["N9"], res["N10"], res["N11"]
+    L += ["", "## What the reading model was held to", "",
+          f"Of the {q:,} quotes the readings gave, {t.get(C.EXACT, 0):,} were found word for word in the document named, {t.get(C.CLOSE, 0):,} with small differences, "
+          f"{t.get(C.ELSEWHERE, 0):,} in another of the company's documents, and {t.get(C.MISSING, 0):,} were not found. "
+          f"{sum(v for k, v in t.items() if k.startswith('dropped_'))} items had no quote that was found and were dropped before anything was scored or printed.", "",
+          "## N9 — who was read (information)", "",
+          f"{c9['read']:,} companies read; {c9['not_read']:,} not read" + (f" (the last try failed for: {', '.join(c9['failed_last_try'])})" if c9["failed_last_try"] else "") + ". "
+          f"{c9['older_than_their_documents']} readings were made on documents as of an earlier day than this scan's. "
+          f"The readings took {c9['input_tokens_millions']} million tokens in and {c9['output_tokens_millions']} million out.", "",
+          "## N10 — the reading against its own figures (information)", "",
+          f"Of {c10['things_with_a_stated_share']:,} new things for which the reading gives today's share of sales, {c10['above_their_band']} are graded into a band below "
+          "what they already are" + (": " + "; ".join(f"{s} — {n} ({sh:g}% today, graded {b})" for s, n, sh, b in c10["examples"]) if c10["examples"] else "") + ".", "",
+          "## N11 — the cases the skill was rebuilt for (information)", "",
+          f"- Robotics among Sona BLW's new things: **{'found' if c11['sona_blw_robotics'] else 'NOT found'}**.",
+          f"- Avvatar and Pride of Cows among Parag Milk Foods' new things: **{'found' if c11['parag_milk_avvatar_pride_of_cows'] else 'NOT found'}**.",
+          f"- Peptides: {c11['calls_dwell_on_peptides']} companies' calls of the year mention peptides or GLP-1 drugs {PEPTIDE_MENTIONS} times or more; {c11['of_them_read']} of them were read, and "
+          f"**{c11['with_a_peptide_thing']}** have a peptide or GLP-1 thing among their new things"
+          + (f" (read, without one: {', '.join(c11['read_without_one'])} — for these the reading judged it not new, or not theirs)" if c11["read_without_one"] else "")
+          + f". The peptide theme in the report names {c11['peptide_theme_companies']} companies."]
     for k in res["hard_failures"]:
-        L += ["", f"### {k} — faults", "", "```", json.dumps(res[k], indent=1, default=str)[:3000], "```"]
+        L += ["", f"### {k} — faults", "", "```", json.dumps(res[k], indent=1, default=str, ensure_ascii=False)[:3000], "```"]
     L += ["", "**All hard checks pass.**" if not res["hard_failures"] else f"**Hard failures: {', '.join(res['hard_failures'])}.**"]
     (D.OUT / "NEW_EVAL.md").write_text("\n".join(L) + "\n", encoding="utf-8")
-    (D.OUT / "_eval.json").write_text(json.dumps(res, indent=1, default=str), encoding="utf-8")
+    (D.OUT / "_eval.json").write_text(json.dumps(res, indent=1, default=str, ensure_ascii=False), encoding="utf-8")
 
 
 if __name__ == "__main__":

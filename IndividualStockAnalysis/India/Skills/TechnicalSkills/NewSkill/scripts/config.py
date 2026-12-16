@@ -9,8 +9,19 @@ below is the skill's, and is set out here in one place to be changed.
 """
 
 WINDOW_DAYS = 730              # REQUEST: "using last 2 years of their available data"
-TALK_DAYS = 400                # SKILL: what a company says now — its calls, presentations and report of the last year
-                               #        (a year and a month, so that four quarterly calls fall inside)
+
+# ---------------------------------------------------------------- what the reading model is given
+READ_DAYS = 400                # REQUEST: "go through the company filing for last 1 year … club them with the earning calls and
+                               #          presentations" — a year and a month, so that four quarterly calls fall inside
+CALLS_READ = 5                 # SKILL: the calls of the year, whole (four quarters, and a fifth when one falls just inside)
+CALL_CHARS = 140_000           # SKILL: … each up to 140,000 characters (the longest ordinary call; an all-day meet is cut)
+PRESENTATIONS_READ = 2         # SKILL: the two latest presentations (a presentation repeats most of the one before)
+PRESENTATION_CHARS = 60_000
+REPORT_CHARS = 220_000         # SKILL: with no call and no presentation, the opening of the latest annual report
+FILINGS_LISTED = 320           # SKILL: the year's filings that are not housekeeping, the newest 320
+LETTER_CHARS = 1_400           # SKILL: the opening of a letter on new business
+FILINGS_CHARS = 90_000         # SKILL: … letters are opened, the most telling subjects first, until 90,000 characters
+PACK_CHARS = 560_000           # SKILL: the whole pack stays under about 150,000 tokens
 
 # ---------------------------------------------------------------- 1. something new
 # DOCUMENT: "It takes something new to produce a startling advance in the price of a stock": a new product that sells
@@ -18,65 +29,64 @@ TALK_DAYS = 400                # SKILL: what a company says now — its calls, p
 # 3 categories" — one of the three is enough, so the best of the three counts most.
 NEW_WEIGHTS = (0.60, 0.25, 0.15)   # SKILL: the best of the three parts, the second and the third
 
-# ---- 1a. a new product that sells rapidly
-LAUNCH_SUBJECTS = ("Product launch", "Adoption of new line(s) of business")     # NSE's own subjects for a filing
-LAUNCH_TITLES = ("Press Release", "Press Release (Revised)", "Updates", "General Updates")   # … read by their title
-RATE_LAUNCHES = ((0, 0), (1, 45), (3, 75), (6, 100))      # SKILL: launches told to the exchange in the 2 years → score
-# SKILL: how much a company speaks of new products: sentences in a document, averaged over the last year's documents
-# of the kind. Each line runs from none through the middle company to the few that speak of little else.
-RATE_TALK = {"transcript": ((0, 0), (1, 30), (3, 55), (6, 80), (12, 100)),       # the middle call has 1, one in ten has 6
-             "presentation": ((0, 0), (1, 40), (3, 80), (6, 100)),               # a presentation is shorter: one in ten has 3
-             "report": ((0, 0), (4, 30), (10, 55), (18, 80), (36, 100))}         # the middle report has 4, one in ten has 18
-TALK_KINDS = ("transcript", "presentation", "report")      # read in this order: the first kind on file is used
-# DOCUMENT: "a new product that sells rapidly". SKILL: the latest quarter's sales against a year earlier scale the
-# evidence — 25% is the growth the Earnings growth document asks of a quarter's earnings, 40% its "biggest moves".
-SELLS = ((0.0, 0.30), (0.10, 0.50), (0.25, 0.85), (0.40, 1.00))
-SELLS_UNKNOWN = 0.50           # SKILL: no year-on-year sales figure on file
+# ---- 1a. new business and products: what the reading model found, graded by tables
+# The model reads the documents and says, for each new thing, how large it can become against the company's sales,
+# how far along it is, and how new it is to the company (reader.py). The score is these three, multiplied.
 # DOCUMENT: "If a mammoth older company creates a new product it might not help the stock as the new product's
-# contribution to the overall sales might be less."
-MAMMOTH_RANK = 100             # SKILL: "mammoth" — among the 100 largest of the universe by market value
-OLDER_YEARS = 15               # SKILL: "older" — listed more than 15 years ago
-MAMMOTH_FACTOR = 0.50          # SKILL: … its new-product score is halved
-SHARE_SHOWN = 5                # the sentences shown that say what new products add to sales (never scored: a figure
-                               # in a sentence cannot be tied to the right product by a pattern)
+# contribution to the overall sales might be less" — which is why size is judged against the company's own sales.
+POTENTIAL = {"over_25": 100,       # SKILL: the share of the company's sales it can reach in about three years
+             "10_to_25": 80,
+             "5_to_10": 55,
+             "2_to_5": 35,
+             "under_2": 15,
+             "unclear": 25}        # … nothing in the documents to size it by: counted as small, not as nothing
+STAGE = {"significant": 1.00,      # SKILL: already a meaningful part of sales
+         "scaling": 1.00,          # growing fast and visible in the numbers — "a new product that sells rapidly"
+         "launched": 0.85,         # selling, still small
+         "first_orders": 0.80,     # first customers, an order book, little revenue yet
+         "developing": 0.65,       # investing, building, awaiting approvals
+         "announced": 0.50}        # stated intent only
+NEWNESS = {"new_to_company": 1.00,  # SKILL: a business, market or technology the company was not in
+           "adjacent": 0.90,        # an extension next to what it does
+           "more_of_the_same": 0.50}   # more capacity or volume of the same thing
+ITEM_WEIGHTS = (1.00, 0.30, 0.15)  # SKILL: the company's best new thing in full, its second and third in part (capped at 100)
+ITEMS_SHOWN = 8                    # the new things set out in full on a company's page
+BIG_ORDER = 0.05                   # SKILL: an order is marked large at 5% of the last four quarters' sales
 
-# ---- 1b. a new management
+# ---- 1b. a new management: the ManagementChange skill's findings
 # DOCUMENT: "a new management that brings new vigor, ideas."
-RATE_MANAGEMENT = {"chief": 100,        # SKILL: a new chief executive (MD, CEO, chairman & MD, executive chairman) who
-                                        #        took over from someone else, or a new owner in control
-                   "chief_unconfirmed": 50,   # … an appointment to the chief's seat with nobody seen leaving it: a new
-                                        #        post, or the same person under a new title — the filings do not say
-                   "owner": 70,         # … an open offer for the company's shares: control, or a large stake, changing hands
-                   "chairman": 40,      # … a new non-executive chairman
-                   "cfo": 25}           # … a new chief financial officer
+RATE_MANAGEMENT = {"control": 100,          # SKILL: a new controlling owner (that skill's "change of control")
+                   "chief_outside": 100,    # a new chief executive from outside: another company, the group, a government posting
+                   "chief_inside": 80,      # a new chief executive from inside the company or the promoter family
+                   "co_promoter": 70,       # a new promoter beside one who stays
+                   "family": 60,            # a hand-over inside the promoter family
+                   "promoter_exit": 50,     # a promoter leaving with nobody arriving
+                   "cfo": 25,               # a new chief financial officer
+                   # … and, for the companies that skill does not follow, what this skill's own reading of filings finds:
+                   "chief": 100,            # an appointment to the chief's seat after someone else left it
+                   "owner": 70,             # an open offer for the company's shares
+                   "chief_unconfirmed": 50,   # an appointment to the seat with nobody seen leaving it
+                   "chairman": 40}          # a new non-executive chairman
+OUTSIDE = ("external", "group company", "government appointee")     # that skill's words for where a chief came from
 SEAT_SUBJECTS = ("Appointment", "Resignation", "Cessation", "Retirement", "Demise", "Change in Management",
                  "Change in Director(s)", "Outcome of Board Meeting", "Press Release", "Updates", "General Updates")
                                # NSE's subjects whose headline, and whose letter when it was read, is searched for a
-                               # move of a top seat
+                               # move of a top seat (the reading of filings, for companies outside that skill)
 OFFER_SUBJECTS = ("Public Announcement-Open Offer", "Open Offer")
 SEVERAL_MDS = 4                # SKILL: where 4 or more people took or left a plain "Managing Director" seat in the window the
                                #        company has several managing directors under a chairman or chief executive (LIC, SBI):
                                #        none of them is the chief, and those moves are left out
 SUCCESSION_DAYS = 365          # SKILL: the outgoing chief leaves within a year either side of the appointment
 
-# ---- 1c. new industry conditions
+# ---- 1c. new industry conditions: what the reading model found
 # DOCUMENT: "New industry conditions such as supply shortages, price increases, introduction of a revolutionary
 # technology."
-CONDITIONS = ("shortage", "price", "technology")
-CONDITION_SENTENCES = 2        # SKILL: a document "speaks of" a condition when 2 or more of its sentences do (one sentence
-                               #        on prices is in most calls; a condition that matters is returned to)
-RATE_CONDITION = ((0, 0), (1, 25), (2, 50), (3, 75), (4, 100))   # SKILL: of the last year's calls (else presentations),
-                               #        those that speak of it — a condition spoken of in every quarter's call scores in full
-RATE_CONDITION_REPORT = ((0, 0), (2, 25), (4, 50), (8, 75), (15, 100))   # SKILL: with only an annual report to read, the
-                               #        sentences in it on the condition (one report in ten has 2 on prices, three in a hundred 4)
-MARGIN_DROP_FACTOR = 0.50      # SKILL: a shortage or a price rise that helps a company shows in its margin; with the
-                               #        operating margin lower than a year ago the company's own statements count half
-MARGIN_TOLERANCE = 1.0         # SKILL: … lower by more than one point (margins are on file in whole percent)
-INDUSTRY_MIN = 3               # SKILL: an industry's breadth is read from at least 3 other companies with documents
-SAYS_SO = 50                   # SKILL: a peer "says so" when its own score on the condition is 50 or more: 2 of its calls
-                               #        speak of it, or 4 sentences of its annual report
-RATE_BREADTH = ((0.0, 0), (0.25, 50), (0.50, 100))        # SKILL: share of the industry's other companies that say so
-CONDITION_WEIGHTS = (0.60, 0.40)   # SKILL: the company's own statements, the breadth across its industry
+TAILWIND = {"strong": 100, "moderate": 60, "weak": 30}    # SKILL: the strongest condition working FOR the company
+HEADWIND_FACTOR = 0.60         # SKILL: … counted at 60% when a condition at least as strong works against it
+INDUSTRY_MIN = 3               # SKILL: an industry's breadth is read from at least 3 other companies that were read
+BREADTH_STRENGTHS = ("strong", "moderate")   # SKILL: a peer "has a tailwind" when one of its conditions is at least moderate
+RATE_BREADTH = ((0.0, 0), (0.25, 50), (0.50, 100))        # SKILL: share of the industry's other companies with a tailwind
+CONDITION_WEIGHTS = (0.60, 0.40)   # SKILL: the company's own conditions, the breadth across its industry
 
 # ---------------------------------------------------------------- 2. a newer company
 # DOCUMENT: "Newer companies". SKILL: by years since the shares were listed — 8 years is the Earnings growth
@@ -107,4 +117,4 @@ FLAWED_POWER = 2               # SKILL: a flawed base's share of rules passed is
 WEIGHTS = (("new", "Something new", 55), ("high", "New high off a proper base", 30), ("newer", "Newer company", 15))
 GRADES = ((85, "A+"), (75, "A"), (65, "B+"), (55, "B"), (40, "C"), (25, "D"), (0, "E"))     # SKILL: score at or above → grade
 TOP = 50                       # REQUEST: "a list of the top 50 companies which rate the best"
-QUOTES = 6                     # sentences printed for each kind of evidence on a company's page
+THEME_MIN = 3                  # SKILL: a theme across companies is listed when 3 or more companies share it
