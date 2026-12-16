@@ -1,0 +1,241 @@
+# India's trade agreements, as a map for judging exporters.
+#
+# as_of: the day the map was researched. Re-research and re-date it when
+# agreements move — statuses, weights and benefits below are judgements
+# built on the sources listed, and several are provisional.
+#
+# MARKETS are the destinations a company's exports are split across.
+#   status  what stage the agreement is at, in plain words
+#   weight  how much of the agreement's benefit to count today:
+#           1.0 in force · 0.75 concluded and about to be signed, in force
+#           within about a year · 0.4 agreed in principle, terms not final
+#
+# SECTORS are the kinds of exporter. For each sector:
+#   benefit   per market, the size of the tariff advantage the agreement
+#             gives an Indian exporter of that sector:
+#             0 none · 1 small (under about 5 points, or duty was already
+#             low) · 2 meaningful (about 5–10 points) · 3 large (10 points
+#             or more, or parity with a duty-free rival restored)
+#   mix       where the sector's exports typically go, in per cent — used
+#             only when a company's own documents do not say; approximate
+#   watch     a caution that applies to the sector
+#
+# CONCESSIONS are what India gave: lower duties on imports that compete
+# with companies selling in India.
+
+as_of: 2026-12-16
+
+markets:
+  uk:
+    name: United Kingdom
+    agreement: Comprehensive Economic and Trade Agreement (CETA) and the Double Contributions Convention
+    status: in force since 15 July 2026
+    weight: 1.0
+    summary: Zero duty on about 99% of tariff lines. Staff sent to the UK for up to five years no longer pay UK social security.
+    source: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026715921801.pdf
+  eu:
+    name: European Union
+    agreement: India–EU Free Trade Agreement
+    status: concluded 27 January 2026; signature authorised 9 December 2026 and scheduled for 16 December 2026; in force expected March to mid-2027
+    weight: 0.75
+    summary: Preferential access on 97% of tariff lines covering 99.5% of India's export value; 70% of lines go to zero at once. No exemption from the EU's carbon border charge on steel and aluminium.
+    source: https://www.commerce.gov.in/wp-content/uploads/2026/01/Factsheet-on-India-EU-trade-deal-27.1.2026.pdf
+  efta:
+    name: EFTA (Switzerland, Norway, Iceland, Liechtenstein)
+    agreement: Trade and Economic Partnership Agreement (TEPA)
+    status: in force since 1 October 2025
+    weight: 1.0
+    summary: 92% of tariff lines covering 99.6% of India's exports; a US$100 billion investment aim over 15 years. The export base is small (US$1.76 billion in FY26, flat).
+    source: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251011663301.pdf
+  gulf:
+    name: UAE and Oman
+    agreement: UAE CEPA; Oman CEPA
+    status: UAE in force since 1 May 2022; Oman in force since 1 June 2026
+    weight: 1.0
+    summary: About 97–98% of lines duty-free. Duties were about 5%, so the margin is thin except in jewellery. Exports to the UAE rose from US$16.7 billion (FY22) to US$37.4 billion (FY26).
+    source: https://ddnews.gov.in/en/indias-exports-hit-record-863-1-billion-in-fy26-as-ftas-boost-trade-with-uae-uk-and-australia/
+  anz:
+    name: Australia and New Zealand
+    agreement: Australia ECTA; New Zealand FTA
+    status: Australia in force since 29 December 2022; New Zealand in force since 20 October 2026
+    weight: 1.0
+    summary: Duty-free on virtually all Indian goods. Exports to Australia rose from US$4.0 billion (FY22) to US$7.3 billion (FY26).
+    source: https://www.outlookbusiness.com/economy-and-policy/fta-partners-account-for-405-of-indias-merchandise-exports-in-fy26
+  us:
+    name: United States
+    agreement: Interim bilateral trade agreement
+    status: agreed in principle on 14 December 2026; text not final, not in force. Indian goods today pay the normal duty plus 10%; a 17% rate is proposed, against 18–20% for Asian rivals and a threatened 25%
+    weight: 0.4
+    summary: Not a free trade agreement. It removes the threat of much higher duties and leaves India slightly better placed than rival suppliers; pharma generics and electronics stay duty-free; steel and aluminium stay at 50% and car parts at 25%.
+    source: https://upstox.com/news/business-news/latest-updates/india-us-trade-deal-faq-what-has-been-agreed-and-what-remains-uncertain/article-205058/
+  canada:
+    name: Canada
+    agreement: Comprehensive Economic Partnership Agreement (CEPA)
+    status: negotiations concluded about 12–13 December 2026; signing targeted for 2027
+    weight: 0.4
+    summary: Details not yet published.
+    source: https://india-briefing.com/news/india-fta-tracker-2026-updates-42864.html
+  other:
+    name: Rest of the world
+    agreement: none new (older agreements with ASEAN, Japan, Korea and South Asia are already in every exporter's numbers)
+    status: no new advantage
+    weight: 0.0
+    summary: Talks under way with Chile, Peru, Israel, the Eurasian union, the Gulf council, Mexico and southern Africa are not counted.
+    source: https://india-briefing.com/news/india-fta-tracker-2026-updates-42864.html
+
+sectors:
+  textiles_apparel:
+    name: Textiles, garments and home textiles
+    benefit: {uk: 3, eu: 3, efta: 1, gulf: 1, anz: 2, us: 2, canada: 2}
+    mix: {us: 30, eu: 25, uk: 8, gulf: 6, anz: 3, canada: 2, other: 26}
+    note: UK and EU duties of up to 12% go to zero, restoring parity with Bangladesh, Pakistan and Cambodia.
+  leather_footwear:
+    name: Leather and footwear
+    benefit: {uk: 3, eu: 3, efta: 1, gulf: 1, anz: 1, us: 2, canada: 2}
+    mix: {eu: 45, us: 22, uk: 9, gulf: 3, anz: 2, canada: 1, other: 18}
+    note: UK duty of up to 16% and EU duty of 17% go to zero.
+  gems_jewellery:
+    name: Gems and jewellery
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 2, anz: 1, us: 2, canada: 1}
+    mix: {gulf: 30, us: 25, eu: 6, uk: 4, anz: 2, other: 33}
+    note: The UAE's 5% duty went in 2022 and the UAE is now the largest market; shipments to the US nearly halved in FY26 under its tariffs.
+  marine_seafood:
+    name: Seafood and marine products
+    benefit: {uk: 2, eu: 3, efta: 1, gulf: 1, anz: 1, us: 2, canada: 1}
+    mix: {us: 40, eu: 15, uk: 2, gulf: 3, anz: 1, other: 39}
+    note: EU duties of up to 26% go to zero (some shrimp under quota); UK duties of 4–8.5% on shrimp go to zero. The US takes about half of India's shrimp.
+  food_agri:
+    name: Processed food, tea, coffee, spices, rice and other farm products
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 1, anz: 1, us: 1, canada: 1}
+    mix: {gulf: 14, us: 12, eu: 12, uk: 4, anz: 2, canada: 1, other: 55}
+    note: The EU keeps its duties on rice and sugar.
+  chemicals:
+    name: Chemicals, dyes and speciality chemicals
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 1, anz: 1, us: 1, canada: 1}
+    mix: {eu: 20, us: 15, uk: 2, gulf: 3, anz: 1, other: 59}
+    note: EU duties of up to 12.8% are removed on 97.5% of the chemical basket.
+    watch: India also cuts its own duties on EU chemicals (up to 22% to zero), mostly at once.
+  agrochemicals:
+    name: Crop-protection chemicals
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 1, anz: 1, us: 1, canada: 1}
+    mix: {us: 20, eu: 15, uk: 2, anz: 3, other: 60}
+    note: Treated as chemicals in the agreements.
+  pharma:
+    name: Pharmaceuticals
+    benefit: {uk: 1, eu: 1, efta: 1, gulf: 1, anz: 1, us: 0, canada: 1}
+    mix: {us: 31, eu: 15, uk: 3, gulf: 2, anz: 2, canada: 2, other: 45}
+    note: Duties on medicines were already nil or low in most of these markets, so the tariff gain is small; easier regulatory recognition is the larger prize.
+  medical_devices:
+    name: Medical devices
+    benefit: {uk: 1, eu: 1, efta: 1, gulf: 1, anz: 1, us: 1, canada: 1}
+    mix: {us: 20, eu: 20, uk: 3, gulf: 3, other: 54}
+    watch: India cuts its own duties on EU medical devices (up to 27.5% to zero on 90% of products).
+  engineering:
+    name: Engineering goods, machinery and electrical equipment
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 1, anz: 1, us: 1, canada: 1}
+    mix: {us: 18, eu: 18, uk: 4, gulf: 7, anz: 2, canada: 1, other: 50}
+    note: UK duties of up to 18% go to zero on 1,659 engineering lines.
+    watch: India cuts its own duties on EU machinery (up to 44% to zero over 5–7 years).
+  auto_components:
+    name: Auto components and forgings
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 1, anz: 1, us: 2, canada: 1}
+    mix: {eu: 30, us: 28, uk: 4, gulf: 2, anz: 1, other: 35}
+    note: About US$3 billion of parts are to be spared the extra US duty under the interim deal; today car parts pay 25% in the US.
+  vehicles:
+    name: Vehicles — two-wheelers, tractors, cars, commercial vehicles
+    benefit: {uk: 1, eu: 1, efta: 1, gulf: 1, anz: 1, us: 0, canada: 1}
+    mix: {eu: 5, uk: 2, gulf: 5, anz: 3, us: 5, other: 80}
+    note: Most vehicle exports go to Africa, Latin America and South Asia, outside the new agreements.
+    watch: India opens quotas for UK and EU cars at lower duty (large-engine and premium cars; small cars protected).
+  tyres_rubber:
+    name: Tyres and rubber products
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 1, anz: 1, us: 1, canada: 1}
+    mix: {eu: 30, us: 20, uk: 4, gulf: 4, anz: 2, other: 40}
+  plastics_packaging:
+    name: Plastics and packaging
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 1, anz: 1, us: 1, canada: 1}
+    mix: {us: 15, eu: 15, uk: 3, gulf: 8, anz: 2, other: 57}
+    watch: India cuts its own duties on EU plastics (up to 16.5% to zero over 7 years).
+  metals:
+    name: Steel, aluminium and other metals
+    benefit: {uk: 0, eu: 0, efta: 1, gulf: 1, anz: 1, us: 0, canada: 1}
+    mix: {eu: 30, us: 10, uk: 2, gulf: 8, anz: 1, other: 49}
+    note: No tariff gain in the UK (a safeguard quota applies) and none in the US (50% duty stays).
+    watch: The EU's carbon border charge began to bite in 2026 with no exemption for India; one estimate is that steel and aluminium exporters must cut prices 15–22%.
+  electronics:
+    name: Electronics and electronic manufacturing
+    benefit: {uk: 1, eu: 1, efta: 1, gulf: 1, anz: 1, us: 0, canada: 1}
+    mix: {us: 45, eu: 15, uk: 4, gulf: 12, anz: 1, other: 23}
+    note: Smartphones and most electronics already enter the US and Europe duty-free.
+  building_materials:
+    name: Ceramics, tiles, glass, laminates and wood panels
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 1, anz: 1, us: 1, canada: 1}
+    mix: {us: 12, eu: 12, uk: 4, gulf: 12, anz: 2, other: 58}
+  consumer_goods:
+    name: Toys, sports goods, furniture, handicrafts and other consumer goods
+    benefit: {uk: 2, eu: 2, efta: 1, gulf: 1, anz: 1, us: 1, canada: 1}
+    mix: {us: 30, eu: 25, uk: 8, gulf: 5, anz: 3, other: 29}
+  paper:
+    name: Paper and paper products
+    benefit: {uk: 1, eu: 1, efta: 0, gulf: 1, anz: 1, us: 0, canada: 0}
+    mix: {gulf: 10, us: 5, eu: 5, uk: 2, other: 78}
+  petroleum:
+    name: Refined petroleum products
+    benefit: {uk: 0, eu: 0, efta: 0, gulf: 0, anz: 0, us: 0, canada: 0}
+    mix: {eu: 20, us: 8, gulf: 6, uk: 3, anz: 3, other: 60}
+    note: Fuel exports turn on refining margins, not tariffs.
+  defence_aerospace:
+    name: Defence and aerospace equipment
+    benefit: {uk: 1, eu: 1, efta: 0, gulf: 1, anz: 1, us: 0, canada: 0}
+    mix: {eu: 20, us: 15, uk: 3, gulf: 2, other: 60}
+    note: Sales follow government-to-government orders rather than tariffs.
+  it_services:
+    name: IT services and software
+    benefit: {uk: 2, eu: 1, efta: 1, gulf: 0, anz: 1, us: 0, canada: 1}
+    mix: {us: 55, eu: 20, uk: 12, anz: 4, gulf: 2, canada: 1, other: 6}
+    note: Services pay no customs duty. The gain is in people — no UK social security for staff posted up to five years (an industry estimate of over US$600 million a year), and easier work visas in the UK, EU and New Zealand.
+  other_services:
+    name: Other services sold abroad — outsourcing, engineering services, staffing, travel, shipping, education
+    benefit: {uk: 1, eu: 1, efta: 0, gulf: 0, anz: 1, us: 0, canada: 1}
+    mix: {us: 45, eu: 20, uk: 12, gulf: 5, anz: 4, other: 14}
+  alcoholic_beverages:
+    name: Spirits, beer and wine
+    benefit: {uk: 1, eu: 1, efta: 0, gulf: 1, anz: 1, us: 0, canada: 1}
+    mix: {gulf: 25, other: 75}
+    watch: India halves its duty on Scotch whisky and gin (150% to 75% now, 40% in ten years) and cuts duties on EU spirits, wine and beer. Cheaper bulk Scotch helps blenders; premium bottled brands face more competition.
+  none:
+    name: No meaningful exports
+    benefit: {}
+    mix: {other: 100}
+
+concessions:
+  - what: Scotch whisky and gin from the UK
+    change: 150% to 75% on 15 July 2026, falling to 40% by year ten
+    who: makers of premium Indian whisky; blenders gain cheaper bulk Scotch
+  - what: Spirits, wine and beer from the EU
+    change: spirits 150% to 40% over seven years; wine 150% to 75% in year one, then 20–30%; beer 110% to 50%
+    who: spirits, wine and beer companies
+  - what: Cars from the UK and EU
+    change: UK — a quota of 37,000 large-engine cars at duty falling to 10%; EU — 110% to 10% inside a quota of 250,000 cars; cars under €15,000 excluded
+    who: makers and sellers of premium cars in India
+  - what: Machinery and electrical equipment from the EU
+    change: up to 44% to zero, mostly over five to seven years
+    who: capital-goods makers selling in India
+  - what: Medical and optical devices from the EU
+    change: up to 27.5% to zero for 90% of products
+    who: Indian medical-device makers
+  - what: Chemicals and plastics from the EU
+    change: chemicals up to 22% to zero, mostly at once; plastics up to 16.5% to zero over seven years
+    who: commodity chemical and polymer makers selling in India
+  - what: Iron and steel from the EU
+    change: up to 22% to zero
+    who: speciality steel makers selling in India
+  - what: Processed food, chocolates and confectionery from the EU and EFTA
+    change: up to 30% to zero (EU); Swiss chocolates and watches phased out over time
+    who: premium packaged-food and watch brands
+  - what: Farm goods from New Zealand and Australia
+    change: quotas for apples and kiwifruit; wool, sheep meat and most wood duty-free; dairy excluded except a few items
+    who: little effect on listed companies
+  - what: US industrial and farm goods
+    change: India is to cut or remove duties on all US industrial goods and many farm goods; no schedule published
+    who: not yet known
