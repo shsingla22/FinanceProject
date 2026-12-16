@@ -990,3 +990,4 @@ EXICOM,"ok:consolidated:headline=6:cols=6;schedules=Cash from Operating Activity
 FCL,"ok:consolidated:headline=6:cols=12;schedules=Cash from Operating Activity=13,Cash from Investing Activity=9,Cash from Financing Activity=7"
 FILATEX,"ok:consolidated:headline=6:cols=7;schedules=Cash from Operating Activity=12,Cash from Investing Activity=7,Cash from Financing Activity=8"
 FINEORG,"ok:consolidated:headline=6:cols=11;schedules=Cash from Operating Activity=14,Cash from Investing Activity=7,Cash from Financing Activity=6"
+FISCHER,"ok:consolidated:headline=6:cols=4;schedules=Cash from Operating Activity=13,Cash from Investing Activity=5,Cash from Financing Activity=6"

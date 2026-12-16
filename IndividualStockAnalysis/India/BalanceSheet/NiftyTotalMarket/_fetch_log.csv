@@ -990,3 +990,4 @@ EXICOM,"ok:consolidated:headline=10:cols=9;schedules=Fixed Assets=11,Borrowings=
 FCL,"ok:consolidated:headline=10:cols=13;schedules=Fixed Assets=11,Borrowings=3,Other Liabilities=4,Other Assets=5"
 FILATEX,"ok:consolidated:headline=10:cols=8;schedules=Fixed Assets=11,Borrowings=4,Other Liabilities=3,Other Assets=5"
 FINEORG,"ok:consolidated:headline=10:cols=13;schedules=Fixed Assets=11,Borrowings=4,Other Liabilities=4,Other Assets=5:standalone_years=1"
+FISCHER,"ok:consolidated:headline=10:cols=13;schedules=Fixed Assets=9,Borrowings=4,Other Liabilities=4,Other Assets=5:standalone_years=8"
