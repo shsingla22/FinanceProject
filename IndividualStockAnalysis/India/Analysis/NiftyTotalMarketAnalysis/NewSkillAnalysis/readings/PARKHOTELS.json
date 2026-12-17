@@ -1,0 +1,1001 @@
+{
+ "symbol": "PARKHOTELS",
+ "stamp": "a84aefbb5e252ff5d05d2874ffb49675",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:02:28",
+ "usage": {
+  "input": 122279,
+  "output": 21439,
+  "seconds": 187
+ },
+ "cost_usd": 1.835792,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 731.0,
+   "sales_prev_ttm_cr": 675.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 180.0,
+   "sales_growth_latest_quarter": 0.07784431137724557,
+   "opm_pct": 30.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 1136
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869933",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106753120",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653868",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530504",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449903",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106863112",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-09",
+    "title": "Investor presentation",
+    "doc_id": "106776218",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Apeejay Surrendra Park Hotels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438178",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Press Release regarding launch of Zone by The Park in New Market, Kolkata'.",
+    "doc_id": "106456050",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Updates — 'intimation regarding signing of Memorandum of Understanding'.",
+    "doc_id": "106457537",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Intimation regarding entering into a Lease Agreement'.",
+    "doc_id": "106459361",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106462556",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106469884",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Press Release on debut in Kerala with boutique properties viz. The Malabar House, Purity and Discovery'.",
+    "doc_id": "106476384",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Press Release on Launch of First Hotel in Bihar Zone Connect by The Park, Patna'.",
+    "doc_id": "106497531",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Press Release on Ran Baas, The Palace, Patiala celebrating its first anniversary'.",
+    "doc_id": "106504791",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Apeejay Surrendra Park Hotels Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520511",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106520512",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Press Release on Launch of The Park Unizen on EM Bypass in Kolkata'.",
+    "doc_id": "106545014",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Intimation regarding signing of Hotel Management and Licensing Agreement'.",
+    "doc_id": "106545767",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Intimation under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106561423",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Press Release on THE Lotus Palace Chettinad to host Kalai - an Art and ArchitectureFestival at Chettinad, Tamil Nadu'.",
+    "doc_id": "106561603",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Updates — 'Intimation under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading)Regulations, 2015'.",
+    "doc_id": "106563221",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Updates — 'Intimation under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106563222",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Intimation under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106565612",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Intimation under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106568056",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Intimation under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106569522",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106570175",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Cessation — Cessation of Mr Suresh Kumar as Non- Executive Independent Director of the company w.e.f. March 28, 2026.",
+    "doc_id": "106570187",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Intimation under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106572327",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576257",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Press Release on launch of three new hotels'.",
+    "doc_id": "106580104",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Press Release on signing of two hotel management agreements'.",
+    "doc_id": "106594397",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Apeejay Surrendra Park Hotels Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642656",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, w.r.t. financial results for the fourth quarter (Q4) and financial year ended March 31, 2026\".",
+    "doc_id": "106646273",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106683886",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release on expansion of the iconic bakery and confectionery brand, Flurys, inNorth India with a new café in Gurugram\".",
+    "doc_id": "106730655",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Apeejay Surrendra Park Hotels Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745556",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026.",
+    "doc_id": "106745589",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Press Release w.r.t. financial results for the first quarter (Q1) and three months ended on June 30, 2026'.",
+    "doc_id": "106748672",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'BRSR Report'.",
+    "doc_id": "106770813",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Resignation — Resignation of Mr Mr. Atul Khosla as Chief Financial Officer of the company w.e.f. September 17, 2026.",
+    "doc_id": "106783639",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Appointment — Appointment of Mr. Manish Bhagat as Chief Financial Officer of the company w.e.f. September 21, 2026.",
+    "doc_id": "106783643",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Cessation — Cessation of Mr. Atul Khosla as Chief Financial Officer of the company w.e.f. September 21, 2026.",
+    "doc_id": "106783647",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106783653",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — press release on appointment of Mr. Manish Bhagat as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company",
+    "doc_id": "106786125",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"Press Release on signing of Hotel Management Agreement\".",
+    "doc_id": "106797039",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Press Release regarding launch of Zone Connect by The Park , Visakhapatnam'.",
+    "doc_id": "106804671",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Press Release on signing of Hotel Management Agreement'.",
+    "doc_id": "106823287",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Updates — 'Press Release regarding launch of Zone Connect by The Park , Mathura'.",
+    "doc_id": "106854316",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 13, 2026.",
+    "doc_id": "106858967",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Apeejay Surrendra Park Hotels Limited has submitted to the Exchange, the financial results for the period and half-year ended September 30, 2026.",
+    "doc_id": "106858999",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Press Release w.r.t. financial results for the second quarter (Q2) and six months ended on September 30, 2026'.",
+    "doc_id": "106861864",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Press Release on signing a resort under Zone Connect by The Park on the Tamil Nadu-Puducherry border'.",
+    "doc_id": "106870485",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Letter of Award from Directorate of Tourism, Government of Meghalaya",
+    "doc_id": "106872042",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Capacity addition — Receipt of Letter of Award from Directorate of Tourism, Government of Meghalaya",
+    "doc_id": "106872045",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Press Release on the development of a Five-Star Hotel in New Shillong Township,Meghalaya'.",
+    "doc_id": "106880441",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Apeejay Surrendra Park Hotels runs 43 hotels with 2,729 keys under four brands (THE Park, THE Park Collection, Zone by The Park, Zone Connect by The Park): 8 owned (1,115 keys), 7 leased (336 keys) and 28 managed (1,278 keys). Rooms bring in about 48% of revenue and food and beverage about 43-44%, the latter including 100+ restaurants, bars and nightclubs and the Flurys bakery-café chain (112 outlets). Its owned hotels run at 93-94% occupancy, and operating revenue was ₹707 crore in FY26 and ₹347 crore in H1 FY27. Management fees from managed hotels are about 2% of revenue (₹7 crore in H1 FY27).",
+  "new": [
+   {
+    "name": "The Park Unizen – branded serviced residences at EM Bypass, Kolkata",
+    "kind": "business_line",
+    "what": "This is the company's first sale of residential property: 69 serviced apartments built with Ambuja Neotia next to a new 218-room Park hotel on its own land at EM Bypass, Kolkata. Phase 1 (33 apartments) is essentially sold out, ₹38.5 crore has been received, and Phase 2 is due in February-March 2027 at a price management expects to be at least 15% higher. Management says the apartment proceeds will pay for the hotel's construction, so the hotel is 'virtually free'.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Project launched February 2026 (press release dated 25 February 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect to close INR325 crores as part of our share from the sale of apartments over the next 3 years. Already INR38.5 crores has been received.",
+     "market": null
+    },
+    "numbers_note": "The company's share is given as ₹325 crore on the latest call (T1) and as about INR 3,450 mn (₹345 crore, about 55% of a ₹625 crore project value) in the presentation (P1). The average price is quoted as ₹19,500 per sq ft on the T1 call but about ₹20,633 per sq ft in P1 and T2. These are cash inflows; the documents do not say when or how they will be booked as revenue or profit.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹325 crore of expected proceeds over three years is roughly ₹108 crore a year, about 15% of trailing sales of ₹731 crore. This is on a cash basis only, because the documents do not state when the sales will be recognised as revenue; reported revenue could be nil until handover around 2030.",
+    "earnings_effect": "The documents describe it as cash flow that funds the hotel and strengthens the balance sheet, not as profit. Management says return on capital, now just under 10%, should go past 20% as such projects open; near-term other income from parked cash is expected to rise.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect to close INR325 crores as part of our share from the sale of apartments over the next 3 years. Already INR38.5 crores has been received."
+     },
+     {
+      "doc": "T1",
+      "quote": "Near 100% of the launched inventory is sold at an average price of INR19,500 per square foot."
+     },
+     {
+      "doc": "F012",
+      "quote": "The project comprises 69 serviced residences and is positioned alongside the upcoming THE Park Hotel."
+     }
+    ],
+    "watch": "Only half the apartments are sold, the Phase 2 price uplift is a forecast, revenue recognition is not explained, and the project's opening date has already moved from 2029 to 2030."
+   },
+   {
+    "name": "Flurys national roll-out (Delhi NCR entry, outsourced production)",
+    "kind": "business_line",
+    "what": "Flurys is a nearly 100-year-old Kolkata bakery-café brand that the company is turning into a national chain. It now has 112 outlets, opened its first Gurugram café in August 2026 and its first New Delhi outlet (Green Park) after that, and plans to enter Jaipur, Lucknow and Bangalore this year. It has hired a new chief operating officer and dropped its planned Delhi central kitchen in favour of outsourcing production to a vendor.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Brand dates from 1927; outlets grew from 17 in 2019 to 112; Delhi NCR entry began August 2026",
+    "numbers": {
+     "revenue_cr": 82.9,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 11.7,
+     "growth_pct": 29,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 35,
+     "target": "We expect Flurys revenues to cross ~INR100 crores in FY, '27, which will be a significant achievement.",
+     "market": null
+    },
+    "numbers_note": "Revenue is 'Total Income from Flurys' of INR 829 mn in FY26 (P1); the share of sales is computed against FY26 operating revenue of INR 7,073 mn. H1 FY27 income was INR 409 mn (P1; management said ₹42 crore on the call). Capex is guided at ₹30-40 crore a year; 35 is the midpoint.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Flurys was already about 12% of FY26 revenue (₹82.9 crore of ₹707 crore) and is guided to cross about ₹100 crore in FY27, with 140 outlets targeted by March 2027 and 250-300 by 2030. Same-store growth is stated at 9-10%.",
+    "earnings_effect": "Lower margin than the hotels: Flurys made about 8% in Q2 FY27 and about 9% in H1, expected to reach about 12% for the year, against a company operating margin of about 30%. New outlets also add right-of-use depreciation, which management cites as one reason profit after tax fell.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect Flurys revenues to cross ~INR100 crores in FY, '27, which will be a significant achievement."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are very confident to deliver Flurys in the range of 250 to 300 outlets by 2030."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the Q2 performance of Flurys has been very encouraging. We have had a margin of 8%."
+     }
+    ],
+    "watch": "Outlet targets have been missed and cut repeatedly (200 by FY27 became 140, and 400-500 by 2030 became 250-300); only 6 outlets opened in H1 FY27 against 28 more promised by March 2027."
+   },
+   {
+    "name": "The Park Mumbai, Juhu (Zillion Hotels acquisition)",
+    "kind": "acquisition",
+    "what": "The company bought close to 90% of Zillion Hotels, which owns a 60,000 sq ft property in Juhu, and is converting it into a 78-room luxury boutique hotel with a rooftop bar. This is its first hotel in Mumbai city (it already has one in Navi Mumbai). The fire clearance is in hand and the municipal clearance is awaited before work starts.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Acquisition completed in the September 2025 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 290,
+     "target": "Project should be completed by the end of next year.",
+     "market": "So, this market is enjoying ARRs in the range of 18,000 to 20,000."
+    },
+    "numbers_note": "Capex is the T2 figure of about ₹210 crore acquisition cost plus about ₹80 crore renovation; T1 says ₹188 crore has been paid so far for about 90%. No revenue figure is given for the hotel.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The documents give no revenue target. As an illustration only, 78 rooms at the stated Juhu room rate of ₹18,000-20,000 and the company's roughly 93% occupancy would be about ₹48-53 crore of room revenue a year, about 7% of trailing sales of ₹731 crore, before food and beverage.",
+    "earnings_effect": "It is a cost today: the acquisition loan roughly doubled gross debt from ₹150 crore to ₹300 crore and its interest is charged to profit, which management names as the main reason profit after tax fell. Management expects high revenue and profit from the first year after opening.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "INR188 crores has been paid for ~90% stake at the moment towards the acquisition of Zillion."
+     },
+     {
+      "doc": "T1",
+      "quote": "Project should be completed by the end of next year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, this market is enjoying ARRs in the range of 18,000 to 20,000."
+     }
+    ],
+    "watch": "The opening has slipped from June 2026 to December 2026 to March 2027 and now to about October 2027, and construction had not started as of the November 2026 call."
+   },
+   {
+    "name": "Heritage palace hotels (Ran Baas The Palace, Patiala and THE Lotus Palace, Chettinad)",
+    "kind": "product",
+    "what": "These are two luxury heritage hotels opened in the last two years under THE Park Collection, selling at room rates several times the group average. Ran Baas holds a One MICHELIN Key and won Tatler's Best New Hotel award for 2026. Both are still filling up: FY26 occupancy was about 20% at Patiala and about 30% at Chettinad.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ran Baas launched January 2025; Lotus Palace launched in 2024",
+    "numbers": {
+     "revenue_cr": 6,
+     "revenue_period": "Q3 FY26 (Ran Baas only; an analyst's estimate that management called close to correct)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expected Patiala - the occupancy to go close to about 50%",
+     "market": null
+    },
+    "numbers_note": "The company does not publish revenue by hotel. The ₹6 crore figure is an analyst's Q3 FY26 calculation for Ran Baas that management said was close to correct. Room rates are about ₹33,000 at Ran Baas and about ₹13,000 at Lotus Palace, against a group average near ₹7,800-8,300.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Ran Baas earned about ₹6 crore in a peak quarter at about 20% occupancy and management aims for about 50% occupancy. Even with both palaces maturing, that is a low-single-digit share of sales of ₹731 crore.",
+    "earnings_effect": "The documents say these hotels raise the group's average room rate but have added depreciation (named as a cause of lower profit after tax) and marketing spend while occupancy is still low; no margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As I mentioned that the Ran Baas has already clocked 33,000 ARR during the course of this year and it is likely to further go up and then of course the Lotus Palace has recorded 13,000 ARR and is also likely to go up."
+     },
+     {
+      "doc": "T1",
+      "quote": "Ran Baas The Palace in Patiala received the Tatler Best New Hotel Awards 2026 and was included among the Tatler Best 20 hotels in India."
+     }
+    ],
+    "watch": "Occupancy of 20-30% is far below the 50% management targets, and management itself says resort hotels take two to three years to stabilise."
+   },
+   {
+    "name": "Kerala entry – Purity at Lake Vembanad and The Malabar House, Fort Kochi",
+    "kind": "geography",
+    "what": "The company entered Kerala by buying Purity, a small lakefront luxury property with a houseboat, and agreeing to buy The Malabar House, a 17-key Relais & Châteaux hotel in Fort Kochi. Purity is complete and ₹21-odd crore has been paid. The Malabar House was awaiting final paperwork and is listed in the November presentation as a Q4 FY27 addition.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Share purchase agreement signed December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 64,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹64 crore is the stated combined cost of both properties, paid in stages. Stated room rates were about ₹14,000 at Purity and about ₹15,000 at The Malabar House. Purity is described as 17 rooms on one call and 15 on another.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About 31-34 keys in total at room rates of ₹14,000-15,000 is very small against sales of ₹731 crore; no revenue figure is given.",
+    "earnings_effect": "Not stated beyond lifting the average room rate; the purchase added to debt and interest cost.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "This marks the Company’s entry into Kerala, one of India’s most evocative and rapidly growing leisure destinations."
+     },
+     {
+      "doc": "T4",
+      "quote": "The acquisition of both Purity and Malabar House are being done in a staggered manner at a cost of INR 64 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have also paid INR21-odd crores towards the acquisition of Purity at Vembanad Lake in Kerala."
+     }
+    ],
+    "watch": "The Malabar House closing has slipped from June 2026 to October-November 2026 and is now shown as Q4 FY27."
+   },
+   {
+    "name": "Managed-hotel (asset-light) pipeline, including pilgrimage towns",
+    "kind": "business_line",
+    "what": "The company plans to grow from 43 hotels and 2,729 keys to 100 hotels and 7,500 keys by FY31, mostly through management contracts under the Zone brands, with managed keys rising from 1,278 to about 4,905. Recent openings and signings are in pilgrimage and leisure towns such as Mathura, Katra, Ayodhya, Ujjain, Bharatpur and Aurangabad. This is more of what it already does, but it is the main source of key growth.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Zone brand launched 2014; current roadmap set out November 2026",
+    "numbers": {
+     "revenue_cr": 7,
+     "revenue_period": "H1 FY27 (management fees)",
+     "share_of_sales_pct": 2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So over the next 3 years, I expect the management income coming out of this business, this vertical to actually rise to 4% from 2%.",
+     "market": null
+    },
+    "numbers_note": "The roadmap was 87 hotels and 6,719 keys by FY30 in the September 2026 presentation and is now 100 hotels and 7,500 keys by FY31.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management fees are 2% of revenue (₹7 crore in H1 FY27) and management expects them to reach 4% of revenue in three years.",
+    "earnings_effect": "Not stated as a margin; management describes it as capital-light growth that should improve return on capital.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So over the next 3 years, I expect the management income coming out of this business, this vertical to actually rise to 4% from 2%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our road map is to reach 100 hotels and 7,500 keys by FY31, which is over a period of 6 years, with managed properties forming a larger share of the portfolio."
+     }
+    ],
+    "watch": "Yearly additions have run well behind plan: FY27 additions were guided at 12 hotels and 472 keys in August and are now 7 hotels and 321 keys."
+   },
+   {
+    "name": "New owned hotels under construction or planned (Kolkata EM Bypass, Vizag, Pune, Navi Mumbai)",
+    "kind": "capacity",
+    "what": "The company plans to roughly double its owned rooms from 1,115 to about 2,112. The projects are a 218-room hotel at EM Bypass Kolkata, a 100-room beachfront luxury hotel at Vizag (₹150 crore, with a state government MoU that brings subsidies of ₹10-20 crore), about 200 rooms at Pune and a 250-room extension at Navi Mumbai. Kolkata and Vizag have their permissions and are due to open in 2030; Pune is due in early 2031 and Navi Mumbai in 2032.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "EM Bypass project launched February 2026; Vizag construction was about to start in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1140,
+     "target": "For information, over 400 keys of our own are now under development, ~220 at Kolkata, ~80 at Juhu Mumbai and 100 at Vizag.",
+     "market": null
+    },
+    "numbers_note": "₹1,140 crore is the August 2026 (T2) estimate for about 950 rooms across Pune, Navi Mumbai, Vizag, EM Bypass and Jaipur at about ₹1.2 crore a room. Capex is guided at about ₹100 crore for H2 FY27 and ₹150-200 crore for FY28, excluding Flurys.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "None of these hotels opens before 2030, so they add nothing to sales within about three years; no revenue figures are given for them.",
+    "earnings_effect": "This is an investment phase. Management says interest on project loans will be capitalised rather than charged to profit, and that return on capital should rise from just under 10% to above 20% once the hotels open.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This hotel will be completed at a cost of INR150 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "For information, over 400 keys of our own are now under development, ~220 at Kolkata, ~80 at Juhu Mumbai and 100 at Vizag."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Visakhapatnam, we have recently signed an MoU with the government of Andhra Pradesh for a new development, which is expected to receive subsidies in the range of INR10 crores to INR20 crores over the next 5 years."
+     }
+    ],
+    "watch": "Every one of these projects has been pushed back at least once in the past year (Vizag from 2027 to 2029 to the second half of 2030, Kolkata from 2028 to 2030, Pune from 2027 to 2031)."
+   },
+   {
+    "name": "Pune land – higher permitted building area and a second mixed-use project",
+    "kind": "business_line",
+    "what": "The permitted built-up area on the company's Pune land has risen from 2.5 lakh sq ft to 6.72 lakh sq ft because the site falls in the metro corridor. The company plans to use about 2.5-2.7 lakh sq ft for a hotel and about 4 lakh sq ft for residential or commercial development for sale, repeating the Kolkata model. Nothing has been launched.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Higher area first disclosed in the February 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the area (about 4 lakh sq ft for sale) but no price, partner, launch date or proceeds, so it cannot be sized.",
+    "earnings_effect": "Not stated; management says it should generate cash inflow instead of outflow and help fund the Pune hotel.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our plan is now to utilize 2.5 lakh square feet of FSI towards hotel development and 4 lakh plus square feet of FSI towards residential development, enhancing value for our company."
+     }
+    ],
+    "watch": "This is still a plan: the use (residential, commercial or IT park) is undecided and the Pune hotel itself has slipped to early 2031."
+   },
+   {
+    "name": "Five-star hotel at New Shillong, Meghalaya under a 60-year government concession",
+    "kind": "order",
+    "what": "In November 2026 the Government of Meghalaya named the company the selected bidder to design, build, finance and operate a five-star business hotel of at least 120 rooms at New Shillong for 60 years. It is the company's first public-private partnership concession in the documents and its first hotel in Meghalaya.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Letter of Award received 25 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing's annexure with the terms is not reproduced in the documents, so cost, timing and payments to the government are not available.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the room count (at least 120) and the 60-year term are stated; there is no cost, opening date or revenue figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "The hotel will have a minimum of 120 rooms and will be operated under the Company’s brand."
+     },
+     {
+      "doc": "F050",
+      "quote": "The project will be developed under a Design, Build, Finance, Operate and Transfer (DBFOT) model through a Public-Private Partnership (PPP) framework."
+     }
+    ],
+    "watch": "The company must fund and build this itself; it was awarded after the latest call and is in none of the stated capex plans."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-25",
+    "what": "Letter of Award to develop, operate and maintain a five-star business hotel of at least 120 rooms at New Shillong on a 60-year concession",
+    "customer": "Directorate of Tourism, Government of Meghalaya",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F048",
+    "quote": "The hotel will have a minimum of 120 rooms and will be operated under the Company’s brand."
+   },
+   {
+    "date": "2026-02-26",
+    "what": "20-year hotel management and licensing agreement for a proposed 100-room hotel under The Park brand at Chandmani Tea Estate, Siliguri",
+    "customer": "Luxmi Tea Co. Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "The construction of the hotel is proposed to be completed by March 2031."
+   },
+   {
+    "date": "2026-04-20",
+    "what": "Two hotel management agreements for Zone Connect by The Park at Ayodhya and Ujjain",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "We are pleased to inform that Apeejay Surrendra Park Hotels Limited (ASPHL) has signed two hotel management agreements, for the development of Zone Connect by The Park, Ayodhya and Zone Connect by The Park, Ujjain, thereby strengthening the Company’s presence in two of India’s most prominent spiritual destinations, known for their religious significance and growing tourism demand."
+   },
+   {
+    "date": "2026-09-28",
+    "what": "Hotel management agreement for a 63-key Zone Connect by The Park at Bharatpur, Rajasthan",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "The 63-key hotel will offer a comprehensive hospitality experience designed for both leisure and social occasions and will offer travelers a fresh and affable way to experience Bharatpur and its surrounding destinations."
+   },
+   {
+    "date": "2026-10-21",
+    "what": "Hotel management agreement for a 50-key Zone Connect by The Park at Aurangabad (Chhatrapati Sambhajinagar)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "This upcoming 50-key hotel on Beed Bypass will cater to business and leisure travellers, with contemporary dining, meeting and wellness facilities."
+   },
+   {
+    "date": "2026-11-25",
+    "what": "Signing of a 42-room Zone Connect by The Park resort near Auroville on the Tamil Nadu-Puducherry border",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "It is expected to commence operations in Q1 FY 2027–28."
+   },
+   {
+    "date": "2025-12-02",
+    "what": "12-year lease of a 42-room operating hotel (Casa De Katson) at Bardez, Goa",
+    "customer": "Katsons Hotel and Developer Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "The Hotel Property comprises of 42 rooms (excluding 1 additional room reserved for the Confirming Party) along with associated facilities, furniture, fittings, fixtures, plant & machinery, and all existing amenities."
+   },
+   {
+    "date": "2025-11-29",
+    "what": "MoU to lease and operate a 42-room hotel at Mathura for 12 years (opened November 2026 as Zone Connect by The Park Mathura)",
+    "customer": "M/s. Raman Industrial Enterprises",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "The Company intends to take the aforesaid hotel and manage the same for a lease term of 12 (twelve) years, subject to fulfilment of agreed conditions precedent, statutory approvals, and execution of a definitive Lease Deed."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-25",
+    "kind": "joint_venture",
+    "with": "Ambuja Neotia",
+    "what": "Joint development of The Park Unizen, 69 serviced residences beside a new 218-room Park hotel at EM Bypass, Kolkata; the presentation gives a 55:45 project share with Ambuja Neotia bearing the residential construction cost.",
+    "opens": "Sale of branded residences, a business the company was not in, and funding for the new Kolkata hotel",
+    "value_cr": 325,
+    "doc": "F012",
+    "quote": "Apeejay Surrendra Park Hotels and Ambuja Neotia, today, jointly announced the launch of The Park Unizen, a hospitality-integrated development of serviced residences on EM Bypass, marking a significant addition to the city’s evolving urban corridor."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Zillion Hotels & Resorts Private Limited (Juhu, Mumbai)",
+    "what": "Purchase of close to 90% of the company that owns a 60,000 sq ft Juhu property, being converted into a 78-room boutique hotel.",
+    "opens": "A first hotel in Mumbai city",
+    "value_cr": 188,
+    "doc": "T1",
+    "quote": "INR188 crores has been paid for ~90% stake at the moment towards the acquisition of Zillion."
+   },
+   {
+    "date": "2025-12-16",
+    "kind": "acquisition",
+    "with": "THALI Hotels and Destinations Private Limited and Fishermans Grove Resorts Private Limited (Purity, Lake Vembanad); The Malabar House, Fort Kochi",
+    "what": "Purchase of 100% of the companies holding the Purity lakefront property and Discovery houseboat, plus a staged purchase of The Malabar House.",
+    "opens": "Entry into Kerala luxury leisure",
+    "value_cr": 64,
+    "doc": "T4",
+    "quote": "The acquisition of both Purity and Malabar House are being done in a staggered manner at a cost of INR 64 crore."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of Andhra Pradesh",
+    "what": "MoU for the new 100-room Vizag hotel that makes it eligible for a capital subsidy and state GST refunds.",
+    "opens": "Subsidies of ₹10-20 crore on a ₹150 crore project",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In Visakhapatnam, we have recently signed an MoU with the government of Andhra Pradesh for a new development, which is expected to receive subsidies in the range of INR10 crores to INR20 crores over the next 5 years."
+   },
+   {
+    "date": "2026-11-25",
+    "kind": "partnership",
+    "with": "Directorate of Tourism, Government of Meghalaya",
+    "what": "Public-private partnership concession to build and run a five-star hotel of at least 120 rooms at New Shillong for 60 years.",
+    "opens": "A first hotel in Meghalaya and a first government concession",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "The project will be developed under a Design, Build, Finance, Operate and Transfer (DBFOT) model through a Public-Private Partnership (PPP) framework."
+   },
+   {
+    "date": "2026-02-26",
+    "kind": "partnership",
+    "with": "Luxmi Tea Co. Private Limited",
+    "what": "Management and licensing agreement for a 100-room Park-branded hotel to be built by the owner on a tea estate at Siliguri.",
+    "opens": "A Park-branded managed hotel in North Bengal",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "The Agreement is for a period of 20 (twenty) years from the Opening Date."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand for branded hotel rooms is growing faster than new supply",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And as per the latest ICRA report, demand is expected to grow by 7% to 9% against supply growth of 5% to 6% during financial year '26- '27."
+   },
+   {
+    "condition": "West Asia conflict, high energy prices and weak air traffic held back room rates in H1 FY27; management says this is easing",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Though there is some moderation in domestic and international air travel in H1, we expect strong growth as the geopolitical tensions have eased and energy prices have started coming down."
+   },
+   {
+    "condition": "Wedding dates and large conferences are concentrated in the second half of FY27",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Out of the 52 weddings, which are in the calendar of weddings for FY '27, 36 weddings are going to take place between now and March with the bulk of the weddings taking place in January, February as well as December."
+   },
+   {
+    "condition": "Faith and spiritual tourism is growing, supporting the company's pilgrimage-town hotels",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The good news in India is also on faith and spiritual tourism. This business is showing a remarkably strong growth."
+   },
+   {
+    "condition": "Change of government in West Bengal, which management expects to bring investment to Kolkata, its strongest market",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The government change which has happened is also very, very positive."
+   }
+  ],
+  "summary": "The one thing that is new to the company is selling branded residences: The Park Unizen in Kolkata has sold its first 33 of 69 apartments, and management expects about ₹325 crore of proceeds over three years (₹38.5 crore received), which is large against sales of ₹731 crore but is described only as cash flow that will fund the adjoining hotel. Flurys is the biggest growth line already in the numbers, at about ₹83 crore in FY26 (about 12% of revenue, up 29%) and guided to cross ₹100 crore in FY27, but it earns an 8-12% margin against about 30% for the group and has repeatedly cut its outlet targets. The Juhu Mumbai hotel, the Kerala properties and the two palace hotels are small or not yet open, and the new owned hotels in Kolkata, Vizag, Pune and Navi Mumbai do not open before 2030. The managed-hotel pipeline is more of the same, with fees expected to rise from 2% to 4% of revenue in three years. For now the new things are costing profit: H1 FY27 profit after tax fell to ₹26 crore from ₹30 crore because of higher interest and depreciation, and gross debt doubled to about ₹300 crore. Still unproven are the timing of nearly every project (most have slipped at least once), Phase 2 pricing at Unizen, how apartment sales will be recognised in the accounts, and whether Flurys can open outlets at the promised pace.",
+  "nothing_new_because": null
+ }
+}

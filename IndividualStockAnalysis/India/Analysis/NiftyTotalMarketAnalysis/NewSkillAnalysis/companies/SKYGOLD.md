@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Gems, Jewellery And Watches): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Gems, Jewellery And Watches): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

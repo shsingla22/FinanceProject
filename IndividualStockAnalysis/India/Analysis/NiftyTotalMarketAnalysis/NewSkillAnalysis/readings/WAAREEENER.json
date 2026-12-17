@@ -1,0 +1,1709 @@
+{
+ "symbol": "WAAREEENER",
+ "stamp": "b1bbbd6192ef2e2cee9846d32ea1fc59",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:05:38",
+ "usage": {
+  "input": 214455,
+  "output": 24649,
+  "seconds": 222
+ },
+ "cost_usd": 2.7016,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 31495.0,
+   "sales_prev_ttm_cr": 17953.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7518.0,
+   "sales_growth_latest_quarter": 0.2393669634025717,
+   "opm_pct": 18.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 153
+  },
+  "left_out": [
+   "the end of P1 (it runs to 63,933 characters)",
+   "2 older presentations of the year",
+   "the letters of 4 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844453",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729064",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614978",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106546908",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511440",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106831290",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106716520",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Receipt of order on November 11, 2025",
+    "doc_id": "106437899",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations.",
+    "doc_id": "106444731",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations by Sangam Solar One Private Limited, a wholly owned subsidiary at Samakhiali-Kutch, Gujrat, India.",
+    "doc_id": "106446825",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106449208",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106454193",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of order on November 28, 2025.",
+    "doc_id": "106456944",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Updates",
+    "doc_id": "106458443",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of order on December 05, 2025.",
+    "doc_id": "106461659",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — 'Intimation of Incorporation of step down subsidiary company.'",
+    "doc_id": "106465286",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations by Sangam Solar One Private Limited, a wholly owned subsidiary at Samakhiali-Kutch, Gujarat, India.",
+    "doc_id": "106467028",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — 'Intimation of Incorporation of step down subsidiary company.'",
+    "doc_id": "106468569",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — 'Intimation of Incorporation of Step Down Subsidiaries.'",
+    "doc_id": "106469556",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Resignation — Change in Senior Management Personnel.",
+    "doc_id": "106470660",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — 'Intimation of Incorporation of Step Down Subsidiaries.'",
+    "doc_id": "106470668",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — 'Intimation of Incorporation of Step Down Subsidiaries.'",
+    "doc_id": "106471597",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies bags 300 MW module supply order from Sembcorp. The response from the Company is awaited.",
+    "doc_id": "106472342",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Waaree Solar Americas Inc , a wholly owned subsidiary of the company, has executed a Binding term Sheet with United Solar Holding Inc.",
+    "doc_id": "106472374",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — 'Intimation of Incorporation of a Step Down Subsidiary Company.'",
+    "doc_id": "106472630",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies bags 300 MW module supply order from Sembcorp. The response from the Company is attached.",
+    "doc_id": "106473088",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106475538",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Incorporation of Step Down Subsidiaries.",
+    "doc_id": "106475562",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production by Waaree Power Private Limited, a wholly owned subsidiary at Sarodhi-Valsad, Gujarat, India.",
+    "doc_id": "106481471",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on December 29, 2025.",
+    "doc_id": "106481682",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Resignation — Resignation of Mr Amit Paithankar as Whole - Time Director & CEO of the company.",
+    "doc_id": "106481692",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Resignation — Resignation of Mr Amit Paithankar as Whole - Time Director & Chief Executive Officer of the company.",
+    "doc_id": "106481695",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Appointment — Appointment of Mr Jignesh Rathod as Chief Executive Officer of the company.",
+    "doc_id": "106481698",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Order on December 30, 2025.",
+    "doc_id": "106483677",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106484021",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026.",
+    "doc_id": "106487595",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energy Storage Solutions raises Rs 1,003 cr. The response from the Company is awaited.",
+    "doc_id": "106487601",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energy Storage Solutions raises Rs 1,003 cr. The response from the Company is attached.",
+    "doc_id": "106487694",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of order on January 08, 2026.",
+    "doc_id": "106492719",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Incorporation of Step Down Subsidiaries.",
+    "doc_id": "106499021",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Order dated January 19, 2026.",
+    "doc_id": "106501188",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on January 21, 2026 for the Unaudited Financial Results along with Limited Review Report for the Quarter and Nine Months ended December 31, 2025.",
+    "doc_id": "106503984",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"PRESS RELEASE for the Financial results for the Quarter and Nine Months ended December 31, 2025.\"",
+    "doc_id": "106503995",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — 'Violation of SEBI (PIT) Regulations, 2015 by Designated Person'.",
+    "doc_id": "106504015",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506331",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Order on February 04, 2026.",
+    "doc_id": "106520252",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Andhra secures Waaree Energies battery giga-factory with &#8377;8,175 crore investment. The response from the Company is awaited.",
+    "doc_id": "106540187",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Andhra secures Waaree Energies battery giga-factory with &#8377;8,175 crore investment. The response from the Company is attached.",
+    "doc_id": "106540376",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026.",
+    "doc_id": "106542428",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106542631",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Bagging/Receiving of orders/contracts — Intimation of receipt of Letter of Award.",
+    "doc_id": "106543699",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies, Premier Energies, solar stocks trim losses after clarification on US tariff; still down 5-10%.. The response from the Company is awaited.",
+    "doc_id": "106544445",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Update in relation to the news article on Imposition of preliminary countervailing duties by the U.S. Department of Commerce'.",
+    "doc_id": "106544525",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies, Premier Energies, solar stocks trim losses after clarification on US tariff; still down 5-10%.. The response from the Company is attached.",
+    "doc_id": "106544595",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 - Execution of Share Subscription Agreement between Waaree Solar Americas Inc., a wholly owned subsidiary of Waaree Energies Limited and United Solar Holdings Inc.",
+    "doc_id": "106554068",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Press Release — a press release dated March 14, 2026, titled \"Waaree Energies Limited Announces India s Largest 10 GW Integrated Ingot and Wafer Manufacturing Facility in Nagpur.\"",
+    "doc_id": "106557658",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — completion ofacquisition of 53,68,551 series B preferred shares of United Solar Holding Inc.",
+    "doc_id": "106558516",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106558566",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — press release dated March 18, 2026, titled \"Waaree Energies Powers Up As The Title Sponsor For Rajasthan Royals\".",
+    "doc_id": "106560263",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release (Revised) — a revised press release dated March 18, 2026, titled \"Waaree Energies powers up as the main Principal Partner for Rajasthan Royals.\".",
+    "doc_id": "106560364",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Intimation Regarding Transfer Of Shares By Mr. Chimanlal Tribhovandas Doshi, Forming Part Of the Promoter Group Of The Company towards Charitable Purpose.",
+    "doc_id": "106560589",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Friday, March 20, 2026.",
+    "doc_id": "106562650",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Resignation — Resignation of Mr Amit Ashok Paithankar as Whole - Time Director and CEO of the company w.e.f. March 20, 2026.",
+    "doc_id": "106562656",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Appointment — Appointment of Mr Jignesh Rathod as Whole - Time Director and CEO of the company w.e.f. March 21, 2026.",
+    "doc_id": "106562661",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Resignation — Resignation of Ms Sonal Shrivastava as Chief Financial Officer of the company w.e.f. March 20, 2026.",
+    "doc_id": "106562664",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Appointment — Appointment of Mr Abhishek Pareek as Chief Financial Officer of the company w.e.f. March 21, 2026.",
+    "doc_id": "106562668",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Change in Management — Change in Management.",
+    "doc_id": "106562669",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106562681",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Tuesday, March 24, 2026.",
+    "doc_id": "106565685",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 24, 2026.",
+    "doc_id": "106565695",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106577493",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations by Sangam Solar One Private Limited, a wholly owned subsidiary at Samakhiali-Kutch, Gujrat, India.",
+    "doc_id": "106580246",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Waaree Energies Limited has submitted to the Exchange, the Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106604657",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Waaree Energies Limited has informed the Exchange that the Board of Directors has approved Raising of Funds through QIP for an aggregate amount not exceeding Rs. 10,000 crores subject to such regulatory/statutory approvals as may be required and the approval of shareholders of the Company.",
+    "doc_id": "106604669",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Acquisition.",
+    "doc_id": "106604676",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Re-appointment of M/s. Mahajan and Aibara, Chartered Accountant LLP as Internal Auditor of the Company.",
+    "doc_id": "106604684",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Re-Appointment of M/s. V J Talati & Co. as Cost Auditor of the Company.",
+    "doc_id": "106604689",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Press Release for the Quarter and Financial Year ended March 31, 2026\".",
+    "doc_id": "106604695",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Waaree Energies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604713",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Agreements — Execution of Power Purchase Agreement by Waaree Forever Energies Four Private Limited, a wholly owned step - down subsidiary of the Company.",
+    "doc_id": "106611706",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Waaree Energies Limited has informed the Exchange that Waaree Power Private Limited, a wholly-owned subsidiary has acquired Waaree Semicon Private Limited, thereby making it a step - down subsidiary.",
+    "doc_id": "106625087",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Intimation regarding transfer of shares by Mr. Chimanlal Tribhuvandas Doshi, Promoter of the Company towards Charitable/Educational purpose.",
+    "doc_id": "106651485",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts.",
+    "doc_id": "106663282",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106668864",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation — Resignation of Senior Management Personnel.",
+    "doc_id": "106669225",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — 'Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.'",
+    "doc_id": "106673188",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "Updates — 'Media statement by the Company, titled Waaree Energies' Clarifies U.S. Customs Determination. '.",
+    "doc_id": "106678704",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106680492",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Waaree Energy Storage Solutions Commences India s Advanced Automated BESS Container Manufacturing Facility.\"",
+    "doc_id": "106700061",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Order.",
+    "doc_id": "106701397",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Order.",
+    "doc_id": "106707088",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Waaree Energies Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) for the quarter ended Jun 30, 2026.",
+    "doc_id": "106715621",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, for the Unaudited Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106715958",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Commissioning of Project.",
+    "doc_id": "106716198",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Violation of SEBI (PIT) Regulations, 2015 by Designated Person.",
+    "doc_id": "106716253",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Order.",
+    "doc_id": "106720978",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Incorporation of Step - Down Subsidiary.",
+    "doc_id": "106724897",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Incorporation of Step Down Subsidiary.",
+    "doc_id": "106729456",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Acquisition.",
+    "doc_id": "106732138",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Incorporation of Step - Down Subsidiary.",
+    "doc_id": "106732159",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Intimation regarding execution of the Share Subscription and Shareholders' Agreement (SSHA) and Energy Supply Agreement (ESA) by the Wholly Owned Subsidiary.",
+    "doc_id": "106740299",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Intimation under Regulation 30 - Execution of Joint Venture Agreement by the subsidiaries of the Company.",
+    "doc_id": "106742787",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosures Requirements) Regulations, 2015.",
+    "doc_id": "106760412",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Bagging/Receiving of orders/contracts — Intimation of Receipt of Letter of Award.",
+    "doc_id": "106760416",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Saturday, August 29, 2026.",
+    "doc_id": "106761270",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Appointment — Appointment of Ms Mona Bhide (DIN: 05203026) as an Additional Non- Executive Independent Director of the company w.e.f. August 30, 2026.",
+    "doc_id": "106761276",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Retirement — Retirement due to completion of first term of five years of Ms. Richa Goyal, Non - Executive Independent Director.",
+    "doc_id": "106761282",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Consolidation of the Company's Manufacturing Facilities from Tumb & Nandigram to the Company's existing manufacturing facility at Chikhli, Gujarat'.",
+    "doc_id": "106761300",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (\"BRSR\")' forming part of the Annual Report for FY 2025 - 26.",
+    "doc_id": "106767028",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Letter sent to Shareholders'.",
+    "doc_id": "106767031",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Bagging/Receiving of orders/contracts — Intimation of Letter of Award.",
+    "doc_id": "106786611",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Wednesday, September 23, 2026.",
+    "doc_id": "106790058",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Amalgamation/Merger — Scheme of Amalgamation of Indosolar Limited with Waaree Energies Limited and their respective shareholders pursuant to Sections 230 to 232 of the Companies Act, 2013.",
+    "doc_id": "106790062",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Outcome of Board Meeting — Scheme of Amalgamation of Indosolar Limited with Waaree Energies Limited and their respective shareholders pursuant to Sections 230 to 232 of the Companies Act, 2013.",
+    "doc_id": "106791288",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled Waaree Clean Energy Solutions enters India s specialty gases market to power semiconductor and Solar manufacturing.\"",
+    "doc_id": "106791327",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Commencement of Commercial Production by Waaree Power Private Limited, a wholly owned subsidiary of the Company at Sarodhi, Valsad, Gujarat.'.",
+    "doc_id": "106803703",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Waaree Energies Limited has submitted to the Exchange the Outcome of Board Meeting held on Tuesday, October 27, 2026.",
+    "doc_id": "106831037",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Acquisition.",
+    "doc_id": "106831057",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release for the Unaudited Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106831122",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — Violation of SEBI (PIT) Regulations, 2015 by Designated Person.",
+    "doc_id": "106831136",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106835646",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Commencement of commercial production/operations — Commencement of Commercial Production by Waaree Solar Americas Inc., wholly owned subsidiary at Brookshire, Texas, USA.",
+    "doc_id": "106836433",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Completion of Acquisition.",
+    "doc_id": "106837490",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 31, 2026.",
+    "doc_id": "106838563",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — Acquisition.",
+    "doc_id": "106838567",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Action(s) taken or orders passed — orders passed.",
+    "doc_id": "106840890",
+    "opened": false
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Change in Investor Relations Agency'.",
+    "doc_id": "106852523",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies to invest ?15,000 cr in green ammonia project in Andhra. The response from the Company is awaited.",
+    "doc_id": "106854957",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Clarification on the news article published by Moneycontrol on November 11, 2026 titled \"Waaree admitted misreporting solar import origin in submission to US trade commission\"",
+    "doc_id": "106855998",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "News Verification — The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies to invest ?15,000 cr in green ammonia project in Andhra. The response from the Company is attached.",
+    "doc_id": "106856444",
+    "opened": false
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Commencement of commercial production/operations — Commencement of commissioning of its new battery pack manufacturing line by its subsidiary company - Waaree Energy Storage Solutions Private Limited",
+    "doc_id": "106861215",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release titled \"Waaree Energies Named Kiwa PVEL Top Performer in All Eight Test Categories of 2026 Scorecard Update.\".",
+    "doc_id": "106864833",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Execution of Power Purchase Agreement by Waaree Forever Energies Private Limited, a wholly owned subsidiary of the Company.'.",
+    "doc_id": "106867439",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Commissioning of its Solar Power Facility.",
+    "doc_id": "106887417",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Waaree Energies makes solar PV modules (about 26 GW of capacity, including 1.6 GW in the USA at end-September 2026, described as the largest non-Chinese maker) and solar cells (5.4 GW in India). It sells to utilities, power producers and commercial buyers, to rooftop customers through a franchise network, and to US customers. In Q2 FY27 revenue was 46.1% retail, 22.9% utility/IPP/C&I, 18.5% overseas and 12.6% EPC, O&M and T&D (through listed subsidiary Waaree Renewable Technologies). Management says modules are still about 80-85% of revenue.",
+  "new": [
+   {
+    "name": "Retail rooftop solar and kits (franchise 'cash and carry' channel)",
+    "kind": "customer_class",
+    "what": "Waaree sells modules and packaged rooftop kits (with inverters, and small batteries being added) through 775+ exclusive franchise outlets and about 3,000 distribution points. The channel was started around 2016-17 and the kit business in April 2025, but it has only now become the largest revenue stream. Management puts its share of the Indian retail solar market at about 30%.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Channel started around 2016-17; kit business started April 2025",
+    "numbers": {
+     "revenue_cr": 5753,
+     "revenue_period": "H1 FY27 (April-September 2026)",
+     "share_of_sales_pct": 37,
+     "growth_pct": 252,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year we are looking at around Rs. 10,000 to Rs. 11,000 crore revenue from this stream alone",
+     "market": "Residential plus C&I rooftop installations in India are running near 15 GW a year (AC), as management states"
+    },
+    "numbers_note": "Growth of about 252% is Q2 FY27 retail revenue (Rs 3,464 crore) against Q2 FY26 (Rs 982 crore). For the half year management said 'almost 2x'. Over 92% of retail revenue is still modules. Retail orders are largely not counted in the order book.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Retail was already 37% of H1 FY27 revenue and 46.1% of Q2. The FY27 target of Rs 10,000-11,000 crore compares with trailing twelve-month sales of Rs 31,495 crore.",
+    "earnings_effect": "Retail earns a price premium over utility sales. Management gave a non-DCR margin of about 1.5-2 cents per watt for retail against 1-1.25 cents for utility, and expects operating leverage as each franchise sells more products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "reached Rs. 5,753 crores in H1 FY '27, almost 2x year-on-year, and accounted for 37% of total"
+     },
+     {
+      "doc": "T1",
+      "quote": "year we are looking at around Rs. 10,000 to Rs. 11,000 crore revenue from this stream alone."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have started the kit business in April 2025"
+     }
+    ],
+    "watch": "Management expects module prices to correct in FY28 as domestic cell capacity rises, and retail megawatt volumes are not disclosed, so price versus volume cannot be separated."
+   },
+   {
+    "name": "US manufacturing (Texas and Arizona) replacing exports from India",
+    "kind": "geography",
+    "what": "Waaree now makes modules in the USA rather than shipping them from India. The first 1.6 GW in Texas ran at 71% utilisation in Q2 FY27, a second 1.6 GW in Texas began commercial production on 29 October 2026, and the acquired Arizona plant is being upgraded from 1.0 to 1.6 GW for about US$37 million, taking US capacity to 4.8 GW. Exports from India have collapsed (Rs 89 crore in Q2 against Rs 2,143 crore a year earlier) after US duties and a minimum import price.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First 1.6 GW US plant operating since FY25; second Texas phase commenced 29 October 2026",
+    "numbers": {
+     "revenue_cr": 2688.5,
+     "revenue_period": "H1 FY27 (domestic-US revenue)",
+     "share_of_sales_pct": 17.4,
+     "growth_pct": 113,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Waaree Solar Americas to have 4.8 gigawatt of PV manufacturing capacity",
+     "market": "Management cited US module demand of about 70-80 GW a year (February 2026 call)"
+    },
+    "numbers_note": "The 17.4% share is Rs 2,688.5 crore of H1 FY27 revenue of Rs 15,449.5 crore, both from the presentation table. Domestic-US orders are 43.8% of the Rs 59,200 crore order book. The Arizona upgrade of US$37 million is not converted.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "US-made sales were about 17% of H1 FY27 revenue from 1.6 GW running at 59-71% utilisation. Capacity is trebling to 4.8 GW, and 43.8% of the Rs 59,200 crore order book is domestic-US.",
+    "earnings_effect": "Higher margin than exports: management gave about 8-9 cents of EBITDA per watt at 70%+ utilisation (including a 7-cent US manufacturing incentive) against 3-4 cents on exports from India. It expects realisations to rise from 26-27 cents towards 30-35 cents after the Section 232 price floor.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our domestic US manufacturing recorded revenue growth of 113% in H1 FY '27"
+     },
+     {
+      "doc": "T1",
+      "quote": "the domestic revenue of US increased to Rs. 1,300 crores from Rs. 732 crores."
+     },
+     {
+      "doc": "F115",
+      "quote": "has commenced commercial production from these lines on October 29, 2026 at 10:00 a.m."
+     }
+    ],
+    "watch": "A large part of the margin is the US manufacturing tax credit; about 3 GW of export orders were dropped from the reported book, and US customs and trade proceedings on past shipments are still open."
+   },
+   {
+    "name": "10 GW solar cell plant at Unn (cell capacity 5.4 GW to 15.4 GW)",
+    "kind": "capacity",
+    "what": "Waaree is adding 10 GW of cell capacity in Gujarat, about 5 GW planned to start in Q3 FY27 and 5 GW in Q4. This lifts own-cell cover of its Indian module capacity from about 22% to about 65%. The cells are used in its own modules, so it can sell more domestic-content (DCR) modules without buying cells from others.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Equipment on site by July 2026; commissioning planned in Q3 and Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Once this is completed, Waaree shall achieve total cell capacity of 15.4 gigawatts, largest in the country",
+     "market": null
+    },
+    "numbers_note": "Capex for the cell plant alone is not given; it sits inside about Rs 12,429 crore for the solar value chain. Management expects only 30-40% utilisation of the new cell lines in Q4 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The cells are consumed in Waaree's own modules, so the effect is on the mix and margin of module sales rather than a separate revenue line. Management spoke of about 10 GW of cell production in FY28.",
+    "earnings_effect": "Management calls this the largest margin lever: DCR margins are 7-8 cents per watt against 1-2 cents on non-DCR, and cell-integrated lines earn 35-40%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Ratio of cell-to-module capacity would rise from currently around 22% to around 65%."
+     },
+     {
+      "doc": "T1",
+      "quote": "the margins are between 7 to 8 cents."
+     }
+    ],
+    "watch": "Cell lines take four to six months to ramp, the existing cell plant drew a pollution-board closure direction in January 2026 (since revoked), and DCR prices are expected to fall as industry cell capacity grows from about 40 GW to 60 GW."
+   },
+   {
+    "name": "10 GW ingot and wafer plant at Nagpur",
+    "kind": "capacity",
+    "what": "Waaree is building its first ingot and wafer plant, one step upstream of cells, at Butibori, Nagpur. Construction has started and equipment orders are placed. It is timed for a proposed rule (ALMM List-III) requiring domestic wafers from June 2028.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Groundbreaking March 2026; commercial production targeted September 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5500,
+     "target": "September 27 is what we are envisaging as date of commercial production starting for Ingot and Wafer Facility of 10 gigawatts",
+     "market": null
+    },
+    "numbers_note": "The April 2026 call gave capex of Rs 6,200 crore; the October 2026 call states Rs 5,500 crore. Management also cited a PLI approval of about Rs 1,920 crore linked to the integrated wafer-cell-module capacity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Output is for Waaree's own cells, so the documents give no separate sales figure. Management said only that selling wafers into the US market is 'on the plan'.",
+    "earnings_effect": "Management says deeper integration supports margins and gave no figure; incentives are not counted in its project decisions.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "capex is Rs. 5,500 crores, which is announced."
+     },
+     {
+      "doc": "T1",
+      "quote": "So around September next year. September 27 is what we are envisaging as date of commercial"
+     }
+    ],
+    "watch": "An investor on the call noted that foundation work was still under way in October 2026, and the wafer mandate is still a proposal."
+   },
+   {
+    "name": "Battery energy storage (cells, packs, containers)",
+    "kind": "business_line",
+    "what": "Waaree is building a storage business at Rola, Gujarat, planned at 20 GWh in two phases. A 5.15 GWh container line started in July 2026, a 5.15 GWh pack line was commissioned on 14 November 2026, and 3.5 GWh of cell making is due to start pilot production in Q4 FY27. Phase 2 (16.5 GWh of cells) is still at planning stage and waits on policy clarity or overseas orders.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Container line started July 2026; pack line commissioned 14 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10000,
+     "target": "at the capacity of 20 gigawatt-hour, it can be business ranging its revenue from Rs. 18,000 crores to Rs. 20,000 odd crores",
+     "market": "India annual BESS and EV battery additions of about 100 GWh by 2035 (company's internal assessment)"
+    },
+    "numbers_note": "Capex of about Rs 10,000 crore is for the full 20 GWh; Rs 1,607 crore was deployed by 30 September 2026. The subsidiary raised about Rs 1,003 crore of equity in January 2026. Management's peak revenue estimate for phase 1 is Rs 4,000-5,000 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's phase 1 peak revenue of Rs 4,000-5,000 crore is about 13-16% of trailing sales of Rs 31,495 crore. The Rs 18,000-20,000 crore figure needs phase 2, which is not yet committed.",
+    "earnings_effect": "Investment phase now, with staff costs already in the accounts. In April 2026 management expected 18-20% margins without policy support, and said cells compliant with US sourcing rules sell at 25-30% above Chinese cell prices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "revenue at peak, around $4,000 to $5,000 crore of revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are starting to receive orders. Those order sizes are small"
+     },
+     {
+      "doc": "F124",
+      "quote": "having an annual installed capacity of 5.15 GWh, at its factory situated at Rola"
+     }
+    ],
+    "watch": "Orders so far are small, cell making is unproven for the company, and phase 2 depends on policy or overseas offtake."
+   },
+   {
+    "name": "Power equipment: inverters, transformers and electrolysers",
+    "kind": "business_line",
+    "what": "Three new manufacturing lines sit beside the solar business. Solar inverters reached 4.15 GW at Sarodhi (3.05 GW started December 2025, 1.10 GW more in September 2026) and are sold through the retail channel. Transformers at Alwar are being taken from 9,530 MVA to 20,000 MVA by March 2027. A 1 GW alkaline electrolyser plant at Dungri is due in FY27, and the hydrogen subsidiary has also announced an entry into specialty gases.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Inverter production from 29 December 2025; transformer expansion and electrolyser plant due in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 547.8,
+     "order_value_cr": null,
+     "capex_cr": 1048,
+     "target": "Ballpark revenue from these three units and product put together could be around Rs. 7,000 crores to Rs. 8,000-odd crores",
+     "market": "By 2035: India solar inverters about $1.6 billion a year, India transformers about $6.5 billion a year, global green hydrogen about $231 billion a year (presentation)"
+    },
+    "numbers_note": "Order book is the sum of Rs 333 crore for transformers and about Rs 214.8 crore for electrolysers; no inverter order book is given. Capex is the sum of Rs 192 crore, Rs 180 crore and Rs 676 crore from the presentation; on the call management said 'roughly around 1,200 odd crores'. The revenue figure is a potential at capacity with no date attached.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's combined ballpark of Rs 7,000-8,000 crore is about 22-25% of trailing sales of Rs 31,495 crore. No split between the three is given, and order books today total only about Rs 548 crore.",
+    "earnings_effect": "Management expects EBITDA of 18-22% for inverters and transformers and 13-15% for electrolysers, with contribution starting from Q1 FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Ballpark revenue from these three units and product put together could be around Rs. 7,000"
+     },
+     {
+      "doc": "T1",
+      "quote": "for transformers, we are expecting EBITDA of around 18% to 22%"
+     },
+     {
+      "doc": "F109",
+      "quote": "manufacturing of Waaree Power Private Limited stands increased from 3.05 GW to 4.15"
+     }
+    ],
+    "watch": "The revenue figure is a capacity-based ballpark, and the electrolyser market depends on green hydrogen demand that management itself describes as early."
+   },
+   {
+    "name": "Transmission and distribution EPC (Associated Power Structures acquisition)",
+    "kind": "acquisition",
+    "what": "Listed subsidiary Waaree Renewable Technologies bought about 55% of Associated Power Structures, a transmission tower and T&D contractor, for about Rs 1,225 crore. This takes the group into transmission and distribution, with tower capacity of 108,000 tonnes a year and another 100,000 tonnes planned at Azamnagar by FY28.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Announced in Q4 FY26; acquisition completed in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2200,
+     "order_value_cr": null,
+     "capex_cr": 1225,
+     "target": null,
+     "market": "The approved GEC-III scheme has an outlay of Rs 1.86 lakh crore for renewable transmission and storage infrastructure (presentation)"
+    },
+    "numbers_note": "Rs 1,225 crore is the purchase price of the stake. T&D was 3.7% of the group order book at October 2026. T&D revenue is reported inside 'EPC, O&M and T&D', which was 12.6% of Q2 FY27 revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The T&D order book of Rs 2,200 crore+ is about 7% of trailing sales of Rs 31,495 crore, and tower capacity is being nearly doubled. No T&D revenue figure is disclosed.",
+    "earnings_effect": "Lower margin than the existing EPC business: T&D earns 10-11% EBITDA against 17-18% for the solar EPC subsidiary, giving a blended 14-15%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "acquisition of an approximately 55% stake in Associated Power Structures for approximately"
+     },
+     {
+      "doc": "T1",
+      "quote": "business in general gets 10% to 11% of EBITDA."
+     },
+     {
+      "doc": "P1",
+      "quote": "including ₹ 2,200 Cr+ of T&D"
+     }
+    ],
+    "watch": "T&D revenue is not shown separately, and it dilutes the subsidiary's margin."
+   },
+   {
+    "name": "Renewable power infrastructure (develop-and-sell power projects)",
+    "kind": "business_line",
+    "what": "Waaree now secures land, grid connectivity and power purchase agreements, builds projects with its own equipment and EPC, and plans to sell them to funds while keeping at most a minority stake. It has connectivity for 11.58 GW, agreements for about 1,778 MW of solar plus 2,800 MWh of storage and a 300 MW wind project. It commissioned a 170 MW solar unit at Neemuch on 12 December 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "PPAs signed over the 18-24 months to October 2026; first 118.8 MW commissioned 28 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3250,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs 3,250 crore is the total commitment including debt, equity and guarantees. Rs 3,167 crore was deployed in 'RE-Power Infrastructure & T&D' by 30 September 2026, which includes the T&D acquisition.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, tariff or sale value is given. Management describes it mainly as a captive sales channel for modules, storage, transformers and EPC, with possible capital gains when projects are sold.",
+    "earnings_effect": "Not stated in figures; management expects premiums on handing over projects and extra equipment and EPC sales.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have committed around Rs. 3,250-odd crores of capital to this business"
+     },
+     {
+      "doc": "T1",
+      "quote": "We are not looking to build it as hold-to-maturity annuity assets."
+     },
+     {
+      "doc": "F126",
+      "quote": "development of 700 MW Solar and 700 MW/2800 MWh Energy Storage Solution (“ESS”)"
+     }
+    ],
+    "watch": "It ties up capital and carries land, connectivity and buyer risk; no project sale has yet been reported."
+   },
+   {
+    "name": "Solar glass plant (2,500 tonnes per day)",
+    "kind": "capacity",
+    "what": "The board approved a Rs 3,900 crore solar glass plant near Navsari, Gujarat, enough for about 17 GW of modules a year. Glass is about 23% of module cost. Only land and site work have been paid for so far, and a technology partner is not yet chosen.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval reported in the Q4 FY26 results (April 2026); expected live in FY29",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3900,
+     "target": "this facility should go live in FY '29",
+     "market": "India PV glass demand of about 17,386 tonnes per day by 2030 against 12,000 of domestic capacity (presentation)"
+    },
+    "numbers_note": "Rs 360 crore was deployed by 30 September 2026, on land and site preparation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The glass is for Waaree's own modules; management says the capacity is below its own requirement, so no outside sales are indicated.",
+    "earnings_effect": "Management expects cost below Chinese landed glass and a margin cushion, with no figure given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Planned Capex: ₹3,900 Cr"
+     },
+     {
+      "doc": "T1",
+      "quote": "We are in discussion with multiple partners for technology."
+     }
+    ],
+    "watch": "No technology partner is signed and almost all the capex is still to be spent."
+   },
+   {
+    "name": "Data centre entity",
+    "kind": "business_line",
+    "what": "On 30 October 2026 Waaree bought Waaree Green Data Centers Private Limited and its two subsidiaries from its own listed subsidiary for Rs 1 lakh. Management did not say whether it will run data centres or only supply them with power, and said any spending falls inside the existing renewable-infrastructure commitment.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 27 October 2026; acquisition completed 30 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 0.01,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management's guess is 15-20 GW of additional solar and storage demand in India driven by data centres"
+    },
+    "numbers_note": "Rs 1 lakh converted to Rs 0.01 crore; this is the price paid for the shell companies.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, capital or revenue plan for data centres.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F116",
+      "quote": "has today completed the acquisition of 100% equity stake in Waaree Green Data"
+     },
+     {
+      "doc": "T1",
+      "quote": "This Rs. 3,200 crores RE power infrastructure commitment includes any kind of annuity or any"
+     }
+    ],
+    "watch": "Asked directly what it will do in data centres, management answered only in general terms."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-21",
+    "what": "Supply of 2 GW of solar modules in FY27 and FY28",
+    "customer": "Unnamed leading Indian solar developer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F104",
+    "quote": "on September 21, 2026 for supply of 2 GW solar modules from a renowned customer who is"
+   },
+   {
+    "date": "2026-01-19",
+    "what": "Supply of 2,000 MW of solar modules by the US subsidiary",
+    "customer": "Unnamed US utility-scale solar and storage developer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "received an order on January 19, 2026 for supply of 2000 MW solar modules from a renowned"
+   },
+   {
+    "date": "2025-12-30",
+    "what": "Supply of 1,500 MW of solar modules (1,000 MW DCR, 500 MW non-DCR)",
+    "customer": "Unnamed Indian power generation, transmission and distribution company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "December 30, 2025 for supply of 1500 MW (1000 MW DCR and 500 MW Non – DCR) solar"
+   },
+   {
+    "date": "2026-08-27",
+    "what": "SECI letter of award to develop 700 MW solar with 700 MW/2,800 MWh storage at Solapur; power purchase agreement signed 20 November 2026",
+    "customer": "Solar Energy Corporation of India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F097",
+    "quote": "development of 700 MW Solar and 700 MW/2800 MWh Energy Storage Solution (“ESS”)"
+   },
+   {
+    "date": null,
+    "what": "1,520 MWh battery storage EPC order won by Waaree Renewable Technologies (Q1 FY27)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Waaree RTL received 1,520 MWh BESS EPC order"
+   },
+   {
+    "date": "2026-06-15",
+    "what": "Supply of 800 MW of solar modules in FY27",
+    "customer": "Unnamed Indian energy solutions provider",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F076",
+    "quote": "15, 2026 for supply of 800MW solar modules from a renowned customer who is a leading energy"
+   },
+   {
+    "date": "2026-08-01",
+    "what": "Supply of 739.71 MW of solar modules in FY27 and FY28",
+    "customer": "Unnamed Indian renewable energy solutions provider",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F089",
+    "quote": "today, i.e. August 01, 2026 for supply of 739.71 MW solar modules from a renowned"
+   },
+   {
+    "date": "2026-02-23",
+    "what": "Supply of 500 MW of solar modules in FY27",
+    "customer": "Unnamed Indian solar developer and independent power producer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F043",
+    "quote": "23, 2026 for supply of 500MW solar modules from a renowned customer who is a solar power"
+   },
+   {
+    "date": "2026-02-24",
+    "what": "SECI letter of award to develop a 300 MW wind power project at Dwarka, Gujarat; 25-year power purchase agreement signed 6 May 2026",
+    "customer": "Solar Energy Corporation of India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F044",
+    "quote": "February 24, 2026 from Solar Energy Corporation of India Limited for development of 300MW"
+   },
+   {
+    "date": "2025-12-05",
+    "what": "Supply of 288 MW of solar modules by the US subsidiary",
+    "customer": "Unnamed US utility-scale solar and storage developer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "received an order on December 05, 2025, for supply of 288 MW solar modules from a renowned"
+   }
+  ],
+  "order_book": {
+   "value_cr": 59200,
+   "as_of": "2026-10-26",
+   "doc": "T1",
+   "quote": "Our total order book as on 26th of October '26, was around Rs. 59,200 crores."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Associated Power Structures Private Limited (through Waaree Renewable Technologies)",
+    "what": "Purchase of about 55% of a transmission tower and T&D contractor.",
+    "opens": "Entry into transmission and distribution EPC.",
+    "value_cr": 1225,
+    "doc": "T2",
+    "quote": "acquisition of an approximately 55% stake in Associated Power Structures for approximately"
+   },
+   {
+    "date": "2026-03-16",
+    "kind": "partnership",
+    "with": "United Solar Holding Inc. (polysilicon plant in Oman)",
+    "what": "The US subsidiary bought series B preferred shares for about US$30 million.",
+    "opens": "A traceable, non-Chinese polysilicon supply for modules sold in the USA.",
+    "value_cr": 255,
+    "doc": "F050",
+    "quote": "today completed the acquisition of 53,68,551 series B preferred shares of United Solar"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Meyer Burger (US module assets, Arizona)",
+    "what": "Purchase of a ready 1 GW heterojunction module plant in Arizona, now being upgraded to 1.6 GW.",
+    "opens": "A second US manufacturing site and heterojunction modules made in the USA.",
+    "value_cr": 170,
+    "doc": "T4",
+    "quote": "And since we got it within 20 million dollars the entire facility"
+   },
+   {
+    "date": "2026-08-13",
+    "kind": "joint_venture",
+    "with": "SmartenGrand Ltd",
+    "what": "Joint venture agreement signed by Waaree Power and Waaree Semicon.",
+    "opens": "Making semiconductor power diodes (used in its inverters) and a planned fabrication unit in India.",
+    "value_cr": null,
+    "doc": "F095",
+    "quote": "semiconductor products, including power application diodes and related products and setting up of"
+   },
+   {
+    "date": "2026-08-07",
+    "kind": "acquisition",
+    "with": "Eppeltone Engineers Limited",
+    "what": "A step-down subsidiary bought 24.21% of the listed meter maker in an off-market deal.",
+    "opens": "A larger position in smart electricity meters.",
+    "value_cr": null,
+    "doc": "F092",
+    "quote": "Eppeltone Engineers Limited established in the year 1977, specializes in manufacturing"
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "partnership",
+    "with": "UltraTech Cement Limited",
+    "what": "Energy supply agreement and share subscription under which UltraTech takes 26% of a Waaree project company.",
+    "opens": "A captive-power customer for the renewable power infrastructure business.",
+    "value_cr": null,
+    "doc": "F094",
+    "quote": "Pursuant to the SSHA, UCL shall subscribe to and hold 26% of the total paid – up equity share"
+   },
+   {
+    "date": "2026-02-23",
+    "kind": "mou",
+    "with": "Zero Footprint Industries Ltd",
+    "what": "Electrolyser-as-a-service agreement for a 2.5 MW unit and an MoU to supply 50 MW of electrolysers.",
+    "opens": "First customer route for the electrolyser business.",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "announced the signing of Electrolyzer as a Service (EAAS) Agreement for 2.5 MW Alkaline"
+   },
+   {
+    "date": "2026-10-30",
+    "kind": "acquisition",
+    "with": "Waaree Green Data Centers Private Limited (bought from subsidiary Waaree Renewable Technologies)",
+    "what": "Purchase of 100% of the entity and its two subsidiaries for Rs 1 lakh.",
+    "opens": "A vehicle for a data centre related business; the plan is not described.",
+    "value_cr": 0.01,
+    "doc": "F116",
+    "quote": "has today completed the acquisition of 100% equity stake in Waaree Green Data"
+   },
+   {
+    "date": "2026-10-31",
+    "kind": "acquisition",
+    "with": "Wictor Sealz Private Limited (seller Vimac Impex Private Limited)",
+    "what": "Board approved buying 33.34% and investing a further Rs 5 crore after the purchase.",
+    "opens": "Not stated in the part of the filing provided.",
+    "value_cr": null,
+    "doc": "F118",
+    "quote": "considered and approved the acquisition of 33.34% of the paid-up equity share capital of"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US Section 232 sets a minimum import price on solar panels from 4 December 2026, on top of earlier US duties on Indian cells. Waaree removed about 3 GW of export orders from its reported book, and exports from India fell to 7.8% of the order book from 24% a quarter earlier.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "there is a minimum import price in US for import of panels starting"
+   },
+   {
+    "condition": "The same US rules raise prices for modules made inside the USA, where Waaree is expanding to 4.8 GW and earns a manufacturing incentive.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Yes, I think it will be more than double of export margins."
+   },
+   {
+    "condition": "India's domestic-content rules (ALMM List-II for cells) move the market towards modules made with Indian cells, which earn far more per watt than non-DCR modules.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the margins are between 7 to 8 cents."
+   },
+   {
+    "condition": "Indian cell capacity is rising from about 40 GW to about 60 GW within two quarters, and management expects DCR module prices to fall in FY28 (forward prices of 17.5-18.5 cents against 20-21 cents spot for utility).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But in both the segments, we are looking at broadly price correction for next year"
+   },
+   {
+    "condition": "A proposed wafer mandate (ALMM List-III, June 2028) with high capital cost per GW is expected to push smaller, non-integrated makers out.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "industry will consolidate, look at consolidation over the next 2-3 years"
+   }
+  ],
+  "summary": "Waaree is still mainly a solar module maker, but two things have already changed its sales mix: the retail rooftop channel (37% of H1 FY27 revenue, about double a year earlier, targeted at Rs 10,000-11,000 crore this year) and US manufacturing (about 17% of H1 revenue, capacity trebling to 4.8 GW, 43.8% of the order book). The 10 GW cell plant due this year and the wafer plant due September 2027 will not add separate sales, but management calls cell integration its biggest margin lever. The genuinely new businesses are small today: storage has small first orders against a management peak estimate of Rs 4,000-5,000 crore for phase 1, and inverters, transformers and electrolysers have about Rs 548 crore of orders against a combined potential of Rs 7,000-8,000 crore. Management expects the non-module share of revenue to rise from 15-20% to 30-35% in two to three years and restated a Rs 1 lakh crore revenue aspiration within four to five years. Earnings have not kept pace with sales: operating margin fell from 25.5% in Q3 FY26 to 17.8% in Q2 FY27, H1 FY27 profit was flat on 47% higher revenue, and the FY27 EBITDA guidance of Rs 7,000-7,700 crore needs 55-60% to come in the second half. Still unproven are the ramp of the new cell lines, storage orders at scale, the returns on a roughly Rs 30,000 crore capex plan, and the outcome of US customs and trade proceedings on past exports, alongside a customs-intelligence search at a subsidiary plant in August 2026.",
+  "nothing_new_because": null
+ }
+}

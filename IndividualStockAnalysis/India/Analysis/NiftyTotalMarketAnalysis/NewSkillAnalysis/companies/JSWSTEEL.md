@@ -205,6 +205,8 @@ From the documents:
 - *presentation of 23 Oct 2026* — “Positive World ex-China demand outlook for CY27. Significant cost inflation; regional divergence in prices due to trade policies”
 - *presentation of 23 Oct 2026* — “Draft India National Steel Policy 2047: 604mtpa capacity; 531mtpa production; 505mtpa consumption at 302 kg per capita”
 
+**Across the industry** (Iron & Steel): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*

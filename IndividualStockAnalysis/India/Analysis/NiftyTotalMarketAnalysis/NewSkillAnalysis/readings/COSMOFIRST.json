@@ -1,0 +1,760 @@
+{
+ "symbol": "COSMOFIRST",
+ "stamp": "ef614dc4323517a91fe16d6d0d1f19ee",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:01:31",
+ "usage": {
+  "input": 106637,
+  "output": 16978,
+  "seconds": 150
+ },
+ "cost_usd": 1.532216,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4474.0,
+   "sales_prev_ttm_cr": 3166.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1388.0,
+   "sales_growth_latest_quarter": 0.5103373231773667,
+   "opm_pct": 10.0,
+   "industry": "Packaging",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1139
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854332",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744232",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645069",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540232",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449871",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842851",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729892",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — COSMO FIRST LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437301",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"MEDIA RELEASE\".",
+    "doc_id": "106437486",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Agreements — Agreements",
+    "doc_id": "106439677",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Media Release\".",
+    "doc_id": "106439705",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106447690",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106504753",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530233",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — COSMO FIRST LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530245",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"MEDIA RELEASE\".",
+    "doc_id": "106530279",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106536544",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106546808",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106546823",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577171",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106622604",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106622824",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106627816",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — COSMO FIRST LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631885",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 20, 2026.",
+    "doc_id": "106631955",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"MEDIA RELEASE\".",
+    "doc_id": "106632034",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Incorporation of Joint Venture Company",
+    "doc_id": "106635813",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — ' Business Responsibility and Sustainability Report 2025-26'.",
+    "doc_id": "106693277",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Final Dividend for the Financial Year 2025-26 - Communication on Tax Deduction at Source (TDS) on Dividend payout'.",
+    "doc_id": "106693281",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Dispatch of Letter Containing Web-Link of The Annual Report for the Financial Year 2025-26.",
+    "doc_id": "106693292",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — COSMO FIRST LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729205",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Media Release\".",
+    "doc_id": "106729271",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106800503",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Press Release — a press release dated September 29, 2026, titled \"Media Release\".",
+    "doc_id": "106800528",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — COSMO FIRST LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841982",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"MEDIA RELEASE\".",
+    "doc_id": "106842027",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106858477",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106865378",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106870376",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Appointment — Appointment of Ms. Sonia Swami as Other of the company w.e.f. December 01, 2026.",
+    "doc_id": "106875452",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Cosmo First is India's largest maker of flexible packaging films (BOPP, CPP and a smaller BOPET line), selling to packaging, label, lamination and industrial customers in 100+ countries, with about half of revenue from exports. Films were ₹2,273 crore of ₹2,561 crore H1 FY27 revenue (about 89%), and specialty plus semi-specialty films are about 60% of film volume. Around this core it has four younger businesses: specialty chemicals (₹156 crore in H1 FY27, mostly sold in-house), rigid packaging under Cosmo Plastech (₹75 crore), Cosmo Consumer window and paint-protection films (₹20 crore) and Zigly pet care (₹37 crore). Segment figures appear to include inter-segment sales, as they add up to more than the consolidated total.",
+  "new": [
+   {
+    "name": "New 81,000 MT BOPP line and CPP line (capacity up about 45%)",
+    "kind": "capacity",
+    "what": "A 10-metre BOPP line with 81,000 MT nameplate capacity started around May-June 2025, alongside a 22,000 MT CPP line, taking BOPP capacity to 277,000 MT. It drove 27% volume growth in FY26 and is now largely filled, with film utilisation at about 90% in Q2 FY27. It initially diluted the specialty mix from about 70% to the mid-50s; management is working it back to 65-70% next year.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Commissioned mid Q1 FY26 (May-June 2025); full output expected from about March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Specialty and semi-specialty mix of about 60% this year, 65%-70% next year and close to 80% in the medium term; 8-10% further volume headroom.",
+     "market": "India BOPP market about 900K MT a year, ₹13,000 crore, growing 8-10% (P1)."
+    },
+    "numbers_note": "The documents give no revenue or capex for this line alone; the ₹1,250-1,300 crore capex figure covers the whole three-year programme across businesses. Management said actual output is about 60,000 MT a year depending on product mix.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 60,000 MT of practical output against 277,000 MT of BOPP capacity is roughly a fifth of film volume, and films are about 89% of sales. Most of this is already in the last four quarters' sales of ₹4,474 crore; only 8-10% volume headroom remains.",
+    "earnings_effect": "The line has about 15% lower cost than older lines and lifted absolute EBITDA through volume. It started on lower-margin base film (about ₹29/kg versus about ₹62/kg for specialty), and depreciation and interest on it held back profit growth in FY26.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Actually, name plate capacity is 81,000 metric ton of the BOPP new line."
+     },
+     {
+      "doc": "T5",
+      "quote": "It will be 15% lower cost."
+     },
+     {
+      "doc": "T1",
+      "quote": "From the volume perspective, we are roughly 90% utilized and we still have roughly 8-10% potential to increase our volumes further."
+     }
+    ],
+    "watch": "Seven to eight competing BOPP lines are due in India over the next three years, so the base-film part of this capacity is exposed if spreads fall from the current ₹29/kg."
+   },
+   {
+    "name": "US film business rebound after tariff reversal",
+    "kind": "geography",
+    "what": "The US is an existing market that was hit in FY26 when the import tariff on Indian film rose from 5% to 55%. The extra duty has been reversed, the US subsidiary has received a refund, and US volumes grew 35% in Q2 FY27, ahead of the 25% management had indicated. Management says it kept every customer through the tariff period and is now winning new ones.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Tariff reduction announced before the February 2026 call; benefit flowing from Q1 FY27",
+    "numbers": {
+     "revenue_cr": 595,
+     "revenue_period": "FY27 expected (US$70 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Roughly $70 million in this financial year and a target to exceed $100 million next year.",
+     "market": null
+    },
+    "numbers_note": "US$ converted at ₹85 per US$ (the documents give no rate): $70 million is about ₹595 crore and $100 million about ₹850 crore. Growth of 35% is Q2 FY27 volume growth. In February 2026 management sized the US at close to ₹400 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹595 crore expected this year is roughly 13% of the last four quarters' sales of ₹4,474 crore; the $100 million target (about ₹850 crore) would be about 19% of the same base.",
+    "earnings_effect": "Management had put the full-year tariff cost at about ₹50-55 crore, which now goes away. Q2 FY27 EBITDA also included a one-off ₹24.8 crore write-back from the duty refund.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is expected to do roughly $70 million in this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are anticipating this to grow even further next year and our target is to exceed $100 million target for the next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "First, the US subsidiary recorded a write-back of approximately Rs. 24.8 crore following the receipt of a refund of additional customs duties from the US Government."
+     }
+    ],
+    "watch": "The gain rests on US trade policy staying where it is, and port congestion and freight linked to the West Asia crisis are still disrupting exports."
+   },
+   {
+    "name": "Cosmo Specialty Chemicals (coatings, masterbatches, adhesives)",
+    "kind": "business_line",
+    "what": "A subsidiary started in FY21 that makes coating chemicals, masterbatches and adhesives, first for Cosmo's own films and increasingly for outside customers. After growing about 10% by value in FY26 it has accelerated sharply: revenue rose 59% in H1 FY27 and over 80% in Q2. It is the highest-margin business in the group.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Since FY21; growth accelerated in FY27",
+    "numbers": {
+     "revenue_cr": 156,
+     "revenue_period": "H1 FY27 (FY26: ₹204 crore)",
+     "share_of_sales_pct": 6.1,
+     "growth_pct": 59,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Medium-term revenue close to ₹500 crore with 20% plus ROCE; in August 2026 management said the ₹400-500 crore FY30 target is likely to be passed by FY29.",
+     "market": "India coating chemicals market 1,200K MT growing 8-10% a year; India adhesives market ₹30K crore growing 8-10% a year (P1)."
+    },
+    "numbers_note": "The share of sales is my arithmetic (₹156 crore over ₹2,561 crore H1 FY27 consolidated revenue) and overstates the external contribution: only about 17% of the subsidiary's Q2 sales went to third parties, the rest being in-house sales priced at arm's length.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹500 crore target is about 11% of the last four quarters' sales of ₹4,474 crore and somewhat less against a grown base. Because most of it is captive, the external share of consolidated sales would be well below that until third-party sales approach the 50-50 mix management expects in the medium to long term.",
+    "earnings_effect": "Higher margin than films: 23% EBITDA in Q2 FY27 and 25% in H1, against 12.8% for the group. Segment EBITDA was ₹21 crore in Q2 FY27 versus ₹13 crore a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our medium term, we see this business building at close to Rs. 500 crore revenue with a 20% plus ROCE supported by sustained growth across these three verticals."
+     },
+     {
+      "doc": "T1",
+      "quote": "Third party sale was close to 17% in the Quarter 2."
+     },
+     {
+      "doc": "T1",
+      "quote": "Q2 posted 23% EBITDA by the subsidiary."
+     }
+    ],
+    "watch": "With over 80% of sales made to Cosmo's own businesses, the growth and margin are largely internal transfers until outside customers become a much larger share."
+   },
+   {
+    "name": "Cosmo Plastech rigid packaging and the 9-layer barrier sheet line",
+    "kind": "business_line",
+    "what": "A rigid packaging business (plastic sheets, thermoformed cups and trays, injection-moulded containers) started about two to three years ago for FMCG, pharma and electronics brands. It was loss-making in FY26, turned EBITDA-positive in Q1 FY27, and Q2 was its second profitable quarter. A 9-layer barrier sheet line of 10,000 MT is being added in H2 FY27 on top of 18,000 MT existing capacity; management says there is only one other barrier-sheet competitor in India.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Since FY24-FY25; profitable from Q1 FY27",
+    "numbers": {
+     "revenue_cr": 75,
+     "revenue_period": "H1 FY27 (FY26: ₹92 crore)",
+     "share_of_sales_pct": 2.9,
+     "growth_pct": 73,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹150-160 crore this year and ₹200 plus crore next year; FY30 target ₹350-400 crore with double-digit EBITDA and ROCE.",
+     "market": "Rigid packaging industry ₹10,000 crore, growing 10%+ a year (P1)."
+    },
+    "numbers_note": "The share of sales is my arithmetic (₹75 crore over ₹2,561 crore H1 FY27 consolidated revenue). Capex for the barrier sheet line is not disclosed; management calls it minimal and says it is largely already in the Q2 accounts.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The FY30 target of ₹350-400 crore is about 8-9% of the last four quarters' sales of ₹4,474 crore, or nearer 5-6% if the group keeps growing. Next year's ₹200 plus crore would be about 4-5%.",
+    "earnings_effect": "Moved from EBITDA losses in FY26 to an 8% EBITDA margin in Q2 FY27 (about ₹3 crore). Management says the barrier sheet line carries roughly 20% plus margins, with value addition of about US$0.70 per kg over base sheet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Rigid packaging for Cosmo Plastech Quarter 2 was our second consecutive profitable quarter with revenue of Rs. 39 crore, up by 90% compared to last year and with 8% EBITDA margins."
+     },
+     {
+      "doc": "T1",
+      "quote": "The upcoming 9-layer barrier sheet film with 10,000 metric tons annual capacity will expand our specialty product capabilities and support the next phase of growth with a relatively modest capital investment."
+     },
+     {
+      "doc": "T2",
+      "quote": "With the new capacities, we should be able to do Rs. 250+crore of revenue."
+     }
+    ],
+    "watch": "The business has only two profitable quarters behind it, and the barrier sheet line needs customer approvals before it contributes."
+   },
+   {
+    "name": "Cosmo Consumer: window films, paint protection films and ceramic coatings",
+    "kind": "business_line",
+    "what": "A branded consumer business started in May 2025 that sells sun-control window films, paint protection film (PPF) and ceramic coatings for cars and buildings. It has built a network of 250 PPF dealers and 150 window-film dealers across 100+ cities, opened four Cosmo car care centres, begun TV advertising in July 2026 and started small exports to the US and Europe. It is Cosmo's first product sold under its own brand to consumers.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "May 2025 (FY26 was its first year)",
+    "numbers": {
+     "revenue_cr": 20,
+     "revenue_period": "H1 FY27 (FY26: ₹23 crore)",
+     "share_of_sales_pct": 0.8,
+     "growth_pct": 160,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "More than 60% growth; FY30 revenue target of ₹200 crore; gross margin expected to reach 35%-40% with scale.",
+     "market": "India PPF market about ₹500 crore growing about 30% a year, with 1-2% penetration against about 15% in China; India heat-control film market about ₹1,000 crore a year."
+    },
+    "numbers_note": "Growth is stated as 2.6 times in H1 FY27, shown here as 160%. The share of sales is my arithmetic (₹20 crore over ₹2,561 crore). The annualised run-rate is given as ₹45 crore excluding seasonality.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The FY30 target of ₹200 crore is about 4.5% of the last four quarters' sales of ₹4,474 crore. Today it is under 1%.",
+    "earnings_effect": "Investment phase: an EBITDA loss of ₹4.5 crore in Q2 FY27 driven by advertising, with losses expected for about two more years. Management says it is close to operational break-even before marketing spend.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, we will continue to invest on the marketing cost for the next 2 years to build a brand in India to begin with."
+     },
+     {
+      "doc": "T1",
+      "quote": "Industry penetration remains at only 1% to 2%, compared with approximately 15% in China."
+     },
+     {
+      "doc": "T1",
+      "quote": "We continue to project more than 60% growth in both the businesses and I think we are very well on track on both the businesses to achieve that level of growth."
+     }
+    ],
+    "watch": "Brand building is costly and unproven for a company with no consumer history, and export sales, which management says would change the trajectory, are still very small."
+   },
+   {
+    "name": "Zigly pet care",
+    "kind": "business_line",
+    "what": "An omnichannel pet care chain offering vet care, grooming, products and private labels through 48 centres including three hospitals. It grew 58% in H1 FY27 with services at 68% of offline sales, and bought the Prolife vet clinic in Mumbai in September 2026. Management wants to bring out its value and stop its growth weighing on Cosmo's balance sheet, by moving it into a separate subsidiary and possibly raising outside capital.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Since FY21-FY22",
+    "numbers": {
+     "revenue_cr": 37,
+     "revenue_period": "H1 FY27 (FY26: ₹55 crore)",
+     "share_of_sales_pct": 1.4,
+     "growth_pct": 58,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "More than 60% growth; break-even at around ₹250 crore of revenue; a value-unlocking transaction is under evaluation.",
+     "market": "India pet care market ₹25,000 crore, growing 22% a year (P2)."
+    },
+    "numbers_note": "The ₹100 crore figure quoted by management is an annualised GMV run-rate, not net revenue. The share of sales is my arithmetic (₹37 crore over ₹2,561 crore).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Growing 60% a year from ₹55 crore in FY26 gives roughly ₹225 crore in about three years, around 4-5% of the last four quarters' sales of ₹4,474 crore. A separation or stake sale could take it out of consolidated sales altogether.",
+    "earnings_effect": "Loss-making: an EBITDA loss of about ₹14 crore in Q2 FY27, up from about ₹10 crore a year earlier. Management said in August 2026 that it will take a couple of years to make money.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Zigly has grown by 47% in Quarter 2 on year-on-year basis."
+     },
+     {
+      "doc": "T2",
+      "quote": "Zigly breakeven should happen around Rs. 250 crores of revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "Services were 68% of the offline sales in Quarter 2."
+     }
+    ],
+    "watch": "Losses are widening in absolute terms and the long-promised demerger or outside funding has no concrete structure yet; earlier calls gave a March 2027 deadline, while the latest call says only that options are being evaluated."
+   },
+   {
+    "name": "16,000 MT high-end chemical coating line",
+    "kind": "capacity",
+    "what": "A large coating line, described as one of the world's most advanced, being added in H2 FY27 to raise coated specialty film output; existing coating capacity is about 45,000 tonnes a year. It coats Cosmo's own base film, so it upgrades existing volume to higher-margin products. Management expects to fill it over two to three years as customers approve the products.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Commissioning in H2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fill the entire capacity over the next two to three years; value addition of approximately US$0.70 to US$1.00 per kg including base film margin.",
+     "market": null
+    },
+    "numbers_note": "No revenue or capex is stated for the line; management says the capex is largely already in the Q2 FY27 accounts. At ₹85 per US$ (my assumption), 16,000 tonnes at US$0.70-1.00 per kg is about ₹95-136 crore a year of value addition at full utilisation; this is my arithmetic from stated figures, not a company number.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "It converts existing base film, so it adds value more than new tonnage: about ₹95-136 crore a year at full utilisation, roughly 2-3% of the last four quarters' sales of ₹4,474 crore.",
+    "earnings_effect": "Higher margin than the existing business: management says coated films earn better margins than the specialty average and that the coating and barrier-sheet lines have roughly 20 plus percent margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Aligned with specialty strategy, we are adding 16,000 tons of high-end chemical coated film capacity in second half of FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the case of coating, the process adds value to our base film, with a potential value addition of approximately US$0.70 to US$1.00 per kg (including base film margin)."
+     },
+     {
+      "doc": "T1",
+      "quote": "And over the next two to three years, we would like to fill up this entire capacity from the new line."
+     }
+    ],
+    "watch": "Customer approvals take time, so the contribution will build slowly quarter by quarter, and the latest call is unclear on whether this line is already commissioned or still to come."
+   },
+   {
+    "name": "Korea joint venture with Filmax",
+    "kind": "partnership",
+    "what": "Cosmo and Filmax Corporation of Korea have set up a 50:50 company, Filmax Cosmo Korea Limited, to distribute and sell both companies' flexible packaging products. Each partner's products also go through the other's channels, including in Europe and the US. Korea and Japan are specialty markets with long approval cycles and high customer retention.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement on 12 November 2025; company incorporated by 22 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Decent margins expected from that geography over three to five years.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the joint venture.",
+    "earnings_effect": "Not quantified; management expects good margins from these specialty markets over three to five years, not immediately.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "Cosmo and Filmax have subscribed to the initial paid up capital of the Company in the ratio of 50:50."
+     },
+     {
+      "doc": "T1",
+      "quote": "And in Korea, we have done this joint venture to grow the volumes over there."
+     }
+    ],
+    "watch": "Approval cycles in Korea and Japan are long and no sales from the venture have been reported."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-12",
+    "kind": "joint_venture",
+    "with": "Filmax Corporation, Korea",
+    "what": "Agreement to form a 50:50 joint venture company in Korea for distribution, sale and marketing of both companies' flexible packaging and other products.",
+    "opens": "A local sales channel into the Korean specialty film market, and cross-selling of each partner's products.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "the Company has entered into an Agreement with Filmax Corporation, Korea (Filmax) to form a 50:50 Joint Venture Company in Korea"
+   },
+   {
+    "date": "2026-05-22",
+    "kind": "joint_venture",
+    "with": "Filmax Corporation, Korea",
+    "what": "Incorporation of the joint venture company, Filmax Cosmo Korea Limited, with initial capital subscribed 50:50.",
+    "opens": "The Korea venture is now legally in place.",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "Cosmo and Filmax have subscribed to the initial paid up capital of the Company in the ratio of 50:50."
+   },
+   {
+    "date": "2026-02-16",
+    "kind": "acquisition",
+    "with": "Hexa Sunshine Private Limited (SPV) and its holding company",
+    "what": "Security subscription and shareholders' agreement to take a stake in a special purpose vehicle that will supply hybrid renewable power to the Gujarat plants on a group captive basis.",
+    "opens": "More renewable power; management expects renewables to reach about two-thirds of power needs by next year, with estimated annual savings of about ₹25-30 crore.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "in connection with supply of Hybrid Renewable Power for the Company’s manufacturing plants at Gujrat on Group Captive consumer basis."
+   },
+   {
+    "date": "2026-09-29",
+    "kind": "acquisition",
+    "with": "Prolife Speciality Vet Clinic LLP, Mumbai",
+    "what": "Zigly bought a Mumbai veterinary clinic business through a business transfer agreement by slump sale.",
+    "opens": "A third veterinary hospital for Zigly, adding to its higher-margin vet services.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "This is to inform you that the Company has entered into Business Transfer agreement for acquisition of a veterinary clinic under the name “Prolife Speciality Vet Clinic LLP”, Mumbai on the “as is where is” basis by way of a slump sale."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Two veterinary hospitals (Mumbai and Bangalore), names not given",
+    "what": "Zigly acquired two established veterinary hospitals in the September 2025 quarter.",
+    "opens": "Zigly's entry into hospital-level vet care; management described both as profitable centres.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Zigly has also acquired two established veterinary hospitals during the quarter, one in Mumbai and another in Bangalore."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The extra US tariff on Indian film (55% against 5% earlier) has been reversed and duty already paid is being refunded. This removes a cost management put at about ₹50-55 crore a year and reopens US growth.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "Recently announced reduction in the USA tariff will lead to improved profitability from the USA operations from next year."
+   },
+   {
+    "condition": "Polymer raw material prices rose sharply after the West Asia conflict and are passed on to customers. This inflates reported sales (Q2 revenue up 51% on 15% volume) and gave an inventory gain in Q1, but it lowers the percentage margin, added ₹148 crore of working capital and caused a ₹7 crore inventory loss in Q2.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The gap is raw material prices pass through following the West Asia conflict."
+   },
+   {
+    "condition": "Seven to eight new BOPP lines are expected in India over about three years. Management sees supply and demand broadly balanced but earlier flagged possible oversupply of base film in FY28.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Having said that, I think in the next three years, there are seven to eight lines coming in India, which is, I would say, more or less, balanced with the demand growth that is expected."
+   },
+   {
+    "condition": "An anti-dumping duty on BOPET film imports from neighbouring countries is now in place. BOPET gross margin rose to ₹12/kg in Q2 FY27 from ₹6/kg a year earlier, but BOPET is only about 10% of Cosmo's BOPP capacity.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Now, there is an anti-dumping duty on neighboring countries for BOPET film imports."
+   },
+   {
+    "condition": "Port congestion and container delays linked to the West Asia crisis are holding up export shipments. They cut Q1 FY27 export volumes, eased in Q2 and have returned in the current quarter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Conditions improved last quarter, but we have again encountered certain port-related challenges during the current quarter."
+   }
+  ],
+  "summary": "Cosmo First is still about 89% a films company, and the biggest thing behind the jump in sales to ₹4,474 crore is more of the same: a new 81,000 MT BOPP line plus pass-through of higher raw material prices, helped by a US business rebounding after the tariff reversal (about $70 million this year, target above $100 million next year). The genuinely new businesses are small today: specialty chemicals (₹156 crore in H1 FY27, but about 83% sold in-house), Plastech rigid packaging (₹75 crore), Cosmo Consumer films (₹20 crore) and Zigly pet care (₹37 crore), each growing 58% to 160%. On management's targets (chemicals about ₹500 crore, Plastech ₹350-400 crore and Consumer ₹200 crore by FY30, Zigly growing 60% a year) they could together reach perhaps a fifth to a quarter of today's sales in about three years, though much of the chemicals revenue is internal. For earnings, chemicals (23-25% EBITDA) and the new coating and barrier-sheet lines (20% plus margins) are richer than films, Plastech has just turned profitable at 8%, while Consumer and Zigly together lost about ₹18 crore of EBITDA in Q2 and will keep losing money for about two years. Q2 EBITDA of ₹177 crore included a net one-off gain of about ₹18 crore (₹159 crore without it) and profit after tax included a ₹14 crore one-time tax credit; net debt is ₹1,057 crore with a ₹300-500 crore reduction targeted over two years (the August call had said ₹400-500 crore). Still unproven are third-party demand for chemicals, customer approvals for the two new specialty lines, the return on brand spending in Consumer, the shape of any Zigly transaction, and base-film spreads as competitors add capacity. Management declined to discuss a currency-note tender raised by an analyst, so nothing can be sized there.",
+  "nothing_new_because": null
+ }
+}

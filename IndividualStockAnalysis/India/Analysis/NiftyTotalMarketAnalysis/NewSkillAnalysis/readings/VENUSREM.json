@@ -1,0 +1,721 @@
+{
+ "symbol": "VENUSREM",
+ "stamp": "3497812ba9fbc2fd45cb4d917e00440f",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:01:03",
+ "usage": {
+  "input": 100819,
+  "output": 12125,
+  "seconds": 108
+ },
+ "cost_usd": 1.291552,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 837.0,
+   "sales_prev_ttm_cr": 702.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 219.0,
+   "sales_growth_latest_quarter": 0.13471502590673579,
+   "opm_pct": 19.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1138
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Venus Remedies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435351",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Social Media Communication regarding special window for re-lodgement of transfer requests of physical shares of Venus Remedies Limited'.",
+    "doc_id": "106447679",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Social Media Communication regarding special window for re-lodgement of transfer requests of physical shares of Venus Remedies Limited'.",
+    "doc_id": "106456922",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Update on Resolution of Income Tax Matters and Elimination of Contingent Liability'.",
+    "doc_id": "106457904",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Venus Remedies Marks Completion of AMR Licensing Milestones with Final Rs.11 Crore Payment'.",
+    "doc_id": "106462906",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Shares re-lodged for transfer cum demat pursuant to SEBI Circular No. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July 2, 2025 for the period July 7, 2025 to November 30, 2025'.",
+    "doc_id": "106467223",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Updates — ''.Social Media Communication regarding special window for re-lodgement of transfer requests of physical shares of Venus Remedies Limited.",
+    "doc_id": "106467687",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Grant of Marketing Authorisation in Indonesia'.",
+    "doc_id": "106491842",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Venus Remedies awarded with Rs. 11,77,50,000 incentive under the PLI scheme'.",
+    "doc_id": "106504691",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Venus Remedies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511689",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Disclosure of information received from promoter group companies regarding merger.'.",
+    "doc_id": "106548401",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Social Media Post pertaining to transfer of physical shares.'.",
+    "doc_id": "106553705",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Updates — 'Disclosures Under Regulation 31(4) Of SEBI (Substantial Acquisition Of Shares & Takeovers) Regulations, 2011'.",
+    "doc_id": "106579712",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Social Media Post about limited period window for transfer of physical shares as per SEBI circular.'.",
+    "doc_id": "106583749",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — 'Social Media Post on details about transfer of physical shares'.",
+    "doc_id": "106607867",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'social media post on awareness to shareholders for updation of KYC details with company'.",
+    "doc_id": "106634061",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Venus Remedies receives Saudi FDA approval for Plerixafor its first Maketing Authorization for the specialty oncology therapy globally'.",
+    "doc_id": "106635492",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106642406",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Venus Remedies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642411",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106642429",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Mr Saransh ChaudhARY as Whole Time Directors of the company w.e.f. May 26, 2026.",
+    "doc_id": "106642450",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Gurminder Singh Bedi as Indepnedent Director of the company w.e.f. May 26, 2026.",
+    "doc_id": "106642451",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Manu Chaudhary as Whole Time Director of the company w.e.f. October 01, 2026.",
+    "doc_id": "106642452",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Savita Gupta as Injdependent Director of the company w.e.f. December 29, 2026.",
+    "doc_id": "106642453",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Declarartion of Dividend'.",
+    "doc_id": "106642455",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Adoption of MOA & AOA as per Companies Act 2013'.",
+    "doc_id": "106642465",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Venus Remedies Limited Secures Renewal of Prestigious DSIR in-house R&D Recognition'.",
+    "doc_id": "106654918",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Social Media post to make shareholders aware to update their KYC'.",
+    "doc_id": "106664360",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — social media post on awareness on physical shares. ''.",
+    "doc_id": "106688910",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Updates — 'Social Media Post on KYC updation'.",
+    "doc_id": "106702675",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting & Unaudited Financial Results as on 30th June 2026.",
+    "doc_id": "106703853",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Mr. Saransh Chaudhary as Executive Director of the company w.e.f. May 26, 2026.",
+    "doc_id": "106751236",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Dr. Gurminder Singh Bedi as Non- Executive Independent Director of the company w.e.f. May 26, 2026.",
+    "doc_id": "106751237",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Dr. (Mrs.) Manu Chaudhary as Joint Managing Director of the company w.e.f. October 01, 2026.",
+    "doc_id": "106751238",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Dr. (Mrs.) Savita Gupta as Non- Executive Independent Director of the company w.e.f. December 30, 2026.",
+    "doc_id": "106751239",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — Social Media Post on awareness on transfer of physical shares ''.",
+    "doc_id": "106773056",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Intimation regarding change in Corporate Identification Number (CIN).'.",
+    "doc_id": "106802930",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Social Media Communication regarding special window for re-lodgement of transfer requests'.",
+    "doc_id": "106817444",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Venus Remedies Secures Five Marketing Authorisations Across Four Key International Markets'.",
+    "doc_id": "106820072",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Venus Remedies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828970",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Social Media Communication regarding special window for re-lodgement of transfer requests of physical shares of Venus Remedies Limited'.",
+    "doc_id": "106847322",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Venus Remedies Ltd has been selected for financial assistance under PRIP-MedTech Sector.'.",
+    "doc_id": "106878985",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Social Media post pertaining to transfer of physical shares'.",
+    "doc_id": "106880433",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Venus Remedies makes injectable medicines for hospitals, mainly critical-care antibiotics and cancer drugs, at plants in Panchkula and Baddi, and sells them in India and over 100 countries. In FY26 (year to March 2026) consolidated revenue was ₹769.60 crore: antibiotics ₹443.51 crore (about 58%), anticancer ₹175.52 crore (about 23%), anticoagulant ₹39.97 crore, analgesic ₹33.40 crore and others ₹77.20 crore. India was ₹178.45 crore (about 23%) and international markets about 77%, led by Latin America (₹142.78 crore), Europe (₹133.31 crore) and the Middle East (₹110.61 crore). It also runs an in-house research centre (VMRC) focused on antimicrobial resistance, does contract manufacturing for other drug companies, and has no debt.",
+  "new": [
+   {
+    "name": "VRP-034, own novel polymyxin B formulation, enters human trials",
+    "kind": "product",
+    "what": "VRP-034 is the company's own reformulation of polymyxin B, a last-resort antibiotic, built on its Renal Guard Technology to reduce kidney damage. It received Indian regulator (CDSCO) approval for a Phase 1 study, patient dosing began in Q1 FY27, and it holds a US FDA QIDP designation. In December 2026 it was selected for milestone-linked government funding under the PRIP scheme. It matters because it is a proprietary drug, not a generic, but it is years from sale.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "CDSCO Phase 1 approval in FY26; patient dosing from Q1 FY27; PRIP selection disclosed 4 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, market size or funding amount is stated for VRP-034. Total company R&D spend was ₹18.44 crore in FY26, not split by project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales target, market size or launch date. The drug only began Phase 1 dosing in Q1 FY27, so nothing in the documents supports revenue from it within three years.",
+    "earnings_effect": "Investment phase. The annual report says research is funded from the company's own cash flows; the PRIP support is milestone-linked and its amount is not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "VRP-034, our lead anti-infective candidate, received CDSCO approval for its Phase 1 clinical study, and patient dosing began in Q1 FY27."
+     },
+     {
+      "doc": "F042",
+      "quote": "The project was selected in the Later-Stage Category as a Strategic Priority Innovation in antimicrobial resistance (AMR)."
+     }
+    ],
+    "watch": "It is only at Phase 1; clinical failure, long timelines and the cost of later global trials are all unproven risks."
+   },
+   {
+    "name": "VRP-048 (meropenem + MET-X), second QIDP candidate",
+    "kind": "technology",
+    "what": "VRP-048 pairs the antibiotic meropenem with MET-X, an inhibitor in-licensed from Infex Therapeutics (UK), to treat resistant Gram-negative infections. Preclinical work was completed in FY26, manufacturing-controls work is under way and it holds a US FDA QIDP designation. It gives Venus a second proprietary anti-infective behind VRP-034.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "In-licensed from Infex 'last year' per the FY26 chairman's letter; preclinical completed in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "CDSCO CTA filing expected within 4-6 quarters",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It has not yet entered human trials and the documents give no revenue, market or launch figure.",
+    "earnings_effect": "Not stated; it is a research cost for now.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "A second candidate, VRP-048, which we in-licensed from Infex Therapeutics last year, also holds QIDP status and completed pre-clinical development during the year."
+     },
+     {
+      "doc": "R1",
+      "quote": "Currently, there is no approved inhibitor addressing this mechanism."
+     }
+    ],
+    "watch": "It is still preclinical, with the clinical trial application not yet filed."
+   },
+   {
+    "name": "Higher-value specialty injectables (Plerixafor, Bendamustine, Azacitidine, Sugammadex)",
+    "kind": "product",
+    "what": "Venus is adding specialty oncology and anaesthesia injectables to its generic range. Bendamustine, Azacitidine and Sugammadex were commercialised in FY26, and in May 2026 Saudi Arabia gave Venus its first approval anywhere for Plerixafor, a stem-cell mobilisation drug. The company describes this as a deliberate move toward higher-value products with stronger margins.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launches during FY26; Plerixafor approval announced 22 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is given for these molecules. The whole anticancer segment was ₹175.52 crore in FY26, about 23% of sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only that these launches are in commercial ramp-up and are expected to contribute increasingly; no figure is given to size them against sales of ₹837 crore.",
+    "earnings_effect": "Positive for margins as described: the annual report says high-value therapies are a rising share of the international portfolio and gross contribution rose to 77% from 72% in FY25. The contribution of these specific products is not stated.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "This is the first Marketing Authorization Venus Remedies has secured for Plerixafor anywhere in the world."
+     },
+     {
+      "doc": "R1",
+      "quote": "FY26 marked another step in strengthening Venus Remedies’ innovation pipeline with the launch of Bendamustine, Azacitidine, Sugammadex and other specialty"
+     }
+    ],
+    "watch": "Approvals and launches are in hand but no sales are disclosed, so the size of the ramp-up is unproven."
+   },
+   {
+    "name": "First registrations in new country-product markets (Indonesia, Argentina, Kazakhstan, Peru, Kuwait)",
+    "kind": "geography",
+    "what": "Venus keeps opening new country-product combinations for its injectables. In January 2026 it won its first Indonesian approval for Ceftazidime + Avibactam, and in October 2026 it secured five approvals across Kazakhstan, Peru, Kuwait and Argentina. The annual report also cites first registrations in Argentina, Tanzania and the Philippines. This extends an existing export business rather than creating a new one.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY26 and FY27 to date",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is given for the new registrations. The international business as a whole grew to over ₹590 crore in FY26 from ₹468 crore, about 26% by my arithmetic. Of 1,100+ marketing authorisations, 511+ are commercially active.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure or target is attached to any of the new approvals. The only anchor is the existing international business of over ₹590 crore, about 77% of sales.",
+    "earnings_effect": "Not stated for these approvals; the company says it screens new international business against profitability thresholds.",
+    "evidence": [
+     {
+      "doc": "F039",
+      "quote": "This is to inform you that Venus Remedies Limited has secured five marketing authorisations across Kazakhstan, Peru, Kuwait and Argentina, strengthening its international presence and expanding access to its pharmaceutical portfolio across key global markets."
+     },
+     {
+      "doc": "F008",
+      "quote": "Venus Remedies Limited (The Company\") wishes to inform that it has received marketing authorisation in Indonesia for its antibiotic combination Ceftazidime + Avibactam, granted by the relevant Indonesian drug regulatory authority."
+     }
+    ],
+    "watch": "An approval is not a sale; fewer than half of the company's authorisations are commercially active."
+   },
+   {
+    "name": "Entry into ESI and other government hospital channels in India",
+    "kind": "customer_class",
+    "what": "Venus began supplying the Employees' State Insurance (ESI) hospital system in FY26, a channel it had said it intended to enter. Two formulations were approved and 74 ESI hospitals were supplied. It also started business with five major government hospitals, including AIIMS Gorakhpur and SMS Jaipur.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ESI approvals secured through April 2027",
+     "market": null
+    },
+    "numbers_note": "No ESI or institutional revenue is given. The whole domestic business was ₹178.45 crore in FY26 and grew 16%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give hospital counts but no revenue or tender values; the entire India business is only about 23% of sales.",
+    "earnings_effect": "Government tenders are described as high-volume and price-sensitive; the company says it bids only where margins are protected. No profit figure is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "FY26 marked significant progress in the ESI segment, with two Venus formulations approved under the programme and supplies reaching 74 ESI hospitals across the country."
+     },
+     {
+      "doc": "R1",
+      "quote": "FY26 saw Venus initiate business with five major hospitals, including AIIMS Gorakhpur and SMS Jaipur."
+     }
+    ],
+    "watch": "Tender business is price-sensitive and takes 6 to 12 months from quote to execution, and no revenue from it is disclosed."
+   },
+   {
+    "name": "RESET plant-based consumer wellness brand",
+    "kind": "business_line",
+    "what": "RESET is a consumer wellness brand with five verticals (pain relief, wellness, vitals, yoga and detox), a step outside the hospital injectables business. A Stretch Easy Oil and yoga mats range was launched in FY25. The company calls it a key pillar of its natural-products strategy.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Brand already existed; Stretch Easy Oil and Yoga Mats range launched in FY25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, growth or target is given for RESET anywhere in the documents.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "RESET, Venus’s plant-based wellness brand, continued to build its market presence during FY26."
+     }
+    ],
+    "watch": "There are no sales figures, and consumer brands need marketing spend and distribution that a hospital-injectables company has not shown at scale."
+   },
+   {
+    "name": "Exosome and gene-editing delivery research",
+    "kind": "technology",
+    "what": "The research centre achieved laboratory proof of concept for delivering a CRISPR gene-editing construct using an engineered bacteriophage. It has also begun isolating and studying exosomes, with a longer-term goal of manufacturing them. This is early science with no product.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Proof of concept in FY26, after more than two years of CRISPR work",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is laboratory research with no product, customer, capacity or revenue figure stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Global supply is limited and there is currently no domestic manufacturing capability in India."
+     }
+    ],
+    "watch": "The company itself calls the result early, and nothing has been built or sold."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Started supplying five major government hospitals under institutional tenders in FY26; no value disclosed",
+    "customer": "AIIMS Gorakhpur, SMS Jaipur and three others not named",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "FY26 saw Venus initiate business with five major hospitals, including AIIMS Gorakhpur and SMS Jaipur."
+   },
+   {
+    "date": null,
+    "what": "First supplies under the ESI programme in FY26; no value disclosed",
+    "customer": "74 ESI hospitals",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "FY26 marked significant progress in the ESI segment, with two Venus formulations approved under the programme and supplies reaching 74 ESI hospitals across the country."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": "R1",
+   "quote": "The order book and tender pipeline is expected to remain strong."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Infex Therapeutics (UK)",
+    "what": "In-licence of MET-X, a metallo-beta-lactamase inhibitor, combined with meropenem as VRP-048.",
+    "opens": "A second proprietary anti-infective candidate with US FDA QIDP designation.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "A second candidate, VRP-048, which we in-licensed from Infex Therapeutics last year, also holds QIDP status and completed pre-clinical development during the year."
+   },
+   {
+    "date": "2025-12-08",
+    "kind": "licence",
+    "with": "Not named in the filing text provided",
+    "what": "Completion of antimicrobial-resistance licensing milestones with a final ₹11 crore payment; the filing text supplied does not say who paid whom or which product it covers.",
+    "opens": "Not stated in the text provided.",
+    "value_cr": 11,
+    "doc": "F005",
+    "quote": "Venus Remedies Marks Completion of AMR Licensing Milestones with Final Rs.11 Crore Payment"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Adjutec Pharma (Norway)",
+    "what": "Collaborative scientific work on APC148, an antimicrobial-resistance programme.",
+    "opens": "Research collaboration only; no commercial terms stated.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Collaborative scientific activities associated with APC148."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government of India research funding (PRIP scheme) is being directed at antimicrobial resistance, and VRP-034 was selected for milestone-linked support.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F042",
+    "quote": "The project was selected in the Later-Stage Category as a Strategic Priority Innovation in antimicrobial resistance (AMR)."
+   },
+   {
+    "condition": "Production Linked Incentive scheme payouts: a second disbursement of about ₹11.78 crore after an earlier ₹10 crore.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F009",
+    "quote": "This is the second disbursement under the scheme and a sum of Rs.10 crores has previously been received by the Company."
+   },
+   {
+    "condition": "Sharp increases in specialty ingredient costs, especially for platinum-based cancer drugs, squeezed margins on contracts already priced.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Platinum-compoundlinked products were particularly affected, with input cost inflation impacting margins on contracts where pricing had already been committed."
+   },
+   {
+    "condition": "Rising Indian government healthcare spending supports institutional demand for hospital medicines.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Ayushman Bharat (AB PMJAY) funding grew to H9,500 Crore (up from H7,300 Crore)."
+   },
+   {
+    "condition": "Indian drug price caps (NPPA) apply to domestic products, but the company's exposure is limited because most revenue is exported.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "When NPPA announces a price cap on domestic products, it affects less than 20% of total revenue."
+   }
+  ],
+  "summary": "No earnings-call transcripts or presentations were supplied, so this reading rests on the FY26 annual report (first part only) and exchange filings. What is genuinely new is the company's own drug pipeline: VRP-034 began Phase 1 patient dosing in Q1 FY27 and won government PRIP funding in December 2026, and a second in-licensed candidate, VRP-048, finished preclinical work. Neither has any revenue or a stated sales target, so their size against sales of ₹837 crore cannot be judged from the documents. Nearer to revenue are specialty injectables (Bendamustine, Azacitidine and Sugammadex launched; first Plerixafor approval in Saudi Arabia), new country registrations and the first ESI hospital supplies, but none of these has a disclosed sales figure either. The numbers today are driven by the existing business: international revenue rose from ₹468 crore to over ₹590 crore in FY26, and net profit rose 127% to ₹102.79 crore on a richer product mix. A greenfield Venus Industrial Park is only an intention, with one or two facilities targeted by 2030, and the exosome and gene-editing work is early laboratory research. Unproven are clinical success for the pipeline, the revenue from the new launches and approvals, and whether the FY26 margin step-up holds.",
+  "nothing_new_because": null
+ }
+}

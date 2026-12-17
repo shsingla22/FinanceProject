@@ -1,0 +1,455 @@
+{
+ "symbol": "BOMDYEING",
+ "stamp": "df24bfd069214e55bf81e9b128c1c8ec",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:02:43",
+ "usage": {
+  "input": 99616,
+  "output": 5116,
+  "seconds": 48
+ },
+ "cost_usd": 1.001568,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1775.0,
+   "sales_prev_ttm_cr": 1515.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 644.0,
+   "sales_growth_latest_quarter": 0.7741046831955922,
+   "opm_pct": 0.9,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1129
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106435632",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Scheduled Maintenance Shutdown of Patalganga Plant'.",
+    "doc_id": "106455974",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106479626",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106484329",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106499578",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Bombay Dyeing & Mfg Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530783",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530793",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106530802",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI LODR'.",
+    "doc_id": "106544437",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Disclosure of material issue — Bombay Dyeing & Mfg Company Limited has informed regarding receipt of Registration Certificate from Maharashtra Real Estate Regulatory Authority for project Three ICC A Wing",
+    "doc_id": "106548562",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026.",
+    "doc_id": "106571290",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Appointment — Appointment of Mr. Niraj Kumar as Chief Financial Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106571308",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106572829",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Press Release — a press release dated May 01, 2026, titled \"Bombay Realty Launches THREE ICC in Dadar with &#8377;6,500 Crore Revenue Potential, Marking a Defining Moment in South Mumbai Luxury\".",
+    "doc_id": "106607138",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106608738",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106613585",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Bombay Dyeing & Mfg Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615230",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106615234",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — General Updates - The Register of Members and the Share Transfer Books of the Company will be closed for the purpose of Annual General Meeting and determining the entitlement of the Members for the final dividend of the Company from Saturday, 1st August, 2026 to Friday, 7th August, 2026 (both days inclusive).",
+    "doc_id": "106615267",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — General Updates - The Board decided that the 146th Annual General Meeting of the Company would be held on Friday, 7th August, 2026 through video conference/other audio visual means.",
+    "doc_id": "106615272",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — General Updates - Record date for dividend is Friday, 31st July, 2026",
+    "doc_id": "106615278",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Management — change in Management - Re-appointment of Mr. Rajesh Kumar Batra (DIN: 00020764) as the Non-Executive Independent Director for Second Term five consecutive years with effect from 9th August, 2026 to 8th August, 2031, subject to the approval of members.",
+    "doc_id": "106615288",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Updates - Intimation to shareholders holding shares in physical mode to furnish PAN, KYC and Nomination details",
+    "doc_id": "106667387",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106667778",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates - Communication to Shareholders: Dividend for FY 2025-26 Intimation on Tax Deduction at Source (TDS) / withholding tax on Dividend",
+    "doc_id": "106682457",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates - Business Responsibility and Sustainability Report for the Financial year 2025-26",
+    "doc_id": "106692630",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates about the Web-link of the Notice of 146th Annual General Meeting and Annual Report for the Financial Year 2025-26",
+    "doc_id": "106692660",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI (Listing Obligation AndDisclosure Requirements) Regulation, 2015'.",
+    "doc_id": "106698460",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719842",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719896",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates - Proceedings of the 146th Annual General Meeting of the Company",
+    "doc_id": "106732192",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Bombay Dyeing & Mfg Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735034",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106735050",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106735060",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed - Deman cum show cause notice received",
+    "doc_id": "106753596",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'INTIMATION REGARDING SHIFTING OF CORPORATE OFFICE OF THE REGISTRARAND SHARE TRANSFER AGENT OF THE COMPANY'.",
+    "doc_id": "106841597",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Bombay Dyeing & Mfg Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850131",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106850144",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'The Bombay Dyeing and Manufacturing Company Limited (Bombay Realty - Real Estate Division) is conferred the recognition of \"India s Most Trusted Employer for Women 2026 2027\"'.",
+    "doc_id": "106867464",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106882507",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bombay Dyeing, a Wadia Group company, has three divisions: real estate (Bombay Realty, which develops the Island City Center project at Dadar, Mumbai), polyester staple fibre (PSF) made at Patalganga, and home-textile retail under the 'Home & You' brand (bed and bath linen). The annual report says it is one of five PSF producers in India with a consistent 12% market share, and that it is debt-free. Turnover and other income for the year to March 2026 was ₹1,595.06 crore against ₹1,732.34 crore, with profit after tax of ₹26.66 crore. The segment split of revenue is not legible in the documents provided, and the real estate division recorded negligible revenue in the most recent quarters before the report.",
+  "new": [
+   {
+    "name": "THREE ICC ultra-luxury residential tower (third phase of Island City Center, Dadar)",
+    "kind": "product",
+    "what": "THREE ICC is the third phase of the company's Island City Center development in Dadar, Mumbai, following the completed One ICC and Two ICC towers. The company received MahaRERA registration for 'Three ICC – A Wing' on 2 March 2026 (the annual report refers to registrations for Towers A, B and C) and announced the launch on 1 May 2026. It matters because the real estate division had negligible revenue while between project phases, and the company states a revenue potential of about ₹6,500 crore for this project. Real estate is an existing business, so this is a new project, not a new line.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "MahaRERA registration dated 2 March 2026; launch announced by press release on 1 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The project carries an estimated revenue potential of approximately INR 6,500 crore",
+     "market": null
+    },
+    "numbers_note": "The ₹6,500 crore is the company's estimate of revenue potential over the whole project, not a booking, sales or revenue figure. The documents give no bookings, no construction timetable and no period over which the revenue would be recognised.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The stated revenue potential of about ₹6,500 crore is roughly 3.7 times the last four quarters' sales of ₹1,775 crore, so it would be a large share of sales even if recognised over many years. The documents do not say when or how fast it will be recognised, so the band rests only on that ratio.",
+    "earnings_effect": "No margin for the project is stated. The annual report says real estate performance is 'expected to surge' as THREE ICC sales and construction gain momentum, and that negligible real estate revenue was one reason profits were inadequate in FY 2025-26.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "The project carries an estimated revenue potential of approximately INR 6,500 crore"
+     },
+     {
+      "doc": "F010",
+      "quote": "This is to inform that the Company has received Registration certificate from Maharashtra Real Estate Regulatory Authority (MahaRERA) for a Residential/Group Housing Project"
+     },
+     {
+      "doc": "R1",
+      "quote": "Performance in the Real Estate division is expected to surge as sales and construction for THREE ICC gain momentum, leveraging the strong brand equity established by the successfully completed ICC Towers I and II."
+     }
+    ],
+    "watch": "No bookings, pricing, construction schedule or revenue-recognition timing are disclosed, so the ₹6,500 crore remains an estimate that depends on luxury demand in Mumbai, approvals and construction costs."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Strong demand for premium and luxury housing in the Mumbai Metropolitan Region, where the company's real estate project sits",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The premium and luxury housing segments, in particular, continued to outperform, driven by rising disposable incomes, wealth creation in financial markets, and an expanding base of high-net-worth and ultra-high-net-worth individuals."
+   },
+   {
+    "condition": "Surplus domestic PSF capacity is pressing prices and margins",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Over the last nine years, significant new capacity additions across the sector have resulted in a substantial surplus within the domestic market, leading to intensified competition and pricing pressures."
+   },
+   {
+    "condition": "Volatile crude oil prices are feeding into the cost of PSF raw materials and energy",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The fiscal year was characterized by extreme volatility in crude oil prices, which directly influenced the cost of essential petrochemical raw materials such as PTA and MEG."
+   },
+   {
+    "condition": "Anticipated Free Trade Agreements with the UK and the EU could open export markets for polyester",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The medium term outlook appears promising, bolstered by the anticipated implementation of Free Trade Agreements (FTA) with the United Kingdom and the European Union, which are expected to open new export avenues and boost the broader polyester industry."
+   },
+   {
+    "condition": "Inverted GST structure taxes man-made fibres more heavily than cotton",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Domestically, the industry continues to grapple with an inverted GST structure, where Man-Made Fibres (MMF) are taxed at 18%, a rate significantly higher than that of cotton, thereby inflating production costs and discouraging fresh capital investment."
+   }
+  ],
+  "summary": "The one genuinely new thing in these documents is THREE ICC, the third phase of the company's Island City Center luxury housing project in Dadar, which received MahaRERA registration in March 2026 and was launched in May 2026. It is a new project in an existing business, not a new line of business. The company puts its revenue potential at about ₹6,500 crore, roughly 3.7 times the last four quarters' sales of ₹1,775 crore, so it could become a large part of sales as it is sold and built. The documents give no bookings, margins, construction timetable or revenue-recognition schedule, so its size in any one year and its effect on earnings are unproven. Sales in the latest quarter rose 77.4% to ₹644 crore at an operating margin of 1%, but the documents provided do not explain what drove this. The PSF and retail divisions show nothing new beyond routine product variants and cost and energy-saving measures, and PSF faces surplus domestic capacity and volatile crude prices. No call transcripts or presentations were provided, and there are no order wins, order book or partnerships in the filings.",
+  "nothing_new_because": null
+ }
+}

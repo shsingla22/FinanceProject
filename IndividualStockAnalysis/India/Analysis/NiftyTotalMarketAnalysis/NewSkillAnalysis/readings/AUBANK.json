@@ -1,0 +1,864 @@
+{
+ "symbol": "AUBANK",
+ "stamp": "cb8a5a1fefad8ee4c5d1fe898ed9de0a",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:02:33",
+ "usage": {
+  "input": 136818,
+  "output": 17226,
+  "seconds": 157
+ },
+ "cost_usd": 1.783584,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20661.0,
+   "sales_prev_ttm_cr": 17273.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5612.0,
+   "sales_growth_latest_quarter": 0.2440700509864775,
+   "opm_pct": 7.0,
+   "industry": "Other Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 145
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106833073",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714230",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106604363",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106504933",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-24",
+    "title": "Investor presentation",
+    "doc_id": "106827551",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-24",
+    "title": "Investor presentation",
+    "doc_id": "106792466",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Outcome of Board Meeting — Board meeting held on November 24, 2025.",
+    "doc_id": "106453379",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Appointment — Appointment of Mr. Narasinganallore Venkatesh Srinivasan as Non- Executive Independent Director of the company w.e.f. November 25, 2025.",
+    "doc_id": "106453382",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Appointment — Appointment of Mr. Satyajit Dwivedi as Non- Executive Independent Director of the company w.e.f. November 25, 2025.",
+    "doc_id": "106453383",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Appointment — Appointment of Ms. Malini Thadani as Non- Executive Independent Director of the company w.e.f. November 25, 2025.",
+    "doc_id": "106453384",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462540",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — We wish to inform that the Bank has received approval from Department of Financial Services, Ministry of Finance today i.e. on December 9, 2025 for increase in the foreign investment limit in the Bank from 49% at present to maximum permissible limit of 74% of paid up capital of the Bank.",
+    "doc_id": "106464486",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015'.",
+    "doc_id": "106486969",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106492021",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106499412",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — In continuation to our letter dated January 07, 2026, intimating about the Board meeting to be held on January 20, 2026, it is hereby informed that the Board of Directors of the Bank ( the Board ) at its Meeting held today has inter-alia, considered and approved the Unaudited Financial Results of the Bank for the Quarter and Nine months ended on December 31, 2025 along with other agenda items as d",
+    "doc_id": "106502254",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — In continuation to our letter dated January 07, 2026, intimating about the Board meeting to be held on January 20, 2026, it is hereby informed that the Board of Directors of the Bank ( the Board ) at its Meeting held today has inter-alia, considered and approved the Unaudited Financial Results of the Bank for the Quarter and Nine months ended on December 31, 2025 along with other agenda items as d",
+    "doc_id": "106502255",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Press Release on Unaudited Financial Results of AU Small Finance Bank Limited for the Quarter and Nine months ended on December 31, 2025\".",
+    "doc_id": "106502331",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — In continuation to our letter dated January 07, 2026, intimating about the Board meeting to be held on January 20, 2026, it is hereby informed that the Board of Directors of the Bank ( the Board ) at its Meeting held today has inter-alia, considered and approved the Unaudited Financial Results of the Bank for the Quarter and Nine months ended on December 31, 2025 along with other agenda items as d",
+    "doc_id": "106502440",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Update on Notice of Postal Ballot submitted vide our letter dated January 29, 2026",
+    "doc_id": "106532077",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — This is with reference to our letters dated October 17, 2025 and December 26, 2025 informing about Board and Shareholders approval for the re-appointment of Mr. Sanjay Agarwal (DIN: 00009526) as Managing Director & CEO of the Bank for a period of 3 (three) years w.e.f. April 19, 2026, subject to approval of the Reserve Bank of India. In this regard, we wish to inform you that the Reserve Bank of I",
+    "doc_id": "106532687",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "Press Release — Press Release - Clarification on Media Reports Relating to Haryana Government deempanelment instructions",
+    "doc_id": "106542034",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "General Updates — Please find attached update on Reserve Bank of India s in-principle approval for transition from a Small Finance Bank into Universal Bank",
+    "doc_id": "106552214",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106573305",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — Pursuant to the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and the Code of Fair Disclosure and Conduct and in terms of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015, the Bank would like to place the attached information on record pertaining to its performance in the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106579566",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106593621",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Change of Registrar & Share Transfer Agent - NCDs",
+    "doc_id": "106594724",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — Appointment of Mr. Vivek Tripathi as Executive Director of the company w.e.f. April 24, 2026.",
+    "doc_id": "106598590",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106599958",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — AU Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601197",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 27, 2026.",
+    "doc_id": "106601213",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Press Release on Audited Financial Results of AU Small Finance Bank Limited for the Quarter and Financial Year ended on March 31, 2026\".",
+    "doc_id": "106601217",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106601832",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Non-Applicability of provisions related to Chapter XII of SEBI Circular dated October 15, 2025, w.r.t. fund raising by Issuance of Debt Securities by Large Entities'.",
+    "doc_id": "106604350",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Approval granted by Reserve Bank of India (RBI) to Kotak Mahindra Bank Limited for acquiring aggregate holding of up to 9.99% of the paid-up share capital or voting rights of the Bank'.",
+    "doc_id": "106612175",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"AU Small Finance Bank adopts Intellect s Purple Fabric to accelerate its AI-First Banking journey\".",
+    "doc_id": "106628891",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015'.",
+    "doc_id": "106686344",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — We wish to inform that the Board of Directors today, on the recommendation of Risk Management Committee and Nomination and Remuneration Committee, has approved the appointment of Mr. Amol Padhye as Chief Risk Officer (CRO-Designate) of the Bank, categorized as Senior Management Personnel (SMP). Mr. Padhye will take charge as CRO with effect from September 1, 2026, on completion of tenure of Mr. De",
+    "doc_id": "106700688",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — AU Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710876",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — 'Outcome of Board Meeting of AU Small Finance Bank Limited '.",
+    "doc_id": "106710877",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Press Release — a press release dated July 25, 2026, titled \"Press Release on Unaudited Financial Results of AU Small Finance Bank Limited for the quarter ended on June 30, 2026\".",
+    "doc_id": "106710898",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — We hereby inform that AU Small Finance Bank ( AU SFB ) has received RBI s letter dated September 8, 2026 according its approval to ICICI Prudential Asset Management Company Limited ( I-Pru AMC ) (along with the schemes of ICICI Prudential Mutual Fund, funds under AIF managed by I-Pru AMC, clients of PMS of I-Pru AMC) to acquire aggregate holding of up to 9.95% of the paid-up share capital or votin",
+    "doc_id": "106776608",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "General Updates — Appointment of Senior Management Personnel (SMP)",
+    "doc_id": "106780140",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 28, 2026.",
+    "doc_id": "106799075",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — Pursuant to the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and the Code of Fair Disclosure and Conduct and in terms of Regulation 8 of the SEBI (Prohibition of Insider Trading) Regulations, 2015, the Bank would like to place the attached information on record pertaining to its performance in the quarter ended September 30, 2026.",
+    "doc_id": "106806399",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — AU Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827534",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Press Release — a press release dated October 24, 2026, titled \"Press Release on unaudited financial results of AU Small Finance Bank Limited for thequarter and half year ended on September 30, 2026\".",
+    "doc_id": "106827539",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "News Verification — The Exchange has sought clarification from AU Small Finance Bank Limited with respect to recent news item captioned AU Bank probes potential data leak. The response from the Company is awaited.",
+    "doc_id": "106840097",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Reply to clarification sought by Stock Exchanges'.",
+    "doc_id": "106840940",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "News Verification — The Exchange has sought clarification from AU Small Finance Bank Limited with respect to recent news item captioned AU Bank probes potential data leak. The response from the Company is attached.",
+    "doc_id": "106844765",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Outcome of Board Meeting — We wish to inform that pursuant to the approval accorded by the Board of Directors of the Bank (the Board ), at its meeting held on April 27, 2026 and the special resolution passed by the Shareholders of the Bank on September 5, 2026, the Capital Raising Committee, duly authorized by the Board and Shareholders, has, at its meeting held today, i.e. December 7, 2026, inter-alia, approved the followi",
+    "doc_id": "106880414",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Outcome of Board Meeting — In continuation of our letter reference no. AUSFB/SEC/2026-27/320 dated December 7, 2026, intimating about the captioned subject, we wish to inform that the Capital Raising Committee at its meeting held today, i.e. December 10, 2026 has, inter alia, considered and approved the following:a. closure of the issue, today, i.e. December 10, 2026, pursuant to the receipt of application forms and the fun",
+    "doc_id": "106884083",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"AU Small Finance Bank raises &#8377;6,000 crore equity capital to support long-term growth, backed by strong demand from domestic and global investors\".",
+    "doc_id": "106884085",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "AU Small Finance Bank is India's largest small finance bank, lending mainly to self-employed and underserved retail and small-business customers and funding itself with deposits. At 30 September 2026 it had deposits of ₹1,70,460 crore and a gross loan portfolio of ₹1,53,769 crore. Retail secured loans (vehicle loans of about ₹51,000 crore, mortgages and gold loans) were ₹1,00,849 crore, or 66% of the book; commercial banking was ₹35,356 crore (23%), microfinance-led inclusive banking ₹7,933 crore and credit cards plus personal loans ₹3,575 crore. In Q2 FY27 it earned interest of ₹5,612 crore, net interest income of ₹2,820 crore and profit after tax of ₹858 crore; over 90% of loans are secured.",
+  "new": [
+   {
+    "name": "Transition from small finance bank to universal bank",
+    "kind": "business_line",
+    "what": "The RBI gave in-principle approval on 7 August 2025 for AU to become a universal bank. In March 2026 the RBI replaced its holding-company (NOFHC) condition and the bank filed its final licence application; approval is awaited. Management expects a stronger brand for deposits, a lower priority-sector lending requirement (40%), removal of loan ticket-size limits and wider acceptance in trade finance and government business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "In-principle approval on August 7, 2025; final application filed March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Long-term aim that cost of funds should be around the prevailing repo rate once mature as a universal bank; no timing given",
+     "market": null
+    },
+    "numbers_note": "No revenue figure applies; this is a change of licence, not a product. Q2 FY27 cost of funds was 6.41% against a policy rate of 5.5%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figure for extra loans, deposits or income from the licence. They only state qualitative benefits and a long-term aim of bringing cost of funds toward the repo rate.",
+    "earnings_effect": "Management expects lower cost of funds over time and easier growth through a lower priority-sector requirement and no ticket-size cap; no amount or timing is stated.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "We hereby inform that, pursuant to the Bank’s request, RBI, vide its letter dated March 6, 2026, has replaced the aforesaid stipulation."
+     },
+     {
+      "doc": "T3",
+      "quote": "Following this amendment, we filed the final license application in March '26 and await regulatory approvals."
+     },
+     {
+      "doc": "T1",
+      "quote": "The franchise is much bigger, we are investing in our branches, we are a pan-India franchise and obviously, there could be a tailwind from the platform transition as well."
+     }
+    ],
+    "watch": "The final licence has not been granted, the in-principle approval was valid for 18 months from August 2025, and the deposit-cost benefit is an aspiration with no timeline."
+   },
+   {
+    "name": "Gold loans",
+    "kind": "product",
+    "what": "AU did little gold lending before it acquired Fincare; it has since rolled the product out across its own northern and western branches, reaching over 1,300 branches. The book doubled in a year to about ₹4,737 crore, is mostly rural with an average ticket of about ₹2.5 lakh, and carries a portfolio IRR of about 15.5%. It is also the first product on the bank's AI-native loan origination system.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Came with the Fincare acquisition (2024); extended to 400-plus more AU branches in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 102,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No numeric target; management says the gold loans can grow multifold and it will keep investing in distribution",
+     "market": null
+    },
+    "numbers_note": "₹4,737 crore is loans outstanding at 30 September 2026 (about 3.1% of the gross loan portfolio), not revenue. Growth is year on year; quarter-on-quarter growth slowed to 4%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The book is ₹4,737 crore of a ₹1,53,769 crore portfolio (3.1%) at a 15.5% portfolio IRR, against a bank-wide advance yield of 13.6%. Growth has slowed from 130% year on year in Q1 to 4% quarter on quarter in Q2, so a share somewhat above today's 3% is the supportable range.",
+    "earnings_effect": "Higher yield than the bank average (about 15.5–16% against 13.6%) and fully secured; management lists gold loans among the high-yield, high-RoA businesses that should support net interest income.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Gold loan business grew 102% YoY and 4% QoQ to ~4,700 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "We initiated gold loan product across 400-plus existing branches during the quarter, taking total gold loan distributions to over 1,300 branches."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, for us it's a scaling up from a low base, and that's the reason number looks very attractive in terms of when you look at percentage of growth."
+     }
+    ],
+    "watch": "Growth depends on gold prices: the Q2 slowdown came from a price reversal that cut renewals, top-ups and balance transfers."
+   },
+   {
+    "name": "Renewable energy lending",
+    "kind": "business_line",
+    "what": "AU has carved out renewable energy as a dedicated segment within commercial banking. It lends to developers of small solar projects (2–5 MW) under the government's KUSUM A and C components, starting in Rajasthan and spreading to Gujarat, Maharashtra and Madhya Pradesh. The book more than doubled in a year to ₹3,620 crore.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Started about three years before July 2026; made a dedicated segment in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 116,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹3,620 crore is loans outstanding at 30 September 2026 (about 2.4% of the gross loan portfolio), up from ₹1,677 crore a year earlier; it is not revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The book is ₹3,620 crore of ₹1,53,769 crore (2.4%), growing 116% year on year and 19% quarter on quarter. It sits in commercial banking, where the yield is 10.3% against 13.6% for the bank, so its share of interest income is below its share of loans.",
+    "earnings_effect": "Not stated for this book alone. The commercial banking segment it belongs to has a lower yield (10.3%) and lower gross NPA (0.9%) than the bank average, and is all floating-rate.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have carved out renewable energy as a dedicated segment within commercial banking, reflecting opportunity in this space."
+     },
+     {
+      "doc": "T2",
+      "quote": "the renewable energy book is largely concentrated around developers and it is specifically KUSUM C component, KUSUM A component, these are the two areas and typical project size is between 2 megawatt to 5 megawatt"
+     }
+    ],
+    "watch": "The book is young, concentrated in a government scheme that relies on subsidies and state distribution-company power purchase agreements, and has not been through a credit cycle."
+   },
+   {
+    "name": "Microfinance book under government (CGFMU) guarantee",
+    "kind": "product",
+    "what": "Microfinance came to AU with Fincare and went through an industry credit crisis. Over the past year the bank has put almost all of it under the CGFMU credit guarantee scheme (83% in December 2025, 99% by September 2026) and the book has returned to growth. Management says this changes the model: it now pays a guarantee premium instead of building loss buffers.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Book acquired with Fincare in 2024; guarantee cover built up through FY26 and FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 23,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Microfinance could go up to as high as 10% of the bank's assets",
+     "market": null
+    },
+    "numbers_note": "Inclusive banking (mainly microfinance) loans were ₹7,933 crore at 30 September 2026, with a yield of 25.2% and gross NPA of 3.3%. No revenue figure is disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹7,933 crore at a 25.2% yield implies roughly ₹2,000 crore of annual interest, close to 10% of the ₹20,661 crore of sales. The book grows about in line with the bank (23% against 25%), so the share should hold near that level; it could go higher only if management used its full 10%-of-assets cap.",
+    "earnings_effect": "Highest-yield book (25.2%), with credit cost now largely replaced by a guarantee premium. Management says overall cost stays in a similar range (about 2.5%) and it does not see this book as a driver of higher RoA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Collection efficiency was stable at 99.6%, and 99% of the book is covered under the CGFMU guarantee scheme."
+     },
+     {
+      "doc": "T2",
+      "quote": "Overall, as a component, we have publicly announced that it could go up to as high as 10%."
+     },
+     {
+      "doc": "T2",
+      "quote": "But we are not seeing this book as our which will increase our ROA and whatever."
+     }
+    ],
+    "watch": "Management itself says microfinance is driven by events, and guarantee claims on the first covered pool were only due to be lodged and realised around December 2026."
+   },
+   {
+    "name": "Agentic AI lending and service platform",
+    "kind": "technology",
+    "what": "AU is rebuilding loan origination and customer contact on an agentic AI platform built with Intellect Design Arena and Dialoqa. The first AI-native loan origination system went live for gold loans in April 2026 and has disbursed over 2,500 loans across 40 branches. Voice AI bots and a cross-lead platform produced about 5% of Q2 FY27 disbursements, and scorecard models disbursed over ₹500 crore of unsecured loans in the quarter.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Gold loan AI origination system went live in April 2026; Intellect collaboration announced May 19, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Cost-to-assets below 4% in FY27, with a first benchmark of around 3.5% in three to five years",
+     "market": null
+    },
+    "numbers_note": "Technology spend is close to ₹1,000 crore a year, around 12–13% of operating expenses (T2). A September 2026 presentation cites ₹3,000 crore-plus invested in technology in total, with no period given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a way of originating and servicing loans, not a revenue line. The only sizing given is about 5% of Q2 disbursements through the cross-lead platform and voice AI, and about ₹500 crore of loans disbursed through voice bots in the year to date.",
+    "earnings_effect": "Aimed at lowering costs: management cites about 50% lower operating cost on voice-AI-led disbursements and cost-to-assets (excluding guarantee premium) of 3.9% in Q2 FY27. It says it cannot yet put a number on the total saving.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our first AI-native loan origination system built on this platform went live last week for our gold loan business."
+     },
+     {
+      "doc": "T1",
+      "quote": "our Cross Lead Platform, together with Voice AI, enabled ~5% of our total disbursements in Q2"
+     },
+     {
+      "doc": "T1",
+      "quote": "Agentic AI LOS for Gold Loans is showing promise with over 2,500 loans disbursed till date delivering faster turnaround times and superior customer service across 40 branches."
+     }
+    ],
+    "watch": "Operating expenses still grew 26% year on year in Q2 FY27, so the saving is not yet visible in total costs; separately, a data leak at a third-party vendor platform holding vehicle-loan customer data was disclosed in November 2026."
+   },
+   {
+    "name": "Forex, trade and transaction banking",
+    "kind": "product",
+    "what": "AU started a forex business a couple of years ago and is building trade finance, cash management and transaction banking around its commercial customers. It launched retail international remittances with zero forex margin, and in Q2 FY27 received SEBI approval for UPI sponsorship under the ASBA framework, which lets it act as banker to public issues. Income from this line is small but growing about 50% a year.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Forex business started a couple of years back (as said in October 2026); SEBI ASBA approval in Q2 FY27",
+    "numbers": {
+     "revenue_cr": 98,
+     "revenue_period": "H1 FY27 (transaction banking and forex income)",
+     "share_of_sales_pct": 0.9,
+     "growth_pct": 49,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 0.9% share is my arithmetic: trailing four-quarter fee income of about ₹181 crore (FY26 ₹149 crore less H1 FY26 ₹66 crore plus H1 FY27 ₹98 crore) against sales of ₹20,661 crore. This income is reported in other income, not in interest earned.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹181 crore over the last four quarters, growing roughly 50% a year, would reach around ₹600 crore in three years. Against sales that are themselves growing about 20% a year, that stays under 2%.",
+    "earnings_effect": "Fee income that needs little capital. Management names forex, trade finance and cards as fee pools that should offset a hit to insurance commission, and wants commercial banking to become self-funded through attached current accounts.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Transaction-banking and forex income grew by 51% YoY, reflecting improving product penetration and stronger customer engagement."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have forex business, which we started a couple of years back."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the quarter, Bank also received SEBI approval for providing UPI Sponsorship Services under the ASBA framework for IPOs and Public Issues."
+     }
+    ],
+    "watch": "The base is tiny, and the bank's lack of an overseas branch already limited it in the FCNR deposit window, where it gathered only about US$230 million."
+   },
+   {
+    "name": "Personal loans by scorecard-led cross-sell",
+    "kind": "product",
+    "what": "After keeping personal loans small, AU restarted growth in Q4 FY26 using pre-approved offers from analytics scorecards. Almost all lending is to existing bank customers, with a four-click journey in its app. The personal and business loan book reached ₹1,176 crore, up 81% in a year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growth resumed in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 81,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management believes the personal loan book will become substantial in the overall asset mix in the long run; no figure given",
+     "market": null
+    },
+    "numbers_note": "₹1,176 crore is personal and business loans outstanding at 30 September 2026 (about 0.8% of the gross loan portfolio), not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The book is ₹1,176 crore of ₹1,53,769 crore (0.8%). Even at the current 81% growth it would be under ₹7,000 crore in three years against a total book that management wants to grow about 25% a year.",
+    "earnings_effect": "Management describes personal loans as profitable with good yields; the wider digital unsecured segment yields 14.2%, and credit cards within it are still loss-making.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Personal loans grew by 81% YoY and 31% QoQ off a low base, supported by analytics-led cross-sell and calibrated new-to-bank acquisition."
+     },
+     {
+      "doc": "T1",
+      "quote": "Additionally, the score card-led underwriting models delivered ₹500 crore+ disbursements in unsecured loans during the quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "PL is obviously profitable with good yields."
+     }
+    ],
+    "watch": "This is fast unsecured growth from scorecards that have not been through a downturn, at a bank whose credit card book recently went through a loss cycle."
+   },
+   {
+    "name": "Lending in newer geographies (South, Uttar Pradesh, East)",
+    "kind": "geography",
+    "what": "AU was mainly a north and west India lender until the Fincare acquisition gave it branches in the south. It has since nearly doubled retail asset distribution to about 900–1,000 branches per retail secured product, and added Andhra Pradesh, Telangana, Tamil Nadu, Karnataka, Uttar Pradesh, West Bengal, Bihar/Jharkhand and Odisha. Fincare's core banking system was migrated in April 2026, completing the integration.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over the last one to two years; Fincare integration completed April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Mortgage growth to touch the range of 20% by next year (from 12%); overall growth of 2x to 2.5x nominal GDP",
+     "market": null
+    },
+    "numbers_note": "Management declined to give loan or disbursement figures by geography. South India has 30% of the 3,103 touchpoints (P1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No loan, disbursement or income figure is given for the new states. Management says only that their contribution is rising and that the next ten years of growth should come from all parts of the country.",
+    "earnings_effect": "The people and branch costs are already in the numbers (management calls the headcount a down payment on future growth), so added volume should bring operating leverage; no figure is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are seeing a steady increase in business contribution from the newer geographies where we have made significant investments in building capabilities over the last one to two years."
+     },
+     {
+      "doc": "T3",
+      "quote": "It’s important to note that in the last two years, we have nearly doubled our retail asset distribution to about 900 to 1,000 branches for each of our retail secured businesses."
+     },
+     {
+      "doc": "T3",
+      "quote": "With this, the integration of Fincare into AU is complete."
+     }
+    ],
+    "watch": "Management calls the southern markets overcrowded and says the mortgage business there is being rebuilt and will take time; mortgages grew only 12% year on year."
+   },
+   {
+    "name": "₹6,000 crore equity raise (QIP)",
+    "kind": "capacity",
+    "what": "On 10 December 2026 the bank closed a qualified institutions placement raising ₹6,000 crore of equity. This is new capital against shareholders' funds of ₹21,810 crore at 30 September 2026, and gives it more room to grow the loan book.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Issue approved December 7, 2026 and closed December 10, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹6,000 crore is equity raised, not revenue or capex; it is about 28% of shareholders' funds at 30 September 2026. Before the raise, Tier I was 16.8% and the total capital ratio 18.5%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filings give the amount raised but not how much lending it is meant to support, the issue price or the number of shares.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F047",
+      "quote": "AU Small Finance Bank raises ₹6,000 crore equity capital to support long-term growth, backed by strong demand from domestic and global investors"
+     }
+    ],
+    "watch": "The filings provided give no issue price or share count, so the dilution of earnings per share and return on equity cannot be worked out from them."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-19",
+    "kind": "technology_tie_up",
+    "with": "Intellect Design Arena (Purple Fabric platform)",
+    "what": "AU adopted Intellect's Purple Fabric enterprise AI platform as the base for its agentic AI programme.",
+    "opens": "An enterprise-wide AI platform on which the gold loan origination system runs and which is being extended to mortgages, commercial banking, vehicle loans, personal loans and credit cards.",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Through this collaboration, the Bank aims to accelerate its journey towards becoming an AI-first bank and build a scalable, technology-led banking franchise powered by enterprise-wide intelligence."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Institute of Chartered Accountants of India",
+    "what": "An exclusive banking programme for chartered accountants, launched in Q3 FY26.",
+    "opens": "A professional customer segment for deposits and cross-sell.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "The first is an exclusive banking program for chartered accountants in partnership with the Institute of Chartered Accountants of India to offer customized solutions for CAs focusing on their business needs, personal banking and lifestyle."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The rate cycle has turned: the central bank raised the policy rate by 25 bps to 5.5% and moved to calibrated tightening. About 70% of AU's loans are fixed-rate, so deposit costs can rise faster than loan yields; management says it is better prepared than in the last cycle.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "monetary policy tightening with MPC raising policy rate by 25 bps to 5.5%"
+   },
+   {
+    "condition": "A regulatory consultation paper on insurance fee income is expected to reduce banks' cross-sell commission; an analyst put the hit at 7–8 basis points of RoA and management accepted there will be some impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Clearly, there will be some headwind from this insurance fee income consultation paper, right?"
+   },
+   {
+    "condition": "A reversal in gold prices has slowed gold-loan renewals, top-ups and balance transfers across the industry.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Whatever moderation we are seeing in the near term is just because it's a reversal of gold loan prices, which has impacted two things: one, the renewal, the second, the BT portfolio from the industry."
+   },
+   {
+    "condition": "Drought and high oil prices threaten borrowers in some districts; AU's data showed no stress up to September 2026 and credit cost is running below the roughly 90 bps guidance.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Largely, some of the districts or states might be facing challenges due to drought or high oil prices, but the data has not shown any kind of stress till now."
+   },
+   {
+    "condition": "Expected-credit-loss provisioning rules apply from 1 April 2027; management expects a broadly neutral effect because of low loss rates on secured loans, but had not quantified it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "And the ECL guideline as it would come and we need to follow from 1st April 2027, obviously some of it will have an impact on Stage 1, Stage 2, but then your accelerated provisioning at Stage 3 might get released."
+   }
+  ],
+  "summary": "AU's core is unchanged: vehicle loans, small-business mortgages and commercial lending, growing about 25% a year. The largest new thing is the pending move from small finance bank to universal bank; the final application was filed in March 2026 and management expects cheaper deposits and a wider market, but the documents give no figure and the licence is not yet granted. Among newer loan books, gold loans (₹4,737 crore, up 102%) and renewable energy lending (₹3,620 crore, up 116%) are each only 2–3% of loans, and personal loans (₹1,176 crore) under 1%. Microfinance, now 99% under government guarantee, is the one sizeable recent addition, at roughly a tenth of interest income by my arithmetic, though management does not expect it to lift returns. Forex and transaction banking fees are growing about 50% a year but were only ₹98 crore in the first half. The agentic AI platform is a cost lever, not a revenue line: it handled about 5% of Q2 disbursements at roughly half the operating cost, yet total costs still rose 26%. A ₹6,000 crore equity raise in December 2026 adds growth capital, while the rate cycle, the insurance-fee proposal and a vendor data leak touching vehicle-loan customers remain open risks.",
+  "nothing_new_because": null
+ }
+}

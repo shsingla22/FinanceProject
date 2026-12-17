@@ -1,0 +1,642 @@
+{
+ "symbol": "APOLLOPIPE",
+ "stamp": "e452038c63ea8bc07626178240a91fbc",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:03:07",
+ "usage": {
+  "input": 87280,
+  "output": 14095,
+  "seconds": 123
+ },
+ "cost_usd": 1.2620399999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1199.27,
+   "sales_prev_ttm_cr": 1133.42,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 309.64,
+   "sales_growth_latest_quarter": 0.31364812693564126,
+   "opm_pct": 3.71,
+   "industry": "Plastic Products - Industrial",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1132
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854570",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722556",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617342",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515806",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847067",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717127",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Machine Readable Form / Legible copy of Unaudited Standalone and Consolidated Financial Results for the quarter ended September 30, 2025, as approved in Board Meeting held on October 29, 2025'.",
+    "doc_id": "106466819",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Environmental, Social And Governance Report For The Financial Year 2024-25.",
+    "doc_id": "106492993",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — The financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106511225",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Apollo Pipes Limited has informed the Exchange regarding a press release\".",
+    "doc_id": "106511292",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Disclosures under Regulation 7(2)(B) Of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106540399",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — further acquisition of share in subsidiary through secondary purchase.",
+    "doc_id": "106543785",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Appointment — Appointment of Mr Parag Dadeech as Chief Operating Officer ('COO') of the company w.e.f. March 02, 2026.",
+    "doc_id": "106548019",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Postponement of commercial production/operations — Postponement of commercial production/operations. The Company now expects the commencement of commercial production or commercial operations at the new manufacturing plant at Mirzapur (near Varanasi), Uttar Pradesh towards the end of April 2026, subject to operational readiness.",
+    "doc_id": "106576146",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations at new manufacturing plant at Mirzapur (near Varanasi), Uttar Pradesh from today i.e. 14th April, 2026.",
+    "doc_id": "106589131",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Outcome of Board Meeting held on May 07, 2026",
+    "doc_id": "106612773",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106612783",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Press Release\".",
+    "doc_id": "106612831",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Apollo Pipes Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612868",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — Appointment of Cost Auditor and Internal Auditor of the Company.",
+    "doc_id": "106613078",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Resignation — Resignation of Mr Parag Dadeech, Chief Operating Officer and Senior Management Personnel of the company w.e.f. May 20, 2026.",
+    "doc_id": "106632220",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106676749",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026 approving the Scheme of Arrangement.",
+    "doc_id": "106676789",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'the 40th Annual General Meeting Scheduled to be held on Tuesday, August 04, 2026'.",
+    "doc_id": "106689521",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Apollo Pipes Limited has submitted to the Exchange, the unaudited financial results for the period ended June 30, 2026.",
+    "doc_id": "106717119",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release\".",
+    "doc_id": "106717132",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106724779",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106762254",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106762260",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Incorporation of a Wholly Owned Subsidiary'.",
+    "doc_id": "106783365",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Acquisition — Acquisition of controlling interest in Mazzini Tiles LLP by a Subsidiary of the Company.",
+    "doc_id": "106785067",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"Apollo Pipes enters ceramic tiles sector through Mazzini Tiles\".",
+    "doc_id": "106785068",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Apollo Pipes Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847056",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Q2FY27 Consolidated Business Performance\".",
+    "doc_id": "106847074",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI(LODR) Regulations 2015",
+    "doc_id": "106874697",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Environmental, Social and Governance Report for the Financial Year 2025-26'.",
+    "doc_id": "106879049",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Apollo Pipes makes plastic pipes and fittings (uPVC, CPVC, PPR, HDPE), water tanks, bath fittings, solvent cement and uPVC window and door profiles, sold through 1,000+ channel partners for house plumbing, agriculture and water infrastructure. Management says UPVC is 45% of sales, CPVC 15% to 20%, PPR under 5%, and the rest is water tanks, window profiles, OPVC and HDPE pipes; construction is about 60% of sales and about 70% of sales come from North India. It has 2,40,000 tons of capacity across seven plants, including the listed subsidiary Kisan Mouldings in Maharashtra. Since September 2026 it also owns 76% of a ceramic tile maker in Morbi through its subsidiary Apollo Ceramics.",
+  "new": [
+   {
+    "name": "Ceramic tiles (Apollo Ceramics / Mazzini Tiles)",
+    "kind": "business_line",
+    "what": "In September 2026 the company incorporated Apollo Ceramics Limited, which bought 76% of Mazzini Tiles LLP, a running tile plant in Morbi, Gujarat, with 72 lakh square metres of annual capacity. The plan is to buy four or five profitable Morbi units and contract-manufacture tiles for the large organised tile brands, with no own brand for the next few years. It is a business the company has never run, and management targets ₹1,000 crore of revenue from it by 2030.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Apollo Ceramics incorporated 17 September 2026; Mazzini acquisition intimated 18 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 40.42,
+     "capex_cr": 300,
+     "target": "Acquire 4-5 assets with investment of around ₹400-500 crore, giving a revenue base of ₹1,000 crore and EBITDA of ₹225 crore; return on capital of 15% to 20%; mix about 80% domestic, 20% exports.",
+     "market": "Morbi makes ₹25,000-30,000 crore of tiles, of which management believes ₹10,000 crore is sold to the top 10 organised brands."
+    },
+    "numbers_note": "₹40.42 crore is the acquisition consideration and ₹300 crore the overall investment plan, both from the Q2 FY27 presentation. On the call management instead said about ₹70-80 crore had been invested in the first asset, and that the plan would rise by ₹100-200 crore. The documents give no revenue or profit figure for Mazzini.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's 2030 target is ₹1,000 crore from ceramics out of ₹4,000 crore total, which is 25%. Only one of the minimum five assets has been bought and its revenue is not disclosed, so three years out the share is likely to sit below that.",
+    "earnings_effect": "The target of ₹225 crore EBITDA on ₹1,000 crore revenue implies a margin of about 22%, far above the 3.7% consolidated margin of the latest quarter. Management says the units being bought are already profitable and the first was bought at about 4.5 to 5 times EV/EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So ceramics business, we wish to acquire 4, 5 assets, okay, with investment of around INR400 crores to INR500 crores, which will give a revenue base of INR1,000 crores and EBITDA of INR225 crores."
+     },
+     {
+      "doc": "F025",
+      "quote": "a Subsidiary of the Company, has acquired 76% stake and profit sharing rights in Mazzini Tiles LLP"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have not had experience of doing business in tiles category."
+     }
+    ],
+    "watch": "The company has no experience in tiles, the target needs at least four more acquisitions, and part of the funding rests on a warrant issue whose in-principle exchange approval was still being pursued in late November 2026."
+   },
+   {
+    "name": "Varanasi (Mirzapur) greenfield plant for East and Central India",
+    "kind": "capacity",
+    "what": "A new plant at Mirzapur near Varanasi started commercial production on 14 April 2026, after a postponement from March. It serves eastern Uttar Pradesh, Bihar and on to Odisha, markets management called virgin for the company because its small Raipur plant could not serve them. The Raipur and Ahmedabad units are being shut and volumes consolidated at larger plants.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 14 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue capacity of around ₹300 crore; utilise at least 30% in FY27, 50-70% in FY28 and the balance in FY29. The presentation shows 18,000 tons of Varanasi capacity by FY27.",
+     "market": null
+    },
+    "numbers_note": "The documents give no separate capex or current revenue figure for the plant. In May 2026 management spoke of three plants able to give ₹1,000 crore each, a larger figure than the ₹300 crore stated in July.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At the stated ₹300 crore full revenue capacity, with 50-70% use in FY28 and the balance in FY29, the plant could yield roughly ₹150-300 crore. That compares with trailing sales of ₹1,199 crore and a plumbing target of ₹2,500-3,000 crore.",
+    "earnings_effect": "Start-up costs were front-loaded and hurt first-half margins (about 0.5% extra cost at standalone level in Q1, shared with window profiles). Management says the plant is already EBITDA positive, with a better product mix expected as it ramps up.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "our new manufacturing plant at Mirzapur (near Varanasi), Uttar Pradesh has commenced commercial production from today i.e. 14th April, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, the total capacity for Varanasi in terms of revenue size is around Rs.300 crores, the plant which can generate revenue in total. This year, the target is to utilize at least 30% of that."
+     },
+     {
+      "doc": "T1",
+      "quote": "That plant just started and it is already like -- it is giving positive EBITDA, right?"
+     }
+    ],
+    "watch": "The plant is ramping up into an industry with idle capacity and a price war, and consolidated volume was only 4% higher in the first half."
+   },
+   {
+    "name": "uPVC window and door profiles",
+    "kind": "product",
+    "what": "A new product line started in July 2025 and sold more directly to customers than pipes, which required a ground-level sales team. It was about 1.5% of sales in Q4 FY26 and management now puts it at an annualised run rate of ₹70-80 crore. Existing capacity is 3,000 tons, with 2,000 tons more planned by FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "New product line started in July 2025",
+    "numbers": {
+     "revenue_cr": 70,
+     "revenue_period": "annualised run rate stated on the November 2026 call (range ₹70-80 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "7% to 8% of revenue in FY27, settling at around 10% on current capacity, with potential of 15% after further expansion; revenue to reach ₹250-300 crore.",
+     "market": null
+    },
+    "numbers_note": "₹70 crore is the lower end of management's stated ₹70-80 crore annualised run rate, not a reported segment figure. The company does not report segment revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹70-80 crore run rate is about 6% of trailing sales of ₹1,199 crore. Management expects it to settle at around 10% on current capacity and reach ₹250-300 crore, against a ₹3,000 crore plumbing target.",
+    "earnings_effect": "It is adding fixed cost during scale-up and so drags on margins now. Management expects it to contribute positively at EBITDA level over the next six months, calls it high margin, and aims for 10-15% margins on new products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "plus all the verticals like window profile, which already is at run rate of INR70 crores, INR80 crores annualized, it will reach INR250 crores, INR300 crores number."
+     },
+     {
+      "doc": "T2",
+      "quote": "For Window profile, we expect that business to contribute 7% to 8% to our revenue, okay, in FY27 and gradually, it will keep on improving and maybe it will settle at around 10% as per the current capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also, window profile business, which right now is in the phase of scaling up. That is also adding to some extra fixed cost."
+     }
+    ],
+    "watch": "The run rate is a management statement rather than a reported number, and the product is not yet shown to be profitable."
+   },
+   {
+    "name": "Lubrizol CPVC resin tie-up",
+    "kind": "partnership",
+    "what": "The company tied up with Lubrizol for CPVC resin and joint marketing, disclosed on the January 2026 call. CPVC is an existing product at 15% to 20% of sales, so this strengthens a current line rather than opening a new one. Management says CPVC grew by double digits in the first half of FY27, when total volume grew 4%.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Tie-up disclosed on the Q3 FY26 call of 30 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "More than 20% growth in CPVC in FY27 (stated May 2026).",
+     "market": null
+    },
+    "numbers_note": "Management states CPVC at 15% to 20% of sales and CPVC growth of 10% in FY26. No rupee figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "CPVC is already 15% to 20% of sales by management's statement and is growing faster than the rest of the company.",
+    "earnings_effect": "Management calls CPVC a high-margin category and says its rising share will improve the sales mix; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have tied up with Lubrizol, which is a leading raw material supplier, to create a joint pitch and strengthen our presence in this high-margin category."
+     },
+     {
+      "doc": "T1",
+      "quote": "So UPVC is 45% of our sales. CPVC is 15% to 20% of our sales and PPR is less than 5%."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, CPVC has grown in Quarter 1 on a YoY basis despite the flattish growth for the company at a consolidated level. So, that tie-up is showing results already."
+     }
+    ],
+    "watch": "The stated growth is unquantified beyond \"double-digit\", and the May 2026 target of more than 20% growth has not been confirmed."
+   },
+   {
+    "name": "Kisan Mouldings (West India) and its merger into Apollo Pipes",
+    "kind": "acquisition",
+    "what": "Apollo Pipes bought 61.94% of Kisan Mouldings in March 2024 to enter Maharashtra and the western market, bought a further 3.34% in February 2026, and in June 2026 its board approved a scheme to merge Kisan into the company. Kisan sells 5,000-6,000 tons a quarter, up from 3,000-4,000 at acquisition, but still loses money at EBITDA level. Management admits it has taken longer than expected.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Stake acquired 26 March 2024; merger scheme approved by the board on 26 June 2026",
+    "numbers": {
+     "revenue_cr": 65,
+     "revenue_period": "Q2 FY27 (Kisan standalone)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 156,
+     "capex_cr": null,
+     "target": "EBITDA breakeven (0 to plus ₹1,000 per ton) within 6 to 9 months, ₹4,000-5,000 per ton in FY28 and ₹7,000-8,000 per ton in 2-3 years; about 1% cost synergy at company level after the merger.",
+     "market": null
+    },
+    "numbers_note": "₹156 crore is the investment for the original 61.94% stake. Kisan's ₹65 crore of quarterly revenue is before inter-company adjustments; set against ₹310 crore consolidated it is roughly a fifth of sales (our arithmetic). Its Q2 FY27 EBITDA margin was -2.9% and volume was 5,131 tons.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Kisan's ₹65 crore in Q2 FY27 is about a fifth of the ₹310 crore consolidated quarter. Management says the plant can do 8,000-8,500 tons a quarter against about 5,100 now.",
+    "earnings_effect": "It is a loss-maker and a drag: an EBITDA loss of about ₹3,700 per ton in Q2 FY27 and ₹9,000 per ton in Q1, pulling the consolidated margin to 3.7% against 5.7% for Apollo standalone.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Kisan right now is at like INR3,700 EBITDA loss, which obviously was INR9,000 per ton loss in quarter 1. So here, the target for the next 6 months is that we should bring it at, at least 0 breakeven."
+     },
+     {
+      "doc": "T1",
+      "quote": "Apollo Pipes standalone, excluding Kisan, delivered a 5.7% EBITDA margin and fixing Kisan's profitability is a key focus."
+     },
+     {
+      "doc": "T2",
+      "quote": "Now that Kisan also will get merged at some point, we already have filed the scheme."
+     }
+    ],
+    "watch": "Management says Kisan needs favourable industry conditions to recover, and earlier promises of improvement from Q4 FY26 and Q1 FY27 were not met."
+   },
+   {
+    "name": "Government-infrastructure pipes (PVC-O, PLB duct, gas, DWC)",
+    "kind": "product",
+    "what": "In 2024-25 the company added PVC-O pipes, PLB duct pipes and gas pipes, aimed mainly at government water and infrastructure projects. Capacity exists, but demand from this segment has collapsed and management says the business is almost zero. It is no longer a focus area and is not built into plans.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "PVC-O production started 2023-24 (Dadri) and 2024-25 (Raipur); PLB duct and gas pipes started 2024-25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Government infrastructure \"should also pick up in next 4, 5 years\"; no figure given.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management describes the segment as almost zero today and gives no revenue target or timing for a recovery.",
+    "earnings_effect": "Not stated beyond the fact that idle capacity in this segment has kept overall volume flat.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Our focus area is the addition of new products such as PLB ducts, DWC pipes, PE gas pipes, PVC-O pipes in the piping segment."
+     },
+     {
+      "doc": "T2",
+      "quote": "Government infrastructure business, whether it is O-PVC or HDPE, that is like almost zero, that is one of the major drags for the overall volume to remain flat."
+     }
+    ],
+    "watch": "It depends entirely on government spending restarting, which management has not seen on the ground."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-18",
+    "kind": "acquisition",
+    "with": "Mazzini Tiles LLP (through Apollo Ceramics Limited)",
+    "what": "Acquisition of a 76% stake and profit-sharing rights in a Morbi tile maker; management says the rest of the stake is sellable to the company within 24 months.",
+    "opens": "Entry into ceramic tiles, as a contract manufacturer for organised tile brands.",
+    "value_cr": 40.42,
+    "doc": "F025",
+    "quote": "The acquisition is in line with the Company's strategy to expand its presence in the tiles and ceramics business and strengthen its presence in the building materials segment."
+   },
+   {
+    "date": "2026-06-26",
+    "kind": "acquisition",
+    "with": "Kisan Mouldings Limited and KML Tradelinks Private Limited",
+    "what": "Board-approved scheme of arrangement to amalgamate Kisan Mouldings (and its wholly owned subsidiary) into Apollo Pipes.",
+    "opens": "Full ownership of the West India business; management expects about 1% cost synergy at company level.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "approved the Scheme of Arrangement for amalgamation amongst KML Tradelinks Private Limited"
+   },
+   {
+    "date": "2026-02-24",
+    "kind": "acquisition",
+    "with": "Kisan Mouldings Limited",
+    "what": "Purchase of a further 3.34% of the subsidiary through a secondary purchase.",
+    "opens": "A larger holding in the West India subsidiary ahead of the merger.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "has made further investment by acquiring an additional equity stake of 3.34% through a secondary purchase in Kisan Mouldings Limited"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Lubrizol",
+    "what": "Tie-up for CPVC resin supply with co-branding and co-marketing, disclosed on the 30 January 2026 call.",
+    "opens": "A stronger position in CPVC pipes, which management calls a high-margin category.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have tied up with Lubrizol, which is a leading raw material supplier, to create a joint pitch and strengthen our presence in this high-margin category."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Extreme swings in PVC resin prices through FY26 and the first half of FY27 caused inventory write-downs and made dealers hold back purchases.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "The volatility in PVC resin prices was even higher in Q1 FY27 with prices falling by Rs.32 per Kg in April followed by a little in May, but prices fell again by Rs.5 per Kg in June."
+   },
+   {
+    "condition": "A price war among pipe makers has cut EBITDA per ton across the listed players.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And this is because of the aggressive competition, aggressive pricing in the industry."
+   },
+   {
+    "condition": "Government water-infrastructure demand for pipes has stopped, pushing idle capacity into the trade market.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "One big chunk of the industry, which was HDP pipes into government infrastructure projects that has gone. So a lot of capacity is idle and it is coming into trade markets, which is disrupting the pricing."
+   },
+   {
+    "condition": "The government set a minimum import price on PVC resin (July 2026) and withdrew the customs duty exemption, putting a floor under resin prices.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "government measures, including the minimum import price on suspension grades PVC resin and the withdrawal of customs duty exemptions supported the domestic market."
+   },
+   {
+    "condition": "Stress in the Morbi tile industry over the last six to seven months is letting the company buy tile plants cheaply.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So yes, I mean, the first asset what we acquired is near about 4.5 to 5x EV/EBITDA multiple, which we believe is a good deal, and it came because of the stress what this industry is having in the last 6, 7 months."
+   }
+  ],
+  "summary": "The one genuinely new business is ceramic tiles: in September 2026 the company bought 76% of Mazzini Tiles in Morbi and plans four or five such acquisitions to reach ₹1,000 crore of revenue and ₹225 crore of EBITDA by 2030, about a quarter of its ₹4,000 crore target. Mazzini's own revenue and profit are not disclosed, and the company has no experience in tiles. Inside the pipes business, the new Varanasi plant (about ₹300 crore revenue capacity, started April 2026) and uPVC window profiles (₹70-80 crore annualised, aimed at ₹250-300 crore) are the visible additions; a larger South India plant is still at the land-search stage, two years late. Earnings are weak today: the latest quarter's consolidated EBITDA margin was 3.7%, Kisan Mouldings is still loss-making, and the first half of FY27 was a net loss of ₹6.6 crore. Guidance has also moved: the May 2026 plan of ₹5,000 crore by FY31 and ₹400 crore of Q1 revenue gave way to ₹295 crore actual Q1 revenue and a November target of ₹4,000 crore by 2030, and the 7-8% margin guided in July was not met. Still unproven are the tiles plan, Kisan's turnaround, a margin recovery to ₹9,000-10,000 per ton at Apollo standalone, and any return of government pipe demand.",
+  "nothing_new_because": null
+ }
+}

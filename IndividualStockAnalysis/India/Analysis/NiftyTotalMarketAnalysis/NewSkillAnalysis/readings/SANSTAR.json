@@ -1,0 +1,608 @@
+{
+ "symbol": "SANSTAR",
+ "stamp": "88ad3741a5503b73a3f64d98081db003",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:56:12",
+ "usage": {
+  "input": 31638,
+  "output": 9518,
+  "seconds": 84
+ },
+ "cost_usd": 0.6338239999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 842.97,
+   "sales_prev_ttm_cr": 813.06,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 218.27,
+   "sales_growth_latest_quarter": 0.11118464592984778,
+   "opm_pct": 3.81,
+   "industry": "Other Agricultural Products",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 1153
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106851577",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-18",
+    "title": "Investor presentation",
+    "doc_id": "106748777",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Sanstar Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445100",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445141",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106446612",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Sanstar Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534749",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Sanstar Limited has informed the Exchange regarding 'Press Release for third quarter and nine months ended 31st December, 2025'.'.",
+    "doc_id": "106534802",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Announcement of Commissioning of Expanded Native Starch Capacity at Dhule Facility of the Company.\".",
+    "doc_id": "106618368",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Sanstar Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638005",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of M/s Keyur J Shah & Associates as Secretarial Auditor of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106638019",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of M/s Kamal M. Shah & Co as Internal Auditor of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106638026",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the FY 2025-26'.",
+    "doc_id": "106638033",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Earnings Presentation of Fourth Quarter and FY 2026\".",
+    "doc_id": "106643277",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026.",
+    "doc_id": "106644929",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Agreements — Agreements",
+    "doc_id": "106644958",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Preferential Issue and JV Press Release\".",
+    "doc_id": "106645715",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates w.r.t. clarification to the Notice of Extra-Ordinary General Meeting scheduled to be held on 20th June, 2026",
+    "doc_id": "106662126",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Intimation of In-Principal Approval from BSE Limited and National Stock Exchange of India Limited for Preferential Issue of Equity shares",
+    "doc_id": "106664536",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106668772",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106668803",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 24, 2026.",
+    "doc_id": "106671952",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Appointment — Appointment of Mr. Jacques Georges Florent Guglielmi (DIN: 10603100) as Additional (Non-Executive Nominee Director) of the company w.e.f. Jun 24, 2026.",
+    "doc_id": "106671954",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Appointment — Appointment of Niraj Yogeshbhai Shah (DIN: 06362791) as Additional Director (Non- Executive Independent Director ) of the company w.e.f. Jun 24, 2026.",
+    "doc_id": "106671957",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Intimation Under Regulation 29(1) of SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106680189",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — receipt of Listing Approval from BSE Limited and National Stock Exchange of India Limited vide letter dated 02nd July, 2026",
+    "doc_id": "106684862",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Trading Approval received from the BSE and NSE on 09th July, 2026",
+    "doc_id": "106692604",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Submission of Press Release on Commissioning of 3 MW Solar Power Plant at Kutch Facility\".",
+    "doc_id": "106739795",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Sanstar Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742968",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106742982",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"Press Release with respect to Standalone and Consolidated Financial Results for the First Quarter Ended on 30th June, 2026\".",
+    "doc_id": "106748772",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Book Closure Dates for the purpose of Annual General Meeting",
+    "doc_id": "106763139",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Dispatch of Letter to the Members whose e-mail addresses are not registered with the Company/Depository Participants.",
+    "doc_id": "106763142",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Appointment — Appointment of Mr Niraj Yogeshbhai Shah as Non- Executive Independent Director of the company w.e.f. September 23, 2026.",
+    "doc_id": "106793660",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Appointment — Re-Appointment of Mr. Gouthamchand Sohanlal Chowdhary, Sambhav Gautam Chowdhary & Shreyans Gautam Chowdhary as Managing Directors of the company w.e.f. September 01, 2026.",
+    "doc_id": "106793668",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Appointment — Appointment of Mr Jacques Georges Florent Guglielmi as Nominee Director of the Company w.e.f. September 23, 2026.",
+    "doc_id": "106793680",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — Please find the Enclosed herewith, the Intimation letter for change In Chairperson Of Stakeholders Relationship Committee of Sanstar.",
+    "doc_id": "106816203",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Sanstar Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848570",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Intimation of comments of the Board of Directors with respect to delay infiling of the voting results within the period provided under this regulation 44(3) of SEBI ListingRegulations'.",
+    "doc_id": "106848791",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release for Financial Results for the quarter ended on 30 September, 2026.\".",
+    "doc_id": "106851571",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Approval of Acquisition of Shares in Joint Venture Company",
+    "doc_id": "106876810",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sanstar makes maize-based products by wet milling: native starch, modified starches and derivatives such as liquid glucose, maltodextrin and dextrose monohydrate, plus co-products (germ, gluten, fibre, steep liquor) sold for animal nutrition. Its customers are food, pharma, paper, textile, adhesive and other industrial users, and it calls itself India's second largest maker and exporter of these products. Exports are 34% of revenue across 34 countries; no split of sales by product is given. It runs two plants, Dhule in Maharashtra (2,000 TPD) and Kutch in Gujarat (350 TPD), and reported FY2025-26 revenue of ₹784.6 crore, down 17.7% on the year, with a 4.8% EBITDA margin.",
+  "new": [
+   {
+    "name": "Dhule native starch expansion (1,250 TPD added)",
+    "kind": "capacity",
+    "what": "Sanstar commissioned 1,250 TPD of new native starch wet-milling capacity at Dhule, announced on 12 May 2026. That lifts total installed capacity from 1,100 TPD to 2,350 TPD, more than double. The original plan was 1,000 TPD, and IPO proceeds of ₹181.6 crore were allocated to the expansion. It matters because it is the main source of extra volume, but it makes more of a product whose prices are under pressure.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioning announced 12 May 2026 (first quarter of FY2026-27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 181.6,
+     "target": "Gradually ramping up utilization of the expanded Dhule capacity; no revenue or utilisation target is given.",
+     "market": null
+    },
+    "numbers_note": "The ₹181.6 crore is the IPO proceeds of Rs. 1,816 million the company says were allocated to the Dhule expansion; the documents do not state total project cost. No revenue or utilisation figure is given for the new line.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Installed capacity rose from 1,100 TPD to 2,350 TPD, so the new line is about 53% of total capacity; if it is filled, it would supply well over a quarter of sales. The documents give no utilisation or revenue target, and company sales grew 21.5% in Q1 and 11.1% in Q2 FY2027 against a 114% capacity increase.",
+    "earnings_effect": "Management says the benefits of higher manufacturing capacity are becoming visible in results, and gross margin rose to 32.4% in Q2 FY2027 from 24.8% a year earlier. But the EBITDA margin fell from 7.5% in Q1 to 3.8% in Q2 FY2027, and depreciation rose to ₹5.3 crore in Q1 from ₹2.4 crore a year earlier. Native starch pricing remains competitive.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The Company had originally planned to add 1,000 TPD of capacity and was able to scale the addition to 1,250 TPD."
+     },
+     {
+      "doc": "P2",
+      "quote": "A key operational development during the quarter was the commissioning of the expanded native starch manufacturing capacity at Dhule."
+     },
+     {
+      "doc": "P1",
+      "quote": "IPO proceeds of Rs. 1,816 million allocated to Dhule expansion to 2,000 TPD. Total capacity from 1,100 to 2,350 TPD"
+     }
+    ],
+    "watch": "The company gives no utilisation figure, and the new capacity is in native starch, where it says Chinese exports have created excess supply in India."
+   },
+   {
+    "name": "Dhule derivatives facility and Dextrose Anhydrous",
+    "kind": "capacity",
+    "what": "The second phase of the Dhule expansion is a derivatives facility that will turn starch into higher-value products. It is not yet commissioned; the company expects that during FY2026-27. Dextrose Anhydrous is named as an upcoming product from this expansion. Management ties it to raising the share of value-added products across more applications.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Expected to be commissioned during FY2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The derivatives facility at Dhule is expected to be commissioned during FY2026-27.",
+     "market": null
+    },
+    "numbers_note": "The documents give no capacity, cost or revenue figure for the derivatives facility on its own.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no derivatives capacity, revenue target or product-wise sales split, so there is nothing to size it by. It would process starch from the 1,250 TPD Dhule line rather than add grind.",
+    "earnings_effect": "Not stated in figures; management describes derivatives as value-added products whose contribution it wants to increase, without giving a margin.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Furthermore, The derivatives facility at Dhule is expected to be commissioned during FY2026-27."
+     },
+     {
+      "doc": "P1",
+      "quote": "Expansion in two phases: Native Starch manufacturing plant commissioned and Derivatives facility to be commissioned in FY2026-27"
+     }
+    ],
+    "watch": "The facility was still not commissioned as of the November 2026 presentation, and no size, cost or customer for it is disclosed."
+   },
+   {
+    "name": "Ingredion strategic stake (preferential issue)",
+    "kind": "partnership",
+    "what": "Corn Products Development Inc., a subsidiary of US-listed Ingredion Incorporated, took about 9% of Sanstar through a preferential issue of 1,80,24,157 shares at ₹110 each, raising about ₹198.3 crore. The board approved it on 28 May 2026 and the shares received trading approval on 9 July 2026. The company says the tie-up gives it access to Ingredion's global R&D, technical expertise and formulation capabilities. It also funds expansion and a move into value-added specialty products.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 28 May 2026; shares allotted and listed June-July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The amount raised is Rs. 1,983 million, converted to ₹198.3 crore; it is equity raised, not revenue or an order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the money raised (₹198.3 crore) and the 9% holding. They give no sales, product or customer figure flowing from the partnership.",
+    "earnings_effect": "Not stated for profit; the company says the investment strengthens the balance sheet, and equity rose to ₹906.7 crore at September 2026 from ₹693.9 crore at March 2026.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The Company raised approximately Rs. 1,983 Million through the issue, with Corn Products Development Inc holding approximately 9% of Sanstar Limited following the allotment."
+     },
+     {
+      "doc": "P2",
+      "quote": "The investment also strengthens the Company’s balance sheet to support capacity expansion and diversification into value added specialty products, while enhancing its ability to engage with global customers."
+     },
+     {
+      "doc": "F022",
+      "quote": "regarding acquisition of 1,80,24,157 Equity Shares, representing 9.00% of the expanded share"
+     }
+    ],
+    "watch": "No product, customer or revenue has yet been attributed to the Ingredion relationship, so its commercial value is unproven."
+   },
+   {
+    "name": "Spark Ingredients joint venture",
+    "kind": "partnership",
+    "what": "Sanstar has a joint venture company, Spark Ingredients Private Limited, with Ingredion India Private Limited and Amishi Drugs and Chemicals Private Limited, under a shareholders' agreement disclosed on 28 May 2026. On 2 December 2026 the board gave enabling approval to invest up to ₹78.31 crore in it during FY2026-27 through rights issues, starting with a first tranche of ₹1.50 crore. The filings as provided do not say what the venture will make, its capacity or Sanstar's share.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Shareholders' agreement disclosed 28 May 2026; investment approval 2 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 78.31,
+     "target": "Investment for an aggregate amount not exceeding ₹78.31 crore during the financial year 2026-27, including a first tranche of ₹1.50 crore.",
+     "market": null
+    },
+    "numbers_note": "The ₹78.31 crore is a ceiling on Sanstar's equity investment in the venture, not the venture's project cost or revenue. The newness rating is a judgement, since the venture's business is not described in the text provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the investment ceiling of ₹78.31 crore is stated. The documents give no product, capacity or revenue for the venture, and do not say whether its sales would count in Sanstar's reported sales.",
+    "earnings_effect": "Not stated; it is in an investment phase with only a first ₹1.50 crore tranche identified so far.",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "accorded its enabling approval for investment in Spark Ingredients Private Limited,"
+     },
+     {
+      "doc": "F014",
+      "quote": "Strategic Partnership: Preferential Issue and Joint Venture"
+     }
+    ],
+    "watch": "The business, ownership split and timetable of the venture are not described in the documents provided, and the approval is only an enabling one."
+   },
+   {
+    "name": "3 MW captive solar plant at Kutch",
+    "kind": "capacity",
+    "what": "Sanstar commissioned a 3 MW solar plant in August 2026 for its own use at the Kutch facility, at a cost of about ₹7.5 crore. It is expected to meet about 40% of that plant's electricity and save about ₹3 crore a year. It adds to 3.5 MW of solar and 1.6 MW of biogas power at Dhule. It adds no sales; it is a cost saving.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioned August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7.5,
+     "target": "Expected to generate annual power cost savings of around Rs. 30 Million and meet approximately 40% of the Kutch facility's electricity requirement.",
+     "market": null
+    },
+    "numbers_note": "Rs. 75 million investment and Rs. 30 million annual savings converted to ₹7.5 crore and ₹3 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The plant is entirely for captive use and adds no sales. The stated benefit is about ₹3 crore of annual power savings, against FY2025-26 EBITDA of ₹37.7 crore.",
+    "earnings_effect": "Lowers power cost by about ₹3 crore a year as stated, which is roughly 8% of FY2025-26 EBITDA of ₹37.7 crore.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The project was undertaken with an investment of approximately Rs. 75 Million."
+     },
+     {
+      "doc": "P1",
+      "quote": "During the quarter, the Company also commissioned its 3 MW captive solar power plant at Kutch, Gujarat."
+     }
+    ],
+    "watch": "The saving is an expectation stated at commissioning and is small against the swings in the company's operating margin."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-28",
+    "kind": "partnership",
+    "with": "Corn Products Development Inc., a subsidiary of Ingredion Incorporated",
+    "what": "Preferential issue of 1,80,24,157 equity shares at ₹110 each, giving the investor about 9% of Sanstar; the allotment was completed and the shares listed by July 2026.",
+    "opens": "Access to Ingredion's global R&D infrastructure, technical expertise and formulation capabilities, plus capital for expansion and value-added specialty products.",
+    "value_cr": 198.3,
+    "doc": "P2",
+    "quote": "The Company raised approximately Rs. 1,983 Million through the issue, with Corn Products Development Inc holding approximately 9% of Sanstar Limited following the allotment."
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "joint_venture",
+    "with": "Ingredion India Private Limited and Amishi Drugs and Chemicals Private Limited (joint venture company: Spark Ingredients Private Limited)",
+    "what": "Board gave enabling approval to subscribe to rights shares of the joint venture company for up to ₹78.31 crore during FY2026-27, including a first tranche of ₹1.50 crore; the joint venture was first disclosed on 28 May 2026.",
+    "opens": "Not described in the documents provided beyond being a joint venture with Ingredion's Indian arm.",
+    "value_cr": 78.31,
+    "doc": "F038",
+    "quote": "accorded its enabling approval for investment in Spark Ingredients Private Limited,"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Chinese starch exports into South East Asia have left excess supply in India and pushed down native starch prices; the company said in August 2026 that the pressure had moderated but the market remains competitive.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Short term Native Starch pricing pressure due to Chinese exports into South East Asia and resulting excess supply in India"
+   },
+   {
+    "condition": "The Middle East conflict raised energy costs and hurt margins in the April-June 2026 quarter; by the September quarter the company described geopolitical conditions as improved.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "The ongoing conflict in the Middle East led to an increase in energy costs, which impacted margins during the quarter."
+   },
+   {
+    "condition": "The company cites import restrictions, rising Indian demand, maize sourcing barriers and customer qualification as long-term supports for domestic producers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "However, long term favorable industry drivers: import restrictions, rising India demand, Maize sourcing barriers and customer qualification"
+   },
+   {
+    "condition": "Demand for starch and derivatives in India is expected to grow on clean label and specialty starches in food, pharmaceutical uses and industrial uses.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "From an industry perspective, the Indian starch and starch derivatives market is expected to grow over the medium term."
+   },
+   {
+    "condition": "Easing geopolitical tension supported export shipments in the September 2026 quarter, when export turnover grew 17.1% to ₹75.5 crore.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Improved geopolitical conditions and easing of regional uncertainties have also supported export shipments and market activity during the quarter."
+   }
+  ],
+  "summary": "The biggest new thing at Sanstar is capacity: a 1,250 TPD native starch line at Dhule commissioned in May 2026 took installed capacity from 1,100 to 2,350 TPD, and a derivatives facility (including a new product, Dextrose Anhydrous) is due in FY2026-27. The second is Ingredion, whose subsidiary bought about 9% for ₹198.3 crore and is a partner in a joint venture, Spark Ingredients, into which Sanstar may put up to ₹78.31 crore this year. None of these has a stated revenue figure. Sales for the last four quarters were ₹843 crore against ₹813 crore before, so the doubled capacity is far from full; if filled it could supply well over a quarter of sales. On earnings, gross margin improved to 32.4% in the September 2026 quarter from 24.8% a year earlier, but the EBITDA margin fell to 3.8% from 7.5% in the June quarter. Still unproven are utilisation of the new line in a market the company says is oversupplied by Chinese exports, the timing and size of the derivatives facility, and what the joint venture will actually make. No call transcript was among the documents, so this rests on two presentations and the exchange filings.",
+  "nothing_new_because": null
+ }
+}

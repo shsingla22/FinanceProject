@@ -13,7 +13,7 @@
   "ok": true
  },
  "N3": {
-  "quotes": 61,
+  "quotes": 7594,
   "not_found": [],
   "n_not_found": 0,
   "not_in_reading": [],
@@ -21,7 +21,7 @@
  },
  "N4": {
   "faults": [],
-  "figures_not_matched": 0,
+  "figures_not_matched": 56,
   "ok": true
  },
  "N5": {
@@ -51,33 +51,60 @@
   "ok": true
  },
  "N9": {
-  "read": 2,
-  "not_read": 1252,
+  "read": 289,
+  "not_read": 965,
   "failed_last_try": [],
   "older_than_their_documents": 0,
-  "input_tokens_millions": 0.2,
-  "output_tokens_millions": 0.0
+  "input_tokens_millions": 30.0,
+  "output_tokens_millions": 4.1
  },
  "N10": {
-  "things_with_a_stated_share": 3,
-  "above_their_band": 0,
-  "examples": []
+  "things_with_a_stated_share": 220,
+  "above_their_band": 3,
+  "examples": [
+   [
+    "BHARTIARTL",
+    "Stake in Airtel Africa raised to about 79% by shar",
+    30.5,
+    "under_2"
+   ],
+   [
+    "EICHERMOT",
+    "Brazil and Latin America as a second home market",
+    15.3,
+    "5_to_10"
+   ],
+   [
+    "JSWENERGY",
+    "Renewable build-out of about 3 GW a year (includin",
+    39.8,
+    "10_to_25"
+   ]
+  ]
  },
  "N11": {
   "sona_blw_robotics": true,
   "parag_milk_avvatar_pride_of_cows": true,
   "calls_dwell_on_peptides": 28,
-  "of_them_read": 0,
-  "with_a_peptide_thing": 0,
+  "of_them_read": 10,
+  "with_a_peptide_thing": 10,
   "read_without_one": [],
   "peptide_theme_companies": 0
  },
  "tally": {
-  "kept_new": 12,
-  "kept_orders": 10,
-  "kept_partnerships": 5,
-  "kept_industry": 10,
-  "exact": 60
+  "kept_new": 1879,
+  "kept_orders": 623,
+  "kept_partnerships": 1063,
+  "kept_industry": 1361,
+  "exact": 7527,
+  "bad_values": 3,
+  "missing": 37,
+  "dropped_orders": 9,
+  "close": 7,
+  "dropped_industry": 5,
+  "dropped_order_book": 1,
+  "dropped_new": 2,
+  "dropped_partnerships": 3
  },
  "hard_failures": []
 }

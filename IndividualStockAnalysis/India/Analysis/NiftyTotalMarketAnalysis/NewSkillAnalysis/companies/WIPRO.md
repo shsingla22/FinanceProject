@@ -123,7 +123,7 @@ The year's larger orders, as the documents give them:
 
 | When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
 |---|---|---|---|---:|---:|---|
-| 6 Apr 2026 | Multi-year strategic transformation deal that included taking over Olam's IT and digital services business, Mindsprint. Value is over US$1 billion (about ₹8,500 crore at ₹85 per US$), of which US$800 … | Olam Group | — | — | — | yes |
+| 6 Apr 2026 | Multi-year strategic transformation deal that included taking over Olam's IT and digital services business, Mindsprint. Value is over US$1 billion (about ₹8,500 crore at ₹85 per US$), of which US$800 … | Olam Group | ₹8,500 cr* | — | — | yes |
 | 25 Nov 2026 | Strategic partnership to build finance operations for bp; value not stated. | bp | — | — | — |  |
 | — | Running and improving a technology company's frontier AI models, from training and governance to evaluation (March 2026 quarter); value not stated. | A leading global technology company (unnamed) | — | — | — | yes |
 | — | Engineering services across product development and manufacturing for a semiconductor company (March 2026 quarter); value not stated. | A leading global semiconductor company (unnamed) | — | — | — |  |
@@ -133,6 +133,8 @@ The year's larger orders, as the documents give them:
 | 27 Nov 2025 | AI-enabled end-to-end IT modernisation for telecom operator Odido; value not stated. | Odido | — | — | — |  |
 | 1 Sep 2026 | Extension of global digital workplace services engagement; value not stated. | ABB | — | — | — |  |
 | — | Setting up an AI capability center in India for a mid-market client (September 2026 quarter); value not stated. | A global mid-market consumer products company (unnamed) | — | — | — | yes |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 From the documents:
 
@@ -185,7 +187,7 @@ From the documents:
 - *call of 17 Jul 2026* — “So if you look at large traditional deals, cost optimization, vendor consolidation, there will be margin pressures”
 - *filing of 13 Oct 2026* — “The recent announcement by the U.S. Department of Labor regarding the suspension of new PERM applications for certain companies, relates to a specific permanent residency pathway”
 
-**Across the industry** (Computers - Software & Consulting): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

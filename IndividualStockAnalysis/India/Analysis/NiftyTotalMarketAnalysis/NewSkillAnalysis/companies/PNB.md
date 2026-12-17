@@ -186,7 +186,7 @@ From the documents:
 - *call of 23 Oct 2026* — “The same has been utilized for shedding of our high-cost bulk deposits and CDs.”
 - *call of 23 Oct 2026* — “As of now, the stress is not there, but yes, you are right. I think we need to be very careful and team is working on that.”
 
-**Across the industry** (Public Sector Bank): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Public Sector Bank): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

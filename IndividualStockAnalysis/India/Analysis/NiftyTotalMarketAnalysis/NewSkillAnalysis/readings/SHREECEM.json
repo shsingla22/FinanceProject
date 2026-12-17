@@ -1,0 +1,861 @@
+{
+ "symbol": "SHREECEM",
+ "stamp": "0a6c22a26452b1bf7df561615e22055a",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:59:55",
+ "usage": {
+  "input": 94666,
+  "output": 15624,
+  "seconds": 142
+ },
+ "cost_usd": 1.382288,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 23032.0,
+   "sales_prev_ttm_cr": 20147.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5897.0,
+   "sales_growth_latest_quarter": 0.23860533501365255,
+   "opm_pct": 17.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 137
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834442",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728612",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617122",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532641",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — commissioning of its Cement Millalso having capacity of 3.0 MTPA at Tehsil Jaitaran, District Beawar in the State of Rajasthan",
+    "doc_id": "106439148",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — resignation of Mr. Sushrut Pant, Head - Marketing, Senior Management Personnel.",
+    "doc_id": "106458089",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106463323",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106463432",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — ESG Rating by NSE Sustainability Ratings & Analytics Ltd. for FY 2025",
+    "doc_id": "106466134",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106471958",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Order passed by GST Authority'.",
+    "doc_id": "106472534",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106474935",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — receipt of GST Demand order from Deputy Commissioner, State Tax, Special Circle, Patna, Bihar",
+    "doc_id": "106479729",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — receipt of demand order from Excise & Taxation Officer, State Mohali, Ropar, Punjab",
+    "doc_id": "106480698",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — receipt of GST demand order from the Assistant Commissioner, Central Excise, Gulbarga Division, Karnataka",
+    "doc_id": "106482599",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — receipt of GST demand orders",
+    "doc_id": "106484321",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — SHREE CEMENT LIMITED has informed the Exchange that Company has received a Communication from the Office of the Regional Director, North-Western Region, Ministry of Corporate Affairs, Ahmedabad vide which they have informed that Ministry has ordered investigation under section 210(1)(c) of the Companies Act, 2013 and accordingly, they have sought certain information from the Company",
+    "doc_id": "106485976",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106515193",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523724",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — SHREE CEMENT LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523743",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Financial Results for Quarter and Nine Months ended 31st December, 2025\".",
+    "doc_id": "106523795",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106523960",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — that Company has today (i.e. on 24th February, 2026) commissioned Clinkerisation section having capacity of 3.65 MTPA as a part of its Integrated Cement Plant being set up at Village Kodla, Kalaburagi District of Karnataka",
+    "doc_id": "106543349",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — receipt of GST demand order from the Joint Commissioner, Central Tax & Central Excise, Belagavi",
+    "doc_id": "106544379",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — Company has today (i.e. on 14th March, 2026) commissioned its Cement Mill having capacity of 3.50 MTPA at Village Kodla, Kalaburagi District of Karnataka",
+    "doc_id": "106557676",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — SHREE CEMENT LIMITED has informed the Exchange that the Business Operations Committee of the Company has approved the incorporation of a Wholly Owned Subsidiary of the Company in Mauritius.",
+    "doc_id": "106558829",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — SHREE CEMENT LIMITED has informed the Exchange that the Company participated in e-auction conducted by Govt. of Andhra Pradesh for grant of Mining Lease for Dommarnandyala-1 Limestone Block situated at YSR Kadapa District in the state of Andhra Pradesh. The Company has been declared as the preferred bidder for the said block which spreads over an area of 373 hectares of land.",
+    "doc_id": "106559520",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — SHREE CEMENT LIMITED has informed the Exchange that in continuation to our intimation dated 17th March, 2026, the Company has incorporated a Wholly Owned Subsidiary, namely \"Shree Cement (Mauritius) Limited\"",
+    "doc_id": "106560645",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — receipt of demand order from the Office of Mining Engineer, Department of Mines & Geology, Ajmer Circle, Rajasthan",
+    "doc_id": "106565276",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — receipt of draft Assessment Order u/s 144C(1) of the Income Tax Act, 1961 from the Income Tax Authority.",
+    "doc_id": "106577691",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — SHREE CEMENT LIMITED has informed the Exchange that the Board of Directors of the Company has today (i.e. on 4th April, 2026), approved setting up of an Integrated Cement Plant having Clinker capacity of 0.95 MTPA and Cement capacity of 0.99 MTPA at Village Daistong, East Jaintia Hills District in the state of Meghalaya.",
+    "doc_id": "106579776",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — SHREE CEMENT LIMITED has informed the Exchange that Company has received GST demand order from the Commissioner, Central GST & Central Excise, Jodhpur",
+    "doc_id": "106591757",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — SHREE CEMENT LIMITED has informed the Exchange that the commissioner (Appeals), CE & CGST, Jodhpur has dismissed the appeal filed against the demand order passed by Assistant Commissioner, Pali Division, Rajasthan for technical reasons thereby reinstating penalty",
+    "doc_id": "106606293",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — SHREE CEMENT LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611374",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Financial Results for Quarter and Year ended 31st March, 2026\".",
+    "doc_id": "106611385",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106611527",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — SHREE CEMENT LIMITED has informed the Exchange Company has received GST demand order from the Assistant Commissioner, Central GST & Central Excise, Pali.",
+    "doc_id": "106618682",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — ESG Ratings by CARE ESG Ratings Limited",
+    "doc_id": "106620718",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — receipt of Final Assessment order u/s 143(3) of the Income Tax Act, 1961 form the Income Tax Authority",
+    "doc_id": "106626121",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106645911",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — the Additional Commissioner (Appeals), SGST, Patna has dismissed the appeal filed against the demand order passed by the Deputy Commissioner, State Tax, Patna for technical reasons thereby reinstating demand including penalty",
+    "doc_id": "106673430",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Company has sent a letter providing the weblink, including the exact path of the Notice of the AGM and Integrated Annual Report for the FY 2025-26, to those Members who have not registered their e-mail addresses with the Company/Depositories'.",
+    "doc_id": "106690915",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'e-mail communication sent to all Shareholders whose email addresses are registered with the Company/Depositories explaining the process on withholding tax from dividends paid to shareholder at prescribed rates.'.",
+    "doc_id": "106693709",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.",
+    "doc_id": "106718980",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — SHREE CEMENT LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718996",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Financial Results for the Quarter ended 30th June, 2026\".",
+    "doc_id": "106719026",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — ESG Ratings by CRISIL ESG Ratings & Analytics Limited.",
+    "doc_id": "106750829",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — the Joint Commissioner (Appeals), Hyderabad has dismissed the appeal filed against the demand order passed by Superintendent, Central Tax, Punjagutta, Hyderabad thereby reinstating Demand including Penalty",
+    "doc_id": "106810014",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — receipt of request letter from Ms. Riya Puja Jain seeking reclassification from ''Promoter Group'' Category to ''Public'' Category in terms of Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106811480",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Proposed Incorporation Of A Step Down Subsidiary Company",
+    "doc_id": "106817457",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — SHREE CEMENT LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826054",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 23, 2026.",
+    "doc_id": "106826060",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Financial Results for Quarter ended 30th September, 2026\".",
+    "doc_id": "106826079",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — the Board of Directors of the Company in its meeting held today, i.e. 23rd October, 2026 has approved the request received from Ms. Riya Puja Jain for reclassification from ''Promoter Group'' to '' Public'' Category",
+    "doc_id": "106826096",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — Company has today made anapplication to the BSE Limited and National Stock Exchange of India Limited for obtaining NoObjection for reclassification of Ms. Riya Puja Jain from Promoter Group category to Public category.",
+    "doc_id": "106829049",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Company has received GST Demand Order from the Deputy Commissioner, State Tax, Patna.",
+    "doc_id": "106850749",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — that the Deputy Commissioner (Appeals), Punjab, has dismissed the appeal filed against the Demand Order passed by State Tax Officer, Mohali, Punjab",
+    "doc_id": "106858826",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shree Cement makes and sells grey cement, and calls itself India's third-largest cement group by capacity, with about 70 million tonnes a year in India and 7 million tonnes in the UAE through Union Cement Company. In the September 2026 quarter it sold 9.31 million tonnes in India and 10.52 million tonnes consolidated; 61% of India volume went through the trade (dealer) channel and the rest to institutional buyers. Most India volume comes from the North, with the balance split between East and South. In the June 2026 quarter the standalone company was about 88-89% of turnover, with the UAE subsidiary and a wholly owned Indian subsidiary (Shree Cement East) making up the rest; it also has a small ready-mix concrete business and 1,170 MW of captive power.",
+  "new": [
+   {
+    "name": "Ready-mix concrete (RMC) business",
+    "kind": "business_line",
+    "what": "Shree started selling ready-mix concrete about two years before February 2026 and has been adding plants quickly: 19 commercial plants in February 2026, 28 commercial plants (35 including captive units) by October 2026. Revenue has risen each quarter, from ₹71 crore (Dec 2025) to ₹90 crore, ₹109 crore and ₹129 crore (Sep 2026). The plants use Shree's own cement, so the business also lifts cement plant utilisation.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About two years before February 2026 (management said in February 2026: 'We started RMC about 2 years back').",
+    "numbers": {
+     "revenue_cr": 129,
+     "revenue_period": "Quarter ended September 2026 (Q2 FY27); FY26 full year was ₹246 crore",
+     "share_of_sales_pct": 2.2,
+     "growth_pct": 182,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"We expect to close the year with about 50 to 55 RMC plants\" (May 2026); EBITDA of the business to reach \"about 5% levels\" as volumes build",
+     "market": null
+    },
+    "numbers_note": "Share of sales is my arithmetic: ₹129 crore against consolidated quarterly sales of ₹5,897 crore. Management put the cost of one RMC plant at roughly ₹5-6 crore; no total capex is stated. Volume in the quarter was 2.73 lakh cubic metres, up 153%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The latest quarter annualises to about ₹516 crore, or 2.2% of trailing sales of ₹23,032 crore. With the plant count planned to rise from 35 to 50-55 and newer plants still filling up, revenue can plausibly double, but against growing cement sales that still leaves it in the low single digits.",
+    "earnings_effect": "Small. In July 2026 management called it 'almost a profit-neutral game' with a hoped-for EBITDA margin of about 5%; in October 2026 it said the business 'stayed EBITDA positive'. That is far below the cement margin, so it adds sales more than profit, though it does pull through captive cement volume.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Volume rose 153% year-on-year to 2.73 lakh cubic meter. Revenue rose 182% to INR129 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The commercial network is now 28 plants with captive units, the total is 35 plants."
+     },
+     {
+      "doc": "T2",
+      "quote": "But as on date, RMC is not meaningfully contributing to my bottom line."
+     }
+    ],
+    "watch": "Margins are thin and unproven, and the plant roll-out is running behind the 45 plants by September 2026 and 50-55 by year-end that management spoke of earlier."
+   },
+   {
+    "name": "New 3 million tonne cement mill in the UAE (Union Cement Company)",
+    "kind": "capacity",
+    "what": "The UAE step-down subsidiary commissioned a new 3 million tonne cement mill in September 2026, taking its cement capacity to 7 million tonnes a year. The aim is to grind clinker it previously sold as clinker into cement, and to export specialised products such as oil-well cement from this coastal plant. Earlier calls had described the mill as 2.5 (or 2.3) million tonnes; it was commissioned at 3 million.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioned September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 39,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"So total will be around UAE will be around 4 million to 5 million tons\" on an annualised basis, with about 30% utilisation of the new 3 million tonnes at first",
+     "market": null
+    },
+    "numbers_note": "UAE revenue is given only in dirhams (AED 870 million in FY26, up 39% from AED 624 million; FY26 volume 45.65 lakh tonnes); the documents give no AED-rupee rate, so no rupee figure is entered. The 39% growth is for the whole UAE business in FY26, before the new mill. The company now refuses to disclose UAE revenue or EBITDA separately.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The UAE sold 2.1 million tonnes in the first half against about 22 million consolidated, roughly 10% of volume. The new mill adds 3 million tonnes, about 6% of roughly 47 million tonnes of consolidated volume if fully used; management says a new plant takes two to three years to fill.",
+    "earnings_effect": "Not stated; management declines to give UAE margins. Converting clinker into cement should add value per tonne, and the expansion was funded from UAE cash without remittances from India.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In September '26, Union Cement Company, our step-down subsidiary in the United Arab Emirates, commissioned a new cement mill with an annual capacity of 3 million tonnes."
+     },
+     {
+      "doc": "T1",
+      "quote": "So total will be around UAE will be around 4 million to 5 million tons."
+     },
+     {
+      "doc": "T2",
+      "quote": "UAE expansion is already under way, and it is being funded out of UAE operations only."
+     }
+    ],
+    "watch": "The West Asia conflict caused practically no UAE sales in April and May 2026, and first-half UAE volume was down about 7%, so the ramp-up depends on the region staying calm."
+   },
+   {
+    "name": "New integrated plants at Kodla (Karnataka) and Jaitaran (Rajasthan)",
+    "kind": "capacity",
+    "what": "Shree fully commissioned a 3.0 million tonne cement mill at Jaitaran, Rajasthan in November 2025 and a 3.65 million tonne clinker line plus 3.5 million tonne cement mill at Kodla, Karnataka in February-March 2026, taking India capacity to about 70 million tonnes. Kodla feeds the South and, through it, Maharashtra and Gujarat; management also cites a first presence in parts of South Karnataka. These plants are the main reason India volume grew 17-18% in the first two quarters of FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Jaitaran cement mill commissioned 12 November 2025; Kodla cement mill commissioned 14 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "India volume of 40 to 41 million tonnes in FY27, against 36.4 million tonnes in FY26; 80 million tonnes of capacity 'very soon'",
+     "market": null
+    },
+    "numbers_note": "No plant-level revenue or capex is given. South region sales rose from 11 lakh tonnes to almost 16.9 lakh tonnes in the June 2026 quarter; India utilisation was 56% in the September 2026 quarter.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The two mills add 6.5 million tonnes, a little over 9% of roughly 70 million tonnes of India capacity. Management says an organically built plant takes about three years to be fully used.",
+    "earnings_effect": "More volume spreads fixed costs, but the new capacity also raised employee cost and depreciation (guided at ₹2,400-2,500 crore for FY27), and extra volume has gone partly to lower-priced institutional sales. EBITDA per tonne fell to ₹966 in the September 2026 quarter from ₹1,055 a year earlier, mainly on fuel cost.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "With commissioning of the above plant, the total cement capacity of the Company at Kodla, Karnataka now stands at 6.50 MTPA and overall India Cement Capacity has increased close to 70 MTPA."
+     },
+     {
+      "doc": "F001",
+      "quote": "We would now like to inform that, Company has today (i.e. 12th November, 2025) commissioned its Cement Mill also having capacity of 3.0 MTPA."
+     },
+     {
+      "doc": "T2",
+      "quote": "Like sales increased from 11 lakh tons to almost 16.9 lakh tons."
+     }
+    ],
+    "watch": "India utilisation is only 56-62%, so the new tonnes must be sold without giving back the price gains made last year."
+   },
+   {
+    "name": "Premium cement portfolio, including the new Bangur Total waterproofing brand",
+    "kind": "product",
+    "what": "Shree has pushed premium-priced cement hard: premium share rose from 9% two years ago to 22% in FY26 and to 29-30% in the September 2026 quarter. It recently launched Bangur Total, described as a waterproofing cement, priced above its other premium products. This is the main lever management cites for narrowing its price gap with the market leader.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Premium push over roughly the last two to three years; Bangur Total launched 'recently' as of October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 29,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"in a few years, we should be crossing 40% premium share\"",
+     "market": null
+    },
+    "numbers_note": "The 29% is the 'premium share' as the call states it (21% a year earlier, 23% the previous quarter); the documents do not say whether the base is trade volume or total volume, and give no rupee revenue. No figure is given for Bangur Total alone.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Premium share is already 29-30% and the internal target is to cross 40% in a few years. Bangur Total on its own cannot be sized from the documents.",
+    "earnings_effect": "Positive for realisation: premium products sell at ₹25-35 a bag above base products, and Total or Marble at ₹35-40 above. The cost of making and marketing them is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Recently, we have launched a new brand called Bangur Total, which is a first waterproofing cement, which we have got in the market."
+     },
+     {
+      "doc": "T1",
+      "quote": "What as an internal target we have kept is in a few years, we should be crossing 40% premium share."
+     },
+     {
+      "doc": "T1",
+      "quote": "So typically, premium cements are INR25 to INR35 more expensive than the base products from our side."
+     }
+    ],
+    "watch": "The previous senior advisor himself noted there is no standard definition of premium cement, so the share figure is the company's own classification and overall realisation rose only 1% year on year."
+   },
+   {
+    "name": "Shift towards institutional (non-trade) buyers and infrastructure projects",
+    "kind": "customer_class",
+    "what": "Non-trade sales have risen to about 39% of India volume, from about 29% in the June 2025 quarter. In July 2026 management said this was forced by poorer coal quality after the West Asia conflict and that it wanted to return to 70% trade; by October 2026 the new line was that the company is deliberately taking part in large national projects. So what was presented as a one-quarter aberration is now described as a market shift the company is following.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Visible from the June 2026 quarter (trade share 62% against 71% a year earlier)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 39,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "39% is the balance of the stated 61% trade share and is a share of India volume, not of revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Non-trade is already about 39% of India volume, and management says the market is moving towards large institutional and infrastructure buyers.",
+    "earnings_effect": "Non-trade cement sells at lower prices than trade; in July 2026 management said the shift brought 'slightly lower realization'. In October it said the trade/non-trade price gap is 'somewhat coming down'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Trade, non-trade. So we have done better on non-trade. 61% is trade and balance is non-trade."
+     },
+     {
+      "doc": "T1",
+      "quote": "Having said that, at Shree we are actively looking at participating in some of the nation's core projects, which is why you are seeing increase in non-trade."
+     }
+    ],
+    "watch": "A lasting tilt to non-trade works against the company's stated aim of better prices, and management's account of why it is happening changed between two calls."
+   },
+   {
+    "name": "Greenfield cement plant in Meghalaya (entry into the North-East)",
+    "kind": "geography",
+    "what": "The board approved in April 2026 an integrated plant of 0.95 million tonnes clinker and 0.99 million tonnes cement in East Jaintia Hills, Meghalaya, for ₹1,800 crore, due in the quarter ending March 2028. The state has allocated three limestone blocks, the first with roughly 600 million tonnes. The infrastructure is being sized for an eventual 4 to 5 million tonnes. Orders are placed and contractors mobilised, but construction had not started as of October 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 4 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1800,
+     "target": "Commissioning in the quarter ending 31st March 2028; eventual capacity of 4 to 5 million tonnes",
+     "market": null
+    },
+    "numbers_note": "The ₹1,800 crore covers a first 1 million tonnes plus land, power lines and infrastructure sized for the later 4-5 million tonnes.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "0.99 million tonnes is about 1.4% of 70 million tonnes of India capacity, it starts only in early 2028, and management says a new plant runs at 15-20% utilisation in its first year.",
+    "earnings_effect": "Investment phase until 2028. Management calls the project 'strongly viable even without incentives' and describes the regional market as almost a duopoly, implying good prices; no state incentive has been confirmed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In India, work is progressing on our greenfield integrated plant in Meghalaya, which is expected to be commissioned in the quarter ending 31st March 2028."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are creating the infrastructure for 4 to 5 million ton of final capacity."
+     },
+     {
+      "doc": "T2",
+      "quote": "There is almost a duopoly there, Star and Dalmia."
+     }
+    ],
+    "watch": "There were local protests and a state hearing, construction had not begun by October 2026, and the capital cost per tonne of the first phase is very high."
+   },
+   {
+    "name": "Mauritius subsidiary for cement blending, storage and packing",
+    "kind": "geography",
+    "what": "In March 2026 the company incorporated a wholly owned subsidiary, Shree Cement (Mauritius) Limited, to set up and run cement blending, storage and packing facilities in Mauritius. Nothing beyond incorporation is reported.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Incorporated March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Initial authorised capital is MUR 5,000,000; the documents give no rupee equivalent, capex or capacity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, investment or sales target for Mauritius.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During the quarter, company also incorporated a wholly owned subsidiary with a purpose to establish and operate cement, blending, storage and packing facilities in Mauritius."
+     }
+    ],
+    "watch": "Only a shell company exists so far; no facility, investment or timeline has been disclosed."
+   },
+   {
+    "name": "China sourcing subsidiary (Shree International Trading (Shanghai) Limited)",
+    "kind": "geography",
+    "what": "In October 2026 the UAE holding subsidiary approved setting up a wholly owned trading company in China. Management says it is an office to learn about Chinese cement equipment and spares, and to test whether buying from China instead of Europe lowers project and maintenance costs in India and the UAE. It is a cost initiative, not a sales one.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Approved 14 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a procurement office; the documents give no sales or savings figure for it.",
+    "earnings_effect": "Intended to reduce the cost of equipment and spares; management says the savings are still to be seen.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "has approved the incorporation of a new wholly owned subsidiary in the People’s Republic of China."
+     },
+     {
+      "doc": "T1",
+      "quote": "So China is, the first step at this moment, it's an experiment which we are doing."
+     }
+    ],
+    "watch": "Management itself calls it an experiment and has not shown that Chinese equipment will be cheaper or as efficient."
+   },
+   {
+    "name": "Preferred bidder for Dommarnandyala-1 limestone block, Andhra Pradesh",
+    "kind": "capacity",
+    "what": "In March 2026 the company was declared preferred bidder in a state e-auction for a 373-hectare limestone block in YSR Kadapa district, Andhra Pradesh. Limestone is the raw material for a cement plant, so this is a first step towards possible future capacity in that state; no plant has been announced there.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "17 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No bid premium, reserve size or plant plan is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the area of the block; no plant, capacity or timeline is attached to it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "The Company has been declared as the Preferred Bidder for the said block which spreads over an area of 373 hectares of land."
+     }
+    ],
+    "watch": "A mining lease alone produces nothing, and management has slowed capacity spending, so a plant here may be years away."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Fuel cost has risen sharply after the West Asia conflict cut off contracted pet coke; Shree moved from mostly pet coke to 75% imported coal, and expects fuel cost to rise further to about ₹2.15-2.20 per kcal next quarter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "For the current quarter, the landed cost was INR2.09 as against INR1.66 last year and INR1.95 for the June quarter."
+   },
+   {
+    "condition": "Cement prices have been rising since the September quarter; analysts on the call cited hikes of ₹20-25 a bag in the North and East, and management confirmed October was better.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So far, we have seen better prices. October is better than September, for example, right?"
+   },
+   {
+    "condition": "Cement demand is growing at an estimated 7-10% for the industry, driven by infrastructure, housing and data centres, with a weak monsoon holding back rural demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "A weak monsoon may hold back rural demand for some time, but spending on road, railways, housing and data center continues, and that will keep India cement demand moving in a positive direction."
+   },
+   {
+    "condition": "The market is shifting towards large institutional and infrastructure buyers, which brings volume but at lower prices than dealer sales.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But non-trade, the nature of market is also changing with large institutional buyers, large infrastructural projects, railway projects and so on."
+   },
+   {
+    "condition": "The war in the Gulf stopped UAE cement sales for about two months in early FY27 and remains a risk to the newly expanded UAE operation.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Now this dip is majorly because of practically no sales in April and May in UAE because of war."
+   }
+  ],
+  "summary": "Little at Shree Cement is new in kind: it remains a grey cement maker, and the 24% jump in quarterly sales comes mainly from more of the same, namely two large plants commissioned at Jaitaran and Kodla that lifted India volume 17-18%. The one new business line is ready-mix concrete, which grew 182% to ₹129 crore in the September 2026 quarter but is only about 2% of sales and barely profitable, so it is unlikely to pass the low single digits of sales in three years. The new 3 million tonne UAE mill could add roughly 6% to consolidated volume once full, and the premium range (29-30% share, target 40%, with the new Bangur Total brand) is the main route to better prices. Meghalaya is a new region but is under 2% of capacity and not due until March 2028; the Mauritius and China subsidiaries and the Andhra limestone block are early steps with no figures. Earnings have not kept pace with sales: EBITDA per tonne fell to ₹966 from ₹1,055 a year earlier because fuel cost rose after the West Asia conflict and more volume went to lower-priced institutional buyers. Still unproven are whether the new capacity can be filled at 56% utilisation without giving up price, whether RMC can earn a real margin, and how the UAE ramp-up fares if the Gulf conflict flares again. The documents report no order wins, order book or partnerships.",
+  "nothing_new_because": null
+ }
+}

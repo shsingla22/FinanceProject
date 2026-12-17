@@ -187,7 +187,7 @@ From the documents:
 - *call of 14 May 2026* — “scale, I think Rs. 12,000 crores plus would be an amount that we'll be disbursing on the ECLGS.”
 - *call of 4 Nov 2026* — “there would be impact if there is a commission rationalization happening”
 
-**Across the industry** (Public Sector Bank): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Public Sector Bank): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

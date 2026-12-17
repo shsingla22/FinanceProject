@@ -1,0 +1,783 @@
+{
+ "symbol": "LTF",
+ "stamp": "5b266e6a9ff5a5a6ec5b828712387a6c",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:05:05",
+ "usage": {
+  "input": 173148,
+  "output": 18313,
+  "seconds": 161
+ },
+ "cost_usd": 2.117704,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20046.0,
+   "sales_prev_ttm_cr": 16717.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5484.0,
+   "sales_growth_latest_quarter": 0.26476014760147604,
+   "opm_pct": 25.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 155
+  },
+  "left_out": [
+   "the end of T5 (it runs to 186,064 characters)",
+   "P1 and older presentations (the pack is full)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106829126",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106704178",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610088",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508341",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443086",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Company's Business Update'.",
+    "doc_id": "106487587",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Board meeting held on January 16, 2026.",
+    "doc_id": "106499414",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — L&T Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499418",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Press release post board meeting held on January 16, 2026\".",
+    "doc_id": "106499442",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Intimation for exercise Of call Option and Notice of Call Option to Debenture Holders",
+    "doc_id": "106534202",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106542709",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106543566",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106543567",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106543568",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'Company's Business update'.",
+    "doc_id": "106579354",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — L&T Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599818",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 24, 2026.",
+    "doc_id": "106599820",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Press Release on financial results\".",
+    "doc_id": "106599849",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Sachinn Joshi as Executive Director of the company. The said appointment is subject to necessaryapprovals from regulatory authorities and shareholders of the Company and will be effectivefrom the date /as per the receipt of approval from regulatory authorities",
+    "doc_id": "106599858",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Mr. Raju Dodti as Executive Director of the company. The said appointment is subject to necessaryapprovals from regulatory authorities and shareholders of the Company and will be effectivefrom the date /as per the receipt of approval from regulatory authorities",
+    "doc_id": "106599859",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Intimation for exercise of call option and notice of call option to debenture holders'.",
+    "doc_id": "106604481",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — the date of AGM and the record date for payment of final dividend",
+    "doc_id": "106606468",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting'.",
+    "doc_id": "106608729",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Secretarial Compliance Report'.",
+    "doc_id": "106609899",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — designation of Ms Shatabdi Basu Gupta as Senior Managerial Personnel of the company w.e.f. May 27, 2026.",
+    "doc_id": "106643170",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106643171",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Disclosure under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Request for reclassification received from Nabha Power Limited",
+    "doc_id": "106678309",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Company's Business update'.",
+    "doc_id": "106685961",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Outcome of Board Meeting — L&T Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106693885",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Appointment — Appointment of Mr Prashant Kumar as Independent Director of the company w.e.f. July 10, 2026.",
+    "doc_id": "106693897",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106693900",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Press Release — a press release dated July 10, 2026, titled \"Press release of financial performance for the quarter ended June 30, 2026\".",
+    "doc_id": "106693992",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106697561",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — appointment of Whole-time Directors pursuant to approval received from Reserve Bank of India",
+    "doc_id": "106736131",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106764342",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — Company's Business Update for Q2FY2026-27.",
+    "doc_id": "106806367",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — L&T Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106819176",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Financial Results\".",
+    "doc_id": "106819210",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Disclosure under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106833801",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Cessation — Cessation of Mr. Jinesh Shah as Chief Executive Urban Secured Assets & Third Party Products of the Company w.e.f. January 30, 2027.",
+    "doc_id": "106873370",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106873387",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "L&T Finance is a retail-focused non-bank lender with a consolidated loan book of ₹1,36,635 crore at September 2026 (up 28% year on year), of which about 99% is retail, and roughly 3 crore customers. Urban Finance (two-wheeler, personal and home loans/LAP) is ₹67,668 crore, Rural Business Finance (microfinance group loans and Micro LAP) ₹33,465 crore, Farmer Finance (tractors) ₹17,397 crore and Gold Finance ₹5,043 crore; by our arithmetic these are about 50%, 24%, 13% and 4% of the book. The documents give no split of sales by segment, and the SME book is printed as ₹495 crore in the latest transcript against ₹8,884 crore a quarter earlier, which looks like a transcription error. A legacy wholesale book and security receipts of about ₹7,000 crore are being run down.",
+  "new": [
+   {
+    "name": "Gold loan business",
+    "kind": "business_line",
+    "what": "L&T Finance bought a gold loan business with 130 branches in FY26 and has since grown it to 502 branches, opening 172 in the first half of FY27. The book reached ₹5,043 crore at September 2026, up 242% year on year, on quarterly disbursement of ₹3,237 crore. The branch plan has been raised through the year, from 400+ new branches in FY27 (April call) to about 800 branches by year-end and 2,000 eventually (October call). Management calls it a strategic business that also balances the unsecured book and feeds cross-sell through multi-product 'Sampoorna' branches.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Acquired in FY26; management said in October 2026 it was 'almost 15 months into the business'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 242,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Gold Loans AUM of about 14% to 15% of overall AUM by the end of Lakshya 2031, i.e. ₹40,000 Cr to ₹45,000 Cr; about 800 branches by end of FY27 and a plan of about 2,000 branches.",
+     "market": "Management says its rural group loan/MFI, tractor and two-wheeler customers have borrowed more than ₹50,000 crore of gold loans elsewhere."
+    },
+    "numbers_note": "Growth is of the loan book (₹5,043 crore at 30 September 2026), not revenue; the documents give no gold loan revenue or yield. The book is about 3.7% of the consolidated book by our arithmetic.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The book is about 3.7% of the consolidated book today and the target is 14-15% of AUM (₹40,000-45,000 crore) by FY31, about four and a half years out. A smooth path to that target puts it at roughly 9-11% of the book three years out, so this is at the top of the 5-10% band and could cross 10%; the yield is not stated, so the share of income may differ from the share of book.",
+    "earnings_effect": "Management lists gold among its higher-yielding growth products but gives no yield. The branch build keeps operating cost elevated (opex 4.08% of book) for 'a couple of more years', though branches are said to reach critical size in about six months. No loss episode so far, auction recovery is above 140% of dues, and credit-linked insurance is not yet sold on gold loans.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We registered a robust quarterly disbursement of ₹3,237 Cr, representing a 229% YoY growth, with our closing book reaching ₹5,043 Cr, up 242% YoY."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, I believe that this year and next year will also be a strong growth area for gold loans because on an overall strategic perspective, we want Gold Loans AUM to hit about 14% to 15% of our overall AUM by the end of Lakshya 2031, which is Gold Loan AUM between ₹40,000 Cr to ₹45,000 Cr of total AUM."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the fact is that we will not stop at, by the end of this year, we are expected to be about 800 branches."
+     }
+    ],
+    "watch": "The book is very young (the bullet-loan portfolio written under the April 2026 RBI norms is not yet mature), the yield and profitability are undisclosed, and the plan depends on opening roughly one branch a day."
+   },
+   {
+    "name": "Personal loans through large digital partners (CRED, PhonePe, Google Pay, Amazon, Airtel)",
+    "kind": "customer_class",
+    "what": "Personal loans existed before, but origination through large consumer platforms is new: it went from about 2% of personal loan sourcing in 2024 to 40% now, and Airtel was added in Q2 FY27. The personal loan book reached ₹18,664 crore, up 72% year on year (about 14% of the consolidated book by our arithmetic), focused on salaried, prime borrowers with an average ticket of ₹2.6-2.8 lakh and no first-loss guarantee from partners. It is the fastest-growing large product in the book.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "CRED partnership began in 2024; Amazon launched November 2024; Airtel operationalised in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 72,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Monthly disbursement run rate of ₹1,400-1,500 Cr to be taken to about ₹1,700-1,800 Cr before the next calibration; the partnership share of originations 'will go up further'.",
+     "market": null
+    },
+    "numbers_note": "Growth is of the personal loan book. Q2 FY27 disbursement of ₹4,233 crore was below Q1's ₹4,380 crore because the Cyclops underwriting engine was being rolled out partner by partner. No revenue figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The personal loan book of ₹18,664 crore is about 13.7% of the consolidated book and carries a weighted yield of 16%+, close to the company's reported yield-plus-fees of about 16.3%. It is growing 72% against 28% for the whole book, so its share should rise; an earlier (April 2026) mix indication put personal loans and gold at about 15% each by FY31.",
+    "earnings_effect": "Higher yield than the mortgage book (16%+ weighted, about 19% on some digital channels and 12-13% through DSAs); management says personal loan industry loss rates for salaried-heavy lenders run 2-3% and aims to land in that corridor. The company pays partners an origination fee only and bears all credit risk.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the Personal Loans business, we achieved our highest ever quarterly disbursement of ₹4,233 Cr, translating into a stellar growth of 45% YoY, with the book size at ₹18,664 Cr, an increase of 72% YoY."
+     },
+     {
+      "doc": "T1",
+      "quote": "Overall large partnerships constitute 40% of our Personal Loan originations."
+     },
+     {
+      "doc": "T2",
+      "quote": "Overall, our weighted average yield in the Personal loans business is about 16% odd, 16% plus is our weighted average yield in the Personal loans business."
+     }
+    ],
+    "watch": "This is a fast-grown unsecured book sourced through third-party platforms that has not been through a credit downturn, and one large partner was still to be moved onto the new underwriting engine in October 2026."
+   },
+   {
+    "name": "Payments platform (UPI, agentic commerce, prepaid instruments)",
+    "kind": "business_line",
+    "what": "The board approved a payments platform in April 2026 to diversify fee income (today mainly insurance commissions and origination fees), acquire customers and capture transaction data. The UPI stack is live in closed-user-group testing, an 'agentic commerce' payments stack is being built with Pine Labs, and a prepaid instrument (PPI) licence has been applied for with the RBI. Management says it will not burn money on cashbacks.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval announced April 2026; UPI stack in closed testing by October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "AI-enabled prepaid payment products in FY28, subject to the PPI licence; some revenue flows expected from the next financial year but not factored into guidance.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target to size it. Management said in July 2026 that significant payment fee revenue is at least two to two and a half years away.",
+    "earnings_effect": "Intended as a new fee stream and a partial offset to possible cuts in insurance commission; first aim is to remove the cost the company now bears to facilitate customer payments. Management admits the thesis could be a great success, a partial success or a failure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our UPI stack is live and currently undergoing closed user group testing."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have also applied for a Prepaid Issuer license, and we expect to bring a host of AI enabled prepaid payment products in FY28, subject to the receipt of the PPI license from RBI."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, it will be at least two to two and a half years before significant payment revenues are, you know, fee revenue on the payments business are visible on our balance sheets."
+     }
+    ],
+    "watch": "There is no revenue yet, the PPI licence has not been granted, and payments businesses are often not profitable on their own."
+   },
+   {
+    "name": "AI underwriting and portfolio engines (Project Cyclops, Project Nostradamus)",
+    "kind": "technology",
+    "what": "Cyclops is an in-house AI credit engine using banking, bureau and alternate data; it has run in two-wheeler loans for about two years and is now in tractor, SME and personal loans, with mortgage and microfinance due in FY27. Nostradamus is a portfolio-monitoring engine live in two-wheeler and personal loans. They are not a revenue line; they matter because management credits them for the fall in credit cost from about 3.8% at the microfinance peak to 2.46%, and for letting two-wheeler lending shift to about 92% prime customers while growing.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Cyclops went fully live in two-wheeler in January 2025; Nostradamus went live in beta in August 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 102,
+     "target": "Credit cost of 2%-2.2% by Q4FY27 and 2% or less over the Lakshya 2031 period; RoA of 2.8%-3.0% at Q4FY27 exit and 3.0%-3.2% by FY31.",
+     "market": null
+    },
+    "numbers_note": "₹102 crore is the total capitalised to July 2026 on Cyclops, Nostradamus and related projects (about ₹37-38 crore on Cyclops and ₹33 crore on Nostradamus), with more work in progress; overall IT cost is ₹100-120 crore a quarter.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal tool, not a product sold, so it has no sales share; its effect is on credit and collection costs.",
+    "earnings_effect": "Lower credit cost (2.46% in Q2 FY27 against 2.54% the previous quarter and a guided 2-2.2% by Q4 FY27) and lower collection cost; the Cyclops two-wheeler book runs at about 1.2% 90+ delinquency and Cyclops-underwritten SME loans bounce at half the legacy rate. Management says 30-40 basis points of the planned RoA rise should come from credit and credit-administration cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We would like to reiterate that we are confident of achieving our guided credit cost corridor of 2%-2.2% by Q4FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "And Nostradamus, to your question, Nostradamus has already helped us identify about ₹50 Cr of possible, especially in the Two Wheeler and the Personal Loans business, ₹50 Cr between collections cost save and between early resolution of hotspots during H1."
+     },
+     {
+      "doc": "T2",
+      "quote": "Project Cyclops has now been operating for 2 years in our Two-Wheeler business, and has underwritten a portfolio of more than ₹12,000 Cr and consistently outperforms industry risk benchmarks by a wide margin."
+     }
+    ],
+    "watch": "Most Cyclops portfolios are less than 24 months seasoned and were built in a benign post-crisis credit period, so the lower loss rates are not yet proven through a downturn."
+   },
+   {
+    "name": "Project Hercules (agentic AI cross-sell and service engine)",
+    "kind": "technology",
+    "what": "Hercules is an in-house AI engine to sell more products to the existing base of about 3 crore customers and to past applicants, through the app, WhatsApp and voice bots. Phase 1 went live in Q2 FY27 in a few business lines; gold loan cross-sell leads from other businesses were converting at 14%+ in early October 2026. The full version was due by early December 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced July 2026; phase 1 implemented in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Cross-sell volume momentum to improve further in Q4FY27 and add to low-acquisition-cost disbursement in FY28.",
+     "market": "About 3 crore existing customers plus a similar number of past applicants."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No cross-sell volume or revenue from Hercules is stated; the only figure is the 14%+ conversion of gold loan leads.",
+    "earnings_effect": "Management says selling to an existing customer costs about one-fourth to one-fifth of acquiring a new one and carries more predictable credit cost, so the intended effect is lower acquisition cost and opex; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Q2FY27 saw the implementation of phase 1 of the Hercules cross-sell engine across a few important lines of business with promising initial results."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect the momentum of cross-sell volume build up to improve further in Q4FY27 and add to our low acquisition cost disbursement build-up in FY28."
+     }
+    ],
+    "watch": "Results so far are described only as promising initial results, with no volumes disclosed."
+   },
+   {
+    "name": "Micro LAP (small secured property loans in rural markets)",
+    "kind": "product",
+    "what": "Micro LAP is a secured loan against property for small rural business owners, sold through the microfinance network. The book was ₹843 crore at September 2025 and crossed ₹1,000 crore by December 2025; about 175 branches were live in late 2025 and 200 more are planned. It gives a secured, high-yield counterweight to unsecured microfinance.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started in Q3 FY24.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "200 Micro LAP branches to be set up.",
+     "market": null
+    },
+    "numbers_note": "Book crossed ₹1,000 crore by December 2025; later calls give no updated book. Business run rate was about ₹70 crore a month in late 2025.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A ₹1,000 crore book at the stated 18-20% yield is roughly ₹180-200 crore a year, about 1% of ₹20,046 crore of sales; even if the book trebles in three years it stays under 2% of a company growing 20%+ a year. No book target is given.",
+    "earnings_effect": "Portfolio yield of 18-20%, above the company average, with collection efficiency of about 99.9% and lower credit cost than unsecured microfinance; new branches add to opex.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And micro-LAP, you know, book size has crossed ₹1,000 Cr as you have, we have disclosed for the first time this time, right?"
+     },
+     {
+      "doc": "T5",
+      "quote": "We operate at a FOIR of 47%, an LTV of 52, regular collection efficiency of 99.9 percent, and portfolio yield of 18% to 20%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We want to set up 200 branches for Micro LAP."
+     }
+    ],
+    "watch": "The book is small and young, and the property and legal assessment of small rural homes is harder to standardise than group lending."
+   },
+   {
+    "name": "Aarambh Loans (economical housing)",
+    "kind": "product",
+    "what": "Launched in Q2 FY27, Aarambh is a home loan for the economical housing segment in non-metro and peripheral urban areas, with ticket sizes of ₹20-50 lakh as described. It is meant to lift the yield of the mortgage book, the lowest-yielding part of the portfolio at ₹32,846 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (July-September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ticket-size range is garbled in the transcript; it reads as ₹20 lakh to ₹50 lakh.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No disbursement, book or target is given for the product.",
+    "earnings_effect": "Stated to carry a much higher yield than the existing home loan/LAP book; no figures.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Over there also, we have introduced the economical housing product, which actually gives me a much higher yield compared to the normal HL / LAP book, which we have currently."
+     }
+    ],
+    "watch": "It has only just launched, with no volumes disclosed."
+   },
+   {
+    "name": "One-to-one retail insurance distribution channel",
+    "kind": "business_line",
+    "what": "Insurance income today is largely credit-linked cover sold with loans. The company began building a standalone retail insurance distribution channel this year and is accelerating it in the second half of FY27 as one response to the regulator's proposed commission cuts. Its corporate agent (composite) registration with IRDAI was renewed on a perpetual basis from 31 August 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Build started in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Accelerated build-out in H2 FY27.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given; total fee and other income normally runs at about 1.8-1.85% of the book, of which insurance is one part.",
+    "earnings_effect": "Not stated; intended to help replace fee income at risk from the IRDAI proposals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We had already started on building that this year. Now we're starting to accelerate that build-out also."
+     }
+    ],
+    "watch": "It is an early build with nothing disclosed on sales, and the commission rules it would operate under are not final."
+   },
+   {
+    "name": "Warehouse receipt finance (WRF)",
+    "kind": "product",
+    "what": "A newer product in Farmer Finance that lends against warehouse receipts for stored farm produce. In November 2025 management said it had grown 55% from a small base with mark-to-market shortfalls under 1%. Later calls do not update it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as a new business in November 2025; start date not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 55,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 55% growth is as stated in November 2025 on an undisclosed small base.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No book or revenue figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The new business of WRF that we launched, that's moving in the right direction, and we saw a 55% growth, although at a small base"
+     }
+    ],
+    "watch": "Its size is undisclosed and it is not mentioned in the 2026 calls."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Pine Labs",
+    "what": "Building the agentic commerce payments stack for the new payments platform.",
+    "opens": "A payments and fee-income business the company did not have.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are implementing the agentic commerce payments stack in partnership with Pine Labs and we will unveil this effort at RAISE 2026."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Airtel",
+    "what": "Personal loan origination through Airtel, started in Q2 FY27.",
+    "opens": "Another large digital customer pool for personal loans.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "During the quarter, we operationalised our Personal Loan originations with Airtel."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "CRED, Google Pay, PhonePe, Amazon",
+    "what": "Digital personal loan origination with individual scorecards per partner and no first-loss guarantee.",
+    "opens": "Access to large pools of salaried, digitally active borrowers; these partners drive about 40% of personal loan originations.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Now you see we have now got four digital partners, which is primarily CRED, GPay, PhonePe, as well as Amazon."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "A gold loan business (seller not named in these documents)",
+    "what": "Acquisition of a gold loan business with 130 branches and about 700 employees, completed in FY26 (slightly more than a year ago) and integrated in three months.",
+    "opens": "Entry into gold lending, now a ₹5,043 crore book.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "The acquisition of the Gold Loans business has actually cut our time to scale by almost 24 months and we got 130 branches, about 700 employees, and we finished the integration in a record time of three months."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Central Government credit guarantee schemes (CGFMU, CGTMSE) and parametric insurance providers",
+    "what": "Guarantee cover on selected microfinance and SME cohorts (about 80% of the SME portfolio and 35-40% of this year's microfinance disbursement), plus parametric weather insurance in states such as Bihar.",
+    "opens": "Loss protection on unsecured books and lower risk weights (capital release) on covered SME loans.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The other thing, what we are doing is we have subscribed to the CGFMU program as well as we have taken parametric insurance, just to make sure that we have additional bulwarks available against any unforeseen eventualities."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The insurance regulator (IRDAI) has issued a draft consultation paper proposing cuts in distribution commissions, especially on credit-linked and motor insurance, which is a main source of the company's fee income. Management will not quantify the impact until rules are final and is seeking a glide path.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The paper proposes to rationalise the commission payouts across the board with significant cuts in credit-linked insurance and motor insurance."
+   },
+   {
+    "condition": "Interest rates have turned up: the first repo rate hike has happened and management expects up to two or three more, with market yields already 30-50 basis points higher. The company cut its borrowing cost to 6.95% before the turn and expects NIM plus fees to hold around the middle of its 10-10.5% range.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We believe that this was just the first repo rate hike. More would follow."
+   },
+   {
+    "condition": "A below-normal 2026 monsoon with drought declared in parts of Karnataka, Maharashtra and the south. The company slowed rural disbursement (rural business finance up 1%, tractors down 1%) but says only ₹1,033 crore, 3.3% of its rural group and business loan book, is in drought-declared areas.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "As you would be aware, the 2026 Southwest monsoon concluded with cumulative rainfall at approximately 87% of the Long Period Average, with considerable regional variations."
+   },
+   {
+    "condition": "The microfinance industry has come out of its asset-quality crisis after heavy deleveraging and tighter lending guardrails; the company's collection efficiency is back to 99.7-99.8%, which is driving credit cost down.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The Microfinance industry has deleveraged from a peak book size of ₹4,40,000 Cr to about ₹3,30,000 Cr right now."
+   },
+   {
+    "condition": "New RBI gold loan norms effective 1 April 2026 (tiered loan assessment, and unpaid interest counted in loan-to-value) slowed industry originations in April and raise early-stage delinquency flags on bullet loans; volumes recovered from May.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "As per the new RBI norms, whether the interest has been paid or not, you have to reckon it for the purpose of calculation of LTV."
+   }
+  ],
+  "summary": "The genuinely new business at L&T Finance is gold lending, bought in FY26 and now a ₹5,043 crore book growing 242% a year across 502 branches; it is about 4% of the loan book today, and management wants it at 14-15% (₹40,000-45,000 crore) by FY31, which implies roughly a tenth of the book in three years. The second large change is personal loans sourced through digital platforms (CRED, PhonePe, Google Pay, Amazon, Airtel), which took that book to ₹18,664 crore, up 72% and about 14% of the total, at yields of 16%+. Smaller new products are Micro LAP (book above ₹1,000 crore at 18-20% yield), Aarambh economical housing loans, warehouse receipt finance and a retail insurance channel, none of which is yet large against ₹20,046 crore of sales. A payments platform (UPI, an agentic commerce stack with Pine Labs, a prepaid licence application) is new to the company but has no revenue and by management's own account is at least two years from meaningful fees. The AI engines Cyclops, Nostradamus and Hercules are not revenue lines; their effect is on earnings, with credit cost down to 2.46% against a guided 2-2.2% by Q4 FY27 and return on assets at 2.60% against a guided 2.8-3.0%. Still unproven are the profitability of gold lending (no yield disclosed, heavy branch investment), the through-cycle loss rate of the fast-grown personal loan and Cyclops-underwritten books, and whether the payments and cross-sell initiatives can replace insurance commission income if the IRDAI proposals go through while interest rates rise.",
+  "nothing_new_because": null
+ }
+}

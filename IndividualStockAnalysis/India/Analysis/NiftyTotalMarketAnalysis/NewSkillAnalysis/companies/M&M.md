@@ -218,6 +218,8 @@ From the documents:
 - *call of 11 Nov 2026* — “So, Kapil, firstly, GST drop was a big enabler for the whole industry.”
 - *call of 11 Nov 2026* — “So, the e-rickshaw has been really governed by regulation.”
 
+**Across the industry** (Passenger Cars & Utility Vehicles): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
@@ -246,11 +248,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 85 | 1 × 72 + 0.3 × 32 + 0.15 × 22 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 60 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **66** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 76 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **70** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **22** | 30% of the rating |
-| **Rating** | **43 — C** |  |
+| **Rating** | **45 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

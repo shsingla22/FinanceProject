@@ -190,6 +190,8 @@ From the documents:
 - *call of 2 Nov 2026* — “So therefore, the rate for the second half is expected to remain at this maximum level”
 - *call of 2 Nov 2026* — “But the K-shape may become even more accentuated is the way I would say, I would put it.”
 
+**Across the industry** (2/3 Wheelers): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
@@ -216,11 +218,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 100 | 1 × 80 + 0.3 × 72 + 0.15 × 55 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 60 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **75** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 76 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **79** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **17** | 30% of the rating |
-| **Rating** | **46 — C** |  |
+| **Rating** | **49 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

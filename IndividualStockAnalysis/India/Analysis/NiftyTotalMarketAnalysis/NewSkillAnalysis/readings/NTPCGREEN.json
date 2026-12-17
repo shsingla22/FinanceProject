@@ -1,0 +1,1136 @@
+{
+ "symbol": "NTPCGREEN",
+ "stamp": "e063fffba5bd3e1dbdcf089add03a505",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:00:40",
+ "usage": {
+  "input": 122781,
+  "output": 19011,
+  "seconds": 157
+ },
+ "cost_usd": 1.742688,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3611.0,
+   "sales_prev_ttm_cr": 2419.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 938.0,
+   "sales_growth_latest_quarter": 0.5326797385620916,
+   "opm_pct": 88.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 140
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Commercial Operation of part capacity of 75.5 MW out of 1255 MW Khavda-I Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited.",
+    "doc_id": "106449213",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"NTPC Green Energy Limited inks MoU with The Singareni Collieries Company Limited for development of RE Projects.\".",
+    "doc_id": "106450245",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"Ayana Renewable Power Private Limited (Ayana) a wholly owned subsidiary of ONGC NTPC Green Private Limited (50:50 JV between NTPC Green Energy Limited and ONGC Green Limited) wins 140 MW Round The Clock RE Project in REMC Limited Tender\".",
+    "doc_id": "106452219",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — incorporation of CHHATTISGARH NTPC GREEN ENERGY LIMITED, a 74:26 joint venture of NTPC Green Energy Limited (NGEL) and Chhattisgarh State Power Generation Company Limited (CSPGCL).",
+    "doc_id": "106462002",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — commercial operation of 6.6 MW (Wind) out of the 100 MW Hybrid Project of Ayana Renewable Power Four Private Limited, a subsidiary of Ayana Renewable Power Pvt. Ltd., a wholly owned subsidiary of our joint venture ONGC NTPC Green Private.",
+    "doc_id": "106464492",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — declaration of commercial operation of seventh part capacity of 243.66 MW out of 1,255 MW Khavda-I Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited.",
+    "doc_id": "106469692",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — declaration of commercial operation of fifth part capacity of 37.925 MW out of 300 MW Khavda Solar Energy Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited.",
+    "doc_id": "106470377",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — declaration of commercial operation of eighth part capacity of 69.04 MW out of 1255 MW Khavda-I Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited.",
+    "doc_id": "106476741",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — declaration of commercial operation of ninth part capacity of 13.98 MW out of 1255 MW Khavda-I Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited.",
+    "doc_id": "106481891",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — declaration of commercial operation of first part capacity of 300 MW out of 500 MW Bhadla Solar PV Project of NTPC Renewable Energy Limited a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 13.01.2026.",
+    "doc_id": "106497869",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — approval of Board of Directors for Joint Venture Agreement for formation of a Joint Venture Company with GAIL (India) Limited",
+    "doc_id": "106498315",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — Commercial Operation of part capacity of 37.5 MW Solar out of the total installed capacity of 150 MW Solar Project located in Gujarat of Ayana Renewable Power Four Private Limited.",
+    "doc_id": "106498520",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"NTPC Green Energy Limited inks MoU with Government of Uttar Pradesh for development of RE and Green Hydrogen Projects in Uttar Pradesh\".",
+    "doc_id": "106504947",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — declaration of commercial operation of tenth part capacity of 130.47 MW out of 1255 MW Khavda-I Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 29.01.2026.",
+    "doc_id": "106509448",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — NTPC Green Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511978",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — commercial operation of first part capacity of 210 MW out of 1200 MW Khavda-II Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 00:00 hrs of 01.02.2026.",
+    "doc_id": "106513945",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"NTPC Green Energy Limited inks MoU with Assago Industries Private Limited for supply of Green Ammonia, CO2, RE Power and other related utilities for Green Urea Plant\".",
+    "doc_id": "106516665",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — declaration of commercial operation of second part capacity of 125 MW out of 500 MW Bhadla Solar PV Project located in Rajasthan of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 31.01.2026.",
+    "doc_id": "106518425",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — declaration of commercial operation of eleventh part capacity of 14.43 MW out of 1255 MW Khavda-I Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 10.02.2026.",
+    "doc_id": "106526392",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — declaration of commercial operation of second part capacity of 165 MW out of 1200 MW Khavda-II Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 20.02.2026.",
+    "doc_id": "106540645",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — declaration of commercial operation of part capacity of 158.4 MW out of 250 MW Solar PV Project of Ayana Kadapa Renewable Power Private Limited, a subsidiary of Ayana Renewable Power Pvt. Ltd., a wholly owned subsidiary of our joint venture ONGC NTPC Green Private Limited.",
+    "doc_id": "106541188",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — declaration of commercial operation of first part capacity of 50 MW out of 200 MW Dayapar Wind Energy Project Phase-II of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 26.02.2026.",
+    "doc_id": "106544860",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — declaration of commercial operation of part capacity of 91.6 MW out of 250 MW Solar PV Project located in Andhra Pradesh of Ayana Kadapa Renewable Power Private Limited w.e.f. 27th February 2026.",
+    "doc_id": "106553009",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — declaration of commercial operation of third part capacity of 270 MW out of 1200 MW Khavda-II Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 11.03.2026.",
+    "doc_id": "106553912",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — declaration of commercial operation of fourth part capacity of 165 MW out of 1200 MW Khavda-II Solar PV Project of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 19.03.2026.",
+    "doc_id": "106560720",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"Press Release regarding NTPC Green Energy Limited inks MoU with Nxtra Data Limited for development of RE Projects.\"",
+    "doc_id": "106565660",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Declaration Of Commercial Operation of third and last part capacity of 75 MW out of 500 MW Bhadla Solar PV Project located in Phalodi, Rajasthan of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited, is declared on Commercial Operation w.e.f. 25.03.2026.",
+    "doc_id": "106573110",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Declaration of Commercial Operation of fifth part capacity of 105 MW out of 1200 MW Khavda-II Solar PV Project located in Gujarat of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 29.03.2026.",
+    "doc_id": "106573120",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Declaration of Commercial Operation of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 31.03.2026.",
+    "doc_id": "106575048",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release titled NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited (NGEL) Signed Green Ammonia Purchase Agreement (GAPA) with Solar Energy Corporation Limited (SECI) for supply of Green Ammonia\".",
+    "doc_id": "106575288",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Declaration of Commercial Operation of Ayana Renewable Power Four Private Limited, a step down subsidiary of our joint venture ONGC NTPC Green Private Limited w.e.f. 02.04.2026.",
+    "doc_id": "106576032",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release titled NTPC Green Energy Limited (NGEL), Signs MoU with PTC India Limited for Collaboration in Sale of Renewable Energy Power.",
+    "doc_id": "106576070",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106592018",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106593099",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106599585",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Declaration of Commercial Operations of two Step-Down Subsidiaries of our Joint Venture ONGC NTPC Green Private Limited w.e.f. 00:00 hrs of 15.05.2026.",
+    "doc_id": "106622129",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — NTPC Green Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636698",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106636705",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106644024",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Press Release — Press release regarding Proposed development of a 250 MW Solar Power Project integrated with Battery Energy Storage System (BESS) on vacant defence land at Sitapur, Uttar Pradesh by NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited.\".",
+    "doc_id": "106659147",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Declaration of Commercial Operation of Project Sixteen Renewable Power Private Limited, A Step Down Subsidiary of Our Joint Venture ONGC NTPC Green Private Limited W.E.F. 14.06.2026.",
+    "doc_id": "106662335",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — Press release titled Ayana Renewable Power Private Limited, a wholly owned subsidiary of ONGC NTPC Green Private Limited (50:50 JV between NTPC Green Energy Limited and ONGC Green Limited) wins 193 MW Wind Project in MPPMCL Wind Tender is attached.",
+    "doc_id": "106682334",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106683554",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — Press release titled NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited (NGEL), has signed a Power Purchase Agreement (PPA) with PTC India Limited for the sale of 1200 MW of solar power under a bilateral arrangement\" is attached.",
+    "doc_id": "106686047",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106689471",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Declaration Of Commercial Operation of NTPC Renewable Energy Limited, a wholly owned subsidiary w.e.f. 00:00 hrs of 08.07.2026.",
+    "doc_id": "106689712",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Ayana Renewable Power Private Limited (Ayana) a wholly owned subsidiary of ONGC NTPC Green Private Limited (50:50 JV between NTPC Green Energy Limited and ONGC Green Limited) wins 50 MW Wind Project in SECI Wind Tender.\".",
+    "doc_id": "106699110",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — NTPC Green Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106707063",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — incorporation of a wholly owned subsidiary / SPV for development of Renewable Energy (RE) Projects and Subsequent Dilution of Stake for Captive / Group Captive Structuring for Commercial & Industrial (C&I) Sector customers, subject to necessary approvals, if any.",
+    "doc_id": "106707079",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — In-principle approval for an investment of up to Rs.28,77,550/- in AP NGEL Harit Amrit Limited (APNHAL) (50:50 joint venture between NTPC Green Energy Limited and New & Renewable Energy Development Corporation of Andhra Pradesh Limited) subject to compliance with applicable statutory and regulatory requirements, by way of subscription of 2,87,755 equity shares, resulting in the Company holding inc",
+    "doc_id": "106707080",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106707181",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — NTPC Green Energy Limited has informed the Exchange that the first part capacity of 64.76 MW out of 225 MW GSECL RE Park, Khavda Solar PV Project located in Gujarat of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited, is declared on commercial operation w.e.f. 00:00 hrs of 24.07.2026",
+    "doc_id": "106708589",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — the third part capacity of 50 MW Solar Capacity out of cumulative 150 MW Solar component, as part of 100 MW RE Round The Clock (RTC) project capacity located in Rajasthan of Project Eleven Renewable Power Private Limited, a step-down subsidiary of our joint venture ONGC NTPC Green Private Limited, is declared on commercial operation w.e.f. 00:00 hrs of 31.07.2026.",
+    "doc_id": "106715878",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — 'Business Responsibility and Sustainability Reporting for the Financial Year 2025-26'",
+    "doc_id": "106726694",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — Press release titled NTPC Green Energy Limited wins 200 MW/ 800 MWh BESS capacity in WBSEDCL s 500 MW/ 2000 MWh Standalone BESS Tender.",
+    "doc_id": "106732508",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Press Release — Newspaper publication of Corrigendum to Notice of the 4th Annual General Meeting of NTPCGreen Energy Limited",
+    "doc_id": "106753375",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Press Release — Press Release titled NTPC Renewable Energy Limited wins 500 MW capacity in SECI's 6000 MWh (1500MW X 4Hrs) Assured Peak Power Tender (FDRE-IX) is attached.",
+    "doc_id": "106753395",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — Declaration of Commercial Operation of NTPC Renewable Energy Limited, a wholly owned subsidiary w.e.f. 00:00 hrs of 13.09.2026",
+    "doc_id": "106779702",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106781707",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Declaration of Commercial Operation of NTPC Renewable Energy Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106785006",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — Declaration of Commercial Operation of NTPC Renewable Energy Limited, a wholly owned subsidiary w.e.f. 00:00 hrs of 19.09.2026",
+    "doc_id": "106785226",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Declaration of Commercial Operation of NTPC Renewable Energy Limited, a wholly owned subsidiary w.e.f. 00:00 hrs of 22.09.2026",
+    "doc_id": "106786844",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — declaration of commercial operations",
+    "doc_id": "106795203",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — declaration of commercial operations",
+    "doc_id": "106801327",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Declaration of Commercial Operation of Project Sixteen Renewable Power Private Limited, a step-down subsidiary of our joint venture ONGC NTPC Green Private Limited.",
+    "doc_id": "106803974",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Declaration of Commercial Operation of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 00:00 hrs of 10.10.2026.",
+    "doc_id": "106813141",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Declaration of Commercial Operation of NTPC Renewable Energy Limited, a wholly owned subsidiary of NTPC Green Energy Limited w.e.f. 00:00 hrs of 30.10.2026.",
+    "doc_id": "106835406",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — NTPC Green Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836952",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Key Performance Highlights for Quarter and six months ended 30 September 2026",
+    "doc_id": "106837581",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — Press release titled NTPC Green Energy Limited Signs MoU with Telangana Renewable Energy Development Corporation (TGREDCO) for Development of Renewable Energy Projects\" is attached.\"",
+    "doc_id": "106882998",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 10, 2026.",
+    "doc_id": "106884093",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Change in Management — change in Management of the Company",
+    "doc_id": "106884094",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Declaration of Commercial Operation of NTPC Renewable Energy Limited, A Wholly Owned Subsidiary Of NTPC Green Energy Limited W.E.F. 00:00 Hrs Of 12.12.2026.",
+    "doc_id": "106885383",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NTPC Green Energy is the renewable-energy arm of NTPC Limited (89.01% owner). It builds and runs utility-scale solar and wind plants and sells the power under long-term arrangements, largely to distribution utilities and central intermediaries. Energy sales were ₹2,748.90 crore of ₹2,858.42 crore consolidated revenue from operations in FY 2025-26 (over 96%), with consultancy income of ₹21.99 crore. Group operating capacity was 10,076 MW at 31 March 2026 (9,309 MW solar, 767 MW wind) and 11,430.59 MW by December 2026; part of this sits in the 50:50 ONGC NTPC Green joint venture, whose revenue is not consolidated.",
+  "new": [
+   {
+    "name": "Large solar and wind capacity additions (Khavda, Bhadla and others)",
+    "kind": "capacity",
+    "what": "The group added 4,174 MW in FY 2025-26, taking operating capacity from 5,902 MW to 10,076 MW, mainly through the wholly owned NTPC Renewable Energy Limited (Khavda-I 1,255 MW, Khavda-II 1,005 MW of 1,200 MW, Bhadla-II 500 MW). Filings through December 2026 take it to 11,430.59 MW. This is the same business at a much larger scale, and it is what drives the reported sales growth.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "FY 2025-26; most of the capacity was commissioned between December 2025 and March 2026",
+    "numbers": {
+     "revenue_cr": 2858.42,
+     "revenue_period": "FY 2025-26 consolidated revenue from operations (whole company)",
+     "share_of_sales_pct": null,
+     "growth_pct": 29.36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "long-term aspiration of 60 GW of renewable capacity by 2032",
+     "market": "Government's target of achieving 500 GW of non-fossil fuel capacity by 2030"
+    },
+    "numbers_note": "The revenue and growth figures are for the whole company, not for the new capacity alone. Group MW figures include joint-venture plants whose revenue is not consolidated. No rupee capex figure appears in the part of the report provided.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Operating capacity rose 70.72% in FY 2025-26 and a further 16,468 MW is contracted and awarded against 10,076 MW operating. Much of the FY 2025-26 addition was commissioned late in the year, and the latest quarter's sales were ₹938 crore, up 53.3%.",
+    "earnings_effect": "Operating EBITDA margin held at 86.59%, but finance costs rose 16.61% and depreciation 45.33%. Consolidated profit after tax rose only 9.96% to ₹521.35 crore and earnings per share fell from ₹0.67 to ₹0.62. Debt-equity rose from 0.97 to 1.54 and no dividend was proposed.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, the Group added 4,174 MW, taking total operational capacity to 10,076 MW as on 31st March 2026, as compared to 5,902 MW as on 31st March 2025."
+     },
+     {
+      "doc": "R1",
+      "quote": "This growth was primarily driven by a 29.36% increase in revenue from operations, which rose to ₹2,858.42 crore from ₹2,209.64 crore in the previous year."
+     },
+     {
+      "doc": "F073",
+      "quote": "With the addition of this capacity, the total installed capacity of the NTPC Green Energy Limited group increases to 11,430.59 MW."
+     }
+    ],
+    "watch": "Capacity utilisation fell to 22.48% from 24.07% on weaker sun and wind and grid curtailment, and interest and depreciation are absorbing most of the revenue growth."
+   },
+   {
+    "name": "Round-the-clock and assured-peak (FDRE) renewable supply",
+    "kind": "product",
+    "what": "The company is moving from plain solar or wind supply to firm power that combines wind, solar and storage. NTPC Renewable Energy began commissioning its 500 MW REMCL round-the-clock project (1,050 MW wind and 650 MW solar components) in September 2026; about 526 MW had been declared commercial by 12 December 2026. In August 2026 it also won 500 MW in SECI's assured peak power tender at ₹6.00 per kWh.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First parts of the REMCL round-the-clock project were declared commercial in September 2026; the SECI FDRE-IX award came on 21 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, tariff (for REMCL) or capex figure is given. The roughly 526 MW commissioned figure is my addition of the part capacities in the filings (Vanki, Jamjodhpur and Kalasar).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The REMCL project alone carries 1,700 MW of wind and solar components against a group operating base of 11,430.59 MW, and it sits in a consolidated subsidiary. The SECI award adds 500 MW of contracted peak capacity at ₹6.00/kWh. This band is judged on capacity only, because the documents give no revenue.",
+    "earnings_effect": "Not stated. The report says only that storage-linked, hybrid and dispatchable projects raise project complexity and execution intensity.",
+    "evidence": [
+     {
+      "doc": "F063",
+      "quote": "first part capacity of 81.34 MW of Kalasar Solar Energy Project at Bikaner, Rajasthan out of 650 MW of solar component under 500 MW REMCL RTC Project of NTPC Renewable Energy Limited"
+     },
+     {
+      "doc": "F057",
+      "quote": "Under the terms of the Request for Selection (RfS), NTPC Renewable Energy Limited has secured 500MW Contracted capacity at a discovered tari of ₹6.00/kWh in the aforesaid tender."
+     }
+    ],
+    "watch": "Less than a third of the REMCL project's 1,700 MW was commissioned by mid-December 2026, and the documents do not give its tariff or returns."
+   },
+   {
+    "name": "Bilateral, commercial-and-industrial and data-centre power sales",
+    "kind": "customer_class",
+    "what": "The company is adding buyers beyond tendered utility contracts. NTPC Renewable Energy signed a 1,200 MW solar power purchase agreement with PTC India in July 2026, following an MoU in March 2026. The board approved a special-purpose subsidiary for captive and group-captive projects for commercial and industrial customers, and MoUs were signed with data-centre operators CtrlS (up to 2 GW) and Nxtra (up to 500 MW). A 250 MW solar-plus-storage project for defence establishments at Sitapur is also planned.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "MoUs from October 2025; PTC power purchase agreement on 3 July 2026; captive-structure subsidiary approved on 22 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "MoU with PTC for power sale up to 2 GW or more; CtrlS up to 2 GW; Nxtra up to 500 MW",
+     "market": null
+    },
+    "numbers_note": "No tariff or contract value is given for the PTC agreement. The documents do not say whether its 1,200 MW is new capacity or existing plants.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The signed PTC agreement covers 1,200 MW against a group operating base of about 11,430 MW, and it sits in a consolidated subsidiary. The data-centre MoUs (up to 2.5 GW together) are not binding and are not counted. The band is judged on capacity only.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "NTPC Renewable Energy Limited (NTPC REL), a wholly owned subsidiary of NTPC Green Energy Limited (NGEL), has signed a Power Purchase Agreement (PPA) with PTC India Limited for the sale of 1,200 MW of solar power under a bilateral arrangement."
+     },
+     {
+      "doc": "F049",
+      "quote": "Incorporation of a wholly owned subsidiary / SPV for development of Renewable Energy (RE) Projects and Subsequent Dilution of Stake for Captive / Group Captive Structuring for Commercial & Industrial (C&I) Sector customers"
+     },
+     {
+      "doc": "R1",
+      "quote": "MoU signed with CtrlS Data Centre on 31st October 2025, for development of RE Projects/Assets with Capacity up to 2 GW."
+     }
+    ],
+    "watch": "Apart from the PTC agreement, everything here is an MoU or an approval; no data-centre or captive supply contract is reported."
+   },
+   {
+    "name": "Standalone battery energy storage (BESS)",
+    "kind": "business_line",
+    "what": "The company has started winning storage-only projects, which earn a fixed monthly capacity charge instead of selling units of power. It is implementing its first standalone project, 80 MW/320 MWh in Kerala, and in August 2026 won 200 MW/800 MWh in West Bengal at ₹4.35 lakh per MW per month. The group's storage portfolio was 1,920 MWh at 31 March 2026 (320 MWh in the parent, 1,600 MWh in NTPC Renewable Energy).",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "FY 2025-26 (Kerala project secured during the year); West Bengal award on 7 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "CEA / MNRE projections continue to indicate a very large future requirement for energy storage"
+    },
+    "numbers_note": "The West Bengal tariff works out to about ₹104.4 crore a year (200 MW × ₹4.35 lakh × 12 months). This is my arithmetic from the stated tariff, not a figure the company gives. The Kerala tariff and the capex are not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The West Bengal award implies about ₹104 crore a year at the stated tariff, roughly 3% of the ₹3,611 crore trailing sales. The Kerala project and the 1,600 MWh in the subsidiary would add to this, but no tariff is given for them.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F055",
+      "quote": "Under the terms of the Request for Selection (RfS), NGEL has secured 200 MW/800 MWh of BESS capacity at a discovered tari of ₹4.35 lakh per MW per month in the aforesaid tender."
+     },
+     {
+      "doc": "R1",
+      "quote": "Your Company is implementing its first standalone Battery Energy Storage System (BESS) project with a capacity of 80 MW/320 MWh in the state of Kerala."
+     }
+    ],
+    "watch": "No storage project is reported as commissioned, and the documents give no cost or return for them."
+   },
+   {
+    "name": "Green hydrogen and green ammonia",
+    "kind": "business_line",
+    "what": "NTPC Renewable Energy signed a Green Ammonia Purchase Agreement with SECI on 30 March 2026 to supply 70,000 tonnes a year to Krishna Phoschem under the government's SIGHT scheme. This is the company's first contracted sale outside electricity. A Green Hydrogen Hub is being developed at Pudimadaka in Andhra Pradesh, and MoUs were signed with Assago (green urea), ENEOS of Japan (green methanol) and two port authorities (hydrogen mobility).",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Tender win disclosed on 4 August 2025; purchase agreement executed on 30 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give the volume (70,000 tonnes a year) but no price, contract value, capex or start date.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the volume of 70,000 tonnes a year is stated; with no price or commissioning date, the documents give nothing to size the revenue by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "The agreement entails the supply of 70,000 MTPA of Green Ammonia by NTPC REL to M/s Krishna Phoschem Limited, located at Meghnagar, Madhya Pradesh for which SECI is the intermediary procurer."
+     },
+     {
+      "doc": "R1",
+      "quote": "Development of Green Hydrogen Hub at Pudimadaka in Andhra Pradesh is progressing steadily and is expected to become one of India's largest integrated green hydrogen projects."
+     }
+    ],
+    "watch": "No plant is reported built or producing, and the price, cost and timing of the ammonia supply are not disclosed."
+   },
+   {
+    "name": "ONGC NTPC Green joint venture (Ayana platform)",
+    "kind": "partnership",
+    "what": "The 50:50 joint venture with ONGC Green holds 2,911 MW of operating solar and wind plants through Ayana and other project companies. It keeps winning tenders (140 MW round-the-clock, 193 MW wind, 50 MW wind) and is commissioning round-the-clock projects in Rajasthan. Its revenue is not in NTPC Green's sales; only the share of profit is.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Not stated in the documents provided; the share of joint-venture profit first turned positive in FY 2025-26",
+    "numbers": {
+     "revenue_cr": 1441.45,
+     "revenue_period": "FY 2025-26 total income of the joint venture itself (not consolidated into NTPC Green's sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The joint venture's profit was ₹35.48 crore in FY 2025-26. NTPC Green's equity investment in it is ₹3,252.55 crore, and its share of profit from all joint ventures was ₹19.85 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The joint venture is equity-accounted, so it adds nothing to reported sales. Its contribution shows only as share of profit, ₹19.85 crore in FY 2025-26 against consolidated profit before tax of ₹682.66 crore.",
+    "earnings_effect": "Share of joint-venture profit swung from a loss of ₹1.23 crore to a profit of ₹19.85 crore, about 3% of profit before tax.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Share of profit from Joint Ventures improved significantly from a loss of ₹1.23 crore in FY 2024-25 to a profit of ₹19.85 crore in FY 2025-26."
+     },
+     {
+      "doc": "F003",
+      "quote": "Ayana secured a capacity of 140 MW at a tariff of ₹4.35/kWh."
+     }
+    ],
+    "watch": "The joint venture earned ₹35.48 crore on NTPC Green's ₹3,252.55 crore equity investment, a thin return so far."
+   },
+   {
+    "name": "Vanadium redox flow battery at Khavda",
+    "kind": "technology",
+    "what": "NTPC Renewable Energy is developing a 100 MWh vanadium redox flow battery storage system at Khavda Solar Park, a long-duration alternative to lithium-ion. Tenders were initiated during FY 2025-26. It is a technology trial, not a revenue line.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "FY 2025-26 (tenders initiated during the year)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At 100 MWh it is small next to the group's 1,920 MWh storage portfolio and 11,430 MW of generation, and no revenue arrangement is stated for it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Through its subsidiary, NTPC Renewable Energy Limited, your Company has undertaken development of a 100 MWh VRFB based Energy Storage System at Khavda Solar Park, Gujarat – one of the first utility-scale deployments of its kind in India."
+     }
+    ],
+    "watch": "Only tenders have been initiated; the technology is unproven at utility scale in India by the company's own description."
+   },
+   {
+    "name": "Agri-photovoltaic (AgriPV) projects",
+    "kind": "product",
+    "what": "The company floated an engineering-and-construction tender for 100 MW of solar plants that share land with crop cultivation. Nothing has been built or sold yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY 2025-26 (tender floated)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The tender is for 100 MW, under 1% of the group's 11,430 MW operating capacity.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company floated an EPC tender for the development of 100 MW of AgriPV projects, marking a significant step towards optimizing land use while supporting rural livelihoods."
+     }
+    ],
+    "watch": "It is only a tender so far, with no award, buyer or tariff disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-03",
+    "what": "Power purchase agreement for sale of 1,200 MW of solar power under a bilateral arrangement, signed by NTPC Renewable Energy",
+    "customer": "PTC India Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "NTPC Renewable Energy Limited (NTPC REL), a wholly owned subsidiary of NTPC Green Energy Limited (NGEL), has signed a Power Purchase Agreement (PPA) with PTC India Limited for the sale of 1,200 MW of solar power under a bilateral arrangement."
+   },
+   {
+    "date": "2026-08-21",
+    "what": "500 MW contracted capacity in SECI's assured peak power tender (FDRE-IX) at ₹6.00 per kWh, won by NTPC Renewable Energy",
+    "customer": "Solar Energy Corporation of India (SECI)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F057",
+    "quote": "Under the terms of the Request for Selection (RfS), NTPC Renewable Energy Limited has secured 500MW Contracted capacity at a discovered tari of ₹6.00/kWh in the aforesaid tender."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "200 MW/800 MWh standalone battery storage at ₹4.35 lakh per MW per month",
+    "customer": "West Bengal State Electricity Distribution Company Limited (WBSEDCL)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F055",
+    "quote": "Under the terms of the Request for Selection (RfS), NGEL has secured 200 MW/800 MWh of BESS capacity at a discovered tari of ₹4.35 lakh per MW per month in the aforesaid tender."
+   },
+   {
+    "date": "2026-03-30",
+    "what": "Green Ammonia Purchase Agreement for 70,000 tonnes a year under the SIGHT scheme",
+    "customer": "SECI as intermediary procurer, for Krishna Phoschem Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F030",
+    "quote": "The agreement entails the supply of 70,000 MTPA of Green Ammonia by NTPC REL to M/s Krishna Phoschem Limited, located at Meghnagar, Madhya Pradesh for which SECI is the intermediary procurer."
+   },
+   {
+    "date": "2026-06-09",
+    "what": "250 MW solar project with battery storage on defence land at Sitapur, Uttar Pradesh, with power to be used by defence establishments",
+    "customer": "Defence establishments across Uttar Pradesh",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F040",
+    "quote": "The power generated from the project shall be utilised by various defence establishments across Uttar Pradesh."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "193 MW wind capacity won by Ayana, a subsidiary of the 50:50 ONGC NTPC Green joint venture",
+    "customer": "Madhya Pradesh Power Management Company Limited (MPPMCL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "Ayana Renewable Power Private Limited (Ayana), a wholly owned subsidiary of ONGC NTPC Green Private Limited has emerged as a successful bidder in the e-reverse auction conducted by Madhya Pradesh Power Management Company Limited (MPPMCL)."
+   },
+   {
+    "date": "2025-11-21",
+    "what": "140 MW round-the-clock renewable capacity at ₹4.35 per kWh, won by Ayana (joint venture)",
+    "customer": "REMC Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "Ayana secured a capacity of 140 MW at a tariff of ₹4.35/kWh."
+   },
+   {
+    "date": null,
+    "what": "First standalone battery storage project, 80 MW/320 MWh in Kerala, secured through competitive bidding during FY 2025-26",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Your Company is implementing its first standalone Battery Energy Storage System (BESS) project with a capacity of 80 MW/320 MWh in the state of Kerala."
+   },
+   {
+    "date": "2026-07-15",
+    "what": "50 MW wind capacity in SECI Tranche-XX wind tender, won by Ayana (joint venture)",
+    "customer": "Solar Energy Corporation of India (SECI)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "Ayana Renewable Power Private Limited (Ayana), a wholly owned subsidiary of ONGC NTPC Green Private Limited has emerged as a successful bidder in the e-reverse auction conducted by Solar Energy Corporation of India Limited (SECI)."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-03-31",
+   "doc": "R1",
+   "quote": "As of 31st March 2026, your Company’s total portfolio stands at 26,544 MW, comprising 10,076 MW of operational capacity and 16,468 MW of contracted and awarded capacity."
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-15",
+    "kind": "joint_venture",
+    "with": "GAIL (India) Limited",
+    "what": "Board approved a joint venture agreement for a 50:50 company to undertake renewable energy projects, subject to government approvals",
+    "opens": "A new public-sector partner for renewable project development",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "has inter-alia approved the Joint Venture Agreement for incorporation of a 50:50 Joint Venture Company (JVC) with GAIL (India) Limited for undertaking Renewable Energy Projects"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "mou",
+    "with": "Telangana Renewable Energy Development Corporation (TGREDCO)",
+    "what": "MoU for renewable energy project development in Telangana",
+    "opens": "Up to 9 GW of renewable projects in a new state",
+    "value_cr": null,
+    "doc": "F070",
+    "quote": "The MoU envisages the development of Renewable Energy (RE) projects up to 9 GW."
+   },
+   {
+    "date": "2025-04-08",
+    "kind": "joint_venture",
+    "with": "Mahatma Phule Renewable Energy and Infrastructure Technology Limited (MAHAPREIT)",
+    "what": "74:26 subsidiary, NTPC MAHAPREIT Green Energy Limited, to develop renewable parks and projects",
+    "opens": "Up to 10 GW of planned capacity in Maharashtra and other states",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company plans to develop up to 10 GW of renewable energy capacity in Maharashtra and other states across India."
+   },
+   {
+    "date": "2025-12-05",
+    "kind": "joint_venture",
+    "with": "Chhattisgarh State Power Generation Company Limited (CSPGCL)",
+    "what": "74:26 subsidiary, Chhattisgarh NTPC Green Energy Limited; the annual report gives a planned capacity of up to 2 GW",
+    "opens": "Renewable parks in Chhattisgarh, including floating solar opportunities",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "has been incorporated on 05th December 2025 as 74:26 joint venture of NTPC Green Energy Limited (NGEL) and Chhattisgarh State Power Generation Company Limited (CSPGCL)."
+   },
+   {
+    "date": "2025-10-31",
+    "kind": "mou",
+    "with": "CtrlS Datacenters Limited",
+    "what": "MoU to develop renewable projects supplying round-the-clock power to CtrlS data centres for captive use",
+    "opens": "Data centres as a customer class, up to 2 GW",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "MoU signed with CtrlS Data Centre on 31st October 2025, for development of RE Projects/Assets with Capacity up to 2 GW."
+   },
+   {
+    "date": "2026-03-24",
+    "kind": "mou",
+    "with": "Nxtra Data Limited",
+    "what": "MoU to develop renewable projects supplying round-the-clock power to Nxtra data centres; the annual report gives up to 500 MW",
+    "opens": "A second data-centre customer for captive supply",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "The MoU aims to explore business opportunities of mutual interest towards development of Renewable Energy Projects for the supply of RE RTC power to Nxtra Datacenters on PAN India basis for their captive consumption."
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "mou",
+    "with": "PTC India Limited",
+    "what": "MoU on selling renewable power through bilateral and market routes; it was followed by the 1,200 MW power purchase agreement in July 2026",
+    "opens": "A bilateral and market-based sales channel beyond tendered contracts",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "The MoU has been signed for Exploring the possibilities of power sale of Renewable Energy (RE) to PTC India Limited through bilateral arrangements and other market mechanisms."
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "mou",
+    "with": "Assago Industries Private Limited",
+    "what": "MoU to supply green ammonia, carbon dioxide, renewable power and utilities for a proposed 1,000 tonnes-a-day green urea plant",
+    "opens": "An anchor customer for the Pudimadaka Green Hydrogen Hub",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "The Urea plant being explored to be setup in the NGEL Green Hydrogen Hub at Pudimadaka (near Visakhapatnam), AP."
+   },
+   {
+    "date": "2025-10-10",
+    "kind": "mou",
+    "with": "ENEOS Corporation, Japan",
+    "what": "MoU to explore a definitive agreement to supply green methanol and hydrogen derivatives",
+    "opens": "A possible export buyer for green fuels",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The MoU aims to explore the possibility of entering into a definitive agreement for supply of Green Methanol and Green Hydrogen derivative products by NGEL to ENEOS"
+   },
+   {
+    "date": "2025-11-19",
+    "kind": "mou",
+    "with": "The Singareni Collieries Company Limited (SCCL)",
+    "what": "MoU for renewable projects and parks, green hydrogen and green mobility",
+    "opens": "Up to 2 GW of projects with a coal-mining public-sector company",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "for development of Renewable Energy Projects/parks including Solar, Wind and Hybrid Projects with or without storage with an aggregate capacity upto 2 GW"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record national build-out of non-fossil capacity under the 500 GW by 2030 target",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "During FY 2025-26, India added a record 55.29 GW of non-fossil capacity."
+   },
+   {
+    "condition": "Lower sun and wind and grid curtailment cutting output per MW",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Capacity Utilization Factor (CUF) was lower at 22.48% as compared to 24.07% during FY 2024-25 primarily due to lower solar irradiation/wind speeds and grid curtailment, which adversely impacted power generation and consequently reduced energy sales during the year."
+   },
+   {
+    "condition": "Data centres, artificial intelligence and cloud computing creating demand for round-the-clock clean power",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "These technologies require reliable, high-quality round the clock electricity and are expected to become an important source of future power demand."
+   },
+   {
+    "condition": "Policy changes including a cut in GST on renewable energy devices and parts",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "reduction of the GST rate on renewable energy devices and parts for their manufacture from 12% to 5%"
+   },
+   {
+    "condition": "Counterparty credit risk, delays in closing power sale agreements and changing regulation",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Counterparty credit risk in the power sector, delays in power sale agreement closure, evolving regulatory standards and technology-related changes can also affect project economics and commissioning schedules."
+   }
+  ],
+  "summary": "No call transcript or presentation was provided, so this rests on the FY 2025-26 annual report and the year's exchange filings. The biggest change is scale, not a new business: group operating capacity rose from 5,902 MW to 10,076 MW in FY 2025-26 and to 11,430.59 MW by December 2026, lifting trailing sales to ₹3,611 crore from ₹2,419 crore, with a further 16,468 MW contracted and awarded. The genuinely new things are round-the-clock and assured-peak supply (the 500 MW REMCL project now commissioning, plus a 500 MW SECI award at ₹6.00/kWh), bilateral and data-centre customers (a 1,200 MW agreement with PTC India), standalone battery storage (80 MW/320 MWh in Kerala and 200 MW/800 MWh in West Bengal) and a first green ammonia contract for 70,000 tonnes a year. None of these shows a stated revenue yet. Only the West Bengal storage award can be sized, at about ₹104 crore a year or roughly 3% of sales by my arithmetic from its tariff. On earnings, the operating margin held near 87%, but interest and depreciation rose faster than revenue, so FY 2025-26 profit grew 9.96%, earnings per share fell to ₹0.62 and debt-equity rose to 1.54. Still unproven are the returns on the firm-power and storage projects, the price and timing of green ammonia, whether the many MoUs (data centres, Telangana 9 GW, GAIL) become contracts, and grid curtailment, which already cut utilisation to 22.48%.",
+  "nothing_new_because": null
+ }
+}

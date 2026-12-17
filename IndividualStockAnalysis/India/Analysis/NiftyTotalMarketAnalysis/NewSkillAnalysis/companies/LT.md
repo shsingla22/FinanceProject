@@ -177,6 +177,8 @@ From the documents:
 - *filing of 13 Jan 2026* — “The Exchange has sought clarification from Larsen & Toubro Limited with respect to recent news item captioned Kuwait is discussing cancellation of oil project tenders worth $8.7 bn, says report; L&T shares fall 3%: Here's why.”
 - *filing of 23 Nov 2026* — “Larsen & Toubro Secures (Large*) Order for Deploying”
 
+**Across the industry** (Civil Construction): of the 4 other companies read, 75% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*

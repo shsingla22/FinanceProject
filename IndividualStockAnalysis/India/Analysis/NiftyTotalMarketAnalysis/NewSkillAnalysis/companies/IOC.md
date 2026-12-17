@@ -183,6 +183,8 @@ From the documents:
 - *filing of 29 Jan 2026* — “is expected to play a key role in the aviation sector’s transition towards net-zero emissions.”
 - *filing of 28 Nov 2026* — “Directors, including a Woman Independent Director, on the Board of the Company during the quarter ended”
 
+**Across the industry** (Refineries & Marketing): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
@@ -211,11 +213,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 33 | 1 × 26 + 0.3 × 15 + 0.15 × 15 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 18 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **24** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 51 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **39** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **22** | 30% of the rating |
-| **Rating** | **20 — E** |  |
+| **Rating** | **28 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

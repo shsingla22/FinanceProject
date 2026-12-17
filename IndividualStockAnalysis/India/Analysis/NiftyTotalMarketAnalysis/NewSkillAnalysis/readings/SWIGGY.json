@@ -1,0 +1,686 @@
+{
+ "symbol": "SWIGGY",
+ "stamp": "b33fa24f685fdf40894dcbdc923e559c",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:04:00",
+ "usage": {
+  "input": 109457,
+  "output": 14879,
+  "seconds": 138
+ },
+ "cost_usd": 1.4708160000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 26914.0,
+   "sales_prev_ttm_cr": 18924.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7571.0,
+   "sales_growth_latest_quarter": 0.3614457831325302,
+   "opm_pct": -10.0,
+   "industry": "E-Retail/ E-Commerce",
+   "broad_industry": "Retailing",
+   "market_value_rank": 151
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834316",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726416",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622849",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519609",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106727845",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2025-11-10",
+    "title": "Investor presentation",
+    "doc_id": "106434111",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — General Updates on the Code on Social Security, 2020 ( SSC or the Code )",
+    "doc_id": "106452569",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106455524",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Rumour Verification - Regulation 30(11) — This is a revised intimation submitted with reference to the earlier filing, providing the correct attachment to the original intimation",
+    "doc_id": "106455615",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Qualified Institutional Placement of Equity Shares",
+    "doc_id": "106464146",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Condensed Interim Consolidated Financial Statement of the Company",
+    "doc_id": "106464265",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Qualified Institutions Placement of Equity Shares - (a) Issue closure (b) Issue Price and (c) Approval and adoption of the Placement Document",
+    "doc_id": "106467427",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — the allotment of 26,66,66,663 Equity shares pursuant to Qualified Institutional Placement at the Investment & Allotment Committee meeting held on Saturday, December 13, 2025",
+    "doc_id": "106467657",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "Press Release — a press release dated December 13, 2025, titled \"Swiggy successfully completes INR 10,000 Crore Qualified Institutions Placement\".",
+    "doc_id": "106467880",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Swiggy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511313",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — 'Shareholders Letter'",
+    "doc_id": "106511322",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Swiggys Food Delivery growth accelerates with GOV up 20.5% YoY, Quick-commerce continues to grow above 100% YoY \".",
+    "doc_id": "106511328",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106586674",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Intimation under Regulation 30(5)",
+    "doc_id": "106586856",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Swiggy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614622",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — the Shareholders Letter - May 08, 2026",
+    "doc_id": "106614627",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Swiggy's Food Delivery hits 15-quarter high with GOV growth of 22.6%, crosses INR 1,000 Cr in Adjusted EBITDA; Overall Revenue Surges 45% to INR 6383 Cr in Q4FY26; Losses Narrow by INR 281 Cr YoY \"",
+    "doc_id": "106614635",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — the clarification on Postal Ballot",
+    "doc_id": "106621326",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Clarification regarding the proposed amendments to the Articles of Association of Swiggy Limited",
+    "doc_id": "106643613",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — the grant of stock options under Swiggy Employees Stock Option Plan 2024",
+    "doc_id": "106685957",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — an update on the aggregate Foreign Investment in the Company",
+    "doc_id": "106688775",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Action(s) initiated or orders passed — the orders received from Food Safety and Standards Authority of India",
+    "doc_id": "106693624",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "News Verification — The Exchange has sought clarification from Swiggy Limited with respect to recent news item captioned Instamart ties up with HPCL to launch India?s first on-demand LPG cylinder delivery on quick commerce. The response from the Company is awaited.",
+    "doc_id": "106698874",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "News Verification — The Exchange has sought clarification from Swiggy Limited with respect to recent news item captioned Instamart ties up with HPCL to launch India?s first on-demand LPG cylinder delivery on quick commerce. The response from the Company is attached.",
+    "doc_id": "106699757",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 23, 2026.",
+    "doc_id": "106708161",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26.",
+    "doc_id": "106709585",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106713325",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Swiggy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717211",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — the Shareholders Letter dated July 30, 2026",
+    "doc_id": "106717214",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release\".",
+    "doc_id": "106717220",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Swiggy Eyes INR 10,000 Cr. Adj. EBITDA by FY31, Backed by Affordability in Food and Differentiated Instamart Strategy\".",
+    "doc_id": "106727916",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Agreements — the sale/disposal of stake in step down wholly owned subsidiary of the Company.",
+    "doc_id": "106772952",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates - Clarification on press release and subsequent media articles relating to financing programme for NOICE partners",
+    "doc_id": "106807601",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Lynks Logistics Limited ceases to be a subsidiary of Swiggy Networks Limited and, accordingly, a step-down subsidiary of Swiggy Limited",
+    "doc_id": "106820114",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Swiggy Limited has submitted to the Exchange, the financial results for the quarter & half year ended September 30, 2026.",
+    "doc_id": "106824820",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — the re-appointment of Mr. Anand Kripalu & Ms. Suparna Mitra as Non-Executive Independent Director of the Company",
+    "doc_id": "106824836",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — Shareholders Letter dated October 22, 2026",
+    "doc_id": "106824838",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Swiggy Food Delivery records INR 341 Cr Adjusted EBITDA (+INR 101 Cr YoY) with highest-ever margins ; Quick Commerce doubles down on growth\".",
+    "doc_id": "106824841",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "News Verification — The Exchange has sought clarification from Swiggy Limited with respect to recent news item captioned Why are Swiggy shares up 10% even as Instamart exits 10 cities? Explained. The response from the Company is awaited.",
+    "doc_id": "106882252",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "News Verification — The Exchange has sought clarification from Swiggy Limited with respect to recent news item captioned Why are Swiggy shares up 10% even as Instamart exits 10 cities? Explained. The response from the Company is attached.",
+    "doc_id": "106882502",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Swiggy runs a consumer app in India for restaurant food delivery, quick commerce (Instamart, groceries and household goods in minutes from about 1,200 dark stores in 130+ cities) and out-of-home consumption (Dineout restaurant bookings and payments, Scenes events). It also has a business-to-business Supply Chain and Distribution arm and a Platform Innovations segment that houses experiments such as Toing. In Q1 FY27 consumer gross order value (GOV) was ₹18,926 crore: food delivery ₹9,490 crore, Instamart ₹7,907 crore and out-of-home ₹1,529 crore (roughly 50%, 42% and 8%, computed from those figures). Sales for the four quarters to September 2026 were ₹26,914 crore, and the latest quarter's operating margin was -10%.",
+  "new": [
+   {
+    "name": "Toing – separate low-price food delivery app",
+    "kind": "business_line",
+    "what": "Toing is a standalone food delivery app for value-seeking, mostly under-30 users, with low prices, no platform or packaging fee, lower restaurant commissions and cheaper, slower batched delivery. It runs on Swiggy's existing logistics and was live in 50 cities by August 2026. Management says 2 out of 3 Toing users are new or dormant to Swiggy, and that users of both apps order 25% more often. It still calls Toing an experiment and has asked for another quarter or two before deciding whether to scale it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About September 2025; the August 2026 presentation calls it '10 months post-launch' and the October 2026 call describes the business as four quarters old.",
+    "numbers": {
+     "revenue_cr": 500,
+     "revenue_period": "annualised run-rate as put by an analyst on the Q2 FY27 call (October 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Lift overall food marketplace growth from 18-20% to 25-30% a year; investments to stay 'range bound' in the short term while revenue grows; food delivery aims for about ₹5,000 crore Adjusted EBITDA by FY31.",
+     "market": "The presentation says about 70% of users transact less than once a month, and that an affordability unlock can add 5-7 percentage points of growth and 30-40% additional category."
+    },
+    "numbers_note": "The ₹500 crore revenue (INR 5 billion) and roughly ₹400 crore annualised loss (INR 4 billion) are an analyst's figures on the T1 call. Management did not dispute them and agreed with the 'template' of flat losses and rising revenue, but it disclosed no Toing figures itself. Toing is reported inside Platform Innovations, not in food delivery GOV.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The analyst's ₹500 crore annualised revenue is about 1.9% of the ₹26,914 crore trailing sales. Management expects Toing revenue to keep growing and to add 5-7 points to food growth (25-30% against 18-20%), which would take it somewhat above 2% in three years. Company sales are themselves growing over 35%, and no Toing revenue target is stated.",
+    "earnings_effect": "Loss-making investment phase. Spending is mostly discretionary user-acquisition marketing with very low fixed cost, and some early cities are unit-economics positive for repeat users. Management expects losses to stay range bound while revenue scales. Revenue per order is structurally lower than on the main app.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It looks like it's making annualized loss of about INR4 billion, revenue of INR5 billion."
+     },
+     {
+      "doc": "T1",
+      "quote": "On Toing, 2 out of 3 users that we're seeing are new to platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "Of course, there's an investment needed to create a business of this size and to push the growth rates from, let's say, 18-20%, which was envisaged earlier to 25-30% what we have seen."
+     }
+    ],
+    "watch": "Steady-state profitability at small basket sizes is unproven, a third of users overlap with the main app, and new rivals such as Rapido are entering the same value segment."
+   },
+   {
+    "name": "Instamart differentiated assortment – Noice and Nectr own brands and 'Switch to Better' exclusive brand tie-ups",
+    "kind": "product",
+    "what": "Instamart is repositioning from price and speed to 'better' products. It has its own brands (Noice in packaged food such as bread and eggs, Nectr in fruit and vegetables) and exclusive products or prices co-created with about 400 brands, for example high-protein atta with Aashirvaad. One in 8 Instamart orders now contains Noice, and nearly 20% of orders include differentiated assortment. Management says these orders bring higher retention, and the August presentation credits 'Switch' products with 43-59% of recent growth in the atta, edible oil and toy car categories.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The August 2026 presentation says Noice was delivered 'last year'. The differentiation strategy was set out on the May 2026 call, and the 'Switch to Better' campaign was live by July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "M1 retention of 65%+ (61% in July 2026), 30-35% habituated users and a 1.2-1.4x repeat rate; Noice to scale its product range to 500+ (headline quoted in F032).",
+     "market": "Quick commerce is expected to grow at 40-45% a year to US$65-70 billion by 2030 (P1)."
+    },
+    "numbers_note": "Only order-share figures are given (1 in 8 orders for Noice, nearly 20% for all differentiated assortment). No revenue or GOV value is disclosed. An analyst noted that only 2-3 items in such an order are Noice.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the share of orders that include these products (12.5% to nearly 20% of Instamart orders) but not their value, so they cannot be sized against the ₹26,914 crore of company sales.",
+    "earnings_effect": "Management says own brands carry significantly higher gross margins and are margin positive, and that differentiated products raise retention and so help the path to Adjusted EBITDA breakeven. In Q2 FY27, however, quick commerce losses widened as margin gains were reinvested in growth.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "1 in 8 orders today is of Noice, and that gives us a much higher retention."
+     },
+     {
+      "doc": "T1",
+      "quote": "Nearly 20% of our orders today are on differentiated assortment."
+     },
+     {
+      "doc": "T2",
+      "quote": "So our private brand strategy is not value-driven, it is more experience-driven, and therefore, you should expect higher margins as that scales."
+     }
+    ],
+    "watch": "Instamart's NOV per store is about 50% below Blinkit's and its monetisation lags, in a market of seven players; whether a differentiated range closes that gap and delivers EBITDA breakeven is unproven."
+   },
+   {
+    "name": "Instamart move to an inventory model",
+    "kind": "business_line",
+    "what": "On the October 2026 call management confirmed that Instamart will begin moving from a marketplace to an inventory model in the middle of the October-December 2026 quarter, completing over two to three quarters. The documents do not explain the mechanics or the financial effect. Separately, the company is working to qualify as an Indian Owned and Controlled Company; aggregate foreign investment was about 49.76% in July 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Process to start mid Q3 FY27 (October-December 2026), with full transition over the next two to three quarters.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fully transition over the next two to three quarters.",
+     "market": null
+    },
+    "numbers_note": "No figures are given for the effect on revenue, margin or working capital.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the timing; they give no figure for how reported sales or margins change under the inventory model.",
+    "earnings_effect": "Not stated; management confirmed only that the guided 100 basis point Adjusted EBITDA improvement for the current quarter includes no benefit from it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we will start the process in the middle of current quarter, and it is expected to fully transition over the next two to three quarters."
+     },
+     {
+      "doc": "F020",
+      "quote": "stands at approximately 49.76% of the total paid-up equity share capital of the Company on a fully diluted basis, as per data available from the designated depository."
+     }
+    ],
+    "watch": "The size and direction of the effect on margins and working capital is not disclosed, and the shareholder resolution tied to the ownership framework fell short of the 75% needed in May 2026."
+   },
+   {
+    "name": "Out-of-home consumption (Dineout, Scenes, Steal Deals, Digital Menu)",
+    "kind": "business_line",
+    "what": "Dineout, acquired in 2022, lets users book and pay at restaurants; Swiggy has added events (Scenes), fixed-price 'Steal Deals', a scan-and-order digital menu and food media. FY26 was called a breakout year: GOV of ₹4,645 crore, up 50.6%, with the first full year of positive Adjusted EBITDA. It operates in 75 cities with 52,000+ restaurant partners.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired in 2022; profitable since Q4 FY25; FY26 described as the breakout year.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "GOV of ₹13,000-15,000 crore by FY29 and ₹20,000-25,000 crore by FY31; Adjusted EBITDA of ₹450-600 crore by FY29 and ₹900-1,000 crore by FY31 (described as internal targets, not guidance).",
+     "market": "US$30 billion+ TAM; organised food services of US$32 billion, 98.7% untouched."
+    },
+    "numbers_note": "The ₹4,645 crore and the 50.6% growth are FY26 gross order value, not revenue; segment revenue is not given. Q1 FY27 GOV was ₹1,529 crore, up 45%, about 8% of consumer GOV.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Targets are in GOV (₹13,000-15,000 crore by FY29) and the documents do not state the revenue earned on that GOV, so its share of reported sales cannot be computed.",
+    "earnings_effect": "Already profitable, with Adjusted EBITDA of 0.6% of GOV in FY26 and 0.9% in Q1 FY27; management targets up to ₹1,000 crore of Adjusted EBITDA by FY31, about a tenth of the group's ₹10,000 crore ambition.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Breakout year for OOH business led by Dineout – high growth and full year of profitability"
+     },
+     {
+      "doc": "P1",
+      "quote": "Dineout to deliver INR 1,000 Cr Adj EBITDA by FY31"
+     }
+    ],
+    "watch": "The plan assumes growth two to three times faster than the market for five years and a large rise in margin from under 1% of GOV."
+   },
+   {
+    "name": "New food delivery formats – Bolt 10-minute delivery and 99 Store",
+    "kind": "product",
+    "what": "Within the core food app Swiggy added Bolt (10-minute delivery, 700+ cities) and the 99 Store (affordable meals, 500+ cities), alongside EatRight, DeskEats and Food on Train. By Q2 FY26 Bolt was more than 1 in 10 food orders and the 99 Store a high single-digit share. They are part of the core food business, which management guides to 18-20% growth and a 5% of GOV margin.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Not dated in the documents; both were live at the scale above by Q2 FY26 (November 2025 presentation).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Core food delivery GOV growth of 18-20% a year and a steady-state Adjusted EBITDA margin of 5% of GOV.",
+     "market": null
+    },
+    "numbers_note": "Shares are of food delivery orders, not of company sales; no separate revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only order shares within food delivery (over 1 in 10 for Bolt, high single digit for 99 Store) and no revenue for these formats.",
+    "earnings_effect": "Not stated separately; they are included in food delivery, whose Adjusted EBITDA margin rose from 2.4% to 3.1% of GOV between Q1 FY26 and Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "10-min food delivery | 700+ cities | 1 in 10 orders"
+     },
+     {
+      "doc": "T3",
+      "quote": "Everything that you read about, which is Bolt, 99 store, EatRight, those are all included in our core Food Delivery platform financials."
+     }
+    ],
+    "watch": "These are features of the existing business rather than a new revenue stream, and affordability on the main app overlaps with Toing."
+   },
+   {
+    "name": "Pyng – AI-driven services marketplace",
+    "kind": "business_line",
+    "what": "Pyng is a standalone app connecting users to verified service professionals, incubated in Platform Innovations. It appears only in the November 2025 presentation, with no numbers. The sister experiment Snacc was shut in early 2026 for low scalability.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Shown as an incubated offering in the November 2025 presentation; no start date given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for Pyng.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, users or targets for Pyng.",
+    "earnings_effect": "Not stated; Platform Innovations as a whole is loss-making (Adjusted EBITDA of -₹46 crore in Q2 FY26).",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Standalone AI-driven platform which connects users to verified service professionals over 100 specializations"
+     }
+    ],
+    "watch": "No 2026 call or presentation mentions Pyng, so its current status is unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-05",
+    "kind": "partnership",
+    "with": "SIDBI, Axis Bank and InCred",
+    "what": "A financing programme for the small food makers that supply Instamart's Noice brand; the lenders fund the loans and carry the credit risk, not Swiggy.",
+    "opens": "Helps Noice enlarge its supplier base and product range without using Swiggy's balance sheet.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "We wish to clarify that the financing programme mentioned in the communication is being facilitated in partnership with financial institutions including SIDBI, Axis Bank and InCred."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "About 400 consumer brands (including Aashirvaad, Saffola, Right Shift, Indicwisdom, Majorette)",
+    "what": "Co-created products and exclusive items or prices under Instamart's 'Switch to Better' proposition.",
+    "opens": "A differentiated range that rivals do not carry, aimed at higher retention and better monetisation from brands.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "We have partnered with ~400 Brands to make better products accessible across categories"
+   },
+   {
+    "date": "2026-07-15",
+    "kind": "partnership",
+    "with": "HPCL",
+    "what": "A news report, on which the exchange sought clarification, said Instamart tied up with HPCL for on-demand LPG cylinder delivery; the company's reply is not reproduced in the documents.",
+    "opens": "A new product category (cooking gas cylinders) on quick commerce, if confirmed.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Instamart ties up with HPCL to launch India?s first on-demand LPG cylinder delivery on quick commerce"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Quick commerce is a seven-player market with heavy discounting, and management does not expect competitive intensity to ease soon.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "While the competition intensity remains high, I think as a platform, we have made various steps towards getting better customer experience in the market."
+   },
+   {
+    "condition": "New value-focused entrants in food delivery (Rapido is live, and analysts cite Flipkart Minutes and zero-commission models).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Competition has begun, but we're able to respond pretty strongly both from the Swiggy asset platform as well as the Toing asset."
+   },
+   {
+    "condition": "Quick commerce demand is expected to keep growing very fast as shoppers move from unorganised retail.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "QC is expected to grow at 40-45% CAGR over next 4-5 years to reach 65-70B$ in size"
+   },
+   {
+    "condition": "Food delivery is under-penetrated and affordability is the main barrier; cheaper offerings could lift category growth above the roughly 20% baseline.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Baseline category growth to be ~20% YoY, cracking affordability can turbocharge it"
+   },
+   {
+    "condition": "New labour codes, including the Code on Social Security, extend social security to gig and platform workers; management expects any cost to be small and passed through.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F001",
+    "quote": "The Government of India has addressed a long-standing need to unify, simplify, and modernise the country’s social-security landscape through the consolidation of 29 central labour laws into four Labour Codes."
+   }
+  ],
+  "summary": "Two things are genuinely new at Swiggy: Toing, a separate low-price food delivery app launched around September 2025, and Instamart's shift to a differentiated range built on its own Noice and Nectr brands and exclusive tie-ups with about 400 brands. Toing is live in 50 cities; an analyst put it at roughly ₹500 crore of annualised revenue and ₹400 crore of annualised loss, which is about 2% of company sales, and management hopes it lifts food growth from 18-20% to 25-30% a year. Noice is in 1 of every 8 Instamart orders and differentiated products in nearly 20%, but no value is disclosed, so its share of sales cannot be sized. The out-of-home business (Dineout) is older but only now scaling, with FY26 GOV of ₹4,645 crore up 50.6% and a target of up to ₹1,000 crore Adjusted EBITDA by FY31; Instamart also begins moving to an inventory model in late 2026 with no stated financial effect. On earnings, Toing is a loss-making investment that management says will stay range bound, own brands are said to carry higher margins, and the group aims for ₹10,000 crore of Adjusted EBITDA by FY31 against a -10% operating margin today. What changed over the year: Instamart reached contribution breakeven in Q1 FY27 and then chose to give back up to 100 basis points to restart growth, and Toing moved from 'too early' in May to 'another quarter or two' in October. Still unproven are Toing's steady-state economics, Instamart's path to EBITDA breakeven against stronger rivals, and the effect of a reported Instamart exit from 10 cities in December 2026, on which the company's reply is not in the documents; the company also raised ₹10,000 crore in a December 2025 share placement and sold Lynks Logistics in October 2026.",
+  "nothing_new_because": null
+ }
+}

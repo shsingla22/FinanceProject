@@ -1,0 +1,1198 @@
+{
+ "symbol": "FEDERALBNK",
+ "stamp": "c4833bf1c7f1776ab04214870dabdf8d",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:59:23",
+ "usage": {
+  "input": 110697,
+  "output": 11844,
+  "seconds": 108
+ },
+ "cost_usd": 1.359336,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 31552.0,
+   "sales_prev_ttm_cr": 28740.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 8383.0,
+   "sales_growth_latest_quarter": 0.1617239467849223,
+   "opm_pct": 7.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 138
+  },
+  "left_out": [
+   "the end of P2 (it runs to 60,483 characters)",
+   "2 older presentations of the year",
+   "the letters of 1 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106820672",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706864",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610221",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106505870",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106819973",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-08",
+    "title": "Investor presentation",
+    "doc_id": "106775198",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Acquisition of additional 4% stake in Ageas Federal Life Insurance Company Limited",
+    "doc_id": "106438050",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106446829",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106452691",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106457983",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106462990",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106467743",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106473654",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106480096",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106481662",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-04",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106487069",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Intimation of change in logo of the Bank",
+    "doc_id": "106489396",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Press Release — a press release dated January 06, 2026, titled \"New Logo of the Bank\".",
+    "doc_id": "106489397",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-11",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106494046",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Retirement of Mr. A P Hota, Part Time Chairman & Independent Director of the Bank",
+    "doc_id": "106497439",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — Intimation on conversion of Statutory Auditor s Firm into an LLP - Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106498302",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — The Federal Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498863",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter ended December 31, 2025\".",
+    "doc_id": "106498878",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — the Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106500602",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106507611",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — the Approval granted by Reserve Bank of India (RBI) to SBI Mutual Fund for acquiring aggregate holding of up to 9.99% of the paid-up share capital or voting rights of the Bank",
+    "doc_id": "106514628",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106515242",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Approval granted by Reserve Bank of India to Asia II Topco XIII Pte. Ltd. for acquiring aggregate holding of up to 9.99% of the paid-up share capital or voting rights of the Bank.",
+    "doc_id": "106522413",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-08",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106525527",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — the Approval granted by Reserve Bank of India (RBI) to ICICI Prudential Asset Management Company Limited along with group entities of ICICI Bank Limited for acquiring aggregate holding of up to 9.95% of the paidup share capital or voting rights of the Bank",
+    "doc_id": "106530325",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — Allotment of warrants of the Federal Bank Limited to Asia II Topco XIII Pte. Ltd. on a preferential basis",
+    "doc_id": "106536523",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106540273",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106542216",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Product launch — Product launch",
+    "doc_id": "106543794",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Intimation on ESG Ratings",
+    "doc_id": "106545672",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106547534",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106552654",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Product launch — Product launch",
+    "doc_id": "106557202",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106557834",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106563577",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106568960",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106571037",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. '.",
+    "doc_id": "106572775",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Intimation of Re-appointment of Mr. Harsh Dugar as the Executive Director on the Board of the Bank",
+    "doc_id": "106574998",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106588023",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106594165",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106601157",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — The Federal Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106603977",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Press Release on Audited Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106603995",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Appointment of Mr Manikandan M as Chief Financial Officer of the company w.e.f. May 01, 2026.",
+    "doc_id": "106604194",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI LODR Regulations 2015",
+    "doc_id": "106605181",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106607834",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR Regulations 2015",
+    "doc_id": "106608006",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Approval granted by Reserve Bank of India (RBI) to Kotak Mahindra Bank Limited for acquiring aggregate holding of up to 9.99% of the paid-up share capital or voting rights of the Bank.",
+    "doc_id": "106612590",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106616159",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106627042",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — RBI Approval - Appointment of Mr. Elias George(DIN:00204510) as the Part Time Chairman of The Federal Bank Limited ( the Bank )",
+    "doc_id": "106637627",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "General Updates — : Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106638306",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106650413",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106659051",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Product launch — Product launch",
+    "doc_id": "106661375",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106664904",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106672154",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106680904",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106686998",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Press Release of credit rating by S&P Global Ratings\".",
+    "doc_id": "106692580",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106694861",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — The Federal Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106701331",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Press Release on Unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106701370",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 17, 2026.",
+    "doc_id": "106701544",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106701589",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106702820",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106711193",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106718148",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106721513",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106736816",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-16",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106746332",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR Regulations 2015",
+    "doc_id": "106752861",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 21, 2026.",
+    "doc_id": "106752886",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106753615",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Clarification under Regulation 30(11) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) on news item appearing in Mainstream Media",
+    "doc_id": "106755515",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-30",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106761808",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106774195",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106779833",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 17, 2026.",
+    "doc_id": "106783161",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — establishment of US$ 500 million medium term note programme ( MTN Programme )",
+    "doc_id": "106785180",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106785344",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "News Verification — The Exchange has sought clarification from The Federal Bank Limited with respect to recent news item captioned Exclusive Federal Bank-Jana SFB deal in final stages, may be announced soon. The response from the Company is awaited.",
+    "doc_id": "106793730",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "News Verification — The Exchange has sought clarification from The Federal Bank Limited with respect to recent news item captioned Exclusive Federal Bank-Jana SFB deal in final stages, may be announced soon. The response from the Company is attached.",
+    "doc_id": "106794534",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-27",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Scheme",
+    "doc_id": "106796300",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Intimation of Appointment of Mr. Virat Sunil Diwanji as Executive Director on the Board of the Bank",
+    "doc_id": "106799174",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Retirement of Independent Director",
+    "doc_id": "106803484",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Product launch — Product launch",
+    "doc_id": "106810352",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106811957",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Appointment — Appointment of Mr Rajesh Varrier as Independent Director of the company w.e.f. October 16, 2026.",
+    "doc_id": "106819747",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — The Federal Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106819942",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Press Release on Unaudited Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106819980",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106820190",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "News Verification — The Exchange has sought clarification from The Federal Bank Limited with respect to recent news item captioned Federal Bank not in active acquisition talks, but open to deals: ED Harsh Dugar ET Now Exclusive. The response from the Company is awaited.",
+    "doc_id": "106821806",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "News Verification — The Exchange has sought clarification from The Federal Bank Limited with respect to recent news item captioned Federal Bank not in active acquisition talks, but open to deals: ED Harsh Dugar ET Now Exclusive. The response from the Company is attached.",
+    "doc_id": "106821918",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-25",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106827861",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106847046",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106856259",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106859524",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106865208",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106870716",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106877091",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106881638",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — Intimation on receipt of approval from Reserve Bank of India for exercising the call option of Tier 2 Bonds issued by The Federal Bank Limited",
+    "doc_id": "106886454",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Allotment of Equity Shares on exercise of Stock options pursuant to Employee Stock Option Schemes",
+    "doc_id": "106887904",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Federal Bank is a private-sector bank that takes deposits and lends to retail, small-business, commercial and corporate customers across India, with a large non-resident (NRI) deposit and remittance franchise. At 30 September 2026 net customer assets were ₹3,00,875 crore (retail book 54%, corporate 35%, commercial 11%; gold loans alone 15%) and deposits were ₹3,42,694 crore, with a CASA ratio of 32.04%. Q2 FY27 net interest income was ₹3,153 crore, fee income ₹1,168 crore and net profit ₹1,386 crore. Group companies are Fedbank Financial Services (60.64% subsidiary, a gold-loan and mortgage NBFC with AUM of ₹22,035 crore), Ageas Federal Life Insurance (30% associate) and FedServ (100% operations subsidiary).",
+  "new": [
+   {
+    "name": "Acquisition of Standard Chartered's India retail credit card portfolio, and the wider credit card push",
+    "kind": "acquisition",
+    "what": "On 4 May 2026 the bank signed a deed of assignment to buy a select portfolio of retail credit cards from Standard Chartered Bank, India. Cards are one of three fee drivers management names, and the bank describes the purchase as scaling the cards franchise inorganically. The bank's own card book was ₹4,801 crore at September 2026, up 28% year on year, with 3.67 lakh cards issued in the quarter. The size and price of the bought portfolio are not disclosed in these documents.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Board approval 30 April 2026; deed of assignment executed 4 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 28% is year-on-year growth in the credit card loan book (₹3,743 crore to ₹4,801 crore, September 2025 to September 2026), not revenue. The documents do not say whether the Standard Chartered portfolio is already in this figure, nor give its size or price.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Cards are ₹4,801 crore of ₹3,00,875 crore net customer assets (1.6%). The June 2026 deck says high and very-high-yield assets (cards, personal loans, microfinance) are 4.4% of advances but earn 7.8% of interest income, and cards are roughly 38% of that group, so on my arithmetic about 3% of interest income before card fees and the bought portfolio.",
+    "earnings_effect": "The bank classes cards as high yielding and as a fee driver, so they lift yield and fee income; cards are unsecured, and growth so far is more from transactors than revolvers, which limits the interest earned. The cost of the acquisition is not stated.",
+    "evidence": [
+     {
+      "doc": "F047",
+      "quote": "whereby the Bank would acquire a select portfolio of retail credit cards from SCB India"
+     },
+     {
+      "doc": "P2",
+      "quote": "Acquisition of Standard Chartered's India credit card portfolio scales the cards franchise inorganically, enhancing retail reach and fee income."
+     },
+     {
+      "doc": "T3",
+      "quote": "In cards, we are growing fairly at a good clip, and I think we will continue to build that, and that journey is just about begun."
+     }
+    ],
+    "watch": "The size, price, completion date and credit quality of the acquired portfolio are not disclosed, and unsecured card lending carries higher credit cost than the bank's mostly secured book."
+   },
+   {
+    "name": "FedWealth, the wealth management business",
+    "kind": "business_line",
+    "what": "The bank launched wealth management as a dedicated business vertical in the March 2026 quarter, with an in-house platform and relationship managers aimed at mass-affluent, NRI and business-owner customers. FY26 wealth assets under management were ₹7,887 crore with 58,000 active customers and wealth fee income of ₹35 crore. Management calls it one of three fee drivers but says the journey has barely begun.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q4 FY26 (January to March 2026)",
+    "numbers": {
+     "revenue_cr": 35,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 0.1,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is wealth fee income for FY26 from the September 2026 deck; the share is my arithmetic, ₹35 crore against the ₹31,552 crore trailing sales figure supplied. Assets under management were ₹7,887 crore, up 16%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Wealth fee income was ₹35 crore in FY26 against trailing sales of ₹31,552 crore, about 0.1%. Even growing many times over at the stated 32% rate or faster, it stays well under 2% of sales in three years.",
+    "earnings_effect": "It is fee income that uses little capital, so it adds to the fee-to-assets ratio and return on assets; the documents give no profit or cost figure for it.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During the quarter, we also launched our wealth management business."
+     },
+     {
+      "doc": "T3",
+      "quote": "Wealth is journey has just not even begun. I mean I would say we are just a few months into that business."
+     },
+     {
+      "doc": "P2",
+      "quote": "FedWealth, launched in FY26 as a dedicated business vertical, combines an in-house wealth platform with enhanced RM coverage and improving customer analytics"
+     }
+    ],
+    "watch": "It is tiny today, and the documents give no target, so its contribution rests on execution that has not yet been shown."
+   },
+   {
+    "name": "Gold loans becoming a large, fast-growing part of the book",
+    "kind": "product",
+    "what": "Gold loans are an old product, but they are now the fastest-growing large segment. The book reached ₹44,242 crore at September 2026, up 37% year on year and 7% in the quarter, and is 15% of net customer assets. Management has set no ceiling and says it will re-evaluate if the share nears 20%.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Long-standing product; growth of 26% in FY26 and 37% year on year by September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 37,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No ceiling set; management will re-evaluate if gold loans go closer to 20% of the book",
+     "market": null
+    },
+    "numbers_note": "The 37% is year-on-year growth in the gold loan book (₹32,264 crore to ₹44,242 crore). The documents give no interest income figure for gold loans.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Gold loans are ₹44,242 crore of ₹3,00,875 crore net customer assets (14.7%) and are growing at 37% against 20% for the whole book. The bank classes them as medium yielding, so their share of interest income should be at least their share of assets, with management's review point at about 20% of the book.",
+    "earnings_effect": "The bank classes gold loans as medium yielding against a book that is half low yielding, so growth here supports yield and margin; the loans are secured, with portfolio loan-to-value stated as below 54% in April 2026.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our gold loan portfolio delivered a robust performance once again, growing 26% Y-o-Y and 9% Q-o-Q."
+     },
+     {
+      "doc": "T3",
+      "quote": "See, currently, Mahesh, the gold loan portfolio is around a little less than 14%, and we haven't set the kind of any outer limit, but its will within our risk appetite, and we will take a call."
+     },
+     {
+      "doc": "P1",
+      "quote": "Gold loans grew at 7% QoQ"
+     }
+    ],
+    "watch": "Growth depends partly on gold prices, which management described as volatile, and the bank has already had to shrink one sub-segment to meet new regulations."
+   },
+   {
+    "name": "FCNR deposit special window and the FCNR Max deposit scheme",
+    "kind": "product",
+    "what": "On 11 June 2026 the bank launched a new foreign-currency deposit variant for NRIs, FCNR Max. By September 2026 it had mobilised ₹14,922 crore of FCNR deposits during what the presentation calls a special window, and had lent ₹9,438 crore against FCNR deposits. This explains much of the quarter's jump: NRE deposits rose 14% and the retail loan segment 15% in one quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FCNR Max launched 11 June 2026; special-window deposits appear in the September 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 14,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 14% is quarter-on-quarter growth in NRE deposits (₹95,710 crore to ₹1,09,162 crore). ₹14,922 crore is deposits raised and ₹9,438 crore is loans against those deposits; both are balance sheet amounts, not revenue. The documents do not explain the terms of the special window.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹9,438 crore of loans against FCNR deposits is 3.1% of net customer assets, but the documents give neither the yield on these loans nor the cost of the deposits, nor whether the window continues.",
+    "earnings_effect": "Not stated. These deposits and the loans against them inflate the September quarter's deposit and retail loan growth, so underlying growth is lower than the headline.",
+    "evidence": [
+     {
+      "doc": "F055",
+      "quote": "we are delighted to announce that the Federal Bank has launched the new variant of FCNR (B) deposit FCNR Max Deposit Scheme."
+     },
+     {
+      "doc": "P1",
+      "quote": "Includes FCNR deposit of ₹14,922 crs mobilized during special window."
+     },
+     {
+      "doc": "P1",
+      "quote": "Includes loans of ₹9,438 crs against FCNR deposits"
+     }
+    ],
+    "watch": "A special window is by nature temporary, so these deposits and the matching loans may not recur or may run off at maturity, and their profitability is not disclosed."
+   },
+   {
+    "name": "Fed DigiTrade digital trade finance platform",
+    "kind": "product",
+    "what": "The bank has introduced a self-service digital platform for import and export customers to start, track and manage trade finance transactions, alongside a partnership with BLUNO for digital trade finance. Management names trade and forex as one of three fee drivers where it believes it can do more. Client forex and derivatives income was ₹104 crore in Q2 FY27, up 26% year on year.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Shown as introduced in the Q2 FY27 presentation (October 2026)",
+    "numbers": {
+     "revenue_cr": 104,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 1.2,
+     "growth_pct": 26,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The revenue is the bank's whole client forex and derivatives fee line for the quarter, not revenue from the new platform, which is not disclosed. The share is my arithmetic against latest-quarter sales of ₹8,383 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Client forex and derivatives income of ₹104 crore a quarter is about 1.2% of quarterly sales of ₹8,383 crore, and the platform is only one channel within that line.",
+    "earnings_effect": "It is fee income from existing corporate and business customers, which management says is easier to grow in corporate banking than in retail; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Fed DigiTrade is designed to digitize the end-to-end trade finance journey, enabling customers to seamlessly initiate, track, and manage their trade finance transactions through a secure self-service platform."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are seeing some traction in trade and forex, but we can do more."
+     }
+    ],
+    "watch": "No customer or volume numbers are given for the platform, and forex income was volatile across quarters (₹36 crore to ₹104 crore)."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-16",
+    "kind": "partnership",
+    "with": "Asia II Topco XIII Pte. Ltd. (a Blackstone affiliate)",
+    "what": "Preferential allotment of 27.29 crore warrants at ₹227 each, about ₹6,197 crore in all. A quarter (about ₹1,549 crore) was paid upfront and the rest is due on conversion within 18 months.",
+    "opens": "Growth capital and a marquee shareholder who could hold up to 9.99% and nominate one non-executive director on full conversion.",
+    "value_cr": 6197,
+    "doc": "P2",
+    "quote": "Shareholders approved (99.95% support) a ₹6,197 Cr strategic investment by Blackstone affiliate Asia II Topco XIII for up to a 9.99% stake - CCI-cleared - alongside IFC (World Bank Group), a shareholder since FY22."
+   },
+   {
+    "date": "2026-05-04",
+    "kind": "acquisition",
+    "with": "Standard Chartered Bank, India",
+    "what": "Deed of assignment to acquire a select portfolio of retail credit cards.",
+    "opens": "A larger credit card customer base and fee pool bought in one step; the value is not disclosed.",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "whereby the Bank would acquire a select portfolio of retail credit cards from SCB India"
+   },
+   {
+    "date": "2025-11-11",
+    "kind": "acquisition",
+    "with": "Ageas Federal Life Insurance Company Limited",
+    "what": "Filing on acquiring a further 4% stake in the life insurance associate; only the headline is available, and the September 2026 presentation still shows the stake at 30%.",
+    "opens": "A slightly larger share of the life insurance joint venture's profit; the value is not stated.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Acquisition of additional 4% stake in Ageas Federal Life Insurance Company Limited"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "BLUNO",
+    "what": "Partnership for digital trade finance, listed among the quarter's initiatives.",
+    "opens": "A fully digital trade finance channel for customers.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Digital Trade Finance Enablement Simplifying trade finance through a fully digital platform."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The RBI cut the repo rate by 125 basis points through 2025 and held it at 5.25%; loan yields fell first, and deposits are still repricing lower, which is now helping the bank's margin (3.32% in Q2 FY27 against 3.06% a year earlier).",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "On the policy side, RBI held the repo rates at 5.25%, following 125 basis points of easing through calendar 2025."
+   },
+   {
+    "condition": "Banks are moving to expected credit loss (ECL) provisioning; the bank set aside a floating provision from a one-time tax refund gain as a buffer but had not sized the full impact at the April 2026 call.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "The floating NPA provision created in Q4 FY2026 as an ECL transition buffer, over and above standard asset provisions, with provisioning built ahead of the regime change to partly mitigate the expected ECL impact."
+   },
+   {
+    "condition": "Aggressive pricing of home loans across the industry, which has made the bank hold its housing book flat; housing is its largest retail product.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We don't see any sense in pushing the pedal on that."
+   },
+   {
+    "condition": "The West Asia conflict since late February 2026: a risk to the Gulf-based NRI customers behind about 30% of the bank's deposits, though remittances were still elevated in April 2026 and management kept its credit cost guidance at 50 to 60 basis points.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The principal macro risk to flag is obviously the West Asia conflict, which escalated late in the quarter, 28 February onwards and introduced volatility into global energy markets."
+   },
+   {
+    "condition": "Strong credit growth across the Indian banking system, as stated in the bank's September 2026 investor deck.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Running at approximately 19% YoY across the Indian banking system, well ahead of nominal GDP growth"
+   }
+  ],
+  "summary": "Little at Federal Bank is new in the sense of a business it was not in; what is new is a set of adjacent moves on top of a strategy of shifting towards cheaper deposits, higher-yield loans and more fees. The largest fast-growing piece is gold loans: ₹44,242 crore, 15% of customer assets, up 37% year on year. The genuinely new steps are the May 2026 purchase of Standard Chartered's India retail card portfolio (the bank's own card book is ₹4,801 crore, up 28%), the wealth business launched in early 2026 (₹35 crore of FY26 fees, about 0.1% of sales) and a digital trade finance platform; apart from gold, each is under about 5% of sales even three years out. The September 2026 quarter was also lifted by ₹14,922 crore of FCNR deposits raised in a special window and ₹9,438 crore of loans against them, so headline deposit and retail loan growth overstates the underlying pace. On earnings, the mix shift and fees are showing: Q2 FY27 fee income rose 32% to ₹1,168 crore, margin was 3.32% and net profit a record ₹1,386 crore. Blackstone's ₹6,197 crore warrant investment (a quarter paid so far), a first S&P rating of BBB- and a US$500 million note programme add capital and funding rather than sales. Unproven are the size and quality of the acquired card portfolio, whether the FCNR money stays, the ECL provisioning impact, and the reported Jana Small Finance Bank deal, on which the bank said there was nothing to disclose. The October and July 2026 call transcripts were filed only as cover letters, so management commentary here comes from the April 2026 call and the presentations.",
+  "nothing_new_because": null
+ }
+}

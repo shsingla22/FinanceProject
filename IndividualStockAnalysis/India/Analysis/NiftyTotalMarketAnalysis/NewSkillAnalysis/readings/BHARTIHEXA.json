@@ -1,0 +1,507 @@
+{
+ "symbol": "BHARTIHEXA",
+ "stamp": "1f21d11d0912f2df96765dfd97d9e23f",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:01:41",
+ "usage": {
+  "input": 141159,
+  "output": 6463,
+  "seconds": 61
+ },
+ "cost_usd": 1.3877920000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9866.0,
+   "sales_prev_ttm_cr": 9120.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2582.0,
+   "sales_growth_latest_quarter": 0.1143720328010358,
+   "opm_pct": 53.0,
+   "industry": "Telecom - Cellular & Fixed line services",
+   "broad_industry": "Telecom - Services",
+   "market_value_rank": 149
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857059",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735054",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632388",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534531",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437365",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Change in Management — change in CFO",
+    "doc_id": "106471570",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Outcome of Board Meeting — Board meeting held on December 18, 2025.",
+    "doc_id": "106471573",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Change in Management — change in CFO",
+    "doc_id": "106471713",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106474220",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — 'Intimation Under Regulation 30(5) Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106497975",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026, the audited financial results for the third quarter and nine months ended December 31, 2025.",
+    "doc_id": "106521642",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release w.r.t. financials results for third quarter and nine months ended December 31, 2025.\".",
+    "doc_id": "106521662",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Quarterly Report w.r.t. Financial Results for the third quarter and nine months ended December 31, 2025.",
+    "doc_id": "106521676",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Bharti Hexacom Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521800",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Cessation — Cessation of Mr Vinod Bhattar as Senior Management of the company w.e.f. March 12, 2026.",
+    "doc_id": "106529202",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106530309",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106538999",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Appointment — Appointment of Ms. Priyanka Jain as Circle Head - Commercial, North East Circle (NESA) of the company w.e.f. March 13, 2026.",
+    "doc_id": "106539309",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106572885",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Resignation — Resignation of Mr. Kanwaljit Singh Cheema as Non- Executive Independent Director of the company w.e.f. April 23, 2026.",
+    "doc_id": "106598536",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106598579",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106598586",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106598600",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Bharti Hexacom Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620613",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026.",
+    "doc_id": "106620629",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Quarterly Reports",
+    "doc_id": "106620646",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Bharti Hexacom Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620866",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Publication of Newspaper advertisements w.r.t. Audited Financial Results for the fourth quarter (Q4) and financial year ended March 31, 2026",
+    "doc_id": "106622214",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on Material Litigation.",
+    "doc_id": "106658707",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106702373",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106716666",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Bharti Hexacom Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026",
+    "doc_id": "106724114",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"financial results for first quarter (Q1) ended June 30, 2026\".",
+    "doc_id": "106724134",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Bharti Hexacom Limited has informed the Exchange regarding 'Quarterly Report w.r.t. Financial Results for first quarter (Q1) ended June 30, 2026'.'.",
+    "doc_id": "106724148",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — shifting of Corporate Office of Registrar and Share Transfer Agent of the Company.",
+    "doc_id": "106845998",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Bharti Hexacom Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847374",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 5, 2026, titled \"financial results for second quarter (Q2) and six months ended September 30, 2026.",
+    "doc_id": "106847400",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Quarterly Report w.r.t. Financial Results second quarter (Q2) and six months ended September 30, 2026.",
+    "doc_id": "106847428",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106847495",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106847510",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Publication of Newspaper Advertisements w.r.t Audited Financial Results for the second quarter (Q2) and six months ended September 30, 2026",
+    "doc_id": "106850006",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106850871",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106864684",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bharti Hexacom is the Bharti Airtel group company that sells mobile services in two telecom circles, Rajasthan and the North East. It had about 29 million mobile customers at an ARPU of ₹264 in the September 2026 quarter, with revenue of over ₹2,580 crore and an EBITDAaL margin of 48.6%. Mobile is the overwhelming part of sales; the second segment, homes and offices (fibre and fixed-wireless broadband with bundled IPTV), is described by management as a very small part of the business, and no revenue share is given. The parent's data centre, cloud, financial services and large-enterprise businesses are not part of Hexacom.",
+  "new": [
+   {
+    "name": "Home broadband (fibre plus fixed wireless access)",
+    "kind": "business_line",
+    "what": "Hexacom is building a home Wi-Fi business in Rajasthan and the North East, using 5G fixed wireless access (FWA) where fibre is hard to lay and fibre elsewhere. Homes and offices revenue grew 51% in FY2026 with a record 395,000 net additions. Growth has slowed since: net additions were 148,000 in the March 2026 quarter, 75,000 in June and 71,000 in September, after the group tightened customer-acquisition quality and pivoted towards fibre as FWA equipment became costlier. It matters because it is the only growth engine Hexacom has beyond mobile.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Homes was only about 1% or 2% of the top line before FWA; record quarterly additions began in the September 2025 quarter (60,000, then the highest ever).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 51,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No numeric guidance; management said \"anywhere between 30% to 35% penetration of households should be something which we can easily aspire to\" and that customer additions will \"certainly claw back\".",
+     "market": "India is expected to reach about 100 million connected homes on 250 to 300 million households in about five years; management's guess is that 30% to 35% of households in Hexacom's two circles could be reached. Roughly 15 to 17 of the 400 key broadband cities are in its circles."
+    },
+    "numbers_note": "The 51% growth is for FY2026 (year to March 2026). Sequential revenue growth has since slowed to about 8% in the June 2026 quarter and about 3.7% in the September 2026 quarter. The documents give no rupee revenue for the segment.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "This is a judgement, not a stated figure: the documents give no segment revenue. Management said homes was about 1% or 2% of the top line before FWA, it grew 51% in FY2026, sequential growth has slowed to 3.7%, and in November 2026 it was still called a very small part of the business, against trailing sales of ₹9,866 crore.",
+    "earnings_effect": "Investment phase: segment EBIT is negative or immaterial and management gives no date for it to turn positive, though it says unit economics are the same as other players'. It adds capex and access charges, but is small enough not to disturb overall profitability.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The homes and office business saw stellar performance with 51% revenue growth and the highest ever net ads of 395,000."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our homes, offices, and other businesses continue to see strong momentum with net ads of 71,000, resulting in revenue growth of about 3.7% sequentially."
+     },
+     {
+      "doc": "T1",
+      "quote": "Well, if home broadband grows a little too fast, yes, but I would say home broadband is a very small part of the business."
+     }
+    ],
+    "watch": "Additions have halved from the March 2026 peak, FWA equipment has become much more expensive, fibre is hard to lay in these terrains, and the segment does not yet make a profit."
+   },
+   {
+    "name": "IPTV bundled with home broadband",
+    "kind": "product",
+    "what": "Hexacom launched IPTV (television over broadband) in Rajasthan and the North East in the December 2025 quarter, sold as a content bundle with home Wi-Fi. Management says adoption is strong but gives no customer or revenue numbers. It is not a separate segment; it sits inside homes and offices and is meant to raise stickiness and support the convergence strategy.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in the quarter ended December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for Hexacom's IPTV; it is reported inside home broadband and customers are not counted twice.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "IPTV is a bundle inside the homes segment, which management itself calls a very small part of the business, so its separate contribution to ₹9,866 crore of sales would be smaller still; the documents give no figure to size it.",
+    "earnings_effect": "It has raised depreciation because customer equipment is capitalised; the margin effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have launched IPTV services in Rajasthan and Northeast, which will amplify and align with our convergence strategy."
+     },
+     {
+      "doc": "T2",
+      "quote": "Also, the IPTV rollout has led to some increasing depreciation of Hexacom."
+     },
+     {
+      "doc": "T2",
+      "quote": "So based on whatever is bought, because there is no separate segment of digital TV in this Company, everything is bundled into home broadband but the customer is not counted twice."
+     }
+    ],
+    "watch": "There is no disclosed customer count or revenue, so the claim of strong adoption cannot be checked from the documents."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Price action in the September 2026 quarter: a prepaid intervention (the parent discontinued its ₹299 plan in August 2026) and a roughly ₹50 postpaid increase. This lifts ARPU but cost customers temporarily; Hexacom's mobile base fell in the quarter.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On the postpaid ARPU, yes, broadly, it is a Rs.50 increase, so barring a bit of ARPU, yes, certainly, there could be some access charges for the people who actually go on international roaming, but at ARPU level, yes, broadly, it should be a flow through."
+   },
+   {
+    "condition": "Flat industry pricing with unlimited 5G data at low price points caps ARPU as 5G adoption rises; management wants usage-based pricing but cannot move alone.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Well, yes, there is something else which is played out, which is the whole, eat as much as you can on 5G packs, that is the more adoption happens, that will clearly create a headwind."
+   },
+   {
+    "condition": "Higher memory and chipset prices have made fixed wireless access equipment much costlier, pushing the group towards fibre. This matters more for Hexacom because its terrain favours FWA.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "That has fundamentally changed in the last three to four months. The fixed wireless access has now become very much more expensive."
+   },
+   {
+    "condition": "Entry-level smartphone prices have risen, slowing feature-phone to smartphone upgrades, a key ARPU lever in Hexacom's less affluent circles.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The smartphone upgrade will see a bit of stress and hence, we might lag a little bit because that is a very strong indicator."
+   },
+   {
+    "condition": "Severe weather in the North East in the September 2026 quarter stopped customers recharging and hurt net additions and ARPU growth; management reports early signs of improvement.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But I think, compared to some others, the reason we are more negative is because of very adverse weather impacts primarily in Northeast, which impacted continuity very badly in the last quarter, and we are all aware of the unfortunate weather events that happened in that area."
+   }
+  ],
+  "summary": "Little at Bharti Hexacom is truly new: it remains a two-circle mobile operator whose sales grew to ₹9,866 crore over the last four quarters, mainly through ARPU (₹264) and the 2026 price actions. The one genuinely growing addition is home broadband, delivered by fixed wireless access and fibre, with IPTV bundled in since late 2025. Homes revenue grew 51% in FY2026, but management still calls it a very small part of the business, and quarterly additions have fallen from 148,000 to about 71,000 after an acquisition-quality clean-up and higher FWA equipment costs. On the documents it looks like a low-single-digit share of sales three years out, though no segment revenue is disclosed and that band is a judgement. The segment's EBIT is negative or immaterial with no stated date for profit, so near-term earnings still depend on mobile pricing and operating leverage. The parent's new bets (data centres, cloud, lending) are explicitly not available to Hexacom, and no orders, order book or partnerships of its own are disclosed. Unproven are whether home additions recover, whether fibre can be laid economically in its terrains, and whether the industry moves to usage-based pricing.",
+  "nothing_new_because": null
+ }
+}

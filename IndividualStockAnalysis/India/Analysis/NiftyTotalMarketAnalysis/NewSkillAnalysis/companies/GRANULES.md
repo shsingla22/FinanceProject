@@ -203,7 +203,7 @@ From the documents:
 - *call of 6 Nov 2026* — “The inspection concluded with a Form 483 containing eleven observations.”
 - *call of 28 Jan 2026* — “While we are seeing good growth, and that's what facilitated the growth in some of our regions this quarter, we do see some amount of price erosion also in paracetamol.”
 
-**Across the industry** (Pharmaceuticals): of the 9 other companies read, 78% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 18 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 

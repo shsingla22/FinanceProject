@@ -151,16 +151,18 @@ The year's larger orders, as the documents give them:
 
 | When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
 |---|---|---|---|---:|---:|---|
-| 26 Oct 2026 | Integrated motor controller for electric two-wheelers, from an existing Indian maker of ICE and EV two-wheelers; the slide shows ₹12,500 million added to the order book, with production from H1 FY28 … | Existing Indian two-wheeler OEM (not named) | — | — | — |  |
-| 26 Oct 2026 | Additional traction motor volumes on two existing electric two-wheeler programs under a revised purchase order; the slide shows ₹7,000 million added, with production from H2 FY27 (value read from … | Existing Indian OEM of two- and three-wheelers (not named) | — | — | — |  |
+| 26 Oct 2026 | Integrated motor controller for electric two-wheelers, from an existing Indian maker of ICE and EV two-wheelers; the slide shows ₹12,500 million added to the order book, with production from H1 FY28 … | Existing Indian two-wheeler OEM (not named) | ₹1,250 cr* | — | — |  |
+| 26 Oct 2026 | Additional traction motor volumes on two existing electric two-wheeler programs under a revised purchase order; the slide shows ₹7,000 million added, with production from H2 FY27 (value read from … | Existing Indian OEM of two- and three-wheelers (not named) | ₹700 cr* | — | — |  |
 | 23 Jul 2026 | Three Robotics and Physical AI orders: an advanced robotic subsystem, perception engineering services for AMRs, and a short-range radar perception solution for an Indian commercial vehicle maker. | Not named | ₹600 cr | 11.3% — large | 2.4% | yes |
-| 26 Oct 2026 | Helical limited-slip differential for electric passenger vehicles, a new product, from an existing global EV maker; the slide shows ₹3,800 million added, with production from H1 FY29. | Existing global EV OEM (not named) | — | — | — |  |
-| 26 Oct 2026 | Starter motor program for ICE passenger vehicles from an existing North American OEM; the slide shows ₹3,300 million added, with production from H1 FY29. | Existing North American OEM (not named) | — | — | — |  |
+| 26 Oct 2026 | Helical limited-slip differential for electric passenger vehicles, a new product, from an existing global EV maker; the slide shows ₹3,800 million added, with production from H1 FY29. | Existing global EV OEM (not named) | ₹380 cr* | — | — |  |
+| 26 Oct 2026 | Starter motor program for ICE passenger vehicles from an existing North American OEM; the slide shows ₹3,300 million added, with production from H1 FY29. | Existing North American OEM (not named) | ₹330 cr* | — | — |  |
 | 30 Apr 2026 | Seven non-EV differential gear programs from existing customers in Q4 FY26. | Existing customers (not named) | ₹300 cr | 5.7% — large | 1.2% |  |
 | 23 Jul 2026 | ICE differential gear program from a traditional North American carmaker. | Traditional North American OEM (not named) | ₹210 cr | 4.0% | 0.8% |  |
-| 26 Oct 2026 | First differential assembly order for ICE passenger cars, from an Indian customer that previously bought only differential gears; the slide shows ₹1,600 million added, with production from H2 FY28. | Existing Indian OEM of PVs, CVs, OHVs and EVs (not named) | — | — | — | yes |
-| 26 Oct 2026 | Rear radar sensor for two-wheelers, a new product and a new customer; the slide shows ₹1,000 million added, with production from H2 FY28. | New Indian two-wheeler OEM (not named) | — | — | — | yes |
+| 26 Oct 2026 | First differential assembly order for ICE passenger cars, from an Indian customer that previously bought only differential gears; the slide shows ₹1,600 million added, with production from H2 FY28. | Existing Indian OEM of PVs, CVs, OHVs and EVs (not named) | ₹160 cr* | — | — | yes |
+| 26 Oct 2026 | Rear radar sensor for two-wheelers, a new product and a new customer; the slide shows ₹1,000 million added, with production from H2 FY28. | New Indian two-wheeler OEM (not named) | ₹100 cr* | — | — | yes |
 | 30 Apr 2026 | Three driveline orders from European carmakers in Q4 FY26 (EV differential gears, EV differential assemblies for a luxury carmaker, hybrid differential assemblies), the first European EV wins in … | European OEMs (not named) | — | — | — |  |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 Those with a stated value add up to ₹1,110 cr: 21% of the sales of the last four quarters.
 
@@ -205,7 +207,7 @@ From the documents:
 - *call of 31 Oct 2026* — “because of our technical capability we were able to circumvent that and go to light rare earth and scale up faster and gain more.”
 - *call of 31 Jan 2026* — “The recent government notification on implementation of ADAS systems for M2, M3, N2, and N3 class of vehicles”
 
-**Across the industry** (Auto Components & Equipments): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

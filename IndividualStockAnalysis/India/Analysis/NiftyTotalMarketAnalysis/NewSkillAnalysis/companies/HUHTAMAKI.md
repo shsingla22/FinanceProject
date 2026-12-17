@@ -82,6 +82,8 @@ From the documents:
 - *call of 31 Jul 2026* — “some kind of a tailwind that we are getting because of the inventory buildup at the customers' end due to the Middle East and Asia crisis, some of which is going to sustain and some of which is going to, kind of, even out over the period of time.”
 - *call of 31 Jul 2026* — “Like I said, in India, the home care market is growing faster than the others, for example, food and beverages.”
 
+**Across the industry** (Packaging): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -111,11 +113,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 25 | 1 × 19 + 0.3 × 19 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 100 | a new chief executive |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **73** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **79** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **8** | 30% of the rating |
-| **Rating** | **42 — C** |  |
+| **Rating** | **46 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

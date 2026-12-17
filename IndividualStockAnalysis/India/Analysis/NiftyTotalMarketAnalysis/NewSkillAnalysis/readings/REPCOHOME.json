@@ -1,0 +1,677 @@
+{
+ "symbol": "REPCOHOME",
+ "stamp": "0d4f97b0d9ff6f7462c34160124c7458",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:56:28",
+ "usage": {
+  "input": 114353,
+  "output": 8600,
+  "seconds": 85
+ },
+ "cost_usd": 1.258824,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1856.0,
+   "sales_prev_ttm_cr": 1752.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 477.0,
+   "sales_growth_latest_quarter": 0.08163265306122458,
+   "opm_pct": 33.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 1152
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854194",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746932",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641592",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528343",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448845",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848223",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737337",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Repco Home Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440161",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press release of Un-audited Financial Results of the company for the quarter and half year ended on 30th September, 2025\".",
+    "doc_id": "106440211",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Status Report of Re-lodgement of Transfer Requests of Physical Shares- Reg'.",
+    "doc_id": "106440216",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Status Report of Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106459247",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Intimation of Provisional ratings assigned to Securitisation Notes (SNs) '.",
+    "doc_id": "106467200",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Appointment — Appointment of Mr Paiyur Kuppuraman Vaidyanathan as Executive Director of the company w.e.f. December 19, 2025.",
+    "doc_id": "106472574",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106486282",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Status Report of Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106487270",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Repco Home Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522112",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press release of Un-audited Financial Results of the company for the 3rd quarter and 9 months ended on 31st December, 2025\".",
+    "doc_id": "106522157",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Status Report of Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106523105",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Newspaper Publication and Social Media communication'.",
+    "doc_id": "106528346",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Newspaper Publication and Social Media communication regarding special window for re-lodgement of transfer requests of physical shares '.",
+    "doc_id": "106578227",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Repco Home Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634646",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026.",
+    "doc_id": "106634648",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026.",
+    "doc_id": "106634649",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106634650",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Press release of Audited Financial results of the Company for the financial year ended on 31st March, 2026\".",
+    "doc_id": "106634680",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Large Corporate Disclosure '.",
+    "doc_id": "106634775",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Submission of revised Large Corporate Disclosure '.",
+    "doc_id": "106639427",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Redemption of Commercial Paper'.",
+    "doc_id": "106656066",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106662404",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Redemption of Commercial paper'.",
+    "doc_id": "106674488",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Retirement — Retirement",
+    "doc_id": "106681868",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Intimation under Regulation 6 (1) & Regulation 7(1) of SEBI (Listing Obligations and Disclosure requirements) Regulations 2015 for Debt operation'.",
+    "doc_id": "106698370",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Newspaper Publication and Social Media communication '.",
+    "doc_id": "106728557",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Repco Home Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737202",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press release of Un-audited Financial results of the Company for the quarter ended on 30th June, 2026\".",
+    "doc_id": "106737309",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mrs Aparna Sudip Kumar as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106737606",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr Bakthavatsalu Kannan as Executive Director of the company w.e.f. August 24, 2026.",
+    "doc_id": "106737607",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr P.R. Durai as Other of the company w.e.f. August 24, 2026.",
+    "doc_id": "106737608",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Ms Rajagopal & Badri Narayanan as Other of the company w.e.f. August 11, 2026.",
+    "doc_id": "106737609",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Business Responsibility & Sustainability Report '.",
+    "doc_id": "106766201",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106773079",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Cessation — Cessation of Mr Paiyur Kuppuraman Vaidyanathan as Executive Director of the company w.e.f. September 16, 2026.",
+    "doc_id": "106778952",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Cessation — Cessation of Mr Paiyur Kuppuraman Vaidyanathan as Executive Director of the company w.e.f. September 16, 2026.",
+    "doc_id": "106782069",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Appointment — Appointment of Mr Bakthavatsalu Kannan as Chief Develpment Officer of the company w.e.f. September 17, 2026.",
+    "doc_id": "106782070",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Intimation of Contact Details of Authorized Officials for the purpose of determining materiality of an event or information and for the purpose of making disclosure to the Stock Exchanges'.",
+    "doc_id": "106782984",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Redemption of Commercial Paper '.",
+    "doc_id": "106786056",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — declaration of Final dividend by shareholders",
+    "doc_id": "106800960",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Appointment — Appointment of Ms Rajagopal & Badri Narayanan as Joint Statutory Auditor of the company w.e.f. September 29, 2026.",
+    "doc_id": "106800995",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Appointment — Appointment of Mrs Aparna Sudip Kumar as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106800996",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Appointment — Appointment of Mr Bakthavatsalu Kannan as Wholetime Director of the company w.e.f. August 24, 2026.",
+    "doc_id": "106800997",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — Raising of funds .",
+    "doc_id": "106800998",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — enhancement of Borrowing Limits of the Company under Section 180(l)(c) of the Companies Act, 2013 .",
+    "doc_id": "106800999",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Intimation under Regulation 6 (1) & Regulation 7(1) of SEBI (Listing Obligations and Disclosure requirements) Regulations 2015 for Debt operation'.",
+    "doc_id": "106809682",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Newspaper Publication and Social Media communication'.",
+    "doc_id": "106809702",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106823053",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106831582",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Repco Home Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848077",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press release of Un-audited Financial results of the Company for the quarter and half year ended 30th September, 2026\".",
+    "doc_id": "106848222",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Cessation — Cessation of Mr R. Vaithianathan as Non- Executive Independent Director of the company w.e.f. November 10, 2026.",
+    "doc_id": "106854026",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Cessation — Cessation of Mrs Usha Ravi as Non- Executive Independent Director of the company w.e.f. November 10, 2026.",
+    "doc_id": "106854027",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'revised Security Cover Certificate along with Covenant Compliance Certificate as on 30th September 2026 '.",
+    "doc_id": "106855701",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Change in Corporate Office address of Registrar and Share Transfer Agent of the Company'.",
+    "doc_id": "106856303",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Newspaper Publication and Social Media communication regarding special window '.",
+    "doc_id": "106877651",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Intimation of ESG rating for Repco Home Finance Limited'.",
+    "doc_id": "106882255",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Repco Home Finance is a Chennai-based housing finance company that lends only to retail borrowers. Its loan book was ₹16,425 crore at 30 September 2026, of which 71% is home loans and 29% is home equity (non-housing) loans. Non-salaried borrowers are 53.6% of the book and salaried 46.4%, and Tamil Nadu is 57.4% of loans, followed by Karnataka (11.2%) and Maharashtra (10.0%). It works through 242 branches and satellite centres in 12 states and one union territory, and about 86% of its borrowing comes from banks.",
+  "new": [
+   {
+    "name": "Separate sales vertical with DSA, direct sales team and connector sourcing channels",
+    "kind": "capacity",
+    "what": "The company has taken loan sourcing away from branch heads and built a separate sales vertical that uses outside direct selling agents (DSAs), its own direct sales team and, most recently, a connector model, alongside a revamped IT system and a new incentive structure. The DSA share of disbursements rose from about 35% to about 50% in a year. Quarterly disbursements have moved from under ₹900 crore to above ₹1,000 crore, and management is guiding to much higher numbers for the second half of FY27. It is the same home-loan product sold through new channels, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Built over the past two-and-a-half to three years; disbursements have been above ₹1,000 crore a quarter since September 2025, except in the June 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Disbursement guidance of ₹1,300 to ₹1,350 crore for Q3 FY27 and ₹1,650 to ₹1,700 crore for Q4 FY27; FY27 disbursement target of ₹5,000 crore with 13% to 14% growth in the loan book; loan book of about ₹18,000 crore by March 2027 and ₹25,000 crore two years after that (the ₹25,000 crore goal was earlier set for FY2028); FY27 profit of about ₹480 to ₹490 crore.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue for these channels. The figures are loan disbursements, not sales: ₹1,205 crore in Q2 FY27 (up 12.7% on a year earlier), ₹2,048 crore in H1 FY27 against ₹1,898 crore in H1 FY26, and ₹4,148 crore in FY26 (up 26%). The loan book grew 9.3% year on year to ₹16,425 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The channels are a way of sourcing the existing loan product, not a separate revenue line, and the documents give no income by channel. The only sizing is that DSAs bring in about half of disbursements, and that a ₹5,000 crore disbursement year is expected to add only about ₹2,060 crore to a roughly ₹16,000 crore loan book after repayments and prepayments of about ₹2,940 crore.",
+    "earnings_effect": "Faster disbursement raises sourcing costs and incentives: the cost-to-income ratio rose to 29.7% in Q2 FY27 from 26.0% in Q1, and management said it will stay at this level. Management also says it must give up some spread to grow and to stop customers leaving, guiding the spread down from about 3.4% to about 3.2%–3.3%. It still expects FY27 profit of about ₹480 to ₹490 crore against ₹453 crore in FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have increased our sourcing channel, we have recruited substantial amount of DST, and we have introduced a connector model."
+     },
+     {
+      "doc": "T4",
+      "quote": "Last year it was 35:65, now we are at 50:50."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our guidance for Q3 disbursement is about Rs.1300 to Rs.1350 Crores, for Q4 it is about Rs.1650 to Rs.1700 Crores."
+     }
+    ],
+    "watch": "Loan-book growth has stayed near 9% despite record disbursements because repayments, prepayments and transfers to public sector banks run at roughly ₹170–200 crore a month, and the Q4 guidance of ₹1,650–1,700 crore is far above anything the company has yet delivered."
+   },
+   {
+    "name": "Borrowing beyond bank loans: commercial paper, NCDs, securitisation (PTCs) and a larger NHB refinance line",
+    "kind": "product",
+    "what": "The company, which had long borrowed almost entirely from banks, began raising money through commercial paper, non-convertible debentures and pass-through certificates in FY26. It also won a ₹600 crore refinance sanction from National Housing Bank for FY27, of which ₹231 crore was drawn in the first half. These sources are cheaper than its 8.35% average cost of funds, and shareholders have approved raising up to ₹1,500 crore of NCDs and ₹1,000 crore of commercial paper. This is new funding, not new revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Diversification started in FY2025-26, with the first commercial paper in June 2025, the first PTC in the December 2025 quarter and NCDs in the March 2026 quarter; the NHB ₹600 crore sanction was approved in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management wants to draw more NHB refinance to lower its cost of funds and expects a rating upgrade once gross NPA falls below 2% by March 2027, which it says would allow market borrowing at better pricing.",
+     "market": null
+    },
+    "numbers_note": "These are borrowings, not sales. At 30 September 2026 the presentation shows PTCs of ₹145 crore, NCDs of ₹125 crore, commercial paper of ₹74 crore and NHB refinance of ₹921 crore within total borrowings of ₹12,812 crore. Stated costs are 7.60% for commercial paper, 7.85% for PTCs and 7.73% for NHB against 8.40% for bank loans. On the call management gave the NCD and PTC share as about 0.7%, which is lower than the presentation's figures imply.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a source of funds and adds nothing to sales. Its value is on cost: these instruments are about 2.7% of ₹12,812 crore of borrowings today, and management put the benefit of the NHB line at about 10 to 15 basis points on the cost of funds.",
+    "earnings_effect": "It lowers the cost of funds at the margin: management expected the NHB refinance to cut it by about 10 to 15 basis points. On the latest call, however, management expects the overall cost of funds to rise by at least 10 to 15 basis points after the repo rate hike, so the cheaper sources are offsetting pressure, not widening the spread.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Coming to the borrowing side, last year we started diversification in liability side. We have done NCDs, CPs and PTCs."
+     },
+     {
+      "doc": "T1",
+      "quote": "For current financial year National Housing Bank has sanctioned Rs.600 Crores refinance facility to ours out of Rs.600 Crores Q1 we have taken Rs.106 Crores and Q2 we have taken Rs.125 Crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The cost of funding of pass-through certificate is about 7.9%."
+     }
+    ],
+    "watch": "Non-bank sources are still under 3% of borrowings, the bank loans are floating-rate and repricing upward, and the hoped-for rating upgrade depends on gross NPA falling below 2%."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Interest rates have turned up after an RBI repo rate hike, and the company's bank borrowings are floating-rate; it can pass the increase to borrowers only with a lag of about a quarter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, post-RBI rate hike we have seen increase in our borrowing cost. Going forward, I am expecting cost of funds to go up by at least 10 to 15 basis points."
+   },
+   {
+    "condition": "Public sector banks are taking over seasoned loans at lower rates, which forces the company to cut rates for good customers and holds back loan-book growth.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Most of my BT Outs are going to my public sector banks, obviously because of my rate of interest and the difference in the same."
+   },
+   {
+    "condition": "The new Labour Codes, effective November 2025, required higher provisions for gratuity and leave encashment.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "because of implementation of Labor Code, we charged Rs.15 Crores to P&L to comply with the new Labor Codes"
+   },
+   {
+    "condition": "The regulator required a switch to daily-balance interest calculation, which reduced interest income in FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Because of the change in the interest calculation method, our interest income is down by Rs.11.53 Crores in the current financial year."
+   },
+   {
+    "condition": "The e-Khata property-records problem that slowed lending in Karnataka (about 11% of the book) is easing, and management reported better Karnataka disbursements in Q2 FY27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "on the Karnataka front, the e-Khata issue is now fizzling down."
+   }
+  ],
+  "summary": "Nothing at Repco Home Finance is a new business: management said on the August 2026 call that it has no plan to diversify beyond housing finance. What is new is how it sources and funds the same loans. A separate sales vertical using outside agents, a direct sales team and connectors has lifted quarterly disbursements above ₹1,000 crore, with ₹1,205 crore in Q2 FY27 and guidance of ₹1,300–1,350 crore for Q3 and ₹1,650–1,700 crore for Q4. The company has also started borrowing through commercial paper, NCDs and securitisation and has a ₹600 crore NHB refinance line, though these are under 3% of borrowings. Neither change adds a new revenue line; the test is whether the loan book, growing about 9% a year to ₹16,425 crore, can reach the 13–14% growth and roughly ₹18,000 crore targeted for March 2027. On earnings, management guides to FY27 profit of ₹480–490 crore against ₹453 crore, but with a higher cost-to-income ratio, a spread slipping from 3.4% to about 3.2–3.3%, and funding costs rising after the repo rate hike. Still unproven are the very large Q4 disbursement number, whether prepayments and transfers to public sector banks keep absorbing the new lending, and the promised fall in gross NPA from 2.4% to below 2% by March 2027. Plans to buy loan portfolios and to shift growth outside Tamil Nadu are stated, but they are either not yet acted on or simply more branches of the same kind.",
+  "nothing_new_because": null
+ }
+}

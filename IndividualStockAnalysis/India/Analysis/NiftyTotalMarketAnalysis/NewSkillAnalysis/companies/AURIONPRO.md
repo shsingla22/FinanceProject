@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Computers - Software & Consulting): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -111,16 +111,18 @@ The year's larger orders, as the documents give them:
 
 | When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
 |---|---|---|---|---:|---:|---|
-| 23 Oct 2026 | Total large deal wins in Q2 FY27: 19 deals with US$5.2 billion total contract value, 62% net new, the second-highest quarter in five years (includes the two mega deals below). | — | — | — | — |  |
-| 23 Oct 2026 | Seven-year, entirely net-new mega deal of over US$2 billion for AI-led technology and operations transformation. | A large international financial services company (not named) | — | — | — |  |
-| 23 Oct 2026 | US$1 billion mega deal renewal with an existing financial services client. | An existing financial services client (not named) | — | — | — |  |
+| 23 Oct 2026 | Total large deal wins in Q2 FY27: 19 deals with US$5.2 billion total contract value, 62% net new, the second-highest quarter in five years (includes the two mega deals below). | — | ₹44,200 cr* | — | — |  |
+| 23 Oct 2026 | Seven-year, entirely net-new mega deal of over US$2 billion for AI-led technology and operations transformation. | A large international financial services company (not named) | ₹17,000 cr* | — | — |  |
+| 23 Oct 2026 | US$1 billion mega deal renewal with an existing financial services client. | An existing financial services client (not named) | ₹8,500 cr* | — | — |  |
 | 23 Jul 2026 | Total large deal wins in Q1 FY27: 22 deals with US$3.6 billion total contract value, 61% net new, about 20% from vendor consolidation. | — | ₹30,600 cr | 16.2% — large | — |  |
-| 23 Apr 2026 | Total large deal wins in FY26: US$14.9 billion, 55% net new, up 28% on the prior year (Q4 FY26: US$3.2 billion). | — | — | — | — |  |
+| 23 Apr 2026 | Total large deal wins in FY26: US$14.9 billion, 55% net new, up 28% on the prior year (Q4 FY26: US$3.2 billion). | — | ₹126,650 cr* | — | — |  |
 | 6 Aug 2026 | Ten-year agreement to modernise core business and IT systems. | Crocs, Inc. | — | — | — |  |
 | 19 Oct 2026 | Expanded collaboration to build out the bank's AI-first Global Capability Centre in Hyderabad, consolidating work from multiple suppliers. | Truist | — | — | — |  |
 | 30 Jul 2026 | Multi-country core banking replacement on the Finacle SaaS platform across South Africa, the UK, Mauritius and the Channel Islands. | Investec | — | — | — |  |
 | 23 Jun 2026 | Expanded multi-year AI-led managed services deal covering applications, infrastructure, data and service desk. | GlobalFoundries | — | — | — |  |
 | 8 Dec 2026 | Long-term AI-led digital transformation and managed services collaboration. | TITAN Group | — | — | — |  |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 Those with a stated value add up to ₹30,600 cr: 16% of the sales of the last four quarters.
 
@@ -175,7 +177,7 @@ From the documents:
 - *call of 28 Jul 2026* — “approximately 0.75% to 1% impact from shift towards offshore.”
 - *call of 28 Jul 2026* — “it is a $700 mn of net new business that we have won”
 
-**Across the industry** (Computers - Software & Consulting): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

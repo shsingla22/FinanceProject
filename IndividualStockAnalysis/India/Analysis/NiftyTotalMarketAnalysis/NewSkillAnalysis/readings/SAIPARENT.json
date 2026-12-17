@@ -1,0 +1,778 @@
+{
+ "symbol": "SAIPARENT",
+ "stamp": "ad12a98d2dd0bb043412337900824d54",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:00:25",
+ "usage": {
+  "input": 103843,
+  "output": 21514,
+  "seconds": 186
+ },
+ "cost_usd": 1.6913040000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 668.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 195.0,
+   "sales_growth_latest_quarter": 2.611111111111111,
+   "opm_pct": 21.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1142
+  },
+  "left_out": [
+   "the end of P1 (it runs to 71,400 characters)",
+   "the end of P2 (it runs to 62,947 characters)",
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852618",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748080",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647620",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838846",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738788",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Intimation under Regulation 30(5) of SEBI'.",
+    "doc_id": "106580809",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 20, 2026.",
+    "doc_id": "106594181",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Sai Parenterals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106637976",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Sai Parenterals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106637981",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Press Release — a press release dated May 23, 2026, titled \"Investors Press Release on the Standalone & Consolidated Audited financialresults for the quarter and year ended 31.03.2026.\".",
+    "doc_id": "106638173",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106646041",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106683370",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Press Release- Disclosure under Reg. 30 of SEBI (Listing Obligation and Disclosure Requirement) Regulations, 2015.\".",
+    "doc_id": "106683614",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 06, 2026.",
+    "doc_id": "106687593",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Sai Parenterals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737266",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106737279",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106737319",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Investor Press Release for Quarter ender 30.06.2026\".",
+    "doc_id": "106737998",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Intimation of Book closure and cutoff date for the 25th Annual General Meeting",
+    "doc_id": "106749910",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106756184",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \"Announcement under Regulation 30 (LODR)\".",
+    "doc_id": "106756188",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 30, 2026.",
+    "doc_id": "106801875",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106803163",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Sai Parenterals Completes the Acquisition of R&D Facility Prathyak Laboratories\".",
+    "doc_id": "106807008",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Outcome of Board Meeting — Sai Parenterals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838793",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Addendum — Addendum",
+    "doc_id": "106838801",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"Press Release \".",
+    "doc_id": "106838827",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 16, 2026.",
+    "doc_id": "106862914",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — a press release dated November 17, 2026, titled \"Sai Parenterals Wholly Owned Subsidiary SP Analytics enters an agreement to Acquire Majority Stake in Bion Therapeutics Prescription Business . \".",
+    "doc_id": "106863276",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General UpdatesChange in status of SP Analytics Private Limited from Wholly Owned Subsidiary to Subsidiary of the Company",
+    "doc_id": "106877244",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106877302",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Sai Parenterals Subsidiary SP Analytics Completes Acquisition of 82.35% Stake in Bion Therapeutics Branded Prescription Business\".",
+    "doc_id": "106877303",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Acquisition — Acquisition- Incorporation of subsidiary company in USA",
+    "doc_id": "106882938",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sai Parenterals makes and sells pharmaceutical formulations (tablets, capsules, liquid orals, injectables, cephalosporins) through two verticals: contract development and manufacturing (CDMO) for export customers, and branded generics sold in India and abroad. In Q2 FY27 CDMO was about 73% of revenue and branded generics about 27%; exports were about 73% of revenue, of which Australia was 76%, the Philippines 16% and South Africa 4%. Private customers were 80% of revenue and institutional customers 20%. Since 12 November 2025 it has consolidated Noumed Pharmaceuticals, a 74.64%-owned Australia and New Zealand registration holder that supplies private-label OTC medicines to pharmacy chains under long-term exclusive agreements.",
+  "new": [
+   {
+    "name": "Noumed Pharmaceuticals – Australia and New Zealand private-label OTC platform",
+    "kind": "acquisition",
+    "what": "Sai bought 74.64% of Noumed, which owns 451+ TGA-approved dossiers and supplies private-label OTC and prescription products to Australian and New Zealand pharmacy chains (the EBOS and Wesfarmers networks) under exclusive long-term agreements. It was consolidated from 12 November 2025 and has turned a company with about Rs 163 crore of FY25 sales into one targeting Rs 750 crore in FY27. In 2026 Noumed renewed two OTC supply agreements worth AUD 232 million in total.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition completed and consolidated from 12 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1506,
+     "order_value_cr": 1506,
+     "capex_cr": null,
+     "target": "Group FY27 revenue target of Rs 750 crore at about 17% EBITDA margin, which management says it will cross comfortably",
+     "market": "Australian CDMO market about $2 bn in 2024, expected to grow at about 11.2% CAGR till 2033 (P1)"
+    },
+    "numbers_note": "The documents give no separate Noumed revenue figure; an analyst on the Q1 call cited about Rs 316 crore from the prospectus, which management did not confirm. The Rs 1,506 crore is the contracted Australian OTC supply value over 3 to 7.5 years (AUD 232 million), not annual revenue. The presentation gives the acquisition consideration as Rs 129 crore (AUD 22 million).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Australia was 76% of exports and exports were 73% of Q2 FY27 revenue, so Australia is roughly 55% of group revenue today (this includes Sai's own supplies into Australia). The EBOS renewal alone runs at about AUD 27 million a year for 7.5 years.",
+    "earnings_effect": "Noumed today earns a distribution margin of about 10% because product is mostly bought from third-party manufacturers, which pulled the consolidated EBITDA margin down from 24.1% in FY25 to 10.2% in FY26 (P2). Margin recovered to 21.1% in Q2 FY27. Management expects more gain as Noumed's outsourced volumes move into group plants; depreciation and amortisation rose to Rs 25.1 crore in Q2 from Rs 8.1 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As I mentioned last quarter, Noumed Pharmaceuticals has been consolidated from 12th November 2025, so our year-on-year comparisons are therefore not comparable."
+     },
+     {
+      "doc": "T1",
+      "quote": "Together, these two renewals take our contracted Australia OTC supply business over this period of time to AUD232 million or approximately INR1,506 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Within exports, Australia contributed 76%, the Philippines contributed 16%, South Africa 4%, and other markets at 3%."
+     }
+    ],
+    "watch": "The business depends on two pharmacy-chain customers and on long shipping lines from India; receivables rose to about Rs 250 crore and H1 FY27 operating cash flow was negative."
+   },
+   {
+    "name": "Adelaide manufacturing facility (Noumed, Australia)",
+    "kind": "capacity",
+    "what": "Noumed is building its first own plant in Adelaide for tablets, liquid orals, nasal sprays, creams and ointments, supported by an AUD 20 million Australian Federal Government grant. AUD 46 million of the planned AUD 53 million has been spent. It lets the group pack and make in-house what Noumed now buys from contract manufacturers, and cut inventory from 9–10 months to 5–6 months.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Taken over with the Noumed acquisition in November 2025; commissioning now expected January 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 311,
+     "target": "Commissioning in January 2027, TGA licence inspection in second quarter 2027, commercial supply after the licence is granted (Q1 FY28)",
+     "market": null
+    },
+    "numbers_note": "Rs 311 crore is the presentation's rupee figure for AUD 53 million. Timing has slipped: the Q1 call gave TGA inspection by 31 March 2027 and Phase 1 manufacturing from April 2027.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the plant changes the margin earned on existing contracted revenue, not the revenue itself. Contract manufacturing for multinationals is under discussion but not quantified.",
+    "earnings_effect": "Expected to convert a distribution margin (about 10%) into a manufacturing margin on the same contracted revenue and to free working capital. No contribution in FY27; management points to FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we expect the facility to be commissioned in January of 2027, slightly behind where we previously advised, and this delay has been caused by logistics disruptions due to the Iran conflict."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will progressively move Noumed's outsourced volumes in-house and convert a distribution margin into a manufacturing margin."
+     },
+     {
+      "doc": "T2",
+      "quote": "The facility changes is not the revenue, but what we do is earn from that."
+     }
+    ],
+    "watch": "The plant is not yet commissioned or TGA-licensed, the timetable has already slipped once, and the size of the margin gain is not quantified."
+   },
+   {
+    "name": "Saicriti Pharma – new injectable facility with lyophilisation and GLP-1 lines",
+    "kind": "capacity",
+    "what": "Sai put Rs 83.83 crore of IPO money into a 60% stake in Saicriti Pharma, which is building a Rs 215 crore critical-care injectable plant at Gummadidala to EU-GMP and US FDA standards. This replaces the planned upgrade of Units I and II. It takes injectable capacity to about 154.66 million units and adds lyophilisation and GLP-1 pre-filled syringe and cartridge filling, which the company does not have. The company exports no injectables today; this plant is meant to open those markets.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Variation approved by the board in August 2026; shareholder approval and acquisition completed by the Q2 FY27 call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 215,
+     "target": "Completion in July 2027; accreditation within about twelve months of completion; exports from FY28 and Europe from FY29; about Rs 110 crore first-year throughput (P1)",
+     "market": "Injectables are about 29% of the global pharmaceutical market by value in 2024, growing at a 6.5% CAGR (P1)"
+    },
+    "numbers_note": "Rs 215 crore is the total project cost: Sai's equity is Rs 83.83 crore, the Saicriti promoters put in Rs 55.89 crore and project debt is Rs 75.24 crore. Completion has moved from April 2027 (Q1 call) to July 2027. The documents differ on whose Rs 52 crore domestic critical-care franchise will be made there (Saicriti's in the Q1 call, Sai's own in the Q2 documents).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The presentation states about Rs 110 crore of first-year throughput, including the roughly Rs 52 crore domestic critical-care franchise. Against trailing sales of Rs 668 crore and the Rs 750 crore FY27 target that is roughly 15%, before any export sales.",
+    "earnings_effect": "Not quantified. Management says existing domestic volumes moving in should let operating costs break even in the first year. No contribution before FY28; 40% of profit belongs to the other shareholders and the project debt sits in the subsidiary.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It will take our injectable capacity to approximately 154.66 million units, about 47% more than the upgrade of Units I and II, would have delivered."
+     },
+     {
+      "doc": "T1",
+      "quote": "More importantly, it adds two new capabilities: lyophilisation and GLP-1 manufacturing."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect accreditation within about twelve months of completion, with exports from FY28 and Europe from FY29."
+     }
+    ],
+    "watch": "The plant is at foundation stage, has no accreditation or export customers yet, and management said on the Q1 call this is a project under construction, not an established business."
+   },
+   {
+    "name": "Sai Prathyak Laboratories – in-house R&D centre and external R&D/CRO services",
+    "kind": "acquisition",
+    "what": "Sai bought 60% of Prathyak Laboratories for Rs 15 crore in place of building its own R&D centre. It is an operating centre at Genome Valley with 65 staff including 28 research scientists and a portfolio of 174 molecules and 285 SKUs in complex critical-care and oncology injectables. All group R&D now sits there, and it will start selling development services to outside clients, a revenue line the company did not have.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Acquisition completed 15 September 2026 per the Q2 call (the presentation says 5 October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "External R&D and CRO development contracts to be signed from next quarter, with revenue generation projected from FY28; guidance promised on the next earnings call",
+     "market": null
+    },
+    "numbers_note": "Rs 15 crore is the price of the 60% stake, not capex. The portfolio was described as 150 SKUs across 86 molecules on the Q1 call and 174 molecules and 285 SKUs on the Q2 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It has no revenue today and management said it has not worked out the numbers. The only sizing given is a capacity to develop 36 molecules a year, part of which will be used for Sai and Noumed.",
+    "earnings_effect": "Today a cost centre replacing outsourced development spend. Management expects it to become self-sufficient through external contracts. Amortisation of molecules acquired from it has already added to depreciation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Until now, Sai Prathyak has been developed only for its own use. And has no revenue stream."
+     },
+     {
+      "doc": "T1",
+      "quote": "From next quarter, we are beginning to sign R&D and CRO development contracts with external clients, with revenue generation projected from FY28."
+     }
+    ],
+    "watch": "No external contract has been signed, and molecules developed before the acquisition remain owned by the sellers, with the group holding manufacturing rights only."
+   },
+   {
+    "name": "Philippines export market, including the anti-TB supply contract",
+    "kind": "geography",
+    "what": "The Philippines business started in January 2025 under a USD 14 million contract for regular products and has grown to 16% of export revenue in Q2 FY27 from 12% in Q1. Eleven molecules and 22 SKUs were added in the quarter. A separate USD 11 million exclusive anti-TB contract with PILL CORP has completed validation batches, with commercial supply to start after January 2027.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "January 2025; anti-TB contract effective 1 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 104.5,
+     "capex_cr": null,
+     "target": "Anti-TB commercial supplies to start after January 2027",
+     "market": null
+    },
+    "numbers_note": "Rs 104.50 crore is the anti-TB order at the filing's rate of Rs 95 per US$. The filing describes 10-year exclusivity while the presentation calls it a 4-year contract. The USD 14 million regular contract predates the IPO and is not included in the order value.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Philippines was 16% of exports and exports were 73% of Q2 FY27 revenue, so it is already about 12% of group revenue. The Rs 104.5 crore anti-TB contract has not yet started commercial supply.",
+    "earnings_effect": "Not stated for the Philippines specifically; the presentation says exports carry higher margins and a shorter collection cycle than the domestic tender business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Philippines rose to 16% of export revenue from 12% in Q1 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Whereas this USD11 million contract anti-TB, we have done the validation batches."
+     },
+     {
+      "doc": "F006",
+      "quote": "valued at USD 11 million at an exchange rate of Rs.95/- (Rs. 104.50 Crores)."
+     }
+    ],
+    "watch": "The anti-TB contract depends on a Philippine government programme and has not yet produced commercial sales."
+   },
+   {
+    "name": "CDMO exports as the main business",
+    "kind": "business_line",
+    "what": "Contract development and manufacturing for export customers was 5% of revenue in FY23 and 63% in FY26, and about 73% in Q2 FY27. The presentation gives a 355.6% CAGR over FY23–FY26. Much of this rise comes from Noumed and Australian supply, so it overlaps with the Noumed item above. The company says over 50% of consolidated revenue is now under long-term regulated-market agreements.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built up from FY23; became the majority of revenue in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 73,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "98 dossiers developed in-house, 45 products commercialised and a further 76 under development, targeted for FY28",
+     "market": "Global CDMO market USD 297 billion in 2025, forecast to exceed USD 609 billion by 2033 (P1)"
+    },
+    "numbers_note": "73% is the Q2 FY27 share; the first-half split was 75:25. This is not additive to the Noumed and Philippines items.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "CDMO is already about 73% of Q2 FY27 revenue and 63% of FY26 revenue.",
+    "earnings_effect": "The CFO said CDMO works on long-term contracts and shorter receivable cycles; export and CDMO receivables are under 120 days against 130 to 150 days for domestic branded generics.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "CDMO contributed about 73% of Q2 revenue and branded generics about 27%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Exports made up about 73% of Q2 revenue."
+     }
+    ],
+    "watch": "Growth is concentrated in Australia and two large pharmacy-chain customers."
+   },
+   {
+    "name": "Unit III (Bhongir) oral-dosage expansion",
+    "kind": "capacity",
+    "what": "The TGA-approved Unit III is adding a block that lifts capacity from 85.5 million to 155 million units a month, with new ointment, capsule and liquid-oral lines. Most of the extra output is meant for Australia and New Zealand, replacing volume Noumed buys from third parties, and it will supply bulk tablets to Adelaide.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "New block to start in December 2026; output to ramp up from Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 24.95,
+     "target": "Capacity up 81% to 155 million units a month, output ramping from Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "The Q2 call calls the expansion almost completed while the presentation of the same date calls it completed. The Q1 presentation described the same expansion as 240 to 451 million units.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give an 81% capacity increase but no revenue figure for the added output, much of which replaces third-party supply to Noumed and so adds margin more than sales.",
+    "earnings_effect": "Management expects added margin from Q4 FY27 as Noumed's volumes shift to own manufacturing; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Production capacity will rise from 85.5 million to 155 million units a month, an increase of 81% after completing this new block."
+     },
+     {
+      "doc": "T1",
+      "quote": "Output will ramp up from Q4 FY27, and most of the additional volume will serve Australia and New Zealand."
+     }
+    ],
+    "watch": "The ramp-up has not started and the documents do not say how fast the new lines will fill."
+   },
+   {
+    "name": "Bion Therapeutics – branded prescription business",
+    "kind": "acquisition",
+    "what": "Subsidiary SP Analytics completed the purchase of 82.35% of Bion Therapeutics (India), a Hyderabad company that markets branded prescription formulations, on 3 December 2026. Just before, SP Analytics issued equity and convertible preference shares to outside investors and stopped being wholly owned. The company says the deal strengthens its presence in branded prescription medicines.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approval 16 November 2026; completed 3 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing text supplied gives no price, revenue or profit for Bion. The stage is marked launched because Bion is an operating business of unstated size.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, price or target for Bion.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "Sai Parenterals Subsidiary SP Analytics Completes Acquisition of 82.35% Stake in Bion Therapeutics Branded Prescription Business"
+     }
+    ],
+    "watch": "Nothing in the documents sizes Bion, and it was bought after the latest call, so management has not yet explained it to investors."
+   },
+   {
+    "name": "Oncology biosimilars and monoclonal antibodies",
+    "kind": "business_line",
+    "what": "The presentation lists a future oncology biosimilars and mAb facility in Hyderabad with a technology partner, on land allotted by the Telangana Government. Management said the plan is with consultants, needs board approval and is aimed at global markets. Groundwork is to begin only after the current capex.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Shown in the presentations as FY27–28 onwards",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, capacity, partner name or revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Land allotted by the Telangana Government for an oncology biosimilars and mAb facility with a technology partner; groundwork begins after current capex."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, so, Heet, I will be, releasing a paper in a month, about this onco mAbs and the biosimilars."
+     }
+    ],
+    "watch": "This is a plan without board approval, budget or named partner."
+   },
+   {
+    "name": "United States subsidiary",
+    "kind": "geography",
+    "what": "The company incorporated Sai Pharmaceuticals, Inc. in the USA in December 2026 to evaluate entry into that market. Management calls the evaluation preliminary and said it has no plan to launch its own products under US FDA for two to three years, though the Saicriti plant is being built to US FDA standards and could take contract work.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval August 2026; incorporated per filing of 9 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No product, customer or revenue plan for the US is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "we wish to inform you that Company has incorporated Sai Pharmaceuticals, Inc."
+     },
+     {
+      "doc": "T1",
+      "quote": "But said that, as of today, we don't have any idea of launching ourselves into US FDA for at least two, three years."
+     }
+    ],
+    "watch": "Only a shell company exists so far."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-01",
+    "what": "Renewal of Noumed's exclusive OTC medicines supply agreement for 7.5 years, with an option of a further 3 years by mutual consent; about AUD 27 million a year",
+    "customer": "EBOS Group (TerryWhite and Pharmacy Choice brands), named on the calls; the filing says only Australia's leading pharmacy network",
+    "value_cr": 1300,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "leading pharmacy network with Contract valued at Australian Dollars (AUD) 202 Millions"
+   },
+   {
+    "date": "2026-08-25",
+    "what": "Renewal of Noumed's OTC medicines supply agreement for 3 years with an expanded product portfolio",
+    "customer": "Wesfarmers (Priceline and Pharmacy Health brands), named on the Q2 call",
+    "value_cr": 204,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "This contract has been renewed for a further 3 years and is valued at AUD30 million or approximately INR204 crores."
+   },
+   {
+    "date": "2026-05-28",
+    "what": "Exclusive contract to supply anti-TB products for the Philippines market, effective 1 June 2026; commercial supply to start after January 2027",
+    "customer": "PILL CORP, Bulacan, Philippines",
+    "value_cr": 104.5,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "valued at USD 11 million at an exchange rate of Rs.95/- (Rs. 104.50 Crores)."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1506,
+   "as_of": "2 November 2026 (Q2 FY27 call). This is the contracted Australian OTC supply value over 3 to 7.5 years (AUD 232 million), not a group order book, which the company does not state.",
+   "doc": "T1",
+   "quote": "Together, these two renewals take our contracted Australia OTC supply business over this period of time to AUD232 million or approximately INR1,506 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-12",
+    "kind": "acquisition",
+    "with": "Noumed Pharmaceuticals Pty Limited (Australia) and its New Zealand subsidiary",
+    "what": "Purchase of 74.64% for AUD 22 million through the Singapore subsidiary; the remaining 25.4% is held by Noumed's management",
+    "opens": "The Australia and New Zealand regulated market, 451+ TGA dossiers, exclusive pharmacy-chain supply agreements and the Adelaide plant",
+    "value_cr": 129,
+    "doc": "T2",
+    "quote": "See, for example, we own 74.6% in Noumed and 25.4% is owned by Mark and his team."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Saicriti Pharma Private Limited (promoted by Critigen Pharma and Questus Pharma)",
+    "what": "60% equity for Rs 83.83 crore in a Rs 215 crore injectable plant under construction; the other 40% may be bought after 3 years at 12x trailing earnings",
+    "opens": "EU-GMP and US FDA standard injectable capacity, lyophilisation and GLP-1 filling, and injectable exports from FY28",
+    "value_cr": 83.83,
+    "doc": "T1",
+    "quote": "We will be investing INR98.8 crores of IPO proceeds, that is INR83.83 crores in Saicriti Pharma, and I already invested INR15 crores in Prathyak Laboratories, each for a 60% stake."
+   },
+   {
+    "date": "2026-09-15",
+    "kind": "acquisition",
+    "with": "Prathyak Laboratories Private Limited (renamed Sai Prathyak Laboratories)",
+    "what": "60% equity for Rs 15 crore in an operating R&D centre at Genome Valley; right of first refusal on the remaining 40% at the same valuation",
+    "opens": "An in-house R&D team of 28 scientists in complex and oncology injectables, and an external R&D and CRO services line",
+    "value_cr": 15,
+    "doc": "T1",
+    "quote": "We completed the acquisition of 60% stake in Prathyak Laboratories on 15th September 2026"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "acquisition",
+    "with": "Bion Therapeutics (India) Private Limited",
+    "what": "Subsidiary SP Analytics acquired 82.35%, making Bion a step-down subsidiary",
+    "opens": "A branded prescription formulations marketing business in India",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "Sai Parenterals Subsidiary SP Analytics Completes Acquisition of 82.35% Stake in Bion Therapeutics Branded Prescription Business"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Catalent (US)",
+    "what": "Noumed's strategic partnership to develop soft-gel products among the new products required under the EBOS agreement",
+    "opens": "Soft-gel products, which the group does not make in its own plants",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "the remaining of those products are actually being developed through a strategic partnership that we have with Catalent out of the US"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Hyderabad's industrial land policy bars upgrades of plants inside the Outer Ring Road, so the two Jeedimetla injectable units cannot be upgraded and will be closed once the Saicriti plant runs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Under the Hyderabad Industrial Lands Transformation Policy, which is called as HILTP policy, units situated within the outer ring road may convert that land and relocate outside it and materially for us, upgradations within the outer ring road are no longer permitted."
+   },
+   {
+    "condition": "West Asia and Iran conflict shipping disruption delayed consignments to Australia, forced costly air freight in Q1 FY27 and delayed the Adelaide plant",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The situation in West Asia delayed consignments from the Indian contract manufacturing network into our Australian market."
+   },
+   {
+    "condition": "Raw material cost increases are passed on through contract price revisions with a 90 to 120 day lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The recovery of raw material cost increases remain partial at this stage, and we expect full further benefit to flow across the contract book through the 2nd Quarter."
+   },
+   {
+    "condition": "Australian government support for local medicine manufacturing, through a grant to the Adelaide plant",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The program has been supported by the AUD20 million grant from the Australian Federal Government under the Modern Manufacturing Initiative."
+   }
+  ],
+  "summary": "Almost everything about Sai Parenterals is new: it listed in April 2026, and the Noumed acquisition consolidated from November 2025 turned a roughly Rs 163 crore domestic-leaning formulations maker into an export CDMO group with Rs 668 crore of trailing sales. Australia is about 55% of revenue (76% of the 73% that is exports) and the Philippines about 12%, backed by AUD 232 million (about Rs 1,506 crore) of renewed Australian OTC supply contracts and a Rs 104.5 crore anti-TB contract. The next layer is still being built: the Adelaide plant (commissioning January 2027), the Unit III expansion (ramp from Q4 FY27), the Saicriti injectable plant with lyophilisation and GLP-1 lines (July 2027, about Rs 110 crore first-year throughput), and Sai Prathyak's external R&D services (revenue from FY28). On earnings, Q2 FY27 EBITDA margin rose to 21.1% from 13.7% on inventory control, and management expects further gain as Noumed's outsourced volumes move in-house, but depreciation has tripled and PAT margin is only 5.4%. Management holds its FY27 target of Rs 750 crore at about 17% EBITDA margin and says FY28 is when the build should show. Unproven: none of the new plants is commissioned or accredited, the Adelaide and Saicriti dates have both slipped since the Q1 call, receivables are about Rs 250 crore with negative first-half operating cash flow, and biosimilars, the US entity and the Bion purchase carry no numbers.",
+  "nothing_new_because": null
+ }
+}

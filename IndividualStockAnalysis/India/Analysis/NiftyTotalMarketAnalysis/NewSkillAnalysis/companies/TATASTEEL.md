@@ -211,6 +211,8 @@ From the documents:
 - *call of 12 Nov 2026* — “Firstly, discussions continue with the Regulator and the Province of North Holland regarding the timing and sequencing of the proposed closure of Coke & Gas Plants 2 and 1.”
 - *call of 6 Aug 2026* — “So, it will be about Rs 300 crores a quarter and Rs 1,200 crores every year additional depreciation in line so that there is not a big hit in 2030.”
 
+**Across the industry** (Iron & Steel): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
@@ -235,11 +237,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 63 | 1 × 50 + 0.3 × 32 + 0.15 × 30 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **47** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **53** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **26 — D** |  |
+| **Rating** | **29 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

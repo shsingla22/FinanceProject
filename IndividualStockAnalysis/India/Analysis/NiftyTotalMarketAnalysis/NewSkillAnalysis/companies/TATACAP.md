@@ -136,7 +136,7 @@ From the documents:
 - *call of 2 Nov 2026* — “While the proposed changes could have implications for the industry, it is premature to quantify the impact until the final regulations are issued.”
 - *call of 2 Nov 2026* — “And another 5 bps impact is happening more because of competitive intensity in the prime home loans business.”
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -208,7 +208,7 @@ From the documents:
 - *call of 3 Nov 2026* — “US has been a little bit volatile because of Mr. Trump's comments and what he's saying, tariffs, exit policies.”
 - *call of 3 Nov 2026* — “But at the same time, you can see there is a drought-like situation in Maharashtra.”
 
-**Across the industry** (Auto Components & Equipments): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

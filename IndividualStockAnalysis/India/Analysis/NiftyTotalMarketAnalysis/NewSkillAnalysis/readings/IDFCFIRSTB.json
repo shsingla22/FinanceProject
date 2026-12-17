@@ -1,0 +1,712 @@
+{
+ "symbol": "IDFCFIRSTB",
+ "stamp": "95db889aa1fe71c98bf8c72a77f11f72",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:03:46",
+ "usage": {
+  "input": 181794,
+  "output": 12337,
+  "seconds": 115
+ },
+ "cost_usd": 1.947832,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 43944.0,
+   "sales_prev_ttm_cr": 38335.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 11923.0,
+   "sales_growth_latest_quarter": 0.19985911240817145,
+   "opm_pct": -7.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 152
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "the end of P1 (it runs to 68,626 characters)",
+   "the end of P2 (it runs to 66,325 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836083",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106718915",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106718856",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606402",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106542678",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-24",
+    "title": "Investor presentation",
+    "doc_id": "106827662",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-25",
+    "title": "Investor presentation",
+    "doc_id": "106711076",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — 'Earnings Call for period ended December 31, 2025'.",
+    "doc_id": "106506283",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — IDFC First Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514551",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — Press Release - Financial Results Q3FY26",
+    "doc_id": "106514556",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106514588",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — approval of Reserve Bank of India to ICICI Prudential Asset Management Company Limited for acquiring aggregate holding of up to 9.95% of the paid-up share capital or voting rights of the Bank.",
+    "doc_id": "106530604",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "Frauds/Default by employees — Frauds/Default by employees",
+    "doc_id": "106541954",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "Updates — 'IDFC FIRST Bank Conference call'.",
+    "doc_id": "106542019",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "Others — appointment of Forensic Auditor",
+    "doc_id": "106542021",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "News Verification — The Exchange has sought clarification from IDFC First Bank Limited with respect to recent news item captioned Haryana mandates exclusive banking with public sector banks, drops IDFC First and AU Small Finance. The response from the Company is awaited.",
+    "doc_id": "106542423",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "News Verification — The Exchange has sought clarification from IDFC First Bank Limited with respect to recent news item captioned Haryana mandates exclusive banking with public sector banks, drops IDFC First and AU Small Finance. The response from the Company is attached.",
+    "doc_id": "106542742",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Announcement under regulation 30 - Update'.",
+    "doc_id": "106543449",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Announcement Under Regulation 30 - Update",
+    "doc_id": "106553405",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — ''.",
+    "doc_id": "106556820",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — 'Provisional Numbers - Year ended March 31, 2026.",
+    "doc_id": "106579317",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — 'Earnings Call for period ended March 31, 2026'.",
+    "doc_id": "106595721",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — revised timings of 'Earnings Call for period ended March 31, 2026'.",
+    "doc_id": "106596713",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — IDFC First Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106600410",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Press Release — a press release dated April 25, 2026.",
+    "doc_id": "106600412",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 25, 2026.",
+    "doc_id": "106600470",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Update on CGFMU Claim from NCGTC",
+    "doc_id": "106643338",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Final forensic audit report — Please find enclosed Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Report on Chandigarh incident",
+    "doc_id": "106656427",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — 'Provisional Numbers - Quarter ended June 30, 2026.",
+    "doc_id": "106685680",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Earnings call for the period ended June 30, 2026",
+    "doc_id": "106703558",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — Earnings call for the period ended June 30, 2026 - Re-sharing of Conference Call details",
+    "doc_id": "106710914",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — IDFC First Bank Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106711029",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Press Release — a press release dated July 25, 2026, titled \"Press Release - Unaudited Standalone and Consolidated Financial Results of IDFC FIRST Bank Limited for the quarter ended June 30, 2026.\".",
+    "doc_id": "106711033",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 25, 2026.",
+    "doc_id": "106711089",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation — Resignation of Mr. Ashish Singh.",
+    "doc_id": "106737522",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106738566",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106749084",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106750187",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106754891",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106767823",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Management — appointment of Senior Management Personnel.",
+    "doc_id": "106788352",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — Provisional Numbers for the Quarter ended September 30, 2026",
+    "doc_id": "106806963",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Earnings call for the quarter and half year ended September 30, 2026",
+    "doc_id": "106814875",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — IDFC First Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827636",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Press Release — a press release dated October 24, 2026, titled \"Press Release - Unaudited Standalone and Consolidated Financial Results of IDFC FIRST Bank Limited for the quarter ended September 30, 2026\".",
+    "doc_id": "106827648",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 24, 2026.",
+    "doc_id": "106827665",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106837274",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106867093",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 04, 2026.",
+    "doc_id": "106878330",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \"Press Release - Fund raise through preferential issue \".",
+    "doc_id": "106878333",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Appointment — Appointment of Mr. Durgesh Pandey and Mr. Joydeep Dutta as Additional Directors in the category of Non- Executive Independent Director of the Bank w.e.f. December 17, 2026.",
+    "doc_id": "106886539",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IDFC FIRST Bank is an Indian private-sector universal bank that takes deposits and lends to retail, rural, small-business and corporate customers. At 30 September 2026 it had loan assets of Rs 3,46,913 crore: retail 61%, rural 7%, MSME 11% and wholesale 20%. Total deposits were Rs 3,48,583 crore, with a current-and-savings (CASA) ratio of 47.6%. It also earns fees (91% from retail banking) from loan origination, credit cards and FASTag, wealth distribution, and trade and forex. Profit after tax was Rs 1,045 crore in the September 2026 quarter.",
+  "new": [
+   {
+    "name": "FCNR(B) deposits from NRIs with leveraged loans through the IFSC banking unit",
+    "kind": "customer_class",
+    "what": "Under an RBI scheme window in the September 2026 quarter, the bank raised Rs 34,390 crore (about US$3.6 billion) of 3-to-5-year foreign-currency deposits from non-resident Indians. Its international banking unit lent Rs 24,885 crore (about US$2.6 billion) to those customers, which came back as deposits. The bank has no overseas branch, subsidiary or representative office, so this was done on digital reach, and it gives long-tenor funding management says is about 1% cheaper than domestic fixed deposits. It was a one-time window: the CFO said there is no further foreign borrowing pipeline.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Mobilised in the quarter ended September 2026; the money came in towards the back end of August 2026. The NRI deposit book before the scheme was about Rs 25,000 crore.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In July 2026 management hoped for about 2.5% of the system's FCNR inflows; it got about 2.7%. It sees net interest margin recovering from 5.58% to approximately 5.8% by Q4 FY27.",
+     "market": "In July 2026 the CFO assumed US$60-70 billion of system-wide inflows under the scheme; the bank's 2.7% share was about US$3.6 billion."
+    },
+    "numbers_note": "The Rs 34,390 crore of deposits and Rs 24,885 crore of loans are balance-sheet amounts, not revenue. The documents give no interest income for this book; they state only about Rs 30 crore of fees, about Rs 60 crore of operating cost and Rs 100 crore of standard-asset provision in the quarter. Rupee and dollar figures are as the bank states them.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The FCNR-backed loans are about 7% of loan assets (Rs 24,885 crore of Rs 3,46,913 crore) and are low-spread, with about 40 basis points of margin in the IBU, against a book the bank describes as yielding 13% plus. No further pipeline is stated while the rest of the book grows about 20% a year, so the share of interest income should sit below 7% and shrink; the documents give no income figure, so the band is a judgement.",
+    "earnings_effect": "Management says it adds to net interest income, profit, EPS and return on equity because the deposits cost about 1% less than domestic ones and the loans need no extra capital. It cut reported net interest margin by 16 basis points (plus 7 basis points from idle liquidity), with an estimated effect on return on assets of only about 2 basis points. The full benefit is expected to show from next year.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "During the quarter the Bank mobilized Rs. 34,390 crore (~US$ 3.6 bn) of FCNR(B) deposits."
+     },
+     {
+      "doc": "T1",
+      "quote": "This constituted about 10% of the overall deposit that we have at September 30, 2026."
+     },
+     {
+      "doc": "P1",
+      "quote": "The fully loaded cost of FCNR(B), including PSL benefits, is approximately 1% lower than the cost of raising domestic fixed deposits."
+     }
+    ],
+    "watch": "The 1% cost advantage and the 2-basis-point ROA effect are management estimates, the margin recovery to 5.8% assumes a further repo hike, and the deposits fall due in 3 to 5 years with no stated plan to replace them."
+   },
+   {
+    "name": "First international bond issue and first international credit ratings",
+    "kind": "capacity",
+    "what": "In August 2026 the bank obtained its first international ratings, BBB- from S&P Global and CareEdge Global, which is investment grade. It then sold its first US-dollar senior notes through its IFSC banking unit: US$600 million of 3-year notes and US$350 million of 5-year notes, US$950 million in all. This opens a funding market the bank had not used and funded part of the FCNR-linked lending.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Ratings assigned in August 2026; notes priced on 18, 19 and 24 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$950 million is roughly Rs 9,040 crore at the rate implied by the bank's own filing (about Rs 95.2 per US$: Rs 33,975 crore for US$3.57 billion). This is borrowing, not revenue. The 5-year notes carry a 5.800% coupon.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a source of funds, not a source of sales, and the documents give no income attributable to it. The CFO said the bank has no further foreign borrowing pipeline.",
+    "earnings_effect": "Not stated separately. Management says there is about 40 basis points of positive margin in the IBU between what it borrowed at and what it lent to customers at.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "The transaction marks the Bank's maiden entry into the international debt capital markets and supports its strategy of diversifying its funding profile and expanding access to global sources of capital."
+     },
+     {
+      "doc": "T1",
+      "quote": "The actual number was US$ 950 million, and these were raised from the offshore IBU branch from marquee international investors."
+     }
+    ],
+    "watch": "It is a single round of issuance tied to the FCNR window, and whether the bank keeps using offshore markets is not stated."
+   },
+   {
+    "name": "Wholesale (corporate) loan book growing again",
+    "kind": "business_line",
+    "what": "After the 2018 merger the bank cut its corporate book from about Rs 68,000 crore to about Rs 34,000 crore by running off infrastructure and large-ticket loans. It is now rebuilding it with mid-sized, mostly A-rated companies, alongside cash management, trade, forex and salary accounts. The book reached Rs 70,312 crore at September 2026, up 33.5% in a year, and is 20% of loan assets, up from about 15% two years ago by an analyst's reckoning on the call.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "An old business; P1 shows the book bottoming around March 2023 and March 2024 (about Rs 34,400 crore) and growing since.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 33.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Rs 70,312 crore is the funded loan book including credit substitutes; total corporate exposure including non-funded is Rs 1,04,070 crore. Growth is year on year to September 2026. No revenue figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Rs 70,312 crore at the 9.2% yield management quoted is about Rs 6,470 crore a year of interest, roughly 15% of the Rs 43,944 crore of trailing sales. The book is growing faster than the bank's roughly 22% underlying loan growth.",
+    "earnings_effect": "Lower margin than retail lending, so it pulls down reported net interest margin (asset mix cost 5 basis points in Q2). Management says the cost-to-income ratio is about 32-33% and credit losses have been near nil, so return on assets is at least 1.6-1.7%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Wholesale Finance Stood at Rs. 70,312 crore on September 30, 2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "I'll tell you, our cost-income ratio on corporate side is more like 32% or 33%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Actually the NIM of the corporate banking is a little lower than retail."
+     }
+    ],
+    "watch": "The near-zero credit cost comes from a period without a corporate credit downturn, and management itself said a bad account \"could be lurking in the corner\"."
+   },
+   {
+    "name": "Credit cards",
+    "kind": "product",
+    "what": "The card business was set up in FY22 and crossed 5 million cards in force in the September 2026 quarter, from 0.1 million in March 2021. The outstanding book is Rs 9,875 crore, about 3% of loan assets, and spends grew about 15% year on year in the quarter. Its cost-to-income ratio has fallen from 240% in FY22 to 77.5% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Set up in FY22, as P1 states.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 14.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects the card cost-to-income ratio to reach the mid-sixties in the next 4-5 years.",
+     "market": "Industry cards in force were about 121 million at June 2026 (P2)."
+    },
+    "numbers_note": "Growth is the year-on-year rise in the card loan book to September 2026. No card revenue is disclosed; 'Credit Card & Toll' together were 23% of H1 FY27 fee and other income of Rs 4,413 crore, which includes FASTag.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The card book is about 3% of loans (Rs 9,875 crore of Rs 3,46,913 crore) and is growing at 14%, slower than the bank. Card and toll fees together run at roughly Rs 2,000 crore a year (23% of Rs 4,413 crore for the half), but that includes FASTag.",
+    "earnings_effect": "It was loss-making during build-out (the CEO said so in April 2026). The cost-to-income ratio is now 77.5%, and management says profitability is improving and card credit costs are coming down. A new zero-forex-charge feature costs some income up front.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With respect to credit cards, happy to report that the cards in force crossed 5 million during the quarter."
+     },
+     {
+      "doc": "P1",
+      "quote": "Credit card business was set up in FY22, and the C:I ratio has come down from 240% to 80.4% by H1 FY27."
+     }
+    ],
+    "watch": "Book growth has slowed to 14% and early-delinquency (SMA) in cards rose from 1.35% to 1.49% in the quarter, which management called normal variation."
+   },
+   {
+    "name": "Gold loans",
+    "kind": "product",
+    "what": "Gold loans are one of the newer products the bank lists among its launches since the merger. The book was Rs 5,850 crore at September 2026, up 119.3% in a year and 19.6% in the quarter, and is about 2% of loan assets.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated in the documents; listed as a new product launch since the merger.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 119.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs 5,850 crore is the loan book at 30 September 2026, against Rs 2,668 crore a year earlier (P1 loan table). No revenue is disclosed.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The book is about 1.7% of loan assets (Rs 5,850 crore of Rs 3,46,913 crore) and is more than doubling yearly against underlying loan growth of about 22%. Its share should rise if that pace holds, but the documents give no target.",
+    "earnings_effect": "The CEO said in April 2026 that gold loans were still loss-making while being built; no later figure is given.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "New product launches: Prime HL, Credit Cards, Gold Loan, Education Loan, Tractor Loan"
+     },
+     {
+      "doc": "T4",
+      "quote": "Gold loans is loss making, I don't deny."
+     }
+    ],
+    "watch": "Management gives no profitability timeline or target for gold loans, and the growth is from a small base."
+   },
+   {
+    "name": "Rs 7,500 crore equity raise by preferential issue",
+    "kind": "capacity",
+    "what": "On 4 December 2026 the board approved raising up to about Rs 7,500 crore from global and domestic institutional investors by preferential issue. This is about 15% of the Rs 49,445 crore net worth at September 2026 and would lift a CET-1 ratio that had slipped to about 13.0%. Management had said in April 2026 that it would need more capital to keep growing loans at about 20%.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board meeting and press release of 4 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fund raise of up to about Rs 7,500 crore.",
+     "market": null
+    },
+    "numbers_note": "Rs 7,500 crore is capital to be raised, not revenue. The filing text supplied gives no price, investor names or completion date.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capital supports loan growth; it is not itself a source of sales. The documents do not say how much extra lending it funds.",
+    "earnings_effect": "Management said fresh capital would add cushion to the net interest margin outlook of about 5.8%. The effect on per-share earnings and return on equity from the new shares is not stated.",
+    "evidence": [
+     {
+      "doc": "F043",
+      "quote": "IDFC FIRST Bank to Raise ₹7,500 Crore from Leading Global and Domestic"
+     },
+     {
+      "doc": "T1",
+      "quote": "It will add more cushion to this actually."
+     }
+    ],
+    "watch": "The terms, dilution and completion of the issue are not in the documents supplied."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "RBI's FCNR(B) scheme window drew large foreign-currency deposits from NRIs into Indian banks; this bank took about 2.7% of the country's inflow, above its roughly 1.7% NRI deposit share.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "At mobilization of USD3.6 billion, the bank garnered about 2.7% of the overall mobilization the country received under this scheme."
+   },
+   {
+    "condition": "Interest rates are rising: the repo rate went up 25 basis points and management assumes 25 more in FY27 and 25 in FY28. About 32% of the loan book is repo-linked, and half the deposits are CASA, which reprices slowly.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So a 25 bps repo increase has already happened."
+   },
+   {
+    "condition": "IRDAI has issued a consultation paper on insurance commissions which, in its current form, would cut the bank's distribution fee income from next year. Management expects the FCNR benefit, repo hikes and product changes to broadly offset it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But we have estimated the impact as is in the current form that if this has to come, this will definitely reduce our fee income."
+   },
+   {
+    "condition": "El Niño and drought declared in some states (Maharashtra and Karnataka are named) could hurt rural and retail loan repayment. Management sees no stress in its data yet and holds a Rs 515 crore contingency provision.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But this impact of the El Nino and the drought in Maharashtra, Karnataka, etcetera, we want to watch it much more carefully and cautiously before we make new comments."
+   },
+   {
+    "condition": "The move to expected-credit-loss provisioning from 1 April 2027 needs more provisions and capital. Management expects revised credit-risk and operational-risk weight rules to offset it, with a slightly higher steady-state credit cost.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "the impact is broadly sort of neutral on the CET-1 ratio."
+   }
+  ],
+  "summary": "Little here is a new business; what is new is mostly on the funding side. The largest item is a one-time FCNR(B) mobilisation in the September 2026 quarter: Rs 34,390 crore of NRI deposits (about 10% of deposits) and Rs 24,885 crore of linked loans (about 7% of loan assets), with a first international bond issue of US$950 million and first investment-grade international ratings. Management says this funding is about 1% cheaper than domestic deposits and helps profit from FY28, though it cut reported margin to 5.58%; as low-spread lending with no further pipeline it is likely to be a small, shrinking share of income. On the lending side, the corporate book is growing again (Rs 70,312 crore, up 33.5%, roughly 15% of sales at the stated 9.2% yield), credit cards have passed 5 million and gold loans are doubling from a small base; each is an extension of existing banking and the latter two were loss-making earlier in the year. The main earnings driver management describes is operating leverage, not a new product: costs growing about 500 basis points slower than income, an incremental cost-to-income ratio of 55%, and return on assets of 0.93% in the quarter with a 1% aim for FY27. A Rs 7,500 crore equity raise was announced in December 2026. Still unproven are the margin recovery to 5.8% (which assumes more rate hikes), the offset to the insurance-commission rule change, credit costs through a drought year, and controls after the February 2026 branch fraud, which cost about Rs 645 crore of principal.",
+  "nothing_new_because": null
+ }
+}

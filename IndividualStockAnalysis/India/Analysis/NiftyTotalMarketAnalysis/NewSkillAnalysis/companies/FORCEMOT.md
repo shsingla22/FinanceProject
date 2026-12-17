@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Passenger Cars & Utility Vehicles): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Passenger Cars & Utility Vehicles): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

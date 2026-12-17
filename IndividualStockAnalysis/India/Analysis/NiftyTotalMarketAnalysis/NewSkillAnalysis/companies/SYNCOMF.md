@@ -80,7 +80,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “The rapidly growing e-pharmacy market in India, aided by CDSCO e-pharmacy rules and rising integration with the Ayushman Bharat Digital Mission, presents a compelling opportunity to enhance accessibility and reach in previously under served markets.”
 - *annual report, year to 31 Mar 2026* — “India's pharmaceutical market is estimated at approximately US$ 60 Billion in calendar year 2026”
 
-**Across the industry** (Pharmaceuticals): of the 9 other companies read, 89% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 18 other companies read, 94% have a condition working for them that is at least moderate.
 
 ## Management
 

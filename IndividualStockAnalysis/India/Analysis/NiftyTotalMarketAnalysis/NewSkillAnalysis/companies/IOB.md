@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Public Sector Bank): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Public Sector Bank): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

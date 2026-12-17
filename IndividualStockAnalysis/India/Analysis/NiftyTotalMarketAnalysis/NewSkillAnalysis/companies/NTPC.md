@@ -220,6 +220,8 @@ From the documents:
 - *call of 6 Nov 2026* — “However, due to transmission constraint, NGEL is facing curtailment of power from RE projects, which is a phenomenon faced by other RE projects in the country too.”
 - *call of 6 Nov 2026* — “The Government of India has published draft rules under the SHANTI Act for setting up nuclear power plants in the country.”
 
+**Across the industry** (Power Generation): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*

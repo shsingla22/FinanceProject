@@ -132,7 +132,7 @@ The year's larger orders, as the documents give them:
 | When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
 |---|---|---|---|---:|---:|---|
 | 24 Aug 2026 | Five-year strategic deal of €1.25 billion to industrialise AI across Porsche's engineering, manufacturing, operations and customer experience, effective when the MHP acquisition closes. Value is in … | Porsche AG | — | — | — |  |
-| 9 Jul 2026 | Net-new US$800 million AI-led business transformation mega deal (announced 27 May 2026) covering infrastructure, applications, S/4HANA and business processes. Converted at about ₹94.8 per US$, the … | SKF | — | — | — |  |
+| 9 Jul 2026 | Net-new US$800 million AI-led business transformation mega deal (announced 27 May 2026) covering infrastructure, applications, S/4HANA and business processes. Converted at about ₹94.8 per US$, the … | SKF | ₹7,584 cr* | — | — |  |
 | 9 Apr 2026 | Three mega deals in the March 2026 quarter (individual values not stated), part of US$12 billion of bookings that quarter; two were renewals or expansions with long-standing clients. | Marks and Spencer; a leading UK telecom operator; a leading American healthcare and pharmacy retailer | — | — | — |  |
 | 1 Oct 2026 | Transition of Best Buy's India global capability centre to TCS, to be turned into an AI capability centre; value not stated. | Best Buy | — | — | — |  |
 | 18 Nov 2025 | Five-year deal to transform healthcare supply chain delivery using AI and cloud; value not stated. | NHS Supply Chain | — | — | — |  |
@@ -140,6 +140,8 @@ The year's larger orders, as the documents give them:
 | 13 Jul 2026 | Multi-million, multi-year deal to transform ABB's global network operations with AI; value not stated. | ABB | — | — | — |  |
 | 8 Jun 2026 | Multimillion-euro AI-powered services transformation deal; value not stated. | Canada Life | — | — | — |  |
 | 8 Sep 2026 | ₹122 crore bid won to build an AI-enabled digital governance platform; small against the company's sales but one of the few wins with a stated value. | Odisha Government | ₹122 cr | 0.0% | 0.1% |  |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 Those with a stated value add up to ₹122 cr: 0% of the sales of the last four quarters.
 
@@ -194,7 +196,7 @@ From the documents:
 - *call of 14 Oct 2026* — “there are tailwinds on the back of vendor consolidation in those traditional areas as well.”
 - *filing of 9 Oct 2026* — “Our PERM applications were in single digits in the last two years and hence we do not expect the suspension of the program to impact our workforce strategy and customer engagements.”
 
-**Across the industry** (Computers - Software & Consulting): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

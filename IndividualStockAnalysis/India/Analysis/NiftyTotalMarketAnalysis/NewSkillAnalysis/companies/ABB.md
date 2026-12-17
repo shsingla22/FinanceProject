@@ -156,7 +156,7 @@ From the documents:
 - *call of 7 Aug 2026* — “So at this moment, I will not say it is completely behind, but it is definitely relaxed and we got an extension of time, and we also learned how to meet those type of requirements.”
 - *call of 20 Nov 2026* — “I think the key driver for this is around demand, which is likely to go up by 2x from 270 gigawatts, 450 gigawatts.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -1,0 +1,1054 @@
+{
+ "symbol": "JSWINFRA",
+ "stamp": "8d82e4ebee14946562d5ffa435b086dc",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:58:37",
+ "usage": {
+  "input": 80468,
+  "output": 21044,
+  "seconds": 178
+ },
+ "cost_usd": 1.4855040000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5798.0,
+   "sales_prev_ttm_cr": 4955.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1481.0,
+   "sales_growth_latest_quarter": 0.16982622432859396,
+   "opm_pct": 46.0,
+   "industry": "Port & Port services",
+   "broad_industry": "Transport Infrastructure",
+   "market_value_rank": 133
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836914",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712031",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106619054",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106503348",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859055",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830415",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106447506",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106463140",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463495",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — CDP Scores",
+    "doc_id": "106466822",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472212",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Disclosure of material issue — JSW Infrastructure Limited has informed regarding receipt of Order by Ennore Coal Terminal Private Limited (Subsidiary Company of JSW Infrastructure Limited) from GST Authorities",
+    "doc_id": "106482677",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498196",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — JSW Infrastructure Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499204",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Press Release\".",
+    "doc_id": "106499253",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106499430",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 16, 2026.",
+    "doc_id": "106499462",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Approval of ESOP Scheme",
+    "doc_id": "106499487",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Company's Resolution Plan for NCR Rail Infrastructure Limited - Update'.",
+    "doc_id": "106506498",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Incorporation — Incorporation of step down wholly owned subsidiary- Khurja Rail Terminal Private Limited",
+    "doc_id": "106507101",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Disclosure of material issue — Update - Material litigation under Regulation 30(4) of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106518094",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Updates on Acquisition",
+    "doc_id": "106519245",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Intimation of CSA Score",
+    "doc_id": "106528281",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 20, 2026.",
+    "doc_id": "106541179",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Appointment — Appointment of Mr Kartick Maheshwari as Non- Executive Independent Director of the company w.e.f. February 20, 2026.",
+    "doc_id": "106541194",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Project Completion Certificate-JSW JNPT Liquid Terminal Private Limited'.",
+    "doc_id": "106542653",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106549122",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106554107",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572815",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106589280",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Permission to commence operation at the Berth No. 7 & Back Up Area of Netaji SubhashDock under Syama Prasad Mookerjee Port, Kolkata'.",
+    "doc_id": "106614165",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — JSW Infrastructure Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614610",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Media Release on Audited Standalone and Consolidated Financial Results for the quarter andyear ended 31st March, 2026\".",
+    "doc_id": "106614636",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106614669",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106658624",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Updates — Audited Standalone and Consolidated Financial Statements for the Financial Year ended 31st March, 2026",
+    "doc_id": "106669027",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'JSW Infrastructure Limited has informed the Exchange regarding Qualified institutions placement of equity shares of face value of &#8377; 2 each (the Equity Shares) by JSW Infrastructure Limited and an offer for sale of Equity Shares by Sajjan Jindal Family Trust, as the promoter selling shareholder (the Promoter Selling Shareholder) under the provisions of Chapter VI of Securities and Exchange B",
+    "doc_id": "106669908",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106669936",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Update- Qualified institutions placement of equity shares of face value of Rs. 2 each by JSW Infrastructure Limited and an offer for sale of Equity Shares by Sajjan Jindal Family Trust, as the promoter selling shareholder under the provisions of Chapter VI of Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018, as amended, and Sections 42 and 62",
+    "doc_id": "106676184",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — update on Qualified Institutions Placement- allotment of equity shares",
+    "doc_id": "106677797",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Qualified Institutional Placement — Qualified Institutional Placement- allotment of equity shares",
+    "doc_id": "106677812",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"JSW Infrastructure Completes Rs.7,503 Crore QIP; Backed by Marquee Global and Domestic Investors\".",
+    "doc_id": "106683274",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Agreement between JSW Jatadhar Marine Services Private Limited, (wholly owned subsidiary of the Company) and JSW Utkal Steel Limited",
+    "doc_id": "106689708",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates Communication to Shareholders - Intimation of Tax Deduction at Source on Dividend for the Financial Year ended 31st March, 2026",
+    "doc_id": "106692476",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Acquisition — Acquisition- Incorporation of a wholly owned subsidiary company",
+    "doc_id": "106693710",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Intimation of the date of the 20th Annual General Meeting of the Members of the Company and Cut-off date for e-voting.",
+    "doc_id": "106703664",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — JSW Infrastructure Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106705001",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Media Release on Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended 30th June, 2026\".",
+    "doc_id": "106705057",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Submission of machine-readable copy of Unaudited Standalone and Consolidated Financial Results for the quarter ended 30th June, 2026'.",
+    "doc_id": "106706793",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Letter to the Members providing web-link and QR code for accessing the Integrated Annual Report for the Financial Year 2025-26",
+    "doc_id": "106708044",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106740013",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106753605",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — change in the role of Non-Executive Director",
+    "doc_id": "106762838",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Acquisition — Acquisition of NCR Rail Infrastructure Limited on implementation of the Resolution Plan under the Insolvency and Bankruptcy Code, 2016.",
+    "doc_id": "106778058",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Bagging/Receiving of orders/contracts — Letter of Intent for setting up of an Inland Container Depot at Village Kudathini, Ballari District, Karnataka",
+    "doc_id": "106779151",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817046",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — JSW Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830344",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Media Release on Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended 30th September, 2026\".",
+    "doc_id": "106830389",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — change in Corporate Office Address of Registrar and Share Transfer Agent of the Company",
+    "doc_id": "106854842",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106859098",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106874309",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106875843",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — - ESG Rating by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106878764",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106882438",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106882892",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JSW Infrastructure runs ports and port terminals in India with 186 million tonnes a year of capacity, handling mostly bulk cargo (coal, iron ore), plus some liquids and containers. JSW Group companies supplied 55% of Q2 FY27 volume and third parties 45%. Since October 2024 it has also built a logistics business of container freight stations, inland container depots, rail cargo terminals and rail rakes. In Q2 FY27 ports brought in ₹1,202 crore of the ₹1,481 crore operating revenue (about 81%) and logistics ₹279 crore (about 19%).",
+  "new": [
+   {
+    "name": "Logistics platform (Navkar, rail terminals, container depots)",
+    "kind": "business_line",
+    "what": "The company entered logistics in October 2024 by buying Navkar Corporation. It has since grown from 3 to 8 locations, from 8 to 78 rail rakes and from about 2,400 to nearly 5,000 domestic containers. In the last year it added three rail logistics companies, NCR Rail Infrastructure, and approvals or awards for cargo terminals and a container depot. This is the one new business already visible in the numbers.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "October 2024",
+    "numbers": {
+     "revenue_cr": 517,
+     "revenue_period": "H1 FY27 (Q2 FY27: ₹279 crore)",
+     "share_of_sales_pct": 17.7,
+     "growth_pct": 72,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 9000,
+     "target": "FY27E revenue ₹1,400 crore and EBITDA ₹400 crore; FY28E revenue ₹2,800 crore and EBITDA ₹700 crore; FY30 targets revenue ₹8,000 crore and EBITDA ₹2,000 crore",
+     "market": "Rail freight volume in H1 FY27 – 834 MT (FY26 – 1,670 MT); rail targeting 45% share of freight by 2030"
+    },
+    "numbers_note": "Share of sales is ₹517 crore over ₹2,926 crore of H1 FY27 operating revenue. Capex of ₹9,000 crore is the stated FY25-30 plan for logistics, not money already spent. On the call management said the FY27 logistics revenue number had been cut because rail haulage charges are now netted off, while the ₹400 crore EBITDA target was kept.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Guidance for FY28 is logistics revenue of ₹2,800 crore against consolidated revenue of ₹10,800 crore, about 26%. The FY30 logistics target is ₹8,000 crore.",
+    "earnings_effect": "Logistics margin is lower than ports (28.9% against 49.4% in Q2 FY27) but rising fast: segment EBITDA went from ₹25 crore to ₹81 crore year on year. FY27 margin guidance was raised to 28% from 24% with the EBITDA target held at ₹400 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In just two years, we have expanded our network from 3 locations to 8 locations across India, scaled our rake fleet nearly tenfold from 8 to 78 rakes and increased our domestic container fleet from approximately 2,400 containers to nearly 5,000 containers."
+     },
+     {
+      "doc": "T1",
+      "quote": "Operating EBITDA for the logistics segment stood at INR81 crores, up from INR25 crores, representing a 3.3x increase Y-o-Y."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have revised the FY27 logistics EBITDA margin guidance to 28% from 24%, while retaining the overall logistics EBITDA target of INR400 crores."
+     }
+    ],
+    "watch": "H1 FY27 logistics EBITDA was only ₹153 crore against a ₹400 crore full-year target, so the second half must deliver about ₹247 crore from rakes that only began arriving in September."
+   },
+   {
+    "name": "Specialised rail rake fleet (GPWIS and LSFTO rakes)",
+    "kind": "business_line",
+    "what": "Inside logistics, the company now owns or leases freight rakes under two Indian Railways schemes and earns the freight rebate and a premium on them. The fleet rose from 42 to 78 rakes during Q2 FY27, with 110 planned by March 2027 and an initial goal of about 267 rakes. It came with the February 2026 purchase of three JSW rail logistics companies.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Rail logistics companies acquired with effect from 3rd February, 2026",
+    "numbers": {
+     "revenue_cr": 56,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 3.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "110 rakes by March 2027; initial guidance of about 267 rakes (157 container, 110 LSFTO), described as a fluid target",
+     "market": null
+    },
+    "numbers_note": "The ₹56 crore is derived as management directed: logistics revenue of ₹279 crore less Navkar revenue of ₹223 crore. The balance may include small amounts from other logistics units. This revenue is part of the logistics platform above, not additional to it.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹56 crore a quarter came from roughly 42 rakes. Management said LSFTO rake revenue scales roughly linearly, so 110 rakes implies near ₹590 crore a year, a little over 5% of the ₹10,800 crore FY28 revenue guidance. This is rough arithmetic, not a company figure.",
+    "earnings_effect": "Very high margin: management put the rake business EBITDA margin at around 90% because haulage charges are netted off revenue. Leased rakes add to finance cost through lease accounting.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The EBITDA margin is around 28% overall, whereas the margins for the rake business stood at around 90%, because in the revenue part, we only take the premium and the rebate."
+     },
+     {
+      "doc": "T1",
+      "quote": "A further 32 rakes are expected to be delivered over H2, which would take the total fleet size to 110 by March 2027."
+     }
+    ],
+    "watch": "Container rake revenue depends on volumes rather than fleet size, and the documents give no separate profit figure for rakes after lease and depreciation costs."
+   },
+   {
+    "name": "Jatadhar Port and the Odisha slurry pipeline",
+    "kind": "capacity",
+    "what": "The company is building a 30 million tonne greenfield port at Jatadhar, Odisha, and a 302 km, 30 million tonne iron ore slurry pipeline to feed it. The pipeline is a new kind of asset for the company and is backed by a long-term take-or-pay agreement with JSW Steel. Both are due for completion by March 2027, and the port has environmental clearance for 52 million tonnes.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Novation agreement for the Jatadhar concession executed on 7th July 2026; construction under way before that",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7050,
+     "target": "Port mechanisation and pipeline construction to be completed by March 2027; cape-size handling at Jatadhar in Q3 '28",
+     "market": null
+    },
+    "numbers_note": "Capex is the sum of the stated estimates: ₹3,050 crore for Jatadhar Phase I and ₹4,000 crore for the slurry pipeline.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Ports revenue is guided to rise from ₹5,200 crore in FY27 to ₹8,000 crore in FY28 as 114.3 million tonnes of capacity is added. These two projects are 60 of those 114.3 million tonnes, which pro rata is roughly ₹1,470 crore, or about 14% of the ₹10,800 crore FY28 guidance. The documents give no project-level revenue.",
+    "earnings_effect": "Not stated for these projects. The slurry pipeline has a take-or-pay agreement with JSW Steel, and the strategy slide describes greenfield ports as high-margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The project remains on schedule for commissioning by March '27."
+     },
+     {
+      "doc": "P1",
+      "quote": "Long term Take or Pay Agreement with JSW Steel in place"
+     },
+     {
+      "doc": "T1",
+      "quote": "Cargo we will be starting to handle by end of March '27 or April of '27."
+     }
+    ],
+    "watch": "Cargo depends on the JSW steel plant and on a rail corridor that management said needs at least another two years, and the answers on when cargo handling starts were not fully consistent."
+   },
+   {
+    "name": "Kolkata container terminals",
+    "kind": "capacity",
+    "what": "The company is moving into container handling at scale with two concessions at Netaji Subhash Dock, Kolkata: a 6.3 million tonne terminal and the 13 million tonne Outer Container Terminal with berths 1 to 5. Interim operations at the first began in Q2 FY27 with 0.05 million tonnes handled. Management names containers and liquids as its main diversification away from bulk.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First concession signed September 2025; interim operations from mid-2026; outer terminal concession signed 12th August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 740,
+     "target": "First terminal expected complete in Q3 FY28; total Kolkata container capacity of approximately 1.4 million TEUs once the outer terminal is operational",
+     "market": null
+    },
+    "numbers_note": "The ₹740 crore capex is for the first 6.3 million tonne terminal only. Capex for the outer terminal is not given, and management said it sits outside the ₹30,000 crore port capex plan.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for the Kolkata terminals. By capacity, 19.3 million tonnes compares with 186 million tonnes operating today and the 400 million tonne FY30 goal.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Once operational, the project will increase our total container handling capacity in Kolkata to approximately 1.4 million TEUs, significantly strengthening our presence in Eastern India, enhancing our container cargo volumes and enhancing our ability to serve the trade."
+     },
+     {
+      "doc": "P1",
+      "quote": "Capacity of 0.45 million TEUs (6.3mtpa), estimated Capex of ₹740 Crore"
+     }
+    ],
+    "watch": "Volumes so far are tiny, the first terminal is still under construction, and no timeline or capex is given for the outer terminal."
+   },
+   {
+    "name": "Jaigarh and Dharamtar expansion",
+    "kind": "capacity",
+    "what": "The company is adding 36 million tonnes at its two main Maharashtra ports to serve a 5 million tonne expansion of JSW Steel's Dolvi plant. Berth works are largely done and mechanisation is in progress. This is more capacity of the kind it already runs, for its existing anchor customer.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction; no start date given in these documents",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2359,
+     "target": "Dharamtar mechanisation by March 2027 and Jaigarh by June 2027; Jaigarh and Dharamtar together to handle around 46 million tonnes in FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The 36 million tonnes is about 31% of the 114.3 million tonnes behind the guided ₹2,800 crore rise in ports revenue from FY27 to FY28. Pro rata that is under ₹900 crore, or about 8% of the ₹10,800 crore FY28 guidance. The documents give no project-level revenue.",
+    "earnings_effect": "Management expects a pickup in Jaigarh volumes in H2 to lift port margins, since Jaigarh earns more than the 30% to 35% margin coal terminals that drove recent growth.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Capacity Expansion – 36mtpa at Dharamtar (21mtpa) and Jaigarh (15 mtpa), on the back of expansion of 5mtpa Steel-making capacity of Anchor customer at Dolvi"
+     },
+     {
+      "doc": "T1",
+      "quote": "So the next jump that we will see in group cargo will happen when Dolvi steel plant moves into its next phase of expansion."
+     }
+    ],
+    "watch": "The new capacity fills only when the Dolvi steel plant expansion comes on, the timing of which these documents do not give."
+   },
+   {
+    "name": "LPG terminal at Jaigarh",
+    "kind": "capacity",
+    "what": "A 2 million tonne LPG facility at Jaigarh would add a liquid cargo the port does not handle today. Berth and dredging work is done, with ship berthing planned by March 2027. The two large storage tanks were delayed by a change of planning authority and are now due by December 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction; no start date given in these documents",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 900,
+     "target": "Marine operations in new berth to start by March 2027, subsequently tank terminals will be completed by December 2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give 2 million tonnes of capacity and ₹900 crore of capex but no revenue or tariff for the LPG terminal.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Marine operations in new berth to start by March 2027, subsequently tank terminals will be completed by December 2027"
+     },
+     {
+      "doc": "T1",
+      "quote": "So that led to delays in getting the regulatory approval."
+     }
+    ],
+    "watch": "The tankage has already slipped on regulatory approvals and no customer or offtake arrangement is disclosed."
+   },
+   {
+    "name": "Ash Shiwaymiyyah Port, Oman",
+    "kind": "geography",
+    "what": "A step-down subsidiary agreed in November 2025 to take 51% of a port company set up by Minerals Development Oman, to build a 27 million tonne port. Tenders have been floated and ₹40 crore of equity was put in during Q2 FY27. It would be the company's first port built outside India and counts towards the 400 million tonne FY30 goal.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Share subscription and purchase agreement signed 17th November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Work expected to start in Q4 of FY27; part of the 90 million tonnes of capacity to be added between FY28 and FY30; a Phase 2 is possible",
+     "market": null
+    },
+    "numbers_note": "The only money stated is ₹40 crore of equity infused in Q2 FY27, awaiting allotment. Project capex is not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give 27 million tonnes of planned capacity but no revenue, tariff or project cost, and construction has not started.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So in Oman, we already have floated the tenders for the project, and we are going to receive the bid somewhere in mid-November."
+     },
+     {
+      "doc": "T1",
+      "quote": "Further update on Oman is in this quarter, we have subscribed to the equity capital by infusing INR40 crores waiting allotment."
+     }
+    ],
+    "watch": "Nothing is built yet, and the company's other Gulf asset at Fujairah shows how exposed the region is to disruption."
+   },
+   {
+    "name": "Keni and Murbe greenfield ports",
+    "kind": "capacity",
+    "what": "Two greenfield ports, Keni in Karnataka (30 million tonnes) and Murbe in Maharashtra (33 million tonnes), are planned to help take capacity from 300 to 400 million tonnes by FY30. Murbe is at land acquisition and tendering. Keni is still waiting for environmental clearance, which management expects in another 3 to 4 months.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Keni concession agreement signed November 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4119,
+     "target": "Keni commercial operations expected to commence in FY 2030; Murbe work expected to start in Q4 of FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹4,119 crore capex is for Keni only. Murbe's capex is not given in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Together they are 63 million tonnes of planned capacity, but neither is under construction, Keni is due only in FY30, and no revenue is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "However, there, we expect it to take another 3 to 4 months to get the EC, after which the entire process for getting the construction on."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Murbe, we are already proceeding with land acquisition and the process of inviting tenders has already been done."
+     }
+    ],
+    "watch": "Keni is already delayed on environmental clearance and both ports must be built in about three years to meet the FY30 goal."
+   },
+   {
+    "name": "Ramayapatnam Port award, Andhra Pradesh",
+    "kind": "order",
+    "what": "On 8th December 2026 the company received a Letter of Award from the Andhra Pradesh Maritime Board to develop, operate and maintain Ramayapatnam Port on a design, build, finance, operate and transfer basis. It came after the latest call and presentation. The filing excerpt gives no capacity, cost or terms.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Letter of Award received 8th December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing mentions an upfront amount but the figure is cut off in the text provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue or capex for this port.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F058",
+      "quote": "Company has received Letter of Award (“LOA”) from the Andhra Pradesh Maritime Board (“APMB”) for the development, operation and maintenance of Ramayapatnam Port, Prakasam District on Design, Build, Finance, Operate and Transfer (“DBFOT”) basis (“the Project”)."
+     }
+    ],
+    "watch": "Only a Letter of Award exists; the terms, capital needed and timeline are not disclosed in the text available."
+   },
+   {
+    "name": "Dredging joint venture with Boskalis",
+    "kind": "partnership",
+    "what": "On 9th December 2026 the company approved a 50:50 joint venture in India with Boskalis Contracting APAC, part of Royal Boskalis of the Netherlands. The venture will buy a trailing suction hopper dredger for up to EUR 24.5 million. It gives the company its own dredging capability to support its port projects.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Agreements approved 9th December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The dredger price is stated only in euros (up to EUR 24.5 million plus taxes and charges, shared equally). No rupee figure or exchange rate is given, so it is not converted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for the venture; it is described as support for the company's own port development.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F059",
+      "quote": "As part of the partnership, the Company and Boskalis will infuse equal funds in the JV to acquire the Trailing Suction Hopper Dredger (“TSHD”) Beachway for up to EUR 24.5 million (plus applicable taxes and charges)"
+     }
+    ],
+    "watch": "The venture is not yet incorporated and the documents do not say whether it will earn outside revenue or only serve the company's own projects."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-09",
+    "what": "Letter of Award to develop, operate and maintain Ramayapatnam Port, Prakasam District, on a design, build, finance, operate and transfer basis",
+    "customer": "Andhra Pradesh Maritime Board",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F058",
+    "quote": "Company has received Letter of Award (“LOA”) from the Andhra Pradesh Maritime Board (“APMB”) for the development, operation and maintenance of Ramayapatnam Port, Prakasam District on Design, Build, Finance, Operate and Transfer (“DBFOT”) basis (“the Project”)."
+   },
+   {
+    "date": "2026-06-09",
+    "what": "Letter of Award for the Outer Container Terminal and berths 1 to 5 at Netaji Subhash Dock, Kolkata (13 million tonnes a year); 30-year concession signed 12th August 2026",
+    "customer": "Syama Prasad Mookerjee Port Authority, Kolkata",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F029",
+    "quote": "The project involves building two outer container handling berths and taking over existing 5 berths at NSD with a combined capacity to handle 0.93 million TEUs (equivalent to 13 million tonnes per annum) of containers and multipurpose cargo."
+   },
+   {
+    "date": "2026-07-07",
+    "what": "Novation of the Jatadhar captive jetty concession in Odisha to the company's subsidiary",
+    "customer": "JSW Utkal Steel Limited (with Government of Odisha approval)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "In line with the aforesaid approval, a novation agreement has been executed today between JSW Utkal and JSW Jatadhar, for the development of captive jetty, as mentioned hereinbefore, at Jatadhar Muhan in Jagatsinghpur district of Odisha."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Letter of Allotment for a Gati Shakti Multi-Modal Cargo Terminal at New Shambhu station, Punjab",
+    "customer": "Dedicated Freight Corridor Corporation of India Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F054",
+    "quote": "The project involves development and operation of a GCT at New Shambhu station, near Rajpura, Punjab, on DFCCIL / Railway land and is intended to facilitate freight movement and augment terminal capacity through private participation."
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Letter of Acceptance to Navkar for a Gati Shakti Multi-Modal Cargo Terminal at Kulipalaiyam, Tamil Nadu",
+    "customer": "Southern Railway (Salem division)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F050",
+    "quote": "it has received Letter of Acceptance from the Office of the Sr. DCM, Commercial Department, Salem, Southern Railway, Tamil Nadu, for the “Contract for Construction & Operation of Gati Shakti Multi-Modal Cargo Terminal” entirely on Railway Land at Kulipalaiyam station in Uttukuli to Tiruppur section."
+   },
+   {
+    "date": "2026-09-11",
+    "what": "Letter of Intent to set up an Inland Container Depot at Kudathini, Ballari District, Karnataka",
+    "customer": "Inter-Ministerial Committee, Ministry of Finance (Central Board of Indirect Taxes and Customs)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F049",
+    "quote": "for setting up of an ICD at Village Kudathini, Ballari District, Karnataka, which is the first ICD in the Ballari region, for handling of Import / Export cargo subject to the terms and conditions as mentioned in the LOI."
+   },
+   {
+    "date": "2025-12-19",
+    "what": "Letter of Acceptance to Navkar for a Gati Shakti Multi-Modal Cargo Terminal at Somathane, Maharashtra",
+    "customer": "Central Railway (Mumbai division)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F005",
+    "quote": "it has received “Letter of Acceptance” from Central Railway, Divisional Office, Commercial Department, CSMT Mumbai for the “Contract for Development of Gati Shakti Multi-Modal Cargo Terminal under GCT policy at Somathane - Entirely on Railway Land”."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-09",
+    "kind": "joint_venture",
+    "with": "Boskalis Contracting APAC Pte. Ltd., Singapore (Royal Boskalis group)",
+    "what": "A 50:50 joint venture company in India that will buy a trailing suction hopper dredger for up to EUR 24.5 million.",
+    "opens": "In-house dredging and marine capability to support the company's port projects.",
+    "value_cr": null,
+    "doc": "F059",
+    "quote": "strategic partnership, by incorporating a new company (“JV”) in India, wherein the Company and Boskalis, each will hold 50% of the equity share capital of the JV."
+   },
+   {
+    "date": "2025-11-17",
+    "kind": "joint_venture",
+    "with": "Minerals Development Oman, SAOC",
+    "what": "Agreement for a step-down subsidiary to take 51% of South Minerals Port Company SAOC, Oman, with a shareholders' agreement with MDO.",
+    "opens": "A 27 million tonne port in Oman, the company's first port development outside India.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Upon completion of the transaction contemplated under the SSPA, JSW Overseas FZE will hold 51% of the total equity share capital of the Port SPV, and accordingly, the Port SPV will become a step-down subsidiary of the Company."
+   },
+   {
+    "date": "2026-02-04",
+    "kind": "acquisition",
+    "with": "JSW Shipping & Logistics Private Limited (seller, a JSW group company)",
+    "what": "Purchase of 100% of JSW Rail Infra Logistics, JSW Minerals Rail Logistics and JSW (South) Rail Logistics, completed with effect from 3rd February 2026.",
+    "opens": "The rail rake business under the railway freight schemes.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "Consequently, JSW Rail, JSW Minerals and JSW South have now become step-down wholly owned subsidiaries of the Company."
+   },
+   {
+    "date": "2026-09-10",
+    "kind": "acquisition",
+    "with": "NCR Rail Infrastructure Limited (acquired through the insolvency resolution process)",
+    "what": "Acquisition of NCR Rail Infrastructure through the step-down subsidiary Khurja Rail Terminal, after tribunal approval of the resolution plan in January 2026.",
+    "opens": "A rail-linked inland container depot in the National Capital Region, extending the logistics network to north India.",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "has successfully implemented the Approved Resolution Plan and consequently acquired NCR Rail, effective 10th September, 2026"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Middle East disruption has shut the Fujairah liquid terminal's contribution and cut demand for storage tanks there; the terminal earned ₹250 crore of EBITDA in FY26 and made a loss of about ₹16 crore in H1 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the demand for storage tanks in that area has come down substantially because of the problem."
+   },
+   {
+    "condition": "Indian Railways schemes (GPWIS and LSFTO) let private operators own wagons and earn freight rebates of 10% to 12% for 15 to 20 years, which underpins the company's rake business.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Both schemes foster private participation, infrastructure modernization and cost-effective logistics, aligning with India's broader economic and environmental goals."
+   },
+   {
+    "condition": "Government major ports are moving to a landlord model and privatising terminals, which is the source of the company's Kolkata wins and its bids for container and liquid terminals in south India.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Adoption of the Landlord Model: Huge Opportunity for the Pan India Private Terminal Operators"
+   },
+   {
+    "condition": "Group cargo grows in steps as JSW Steel adds capacity; the next step depends on the Dolvi plant expansion.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So the next jump that we will see in group cargo will happen when Dolvi steel plant moves into its next phase of expansion."
+   },
+   {
+    "condition": "Rupee depreciation and higher yields caused unrealised forex losses that pulled Q2 FY27 profit before tax down to ₹431 crore from ₹463 crore, despite higher revenue.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The decline was primarily driven by unrealized forex losses on account of rupee depreciation, an upward shift in yield curve and higher depreciation charges"
+   }
+  ],
+  "summary": "The genuinely new business at JSW Infrastructure is logistics, entered in October 2024 and now about 18% of sales: ₹517 crore of revenue in H1 FY27, up 72%, with segment EBITDA more than tripling. Within it, a rail rake fleet that went from 8 to 78 rakes in two years earns about a 90% EBITDA margin. Management guides logistics to ₹2,800 crore in FY28 (about 26% of guided group revenue of ₹10,800 crore) and ₹8,000 crore by FY30. The rest of what is new is port capacity: Jatadhar Port and a slurry pipeline in Odisha due by March 2027, expansion at Jaigarh and Dharamtar, an LPG terminal, container terminals in Kolkata, and earlier-stage ports in Oman, Keni, Murbe and now Ramayapatnam. The plan is to take capacity from 186 to 300 million tonnes by FY28 and 400 by FY30, funded partly by a ₹6,555 crore share placement in June 2026. On earnings, guidance implies EBITDA rising from ₹2,604 crore in FY26 to about ₹3,000 crore in FY27 and ₹5,000 crore in FY28, but port margins have slipped (49.4% against 53.1%) and Q2 profit after tax fell to ₹328 crore from ₹369 crore. Still unproven are the steep second-half ramp needed for FY27, the near-doubling of revenue guided for FY28 from projects not yet commissioned, the timing of JSW Steel's expansions, Keni's clearance, and any recovery at Fujairah.",
+  "nothing_new_because": null
+ }
+}

@@ -218,6 +218,8 @@ From the documents:
 - *call of 9 Nov 2026* — “As a precaution, the browser programs have distrusted the related route.”
 - *call of 9 Nov 2026* — “So that's where the token revenue got affected.”
 
+**Across the industry** (IT Enabled Services): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*

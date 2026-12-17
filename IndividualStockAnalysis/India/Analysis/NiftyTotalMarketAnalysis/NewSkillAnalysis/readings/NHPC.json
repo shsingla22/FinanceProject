@@ -1,0 +1,1186 @@
+{
+ "symbol": "NHPC",
+ "stamp": "f3c858b6296cb6aa932c29657f2bdbef",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:02:15",
+ "usage": {
+  "input": 106871,
+  "output": 17754,
+  "seconds": 155
+ },
+ "cost_usd": 1.5651279999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13328.0,
+   "sales_prev_ttm_cr": 11213.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4483.0,
+   "sales_growth_latest_quarter": 0.3322436849925705,
+   "opm_pct": 64.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 144
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859238",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639517",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532374",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — update under Regulation 30(5) of SEBI LODR. The details are given in the attached letter.'",
+    "doc_id": "106437440",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates regarding participation of investors conferences on 17.11.2025, 18.11.2025 & 19.11.2025 in Mumbai is submitted. The details are given in the attached letter.",
+    "doc_id": "106437492",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — General Updates on Subansiri Lower HE Project (2000MW) of NHPC Limited.",
+    "doc_id": "106460020",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates on Subansiri Lower HE Project (2000 MW) of NHPC Limited",
+    "doc_id": "106471276",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Tripartite agreement between, new RTA, erstwhile RTA and NHPC Limited '.",
+    "doc_id": "106471548",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-21",
+    "title": "General Updates — General Update on commissioning of Subansiri Lower HE Project (2000 MW) of NHPC Limited",
+    "doc_id": "106473259",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — General Updates-Intimation regarding change in holding of subsidiary Company of NHPC Limited",
+    "doc_id": "106481620",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106484356",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on January 08, 2026 regarding approval of the proposal for perusal of General Information Document (GID) and Key Information Document (KID) for issue of Unsecured, Redeemable, Taxable, Non-Convertible, Non-Cumulative AH-Series Bonds up to Rs.2,000 crore in one or more tranche through private placement, as part of the borrowing plan for FY 2025-26.",
+    "doc_id": "106492062",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — NHPC Limited has informed the Exchange- In compliance to Regulation 30 of SEBI LODR Regulation, 2015, it is to inform that the company will hold a conference call on Friday, February 06, 2026 at 03:30 P.M. (IST), wherein the senior management team of the company will discuss the company's results for Q3 of FY 2025-26 and interact with analysts and investors. The other details is given in the attac",
+    "doc_id": "106513616",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Commencement of commercial production/operations — NHPC Limited has informed the Exchange in compliance to Regulation 30 of SEBI LODR Regulation, 2015, update on declaration of commercial operation of Unit 3 (250 MW) of Subansiri Lower HE Project (2000 MW) from 00:00 hours on 01.02.2026 is submitted. The other details given in attached letter.",
+    "doc_id": "106513808",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106514902",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — NHPC Limited has submitted to the Exchange, the financial results (Standalone & Consolidated) for the period ended December 31, 2025.",
+    "doc_id": "106519851",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates regarding cancellation of MoU and Promoters Agreement signed between NHPC and GEDCOL is submitted. The details given in the attached letter.",
+    "doc_id": "106519922",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates regarding withdrawal of Nominee Director of NHPC Limited from the Board of Directors of PTC India Limited (PTC) and relinquishment of the status and rights of NHPC Limited as a Promoter of PTC as provided in the Articles of Association of PTC, pursuant to Office Memorandum dated 16.01.2026 issued by Ministry of Power, Govt of India.",
+    "doc_id": "106519929",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates-Intimation for participation in the Investors Conferences",
+    "doc_id": "106520281",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Presentation On Un-Audited Financial Results For Quarter And Nine Months Ended On 31.12.2025'.",
+    "doc_id": "106521685",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — In compliance to Regulation 30 of SEBI (LODR) ESG rating of 65.1 has been assigned by M/s SES ESG Research Private Limited is submitted. The other details given in the attached letter.",
+    "doc_id": "106530473",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — General Updates-ESG Rating of NHPC by S&P Global",
+    "doc_id": "106535845",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates-Intimation for participation in the Investors Conference",
+    "doc_id": "106539242",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates- Outcome of meeting of Board of Directors of NHPC Limited held on Friday, 20th February, 2026",
+    "doc_id": "106541426",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates-Disclosure regarding status of material litigation cases under arbitration",
+    "doc_id": "106542040",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Issue of Securities — issue of Unsecured, Non-cumulative, Non-convertible, Redeemable, Taxable 7.29% AH Series bonds",
+    "doc_id": "106547098",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106548037",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Update on commissioning of Subansiri Lower HE Project (2000 MW) of NHPC Limited",
+    "doc_id": "106559652",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — In compliance of Regulation 30 of SEBI LODR ESG score of 60 has been assigned by M/s ESG Risk Assessments & Insights Limited is submitted. The other details given in the attached letter.",
+    "doc_id": "106564311",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 25, 2026.",
+    "doc_id": "106568562",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — General Updates-In continuation to earlier letter dated 20.02.2026 and in compliance to Regulation 30 of SEBI LODR, signing of implementation agreement on 27.03.2026 between NHPC Limited and JKSPDCL is submitted. The details given in the attached letter.",
+    "doc_id": "106572223",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. The details given in the attached letter.",
+    "doc_id": "106573303",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'In compliance to Regulation 30 of SEBI LODR, Investment approval for 1720 MW Kamala Hydro Electronic Project by CCEA is submitted. The details given in the attached letter.'",
+    "doc_id": "106583870",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 14, 2026.",
+    "doc_id": "106589289",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Completion of tenure of Dr. Uday Sakharam Nirgudkar as Non- Executive Independent Director of the company on April 16, 2026.",
+    "doc_id": "106591835",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Completion of tenure of Shri Jiji Joseph as Non- Executive Independent Director of the company on April 16, 2026.",
+    "doc_id": "106591836",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Completion of tenure of Mr. Anil Kumar Sood as Non- Executive Independent Director of the company on April 16, 2026.",
+    "doc_id": "106591837",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106606360",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Update on commissioning of Subansiri Lower HE Project (2000 MW) of NHPC Limited",
+    "doc_id": "106609302",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates- Intimation regarding change in holding of subsidiary Company of NHPC Limited",
+    "doc_id": "106617272",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Update on change in Government Nominee Director",
+    "doc_id": "106622551",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106623989",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — NHPC Limited has submitted to the Exchange, the financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106625723",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106625745",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'presentation on Audited Financial Results for the quarter and year ended on March 31, 2026'.",
+    "doc_id": "106627288",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'As per email of NSE, Machine-readable and Searchable pdf copy of financial results for period ended 31.03.2026 (with same letter and result) is submitted.'.",
+    "doc_id": "106633606",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates- Intimation for participation in the Investors Conferences",
+    "doc_id": "106638781",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Cessation — Cessation of Shri Uttam Lal, Director (Personnel) of the company w.e.f. May 31, 2026 (EOD).",
+    "doc_id": "106648125",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106648132",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Issue of Securities — issue of Securities- AI Series Bonds.",
+    "doc_id": "106648154",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Publication in Newspapers regarding special window for transfer and dematerialization of physical shares",
+    "doc_id": "106651375",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 30,13,51,044 Equity shares of face value of INR 10/- each of NHPC Limited. Date and time of the opening of the offer for Non-Retail Investors: June 02, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: June 02, 2026 at 3:30 p.m.; Date and time of the opening of the off",
+    "doc_id": "106651632",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 30,13,51,044 equity shares",
+    "doc_id": "106652652",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Disclosure received from Promoter under Regulation 7(2) of SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106655701",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Agreements — signing of Memorandum of Agreement on 16.06.2026 between NHPC and Government of Arunachal Pradesh for implementation of Etalin HEP (3097 MW).",
+    "doc_id": "106664967",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106681931",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Commencement of commercial production/operations — Resumption of Commercial operation of two Units (170 MW each) of Teesta-V Power Station (3 X170 MW), Sikkim.",
+    "doc_id": "106696206",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Commencement of commercial production/operations — resumption of commercial operations of last Unit i.e. Unit#3 (170 MW) of Teesta V Power Station (3 X 170 MW), Sikkim on 16.07.2026 (hrs) is submitted.",
+    "doc_id": "106699875",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates-Appointment of Women Independent Director on the Board of NHPC Limited",
+    "doc_id": "106700562",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Publication in Newspapers regarding special window for transfer and dematerialization of physical shares",
+    "doc_id": "106703586",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a advance copy of press release dated July 21, 2026, titled \"Press Release- Incident at Teesta VI HE Project (500 MW), Sikkim\".",
+    "doc_id": "106704760",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Appointment — Appointment of Dr. Bernadette Lyngdoh (DIN: 11836182) as Non- Executive Independent Director of the company w.e.f. July 24, 2026. The other details are given in the attached letter.",
+    "doc_id": "106710159",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — update on appointment of Director (Personnel) on the Board of NHPC Limited",
+    "doc_id": "106712465",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — appointment of Mr Paresh Rasiklal Ranpara (DIN: 10183476) as Additional Director and Director (Personnel) of the company on July 30, 2026. The other details given in the attached letter.",
+    "doc_id": "106716833",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719682",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — 'Intimation for Convening of 50Th Annual General Meeting, Closure Of Register Of Members & Share Transfer Books, Fixation Of Record Date'.",
+    "doc_id": "106722526",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — ESG Score as received from M/s Crisil ESG Rating & Analytics Ltd is submitted. The other details are given in the attached letter.",
+    "doc_id": "106722709",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — NHPC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106725123",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Investors presentation on unaudited financial results for the quarter ended on June 30, 2026'.",
+    "doc_id": "106727035",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Submission of BRSR for FY 2025-26'.",
+    "doc_id": "106727198",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — NHPC Limited has informed the Exchange that MCA has fixed 25.08.2026 as hearing date in the matter of scheme of amalgamation between JPCL and NHPC Limited.",
+    "doc_id": "106731464",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Postponement of final hearing date in the matter of scheme of amalgamation between Jalpower Corporation Limited and NHPC Limited'.",
+    "doc_id": "106752826",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — appointment of Cost Auditors of Company for FY 2026-27. The other details given in the attached letter.",
+    "doc_id": "106760573",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — General Updates-Revision in ESG Score of NHPC by S&P Global",
+    "doc_id": "106761684",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — NHPC Limited has informed the Exchange that in continuation to our earlier letter dated 14.08.2023 and in compliance to Regulation 30 of SEBI LODR, disclosure regarding arbitral award pronounced by AT in the matter of M/s BGS-SGS SOMA and NHPC Limited is submitted. The details given in the attached letter.",
+    "doc_id": "106766506",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — In continuation to earlier letter dated 23.03.2026 and in compliance to Regulation 30 of SEBI LODR, intimation regarding receipt of ESG Score from M/s ESG Risk Assessments & Insights Limited is submitted. The other details are given in the attached letter.",
+    "doc_id": "106776688",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Intimation under Regulation 8(2) of SEBI PIT Regulations, 2015'.",
+    "doc_id": "106780963",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI LODR Regulations, 2015- ESG Rating.",
+    "doc_id": "106781698",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates regarding ESG rating as received from M/s Crisil ESG Ratings & Analytics Ltd.",
+    "doc_id": "106786145",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — NHPC Limited has informed the Exchange that MCA has fixed 28.09.2026 as hearing date in the matter of scheme of amalgamation between JPCL and NHPC Limited. The other details are given in the attached letter.",
+    "doc_id": "106788220",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — In compliance to Regulation 30 of SEBI LODR, Changes in Senior Management Personnel (one level below the Board of Directors) is submitted. The details are given in attached letter.",
+    "doc_id": "106803246",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Senior Management Personnel (one level below the Board of Directors) of NHPC Limited. The details given in the attached letter.",
+    "doc_id": "106805625",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates-ESG Rating",
+    "doc_id": "106820331",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates-In compliance to Regulation 30 of SEBI LODR, intimation regarding commercial operation (CoD) of Unit# 4 (250 MW) of Subansiri Lower HE Project, 2000 MW (8x250 MW), Assam/Arunachal Pradesh from 00:00 hours on 08.05.2026 is submitted. The other details is given in attached letter",
+    "doc_id": "106823939",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates-In compliance to Regulation 30 of SEBI LODR, intimation regarding commercial operation (CoD) of Unit#5 (250 MW) of Subansiri Lower HE Project (8x250 MW), Assam/Arunachal Pradesh from 00:00 hours 23.10.2026 is submitted. The other details given in the attached letter.",
+    "doc_id": "106823955",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106838706",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106838865",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — NHPC Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106845547",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates-Presentation on unaudited financial results for the quarter ended 30.09.2026",
+    "doc_id": "106846341",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — In continuation to our earlier letter dated 14.08.2023 and in compliance to Reg 30 of SEBI LODR, it is to inform that settlement agreement has been entered with M/s Patel - L&T Consortium (PLNT) and settlement amount has been released. The other details are given in attached letter.",
+    "doc_id": "106866352",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — In continuation to our earlier letter dated 22.09.2026 and in compliance to Regulation 30 of SEBI LODR, it is to inform that Ministry of Corporate Affairs (MCA) vide its letter dated 17th November 2026 received today i.e. 20th November 2026 has conveyed the sanction of the Scheme of Amalgamation between Jalpower Corporation Limited (transferor company) with NHPC Limited (transferee company). Copy ",
+    "doc_id": "106867716",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — change of corporate office of KFin Technologies Limited, RTA of NHPC Limited. The details given in attached letter.",
+    "doc_id": "106875313",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — submission of copy of newspapers notice to equity shareholders regarding transfer of equity shares to IEPF Authority.",
+    "doc_id": "106881739",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NHPC generates electricity, almost entirely from hydro power stations, and sells it to state beneficiaries under regulated cost-plus tariffs set by the regulator CERC, earning a base 17% return on regulated equity plus incentives. Revenue from operations was ₹11,615 crore in FY26 and ₹8,291 crore in the first half of FY27, on generation of 23,741 million units in that half. It also runs a small solar and wind portfolio, builds hydro projects through subsidiaries and joint ventures (NHDC, CVPPL, Ratle), and acts as a government agency that tenders renewable capacity for others. The documents do not give a segment split of sales.",
+  "new": [
+   {
+    "name": "Subansiri Lower hydro project (2,000 MW) coming on stream",
+    "kind": "capacity",
+    "what": "Subansiri Lower is an eight-unit, 2,000 MW hydro station in Assam/Arunachal Pradesh that was stalled for years and is now being commissioned unit by unit. Five units (1,250 MW) are in commercial operation, the fifth from 23 October 2026; two more are targeted this financial year and the last by June 2027. Management says it will be the biggest hydro project in India, and it is the largest single addition to NHPC's regulated asset base.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "First unit declared in commercial operation from 23 December 2025; fifth unit from 23 October 2026.",
+    "numbers": {
+     "revenue_cr": 613,
+     "revenue_period": "FY26 (on 506 million units, booked at 80% of the tariff filed)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30072,
+     "target": "Annual fixed charges (revenue) of about ₹5,500 crore on full commissioning, with expected profit after tax of about ₹1,500-1,600 crore; full impact largely in FY28 and fully from FY29.",
+     "market": null
+    },
+    "numbers_note": "Revenue is booked at 80% of the filed tariff until CERC rules; the interim tariff order is reserved. ₹26,936 crore of the ₹30,072 crore anticipated cost was spent by September 2026. Subansiri contributed profit before tax of about ₹132 crore in Q2 FY27 and about ₹170 crore in H1 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management expects about ₹5,500 crore a year of revenue at full commissioning, against trailing four-quarter sales of ₹13,328 crore (about 41% of that base). Even on a larger future sales base that includes Parbati-II and the other new stations, this is roughly a quarter or more of sales.",
+    "earnings_effect": "Management expects about ₹1,500-1,600 crore of annual profit after tax at full operation (17% base return on about ₹9,000 crore of regulated equity, plus 4-5% of incentives). For now, interest and depreciation on commissioned units are charged to the P&L in full while revenue is booked at 80%: H1 FY27 finance cost rose by ₹623 crore and depreciation by ₹333 crore, mainly because of Subansiri.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On yearly basis, we are expecting AFC of Rs. 5,500 Crore approx. from Subansiri on full commissioning basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "Subansiri has added Rs. 132 Crore approx. profit in Q2 and almost Rs. 170 Crore approx. profit in H1."
+     },
+     {
+      "doc": "F082",
+      "quote": "NHPC Limited declares Commercial Operation (CoD) of Unit# 5 (250 MW) of Subansiri Lower HE Project, 2000 MW (8x250 MW), Assam/Arunachal Pradesh from 00:00 hours on 23.10.2026."
+     }
+    ],
+    "watch": "CERC has not yet approved the roughly ₹8 per unit tariff on the much-escalated cost, and full commissioning has slipped from December 2026 (February call) to March 2027 (May call) to June 2027 now."
+   },
+   {
+    "name": "Parbati-II power station (800 MW) in its first full years",
+    "kind": "capacity",
+    "what": "Parbati-II is an 800 MW hydro station commissioned during FY26 after a very long construction period. It lost money in FY26 because a cloudburst cut generation to about half of design energy, and revenue is booked at only 80% of the filed tariff. In Q2 FY27 it swung to a profit, and it also lifts generation at the downstream Parbati-III station.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned during FY2025-26.",
+    "numbers": {
+     "revenue_cr": 1320,
+     "revenue_period": "FY26 (booked at 80% of filed tariff; includes ₹200 crore for shortfall in generation)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 13600,
+     "target": "Total annual fixed charges (revenue) of about ₹2,400 crore and expected profit after tax of about ₹680 crore at normal level.",
+     "market": null
+    },
+    "numbers_note": "About ₹500 crore of revenue (the 20% held back) is unrecognised pending CERC's final tariff order. Billing is at 75% under an interim order. Profit before tax was ₹215 crore in Q2 FY27, against a loss of ₹164 crore a year earlier.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects about ₹2,400 crore of annual revenue at normal generation and full tariff, which is about 18% of trailing sales of ₹13,328 crore and a low-teens share of a larger future base. FY26 already carried ₹1,320 crore of it.",
+    "earnings_effect": "Management expects about ₹680 crore of profit after tax at a 17% base return on about ₹4,000 crore of regulated equity, with incentives on top. Parbati-II and Parbati-III together added ₹460 crore of incremental profit before tax in Q2 FY27 against the year-ago quarter. A final tariff order would also release the held-back revenue with interest.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, total AFC or the revenue expecting from Parbati-II is Rs. 2,400 Crore approx."
+     },
+     {
+      "doc": "T1",
+      "quote": "The 20% balance revenue, which has not been recognized is Rs. 500 Crore approx."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, very interestingly, last year Parbati-II was having a loss of Rs. 164 Crore and this quarter Parbati has given Rs. 215 Crore PBT."
+     }
+    ],
+    "watch": "The final tariff order has slipped repeatedly (expected by end-June 2026 in the May call, still at the hearing stage in November), and generation was only about half of design energy in its first year."
+   },
+   {
+    "name": "Teesta-V power station (510 MW) back in operation",
+    "kind": "capacity",
+    "what": "Teesta-V in Sikkim was knocked out by the October 2023 flash flood and earned no revenue in FY26. All three 170 MW units resumed commercial generation in July 2026. This is the return of an old station, not a new business, but it adds revenue and profit that were missing last year.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial generation resumed 13-16 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Similar generation and profit of about ₹100-150 crore expected in H2 FY27.",
+     "market": null
+    },
+    "numbers_note": "Management put Q2 FY27 revenue from Teesta-V at around ₹150-160 crore and profit before tax at ₹99 crore. Total annual fixed charges were stated as around ₹500 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management stated total annual fixed charges of around ₹500 crore for Teesta-V, about 3.8% of trailing sales of ₹13,328 crore and less on a larger future base.",
+    "earnings_effect": "It contributed ₹99 crore of profit before tax in Q2 FY27 against only expenditure last year. Insurance income that had been booked in other income in earlier periods has fallen away.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During Q2, Teesta-V has generated 859 MUs."
+     },
+     {
+      "doc": "T2",
+      "quote": "In respect of Teesta-V, we have total AFC of around Rs. 500 Crore."
+     },
+     {
+      "doc": "F055",
+      "quote": "With this, Teesta-V Power Station (3 X 170 MW), Sikkim has resumed commercial generation of all its units."
+     }
+    ],
+    "watch": "The Teesta basin remains exposed to floods and silt, which also hit the nearby TLDP-III and TLDP-IV stations."
+   },
+   {
+    "name": "Pakal Dul (1,000 MW), Kiru (624 MW) and Rangit-IV (120 MW) due in the next two to seven months",
+    "kind": "capacity",
+    "what": "Three more hydro stations are close to completion. Rangit-IV in Sikkim (98% complete) is expected by December 2026; Kiru (92% complete) is targeted for all units by March 2027; Pakal Dul (89% complete) is targeted for two units by March 2027 and full commissioning by June 2027. Pakal Dul and Kiru sit in CVPPL, a subsidiary in which NHPC's holding fell to 50.86% in May 2026.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction for several years; reservoir filling starting November-December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20194,
+     "target": "Kiru: all units by March 2027. Pakal Dul: fully by June 2027. Rangit-IV: by December 2026. Group EBITDA to reach about ₹10,000 crore after Subansiri, Pakal Dul and the others are commissioned.",
+     "market": null
+    },
+    "numbers_note": "Capex is the sum of the stated estimated costs: Pakal Dul ₹12,728 crore, Kiru ₹5,409 crore, Rangit-IV ₹2,057 crore. The documents give a tariff of about ₹5.68 per unit for Kiru but no revenue figure for any of the three.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give project costs and one tariff (Kiru at about ₹5.68 per unit) but no annual revenue or design energy for these stations, so their share of sales cannot be worked out from the documents. Together they add 1,744 MW.",
+    "earnings_effect": "Management says the new stations will lift group EBITDA from about ₹6,000-7,000 crore to about ₹10,000 crore and targets profit after tax of ₹6,000-6,400 crore by FY28. No per-project profit is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are targeting the commissioning of all the units by March’27, which means this project will be ready for the full generation from the next financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "But post-commissioning of Subansiri Lower full year basis, Pakal Dul, etc, our EBITDA is also going to reach at Rs. 10,000 Crore approx."
+     },
+     {
+      "doc": "T3",
+      "quote": "This project has a very attractive tariff, at around Rs. 5.68 per unit."
+     }
+    ],
+    "watch": "Dates keep slipping (Pakal Dul and Kiru were promised for December 2026 in February; Rangit-IV for October-November 2026), and NHPC owns only about half of CVPPL."
+   },
+   {
+    "name": "Solar power build-out (300 MW commissioned, 1,190 MW under construction)",
+    "kind": "business_line",
+    "what": "NHPC is diversifying from hydro into solar. Its 300 MW Karnisar project in Bikaner is fully commissioned and is its largest solar plant; a further 1,190 MW is under construction in Gujarat, Andhra Pradesh, Odisha and Kerala. Management is also talking to states about joint ventures for solar, floating solar, solar plus battery and wind, and says it will not build without a power purchase agreement.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Karnisar 300 MW was commissioned in FY26; the rest is due between December 2026 and November 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "1,190 MW under construction to be completed next year; 600 MW Gujarat project by November 2027.",
+     "market": null
+    },
+    "numbers_note": "No revenue, tariff or cost figures are given for the solar projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give megawatts (300 MW operating, 1,190 MW under construction) but no solar tariff or revenue, so the share cannot be sized. An analyst on the latest call described the amount involved in solar as quite small beside hydro.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And if you see as of now that 1,190 MW capacity is under construction and this will be 100% completed next year as I told"
+     },
+     {
+      "doc": "T1",
+      "quote": "There is some issue of connectivity that's why these projects are getting delayed."
+     },
+     {
+      "doc": "T3",
+      "quote": "NHPC has also fully commissioned 300 MW Karnisar Solar Project under CPSU Scheme in Bikaner"
+     }
+    ],
+    "watch": "Grid connectivity has pushed dates back by a year or more (the 600 MW Gujarat project moved from December 2026 to November 2027), and states are reluctant to sign long-term contracts for plain solar."
+   },
+   {
+    "name": "Pumped storage projects (18 GW under study; first 640 MW project being tendered)",
+    "kind": "business_line",
+    "what": "NHPC plans to build pumped storage plants, which store power for peak hours, in Maharashtra, Odisha, Madhya Pradesh, Gujarat and Andhra Pradesh. About 18 GW is at the project-report stage and none is under construction. The most advanced is the 640 MW Indira Sagar-Omkareshwar project with the Madhya Pradesh government, where tendering has begun and the power purchase agreement is still being negotiated.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Tendering for Indira Sagar-Omkareshwar initiated by November 2026; physical work hoped for in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5200,
+     "target": "Physical work on Indira Sagar-Omkareshwar during this financial year; physical work on at least two other pumped storage projects next year.",
+     "market": null
+    },
+    "numbers_note": "The ₹5,200 crore is the approximate cost of the 640 MW Indira Sagar-Omkareshwar project only, with an estimated regulated tariff of about ₹4.9 per unit.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No pumped storage project has started construction and the 18 GW pipeline is at report stage, so no revenue can arise within about three years on the documents' own timelines.",
+    "earnings_effect": "Not stated beyond the first project being on a regulated tariff; this is an investment phase with no revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Currently, we have 18 GW PSPs, which are in the DPR/PFR stage."
+     },
+     {
+      "doc": "T1",
+      "quote": "Rs. 5,200 Crore approx. is the cost."
+     },
+     {
+      "doc": "T1",
+      "quote": "Tariff will be less than Rs. 5 - Rs. 4.9/unit exactly, well, as of now, what we have estimated."
+     }
+    ],
+    "watch": "Targets have already slipped: in February management planned to start at least two projects in calendar 2026, and none has started."
+   },
+   {
+    "name": "Next wave of hydro projects under construction (Kwar, Ratle, Teesta-VI, Uri-I Stage-II, Dulhasti Stage-II, Dibang)",
+    "kind": "capacity",
+    "what": "Beyond the near-term stations, NHPC is building Kwar (540 MW, May 2028), Ratle (850 MW, November 2028), Teesta-VI (500 MW, September 2029), Uri-I Stage-II (240 MW) and Dulhasti Stage-II (260 MW, both November 2029) and Dibang (2,880 MW, February 2032). Civil contracts for Uri-I Stage-II and Dulhasti Stage-II were awarded in March 2026 and the ₹14,446 crore Dibang dam package in April 2026. Management guides to 1,390 MW of additions in FY29 and 1,000 MW in FY30.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Various; Uri-I Stage-II and Dulhasti Stage-II investment approved by the Board on 20 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 111000,
+     "target": "Capex of about ₹14,300 crore in FY27 and ₹14,000-15,000 crore a year thereafter; 1,390 MW to be added in FY29 and 1,000 MW in FY30.",
+     "market": null
+    },
+    "numbers_note": "₹1,11,000 crore is management's ten-year capex projection for the whole company (equity need about ₹40,000 crore), not only these projects. Stated project costs: Dibang ₹31,876 crore, Teesta-VI ₹9,167 crore, Ratle ₹5,282 crore, Kwar ₹4,526 crore, Dulhasti Stage-II ₹2,994 crore, Uri-I Stage-II ₹2,709 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give costs, tariffs for some projects (Kwar about ₹4.44 per unit, Dibang ₹4.46 per unit) and commissioning dates from mid-2028 onward, but no revenue figures; most of the revenue falls beyond three years.",
+    "earnings_effect": "Returns are regulated at a 17% base return on equity once commissioned. Until then this is an investment phase that management says is funded by debt and internal cash without fresh equity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Then after that in FY’29 - 1,390 MW is coming, and then in FY’30 - 1,000 MW is coming."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have Rs. 1,11,000 Crore approx. capex for next 10 years, wherein the requirement of equity is Rs. 40,000 Crore approx."
+     },
+     {
+      "doc": "T1",
+      "quote": "As per our schedule, the completion of the project is February’32 and we are 100% sure that we will achieve this date without any fail."
+     }
+    ],
+    "watch": "Hydro projects routinely run late and over cost; Teesta-VI has tunnel geology problems and suffered a gas explosion in its tunnel in July 2026, and group debt is already about ₹59,000 crore."
+   },
+   {
+    "name": "Newly approved or transferred giant Arunachal projects: Kamala (1,720 MW) and Etalin (3,097 MW)",
+    "kind": "capacity",
+    "what": "The Cabinet Committee on Economic Affairs approved ₹26,069.50 crore for the Kamala project in April 2026, to be built through a joint venture with the Government of Arunachal Pradesh over an estimated 96 months. Etalin, transferred from SJVN to NHPC by the Power Ministry, got a Memorandum of Agreement with the state in June 2026 and awaits cabinet approval. Sawalkot (1,800 MW) has cleared the Public Investment Board, and Subansiri Upper (1,605 MW) is at a nascent stage.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Kamala approved 8 April 2026; Etalin agreement signed 16 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 26069.5,
+     "target": "Start physical work at Kamala and Etalin during this financial year; Kamala expected to generate 6870 MUs of energy annually.",
+     "market": null
+    },
+    "numbers_note": "Capex shown is Kamala only. An analyst put the consideration payable to SJVN for Etalin at around ₹800 crore; management confirmed only that the amount is not yet paid. No cost is stated for Etalin or Sawalkot.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Kamala's stated completion period is 96 months and Etalin and Sawalkot have not received cabinet approval, so none can produce revenue within about three years.",
+    "earnings_effect": "Not stated; no earnings contribution for many years, and equity must be invested in the meantime.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "the Cabinet Committee on Economic Affairs (CCEA) has approved investment of ₹26,069.50 Crore for construction of 1720 MW Kamala Hydro Electric Project (HEP)"
+     },
+     {
+      "doc": "T1",
+      "quote": "This will be the biggest hydro project in the India after Dibang, which is 2,880 MW and this is 3,097 MW."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, that amount is not paid yet. It will be paid once PIB happens for the Etalin."
+     }
+    ],
+    "watch": "Start dates have already slipped (in February, Kamala was to start by May-June 2026 and Etalin by July-August 2026), and clearances, land and cabinet approvals are still pending."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-08",
+    "kind": "joint_venture",
+    "with": "Government of Arunachal Pradesh",
+    "what": "Joint venture company to build the 1,720 MW Kamala hydro project, with central budgetary support for flood moderation and enabling infrastructure.",
+    "opens": "A new 1,720 MW hydro project expected to generate 6870 MUs a year, with a 96-month completion period.",
+    "value_cr": 26069.5,
+    "doc": "F030",
+    "quote": "The Project will be implemented through a Joint Venture Company between NHPC Limited and the Govt. of Arunachal Pradesh."
+   },
+   {
+    "date": "2026-06-16",
+    "kind": "mou",
+    "with": "Government of Arunachal Pradesh",
+    "what": "Memorandum of Agreement to implement the 3,097 MW Etalin hydro project on a build-own-operate-transfer basis for 40 years from commercial operation.",
+    "opens": "The right to develop what management says will be India's biggest hydro project.",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "NHPC Limited has signed a Memorandum of Agreement (MoA) with Government of Arunachal Pradesh today i.e. 16.06.2026 for implementation of Etalin HEP (3097 MW)."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "SJVN",
+    "what": "Transfer of the Etalin project from SJVN to NHPC under the Power Ministry's direction, with NHPC to reimburse SJVN's spending (an analyst put it at around ₹800 crore); approved by both Boards but not yet paid.",
+    "opens": "Ownership of the 3,097 MW Etalin project on NHPC's balance sheet.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "But principally, it is already decided and it is approved by the Board of SJVN as well as by the NHPC Board."
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "partnership",
+    "with": "Jammu & Kashmir State Power Development Corporation Limited",
+    "what": "Implementation Agreement for the 240 MW Uri-I Stage-II and 260 MW Dulhasti Stage-II hydro projects, at estimated costs of ₹2,709 crore and ₹2,994 crore.",
+    "opens": "Two extension projects at existing stations in Jammu & Kashmir, scheduled for completion in November 2029.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "an Implementation Agreement has been signed between NHPC Limited and Jammu & Kashmir State Power Development Corporation Limited (JKSPDCL) for development of the 240 MW Uri-I Stage-II and 260 MW Dulhasti Stage-II Hydroelectric Projects"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "acquisition",
+    "with": "Jalpower Corporation Limited (wholly owned subsidiary)",
+    "what": "Central Government sanction of the scheme merging Jalpower Corporation, owner of the 120 MW Rangit-IV project, into NHPC.",
+    "opens": "Brings Rangit-IV directly onto NHPC's own books just before commissioning.",
+    "value_cr": null,
+    "doc": "F088",
+    "quote": "has forwarded its Order conveying the sanction of the Central Government to the Scheme of Amalgamation between Jalpower Corporation Limited (Transferor Company) with NHPC Limited (Transferee Company)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Cost-plus tariff regulation lets hydro generators pass on cost overruns that are beyond their control, which matters for the heavily delayed Subansiri and Parbati-II. Until CERC issues final orders, NHPC books only 80% of the filed tariff.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Whatever cost beyond our control, that is definitely allowed by the CERC."
+   },
+   {
+    "condition": "The Late Payment Surcharge Rules have made state buyers pay on time; management says nothing is outstanding beyond 75 days.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "After Electricity Late Payment Surcharge Rules have been introduced in 2023, these dues are all very streamlined."
+   },
+   {
+    "condition": "The grid has surplus solar power by day and a shortfall at morning and evening peaks, which favours peaking hydro and storage such as pumped storage.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The problem now is that we have shortfall in the peaking hours i.e. in the evening as well in the morning also."
+   },
+   {
+    "condition": "States are reluctant to sign 25-year contracts for plain solar, so much of the renewable capacity NHPC tendered as a government agency (23,120 MW) has no power purchase agreement.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Out of that, we have awarded 73 projects. PPA has been signed only for 9,000 MW."
+   },
+   {
+    "condition": "Grid connectivity is unavailable on time for solar projects, delaying NHPC's own solar commissioning.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But connectivity issues are there which all the solar projects are facing."
+   }
+  ],
+  "summary": "What is new at NHPC is capacity rather than a new business: after decades of delay, the 2,000 MW Subansiri Lower project (five of eight units running) and the 800 MW Parbati-II station are entering the numbers, and Teesta-V returned to service in July 2026. These already show: Q2 FY27 revenue rose 33% and profit after tax 52%. Management expects about ₹5,500 crore a year of revenue and ₹1,500-1,600 crore of profit from Subansiri at full operation, and about ₹2,400 crore and ₹680 crore from Parbati-II. That compares with trailing sales of ₹13,328 crore, so the two stations together could be around a third of a larger sales base. Pakal Dul, Kiru and Rangit-IV (1,744 MW) are due by mid-2027, and management guides to EBITDA of about ₹10,000 crore and FY28 profit after tax of ₹6,000-6,400 crore, against ₹3,766 crore in FY26 (which included a tax one-off of about ₹900 crore). Solar (300 MW operating, 1,190 MW being built) and pumped storage (18 GW on paper, none under construction) are the only adjacent businesses and are too small or too early to size. Still unproven are CERC's final tariff orders on the escalated costs (revenue is booked at 80% meanwhile), commissioning dates that keep slipping, and the ability to fund ₹14,000-15,000 crore of yearly capex on about ₹59,000 crore of group debt without fresh equity.",
+  "nothing_new_because": null
+ }
+}

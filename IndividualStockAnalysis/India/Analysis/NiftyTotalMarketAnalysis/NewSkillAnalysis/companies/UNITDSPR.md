@@ -1,24 +1,48 @@
 # United Spirits Ltd. (UNITDSPR) — what is new
 
+**In short.** Nothing in these documents shows a new business, product or market that can be sized against United Spirits' sales of about ₹12,717 crore. All four earnings-call transcripts were supplied only as cover letters linking to the company website, and the investor presentation text is mostly slide headings without figures, so management's own commentary on new initiatives could not be read. The presentation names recent launches (Royal Challenge pocket packs, Smirnoff Flavours, Godawan 173, Johnnie Walker Blonde 200ml, refreshed Black & White and Black Dog), but these are variants and refreshes of existing brands and no sales figures are given. The two investments of the year are very small minority stakes: ₹3.2 crore to take Sober to 25%, and ₹2.69 crore for 10.08% of Nuvola Spirits. The largest event is a disposal, not an addition: on 24 March 2026 the board approved selling Royal Challengers Sports Private Limited for INR 166.6 bn (about ₹16,660 crore), subject to adjustments and conditions. The supplied text does not state whether the sale has completed or how the proceeds will be used. The core business is growing slowly: Q2 FY27 standalone net sales rose 2.8% and EBITDA fell 4.3%, with a ₹441.95 crore water-charges demand in Maharashtra outstanding.
+
 Industry: Breweries & Distilleries · rank 108 by market value · sales of the last four quarters ₹12,717 cr (latest quarter +2.9% on a year earlier) · judged on 15 Dec 2026.
 
-**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
+**Read by claude-fable-5-2 on 16 Dec 2026:** 4 call transcripts, 1 investor presentation, 60 filings of the year (25 letters opened).
+
+## What the company does today
+
+United Spirits describes itself as "one of the leading beverage alcohol companies in India". It sells spirits, and the brands named in its presentation include Johnnie Walker, Black & White, Black Dog, Signature, Royal Challenge, Smirnoff, Godawan and McDowell's No.1. The Prestige & Above segment was 94.1% of standalone net sales in Q2 FY27 (₹3,065 crore of ₹3,258 crore), with the Popular segment making up the rest. The cricket franchise subsidiary, Royal Challengers Sports Private Limited, is being sold and has been shown as discontinued operations since the March 2026 announcement.
 
 ## What is new
 
-Not read.
+**Nothing new was found in the documents.** The documents show only variants of existing brands, two minority investments of under ₹4 crore each and the sale of the cricket franchise, and the call transcripts were supplied without their content, so nothing new can be identified or sized.
 
 ## Orders
 
-Not read.
+The documents state no order book.
+
+No order win large enough to name was found in the year's calls and filings.
 
 ## Joint ventures, partnerships and acquisitions
 
-Not read.
+| When | Kind | With | What | What it opens | Value |
+|---|---|---|---|---|---|
+| 20 Jan 2026 | acquisition | V9 Beverages Private Limited ("Sober") | The board approved a further ₹3.2 crore investment through compulsory convertible preference shares, lifting the stake from 15% to 25% on a fully diluted basis. The allotment was completed on 28 January 2026. | The supplied text does not say what Sober makes or sells. It remains a minority stake in a very small company (a figure of INR 1.49 crore is given for FY25 turnover and net worth, in a truncated sentence). | ₹3 cr |
+| 22 Jul 2026 | acquisition | Nuvola Spirits Private Limited | The board approved subscribing to 17,350 compulsory convertible preference shares and 10 equity shares, a 10.08% stake, for ₹2.69 crore. The allotment was completed by 18 September 2026. | The supplied text does not say what Nuvola Spirits makes or sells. It is a small minority stake. | ₹3 cr |
+
+From the documents:
+
+- *filing of 20 Jan 2026* — “shareholding in Sober will increase from 15% to 25% of the equity share capital on a fully diluted basis.”
+- *filing of 22 Jul 2026* — “10 equity shares of NSPL aggregating to 10.08% of its issued and paid-up share capital on a fully diluted”
 
 ## Industry conditions
 
-Not read.
+| Condition | Kind | For or against the company | Strength |
+|---|---|---|---|
+| This is a company-specific dispute rather than an industry-wide condition. Following a Bombay High Court direction, the Maharashtra Water Resources Department computed water charges of ₹441.95 crore payable for November 2018 to February 2026, after setting off a ₹66.50 crore deposit. | regulation | against | moderate |
+| This is also company-specific. The excise tribunal (CESTAT) upheld the company's valuation method in an old dispute covering FY 1997-2005 and deleted the whole excise duty demand. | regulation | for | weak |
+
+From the documents:
+
+- *filing of 17 May 2026* — “due payable, within 30 days, of INR 441.95 crore towards water”
+- *filing of 3 Mar 2026* — “excise duty demand raised against the Company stands deleted.”
 
 ## Management
 
@@ -46,13 +70,13 @@ The rating comes after the findings and is built from them by fixed tables; the 
 
 | Part | Score | How |
 |---|---:|---|
-| 1a. New business and products | — | not read |
+| 1a. New business and products | 0 | nothing new found |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 18 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **11** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **18** | 30% of the rating |
-| **Rating** | **5 — E** |  |
+| **Rating** | **11 — E** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

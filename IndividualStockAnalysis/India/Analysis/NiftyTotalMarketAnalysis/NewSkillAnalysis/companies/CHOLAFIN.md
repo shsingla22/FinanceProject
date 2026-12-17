@@ -125,7 +125,7 @@ From the documents:
 - *call of 4 Nov 2026* — “While the rainfall deficit is around 13%, sowing activity has remained broadly in line with last year.”
 - *call of 4 Nov 2026* — “As far as insurance income is concerned, if there is any reduction in that revenue stream, we will have to identify other levers to ensure that the overall revenue line remains intact.”
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

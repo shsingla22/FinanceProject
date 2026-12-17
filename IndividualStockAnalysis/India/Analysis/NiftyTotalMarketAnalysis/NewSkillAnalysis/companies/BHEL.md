@@ -225,7 +225,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “The CEA’s roadmap targeting 100 GW of PSP capacity by 2035–36 presents substantial opportunities for BHEL over the next 4–5 years.”
 - *annual report, year to 31 Mar 2026* — “Direct Material cost percentage marginally increased compared to the previous year, primarily due to the completion of legacy projects coupled with the persistent global geopolitical disruptions affecting key commodity prices and supply chains.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -1,0 +1,822 @@
+{
+ "symbol": "VERANDA",
+ "stamp": "f864dfa5d557531174854f5376f55840",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:01:55",
+ "usage": {
+  "input": 105693,
+  "output": 13187,
+  "seconds": 120
+ },
+ "cost_usd": 1.373024,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 353.0,
+   "sales_prev_ttm_cr": 335.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 51.0,
+   "sales_growth_latest_quarter": 0.18604651162790709,
+   "opm_pct": 15.0,
+   "industry": "E-Learning",
+   "broad_industry": "Other Consumer Services",
+   "market_value_rank": 1134
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106862473",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747354",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651210",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526245",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858533",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741199",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"Veranda K-12 Announces Shortlisted Finalists for the National Round of Avinya\".",
+    "doc_id": "106449471",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Avinya Grand Finale Concludes at IIIT-Bangalore\".",
+    "doc_id": "106469046",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"J.K. Shah Classes Partners with Jaro Education to Scale Online Commerce Education in India\".",
+    "doc_id": "106470354",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Receipt of observation letter with no adverse observations/No Objection letter from BSE Limited on the Composite Scheme of Arrangement.",
+    "doc_id": "106501376",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Receipt of observation letter with no adverse observations/No Objection letter from National Stock Exchange of India Limited on the Composite Scheme of Arrangement.'.",
+    "doc_id": "106502347",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015-ESOP Allotment",
+    "doc_id": "106503822",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106509172",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Veranda Learning Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523239",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — Press Release on the Unaudited Financial Results for the quarter ended December 31, 2025.",
+    "doc_id": "106523304",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Agreements — Agreements",
+    "doc_id": "106544260",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Agreements — Agreements",
+    "doc_id": "106545369",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106546161",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Agreements — Disclosure under Regulation 30 read with Regulation 30A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106547240",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release — a press release dated March 11, 2026, titled \"Veranda s Commerce Vertical Produces 190 All-India Rankers in CA January 2026 Exams\".",
+    "doc_id": "106554450",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations , 2015",
+    "doc_id": "106555794",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Order of NCLT for convening Meeting of Shareholders on 24th April 2026'.",
+    "doc_id": "106561676",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"NCLT Approves Next Step in Veranda Learning s Commerce Vertical Demerger .",
+    "doc_id": "106562214",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"Veranda RACE crosses &#8377;100 crore revenue & 5 Lakh cumulative enrolments\".",
+    "doc_id": "106564802",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Letter to Shareholders - Notice of Meeting of the Equity Shareholders",
+    "doc_id": "106565398",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — 'Confirmation on Non-Applicability of SEBI Circular on Large Corporates'.",
+    "doc_id": "106590243",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — Veranda Learning shareholders approve demerger of Commerce Vertical.",
+    "doc_id": "106600658",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — Intimation of allotment of 1,51,090 Equity Shares pursuant to exercise of Employee Stock Options under Veranda Learning Solutions Limited - Employee Stock Option Plan 2022",
+    "doc_id": "106634494",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Veranda Learning Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649072",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Press Release — a press release dated 0 , , titled \"Press Release on the Audited Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106649085",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Please find the enclosed disclosure",
+    "doc_id": "106649110",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Cessation — Cessation of Mr Aditya Malik as Other of the company w.e.f. May 31, 2026.",
+    "doc_id": "106649119",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Appointment — Re- Appointment of Mr Kalpathi S Suresh as Chairman & Managing Director of the company w.e.f. October 28, 2026.",
+    "doc_id": "106649126",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Press Release — a press release dated Jun 10, 2026, titled \"J.K. Shah Classes (JKSC) signs MoU with Japan s CPA Excellent Partners \".",
+    "doc_id": "106659683",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 14, 2026.",
+    "doc_id": "106696733",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Resignation — Resignation of Ms Alamelu as Non- Executive Independent Director of the company w.e.f. July 14, 2026.",
+    "doc_id": "106696758",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Intimation of allotment of 30,122 Equity Shares pursuant to exercise of Employee Stock Options under Veranda Learning Solutions Limited - Employee Stock Option Plan 2022'.",
+    "doc_id": "106696806",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106697237",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting for FY 2025-26'.",
+    "doc_id": "106699363",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Letter to Shareholders'.",
+    "doc_id": "106699793",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Veranda RACE partners with Dr. Rajkumar Academy to strengthen govt exam coaching across Karnataka\".",
+    "doc_id": "106709586",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106715732",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106725607",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Veranda Learning Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741063",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release on the Un-audited Financial Results of the Company for the Quarter ended June 30, 2026.\".",
+    "doc_id": "106741188",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Receipt of Copy of Order of Scheme of Arrangement Obtained from the Hon'ble NCLT, Chennai Bench",
+    "doc_id": "106752963",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"Veranda Learning Receives NCLT Approval for Commerce Vertical Demerger\".",
+    "doc_id": "106753743",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106760155",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Intimation regarding receipt of Certified True Copy of the Order of the National Company Law Tribunal, Chennai Bench and implementation of the Composite Scheme of Arrangement",
+    "doc_id": "106763246",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Intimation of Conversion of 1,55,763 Warrants into Equity Shares'.",
+    "doc_id": "106770151",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Disclosure under Regulation 30 SEBI (LODR) Regulations, 2015",
+    "doc_id": "106784884",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Agreements — Disclosure under Regulation 30 read with Regulation 30A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106787982",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations ) '.",
+    "doc_id": "106790094",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Veranda Learning Solutions Limited fixes October 6, 2026 as Record Date for Commerce Vertical Demerger\".",
+    "doc_id": "106790476",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106792042",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Resignation — Resignation of Mr. Vivek Sapre as Chief Human Resources Officer of the company w.e.f. September 28, 2026.",
+    "doc_id": "106797414",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106803738",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — ' Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106806907",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Veranda Learning announces constitution of Board of Directors of J.K. Shah Commerce Education Limited\".",
+    "doc_id": "106806914",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Disclosure Under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106809941",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Apportionment of cost of acquisition of Equity Shares of Veranda Learning Solutions Limited ( Company / VLS ) and equity shares of J.K.Shah Commerce Education Limited ( JSCEL ) pursuant to Composite Scheme of Arrangement amongst the Company, JSCEL and Veranda XL Learning Solutions Private Limited ( VXLS ) and their respective shareholders under Sections 230 to 232 and other applicable provisions o",
+    "doc_id": "106814188",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106816236",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Veranda Learning Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858527",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release on the Un-audited Financial Results of the Company for the Quarter and Half year ended September 30, 2026\".",
+    "doc_id": "106858541",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — a press release dated November 17, 2026, titled \"J.K. Shah Commerce Education Limited Set to List on BSE and NSE on November 18, 2026\".",
+    "doc_id": "106863273",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106871380",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "After the demerger of its commerce coaching business (J.K. Shah Commerce Education, effective 1 September 2026 and listed separately on 18 November 2026), Veranda is a much smaller company with two operating segments. Government test preparation under the RACE brand (UPSC, SSC, banking and state public service exams, 40+ centres across South India) brought in about ₹43.4 crore of the ₹50.6 crore of Q2 FY27 revenue. Academics, which manages six K-12 schools with over 5,400 students on an asset-light model, brought in about ₹6.8 crore. It also holds about 40% of SNVA Veranda, an associate that runs online universities abroad and sells higher-education and skilling programmes; the continuing business is guided to about ₹175 crore of revenue, ₹46 crore of EBITDA and ₹32 crore of profit after tax in FY27.",
+  "new": [
+   {
+    "name": "Karnataka expansion of government test prep (with Dr. Rajkumar Academy)",
+    "kind": "geography",
+    "what": "Veranda RACE is taking its government exam coaching, so far centred on Tamil Nadu and Kerala, into Karnataka to address the state-level (KPSC) exam market. It signed an MoU with Dr. Rajkumar Academy for Civil Services in July 2026, opened its first centre in Mysuru in November 2026, and plans four centres this year and four more next year. Management names it as the main route of geographic growth for its largest segment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "MoU announced 24 July 2026; first centre opened in Mysuru about two days before the 13 November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Four centres this year and four next year; management expects a 30% to 35% CAGR and, over four to five years, the same EBITDA as Tamil Nadu and Kerala, ₹20 crore to ₹25 crore",
+     "market": null
+    },
+    "numbers_note": "Stated outlay is ₹30 lakh to ₹35 lakh per centre (₹0.30 to ₹0.35 crore) including interiors and rental deposit; no total is given. No Karnataka revenue figure or revenue target is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only an EBITDA aim of ₹20 crore to ₹25 crore in four to five years, set against guided FY27 EBITDA of ₹46 crore for the whole continuing business. No revenue target for Karnataka is stated, so a share of sales three years out cannot be sized.",
+    "earnings_effect": "New centres add cost at the start, but management says this is balanced by growth in new programmes and that the current EBITDA margin of 23% to 25% is sustainable. If the long-term aim were met it would add roughly half of today's guided EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we are planning to open 4 centers this year and next 4 centers in next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "The long term plan is over the next 5 years or 4 years plan to reach the same EBITDA as our Tamil Nadu, Kerala, which is INR20 crores EBITDA, INR20 crores to INR25 crores and that level also."
+     },
+     {
+      "doc": "F035",
+      "quote": "Veranda RACE, a Veranda Learning enterprise, has entered a Memorandum of Understanding (MoU) with Dr. Rajkumar Academy for Civil Services, marking the strategic integration of the two institutions."
+     }
+    ],
+    "watch": "Only one centre is open, the terms of the Dr. Rajkumar Academy arrangement are an MoU with no stated financials, and the EBITDA aim is four to five years away."
+   },
+   {
+    "name": "New government test prep programmes: Junior IAS, Group 1 offline and subscription magazines",
+    "kind": "product",
+    "what": "During FY26 the company added Group 1 offline courses, a Junior IAS programme for students in their final school years, and subscription magazines to its government test prep catalogue. Management credits these, together with fee increases and fuller use of existing centres, for the segment's fast growth and sharply higher profit. The segment is the bulk of the company's sales after the demerger.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Introduced during FY26 (year ended March 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is given for the new programmes themselves. The whole government test prep segment grew 31% year on year in Q2 FY27 to about ₹43.4 crore, with EBITDA up 79% to about ₹10.7 crore, and the presentation shows segment revenue of ₹114 crore in FY26 and ₹141 crore expected in FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not split out revenue for Junior IAS, Group 1 or the magazines. They only say the programmes contributed to segment growth of 31% in Q2 FY27 and 41% in Q1 FY27.",
+    "earnings_effect": "Positive: the new programmes fill existing centres without new capacity, which management cites as a reason segment EBITDA grew 79% against revenue growth of 31%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And I think we have also added some new programs in the government test prep space, especially programs like Junior IAS, which has significantly expanded."
+     },
+     {
+      "doc": "T3",
+      "quote": "Within the government test prep, we introduced several new offerings, including Group 1 offline programs, junior IAS programs and subscription-based magazine offerings."
+     },
+     {
+      "doc": "T1",
+      "quote": "Revenue from operations for quarter stood at INR51 crores, registering a healthy growth of 17% year-on-year, driven by healthy enrollment and admissions traction in government test prep, which posted a 31% year-on-year top line growth."
+     }
+    ],
+    "watch": "The contribution of the new programmes is not disclosed, so it is not possible to tell how much of the segment's growth comes from them rather than from fee increases and fuller centres."
+   },
+   {
+    "name": "Veranda Sprouts preschool and the planned scale-up of managed schools",
+    "kind": "business_line",
+    "what": "Veranda is entering the preschool segment under a new brand, Veranda Sprouts, with admissions opening in January 2027, as an extension of its managed K-12 schools business. It has also set up experience centres, a new curriculum for classes 1 to 12 and a new school ERP, and aims to grow from six managed schools to over 30 by FY30. Management admits it has added almost no schools in the last three years and says cash freed up by lower interest costs will now go into this growth.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Preschool planned since the FY26 results call (May 2026); admissions open January 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Scale managed schools from 6 to over 30 by FY30; enter preschools under Veranda Sprouts",
+     "market": "Large under-penetrated K-12 market of ₹10 lakh crore plus (stated for South India)"
+    },
+    "numbers_note": "No figure is given for the preschool business. The existing managed schools business is shown at ₹30 crore of revenue in FY26 and ₹35 crore expected in FY27; academic revenue for H1 FY27 was stated as ₹19 crore with EBITDA of ₹15 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing is a school count target (6 to 30+ by FY30) and a combined company ambition of ₹600 crore of revenue in five years across test prep and schools. No revenue per school or preschool target is stated.",
+    "earnings_effect": "The existing managed schools carry a high margin (60% EBITDA margin in H1 FY27 per the presentation) on an asset-light model; the effect of preschools is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also introducing our preschool under the name of Veranda Sprouts."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our target is to scale this portfolio to over 30 schools in the next few years."
+     },
+     {
+      "doc": "T1",
+      "quote": "Actually, we have added except for one international school, we have really not added any new schools."
+     }
+    ],
+    "watch": "The preschool has not yet enrolled a student and the school count has barely moved in three years, so the 30-school target rests on management contracts that have not been signed."
+   },
+   {
+    "name": "Stake of about 40% in SNVA Veranda (global higher education)",
+    "kind": "partnership",
+    "what": "In September 2025 Veranda moved its vocational businesses (Edureka, Veranda Higher Ed and Six Phrase) into SNVA Veranda, which owns online universities in the US and Europe, a campus in Lyon and a planned one in Dubai. Veranda now holds about 40%, down from the 50% described in May 2026, and accounts for it as an associate. Management says it is working on options, including a listing in the near future, to raise the value of this holding.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "SNVA Veranda FY27 revenue of about ₹250 crore; EBITDA above ₹60 crore per the February 2026 call (the August 2026 presentation shows ₹50+ crore); listing targeted in the near future",
+     "market": null
+    },
+    "numbers_note": "These targets are for SNVA Veranda as a whole, not Veranda's share. Veranda's share of the associate's result was a loss of ₹3.5 crore in Q2 FY27 after a profit of ₹1.9 crore in Q1 FY27. An investor on the call put the stake's value at about ₹350 crore; management did not confirm it.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The holding is not consolidated line by line; only Veranda's share of the associate's profit enters its accounts, so it adds nothing to reported sales. Its weight is in profit share and in the value of the stake.",
+    "earnings_effect": "It enters earnings only as a share of associate profit, which swung from a ₹1.9 crore profit in Q1 FY27 to a ₹3.5 crore loss in Q2 FY27; management expects a significant increase in the value of the investment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "SNVA Veranda as the name of the company is now called, we have about 40% ownership."
+     },
+     {
+      "doc": "T4",
+      "quote": "So for FY '27, we expect to be able to reach a top line business of about INR250 crores in SNVA Veranda, and we are targeting an EBITDA in excess of INR60 crores for FY '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "So is the listing planned? At some point of time, yes, not in the distant future, but in the near future."
+     }
+    ],
+    "watch": "Veranda does not control SNVA Veranda, its share of the result was a loss in the latest quarter, and the listing and other options are described as work in progress with nothing announced."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-24",
+    "kind": "mou",
+    "with": "Dr. Rajkumar Academy for Civil Services (DRACS)",
+    "what": "MoU covering academic operations, brand stewardship and institutional partnerships for government exam coaching in Karnataka, with centres planned in Mysuru and Kalaburagi.",
+    "opens": "Entry into Karnataka's state-level competitive exam market.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "Veranda RACE, a Veranda Learning enterprise, has entered a Memorandum of Understanding (MoU) with Dr. Rajkumar Academy for Civil Services, marking the strategic integration of the two institutions."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "SNVA (now SNVA Veranda Limited)",
+    "what": "Veranda's vocational businesses were moved into SNVA Veranda in September 2025 in exchange for a holding, now about 40%, in the combined company.",
+    "opens": "A share in online universities in the US and Europe and international higher education, which Veranda did not have.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have also successfully created SNVA Veranda through the strategic disinvestment of our vocational education assets."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Phire (hiring partnerships)",
+    "what": "New hiring partnerships mentioned in the Q2 FY27 management statement; no details are given.",
+    "opens": "Hiring links for learners; the documents do not say more.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "We continue to widen our reach, with new centres in Tamil Nadu, the Dr.Rajkumar Academy of Civil Service(DRACS) Partnership taking us into Karnataka and new hiring partnerships through Phire, while in K12 we are preparing to launch Veranda Sprouts, our preschool brand."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "An unnamed coaching firm (offered under the JEET brand)",
+    "what": "Tie-up to provide engineering (JEE) and medical (NEET) entrance coaching inside Veranda's managed schools.",
+    "opens": "In-school entrance exam coaching for the K-12 business.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We are actually tied up with a firm to provide coaching."
+   },
+   {
+    "date": "2025-12-17",
+    "kind": "partnership",
+    "with": "Jaro Education",
+    "what": "J.K. Shah Classes partnered with Jaro Education to sell online commerce education in tier-2 and tier-3 cities. This belongs to the commerce business that has since been demerged.",
+    "opens": "Nothing for the continuing company; the benefit went with J.K. Shah Commerce Education.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "J.K. Shah Classes (JKSC), a Veranda enterprise, has partnered with Jaro Education to expand access to structured and outcome-driven commerce education across India."
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "mou",
+    "with": "CPA Excellent Partners (Japan)",
+    "what": "MoU for placement and recruitment of accounting and finance talent. This also belongs to the demerged commerce business.",
+    "opens": "Nothing for the continuing company; the benefit went with J.K. Shah Commerce Education.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "J.K. Shah Classes (JKSC), a Veranda enterprise, has signed a Memorandum of Understanding (MoU) with Japan-based CPA Excellent Partners (CPAEP) to collaborate on talent development, talent placement, direct recruitment, and career support for accounting and finance professionals across global markets."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand for competitive exam coaching and employability-linked education remains strong, as management describes it.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The increasing emphasis on employability, competitive examinations and scalable education continues to validate the direction of our Veranda 2.0 strategy."
+   },
+   {
+    "condition": "Private equity is investing more in K-12 schools, which management expects to lift sector valuations and push smaller schools to seek managers such as Veranda, while adding competition in pockets.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is some level of hesitancy which over the last couple of years is slowly going away, and there is an increasing momentum of private equity starting to favorably look at this space."
+   },
+   {
+    "condition": "Annual fee increases of 7% to 10% in test prep against cost increases of about 4%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "First is we typically increase the fees by about 7% to 10% year-on-year."
+   },
+   {
+    "condition": "AI tools for tele-calling, assessment, content and student support, which management sees as a cost saver rather than a threat; it could not yet quantify savings.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Now to answer your specific question around to see it as an opportunity or as a threat, we definitely see it as an opportunity; opportunity in terms of doing more business, opportunity in terms of getting more operational efficiencies to do EBITDA."
+   }
+  ],
+  "summary": "The biggest change at Veranda is a subtraction: its commerce coaching business, which was guided to ₹450 crore of the group's ₹670 crore FY27 revenue, was demerged from 1 September 2026 and listed separately as J.K. Shah Commerce Education on 18 November 2026. What remains is guided to about ₹175 crore of revenue, ₹46 crore of EBITDA and ₹32 crore of profit in FY27, so the ₹353 crore trailing sales figure overstates the continuing business; the non-commerce guidance was ₹220 crore of revenue in August 2026 and the documents do not explain the reduction. Within that smaller company, the new things are the entry into Karnataka for government test prep, new programmes such as Junior IAS, a preschool brand opening admissions in January 2027, and a roughly 40% holding in SNVA Veranda. None of these has a stated revenue figure, so their share of sales three years out cannot be sized; the only hard aims are ₹20 crore to ₹25 crore of EBITDA from Karnataka in four to five years, over 30 managed schools by FY30, and a company ambition of ₹600 crore of revenue and ₹120 crore to ₹140 crore of EBITDA in five years. The clearest earnings change already visible is from refinancing rather than anything new in the business: quarterly finance cost fell 58% year on year to ₹4.8 crore, and test prep EBITDA rose 79% on 31% revenue growth as existing centres filled. Still unproven are the Karnataka roll-out (one centre open), the school expansion (almost none added in three years), and the SNVA holding, whose share of result was a ₹3.5 crore loss in the latest quarter. Q2 FY27 profit of ₹13.4 crore also rested on a tax credit of ₹13.4 crore, with pre-tax profit at nil.",
+  "nothing_new_because": null
+ }
+}

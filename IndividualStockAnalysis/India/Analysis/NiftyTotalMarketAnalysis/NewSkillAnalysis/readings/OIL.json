@@ -1,0 +1,1174 @@
+{
+ "symbol": "OIL",
+ "stamp": "a842e6b48059881f39c818ee685c7fd3",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:01:50",
+ "usage": {
+  "input": 160279,
+  "output": 22030,
+  "seconds": 193
+ },
+ "cost_usd": 2.1634320000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 41661.0,
+   "sales_prev_ttm_cr": 33468.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 11535.0,
+   "sales_growth_latest_quarter": 0.3741958541815582,
+   "opm_pct": 34.0,
+   "industry": "Oil Exploration & Production",
+   "broad_industry": "Oil",
+   "market_value_rank": 142
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865026",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106740010",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647506",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538049",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451879",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-25",
+    "title": "Investor presentation",
+    "doc_id": "106638600",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2025-11-18",
+    "title": "Investor presentation",
+    "doc_id": "106449073",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding Area-1 Offshore Rovuma Basin, Mozambique'.",
+    "doc_id": "106435706",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Oil India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444908",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Press Release on Unaudited Financial Results for Quarter & Half-year ended 30th September, 2025 (Standalone and Consolidated)\".",
+    "doc_id": "106444936",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"OIL and TotalEnergies Forge Deepwater Alliance to Unlock India s Offshore Potential\".",
+    "doc_id": "106449840",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Press Release — a press release dated November 22, 2025, titled \"OIL Achieves Safe Capping of Well 76 at Kharsang\".",
+    "doc_id": "106452495",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Imposition of Fine by BSE and NSE.",
+    "doc_id": "106457005",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "General Updates — Change in Senior Management.",
+    "doc_id": "106457711",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — Grant of Navratna Status to our Material Subsidiary - Numaligarh Refinery Limited (NRL).",
+    "doc_id": "106460256",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 04, 2025.",
+    "doc_id": "106461105",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106473180",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106483930",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "News Verification — The Exchange has sought clarification from Oil India Limited with respect to recent news item captioned OIL signs deed of agreement for composite licence of Phop Graphite in Arunachals Yazali. The response from the Company is awaited.",
+    "doc_id": "106487519",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "News Verification — The Exchange has sought clarification from Oil India Limited with respect to recent news item captioned OIL signs deed of agreement for composite licence of Phop Graphite in Arunachals Yazali. The response from the Company is attached.",
+    "doc_id": "106487907",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106513645",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "News Verification — The Exchange has sought clarification from Oil India Limited with respect to recent news item captioned Undertook seismic studies of blocks acquired from earlier round to chart bidding strategy for OALP-X, Oil India Chief.. The response from the Company is awaited.",
+    "doc_id": "106515135",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "News Verification — The Exchange has sought clarification from Oil India Limited with respect to recent news item captioned Undertook seismic studies of blocks acquired from earlier round to chart bidding strategy for OALP-X, Oil India Chief.. The response from the Company is attached.",
+    "doc_id": "106516496",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Oil India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528259",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release on Unaudited Financial Results for Quarter & Nine-months ended 31st December, 2025 (Standalone and Consolidated)\".",
+    "doc_id": "106528275",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106546668",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — fine imposed by BSE",
+    "doc_id": "106546900",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — fine imposed by NSE",
+    "doc_id": "106547377",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106553013",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106554530",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"Hon ble Prime Minister Inaugurates OIL s Numaligarh Siliguri Product Pipeline Capacity Augmentation Project\".",
+    "doc_id": "106557152",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Board Comments on fine levied by the Exchange '.",
+    "doc_id": "106563766",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572769",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"Oil India and CSIR- IMMT signs MoU to pursue joint Research in Critical Minerals\".",
+    "doc_id": "106574870",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"A Major Milestone towards Sustainable Energy Transition\".",
+    "doc_id": "106594461",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Hydrocarbon Discovery in Overseas Block in Libya (Area 95/96) \".",
+    "doc_id": "106601007",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Oil India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620841",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Audited Financial Results for Quarter and Year ended 31st March 2026\".",
+    "doc_id": "106620873",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"OIL Unlocks New Gas Potential in Dandewala Field in Rajasthan\".",
+    "doc_id": "106636391",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"OIL Green Energy Ltd. and Hindustan Waste Treatment Pvt. Ltd. Sign Joint Venture Agreement for Bioenergy and Sustainable Resource Recovery Initiatives\".",
+    "doc_id": "106643457",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Fine imposed by BSE and NSE",
+    "doc_id": "106644479",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"Oil India Reports Presence of Natural Gas in Andaman Shallow Offshore Block\".",
+    "doc_id": "106655910",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled \"Collaboration framework between the Petroleum Technology Research Centre (PTRC), Canada and Oil India Limited (OIL)\".",
+    "doc_id": "106660698",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — a press release dated Jun 15, 2026, titled \"Oil India Limited Signs MoU with CSIR for Collaborative Research and Technology Development\".",
+    "doc_id": "106663788",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 29, 2026.",
+    "doc_id": "106679917",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Board Comments on fine levied by the Exchange'.",
+    "doc_id": "106680699",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"OIL Signs MoU with MCD to Establish Compressed Bio-Gas Plants Based on Municipal Solid Waste in Delhi\".",
+    "doc_id": "106717148",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106719145",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Updates on Tax Litigations.",
+    "doc_id": "106727376",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Oil India Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106731997",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Unaudited Financial Results for Quarter ended 30th June, 2026\".",
+    "doc_id": "106732042",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Appointment of Cost Auditor",
+    "doc_id": "106732075",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'E-mail Communication to Member(s)/Shareholder(s) on Deduction of Tax at Source on Final Dividend for the year 2025-26'.",
+    "doc_id": "106745039",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — Newspaper Notice for registration / updation of Email IDs & Special Window for Transfer and Dematerialisation of Physical Securities",
+    "doc_id": "106749666",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — '67th Annual General Meeting (AGM) of the Company & Record Date for Final Dividend for FY 2025-26'.",
+    "doc_id": "106749709",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — fine imposed by NSE and BSE",
+    "doc_id": "106757769",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-30",
+    "title": "Press Release — a press release dated August 30, 2026, titled \"OIL Green Energy Limited signs MoUs with Government of Haryana for four Integrated Waste-to-Clean-Energy Projects\".",
+    "doc_id": "106761725",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates - Change in Senior Management",
+    "doc_id": "106762570",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"OIL outlines growth roadmap at 67th AGM; aligns offshore exploration with Samudra Manthan \".",
+    "doc_id": "106783191",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Board Comments on fine levied by the Exchange'",
+    "doc_id": "106784940",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates - Change in Senior Management",
+    "doc_id": "106803157",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106816515",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Press Release — a press release dated October 18, 2026, titled \"OIL Achieves a Landmark Milestone with Signing of Special CBM Block RSC\".",
+    "doc_id": "106821398",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106823742",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Discovery of Natural Gas in the Shallow Offshore Block KG-DSF/ GSKW/2018 of Krishna Godavari Basin by Oil India Limited\".",
+    "doc_id": "106825831",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release Reported Fire incident at Indirect Bath Heater (IDBH) at Intermediate Tank Farm (ITF)-Tengakhat on 6th November, 2026\".",
+    "doc_id": "106850831",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Updates — 'Regulation 30 of SEBI [Listing Obligations & Disclosure Requirements (LODR) ] Regulations, 2015'",
+    "doc_id": "106853409",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Oil India Limited has submitted to the Exchange, the financial results for the period Quarter and Half-year ended September 30, 2026.",
+    "doc_id": "106856743",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"OIL reported 20% growth in crude oil production resulting to 116% growth in Standalone PAT during Q2 FY27\".",
+    "doc_id": "106856768",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — imposition of fine by NSE and BSE",
+    "doc_id": "106873559",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106874140",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106874482",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Board Comments on fine levied by the Exchange'.",
+    "doc_id": "106876818",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Oil India is a government-owned oil and gas producer whose output comes mainly from mature onshore fields in Assam and Arunachal Pradesh, with a smaller contribution from Rajasthan. It also runs crude, gas and product pipelines, owns 69.63% of Numaligarh Refinery (NRL, a 3 MMTPA refinery in Assam), and holds stakes in overseas assets in five countries (Russia, Mozambique, Libya and others). For the half year to September 2026 standalone operating revenue was ₹16,029 crore, consolidated operating revenue was ₹24,801 crore, and NRL's own operating revenue was ₹9,146 crore in Q1 and ₹7,991 crore in Q2. Crude production in FY26 was 3.45 MMT and gas 3.15 BCM.",
+  "new": [
+   {
+    "name": "NRL refinery expansion from 3 to 9 MMTPA, with the Paradip-Numaligarh crude pipeline",
+    "kind": "capacity",
+    "what": "NRL is tripling its refinery from 3 to 9 MMTPA and building a 1,640 km pipeline from Paradip to bring in imported crude, having so far run only on Assam crude. About ₹30,000 crore had been spent by August 2026 and 1,600 km of the pipeline is laid. The latest call puts completion at March 2027, with the pipeline slipping from December 2026 into Q4 FY27. The ramp-up is also slower than the August call said: 50-60% of the new capacity by Q3 FY28 and 100% in FY29, against 75% by Q4 FY28 earlier.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Crude-in to the new crude distillation unit was done on 31 December 2025; completion is targeted for March 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 35000,
+     "target": "Completion March 2027; 50%-60% of the additional 6 MMT capacity by Q3 FY28 and 100% in 2028-29. NRL capex ₹7,500 crore in FY27 and close to ₹6,000 crore in FY28.",
+     "market": null
+    },
+    "numbers_note": "Capex is the upper end of management's ₹34,000-35,000 crore for the refinery project; combined with the polypropylene unit it is about ₹46,000 crore. NRL debt drawn is close to ₹20,500 crore against a ₹28,000 crore tie-up. No revenue figure is given for the new capacity.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The existing 3 MMT refinery produced ₹26,658 crore of revenue in FY26 and ₹17,137 crore in H1 FY27. The new 6 MMT is twice that capacity and is guided to reach 100% in FY29, so at similar revenue per tonne it would add well over a quarter of today's ₹41,661 crore consolidated sales (my scaling; the company gives no revenue forecast).",
+    "earnings_effect": "The November 2025 presentation states a net adverse impact of about $2 per barrel on refining margin after expansion, from heavier sour imported crude and a larger petrol share. Management expects operating cost per barrel to fall from $4.5-5 to $3.5 and says imported crude can be $2-4 cheaper. The project is debt-funded, with peak NRL debt of about ₹28,000 crore, and the existing refinery has a one-month shutdown planned in October 2027.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are targeting March 2027 as the completion target for the NREP project"
+     },
+     {
+      "doc": "T1",
+      "quote": "Ramp-up, the target that we are having, we will be having by the, say, Q3 of next financial year, we will be achieving close to 50%, 50%-60%. In 2028-2029, we will be achieving 100% of the additional capacity."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have invested around INR30,000 crores so far. So we should be completing the refinery project around INR34,000 crores to INR35,000 crores and we should also be completing the PPU project by spending another INR7,200 crores or INR7,300 crores."
+     }
+    ],
+    "watch": "Commissioning dates have slipped at each call, and the present refining margins ($28.24 per barrel in H1 FY27 against a usual $7-8) are exceptional and may not last until the new capacity is running."
+   },
+   {
+    "name": "Step-up in crude oil output to about 4 MMT a year on 100 wells a year",
+    "kind": "capacity",
+    "what": "Oil India has roughly tripled its drilling, from 38-45 wells a year a few years ago to 74 in FY26 and a target of 100 in FY27, and is drilling deeper (5,500-6,500 m). Q2 FY27 crude output was 1.021 MMT, up 20% on a year earlier, and the daily rate is about 11,100-11,200 tonnes, an all-time high. This is the existing business producing materially more from old fields, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Drilling stepped up in FY26 (74 wells); output crossed a 4 MMT annual run rate in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 16029,
+     "revenue_period": "H1 FY27, standalone operating revenue (all crude, gas and other standalone revenue, not only the incremental volume)",
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 13500,
+     "target": "Around 4 MMT in FY27 (plus or minus), then 4.2-4.3 MMT; about 100-110 wells a year as business as usual.",
+     "market": null
+    },
+    "numbers_note": "Growth is the Q2 FY27 crude volume growth year on year. Capex is the lower end of management's ₹13,500-14,000 crore standalone estimate for FY27, covering all standalone spending. Standalone revenue in H1 FY26 was ₹10,469 crore, but most of the rise came from crude price ($95.38 against $67.22 per barrel).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Crude volume rising from 3.45 MMT in FY26 to 4.0-4.3 MMT is 16-25% more crude. Standalone revenue is the smaller half of group activity, so the extra volume is worth a mid-to-high single-digit share of consolidated sales at current prices; the documents do not split crude revenue, so this is approximate.",
+    "earnings_effect": "Standalone EBITDA margin rose to 48.58% in H1 FY27 from 34.32%, and half-year profit after tax was a record ₹5,130 crore, helped by both volume and price. Management says cost of production and capex rise with deeper drilling, and dry-well provisions were ₹1,440 crore in the half year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The crude oil production for the quarter is 1.021 million metric ton, which has increased by 20% on year-on-year basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "This momentum of drilling close to about 100 wells will be a business as usual case for us from now onwards."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will not, we should not. Once we achieve 4, I think we should remain there, 4.2, 4.3, and we will keep on growing."
+     }
+    ],
+    "watch": "The fields decline 12-15% a year, so the higher rate must be re-earned by drilling every year; a blockade cut output in late 2025 and a tank-farm fire in November 2026 trimmed it briefly."
+   },
+   {
+    "name": "Gas evacuation pipelines to lift gas output from about 3.2 to 5 BCM",
+    "kind": "capacity",
+    "what": "Oil India says it can produce far more gas than local customers take and shuts in 30-60 wells for want of an outlet. Three links are meant to fix this: the expanded Duliajan-Numaligarh pipeline (1 to 2.5 MMSCMD, mechanically complete), a hook-up to the national grid at NRL (gas flow expected by end January 2027), and the 3.5 MMSCMD Duliajan Feeder Line, authorised in February 2026 and under construction. The extra 1.5 MMSCMD to NRL has been allocated as new-well gas at a 20% premium to the regulated price.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Feeder line authorised February 2026; pipeline expansion mechanically complete November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Gas only slightly above last year in FY27; 3.8 BCM next year; 5 BCM once the feeder line is connected, with the big jump from Q1 FY29.",
+     "market": null
+    },
+    "numbers_note": "Gas realisation was $7.19 per MMBtu in Q2 FY27. The documents give no gas revenue figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Output rising from about 3.2 BCM to 5 BCM is roughly 55% more gas, sold at about $7.19 per MMBtu plus a 20% premium on new-well volumes. Converting that with standard energy factors that the documents do not give suggests a mid-to-high single-digit share of ₹41,661 crore sales, so treat the band as rough.",
+    "earnings_effect": "Not stated in margin terms; management says the wells already exist and are shut in, and that incremental gas should earn the 20% new-well premium only where the government allocates it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But for the gas, I already told that the connectivity is the issue, and we are doing all our best to connect it by another 18 months or 20 months."
+     },
+     {
+      "doc": "T3",
+      "quote": "18 months down the line once Duliajan feeder line is up and running commissioned, Duliajan-Numaligarh pipeline 2.5 up and running commissioned, we will be able to touch 5 BCM."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect to see gas flow by January end."
+     }
+    ],
+    "watch": "The gas targets have been pushed back repeatedly (3.8 BCM was guided for FY27 a year ago and is now a next-year figure), and the feeder line is still 18-20 months away."
+   },
+   {
+    "name": "Offshore exploration: Andaman, KG shallow water, Kerala-Konkan and deepwater Mahanadi/KG",
+    "kind": "business_line",
+    "what": "A historically onshore company now holds about half its exploration acreage offshore and is drilling there for the first time in decades. It has found gas in Andaman wells 2 and 3 (not yet a commercial discovery), announced a gas discovery and an oil flow in a new zone of its KG shallow-water block, and is testing a 6,250 m well in Kerala-Konkan. Deepwater drilling in Mahanadi and KG is to start when the first rig arrives in June-July 2027, with TotalEnergies and Petrobras advising and government reimbursement under the Samudra Manthan scheme.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Andaman gas occurrence reported September 2025; KG discovery announced October 2026; deepwater blocks awarded May 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fourth Andaman well to be spudded by mid-December 2026 and completed within FY27; a couple of appraisal wells near Vijayapuram 2 and 3 after 3D interpretation by January; possibly four plus four deepwater wells at about ₹1,200 crore each.",
+     "market": null
+    },
+    "numbers_note": "No reserves, production or revenue figure is given for any offshore find. Two Andaman wells have been written off (about ₹1,400 crore and ₹950 crore); a third (₹850-900 crore) is provided for but not yet written off.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no reserve size, production rate or development plan for any offshore find, so there is nothing to size it by.",
+    "earnings_effect": "So far only a cost: Andaman wells of about ₹1,400 crore and ₹950 crore have been charged to profit and a third of ₹850-900 crore may follow. Government reimbursement of up to ₹675 crore per deepwater well is expected but the scheme's terms were not final.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, in KG-DSF, we have drilled this appraisal well, and we are very happy to share that we have already announced the notice of discovery of gas in this particular well in one of the zones."
+     },
+     {
+      "doc": "T1",
+      "quote": "The first well, which we wrote off, was around INR1,400 crores, and the second well, which we wrote off, was about INR950 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the first rig is going to come in June-July 27 and the second rig is going to come by March 28. And that will kick start our deep water exploration campaign."
+     }
+    ],
+    "watch": "No offshore find has been sized or declared commercial, and each dry well costs ₹850-1,400 crore against profit."
+   },
+   {
+    "name": "NRL polypropylene plant (first petrochemical product at the refinery)",
+    "kind": "product",
+    "what": "NRL is building a 360 KTPA polypropylene unit inside the refinery, fed by propylene from the expanded refinery. It gives the group a petrochemical product of its own for the first time at NRL. The engineering consultant was appointed in March 2025 and first tenders floated in June 2025.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Environmental clearance August 2024; consultant appointed March 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7231,
+     "target": "Mechanical completion Q4 FY28 and commissioning Q1 FY29; full capacity by about Q2 FY29.",
+     "market": null
+    },
+    "numbers_note": "The plant is funded 70:30 debt to equity. No selling price or revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (360 KTPA) but no price or revenue; polypropylene is shown as about 4% of the expanded product slate by volume.",
+    "earnings_effect": "The November 2025 presentation says the plant should add about $1 per barrel to NRL's refining margin.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Planned CapEx: INR 7,231 Cr"
+     },
+     {
+      "doc": "T4",
+      "quote": "And during FY '28 towards the last part, we should also be commissioning our petchem project."
+     }
+    ],
+    "watch": "It depends on the refinery expansion being fully commissioned first, since its feed comes from a new refinery unit."
+   },
+   {
+    "name": "Compressed biogas and green energy under OIL Green Energy Ltd",
+    "kind": "business_line",
+    "what": "Oil India has put renewables, compressed biogas (CBG) and green hydrogen into a wholly owned subsidiary. It has been mandated to build 25 CBG plants by 2030, with ₹3,750 crore approved; two are under construction and three in tendering. In 2026 it formed a 50:50 joint venture with Hindustan Waste Treatment (incorporated in October as Hind Oil Biofuels) and signed MoUs with Delhi's municipal corporation and the Haryana government for waste-to-biogas projects.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Joint venture agreement May 2026; joint venture company incorporated 13 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3750,
+     "target": "25 CBG plants by 2030; 5+ GW of renewable capacity by 2040; about ₹20,000 crore of investment by 2040.",
+     "market": null
+    },
+    "numbers_note": "Capex is the amount approved for the 25 CBG plants only. Existing renewable capacity is 188 MW. No revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, output or price is given for the CBG plants or renewables; the stated investment of ₹3,750 crore for 25 plants is small against group capex of over ₹20,000 crore a year.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, Oil India has been mandated to do about 25 compressed biogas projects."
+     },
+     {
+      "doc": "F033",
+      "quote": "OIL Green Energy Ltd. and Hindustan Waste Treatment Pvt. Ltd. Sign Joint Venture Agreement for Bioenergy and Sustainable Resource Recovery Initiatives"
+     }
+    ],
+    "watch": "Only two of 25 plants are under construction and no economics have been disclosed."
+   },
+   {
+    "name": "Bamboo-based 2G bioethanol plant (NRL joint venture)",
+    "kind": "product",
+    "what": "A 49 KTPA plant in Golaghat, Assam, making ethanol from bamboo was inaugurated in September 2025 through an NRL joint venture. Besides ethanol for petrol blending it yields furfural, acetic acid and biochar, which management hopes to export to Europe as green products.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Inaugurated 14 September 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, capex or profit figures are given; it is a joint venture, so its sales may not appear in consolidated sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the 49 KTPA capacity is stated; there is no price, revenue or utilisation figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "This is India's first 2G biothanol plant that uses bamboo as feedstock."
+     },
+     {
+      "doc": "T3",
+      "quote": "The government has already provided exemption for export of these products, we are in the process of securing REACH Certificate which is required to export to Europe as green products."
+     }
+    ],
+    "watch": "A first-of-its-kind plant with no disclosed output or economics."
+   },
+   {
+    "name": "Mozambique LNG project restarted",
+    "kind": "geography",
+    "what": "Oil India holds 4% of the Area 1 LNG project in Mozambique through a joint venture. The project had been frozen under force majeure since April 2021; this was lifted in November 2025 and about 6,000 people are back on site. Two LNG trains totalling 13 MMTPA are expected to start at end 2028 or early 2029, giving Oil India its first equity LNG.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Force majeure lifted November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15300,
+     "target": "Two LNG trains of 13 MMTPA commissioned end 2028 or early 2029.",
+     "market": null
+    },
+    "numbers_note": "Capex is the $1.8 billion commitment converted at ₹85 per US$ (no rate is given in the documents); a further cost escalation of up to $300 million awaits Cabinet approval. The stake is held through a joint venture, so revenue may not be consolidated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the 4% stake and 13 MMTPA capacity but no price, revenue or accounting treatment, and first production falls at the edge of a three-year horizon.",
+    "earnings_effect": "not stated; the company carries a $1.4 billion loan for this project.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We have a good news here that the force majeure has been withdrawn from November 2025."
+     },
+     {
+      "doc": "T3",
+      "quote": "we are now looking at the two trains, two LNG trains of 13 MMTPA getting commissioned end 2028 or early 2029."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, 1.8 billion is already committed. There is a cost escalation for which we are going to Cabinet Committee on Economic Affairs for approval. That impact will be additional 300 million, not more than that."
+     }
+    ],
+    "watch": "The project was stopped for over four years by security problems and costs have already escalated."
+   },
+   {
+    "name": "City gas distribution build-out through joint ventures",
+    "kind": "customer_class",
+    "what": "Through subsidiaries and joint ventures Oil India holds city gas licences for Kolhapur, Ambala-Kurukshetra and much of the North East. It has 81 CNG stations and about 73,300 piped gas connections and plans a several-fold increase, which would also create a local outlet for its own gas.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "500 CNG stations and 1.4 million piped gas connections by 2030-35.",
+     "market": null
+    },
+    "numbers_note": "No revenue or capex is stated; the business sits largely in joint ventures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only station and connection counts are given, with no volumes or revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our plan is to take the CNG stations number to 500 and PNG to 1.4 million by 2030-35."
+     }
+    ],
+    "watch": "The target date is a loose 2030-35 and no investment or returns are disclosed."
+   },
+   {
+    "name": "Critical minerals exploration (graphite-vanadium and potash)",
+    "kind": "business_line",
+    "what": "Oil India has taken exploration rights over a graphite and vanadium block in Arunachal Pradesh and a potash block in western Rajasthan, and signed a research MoU on critical minerals with CSIR-IMMT in March 2026. Management describes this as a diversification the government has asked for.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Licence deed for the Arunachal graphite block reported January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No resource, investment or revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The second, we have got exploration lease for two of our critical mineral assets, one in Arunachal Pradesh which is a graphite and vanadium asset, and one is a potash asset which we have got in the western part of Rajasthan."
+     }
+    ],
+    "watch": "This is exploration only, with nothing found or mined yet."
+   },
+   {
+    "name": "Cambay Basin oil discovery",
+    "kind": "geography",
+    "what": "Oil India has notified an oil discovery in its newly acquired Cambay Basin block in Gujarat, a basin it did not previously produce from. The oil is at shallow depth and management is working on quick monetisation, while saying it may not be a large field.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discovery disclosed on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes are given; management itself says the find may not be very big.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Notification of discovery. This is a little bit high pour point oil and at a shallow depth."
+     }
+    ],
+    "watch": "The size of the find is not stated and management plays it down."
+   },
+   {
+    "name": "Coal bed methane block",
+    "kind": "business_line",
+    "what": "In October 2026 Oil India signed a revenue-sharing contract for a special coal bed methane block. The filing headline is the only information in the documents.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "18 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figure of any kind for the block.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F056",
+      "quote": "OIL Achieves a Landmark Milestone with Signing of Special CBM Block RSC"
+     }
+    ],
+    "watch": "Nothing beyond the signing of the contract is disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-19",
+    "kind": "technology_tie_up",
+    "with": "TotalEnergies",
+    "what": "A technology service agreement under which TotalEnergies' experts review seismic programme design, data interpretation and well locations for Oil India's offshore blocks; management says Total has a right of first refusal on prospects.",
+    "opens": "Deepwater and ultra-deepwater exploration capability the company does not have in-house, and a possible cost-sharing partner.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Today we have got Total Energy which is an international oil company, as our Technology Service Agreement partner to support Oil India Limited in its exploration effort in offshore."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Petrobras",
+    "what": "Petrobras is to make an independent interpretation of the deepwater seismic data for the Mahanadi and KG blocks.",
+    "opens": "A second independent check on deepwater drilling locations.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "And now Petrobras have also come on board."
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "joint_venture",
+    "with": "Hindustan Waste Treatment Pvt. Ltd.",
+    "what": "A 50:50 joint venture of OIL Green Energy for compressed biogas from municipal solid waste, incorporated as Hind Oil Biofuels Private Limited on 13 October 2026.",
+    "opens": "Waste-to-biogas plants, a business the group was not in.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "OIL Green Energy Ltd. and Hindustan Waste Treatment Pvt. Ltd. Sign Joint Venture Agreement for Bioenergy and Sustainable Resource Recovery Initiatives"
+   },
+   {
+    "date": "2026-08-30",
+    "kind": "mou",
+    "with": "Government of Haryana",
+    "what": "MoUs for four integrated waste-to-clean-energy projects.",
+    "opens": "Project sites for the biogas business outside the North East.",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "OIL Green Energy Limited signs MoUs with Government of Haryana for four Integrated Waste-to-Clean-Energy Projects"
+   },
+   {
+    "date": "2026-07-30",
+    "kind": "mou",
+    "with": "Municipal Corporation of Delhi (MCD)",
+    "what": "MoU to set up compressed biogas plants using Delhi's municipal solid waste.",
+    "opens": "Feedstock and sites for biogas plants in Delhi.",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "OIL Signs MoU with MCD to Establish Compressed Bio-Gas Plants Based on Municipal Solid Waste in Delhi"
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "mou",
+    "with": "CSIR-IMMT",
+    "what": "MoU for joint research in critical minerals.",
+    "opens": "Technical support for the new graphite-vanadium and potash exploration blocks.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "Oil India and CSIR- IMMT signs MoU to pursue joint Research in Critical Minerals"
+   },
+   {
+    "date": "2026-06-11",
+    "kind": "partnership",
+    "with": "Petroleum Technology Research Centre (PTRC), Canada",
+    "what": "A collaboration framework with a Canadian petroleum research centre; the filing gives no further detail.",
+    "opens": "Not stated beyond research collaboration.",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Collaboration framework between the Petroleum Technology Research Centre (PTRC), Canada and Oil India Limited (OIL)"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Assam Valley Fertilizer and Chemical Company (with the Government of Assam)",
+    "what": "An 18% stake in a new fertiliser plant in Assam, with Oil India to supply the gas under the joint venture agreement.",
+    "opens": "A new captive customer for its North East gas.",
+    "value_cr": 575,
+    "doc": "T3",
+    "quote": "where Assam government has got 40% stake, Oil India has got 18% stake, which translates to ₹575 crores."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "BPCL (planned Andhra Pradesh refinery and petrochemical complex)",
+    "what": "Oil India has expressed interest in about a 10% stake in BPCL's planned refinery; the feasibility report and cost were still being worked out and no decision had been taken as of February 2026.",
+    "opens": "A minority position in a second refinery with a high petrochemical share.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "As far as our interest -- evinced interest to BPCL is concerned, currently, it is in the range of 10% with a likely possibility, should there be any interest, we can enhance it."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Crude oil prices jumped after the Middle East crisis that began at the end of February 2026: Oil India realised $95.38 per barrel in H1 FY27 against $67.22 a year earlier ($98.73 in Q1, about $92 in Q2).",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The average price realization of crude oil was $95.38 per barrel as compared to $67.22 per barrel as compared to previous year."
+   },
+   {
+    "condition": "Refining margins are far above normal because diesel and petrol prices rose more than crude; NRL's margin was $35.95 per barrel in Q1 and $20.71 in Q2 against a usual $7-8, so it is already falling back.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The gross refinery margin for the half year ended 30th of September 2026 was $28.24 per barrel as compared to $7.73 per barrel in the previous half year."
+   },
+   {
+    "condition": "NRL has to give discounts to the oil marketing companies, tied to the special additional excise duty, to keep retail fuel prices stable; these take away part of the margin windfall and were recalibrated monthly.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "13 to 3 and 10 to nil. Those were the kind of discounts that we were required to give to OMCs."
+   },
+   {
+    "condition": "The government's Samudra Manthan scheme is to reimburse seismic costs and part of the cost of deepwater wells, alongside other upstream reforms; the detailed terms were not yet notified.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "it has already been announced that some amount of money will be reimbursed by the government for seismic activities, and around 675 crores per well, which is a maximum ceiling will be provided for drilling deep water and ultra deep water wells."
+   },
+   {
+    "condition": "Gas demand and evacuation in the North East remain constrained: customers such as fertiliser, power and petrochemical plants take shutdowns and there is no outlet to the national grid yet, so gas output is flat.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But we will not be achieving very high, because we have lot of constraints."
+   }
+  ],
+  "summary": "The largest new thing at Oil India is the tripling of its Numaligarh refinery from 3 to 9 MMTPA, due for completion in March 2027 and guided to full use in FY29. On the existing refinery's revenue per tonne that could add well over a quarter of today's ₹41,661 crore sales, though the company itself expects about $2 per barrel lower margin on the bigger refinery, and dates have slipped at each call. The second change is in the old business: crude output is up 20% to a 4 MMT annual rate on a tripled drilling programme, and gas could rise from about 3.2 to 5 BCM once pipelines to the national grid are finished in 18-20 months. Much of the current jump in sales and record profit, however, comes from crude at about $95 per barrel and refining margins of $28 against a normal $7-8, which are industry conditions and not something the company built. Offshore exploration is new and has produced gas shows in the Andaman and a discovery in the KG basin, but nothing has been sized and two wells costing about ₹2,350 crore have been written off. Biogas, bioethanol, polypropylene, Mozambique LNG, coal bed methane and critical minerals are real steps but small or undisclosed in revenue terms. There is also a gas discovery in Libya (April 2026), which the documents do not size.",
+  "nothing_new_because": null
+ }
+}

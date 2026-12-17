@@ -188,6 +188,8 @@ From the documents:
 - *presentation of 22 Jul 2026* — “The above GRMs are weighted average of three refineries & before factoring the impact of Special”
 - *presentation of 23 Oct 2026* — “The above GRMs are before factoring the impact of Special Additional Excise Duty and Road & Infrastructure Cess, levied w.e.f. 27th March 2026.”
 
+**Across the industry** (Refineries & Marketing): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
@@ -214,11 +216,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 28 | 1 × 20 + 0.3 × 19 + 0.15 × 15 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 60 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **43** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 76 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **53** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **11** | 30% of the rating |
-| **Rating** | **27 — D** |  |
+| **Rating** | **32 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -173,10 +173,12 @@ The year's larger orders, as the documents give them:
 | 24 Feb 2026 | Phase 1 design and development of a complete AESA radar system for the Utility Helicopter-Maritime; the production phase of ₹500-plus crore would follow successful development. | Hindustan Aeronautics Limited (HAL) | ₹66 cr | 6.0% — large | 3.3% | yes |
 | — | Second order for tactical air navigation systems for warships, received in the quarter ended September 2026. | Garden Reach Shipbuilders & Engineers (GRSE) | ₹51 cr | 4.7% | 2.5% | yes |
 | 1 Sep 2026 | Export order for design, development and supply of an advanced electronic warfare subsystem for a naval application; the first sizeable BTS export. | A global OEM (not named) | ₹30 cr | 2.7% | 1.5% | yes |
-| — | Second complete radar system order: a long-range, high-power radar for satellite and space-debris tracking (one system), won in FY26. | — | — | — | — | yes |
+| — | Second complete radar system order: a long-range, high-power radar for satellite and space-debris tracking (one system), won in FY26. | — | ₹30 cr* | — | — | yes |
 | 20 Jan 2026 | First order for Advanced Naval Navigation Systems for frontline warships. | Garden Reach Shipbuilders & Engineers (GRSE) | ₹29 cr | 2.7% | 1.5% | yes |
 | — | Development order for two subsystems (antenna array and exciter-receiver) of the Virupaksha radar; small now, with production potentially much larger. | — | — | — | — |  |
 | — | Three new EMS customer awards in the quarter ended September 2026: a global rail tier-1, a German industrial OEM and a Middle East defence customer for drones; no order values stated. | Not named | — | — | — |  |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 Those with a stated value add up to ₹176 cr: 16% of the sales of the last four quarters.
 

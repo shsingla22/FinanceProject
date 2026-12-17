@@ -1,0 +1,1597 @@
+{
+ "symbol": "COFORGE",
+ "stamp": "ca80952dc76abef645f81842d9428728",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:00:02",
+ "usage": {
+  "input": 65845,
+  "output": 13819,
+  "seconds": 120
+ },
+ "cost_usd": 1.07952,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20381.0,
+   "sales_prev_ttm_cr": 14400.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6171.0,
+   "sales_growth_latest_quarter": 0.5366035856573705,
+   "opm_pct": 20.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 139
+  },
+  "left_out": [
+   "2 older transcripts of the year",
+   "the letters of 44 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106883233",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106827506",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-09-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106781203",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714879",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106619613",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-06-16",
+    "title": "Investor presentation",
+    "doc_id": "106664366",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2025-12-28",
+    "title": "Investor presentation",
+    "doc_id": "106480058",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106434744",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-16",
+    "title": "General Updates — Update regarding change in Registrar and Share Transfer Agent ( RTA )",
+    "doc_id": "106446987",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"Pursuant to applicable provisions of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015, as amended, please find enclosed copy of the press release of the Company announcing that Coforge has won the 2025 ISG Star of Excellence Award, the industry s premier recognition for technology and business service providers, for consistentl",
+    "doc_id": "106451808",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Press Release — a press release dated November 24, 2025, titled \"Please find enclosed copy of the press release of the Company announcing that Coforge has the launch of Forge-X, an integrated engineering and delivery platform, purpose-built on Agentic AI principles that completely transforms how software is delivered . \".",
+    "doc_id": "106452963",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Pursuant to applicable provisions of SEBI (Listing Obligations & Disclosure Requirements) Regulations,2015, as amended, please find enclosed copy of the press release of the Company announcing that Coforge strengthens its AI capabilities with new AI-driven accelerators on the Coforge Quasar AI platform.\"",
+    "doc_id": "106458114",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Press Release\".",
+    "doc_id": "106460035",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Coforge named a Leader in Everest Group s Enterprise Quality Engineering (QE) Services PEAK Matrix Assessment 2025\".",
+    "doc_id": "106461493",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \"Coforge launches z/TPF Center of Excellence (CoE) for AI-Powered Transaction Processing Innovation.\".",
+    "doc_id": "106462806",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "General Updates — Allotment of Equity Shares under ESOP Scheme",
+    "doc_id": "106467878",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Coforge Unveils Data Cosmos A Next-Gen AI-Enabled, Cloud-Native Data & Analytics Platform Designed to Accelerate Enterprise Transformation\".",
+    "doc_id": "106469113",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — Filing of Second Motion Petition with the Hon ble National Company Law Tribunal ( NCLT )",
+    "doc_id": "106469285",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Press Release — a press release dated December 24, 2025, titled \"Coforge Launches EvolveOps.AI: Agentic AI-Powered IT Operations Platform for Enhanced Business Resiliency from Edge to Cloud\".",
+    "doc_id": "106476266",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "News Verification — The Exchange has sought clarification from Coforge Limited with respect to recent news item captioned Coforge shares slip in early trade as $1-billion Encora deal talk, fundraising plans weigh. The response from the Company is awaited.",
+    "doc_id": "106478065",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 26, 2025.",
+    "doc_id": "106478777",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Press Release — a press release dated December 26, 2025, titled \"Coforge to acquire Encora. Reaffirms intent to be the leading AI&#8209;driven engineering firm for the new era.\".",
+    "doc_id": "106478787",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Coforge to Acquire to Encora - the AI Imperative, An Overview of Encora, Acquisition Rationale and Transaction Structure",
+    "doc_id": "106478792",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Preferential issue — Issuance of Equity Shares of the Company on a Preferential Basis pursuant to a Share Swap Arrangement",
+    "doc_id": "106478880",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Qualified Institutional Placement — \"Authorization to raise capital by way of a Qualified Institutions Placement or any permitted means to eligible investors through an issuance of Equity Shares and/or other eligible Securities\"",
+    "doc_id": "106478913",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Acquisition — \"Authorization for execution of Share Subscription and Share Purchase Agreement and Acquisition of Equity Shares of Encora US Holdco, Inc. and Encora Holdings Ltd. (Cayman)",
+    "doc_id": "106478946",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Increase in Authorised Capital — Increase in Authorised Share Capital and consequent Alteration to the Capital Clause of the Memorandum of Association",
+    "doc_id": "106478966",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106479266",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106479404",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106480969",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "News Verification — The Exchange has sought clarification from Coforge Limited with respect to recent news item captioned Coforge shares slip in early trade as $1-billion Encora deal talk, fundraising plans weigh. The response from the Company is attached.",
+    "doc_id": "106481003",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — ESG Ratings",
+    "doc_id": "106485938",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106497937",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Coforge Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505612",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Press release, Fact Sheet & Web Presentation\".",
+    "doc_id": "106505632",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "Press Release — a press release dated January 26, 2026, titled \"Innovaccer and Coforge partner to accelerate AI Transformation in Healthcare\".",
+    "doc_id": "106507608",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Agreements — update on Share Subscription & Share Purchase Agreement",
+    "doc_id": "106509390",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Coforge recognized as a leader in the ISG Provider Lens® 2025 Multi Public Cloud Services US and UK region for Consulting and Transformation Services and Managed Services Midmarket\".",
+    "doc_id": "106510794",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — update on regulatory approvals in relation to ongoing Encora acquisition (HSR approval)",
+    "doc_id": "106512069",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Coforge Expands CodeInsightAI with Agentic AI Capabilities for Enterprise Modernization\".",
+    "doc_id": "106529529",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "General Updates — Rating",
+    "doc_id": "106542029",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled \"Coforge secures a $158M five-year contract with a UK based client\".",
+    "doc_id": "106544308",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Coforge secures Strategic Partnership with VHC Health to transform provider experience.\".",
+    "doc_id": "106545198",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547422",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"Coforge wins 2026 ServiceNow Partner Award for Domain Expertise in CRM\".",
+    "doc_id": "106552753",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Appointment of Senior Management Personnel",
+    "doc_id": "106559479",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"Coforge modernizes its global employee experience by adopting ServiceNow s AI powered HR Service Delivery platform\".",
+    "doc_id": "106564931",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Reservation of order of Second Motion Petition by the Hon ble National Company Law Tribunal ( NCLT )",
+    "doc_id": "106572574",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572587",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Intimation of receipt of RBI approval with respect to Encora Transaction",
+    "doc_id": "106575108",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Coforge and Solstice Innovations partner to redefine P&C Insurance Modernization through Agentic AI\".",
+    "doc_id": "106578077",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Update on Senior Management Personnel (SMP), Mr. Sunil Fernandes",
+    "doc_id": "106579953",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Coforge launches Mod Squads Outcome-based human-agent pods under a subscription pricing construct\".",
+    "doc_id": "106584160",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Receipt of in-principle approval from Stock Exchanges for preferential issue",
+    "doc_id": "106587033",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"All the regulatory approvals and statutory clearances for Encora acquisition have been secured\".",
+    "doc_id": "106587659",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106593325",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Coforge unveils two new AI-native solutions- Voyager.AI and Flightflex.AI for airlines to enhance customer experience\".",
+    "doc_id": "106595003",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 23, 2026.",
+    "doc_id": "106597633",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106597634",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Agreements — approval of second amendment agreement to the SSPA",
+    "doc_id": "106597636",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Agreements — Facility agreement for availing of a loan facility of up to USD 550 Million",
+    "doc_id": "106597637",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Infusion of funds and subscription to shares of Encora US Holdco, inc. ( company 1 ) and Encora Holdings Limited ( company 2 )",
+    "doc_id": "106597638",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Creation of hypothecate/mortgage/ pledge and/or charge required to secure the loan facility of up to USD 550 million on all or any properties of the company",
+    "doc_id": "106597639",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Company announcing successful closure of the Encora acquisition.\".",
+    "doc_id": "106597770",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Coforge Recognized as a Leader and Star Performer in Everest Group's Duck Creek Services PEAK Matrix® Assessment 2026\".",
+    "doc_id": "106602408",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Pronouncement of order approving Scheme of Amalgamation under sections 230 to 232 of the Companies Act, 2013 by the Hon ble National Company Law Tribunal, Chandigarh Bench ( NCLT )",
+    "doc_id": "106606692",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Update on Effective Date of the Scheme of Amalgamation of Cigniti Technologies Limited and Coforge Limited under sections 230 to 232 of the Companies Act, 2013 sanctioned by the Honble National Company Law Tribunal, Chandigarh Bench (NCLT)",
+    "doc_id": "106608987",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609677",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Press release, Fact Sheet & Web Presentation\".",
+    "doc_id": "106609705",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Coforge Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609776",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Coforge launches Aeronova.AI turning airline retailing ambition into execution\".",
+    "doc_id": "106633107",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — Receipt of in-principle approval for listing from Stock Exchanges for preferential issue",
+    "doc_id": "106638046",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — a press release dated Jun 02, 2026, titled \"Coforge Launches Nexa Agentic AI Platform to Industrialize Intelligent Insurance Operations \".",
+    "doc_id": "106652057",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Press Release — a press release dated Jun 06, 2026, titled \"Coforge Opened Its Fourth Public Library in India at Vasant Kunj, New Delhi\".",
+    "doc_id": "106656990",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Press Release — a press release dated Jun 09, 2026, titled \"Coforge wins Pega Industry Excellence Award for Government and Public Sector transformation work\".",
+    "doc_id": "106658363",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106679759",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Coforge launches AI-powered SecureEdge2Cloud, a Zero Trust offering built on Zscaler Platform\".",
+    "doc_id": "106691575",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Certificate under Regulation 74 (5) of the SEBI (Depositories and Participants) Regulations,2018 for the quarter ended June 30, 2026'.",
+    "doc_id": "106699173",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Coforge stands outas an Exceptional Performer in application services and cloud & infrastructure services in WhitelaneResearch s 2026 UK & Ireland IT sourcing study \".",
+    "doc_id": "106704926",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Coforge launches Nuuron: The AI Operating System for the Autonomous Enterprise\".",
+    "doc_id": "106708244",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Coforge Secures a $230+ Million Five-Year Contract with a European Client\".",
+    "doc_id": "106709232",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting and Interim Dividend",
+    "doc_id": "106712875",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106712878",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Intimation of Press Release, Factsheet & Web presentation on the Financial Results of the Company for the quarter ended June 30, 2026.\".",
+    "doc_id": "106712899",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106713377",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Newspaper publication Statement of unaudited Financial Results for the Quarter ended June 30, 2026",
+    "doc_id": "106715799",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Intimation regarding 34th Annual General Meeting of Coforge Limited.",
+    "doc_id": "106715838",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Coforge Launches Momentuum AI, a Specialized FDE Operating Unit Built to Turn Enterprise AI into Measurable Outcomes\".",
+    "doc_id": "106716763",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Coforge Launches Private Equity Business Unit\".",
+    "doc_id": "106736018",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"From Rebrand to Reinvention: Coforge Marks Six Years of Transformation and Growth.\".",
+    "doc_id": "106755095",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \"Coforge Emerges as a Standout Non-Linear Growth Leader in HFS Research Assessment\".",
+    "doc_id": "106756465",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Press Release — a press release dated August 26, 2026, titled \"Coforge Earns Great Place To Work Certification for Sixth Year in a Row\".",
+    "doc_id": "106757564",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"Coforge Celebrates 20 Years in Peru, Reinforces Commitment to Move Enterprises from AI Ambition to Execution\".",
+    "doc_id": "106759381",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press release dated August 28, 2026, titled \" Coforge expands strategic partnership with Pega to accelerate enterprise AI transformation\".",
+    "doc_id": "106760070",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Coforge Unveils AI Adoption Fabric for Outcome Acceleration\".",
+    "doc_id": "106761956",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026, titled \"Coforge Introduces AI Launchpad, the Open-Weight AI Ecosystem for the Enterprise\".",
+    "doc_id": "106765875",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Sustainability Report for FY 2025-26 '.",
+    "doc_id": "106767595",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Webinar on Operationalizing Enterprise Autonomy Coforge Vantage Series",
+    "doc_id": "106768479",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106775795",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106775796",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106775835",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106776958",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106776959",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778276",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 11, 2026.",
+    "doc_id": "106779306",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106779310",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106779316",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106779318",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "Press Release — a press release dated September 13, 2026, titled \"Press Release\".",
+    "doc_id": "106779886",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Press Release — a press release dated September 14, 2026, titled \"Coforge Global Event Advances Workforce Readiness for Enterprise AI Adoption\".",
+    "doc_id": "106779913",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"\"Coforge Expands Automotive Engineering Footprint to Accelerate Connected, EV and Software-Defined Vehicle Innovation\"\".",
+    "doc_id": "106780455",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"\"Coforge to Host Executive Briefing on Operationalizing Enterprise Autonomy\"\".",
+    "doc_id": "106781094",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \" Coforge Accelerates the Shift from AI Features to Enterprise Outcomes in Hi-Tech. \".",
+    "doc_id": "106781435",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"\"Coforge Positioned as a Leader Across Six Segments in NelsonHall s 2026 NEAT for AI-Enabled Cloud Infrastructure Management Services \"\".",
+    "doc_id": "106782847",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106783446",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"\"Coforge Research Finds Growing Gap in Private Equity Between AI Ambitions and Portfolio Value Creation\"\".",
+    "doc_id": "106784291",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Press Release — a press release dated September 19, 2026, titled \"Coforge Introduces Value Gates Framework to Help Enterprises Turn AI Investments into Measurable Business Outcomes\".",
+    "doc_id": "106785551",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-09-20",
+    "title": "Press Release — a press release dated September 20, 2026, titled \"\"Coforge Advances AI-Powered Vehicle Lifecycle Intelligence\"\".",
+    "doc_id": "106785606",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"\"Coforge Expands AgenticOps Capabilities to Power Enterprise Autonomy at Scale\"\".",
+    "doc_id": "106788294",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 28, 2026.",
+    "doc_id": "106799130",
+    "opened": false
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106799131",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \" Coforge appoints Akhil Gupta as Chairperson of the company\"\".",
+    "doc_id": "106799145",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"\"Coforge Highlights the Shift to Agentic Travel and Modern Airline Retailing\"\".",
+    "doc_id": "106801719",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"\"Coforge Launches CXNova, an Agentic CX Orchestration Platform that Delivers Intelligent, Real-Time Customer Experiences\"\".",
+    "doc_id": "106801728",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"\"Coforge felicitated at ET Edge Best Tech Brands 2026\"\".",
+    "doc_id": "106801749",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"\"Coforge Expands Kraków Engineering Center as Strategic AI Engineering and Nearshore Delivery Hub\"\".",
+    "doc_id": "106804174",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \" Coforge Introduces Intent Engineering Framework to Help Enterprises Build Outcome-Aligned AI Agents. \".",
+    "doc_id": "106806709",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Coforge Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826492",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Fact Sheet and Web Presentation",
+    "doc_id": "106826510",
+    "opened": false
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Press release on financial results\".",
+    "doc_id": "106826538",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Intimation under Regulation 30",
+    "doc_id": "106826599",
+    "opened": false
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Coforge Named a Leader in Everest Group Quality Engineering (QE) Services for AI Applications and Systems PEAK Matrix® Assessment 2026\".",
+    "doc_id": "106827910",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"\"Coforge Partners with Driving Forward to Expand Career Pathways for First-Generation and Under-Resourced College Students in Chicago\"\".",
+    "doc_id": "106829619",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \" Coforge and Chippenham RFC Partner to Support Rugby, Cricket and Community Development. \".",
+    "doc_id": "106831501",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \" Coforge Introduces Autonomous Software Factory for the Era of Agentic Software Development. \".",
+    "doc_id": "106833671",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \" Coforge Launches BridgeCX Real-Time Personalization Solution Built on Pega Customer Decision Hub and Mastercard Dynamic Yield. \".",
+    "doc_id": "106841203",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Coforge Joins SpaceX Super Intelligence Partner Network to Take Grok into Enterprise Production\".",
+    "doc_id": "106849836",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Coforge Nuuron Expands Agentic Capabilities to Accelerate Vulnerability Remediation and Mitigate Cyber Risks at Enterprise Scale\".",
+    "doc_id": "106870347",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Coforge EvolveOps.AI Wins AI Platforms, Infrastructure & Developer Tools Award at ET s Most Innovative AI Product Awards 2026\".",
+    "doc_id": "106871571",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Press Release — a press release dated November 30, 2026, titled \"Coforge Achieves AWS Forward Deployed Engineering Competency\".",
+    "doc_id": "106873934",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \" Coforge launches an Agent Development Lifecycle (ADLC) Platform Powered by Nuuron that takes Enterprise AI Agents from Pilot to Production. \".",
+    "doc_id": "106876497",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \" Coforge wins Excellence in Exports Growth Services Award at Dun & Bradstreet India s Top 500 Value Creators 2026 Summit. \".",
+    "doc_id": "106878617",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"\"Coforge launches Cereleon, an AI-Native Engineering Organization to Scale Enterprise Transformation\"\".",
+    "doc_id": "106880083",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \" Coforge and HFS Research Define Enterprise AI Control as a New Market Category for Enterprise Intelligence Sovereignty\"\".",
+    "doc_id": "106881139",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Investor presentation in relation to Analyst and Investor Call on Company s AI Initiatives and Growth Opportunities",
+    "doc_id": "106882684",
+    "opened": false
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Transcript of the Analyst and Investor Call",
+    "doc_id": "106883233",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Coforge is an IT services company that describes itself as \"a global AI-native engineering services leader\" (earlier \"a global digital services and solutions provider\"), selling AI-led engineering, data, cloud, quality engineering and managed services to enterprises in insurance, banking, airlines and travel, healthcare, government, hi-tech and automotive. Sales for the four quarters to September 2026 were ₹20,381 crore against ₹14,400 crore in the four quarters before, and the latest quarter was ₹6,171 crore (+53.7% year on year) at a 20% operating margin. The documents give no split of Coforge's own sales by segment. The five call transcripts (T1–T5) and the June 2026 Investor Day presentation (P1) were supplied only as cover letters with web links, so nothing management said on the calls could be read.",
+  "new": [
+   {
+    "name": "Encora acquisition (AI-led engineering for hi-tech and digital-native clients, with Latin America delivery)",
+    "kind": "acquisition",
+    "what": "Coforge bought Encora, a Silicon Valley-born engineering services firm with about 9,100 people (49% in India, 33% in Latin America) serving hi-tech, healthcare and financial services clients. The deal was signed on 26 December 2025 as a share swap, closed on 23 April 2026 and has been consolidated from 1 May 2026. It adds a hi-tech client base, a nearshore Latin America workforce of about 3,100 and Encora's AIVA agent platform. It is almost certainly the main reason reported sales jumped 53.7% in the latest quarter, though the documents supplied do not split organic from acquired growth.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Signed 26 December 2025; closed 23 April 2026; consolidated from 1 May 2026",
+    "numbers": {
+     "revenue_cr": 5386,
+     "revenue_period": "FY26E (Encora standalone, unaudited diligence estimate of US$600Mn)",
+     "share_of_sales_pct": 24.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"Combined entity to operate at ~$2.5B run rate\"; the pro forma FY27E table shows Encora US$690Mn of combined US$2,826Mn, on a 15% growth rate that the company says is illustrative and not guidance; cost synergies assumed at US$20Mn",
+     "market": null
+    },
+    "numbers_note": "Converted at ₹89.77 per US$, the rate the December 2025 presentation uses. The 24.4% share is Encora's US$690Mn over combined US$2,826Mn in the pro forma FY27E illustration, not a reported figure. Enterprise value of US$2,350Mn is about ₹21,096 crore and equity value of US$1,897Mn about ₹17,029 crore, paid with 9,37,96,508 new shares at ₹1,815.91. Encora's term loan was retired with a US$550Mn (about ₹4,937 crore) three-year loan at 4.6%, not the share placement first modelled.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The company's own pro forma FY27E table puts Encora at US$690Mn of US$2,826Mn combined revenue, about 24%. Encora's FY26E revenue of US$600Mn (about ₹5,386 crore) is about 26% of the ₹20,381 crore reported for the last four quarters, which include only five months of Encora, so the share sits at the top of this band.",
+    "earnings_effect": "The pro forma shows Encora at a 21.5% EBITDA margin against Coforge's 18.0%, lifting the combined margin to 18.9% including about 90 basis points from US$20Mn of cost synergies. It adds about US$39Mn a year of intangible amortisation, and the company calls the deal EPS accretive (pro forma EPS US$58.2 cents combined against 52.1 standalone, as tabulated). That table assumed a share placement; the company instead took a US$550Mn loan at 4.6%, so interest cost is higher and share count lower than modelled.",
+    "evidence": [
+     {
+      "doc": "F057",
+      "quote": "Consolidation of Encora financials into Coforge will be done effective May 1, 2026"
+     },
+     {
+      "doc": "P2",
+      "quote": "~90 bps increase in combined EBITDA margin on account of cost synergies."
+     },
+     {
+      "doc": "F048",
+      "quote": "Combined entity to operate at ~$2.5B run rate, accelerating Coforge’s scale in AI-led engineering, data, and cloud services"
+     }
+    ],
+    "watch": "The accretion case rests on unaudited diligence numbers, an illustrative 15% growth rate that is explicitly not guidance and US$20Mn of synergies, while a US$550Mn three-year loan and about 94 million new shares are already in place."
+   },
+   {
+    "name": "Own AI platform suite (Nuuron AI operating system, Forge-X, EvolveOps.AI, CodeInsightAI, Data Cosmos, AI Launchpad, agent lifecycle platform)",
+    "kind": "product",
+    "what": "Since November 2025 Coforge has launched a run of in-house AI platforms. Forge-X is an agentic engineering and delivery platform, EvolveOps.AI covers IT operations, Data Cosmos covers data, and Nuuron (July 2026) is an \"AI Operating System\" that pulls them together. AI Launchpad, the Autonomous Software Factory and an agent development lifecycle platform followed between September and December 2026. It has also launched industry products built on them for airlines (Voyager.AI, FlightFlex.AI, Aeronova.AI), insurance (Nexa) and customer experience (CXNova, BridgeCX). These are tools to win and deliver services work; the filings give no revenue for any of them.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Forge-X launched 24 November 2025; Nuuron launched 23 July 2026; further launches through 2 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, bookings or investment figure is given for any platform in the documents supplied.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filings give only capability counts (8 AI platforms, 22 AI assets, nearly 130 reusable agents, more than 11,000 data and AI practitioners). There is no revenue, order or target figure to size the platforms against ₹20,381 crore of sales.",
+    "earnings_effect": "Not stated in figures. One filing reports that HFS Research cites the AI-led delivery model among the drivers of above-industry revenue and operating margin per employee.",
+    "evidence": [
+     {
+      "doc": "F073",
+      "quote": "today announced the launch of Coforge Nuuron, an AI Operating System (AI-OS) designed to help enterprises move beyond isolated AI initiatives and industrialize AI-driven outcomes across the business."
+     },
+     {
+      "doc": "F084",
+      "quote": "Coforge’s AI capabilities are supported by more than 11,000 data and AI practitioners, alongside Coforge Nuuron, the AI Operation System, 8 AI platforms, 22 AI assets, and nearly 130 reusable AI agents and accelerators."
+     }
+    ],
+    "watch": "These are press-release launches with no disclosed revenue or named paying customers, so it is unproven whether they earn anything separately or simply support existing services pricing."
+   },
+   {
+    "name": "Mod Squads – subscription, outcome-based pricing for human-plus-agent teams",
+    "kind": "product",
+    "what": "In April 2026 Coforge launched \"Mod Squads\", teams of people and AI agents sold on a subscription with outcome-based pricing. This replaces the traditional time-and-materials billing on which IT services firms have earned most of their revenue. It is a change in how the company charges, not a new end-market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "8 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, number of clients or target for the subscription model.",
+    "earnings_effect": "Not stated; a later filing reports HFS Research naming \"outcome-based AI Mod Squads\" among the drivers of non-linear growth (revenue growing faster than headcount).",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "Coforge introduces AI Mod Squads, a subscription-based delivery model that replaces traditional T&M with outcome-driven pricing, faster time-to-market with full cost predictability."
+     }
+    ],
+    "watch": "Outcome-based pricing moves delivery risk onto Coforge, and the documents show no client uptake or revenue yet."
+   },
+   {
+    "name": "Dedicated AI engineering units – Momentuum AI and Cereleon",
+    "kind": "business_line",
+    "what": "Coforge set up Momentuum AI in July 2026 as a specialised unit of forward-deployed engineers (engineers placed inside client teams). In December 2026 it launched Cereleon, an \"AI-native engineering organization\" with a founding group of more than 1,600 engineers and architects, to be expanded over the next four quarters. It also earned the AWS Forward Deployed Engineering competency in November 2026. These reorganise and brand existing engineering talent around AI work rather than open a new market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Momentuum AI 30 July 2026; Cereleon 7 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"Coforge plans to scale Cereleon with additional world-class AI engineering talent over the next four quarters\"",
+     "market": null
+    },
+    "numbers_note": "Cereleon's 1,600 people compare with \"over 46,000 employees\" stated in August 2026, about 3.5% of headcount; no revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only headcount is given (more than 1,600 of over 46,000 employees, about 3.5%). The documents state no revenue, billing rate or target for these units.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F136",
+      "quote": "Cereleon’s founding cohort comprises more than 1,600 AI-native engineers and architects"
+     },
+     {
+      "doc": "F081",
+      "quote": "Coforge Launches Momentuum AI, a Specialized FDE Operating Unit Built to Turn Enterprise AI into Measurable Outcomes"
+     }
+    ],
+    "watch": "The units may be a relabelling of existing staff, and no client contracts or revenue are attributed to them."
+   },
+   {
+    "name": "Private Equity business unit",
+    "kind": "customer_class",
+    "what": "In August 2026 Coforge launched a business unit to sell to private equity firms and their portfolio companies, pitching its own record of turning around acquired businesses. It followed with a white paper on AI in private equity in September 2026. This is a new customer class served through a dedicated unit.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "11 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, client count, pipeline or target for the unit.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F082",
+      "quote": "today announced the launch of a new business unit focused on the Private Equity (PE) sector."
+     }
+    ],
+    "watch": "No private equity client or contract is named, so demand is unproven."
+   },
+   {
+    "name": "Healthcare provider market (VHC Health contract and Innovaccer tie-up)",
+    "kind": "customer_class",
+    "what": "In February 2026 Coforge became the digital and IT services provider to VHC Health, which it calls a significant expansion into the healthcare provider market. A month earlier it partnered with healthcare AI company Innovaccer and launched a joint offering called G-Forge. Encora also brings a healthcare client base.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "January–February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No contract value is disclosed for VHC Health.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither the VHC Health contract value nor any healthcare revenue figure for Coforge is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "Under the agreement, Coforge will serve as VHC Health’s Digital and IT Services provider."
+     },
+     {
+      "doc": "F036",
+      "quote": "This milestone marks Coforge’s significant expansion in the healthcare provider market"
+     }
+    ],
+    "watch": "One named provider client with no stated value does not yet show a business of scale."
+   },
+   {
+    "name": "Automotive engineering practice (EVs and software-defined vehicles)",
+    "kind": "business_line",
+    "what": "In September 2026 Coforge said it is expanding a 300-member automotive engineering practice covering electric vehicles, software-defined vehicles, connectivity and cybersecurity. It also announced AI vehicle-inspection capabilities for lenders and fleet operators. Encora's presentation lists automotive among its client verticals, so this likely builds on the acquisition.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "15 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only headcount (300) is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The practice has 300 people against over 46,000 employees, about 0.7% of headcount. No revenue or growth target is stated that would lift it beyond that scale.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F104",
+      "quote": "300-member automotive engineering practice to strengthen capabilities for EVs, software-defined vehicles, AI, cybersecurity, connectivity and next-generation automotive platforms"
+     }
+    ],
+    "watch": "It is small against the company and no automotive client or revenue is disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-24",
+    "what": "Five-year AI-led transformation engagement combining low-code/no-code platforms with AI, valued at over US$230 million",
+    "customer": "Unnamed major client in Europe",
+    "value_cr": 1955,
+    "new_segment": false,
+    "doc": "F074",
+    "quote": "today announced a five-year contract valued at over $230 million for an AI-led transformation engagement with a major client in Europe."
+   },
+   {
+    "date": "2026-02-25",
+    "what": "Five-year US$158 million services contract effective April 2026, with revenue spread evenly over five years",
+    "customer": "Unnamed UK-based client",
+    "value_cr": 1343,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "announced that it has been awarded a $158 Million five-year contract by a UK based client."
+   },
+   {
+    "date": "2026-02-26",
+    "what": "Appointment as digital and IT services provider to a healthcare provider; value not disclosed",
+    "customer": "VHC Health",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F036",
+    "quote": "Under the agreement, Coforge will serve as VHC Health’s Digital and IT Services provider."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-23",
+    "kind": "acquisition",
+    "with": "Encora (Encora US Holdco, Inc. and Encora Holdings Ltd.), bought from Encora Holdco Ltd. (UK) and AI Altius Parent (Cayman) Limited",
+    "what": "Share-swap acquisition at an enterprise value of US$2.35Bn, paid with 9,37,96,508 Coforge shares at ₹1,815.91 each; Encora's term loan was retired with a US$550Mn three-year loan at 4.6%.",
+    "opens": "A hi-tech and digital-native client base, about 3,100 delivery staff in Latin America, and the AIVA agent platform.",
+    "value_cr": 21096,
+    "doc": "F057",
+    "quote": "No further dilution through QIP to happen because the firm has secured a $ 550 Mn three-year loan at 4.6% interest and has called off plans to consider a QIP"
+   },
+   {
+    "date": "2026-05-05",
+    "kind": "acquisition",
+    "with": "Cigniti Technologies Limited",
+    "what": "The tribunal approved the scheme merging Cigniti Technologies into Coforge and the scheme became effective; the December 2025 presentation counts 12.7 million Coforge shares for this merger.",
+    "opens": "Full legal merger of the Cigniti business; the documents do not describe it as opening a new market.",
+    "value_cr": null,
+    "doc": "F060",
+    "quote": "Update on Effective Date of the Scheme of Amalgamation of Cigniti Technologies Limited and Coforge Limited"
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "partnership",
+    "with": "SpaceX Super Intelligence (SpaceXSI) Partner Network",
+    "what": "Coforge joined as a Transformation Partner to deploy the Grok model portfolio in client workflows.",
+    "opens": "Implementation work around the Grok models for enterprises.",
+    "value_cr": null,
+    "doc": "F130",
+    "quote": "today announced that it has joined the SpaceX Super Intelligence (SpaceXSI) Partner Network as a Transformation Partner."
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "technology_tie_up",
+    "with": "Amazon Web Services",
+    "what": "Coforge achieved the AWS Forward Deployed Engineering competency.",
+    "opens": "A validated AWS partner standing for running agentic AI systems at scale.",
+    "value_cr": null,
+    "doc": "F133",
+    "quote": "today announced that it has achieved the Amazon Web Services (AWS) Forward Deployed Engineering (FDE) Competency."
+   },
+   {
+    "date": "2026-08-28",
+    "kind": "partnership",
+    "with": "Pega (Pegasystems)",
+    "what": "Expanded strategic agreement combining Pega's AI and workflow platform with Coforge's consulting, engineering and managed services.",
+    "opens": "More legacy-modernisation and AI-adoption work on the Pega platform; an extension of an existing relationship.",
+    "value_cr": null,
+    "doc": "F087",
+    "quote": "The expanded agreement builds on two decades of collaboration between Coforge and Pega."
+   },
+   {
+    "date": "2026-01-26",
+    "kind": "partnership",
+    "with": "Innovaccer Inc.",
+    "what": "Strategic partnership in healthcare with a joint offering, G-Forge.",
+    "opens": "AI and data integration work for healthcare organisations.",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "G-Forge launched to help healthcare organizations scale AI and improve enterprise decisionmaking by integrating siloed data and ultimately driving better health outcomes"
+   },
+   {
+    "date": "2026-04-02",
+    "kind": "partnership",
+    "with": "Solstice Innovations, Inc.",
+    "what": "Partnership to speed adoption of modern core insurance technology by property and casualty insurers, with a dedicated centre of excellence.",
+    "opens": "Implementation work on Solstice's core insurance platform.",
+    "value_cr": null,
+    "doc": "F044",
+    "quote": "Under the agreement, Coforge will establish a dedicated Center of Excellence (CoE) powered by its Forge-X AI platform"
+   },
+   {
+    "date": "2026-07-09",
+    "kind": "technology_tie_up",
+    "with": "Zscaler",
+    "what": "Launch of SecureEdge2Cloud, a Zero Trust security offering built on Zscaler's platform.",
+    "opens": "A packaged security offering for enterprise clients.",
+    "value_cr": null,
+    "doc": "F070",
+    "quote": "today announced the launch of SecureEdge2Cloud, a next-generation AI-powered, Zero Trust security offering"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Software development is moving from people writing code to people managing AI agents across the development cycle, and Coforge is repositioning its delivery model around this.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F128",
+    "quote": "Leading AI engineering firm says the future of software engineering is agent orchestration, not code generation"
+   },
+   {
+    "condition": "Pricing in IT services is shifting from time-and-materials billing to subscription and outcome-based pricing. Coforge presents this as an opportunity, but the documents do not quantify the effect on revenue per engagement.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F046",
+    "quote": "Coforge introduces AI Mod Squads, a subscription-based delivery model that replaces traditional T&M with outcome-driven pricing, faster time-to-market with full cost predictability."
+   },
+   {
+    "condition": "Clients are asking for AI infrastructure and operations capability as they try to scale autonomous systems.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F112",
+    "quote": "The announcement reflects growing client demand for AI infrastructure"
+   },
+   {
+    "condition": "Enterprises lack visibility and control over AI spending and autonomous decisions, which Coforge and HFS Research frame as a new services category.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F137",
+    "quote": "Survey of North American enterprise leaders finds major gaps in AI spend visibility, ownership, and transparency of autonomous decisions"
+   },
+   {
+    "condition": "Airlines are moving to order-based retailing and AI agent-driven travel booking, a change in a vertical Coforge already serves.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F116",
+    "quote": "fundamental shift underway across the travel industry as airlines transition toward Modern Airline Retailing (MAR)"
+   }
+  ],
+  "summary": "The one new thing at Coforge that is large against its sales is the Encora acquisition, closed on 23 April 2026 and consolidated from 1 May 2026. Encora's estimated FY26 revenue of US$600Mn (about ₹5,386 crore) compares with ₹20,381 crore of reported sales for the last four quarters, and the company's own pro forma puts it at about 24% of combined FY27 revenue. On earnings, the pro forma shows Encora at a 21.5% EBITDA margin against Coforge's 18.0% and calls the deal EPS accretive, but it rests on unaudited numbers, an illustrative 15% growth rate that is not guidance, and US$20Mn of assumed synergies. The deal was paid for with about 94 million new shares, and Encora's term loan was retired with a US$550Mn three-year loan at 4.6% instead of the share placement first modelled. Everything else new is unquantified: a suite of AI platforms (Nuuron, Forge-X and others), subscription-priced Mod Squads, the Momentuum AI and Cereleon engineering units, a private equity unit, a healthcare provider entry and a 300-person automotive practice. Two large five-year contracts were won (over US$230 million in Europe and US$158 million in the UK), each worth roughly 1–2% of annual sales per year at ₹85 per US$, which is ordinary-course business. The call transcripts and the Investor Day presentation were supplied only as cover letters, so management's commentary, guidance, the order book and the organic growth rate could not be read and remain unverified here.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,799 @@
+{
+ "symbol": "BLUSPRING",
+ "stamp": "98fbf6931d851e72f0ce764fa6c75dcd",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:56:14",
+ "usage": {
+  "input": 132039,
+  "output": 17969,
+  "seconds": 161
+ },
+ "cost_usd": 1.7750719999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2467.2000000000003,
+   "sales_prev_ttm_cr": 2197.6,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 682.82,
+   "sales_growth_latest_quarter": 0.16799233677152303,
+   "opm_pct": 1.68,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 1155
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859687",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721286",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636934",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526572",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435194",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106851495",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106720171",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Bluspring Unveils Refreshed Brand Identity Post Demerger\".",
+    "doc_id": "106469111",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Bluspring Enterprises Limited has submitted to the Exchange, the financial results for the third quarter and nine months ended December 31, 2025.",
+    "doc_id": "106518484",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — 'Allotment of shares under Bluspring Enterprises Limited Special Purpose Stock Ownership Plan 2025'.",
+    "doc_id": "106518493",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Bluspring delivers a strong quarter with 10% YoY growth in revenues and 12% EBITDA; sequential EBITDA margins up by 37 bps\".",
+    "doc_id": "106518504",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Incorporation — Incorporation of a wholly owned subsidiaries.",
+    "doc_id": "106527147",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106561822",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Bluspring expands its Industrial vertical with the acquisition of STEAG Energy Services India\".",
+    "doc_id": "106561824",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106579659",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106588729",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106588924",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"Bluspring Enters High-Growth Aviation Catering with Strategic Acquisition of LSG India\".",
+    "doc_id": "106588926",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Submission of Bluspring ESOP Trust Deed under Regulation 3(3) of SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021.",
+    "doc_id": "106603138",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — term loan agreement entered by its wholly owned subsidiary.",
+    "doc_id": "106625511",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Bluspring Enterprises Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630421",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Bluspring delivers strong FY26 performance EBITDA margins expand by 105 bps YoY; PAT growth of 27% YoY\".",
+    "doc_id": "106630460",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — completion of acquisition of STEAG Energy Services (India) Private Limited by Bluspring New Horizon One Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106632847",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts.",
+    "doc_id": "106655865",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106677407",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106677425",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106685246",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"A Bluspring subsidiary, STEAG India s order book stands at &#8377;5,100 Cr with new deals\".",
+    "doc_id": "106687143",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — term loan agreement entered by its wholly owned subsidiary.",
+    "doc_id": "106709807",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Bluspring Enterprises Limited has submitted to the Exchange, the financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106720153",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Bluspring records another robust quarter delivering strong YoY growth: Revenues up 20%, EBITDA up 48% and PAT up 47%\".",
+    "doc_id": "106720167",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — allotment of equity shares under the Bluspring Enterprises Limited Special Purpose Stock Ownership Plan 2025.",
+    "doc_id": "106727429",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — completion of acquisition of LSG Sky Chefs (India) Private Limited by Bluspring New Horizon Two Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106730435",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — letter sent to the physical shareholders",
+    "doc_id": "106731658",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Amalgamation of wholly owned subsidiaries of the Company'.",
+    "doc_id": "106740425",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Resignation — the Resignation of Mr. Arjun Sunil Makhecha from the position of Company Secretary, Compliance Officer(Key Managerial Personnel) and Nodal Officer of the Company.",
+    "doc_id": "106777805",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106777826",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — Authorisation to Key Managerial Personnel for the purpose of determining the materiality of an event or information and for making disclosures to Stock Exchange(s).",
+    "doc_id": "106777874",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Proposed Scheme of Amalgamation of Bluspring New Horizon Two Private Limited (\"Transferor Company\") with LSG Sky Chefs India Private Limited (\"Transferee Company\")'.",
+    "doc_id": "106800522",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — allotment of equity shares under the Bluspring Enterprises Limited Special Purpose Stock Ownership Plan 2025.",
+    "doc_id": "106845380",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Grant of employee stock options under Bluspring Enterprises Limited - Employee Stock Option Scheme 2026 ( ESOS 2026 )'.",
+    "doc_id": "106845422",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Bluspring Enterprises Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106851435",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Bluspring Shifts Gear in Q2 FY27: EBITDA Up 130% and PAT Up 95% YoY, Outpacing 49% Revenue Growth\".",
+    "doc_id": "106851468",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Acquisition — Acquisition of balance 1,840 equity shares (1.01%) of Vedang Cellular Services Private Limited from Mr. Ashish Kapoor and Vedang Cellular Services Private Limited becoming a wholly owned subsidiary of the Company.",
+    "doc_id": "106875791",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Bluspring releases report on the changing demands of operating India s infrastructure\".",
+    "doc_id": "106884865",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Intimation of Secondary Market Purchase of Equity Shares of the Company by Bluspring ESOP Trust.",
+    "doc_id": "106887698",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bluspring is an Indian outsourced infrastructure-services company with a workforce of over 1,00,000, split out of Quess and listed in June 2025. In H1 FY27 Facility and Food Services (housekeeping, catering, now also in-flight catering) was about 51% of consolidated revenue (₹1,121 crore), Smart Infra, Energy and Engineering (power-plant and industrial operations and maintenance, telecom network rollout) about 30% (₹672 crore), and Security Services about 17% (₹387 crore). The loss-making job portal foundit, about 2% (₹41 crore), is held as an investment. Industrial clients were 37% of H1 FY27 revenue and the top 30 clients 53%.",
+  "new": [
+   {
+    "name": "STEAG Energy Services India: thermal power-plant operations and maintenance",
+    "kind": "acquisition",
+    "what": "Bluspring bought 100% of STEAG Energy Services India, which runs and maintains captive and utility power plants (about 14 to 15 GW, 90% thermal), and has consolidated it since May 21, 2026. In its first full quarter it brought about ₹280 crore of revenue and about ₹30 crore of bottom line, making Smart Infra, Energy and Engineering the fastest-growing and highest-margin segment. It turns Bluspring from mainly a manpower supplier into an outcome-based operator for power and metals companies.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Share purchase agreement signed March 19, 2026; acquisition completed and consolidated from May 21, 2026",
+    "numbers": {
+     "revenue_cr": 280,
+     "revenue_period": "Q2 FY27 (July-September 2026), first full quarter of consolidation",
+     "share_of_sales_pct": 22,
+     "growth_pct": null,
+     "order_book_cr": 5200,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue from STEAG should be close to around INR1,000 crores in the current year (FY27), with EBITDA in the range of 7% to 8% (Q1 FY27 call). The segment's share of revenue is expected to rise from one-fifth in FY26 to more than one-third by end of the year.",
+     "market": "Peak power demand of 271 GW this summer, 66% from thermal; STEAG operates about 14 to 15 GW. Management expects thermal to hold 50% to 55% of peak demand over FY30 to FY36."
+    },
+    "numbers_note": "The 22% share is my arithmetic: ₹280 crore against Q2 FY27 consolidated revenue of ₹1,272 crore. The order book was stated as over ₹5,100 crore and over ₹5,200 crore in different places, to be earned over five years. Before acquisition STEAG's revenue was ₹530 crore in FY24, ₹600 crore in FY25 and ₹700 crore in FY26. Enterprise value paid was stated as ₹180 crore, with about ₹140 crore of cash in the business. The ₹30 crore 'bottom line' was not defined as EBITDA or profit.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹1,000 crore expected from STEAG in FY27 against guided company revenue of over ₹4,700 crore is roughly 21%. The ₹5,200 crore order book over five years is about ₹1,040 crore a year, so the share stays in the low twenties unless further large contracts are won.",
+    "earnings_effect": "Higher margin than the rest: the segment's EBITDA margin was 10.9% in Q2 FY27 against 5.4% for the company. The purchase added acquisition debt (interest cost rose from ₹8 crore to ₹16 crore a quarter) and amortisation (depreciation rose from ₹10 crore to ₹16 crore), and Q2 margins were also helped by credit-loss provision reversals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes. So in the Smart Infra segment, you will see close to around INR 280 crores of revenues"
+     },
+     {
+      "doc": "T2",
+      "quote": "number from STEAG from a revenue standpoint should be close to around INR1,000 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "from one-fifth in FY26 to more than one-third by end of the year."
+     }
+    ],
+    "watch": "The work is concentrated in a few very large Vedanta-group thermal contracts with heavy subcontracting, and Q2 margin was partly lifted by provision reversals, so the 10.9% segment margin is not yet proven as a run rate."
+   },
+   {
+    "name": "Four multi-year power-plant contracts from BALCO and Vedanta group companies",
+    "kind": "order",
+    "what": "Within weeks of the STEAG purchase, STEAG was awarded or had extended four operations and maintenance contracts for thermal and captive power plants: BALCO (₹2,050 crore), Vedanta Aluminium Metal captive plant (₹1,437 crore), Vedanta Aluminium Metal extension (₹1,219 crore) and Vedanta Power extension (₹406 crore). Management says all of them are now mobilised and in the profit and loss account. Together they exceed the company's whole FY26 revenue of ₹3,304 crore, spread over five years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Awarded June 5 to July 3, 2026; mobilised from July 1 and August 2026",
+    "numbers": {
+     "revenue_cr": 85,
+     "revenue_period": "Q2 FY27, from the two large mobilisations that started July 1 and in August",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 5100,
+     "order_value_cr": 5112,
+     "capex_cr": null,
+     "target": "Would contribute over INR 5,100 crores to the top line over the next 5 years",
+     "market": null
+    },
+    "numbers_note": "₹5,112 crore is the sum of the four values in the July 6, 2026 press release. Two of the four are extensions of contracts STEAG already held, so not all of it is incremental revenue. The 16 contracts mobilised in the segment in Q2 carried annual contract value of ₹641 crore, which management says is part of the same announced revenue. This item overlaps with the STEAG item above and must not be added to it.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹5,100 crore over five years is roughly ₹1,000 crore a year, about a fifth of guided FY27 revenue of over ₹4,700 crore. This is the same revenue as counted under STEAG, not extra.",
+    "earnings_effect": "Management attributes part of the Q2 margin expansion to mobilisation of these large energy contracts. Working capital is longer: guidance is about 40 days for the company, with new contracts carrying 60 to 75 day payment terms.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "STEAG-BALCO contract worth Rs. 2,050 Crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "announced to the market are now mobilized and are part of the P&L."
+     },
+     {
+      "doc": "T1",
+      "quote": "combined annual contract value of ₹641 Crore."
+     }
+    ],
+    "watch": "The contracts run five years with one customer group, renewal terms are untested, and receivables plus unbilled revenue have already risen to ₹1,331 crore."
+   },
+   {
+    "name": "LSG Sky Chefs India: in-flight catering at Bengaluru airport",
+    "kind": "acquisition",
+    "what": "Bluspring bought 100% of LSG Sky Chefs India, an in-flight caterer at Bengaluru airport serving IndiGo, Lufthansa, Etihad and Qatar Airways, with a kitchen concession running to 2039. It has been consolidated since August 2026 and has already added a leading international airline. This is Bluspring's first step into aviation catering, a regulated business with few operators per airport.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Share purchase agreement signed April 13, 2026; completed with effect from August 6, 2026",
+    "numbers": {
+     "revenue_cr": 18,
+     "revenue_period": "Q2 FY27 (August and September 2026 only)",
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Enhance revenue from the present INR 100 to 110 crores by at least 15% to 20% over the next 2 years, and bid at other airports when tenders come up",
+     "market": "Bengaluru airport passenger traffic expected to rise from 45 million towards 70 million by 2030 (airport operator's estimate, as cited by management)"
+    },
+    "numbers_note": "The 3% share is the company's pro-forma FY26 figure from its Q1 FY27 presentation. FY26 revenue was ₹112 crore with EBITDA margin of 17% to 18%; Q2 FY27 EBITDA contribution was ₹4 to 5 crore. Purchase consideration was ₹166 crore including cash (enterprise value ₹129 crore), funded largely by a term loan of up to ₹125 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹110 to 120 crore a year growing 15% to 20% over two years is roughly ₹130 to 145 crore, against company revenue guided at over ₹4,700 crore in FY27, so about 3%. Management says the kitchen reaches maximum capacity after a couple of years unless new airports are won.",
+    "earnings_effect": "Much higher margin than the existing business: 17% to 18% EBITDA against 4.7% for the Facility and Food segment. The company estimated a 30 to 35 basis point lift to overall EBITDA margin, and called the deal ROE and EPS accretive.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We successfully completed the acquisition of LSG Sky Chefs India in August 2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "INR 18 crores in revenues and almost INR 4 crores to INR 5 crores in EBITDA."
+     },
+     {
+      "doc": "T2",
+      "quote": "clocked annual revenue of INR112 crores in FY26 and EBITDA margins in high teens."
+     }
+    ],
+    "watch": "It is one kitchen at one airport with no exclusivity and airline contracts of only three to four years, and management itself says it is new to this business."
+   },
+   {
+    "name": "Single integrated contract for whole industrial complexes (cross-sell around STEAG)",
+    "kind": "product",
+    "what": "Bluspring now offers one outcome-based contract covering power-plant operation (STEAG), engineering maintenance (Hofincons), housekeeping, food and security for a whole plant complex. Management says this was done on the large power-plant contracts mobilised in July 2026. Wider cross-selling to other clients is planned for the second half of FY27 and has not yet shown results.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First used on the large contracts mobilised in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no separate revenue for cross-sold services.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target is stated for cross-sold services; on the Q2 FY27 call management agreed with an analyst that there was none so far beyond the live large contracts.",
+    "earnings_effect": "Management says larger integrated deals generally mean better margins, but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "have come together under a single contract for our clients."
+     },
+     {
+      "doc": "T1",
+      "quote": "we want to take advantage of cross-sell across all our businesses with STEAG"
+     }
+    ],
+    "watch": "Cross-selling is a stated plan for H2 FY27 with no measured revenue yet."
+   },
+   {
+    "name": "International operations (Africa, Middle East, overseas telecom projects)",
+    "kind": "geography",
+    "what": "Bluspring was a domestic business; international revenue was 1% in Q1 FY27 and 2% in H1 FY27. It now has a STEAG-run power plant in an African country, a first overseas telecom project with 50 people deployed, and a wholly owned subsidiary incorporated in Abu Dhabi in April 2026. Management calls international expansion its next vector of growth.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First overseas telecom project reported February 2026; Abu Dhabi subsidiary incorporated April 3, 2026; STEAG's overseas contracts came with the May 2026 acquisition",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 2% is the international share of H1 FY27 revenue in the Q2 FY27 presentation; no rupee figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is the 2% share of H1 FY27 revenue; no international target, order or pipeline value is stated.",
+    "earnings_effect": "Management says more international business would take company EBITDA margin towards 6% rather than 5.5%, implying higher margin than domestic work.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also have an international footprint with STEAG in one of the African countries"
+     },
+     {
+      "doc": "T4",
+      "quote": "deploying 50 resources outside India."
+     }
+    ],
+    "watch": "It is 2% of revenue with no stated contracts beyond those inherited from STEAG and one telecom project."
+   },
+   {
+    "name": "Renewables operations and maintenance (solar now, wind planned)",
+    "kind": "business_line",
+    "what": "Through STEAG, Bluspring has a small solar operations and maintenance portfolio of about 200 MW and says it has an active pipeline in wind, which it does not yet serve. Thermal remains about 90% of STEAG's business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Came with the STEAG acquisition in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management expects renewables to become almost 50% of the country's power capacity by 2030"
+    },
+    "numbers_note": "No revenue is given; the only size indicator is about 200 MW under management.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the 200 MW portfolio and describe it as very small; no revenue or target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We do renewables, wind is right now not part of the portfolio, but we do renewables from a solar"
+     },
+     {
+      "doc": "T2",
+      "quote": "a very small portfolio of around 200 MW of renewables O&M that we do."
+     }
+    ],
+    "watch": "Wind is only a pipeline and solar is described by management as very small."
+   },
+   {
+    "name": "Sports and leisure event hospitality",
+    "kind": "customer_class",
+    "what": "The food and facilities business entered sports events by serving as exclusive hospitality partner for the World Para Athletics Championship. Management said it is part of a strategy to grow the food business and that such events come at better margins than regular work. No later update appears in the 2026 calls.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY26 (reported November 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract value or target is given, and the three 2026 calls do not mention it again.",
+    "earnings_effect": "Management said these events come at much better margins than regular business, without a figure.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We have also started making inroads into new segments such as sports & leisure"
+     }
+    ],
+    "watch": "Only one event is documented and nothing has been said about it since November 2025."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-05",
+    "what": "Comprehensive operations and maintenance of a 1,740 MW power plant, awarded to subsidiary STEAG Energy Services India; power-plant work came to Bluspring only with the STEAG acquisition in May 2026",
+    "customer": "Bharat Aluminium Company Limited (BALCO)",
+    "value_cr": 2050,
+    "new_segment": true,
+    "doc": "F021",
+    "quote": "STEAG-BALCO contract worth Rs. 2,050 Crores"
+   },
+   {
+    "date": "2026-07-03",
+    "what": "Operations and maintenance of a 1,215 MW captive power plant (9 units of 135 MW), awarded to STEAG",
+    "customer": "Vedanta Aluminium Metal Limited",
+    "value_cr": 1437,
+    "new_segment": true,
+    "doc": "F021",
+    "quote": "contract worth Rs. 1,437 Crores"
+   },
+   {
+    "date": "2026-06-26",
+    "what": "Extension of STEAG's existing operations and maintenance contract for a 1,800 MW thermal power plant (3 units of 600 MW); value of ₹1,219 crore is from the July 6, 2026 press release",
+    "customer": "Vedanta Aluminium Metal Limited",
+    "value_cr": 1219,
+    "new_segment": true,
+    "doc": "F018",
+    "quote": "Maintenance of Thermal Power Plant (3*600 = 1,800 MW) Unit 1, 3 & 4 from Vedanta Aluminium"
+   },
+   {
+    "date": "2026-06-26",
+    "what": "Extension of STEAG's existing operations and maintenance contract for a 600 MW thermal power plant; value of ₹406 crore is from the July 6, 2026 press release",
+    "customer": "Vedanta Power Limited",
+    "value_cr": 406,
+    "new_segment": true,
+    "doc": "F019",
+    "quote": "Maintenance of Thermal Power Plant 600 MW from Vedanta Power Limited (originally awarded by"
+   },
+   {
+    "date": null,
+    "what": "Industrial maintenance contract of ₹20 crore annual value for consolidated electrical and instrument maintenance, reported in the Q3 FY26 call and to be mobilised in Q4 FY26",
+    "customer": "A large manufacturing client (not named)",
+    "value_cr": 20,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "a ₹20 crore ACV contract for consolidated electrical and instrument"
+   },
+   {
+    "date": null,
+    "what": "New airline customer added by the newly acquired in-flight catering business shortly after consolidation; value not stated",
+    "customer": "A leading international airline (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "with the business already adding a leading international airline"
+   }
+  ],
+  "order_book": {
+   "value_cr": 5100,
+   "as_of": "2026-07-06 (STEAG subsidiary only; the Q1 FY27 call and presentation put it at over ₹5,200 crore, to be earned over five years). The company states no order book for its other businesses.",
+   "doc": "F021",
+   "quote": "order book stands at ₹5,100 Cr with new deals"
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-21",
+    "kind": "acquisition",
+    "with": "STEAG Energy Services (India) Private Limited, bought from STEAG Power GmbH of Germany",
+    "what": "100% acquisition through a wholly owned subsidiary, funded largely by a term loan of up to ₹175 crore; the value shown is the stated enterprise value",
+    "opens": "End-to-end thermal and captive power-plant operations and maintenance, a small renewables portfolio, and overseas contracts in Africa and the Middle East",
+    "value_cr": 180,
+    "doc": "T3",
+    "quote": "going to pay enterprise value of INR 180 crores."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "acquisition",
+    "with": "LSG Sky Chefs India Private Limited, bought from Airline Catering and Retail Invest Asia Pacific Limited and Alfred Anton Rigler",
+    "what": "100% all-cash acquisition of the Bengaluru in-flight catering operation, funded largely by a term loan of up to ₹125 crore",
+    "opens": "Aviation catering, with a kitchen concession at Bengaluru airport until 2039 and the standing to bid at other airports",
+    "value_cr": 166,
+    "doc": "T2",
+    "quote": "acquire the company for INR 166 crores including cash"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "acquisition",
+    "with": "Vedang Cellular Services Private Limited (remaining 1.01% bought from Mr. Ashish Kapoor)",
+    "what": "Purchase of the last minority stake in the existing telecom services subsidiary for about ₹1.89 crore",
+    "opens": "Nothing new; it takes an existing subsidiary to 100% ownership",
+    "value_cr": 1.89,
+    "doc": "F037",
+    "quote": "become a wholly owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-12-11",
+    "kind": "partnership",
+    "with": "Dun & Bradstreet India",
+    "what": "Knowledge partner for the first edition of Bluspring's industry research report on infrastructure services",
+    "opens": "Nothing commercial is stated; it is a research and branding exercise",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "The survey and interviews were conducted by Knowledge Partner Dun & Bradstreet India."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A large investment wave in power generation and in metals and mining is creating new plants that need operators; management cites ₹23 to 26 lakh crore for power and ₹7.5 to 9 lakh crore for metals and mining over five years",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "to 26 lakh crore is likely to be invested in power generation, while the metals and mining"
+   },
+   {
+    "condition": "Coal-based power is expected to remain more than half of peak supply through FY30 to FY36 despite renewables growth, sustaining demand for thermal plant operators such as STEAG",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "FY36 that thermal will continue to hold 50% to 55% of the share of the peak power consumption."
+   },
+   {
+    "condition": "The new labour codes notified in November 2025 make it harder for clients to use non-compliant vendors; they also cost Bluspring a one-time ₹29.8 crore charge in Q3 FY26",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "believe the implementation of these codes will act as a tailwind for fully"
+   },
+   {
+    "condition": "Telecom operators slowed network rollouts from September 2025, leaving the telecom services business muted through Q2 FY27",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "relatively muted growth, we expect momentum to improve during the second half of the year."
+   },
+   {
+    "condition": "Food input inflation, including higher LPG prices, is pressing margins in the food services business",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Despite inflationary pressure impacting margins in the food services business"
+   }
+  ],
+  "summary": "What is new at Bluspring is two acquisitions completed in 2026. STEAG Energy Services India (power-plant operations and maintenance, consolidated from May 21) brought about ₹280 crore of revenue in Q2 FY27, about a fifth of the quarter, plus four BALCO and Vedanta contracts worth about ₹5,100 crore over five years. LSG Sky Chefs India (in-flight catering at Bengaluru airport, consolidated from August) is new to the company but small, at about ₹110 to 120 crore a year or roughly 3% of sales. Management expects about ₹1,000 crore from STEAG in FY27, so STEAG can stay near 20% of sales and its segment above one-third; it guides FY27 at over ₹4,700 crore revenue, over ₹200 crore EBITDA and ₹100 crore profit after tax, all excluding foundit. Both businesses earn more than the old one: the energy segment's EBITDA margin was 10.9% and LSG's 17% to 18%, against 5.4% for the company in Q2 FY27, when EBITDA rose 130% on 49% revenue growth. Still unproven are whether that margin holds without the credit-loss reversals that helped Q2, the dependence on one customer group, and cross-selling and international growth, which have no numbers yet. Acquisition debt of about ₹280 crore and foundit's losses (₹26 crore EBITDA burn in H1 FY27) also weigh on reported profit. The sales figures supplied with this task (₹683 crore latest quarter, ₹2,467 crore for four quarters) do not match the company's documents, which show consolidated revenue of ₹1,272 crore for Q2 FY27 and ₹2,221 crore for H1 FY27; I have sized everything against the documents.",
+  "nothing_new_because": null
+ }
+}

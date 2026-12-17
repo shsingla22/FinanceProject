@@ -148,6 +148,8 @@ From the documents:
 - *call of 19 Oct 2026* — “But however, we don't see any real competition in the near term, simply because that wires market is still very small part of our overall business, and the heat is on the ones who are wires heavy.”
 - *call of 19 Oct 2026* — “It is just that the geopolitical situation has dented some of the bookings for us, and obviously, there has been issues with the supply chain globally, where shipping lines have actually moved ahead 10 to 12 days.”
 
+**Across the industry** (Cables - Electricals): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*

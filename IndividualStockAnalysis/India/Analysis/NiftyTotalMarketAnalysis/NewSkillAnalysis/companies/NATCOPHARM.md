@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Pharmaceuticals): of the 10 other companies read, 80% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 19 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 

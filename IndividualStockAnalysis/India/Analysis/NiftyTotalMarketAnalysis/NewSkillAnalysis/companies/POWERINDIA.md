@@ -167,7 +167,7 @@ The year's larger orders, as the documents give them:
 
 | When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
 |---|---|---|---|---:|---:|---|
-| — | Three orders for European grid-expansion transmission links (TenneT), mainly services and support from India, booked in Q1 FY27 | TenneT | — | — | — |  |
+| — | Three orders for European grid-expansion transmission links (TenneT), mainly services and support from India, booked in Q1 FY27 | TenneT | ₹1,700 cr* | — | — |  |
 | — | First BESS project, 165 MW / 330 MWh in Andhra Pradesh, end to end excluding batteries, booked in Q1 FY27 | A commercial and industrial customer (unnamed) | — | — | — | yes |
 | — | 56 bays of 400 kV GIS and 12.8 km of 400 kV gas-insulated busbar for pooling stations, booked in Q1 FY27 | — | — | — | — |  |
 | — | Four TBCB transmission orders including a STATCOM order, booked in Q2 FY27 | Two leading EPC players (unnamed) | — | — | — |  |
@@ -175,6 +175,8 @@ The year's larger orders, as the documents give them:
 | — | Multiple data centre orders from global hyperscalers in Q2 FY27 | Global hyperscalers (unnamed) | — | — | — |  |
 | — | Service upgrade of HVDC control and protection, booked in Q4 FY26 | MSETCL | — | — | — |  |
 | — | Service order from a semiconductor customer in Q2 FY27 | A semiconductor customer (unnamed) | — | — | — | yes |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 From the documents:
 
@@ -217,7 +219,7 @@ From the documents:
 - *call of 1 Jun 2026* — “But some other things where we cannot pass are like inflated freight, we are just looking at how to manage it.”
 - *call of 14 Aug 2026* — “No, we do not see any major threat now.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

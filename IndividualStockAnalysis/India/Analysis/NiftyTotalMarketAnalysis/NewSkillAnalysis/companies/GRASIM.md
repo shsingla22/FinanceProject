@@ -153,6 +153,8 @@ From the documents:
 - *call of 17 Nov 2026* — “Subsequently, global CSF price has now risen for four consecutive quarters, with the Q2 FY27 average at USD1.85/ kg, up 23% year-on-year.”
 - *call of 17 Nov 2026* — “CFR Southeast Asia prices stood at five-year low levels of USD390/ ton.”
 
+**Across the industry** (Cement & Cement Products): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
@@ -179,11 +181,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 67 | 1 × 55 + 0.3 × 35 + 0.15 × 11 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **49** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **56** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **12** | 30% of the rating |
-| **Rating** | **31 — D** |  |
+| **Rating** | **34 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,0 +1,579 @@
+{
+ "symbol": "RANEHOLDIN",
+ "stamp": "ce3ee4d217bd1b15db8f01f6f7a26cf7",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:02:57",
+ "usage": {
+  "input": 31941,
+  "output": 9841,
+  "seconds": 86
+ },
+ "cost_usd": 0.649168,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6624.0,
+   "sales_prev_ttm_cr": 5355.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1893.0,
+   "sales_growth_latest_quarter": 0.3531093638313081,
+   "opm_pct": 7.0,
+   "industry": "Holding Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 1131
+  },
+  "left_out": [
+   "3 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869289",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106759691",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640086",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617431",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106543312",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858747",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-20",
+    "title": "Investor presentation",
+    "doc_id": "106751604",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106435537",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — This is to inform that the Board of Directors at their meeting held today, have inter alia approved the un-audited financial results (Standalone and Consolidated) for the quarter and half year ended September 30, 2025. The meeting of the Board commenced at 11:45 hrs (IST) and concluded at 12:17 hrs (IST).",
+    "doc_id": "106443793",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106466356",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — GST order received by the wholly owned subsidiary Company - Rane Steering Systems Private Limited",
+    "doc_id": "106477963",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Disclosure Under Regulation 7(2) Read With Regulation 6(2) Of SEBI Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106484554",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — Update for the period December 01, 2025 to January 06, 2026",
+    "doc_id": "106492675",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-11",
+    "title": "Action(s) taken or orders passed — Disclosure on Order received by the wholly owned subsidiary company - Rane Steering Systems Private Limited from Income Tax Authority, Chennai.",
+    "doc_id": "106494051",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Acquisition — This is to inform that the Company has acquired 42,81,740 equity shares of face value Rs.10/- each in ZF Lifetec Rane Automotive India Private Limited pursuant to allotment under Scheme of Demerger approved by the National Company Law Tribunal, Chennai Bench.",
+    "doc_id": "106516365",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Agreements — This is to inform you that the Finance Committee at its meeting earlier today, has approved inter-corporate loan of up to Rs.25 Crores to Rane Steering Systems Private Limited, wholly-owned subsidiary of the Company.The meeting of Finance Committee of the Board of Directors commenced at 16:30 hrs (IST) and concluded at 16:45 hrs (IST)",
+    "doc_id": "106517862",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — This is to inform you the following changes in Key Managerial Personnel of Wholly owned subsidiary - Rane Steering Systems Private Limited:1) Cessation of Mr. V Sethuraman as Company Secretary. He continues to hold the office as Chief Financial Officer.2) Appointment of Mr. S Anand as Secretary of the Company.",
+    "doc_id": "106518195",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Outcome of meeting of the Board of Directors held on February 14, 2026 approving financial results and other matters is enclosed.The meeting of the Board commenced at 12:25 hrs (IST) and concluded at 13:06 hrs (IST)",
+    "doc_id": "106535426",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on order received by the wholly owned subsidiary company - Rane Steering Systems Private Limited from Income Tax Appellate Tribunal, Chennai",
+    "doc_id": "106555035",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on order received by the wholly owned subsidiary company - Rane Steering Systems Private Limited from the Assessment Unit, Income Tax Department, National Faceless Assessment Centre",
+    "doc_id": "106555860",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — We enclose herewith the disclosures under aforementioned regulation received from members belonging to the promoter / promoter group pursuant to the purchase of shares in open market",
+    "doc_id": "106570484",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Order received by the wholly owned subsidiary company - Rane Steering Systems Private Limited from Office of Principal Commissioner of Customs ICD, Patparganj, New Delhi",
+    "doc_id": "106592399",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — Appointment of Director by Rane Steering Systems Private Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106604665",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Order received by Rane Steering Systems Private Limited, wholly owned material subsidiary company",
+    "doc_id": "106608836",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of meeting of the Board of Directors held on May 15, 2026 approving financial results, dividend, fund raising and other matters is enclosed. The meeting of the Board of Directors commenced at 12 : 00 hrs and concluded at 13 : 25 hrs. (IST).",
+    "doc_id": "106624356",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106624358",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — Payment date for final dividend is August 24, 2026.",
+    "doc_id": "106624372",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — We enclose herewith the disclosures under aforementioned regulation received from members belonging to the promoter / promoter group pursuant to the inter se transfer of shares",
+    "doc_id": "106654096",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Acquisition — This is to inform you that Rane Steering Systems Private Limited, Wholly Owned Subsidiary of the Company has entered into Power Purchase Agreement with Hexa Energy BH Eleven Private Limited.",
+    "doc_id": "106659879",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Updates — The letter sent to shareholders whose e-mail is not registered is enclosed.",
+    "doc_id": "106702387",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — This is to inform you that Rane Steering Systems Private Limited, Wholly Owned Subsidiary of the Company has received a Show Cause Notice from the Office of Assistant Commissioner (ST), Royapettah, South I, Chennai.",
+    "doc_id": "106702490",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — This is to inform you that Rane Steering Systems Private Limited, wholly owned subsidiary of the Company has received an order from Deputy Commissioner (CT), Chennai (South)",
+    "doc_id": "106705426",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — This is to inform that BSE and NSE vide their respective letters dated July 23, 2026, have granted their in-principle approval for preferential issue of 3,38,030 convertible warrants of face value of Rs.10/- each to the Promoters.",
+    "doc_id": "106709887",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of meeting of the Board of Directors held on August 13, 2026",
+    "doc_id": "106741266",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — This is to inform you that Rane Steering Systems Private Limited, Wholly Owned Subsidiary of the Company has received Show Cause Notice(s) from the Office of Assistant Commissioner (ST), Royapettah South - I, Chennai.",
+    "doc_id": "106793510",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — This is to inform you that Rane Steering Systems Private Limited, Wholly Owned Subsidiary of the Company has received a GST Show Cause Notice for its Haryana location.",
+    "doc_id": "106799152",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — Disclosure Under Regulation 7(2) Read With Regulation 6(2) Of SEBI Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106807476",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Rane Steering Systems Private Limited, Wholly Owned Subsidiary of the Company has received an order from GST Authority, Chennai dropping the demand of Rs.10.07 Crores including penalty in entirety.",
+    "doc_id": "106812692",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Acquisition — The Finance Committee of the Board of Directors of the Company at their meeting held today, have, inter alia, approved further investment of equity in the joint venture M/s. ZF LIFETEC Rane Automotive India Private Limited. The meeting concluded at 11:15 AM",
+    "doc_id": "106824481",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Acquisition — The Company has been allotted 5,15,954 equity shares of Rs. 10/- each fully paid up pursuant to Rights Issue in the Joint venture i.e. M/s. ZF LIFETEC Rane Automotive India Private Limited.",
+    "doc_id": "106837550",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — This is to inform that the Board of Directors at their meeting held today, have inter alia approved the un-audited financial results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026. The meeting of the Board commenced at 11:30 hrs (IST) and concluded at 12:17 hrs (IST).",
+    "doc_id": "106856391",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Rane Steering Systems Private Limited, Wholly Owned subsidiary of the Company has received an order from GST Authority, Chennai dropping the demand of Rs.11.88 Crores including penalty in entirety",
+    "doc_id": "106858450",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Acquisition — Rane Steering Systems Private Limited, a wholly owned subsidiary of the Company, has been allotted 26.73% equity shares in Hexa Energy BH Eleven Private Limited,as part of its renewable energy investment.",
+    "doc_id": "106877053",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rane Holdings is the holding company of the Chennai-based Rane Group, which makes auto components for vehicle makers and the aftermarket in India and abroad. Group sales were Rs. 8,414 crore in FY26: steering and suspension 60%, occupant safety 20%, brake components 9%, engine components 7%, light metal castings 3% and others 1%. By market, India OEM and OES was 72%, international OEM and aftermarket 20% and India aftermarket 8%; passenger vehicles appear to be about 67% and commercial vehicles 24%, though the chart layout is garbled. It consolidates Rane (Madras) Ltd (63.80% held; Q2 FY27 revenue Rs. 1,242 crore) and Rane Steering Systems Pvt Ltd (100%; Rs. 652 crore), and holds 49% each of two ZF joint ventures, ZF Rane Automotive India and ZF LIFETEC Rane Automotive India, which sit outside consolidated revenue.",
+  "new": [
+   {
+    "name": "Acquisition of the Friction Business",
+    "kind": "acquisition",
+    "what": "The Q2 FY27 presentation discloses, only in a footnote on one-off items, that stamp duty of Rs. 1.5 crore was paid on the acquisition of a 'Friction Business'. The documents do not name the seller, the price, the acquired revenue or which group company bought it. The group already makes friction materials (brake components were 9% of FY26 group sales), so this adds to an existing line rather than opening a new one.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Stamp duty on the acquisition was booked in Q2 FY27 (quarter ended September 30, 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure given is the Rs. 1.5 crore stamp duty. Rane (Madras) revenue rose from Rs. 1,051 crore in Q1 FY27 to Rs. 1,242 crore in Q2 FY27, but the documents do not say how much of that, if any, came from the acquired business. The stage is a judgement, because the documents do not describe the acquired business's sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, price or capacity for the acquired friction business. The only reference point is that brake components were 9% of FY26 group sales of Rs. 8,414 crore before the acquisition.",
+    "earnings_effect": "Not stated, apart from a one-time stamp duty expense of Rs. 1.5 crore in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "stamp duty expenses of Rs. 1.5 Cr on acquisition of the Friction Business"
+     },
+     {
+      "doc": "P1",
+      "quote": "Manufactures Steering and Suspension systems, Friction materials, Valve train"
+     }
+    ],
+    "watch": "The size, price and profitability of the acquired business are not disclosed in these documents, so its contribution cannot be sized."
+   },
+   {
+    "name": "ZF LIFETEC Rane Automotive India (occupant safety JV carved out by demerger)",
+    "kind": "partnership",
+    "what": "The occupant safety business was demerged from ZF Rane Automotive India into a separate company, ZF LIFETEC Rane Automotive India (ZLRAI). Rane Holdings was allotted 42,81,740 shares on February 1, 2026 for a 49% stake, and took a further 5,15,954 shares in a rights issue on October 30, 2026 to stay at 49%. This is a restructuring of an existing business, not a new one. It matters because the JV's revenue is growing fast while a product recall liability has pushed it into losses.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "ZLRAI was incorporated on July 04, 2024; shares were allotted to Rane Holdings under the demerger scheme on February 01, 2026.",
+    "numbers": {
+     "revenue_cr": 635,
+     "revenue_period": "Q2 FY27 (quarter ended September 30, 2026), the JV's own revenue at 100%",
+     "share_of_sales_pct": null,
+     "growth_pct": 53,
+     "order_book_cr": null,
+     "order_value_cr": 1585,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is the JV's own and is not part of Rane Holdings' consolidated sales. Growth of 53% is computed from the charted Rs. 635 crore in Q2 FY27 against Rs. 415 crore in Q2 FY26. Order value is the lifetime value of new business won in Q1 FY27 (Rs. 1,530 crore) plus Q2 FY27 (Rs. 55 crore), not annual revenue. The rights-issue amount is not given in the text provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "ZLRAI is a 49% associate, and consolidated Q2 FY27 revenue of Rs. 1,897.6 crore is roughly Rane (Madras) at Rs. 1,242 crore plus Rane Steering Systems at Rs. 652 crore. The JV therefore adds to profit through Rane Holdings' share, not to reported sales.",
+    "earnings_effect": "Currently negative. ZLRAI's charted PAT was a loss of Rs. 160 crore in Q4 FY26 and a loss of Rs. 54 crore in Q2 FY27 despite EBITDA margins of roughly 9-15%. Rane Holdings' Q2 FY27 PAT carried a Rs. 41.5 crore share of a warranty provision for a product recall at the JV.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "This is to inform that the Company has acquired 42,81,740 equity shares of face value Rs.10/- each in ZF Lifetec Rane Automotive India Private Limited pursuant to allotment under Scheme of Demerger approved by the National Company Law Tribunal, Chennai Bench."
+     },
+     {
+      "doc": "P1",
+      "quote": "share of warranty provision of Rs. 41.5 Cr (net off tax) related to product recall liability at JV entity"
+     },
+     {
+      "doc": "F033",
+      "quote": "The Company has been allotted 5,15,954 equity shares of Rs. 10/- each fully paid up pursuant to Rights Issue in the Joint venture i.e. M/s. ZF LIFETEC Rane Automotive India Private Limited."
+     }
+    ],
+    "watch": "The documents do not give the total size of the recall liability or say whether more provisions or more equity will be needed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "New business won by Rane (Madras) in Q1 FY27, stated as lifetime value; 47% of the group's Rs. 4,320 crore of wins across 34 programmes, 37% of which was export.",
+    "customer": null,
+    "value_cr": 2040,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Rs. 2,040 Crores"
+   },
+   {
+    "date": null,
+    "what": "New business won by the 49% JV ZF LIFETEC Rane Automotive India in Q1 FY27, stated as lifetime value (35% of group wins); not part of consolidated sales.",
+    "customer": null,
+    "value_cr": 1530,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Rs. 1,530 Crores"
+   },
+   {
+    "date": null,
+    "what": "New business won by Rane (Madras) in Q2 FY27, stated as lifetime value; 78% of the group's Rs. 789 crore of wins across 36 programmes, 46% of which was export.",
+    "customer": null,
+    "value_cr": 614,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Rs. 614 Crores"
+   },
+   {
+    "date": null,
+    "what": "New business won by the 49% JV ZF Rane Automotive India in Q1 FY27, stated as lifetime value (10% of group wins); not part of consolidated sales.",
+    "customer": null,
+    "value_cr": 425,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Rs. 425 Crores"
+   },
+   {
+    "date": null,
+    "what": "New business won by Rane Steering Systems in Q1 FY27, stated as lifetime value (8% of group wins).",
+    "customer": null,
+    "value_cr": 325,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Rs. 325 Crores"
+   },
+   {
+    "date": null,
+    "what": "New business won by the 49% JV ZF Rane Automotive India in Q2 FY27, stated as lifetime value (14% of group wins).",
+    "customer": null,
+    "value_cr": 114,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Rs. 114 Crores"
+   },
+   {
+    "date": null,
+    "what": "New business won by the 49% JV ZF LIFETEC Rane Automotive India in Q2 FY27, stated as lifetime value (7% of group wins).",
+    "customer": null,
+    "value_cr": 55,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Rs. 55 Crores"
+   },
+   {
+    "date": null,
+    "what": "New business won by Rane Steering Systems in Q2 FY27, stated as lifetime value (1% of group wins).",
+    "customer": null,
+    "value_cr": 5,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Rs. 5 Crores"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-01",
+    "kind": "joint_venture",
+    "with": "ZF group (ZF LIFETEC Rane Automotive India Private Limited)",
+    "what": "Rane Holdings was allotted 42,81,740 shares, a 49% stake, in ZLRAI under the scheme demerging it from ZF Rane Automotive India, in which it also keeps 49%.",
+    "opens": "Nothing new; it places the existing occupant safety business in a separate 49% joint venture.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "This is to inform that the Company has acquired 42,81,740 equity shares of face value Rs.10/- each in ZF Lifetec Rane Automotive India Private Limited pursuant to allotment under Scheme of Demerger approved by the National Company Law Tribunal, Chennai Bench."
+   },
+   {
+    "date": "2026-10-22",
+    "kind": "joint_venture",
+    "with": "ZF Automotive JV US LLC, USA (partner in ZF LIFETEC Rane Automotive India Private Limited)",
+    "what": "The Finance Committee approved a further equity investment in ZLRAI; on October 30, 2026 Rane Holdings was allotted 5,15,954 rights shares and stayed at 49%.",
+    "opens": "Nothing new; it is fresh equity into the existing occupant safety JV, which is carrying a product recall liability.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "The Finance Committee of the Board of Directors of the Company at their meeting held today, have, inter alia, approved further investment of equity in the joint venture M/s. ZF LIFETEC Rane Automotive India Private Limited."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Not named in the documents",
+    "what": "Acquisition of a 'Friction Business', disclosed only through the stamp duty booked in Q2 FY27.",
+    "opens": "Adds to the group's existing friction materials and brake components line; size not disclosed.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "stamp duty expenses of Rs. 1.5 Cr on acquisition of the Friction Business"
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "partnership",
+    "with": "Hexa Energy BH Eleven Private Limited",
+    "what": "Rane Steering Systems signed a solar power purchase agreement for its Bawal, Haryana plant and was allotted 2,52,903 shares (26.73%) of Hexa on December 2, 2026.",
+    "opens": "Captive renewable power for an existing plant; it is not a new line of business.",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Rane Steering Systems Private Limited, a wholly owned subsidiary of the Company, has been allotted 26.73% equity shares in Hexa Energy BH Eleven Private Limited,as part of its renewable energy investment."
+   }
+  ],
+  "industry": [],
+  "summary": "Little here is genuinely new, and the evidence is thin: all five transcript filings (T1 to T5) are cover letters or a call invite with no call text, so there is no management commentary, guidance or sizing to rely on. The two items found both add to existing lines: an acquisition of a 'Friction Business' in Q2 FY27, known only from a Rs. 1.5 crore stamp duty footnote, and the carve-out of the occupant safety business into a separate 49% JV, ZF LIFETEC Rane Automotive India. The friction acquisition cannot be sized, and the JV does not add to consolidated sales at all. On earnings, the JV is currently a drag: it lost Rs. 54 crore in Q2 FY27 and Rs. 160 crore in Q4 FY26, Rane Holdings booked a Rs. 41.5 crore share of a recall-related warranty provision, and it put in more equity through a rights issue in October 2026. Consolidated sales grew strongly (Rs. 6,624 crore over the last four quarters against Rs. 5,355 crore before, and Q2 FY27 revenue up 34.6%), but the documents do not explain the jump in Rane (Madras) revenue from Rs. 1,051 crore to Rs. 1,242 crore in one quarter. Q2 FY27 PAT of Rs. 319.6 crore is almost entirely a one-time Rs. 292.1 crore gain on the sale of Velachery land, while EBITDA margin was 7.7%. New business wins were large in lifetime-value terms (Rs. 4,320 crore in Q1 FY27 and Rs. 789 crore in Q2 FY27, 37% and 46% export), but they are programme awards in existing product lines with no stated annual revenue or timing. Still unproven are the size of the friction acquisition, the full extent of the recall liability, and whether the thin margins at Rane Steering Systems (about 2-4% EBITDA) improve.",
+  "nothing_new_because": null
+ }
+}

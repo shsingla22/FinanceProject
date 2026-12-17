@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

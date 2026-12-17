@@ -1,0 +1,546 @@
+{
+ "symbol": "NAM-INDIA",
+ "stamp": "b6e79c0cc249f36064418258bce15cf9",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:02:54",
+ "usage": {
+  "input": 103355,
+  "output": 9941,
+  "seconds": 93
+ },
+ "cost_usd": 1.22448,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3007.0,
+   "sales_prev_ttm_cr": 2420.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 796.0,
+   "sales_growth_latest_quarter": 0.20972644376899696,
+   "opm_pct": 68.0,
+   "industry": "Asset Management Company",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 150
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830237",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106708303",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106605165",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516305",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106824702",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-31",
+    "title": "Investor presentation",
+    "doc_id": "106762124",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Memorandum of Understanding'.",
+    "doc_id": "106441731",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Cessation — Cessation of Mr. Ajay Patel as Manager (Key Managerial Personnel and Senior Management Personnel) of the Company w.e.f. close of business hours on January 02, 2026.",
+    "doc_id": "106486042",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Retirement — Retirement of Mr. Ajay Patel as Manager (Key Managerial Personnel and Senior Management Personnel) of the Company w.e.f. close of business hours on January 02, 2026.",
+    "doc_id": "106486051",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Nippon Life India Asset Management Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511441",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511443",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — re-appointment of Mr Balasubramanyam Sriram (DIN: 02993708) as Independent Director of the company w.e.f. March 15, 2026.",
+    "doc_id": "106511451",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 14, 2026.",
+    "doc_id": "106557591",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Agreements — Agreements",
+    "doc_id": "106557594",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Delay/default in the payment of fines/penalties/dues etc. to authority — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106583835",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Cessation — Please find enclosed the intimation for cessation of General Ved Prakash Malik (Retd.) as an Independent Director of the Company w.e.f. close of business hours on April 21, 2026",
+    "doc_id": "106595793",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "News Verification — The Exchange has sought clarification from Nippon Life India Asset Management Limited with respect to recent news item captioned Nippon Life's India asset manager to settle Yes Bank investment case, document shows. The response from the Company is awaited.",
+    "doc_id": "106599386",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "News Verification — The Exchange has sought clarification from Nippon Life India Asset Management Limited with respect to recent news item captioned Nippon Life's India asset manager to settle Yes Bank investment case, document shows. The response from the Company is attached.",
+    "doc_id": "106599677",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106599687",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Nippon Life India Asset Management Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601114",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Cessation — Cessation of Mr Kosuke Kuroishi as Non-Executive Director of the company w.e.f. April 27, 2026.",
+    "doc_id": "106601121",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Resignation — Resignation of Mr Kosuke Kuroishi as Non- Executive Director of the company w.e.f. April 27, 2026.",
+    "doc_id": "106601122",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — Appointment of Mr Hironao Kunita as Additional Non- Executive Director of the company w.e.f. April 27, 2026.",
+    "doc_id": "106601125",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106601129",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106601134",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Retirement — superannuation of Mr. Rajesh Derhgawen, the Chief Human Resources Officer ( CHRO ) & SMP of the Company w.e.f. May 31, 2026.",
+    "doc_id": "106601139",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Adoption and amendment to Employee Stock Option Scheme/ Plan of the Company'.",
+    "doc_id": "106601210",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Outcome of Board Meeting w.r.t. financial results along with audit report(s) incorporating UDIN",
+    "doc_id": "106601430",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106601927",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106601928",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — letter sent to shareholders providing web-link of the Notice of the 31st AGM and Annual Report for FY 2025-26.",
+    "doc_id": "106666769",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — the email sent to shareholders regarding the Second 100 days Campaign - Saksham Niveshak",
+    "doc_id": "106667966",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015",
+    "doc_id": "106683180",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Nippon Life India Asset Management Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706768",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Nippon Life India Asset Management Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824679",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — Change in Corporate Office Address of RTA",
+    "doc_id": "106841842",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nippon Life India Asset Management manages mutual funds, managed accounts (PMS), alternative investment funds (AIFs) and offshore funds; total assets were INR 8.68 trillion at September 2026, of which mutual funds were INR 7.54 trillion. Mutual funds brought in about 91% of FY26 revenue, and non-mutual-fund products about 8% of gross revenue in Q1 FY27. Within mutual fund assets, equity is 48% and ETFs 32%. It has 24.3 million unique investors, the largest base in the industry, and a 9.02% market share of industry assets.",
+  "new": [
+   {
+    "name": "Gold and silver ETFs",
+    "kind": "product",
+    "what": "The company's gold and silver ETFs are older products that swelled over the last year as bullion prices and volumes surged. Combined assets were about INR 688 bn at December 2025, crossed INR 1 trillion in January 2026, and stood at about INR 882 bn at September 2026. They matter because they earn far more than other ETFs: management put the gold ETF expense at around 60 basis points and silver at around 30, against a blended ETF yield of 20-25. Their growth lifted the blended yield in FY26.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Existing products; the surge in volumes and assets came in Q3 and Q4 FY26 (October 2025 to March 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 6.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management said that between gold and silver ETFs the company is about 35% of the entire industry, and that its share of flows is approximately 30%."
+    },
+    "numbers_note": "Growth of 6.6% is the quarter-on-quarter change in combined closing assets to INR 882 bn (Rs 88,200 crore) at September 2026. These are assets, not revenue; the company does not disclose revenue by asset class. Share of mutual fund average assets is about 12%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Gold and silver ETFs are about 12% of mutual fund average assets. Management said commodity ETF yields are more or less comparable with equity (52 basis points, against a blended 37), so their share of revenue is probably at least their share of assets; the company gives no revenue figure, so this is a judgement.",
+    "earnings_effect": "Higher yield than other ETFs, and management says ETF growth needs little extra cost, so it is described as a very profitable business. The rise in gold and silver assets lifted the overall yield in FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For Gold & Silver ETFs, combined closing AUM for NIMF was ~INR 882 bn, up 6.6% QoQ."
+     },
+     {
+      "doc": "T1",
+      "quote": "In QAAUM terms, our Gold & Silver ETFs represent ~32% of ETF AUM and 12% of MF AUM."
+     },
+     {
+      "doc": "T4",
+      "quote": "Gold is around 60 basis, and silver is around 30 odd basis."
+     }
+    ],
+    "watch": "Assets follow bullion prices and trading interest, flows have slowed over the last six months, and the company has voluntarily restricted large inflows (above INR 25 crore in the ETFs) and recently restricted its fund-of-fund."
+   },
+   {
+    "name": "AIF business with DWS as 40% partner",
+    "kind": "partnership",
+    "what": "The board authorised a non-binding MoU in November 2025 for DWS, a European asset manager, to take up to 40% of the wholly owned AIF subsidiary through fresh shares. The shareholders' and share subscription agreements followed in March 2026 and competition approval in June 2026; other approvals are still awaited. The aim is to bring European money into Indian alternatives, with wider cooperation on passive products and global distribution. The AIF arm has raised cumulative commitments of INR 99.8 bn, is raising a second private credit fund, and is hiring senior staff.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU authorised on 13 November 2025; agreements approved 14 March 2026; competition approval dated 30 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 14,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth of 14% is the year-on-year rise in cumulative AIF commitments raised to INR 99.8 bn (Rs 9,980 crore) at September 2026; Rs 400 crore was raised in Q2 FY27. No AIF revenue or deal value is disclosed. All non-mutual-fund products together were about 8% of gross revenue in Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no AIF revenue, fee rate or fundraising target. The only anchor is that all non-mutual-fund products together (PMS, offshore and AIF) are about 8% of gross revenue, so AIF alone is below that today.",
+    "earnings_effect": "Investment phase: management said consolidated employee cost will rise because of hiring in the AIF subsidiary over the next 3 to 6 quarters. The subsidiary was described as profitable. Management said it is too early to give the economics of the DWS venture.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "In addition to the above, as part of a wider collaboration, NAM India and DWS will also work closely in other areas including passive investment products and global distribution."
+     },
+     {
+      "doc": "F027",
+      "quote": "It may be noted that the other appropriate approvals (as required) are in process/ awaited."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, you may see incremental cost in our AIF subsidiary over the next 3 to 6 quarters."
+     }
+    ],
+    "watch": "The share issue to DWS has not completed, no European money has yet been reported, and management itself calls institutional mandates binary and slow."
+   },
+   {
+    "name": "Specialized Investment Funds (SIF)",
+    "kind": "business_line",
+    "what": "SIF is a new regulated product category for wealthier investors that allows strategies such as long-short. The company hired a team under Andrew Holland about a year ago, has been back-testing strategies, and plans two strategies. It has not launched because it is still awaiting SEBI clearance, while peers are already gathering money. Management calls it an important future pillar and says it will price for profitability, not asset size.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Team has been working on it for about one year as of October 2026; no product launched.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No number given; management said it does not know what the assets will be but sees SIF as an important pillar in times to come.",
+     "market": "In January 2026 management said the industry had collected about Rs 4,000-5,000 crore in SIFs in the first 3-4 months of the category."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company has no SIF product, assets or revenue yet and gives no target; the only figure is the industry's early collection of Rs 4,000-5,000 crore.",
+    "earnings_effect": "Management intends to run it at higher yields than mutual funds and to focus on profitability over assets; no revenue yet, and the team's cost is already being carried.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are, of course, awaiting for the SIF clearance to come in from SEBI."
+     },
+     {
+      "doc": "T3",
+      "quote": "This is a new business line."
+     },
+     {
+      "doc": "T4",
+      "quote": "We would like to add value to the investors and do it at higher yields."
+     }
+    ],
+    "watch": "Approval and launch timing are unknown, and management noted that some of its own wealthy investors are already migrating to SIFs elsewhere."
+   },
+   {
+    "name": "GIFT City funds",
+    "kind": "geography",
+    "what": "The company runs funds from GIFT City to bring foreign money, especially Japanese, into India. It had two feeder funds (into its Nifty 50 ETF and its large cap fund) and now lists a third, an actively managed long-short equity fund, with a venture capital fund-of-funds in the pipeline. Assets are small at about USD 45 million.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; two feeder funds were already running in January 2026, and the third scheme first appears in the October 2026 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Assets were about USD 45 million, which the presentation shows as INR 4.3 bn (Rs 430 crore) at September 2026, against INR 2.7 bn a year earlier and INR 4.5 bn in June 2026. This is assets, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Rs 430 crore of assets is about 0.05% of the company's Rs 8.68 lakh crore total assets, so even several-fold growth leaves it a very small part of roughly Rs 3,000 crore of annual sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the Offshore front, our managed AUM stood at INR 135 bn, while our GIFT City AUM stood at USD 45 mn."
+     },
+     {
+      "doc": "P1",
+      "quote": "Nippon India SHARP Equity Fund, an actively managed fund by taking exposures towards long, short, and hedge positions in various securities"
+     }
+    ],
+    "watch": "Foreign flows into India have been weak with rupee depreciation, and offshore managed assets fell from INR 161 bn to INR 135 bn over the year."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-13",
+    "kind": "mou",
+    "with": "DWS Group GmbH & Co. KGaA",
+    "what": "Non-binding MoU for a strategic collaboration under which DWS intends to subscribe to fresh shares for up to 40% of the AIF subsidiary, Nippon Life India AIF Management Limited.",
+    "opens": "Access to European investors for Indian alternative funds, plus cooperation on passive products and global distribution.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "The Parties have accordingly entered into non-binding MoU to record their preliminary understanding and for the facilitation of further discussions with respect to the strategic alliance."
+   },
+   {
+    "date": "2026-07-01",
+    "kind": "joint_venture",
+    "with": "DWS Group GmbH & Co. KGaA",
+    "what": "After the shareholders' and share subscription agreements of March 2026, the Competition Commission of India approved DWS's subscription to shares of the AIF subsidiary by letter dated 30 June 2026; other approvals are pending.",
+    "opens": "Moves the AIF venture with DWS from intent towards completion.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "It may be noted that the other appropriate approvals (as required) are in process/ awaited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Industry SIP (monthly instalment) flows keep hitting records despite volatile markets, which supports steady equity inflows for a retail-heavy fund house.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Monthly SIP flows in Sep-2026 stood at INR 325 bn – another all-time high."
+   },
+   {
+    "condition": "Fee rates fall as equity schemes grow, because of slab-based (telescopic) pricing; equity yield slipped from 54 to 52 basis points and blended yield from 38 to 37 in one quarter, and management expects 1-2 basis points of decline a year.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The compression in yield was mainly on account of the increase in the equity AUM and due to telescopic pricing."
+   },
+   {
+    "condition": "SEBI's expense-ratio changes from 1 April 2026, including removal of the 5 basis point exit-load allowance, cut what equity schemes can charge; the company says it passed this to distributors.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "On the pass through of the TER changes which has happened, we have mostly passed on everything to the distributors through the commission alignment and there is no impact per se on the financials."
+   },
+   {
+    "condition": "Market volatility has slowed new-investor growth across the industry; the company's own investor count and folios dipped slightly in the quarter, and wealthy investors are exiting or moving to SIFs and alternatives.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The investor growth has been flattish."
+   },
+   {
+    "condition": "SEBI has allowed a new mutual-fund-only PMS route for advisers; management expects established fund houses with long track records and large ETF ranges to benefit, but says it is very early.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, regarding this MF-only PMS, it's a very good new initiative by the regulator."
+   }
+  ],
+  "summary": "Little here is new in the sense of a fresh business already selling; growth is coming from the existing mutual fund franchise, with sales of the last four quarters up from Rs 2,420 crore to Rs 3,007 crore. The one new-ish thing already large is gold and silver ETFs: about Rs 88,200 crore of assets, 12% of mutual fund assets, at fees well above other ETFs, so probably a tenth or more of revenue, though the company gives no figure and has itself restricted large inflows. The genuinely new initiatives are small or pre-revenue. The DWS partnership in the AIF arm (Rs 9,980 crore of commitments raised) has competition approval but has not completed. The SIF business has a team but no SEBI clearance or product. GIFT City funds hold only about Rs 430 crore. None of these can be sized against sales from the documents, and all non-mutual-fund products together are only about 8% of revenue. For earnings, the near-term effects are costs: operating expenses are guided to grow 18-20% for six to eight quarters, AIF hiring adds more, and fee yields are slipping 1-2 basis points a year. Separately, a one-off Rs 96.76 crore settlement with SEBI over past Yes Bank AT-1 bond investments was charged in Q2 FY27, cutting that quarter's profit after tax to Rs 324 crore, with final SEBI communication still awaited.",
+  "nothing_new_because": null
+ }
+}

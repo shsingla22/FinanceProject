@@ -1,0 +1,1049 @@
+{
+ "symbol": "WELCORP",
+ "stamp": "33a89b4fb6d4fc33f0913df98596e4bb",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:02:59",
+ "usage": {
+  "input": 56508,
+  "output": 18968,
+  "seconds": 165
+ },
+ "cost_usd": 1.2107839999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17570.0,
+   "sales_prev_ttm_cr": 15464.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4644.0,
+   "sales_growth_latest_quarter": 0.06172839506172845,
+   "opm_pct": 16.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 147
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845531",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717948",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639818",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520201",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-23",
+    "title": "Investor presentation",
+    "doc_id": "106868532",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834178",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106454434",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates-allotment of Equity Shares under ESOP",
+    "doc_id": "106462006",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Order win announced by the Company s associate Company viz. East PipesIntegrated Company for Industry, KSA'.",
+    "doc_id": "106463191",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates - Incorporation of a step down wholly owned subsidiary Company in Gift City, Gujarat",
+    "doc_id": "106465521",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Update on the incorporation of a Wholly Owned Subsidiary in Dubai International Financial Centre, United Arab Emirates",
+    "doc_id": "106466288",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Update on the acquisition of shares of Welspun Specialty Solutions Limited, subsidiary company, from the Promoter Group",
+    "doc_id": "106474151",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106489656",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 17, 2026 - acquisition of 2.57% equity stake in Welspun Mauritius Holdings Limited from Welspun Pipes Inc., USA",
+    "doc_id": "106500188",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — General Updates - Outcome of Board Meeting - acquisition of 2.57% equity stake in Welspun Mauritius Holdings Limited from Welspun Pipes Inc., USA",
+    "doc_id": "106500190",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Welspun Corp ranks among top 5 steel companies globally and 2nd in India in S&P Global s CSA rankings'.",
+    "doc_id": "106511997",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Welspun Corp Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512914",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Press Release\".",
+    "doc_id": "106513030",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Acquisition — Acquisition- Inter-group transaction: Transfer of 100% equity stake of Welspun Pipes Company, KSA from Welspun Mauritius Holdings Limited to Welspun Global Holdings Limited both wholly-owned subsidiaries of the Company.",
+    "doc_id": "106532881",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates - Update on the incorporation of a wholly-owned subsidiary in Free Trade Zone, United Arab Emirates",
+    "doc_id": "106544867",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026.",
+    "doc_id": "106561653",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Acquisition of Stake in Welspun Corporate Services Limited (formerly known as Welspun Home Textiles Limited)",
+    "doc_id": "106561656",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Intragroup transaction: Transfer of 69,30,000 (22.0%) equity shares of East Pipes Integrated Company for Industry ( EPIC ) from Welspun Mauritius Holdings Limited ( WMHL ) to Welspun Pipes Inc ( WPI ) both wholly owned subsidiaries of the Company.",
+    "doc_id": "106566216",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Update on the Acquisition of stake in Welspun Corporate Services Limited (formerly known as Welspun Home Textiles Limited)",
+    "doc_id": "106568486",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Grant of Stock Options- Welspun Corp Employee Benefit Scheme 2022'.",
+    "doc_id": "106568606",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106573466",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576547",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts - Receipt of Large Order",
+    "doc_id": "106623882",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Welspun Corp Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634256",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates - Noting of completion of projects and sale of equity stake in Associate Company.",
+    "doc_id": "106634273",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Press Results on the Audited Financial Results of the Company for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106634486",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates - Update on completion of Intra-group transfer of shares of Welspun Pipes Company, KSA within the wholly-owned subsidiaries of the Company.",
+    "doc_id": "106634669",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Resignation — Resignation of Mr. Satish Patil as Chief Digital and Information Officer of the company w.e.f. May 22, 2026.",
+    "doc_id": "106637013",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106637043",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Dedection of tax at source on Dividend - Shareholders Communication'.",
+    "doc_id": "106654133",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — General Updates- Sale of 4.5% equity stake in East Pipes Integrated Company for Industry by the Company s Wholly owned subsidiary Welspun Mauritius Holdings Limited",
+    "doc_id": "106659110",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Intimation of 31st Annual Geberal Meeting and Record Date'.",
+    "doc_id": "106667989",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (BRSR) for the financial year ended 31st March, 2026",
+    "doc_id": "106669700",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Intimation pursuant to Regulation 36(1)(b) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106671154",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106696426",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Welspun Corp Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709598",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Acquisition — the investment of 26% stake in new entity for incorporation and Acquisition of additional 51% equity stake in Welspun Captive Power Generation Limited (WCPGL) from Welspun Living Limited (WLL), a promoter group Company,",
+    "doc_id": "106709628",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Press Release Q1 FY27\".",
+    "doc_id": "106709926",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106711309",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Update on Acquisition of additional 51% equity stake in Welspun Captive Power Generation Limited.",
+    "doc_id": "106719998",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts - Welspun Corp Secures Largest-Ever Single Order in Company History Valued at approx USD 1.8 Billion (approx. Rs. 17,200 Crore) for Supply of Pipes from its USA Manufacturing Facility",
+    "doc_id": "106751706",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Update on incorporation of an Associate Company",
+    "doc_id": "106763100",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106763148",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106765006",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Incorporation of a new step-down wholly owned subsidiary",
+    "doc_id": "106779345",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation of Incorporation of a new step-down wholly owned subsidiary in Jordan",
+    "doc_id": "106784968",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts: Large order win announced by the Company s associate Company viz. East Pipes Integrated Company for Industry, KSA",
+    "doc_id": "106785632",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106792581",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803186",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates - Update on the Incorporation of a New Step down Wholly Owned Subsidiary",
+    "doc_id": "106803871",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — Update on the Incorporation of a New Step-down Wholly Owned Subsidiary in Jordan",
+    "doc_id": "106816453",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106820616",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts - Welspun Corp Awarded a Very Large and Prestigious Order, Valued at approx ( approx. Rs.5,500 crore) to Supply Coated Line Pipes for a Natural Gas Pipeline Project in USA",
+    "doc_id": "106825770",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Welspun Corp Limited has submitted to the Exchange, the financial results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106834128",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mr Anjani Kumar Agrawal as Non- Executive Independent Director of the company w.e.f. April 01, 2027.",
+    "doc_id": "106834139",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Re-Appointment of Mr Manish Chokhani as Non- Executive Independent Director of the company for 4 consecutive years w.e.f. February 02, 2027.",
+    "doc_id": "106834140",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106834144",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — the Setting up of Additional Spiral Facility in US and Perma-Pipe and Welspun Corp Announce Partnership in Jordan to Establish Pipe Manufacturing and Coating Facilities.",
+    "doc_id": "106834156",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release for the quarter and half year ended 30th September, 2026\".",
+    "doc_id": "106834499",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation — Resignation of Mr. Rakesh Mehta as CHRO (SMP) of the company w.e.f. November 02, 2026.",
+    "doc_id": "106840395",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106840405",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106857322",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts - Receipt of Export Order for LSAW Pipes",
+    "doc_id": "106871153",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Bagging/Receiving of orders/contracts — Signing of Multiple Contracts with Saudi Arabian Oil Co. (Aramco) announced by the Company s associate Company viz. East Pipes Integrated Company for Industry, KSA",
+    "doc_id": "106875889",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "General Updates — General Updates - Foundation Stone Laid for Welspun-Perma-Pipe Facility in Aqaba, Jordan",
+    "doc_id": "106885770",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Welspun Corp makes large-diameter steel line pipes (LSAW, HSAW/spiral, ERW/HFIW) for oil, gas and water transmission, with plants in India and the USA and an associate, EPIC, in Saudi Arabia. It also makes ductile iron pipes for water distribution, Sintex water storage tanks and plastic pipes, and stainless steel bars and seamless pipes through its subsidiary Welspun Specialty Solutions; it reports TMT rebar volumes as well. The documents give no split of sales by segment. Revenue was ₹8,725 crore in H1 FY27, against full-year guidance of ₹20,000 crore revenue and ₹2,850 crore EBITDA.",
+  "new": [
+   {
+    "name": "Record US order wins that doubled the order book to about ₹50,000 crore",
+    "kind": "order",
+    "what": "Between August and October 2026 the US subsidiary won three very large line-pipe orders: about ₹17,200 crore (the largest in the company's history), about ₹4,000 crore for HFIW pipes, and about ₹5,500 crore for a natural gas pipeline. The global order book rose from ₹25,350 crore at March 2026 to about ₹50,000 crore at September 2026. The product is the company's existing one, but the size is unprecedented and execution falls in FY28 and FY29.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "August 2026 (first mega order announced 20 August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 50000,
+     "order_value_cr": 26700,
+     "capex_cr": null,
+     "target": "USA – Capacity booked till FY29 ; Visibility until 2032; FY27-30 outlook of EBITDA 25% CAGR, ROCE above 20% and net cash positive",
+     "market": null
+    },
+    "numbers_note": "The order value of ₹26,700 crore is my sum of the three orders as the company states them in rupees (17,200 + 4,000 + 5,500). The ₹50,000 crore order book is the whole group's, not only these orders.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The three orders total about ₹26,700 crore and are to be executed in FY28 and FY29, or roughly ₹13,350 crore a year. That is about 76% of the last four quarters' sales of ₹17,570 crore.",
+    "earnings_effect": "The investor-day deck describes the US business as having multi-year demand visibility with strong profitability and gives a FY27-30 outlook of 25% EBITDA CAGR. It gives no margin for these specific orders.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "The order will be executed between FY 2028 & FY 2029."
+     },
+     {
+      "doc": "P2",
+      "quote": "Driven by massive recent awards, the global order book has scaled to a historic, all-time record of"
+     },
+     {
+      "doc": "P1",
+      "quote": "$4bn+ orders booked in the last 15 months"
+     }
+    ],
+    "watch": "Almost none of this is in revenue yet; delivery depends on executing in FY28-FY29 from US capacity that is still being expanded, and the customers and margins are not disclosed."
+   },
+   {
+    "name": "Gas pipelines for AI data centres in the USA",
+    "kind": "customer_class",
+    "what": "In October 2026 the US subsidiary won an order of about ₹5,500 crore from a midstream company for a Permian natural gas pipeline whose anchor customer is a hyperscaler's data centre complex. The company now lists power demand from AI data centres as a demand driver for US line pipes, alongside LNG exports. The pipe is the same product, but the end-use is new.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "October 2026 (order announced 23 October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 5500,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order is also counted inside the ₹26,700 crore of US mega orders above. The company gives the dollar value as about US$578 million.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "One order of ₹5,500 crore is to be executed in FY29, which is about 31% of trailing sales of ₹17,570 crore. I place it one band lower because it is a single order and total sales should be larger by FY29 given the ₹50,000 crore order book; the documents state no further data-centre orders.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F052",
+      "quote": "This order places Welspun at the intersection of two of the biggest infrastructure themes of the decade: Energy transmission and AI-led data centre expansion."
+     },
+     {
+      "doc": "F052",
+      "quote": "This order will be executed from Welspun USA facility during FY29."
+     },
+     {
+      "doc": "P1",
+      "quote": "Captive gas power plants at data centers need dedicated pipeline laterals"
+     }
+    ],
+    "watch": "This rests on one order with revenue only in FY29; whether data-centre gas demand produces repeat orders is unproven."
+   },
+   {
+    "name": "New US spiral pipe mill (225 KMTPA) and upgraded HFIW mill at Little Rock",
+    "kind": "capacity",
+    "what": "The company is adding a 225 KMTPA spiral (HSAW) pipe facility in the USA for US$115 million, described as debottlenecking and capacity augmentation. The largest HFIW order is to be made on a newly upgraded HFIW mill at Little Rock. The investor-day deck puts US capacity at about 1 million tonnes a year once the announced capex is commissioned.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Disclosed with the Q2 FY27 results on 29 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1100,
+     "target": "~1 MN MTPA HSAW, HFIW, and LSAW in the USA post commissioning of announced capex",
+     "market": null
+    },
+    "numbers_note": "US$115 million converted at about ₹96 per US$, the rate implied by the company's own US$5.2 billion ≈ ₹50,000 crore; the documents do not give a rupee figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give tonnage (225 KMTPA against about 1 million tonnes of US capacity after capex) but no revenue per tonne and no US share of sales, so it cannot be sized in rupees.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Expanding Spiral (HSAW) Pipe capacity by adding 225 KMTPA new facility in USA at a cost of US$115 million towards debottlenecking & capacity augmentation initiative"
+     },
+     {
+      "doc": "F047",
+      "quote": "The pipes will be manufactured at the Company's newly upgraded HFIW mill, with enhanced capabilities, at Little Rock, USA."
+     }
+    ],
+    "watch": "No commissioning date is given for the new spiral facility, yet the FY28-FY29 order book depends on US capacity being available."
+   },
+   {
+    "name": "Jordan pipe and coating plant with Perma-Pipe",
+    "kind": "geography",
+    "what": "Welspun Corp signed an MoU on 1 September 2026 and has since formed a partnership with Perma-Pipe to build a greenfield spiral pipe and coating plant at Aqaba, Jordan. A Jordanian subsidiary was incorporated in October 2026 and the foundation stone was laid on 12 December 2026. The plant is to serve Jordan's National Water Carrier Project and regional oil, gas and water projects; Jordan is a country the company did not manufacture in.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU signed 1 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1200,
+     "target": "expected to commence operations by the end of 2027",
+     "market": null
+    },
+    "numbers_note": "Capex is the total project cost of US$125 million converted at about ₹96 per US$ (the company's implied rate); it is to be funded roughly 50:50, so Welspun's share is about half. Capacity is stated as ~350 KMTPA in the investor-day deck and as up to 500,000 tonnes in the 13 December 2026 filing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (350 to 500 thousand tonnes a year) and say a firm contract is in hand for the National Water Carrier Project, but give no contract value or revenue. They also do not say whether a roughly 50:50 venture will be consolidated in sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F064",
+      "quote": "The proposed facility, with an annual production capacity of up to 500,000 metric tonnes, is expected to commence operations by the end of 2027"
+     },
+     {
+      "doc": "P2",
+      "quote": "Our entry into Jordan marks another step in expanding our reach into new markets and reinforcing our position in the global line pipe industry."
+     },
+     {
+      "doc": "F064",
+      "quote": "The project involves a total investment of up to approximately USD 125 million."
+     }
+    ],
+    "watch": "The plant is only at foundation stage, the contract value is undisclosed, and the company itself flags the regional geopolitical situation as something to watch."
+   },
+   {
+    "name": "Saudi Arabia: greenfield ductile iron pipe plant and LSAW plant",
+    "kind": "capacity",
+    "what": "The company is building a ductile iron pipe plant of 250 KMTPA and an LSAW line-pipe plant of 350 KMTPA in Saudi Arabia. Until now its Saudi presence has been spiral pipes through its associate EPIC. Ductile iron pipes are made only in India today (600 KMTPA), so this takes that product to a new country.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not stated in these documents; both plants are shown as post commissioning of announced capex in the November 2026 investor-day deck",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "350 KMTPA LSAW and 250 KMTPA DI Pipes in KSA, post commissioning of announced capex",
+     "market": "Vision 2030: 30,000+ km of new water & sewage networks"
+    },
+    "numbers_note": "No capex, revenue or commissioning date for these plants is stated in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only tonnage is given: 250 KMTPA of ductile iron pipe against 600 KMTPA in India, and 350 KMTPA of LSAW against about 3 million tonnes of group line-pipe capacity. There is no revenue, pricing or order figure to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Greenfield DI Pipes Facility being built after 20 years"
+     },
+     {
+      "doc": "P1",
+      "quote": "Only plant with deep offshore pipelines capability"
+     },
+     {
+      "doc": "P2",
+      "quote": "Significant player in India, and launching in KSA"
+     }
+    ],
+    "watch": "Neither plant is stated to be commissioned or to have orders, and the documents give no timetable."
+   },
+   {
+    "name": "Sintex plastic pipes",
+    "kind": "product",
+    "what": "Sintex, known for water storage tanks, is being extended into a full range of plastic pipes (HDPE, UPVC, CPVC, SWR, OPVC) sold through a growing dealer and plumber network, now in 15 states. Management's aim is to be among the top five players in India. The investor-day deck also says capex has been moderated and the scale-up will be calibrated over three years, under the heading of a course correction.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; the channel build is measured from September 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Market Share Gain Opportunity – to be among top 5 players in India",
+     "market": "Plastic Pipes Market growing in teens"
+    },
+    "numbers_note": "No revenue, capex or margin for Sintex is given in the documents provided. Distributors rose from 368 to 564 between September 2024 and September 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give channel counts and an ambition to be a top-five player, but no revenue or capacity figure to set against sales of ₹17,570 crore.",
+    "earnings_effect": "Not stated; the only signal is that capex has been moderated and the scale-up slowed to three years.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Capex Moderated – Calibrated Scale-up over 3 years"
+     },
+     {
+      "doc": "P1",
+      "quote": "Market Share Gain Opportunity – to be among top 5 players in India"
+     },
+     {
+      "doc": "P2",
+      "quote": "Extended footprint to 15 states with continued focus on"
+     }
+    ],
+    "watch": "The company has already slowed its investment here, and no sales figure is given to show the pipes are gaining traction."
+   },
+   {
+    "name": "Internal fusion bonded epoxy (IFBE) coating joint venture in India",
+    "kind": "partnership",
+    "what": "In November 2026 the company formed a joint venture with Perma-Pipe Qatar to set up an internal fusion bonded epoxy coating facility in India, through Welspun Special Coating Private Limited. Welspun Corp holds 49% and Perma-Pipe Qatar 51%. It adds a specialised coating capability alongside the pipe business.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 29 October 2026; share transfers completed by 12 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figures stated are the nominal share purchase amounts (₹49,000 and ₹51,000); no project cost is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue is stated, and the company holds a 49% minority stake.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F061",
+      "quote": "formation of a Joint Venture with Perma-Pipe Qatar for setting up an Internal Fusion Bonded Epoxy (IFBE) coating facility in India"
+     },
+     {
+      "doc": "F061",
+      "quote": "Welspun Corp Limited has acquired the remaining 49% equity stake in WSCPL from WDI for an aggregate consideration of Rs. 49,000/-."
+     }
+    ],
+    "watch": "This is a shell company with nominal capital so far; nothing is stated about plant size, cost or timing."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-20",
+    "what": "Largest single order in the company's history, for supply of pipes from the US facility, to be executed in FY28 and FY29 (about US$1.8 billion).",
+    "customer": null,
+    "value_cr": 17200,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "The order will be executed between FY 2028 & FY 2029."
+   },
+   {
+    "date": "2026-10-23",
+    "what": "Coated line pipes for a Permian natural gas pipeline in the USA whose anchor customer is a hyperscaler data centre complex; execution in FY29. The pipe product is existing; the data-centre end-use is new.",
+    "customer": "A major midstream company (not named)",
+    "value_cr": 5500,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "The pipeline will serve an Anchor customer, a data centre complex of one of the A-Grade Hyper scalers, the very top tier of global digital infrastructure."
+   },
+   {
+    "date": "2026-09-25",
+    "what": "Largest ever HFIW pipe order (about US$412.5 million), to be made at Little Rock, USA, and executed in FY28 and FY29.",
+    "customer": null,
+    "value_cr": 4000,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "The order will be executed during FY28 and FY29."
+   },
+   {
+    "date": "2026-01-07",
+    "what": "Export order for large-diameter coated line pipes for the Americas; the value is the cumulative India orders booked since September 2025, not this order alone.",
+    "customer": null,
+    "value_cr": 3100,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "the additional orders booked in India, since our last announcement made in Sept '25, are to the tune of Rs 3,100 Crore"
+   },
+   {
+    "date": "2026-11-26",
+    "what": "Export order for LSAW pipes from India for execution in FY28; the value is the cumulative global orders secured since 29 October 2026.",
+    "customer": null,
+    "value_cr": 2264,
+    "new_segment": false,
+    "doc": "F062",
+    "quote": "Since our last announcement dated 29th October 2026, the Company has globally secured additional orders cumulatively valued at approximately ₹ 2,264 Crore."
+   },
+   {
+    "date": "2026-09-20",
+    "what": "Steel pipe supply contract won by the Saudi associate EPIC (not consolidated in Welspun Corp's sales), a six-month contract.",
+    "customer": "Saudi Arabian Oil Co. (Aramco)",
+    "value_cr": 2000,
+    "new_segment": false,
+    "doc": "F046",
+    "quote": "a contract sign off with Saudi Arabian Oil Co. (Aramco) for manufacturing and supply of steel pipes for total value exceeding 771 million SAR (Approx. INR 2,000 Crore)"
+   },
+   {
+    "date": "2026-07-14",
+    "what": "Large orders for pipes for oil and gas export projects from the India facility.",
+    "customer": null,
+    "value_cr": 1400,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "We are pleased to announce receipt of fresh large orders for supply of pipes for Oil & Gas export projects, from our India facility, cumulatively valued at approx. Rs. 1,400 Crore."
+   },
+   {
+    "date": "2025-12-08",
+    "what": "Steel pipe supply contract won by the Saudi associate EPIC, a six-month contract.",
+    "customer": "Saudi Water Authority",
+    "value_cr": 1165,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "a contract sign off with Saudi Water Authority for manufacturing and supply of steel pipes for total value exceeding 485 million SAR (Approx. INR 1,165 Crore)"
+   },
+   {
+    "date": "2026-12-01",
+    "what": "Multiple contracts won by the Saudi associate EPIC for steel pipes, double jointing and external coating, over ten months.",
+    "customer": "Saudi Arabian Oil Co. (Aramco)",
+    "value_cr": 1140,
+    "new_segment": false,
+    "doc": "F063",
+    "quote": "with a total value exceeding SAR 466 million (approximately INR 1,140 Crore)"
+   },
+   {
+    "date": "2026-03-30",
+    "what": "Large order for supply of pipes from the US facility.",
+    "customer": null,
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "We are pleased to announce the receipt of a large order for supply of Pipes from our US facility valued at approx. Rs 1,000 Crore."
+   }
+  ],
+  "order_book": {
+   "value_cr": 50000,
+   "as_of": "2026-11-26",
+   "doc": "F062",
+   "quote": "With these orders, the Company continues to maintain a strong consolidated global order book of approximately ₹ 50K Crore, with execution scheduled across FY27, FY28 and FY29."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-01",
+    "kind": "joint_venture",
+    "with": "Perma-Pipe International Holdings, Inc.",
+    "what": "A greenfield spiral pipe and coating plant at Aqaba, Jordan, costing US$125 million and funded roughly 50:50; MoU signed 1 September 2026, foundation stone laid 12 December 2026.",
+    "opens": "A manufacturing base in Jordan to serve the National Water Carrier Project and oil, gas and water projects in the Levant and Europe.",
+    "value_cr": 1200,
+    "doc": "P2",
+    "quote": "Setting up a greenfield Spiral (HSAW) Pipe Plant along with coating facility in Jordan in a JV with Perma Pipes Inc at a total cost of US$125 million to be funded in ~ 50:50 proportion by each of the two partners"
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "joint_venture",
+    "with": "Perma-Pipe Qatar",
+    "what": "A joint venture in Welspun Special Coating Private Limited, 51% Perma-Pipe Qatar and 49% Welspun Corp, to set up an internal fusion bonded epoxy coating facility in India.",
+    "opens": "A specialised internal pipe coating capability in India.",
+    "value_cr": null,
+    "doc": "F061",
+    "quote": "Welspun Corp Limited has acquired the remaining 49% equity stake in WSCPL from WDI for an aggregate consideration of Rs. 49,000/-."
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "Welspun Living Limited (promoter group company)",
+    "what": "Bought an additional 51% of Welspun Captive Power Generation Limited, taking the group's holding to 74% and making it a subsidiary.",
+    "opens": "Control of a captive power company; the documents do not state a consideration or a business rationale in the text provided.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "Consequently, WCPGL has become a subsidiary of the Company"
+   },
+   {
+    "date": "2026-08-31",
+    "kind": "joint_venture",
+    "with": "Slagexcel Private Limited",
+    "what": "A new associate, Welspun Slagexcel Private Limited, in which the company holds 26%, to make ground granulated blast furnace slag.",
+    "opens": "A use for blast furnace slag as GGBS; the initial capital is nominal (₹1 lakh).",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "WSPL will manufacture Ground Granulated Blast Furnace Slag (GGBS) through Slag Granulation Process."
+   },
+   {
+    "date": "2025-12-22",
+    "kind": "acquisition",
+    "with": "Promoter group of Welspun Specialty Solutions Limited (MGN Agro Properties Private Limited and Welspun Group Master Trust)",
+    "what": "Bought a further 4.11% of the stainless steel subsidiary through a block deal, raising the holding from 51.06% to 55.17%.",
+    "opens": "Nothing new; it raises ownership of an existing subsidiary.",
+    "value_cr": 108.96,
+    "doc": "F006",
+    "quote": "for an aggregate consideration of approx. Rs.108.96 crores"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US line-pipe demand is strong, driven by LNG exports, Permian gas evacuation and gas-fired power for AI data centres; the company says its US capacity is booked until FY29.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "USA – Capacity booked till FY29 ; Visibility until 2032"
+   },
+   {
+    "condition": "Energy security and disrupted shipping chokepoints are driving new oil and gas pipeline routes and post-conflict rebuilding, which the group sees as a multi-year investment cycle.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Disruption at key chokepoints is driving new pipeline routes to move oil and gas to market"
+   },
+   {
+    "condition": "India's domestic water market, which buys ductile iron pipes, is under stress because government scheme funding is constrained.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Jal Jeevan Mission, Amrut 2.0: Funding constraints persist and could continue for a longer time frame."
+   },
+   {
+    "condition": "Saudi Arabia's Vision 2030 water and sewage build-out, with local capacity constraints and import substitution, supports demand for pipes made in the Kingdom.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Vision 2030: 30,000+ km of new water & sewage networks"
+   },
+   {
+    "condition": "Tariffs and geopolitical uncertainty, including a higher EU duty on certain steel imports, are hurting exports of stainless steel bars and pipes.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Prevailing geopolitical uncertainties and tariffs are currently impacting the export sentiment; however, long-term potential remains intact."
+   }
+  ],
+  "summary": "The four call transcripts supplied (T1 to T4) are only cover letters with links, so this reading rests on the two presentations and the exchange filings. What is new is mainly scale, not a new business: three US line-pipe orders worth about ₹26,700 crore, won between August and October 2026, doubled the order book to about ₹50,000 crore. They are to be executed in FY28 and FY29, which is roughly ₹13,350 crore a year against trailing sales of ₹17,570 crore. One of them, ₹5,500 crore, opens a new end-use: gas pipelines feeding AI data centres. To deliver this and widen its reach, the company is adding a US spiral mill (US$115 million), building a plant in Jordan with Perma-Pipe (US$125 million, operations by end-2027) and building ductile iron and LSAW plants in Saudi Arabia; none of these has a stated revenue figure. Management guides to FY27 EBITDA of ₹2,850 crore (H1 delivered ₹1,538 crore) and a 25% EBITDA CAGR over FY27-30 while staying net cash. H1 FY27 profit of ₹1,545 crore includes a one-time gain of ₹548 crore from selling part of the EPIC stake. Still unproven are execution of the FY28-FY29 orders on capacity not yet built, the margins on them, the Jordan and Saudi plants, and Sintex plastic pipes, where the company has already slowed its investment.",
+  "nothing_new_because": null
+ }
+}

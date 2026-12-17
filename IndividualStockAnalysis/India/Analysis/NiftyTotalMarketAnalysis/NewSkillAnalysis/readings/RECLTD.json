@@ -1,0 +1,1075 @@
+{
+ "symbol": "RECLTD",
+ "stamp": "2b5dde650bf008f6bc34a0b8b50fa4bd",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:58:02",
+ "usage": {
+  "input": 58511,
+  "output": 14219,
+  "seconds": 130
+ },
+ "cost_usd": 1.036848,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 59050.0,
+   "sales_prev_ttm_cr": 59496.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 15000.0,
+   "sales_growth_latest_quarter": -0.010097010492971736,
+   "opm_pct": 29.0,
+   "industry": "Financial Institution",
+   "broad_industry": "Finance",
+   "market_value_rank": 134
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844764",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Change in Management — change in Senior Management.",
+    "doc_id": "106459213",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Intimation of incorporation of subsidiary company",
+    "doc_id": "106472244",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106472683",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106473144",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106477482",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Intimation of incorporation of subsidiary companies.",
+    "doc_id": "106478731",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Senior Management.",
+    "doc_id": "106485289",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106490067",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Intimation of achievement of Excellent rating by REC Limited in MOU Performance for the financial year 2024-25.",
+    "doc_id": "106492052",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Intimation of sale and transfer of Project specific SPVs/Subsidiaries.",
+    "doc_id": "106493122",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — Board comments on fine levied by the Exchanges.",
+    "doc_id": "106501140",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Intimation of strike-off from the Register of Companies of a project specific SPV/ subsidiary.",
+    "doc_id": "106502519",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Intimation of Board Meeting - Updates.",
+    "doc_id": "106506190",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — REC Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511403",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106515128",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from REC Limited with respect to recent news item captioned Govt considering merger of state-run entities PFC and REC. The response from the Company is awaited.",
+    "doc_id": "106517138",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from REC Limited with respect to recent news item captioned Govt considering merger of state-run entities PFC and REC. The response from the Company is attached.",
+    "doc_id": "106517665",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on February 06, 2026.",
+    "doc_id": "106523900",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106529712",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV/ Subsidiary.",
+    "doc_id": "106531984",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Intimation of brief update regarding REC PFC restructuring.",
+    "doc_id": "106532162",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106536900",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV / subsidiary.",
+    "doc_id": "106546017",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Change in Management — Intimation regarding change in Senior Management.",
+    "doc_id": "106547614",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Cessation — Intimation regarding completion of tenure of Independent Director of REC Limited.",
+    "doc_id": "106548812",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Board comments on fine levied by the Exchanges.'.",
+    "doc_id": "106560430",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 25, 2026.",
+    "doc_id": "106566663",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Cessation — Intimation regarding change in Board of Directors of REC Limited.",
+    "doc_id": "106577641",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Appointment — Intimation regarding change in Board of Directors of REC Limited.",
+    "doc_id": "106578653",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Appointment — Intimation regarding change in Board of Directors of REC Limited.",
+    "doc_id": "106581951",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Appointment — Appointment of Key Managerial Personnel of the Company.",
+    "doc_id": "106585684",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 15, 2026.",
+    "doc_id": "106590542",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Cessation — Intimation regarding completion of tenure of Independent Directors of REC Limited.",
+    "doc_id": "106592685",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — REC Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602554",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — recommendation of Final Dividend for FY 2025-26.",
+    "doc_id": "106602594",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Cessation — Intimation regarding change in Board of Directors of REC Limited.",
+    "doc_id": "106606766",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Management — Intimation regarding change in Senior Management.",
+    "doc_id": "106606839",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Intimation regarding change in Board of Directors of REC Limited.",
+    "doc_id": "106612824",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — Intimation of incorporation of subsidiary companies.",
+    "doc_id": "106615855",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 16, 2026.",
+    "doc_id": "106626456",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Change in Management — Intimation regarding change in Senior Management.",
+    "doc_id": "106626828",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPVs /Subsidiaries.",
+    "doc_id": "106649498",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Intimation regarding Presidential Approval for the proposed merger of REC Limited into Power Finance Corporation Limited.",
+    "doc_id": "106660151",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV/Subsidiary.",
+    "doc_id": "106662285",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106671402",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 28, 2026.",
+    "doc_id": "106678769",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "General Updates — Press Release dated June 28, 2026",
+    "doc_id": "106678773",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Change in Management — Intimation regarding change in Senior Management.",
+    "doc_id": "106680225",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPVs/Subsidiaries.",
+    "doc_id": "106682387",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106694113",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106697646",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — Board comments on fine levied by the Exchanges.",
+    "doc_id": "106697659",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — Intimation of incorporation of subsidiary companies.",
+    "doc_id": "106702702",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — Intimation regarding appointment of Independent Director.",
+    "doc_id": "106703934",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106705633",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — REC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709993",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Press Release - Financial Results of REC Limited for the quarter ended June 30, 2026.",
+    "doc_id": "106710249",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPVs/Subsidiaries.",
+    "doc_id": "106716149",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106717268",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV/Subsidiary.",
+    "doc_id": "106717614",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR) for the financial year 2025-26.",
+    "doc_id": "106718100",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — Intimation regarding change in Internal Auditor.",
+    "doc_id": "106721156",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Senior Management.",
+    "doc_id": "106724664",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV /Subsidiary.",
+    "doc_id": "106745137",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV/Subsidiary .",
+    "doc_id": "106752986",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Intimation of incorporation of subsidiary companies.",
+    "doc_id": "106756605",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Intimation regarding imposition of fines by Stock Exchanges.",
+    "doc_id": "106756957",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Press Release REC Limited Successfully issued India s First Pilot Issue on Tokenized Corporate Bonds under SEBI Regulatory Sandbox Framework.",
+    "doc_id": "106773458",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV/Subsidiary.",
+    "doc_id": "106776690",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Change in Management — Intimation regarding change in Senior Management.",
+    "doc_id": "106778042",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106787413",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPVs/Subsidiaries.",
+    "doc_id": "106789703",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV /Subsidiary.",
+    "doc_id": "106795689",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV/Subsidiary.",
+    "doc_id": "106797998",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Board comments on fine levied by the Exchanges.",
+    "doc_id": "106798556",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Intimation of incorporation of subsidiary companies.",
+    "doc_id": "106808158",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPVs/Subsidiaries.",
+    "doc_id": "106814854",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Intimation of receipt of No Objection Certificate from the Reserve Bank of India in relation to proposed scheme of merger.",
+    "doc_id": "106819383",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV/Subsidiary.",
+    "doc_id": "106820455",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Scheme of Arrangement — Intimation of receipt of NOC from NSE and BSE in relation to proposed scheme of merger of REC Limited with and into Power Finance Corporation Limited.",
+    "doc_id": "106822592",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Intimation of incorporation of subsidiary companies.",
+    "doc_id": "106827127",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 26, 2026.",
+    "doc_id": "106828581",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106836200",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Change in Management — change in Senior Management.",
+    "doc_id": "106837792",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — Intimation of sale and transfer of project specific SPV/Subsidiary.",
+    "doc_id": "106868291",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Intimation of incorporation of subsidiary companies.",
+    "doc_id": "106873458",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Intimation of incorporation of subsidiary company.",
+    "doc_id": "106875397",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "REC is a government-owned lender (a subsidiary of Power Finance Corporation) that makes long-term loans to power and infrastructure projects, mostly to state power utilities. Its loan book was ₹6.17 lakh crore at 30 September 2026: conventional generation is 24.7% (about ₹1.52 lakh crore), renewable energy ₹86,660 crore, infrastructure and logistics about 10% (about ₹62,000 crore) and transmission a little over 7% (₹45,000 crore), with distribution loans making up much of the rest. Its 'sales' are interest income, which was flat at ₹59,050 crore over the last four quarters against ₹59,496 crore before. It is also the government's nodal agency for the Rooftop Solar Scheme, the RDSS distribution reform scheme and the India Energy Stack, and its subsidiary RECPDCL runs bidding for transmission projects.",
+  "new": [
+   {
+    "name": "Merger of REC into Power Finance Corporation",
+    "kind": "acquisition",
+    "what": "REC is to be absorbed into its parent PFC, creating a single power financier with a loan book that management puts at about ₹12 lakh crore (the June 2026 press release said over ₹11 lakh crore). Both boards approved the scheme on 28 June 2026, the President's approval came on 10 June 2026, and the RBI and both stock exchanges gave no-objection in October 2026. On the call management said the draft scheme was still pending Cabinet approval. It matters because REC shareholders would end up holding the merged company, not a separate REC.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Proposed in the Union Budget of February 2026; boards gave in-principle approval on 6 February 2026 and approved the scheme on 28 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management declined to give a growth figure for the merged entity: it said it would not like to put a figure for the merged entity right now.",
+     "market": null
+    },
+    "numbers_note": "Merged loan book is stated as over ₹11 lakh crore in the June 2026 press release (F047) and as ₹12 lakh crore on the October 2026 call (T1). No revenue, cost-saving or swap-ratio figure is given in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The merger does not add a product; it roughly doubles the balance sheet REC shareholders would own a share of (₹6.17 lakh crore to about ₹12 lakh crore). The documents give no combined revenue or synergy figure to size it by.",
+    "earnings_effect": "Management cites synergies of borrowing, lending and a larger capital base, and an advantage in policy advocacy, but gives no number for any of them.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So as you are aware that both the Boards have passed a merger resolution and REC will get absorbed into PFC."
+     },
+     {
+      "doc": "T1",
+      "quote": "The draft merger scheme is currently pending Cabinet approval, so it would not be proper for me to say things which are directly linked to the Cabinet approval."
+     },
+     {
+      "doc": "F078",
+      "quote": "we wish to inform you that the Company has received No Objection Certificate from RBI on October 15, 2026, subject to the instructions/conditions specified therein."
+     }
+    ],
+    "watch": "Cabinet, shareholder and creditor approvals are still pending, and the scheme depends on the merged entity remaining a government company, with no detail given on how that will be achieved."
+   },
+   {
+    "name": "Infrastructure and logistics lending",
+    "kind": "business_line",
+    "what": "REC moved beyond power about three years ago into loans for infrastructure and logistics projects. This book has reached almost ₹62,000 crore, about 10% of the loan book, and grew roughly 6% in the first half of FY27. Management names shipping and biogas as further areas it is looking at within this segment.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Diversified into it about 3 years before the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "A Cabinet-approved ₹23,000 crore biogas plan is named as one opportunity within infrastructure."
+    },
+    "numbers_note": "The 10% and ₹62,000 crore are shares of the loan book, not of interest income; the documents do not give interest income by segment. Growth of 6% is from 31 March 2026 to 30 September 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 10% of the ₹6.17 lakh crore loan book, and management says its lending rates sit above renewables and below thermal. Its share of interest income should therefore be near its 10% share of loans, and it is growing in line with the book.",
+    "earnings_effect": "Lending rates are stated to be much higher than on renewable projects and lower than on thermal projects, so it supports the blended yield relative to renewable lending.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the infra and logistics, which is the area where we have recently diversified about 3 years back, is now constituting 10% of our portfolio and has grown by roughly 6% from 31st March 2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "The rates of I&L projects are definitely lower than thermal projects, but much higher than RE projects."
+     }
+    ],
+    "watch": "Management itself calls infrastructure and logistics the most competitive segment, and the documents give no separate asset-quality data for this newer book."
+   },
+   {
+    "name": "Renewable energy lending, including pumped storage and hybrid",
+    "kind": "business_line",
+    "what": "Loans to renewable projects have grown more than threefold in five years to ₹86,660 crore, up 27% on a year earlier and 15% in the first half of FY27. Solar is 35% of this book, hybrid 18%, pumped storage 14% and hydro 13%. It is the fastest-growing part of a loan book that grew only 6% overall.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Grown more than 3x over the last 5 years, per the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹86,660 crore is loans outstanding, not revenue. Growth of 27% is year on year; growth from 31 March 2026 was 15%. Renewables were 17% of Q2 FY27 disbursements.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹86,660 crore against a ₹6.17 lakh crore loan book is about 14% of loans today, growing 27% a year against 6% for the book. Rates are stated to be slightly lower than elsewhere, so its share of interest income will be somewhat below its share of loans.",
+    "earnings_effect": "Lower-yielding than thermal and infrastructure loans, so a rising renewable share weighs on the blended yield; management links lower rates to shorter build times and more predictable returns.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "REC's renewable energy portfolio has continuously grown by more than 3x in the last 5 years and has reached to INR86,660 crores as at 30th of September 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our RE portfolio loan book stands at close to INR86,000 crores, which is 27% increase over last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So their rates are slightly lower."
+     }
+    ],
+    "watch": "This is where bank competition and prepayments have hurt most, and faster growth here pulls the margin down."
+   },
+   {
+    "name": "Thermal generation lending revival",
+    "kind": "order",
+    "what": "The national plan calls for at least 80 GW of new thermal capacity, and REC aims to lift its generation loan book from about ₹1.52 lakh crore to about ₹2.5 lakh crore by 2032. It says it has recently won the NTPC Meja project, with about ₹27,000 crore to be disbursed, probably shared with PFC. This is REC's existing core business, but a new capex cycle in it.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Targets stated on the October 2026 call; the NTPC Meja win is described as recent.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 4,
+     "order_book_cr": null,
+     "order_value_cr": 27000,
+     "capex_cr": null,
+     "target": "We are planning to take it up, say, around INR2.5 lakh crores by 2032.",
+     "market": "At INR8.34 crores per megawatt, capital investment required by 2031-32 is stated as about INR6.67 lakh crores; REC's funding opportunity is put at INR1.8 lakh crores to INR2.2 lakh crores."
+    },
+    "numbers_note": "₹27,000 crore is the whole NTPC Meja disbursement; management said half would be REC's if PFC joins. Growth of 4% is the conventional generation book from 31 March to 30 September 2026. The 24.7% is share of loan book, not of income.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Generation is already 24.7% of the loan book (₹1.52 lakh crore of ₹6.16 lakh crore) and the ₹2.5 lakh crore target is for 2032. With the whole book guided to grow 10% to 12% a year, its share stays around a quarter, at the top edge of this band.",
+    "earnings_effect": "Yields on generation assets are stated to be slightly higher than on other loans, so growth here supports yield and profit; projects have 5 to 7 year gestation and long repayment periods.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Of the INR6.16 lakh crores, 24.7% is the generation, that is around INR1.52 lakh crores. We are planning to take it up, say, around INR2.5 lakh crores by 2032."
+     },
+     {
+      "doc": "T1",
+      "quote": "And recently, we also won another project of NTPC Meja, wherein we will disburse about INR27,000 crores, probably with Power Finance Corporation."
+     },
+     {
+      "doc": "T1",
+      "quote": "The minimum additional capacity planned under the National Electricity Plan by CEA is around 80 gigawatt."
+     }
+    ],
+    "watch": "An analyst on the call noted that state utilities have shown little real progress on new thermal plants, and the book grew only 4% in the half year."
+   },
+   {
+    "name": "New lending areas: battery storage, data centres, biogas, shipping, nuclear, green hydrogen",
+    "kind": "customer_class",
+    "what": "Management says it is actively looking at and funding battery storage, pumped hydro and data centres, and says it can appraise nuclear and green hydrogen projects. It is also watching a ₹23,000 crore government biogas plan and shipping. Apart from pumped storage (14% of the renewable book), the documents give no amounts lent to any of these.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described as areas being explored on the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Cabinet-approved biogas plan of INR23,000 crores."
+    },
+    "numbers_note": "No sanction, disbursement or loan-book figure is given for battery storage, data centres, biogas, shipping, nuclear or green hydrogen.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no loan, sanction or income figure for these areas, only a one-line confirmation that REC is pursuing them.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have the capability available to appraise, fund and monitor the newer technology such as battery storage, pump storage, green hydrogen, nuclear and all the new emerging technologies."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes to all of the above."
+     },
+     {
+      "doc": "T1",
+      "quote": "You will have noticed that the Cabinet has also come out with a very unique INR23,000 crores biogas plan, and that comes under the core structure of infrastructure and that is one area where we are very keenly watching as to what are the business opportunities there."
+     }
+    ],
+    "watch": "These are stated intentions with no figures behind them, so there is nothing yet to show they will be material."
+   },
+   {
+    "name": "India Energy Stack and Rooftop Solar nodal-agency roles",
+    "kind": "technology",
+    "what": "REC is promoting the India Energy Stack, a digital platform for power utilities, which has been demonstrated as proof of concept in 4 or 5 utilities but has not yet gone to scale. It is also the implementing agency for the Rooftop Solar Scheme, with almost 55 lakh installations against a target of 1 crore. The documents do not say what fee or income REC earns from either role.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Described on the October 2026 call as having progressed from concept to demonstrations in a very short time.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rooftop solar: a target of 1 crores installations by the end of this year.",
+     "market": null
+    },
+    "numbers_note": "Installation counts are units, not rupees; no revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No fee, revenue or lending figure is attached to either role in the documents, so there is nothing to set against the ₹59,050 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So from being an abstract concept, it has actually got grounded in reality, and we have seen actual demonstrations of it in 4 or 5 utilities, and all the utilities which have seen actual proof of concept are very happy with their results."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, we have yet to go to scale."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have achieved almost 55 lakh installations, and our applications have touched almost 95 lakhs against a target of 1 crores installations which we have targeted by the end of this year."
+     }
+    ],
+    "watch": "These are government-programme roles with no stated income for REC, and the related smart-meter rollout is facing consumer resistance."
+   },
+   {
+    "name": "Tokenized corporate bond pilot",
+    "kind": "technology",
+    "what": "In September 2026 REC issued India's first pilot tokenized corporate bonds under SEBI's regulatory sandbox, raising ₹500 crore. This is a new way of borrowing, not a new source of income, and it is tiny against borrowings of ₹5.27 lakh crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "7 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Issue size was ₹500 crore (base ₹100 crore plus green shoe ₹400 crore) per F068; this is money borrowed, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a funding instrument and adds nothing to sales; ₹500 crore is under 0.1% of ₹5.27 lakh crore of borrowings.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As a pioneer of new initiatives, most recently in 2026, REC has successfully launched India's first pilot issuance of tokenized corporate bonds under the SEBI regulatory sandbox framework."
+     }
+    ],
+    "watch": "It is a one-off sandbox pilot and the documents do not say whether it lowers borrowing cost or will be repeated."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Financing of the NTPC Meja thermal project, with about ₹27,000 crore to be disbursed; management said half would be REC's if PFC joins as co-lender.",
+    "customer": "NTPC Meja",
+    "value_cr": 27000,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And recently, we also won another project of NTPC Meja, wherein we will disburse about INR27,000 crores, probably with Power Finance Corporation."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Subsidiary RECPDCL appointed bid process coordinator for a 140 MWp solar plus 400 MWh battery storage plant in Ladakh. No value is stated, and the documents do not say whether this is its first such role outside transmission.",
+    "customer": "Power Development and New & Renewable Energy Department, UT-Ladakh",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F083",
+    "quote": "had allocated the project for the purpose of Development of 140 MWp Solar + 400 MWh BESS Plant at Karsha Village, Zanskar District, UT of Ladakh"
+   }
+  ],
+  "order_book": {
+   "value_cr": 250000,
+   "as_of": "Q2 FY27 earnings call, 29 October 2026",
+   "doc": "T1",
+   "quote": "Apart from this, we have a committed order book of close to INR2.5 lakh crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-28",
+    "kind": "acquisition",
+    "with": "Power Finance Corporation Limited (parent company)",
+    "what": "Scheme of merger under which REC, as transferor, is absorbed into PFC. Boards approved it on 28 June 2026, the RBI gave no-objection on 15 October 2026 and the stock exchanges on 19 October 2026; Cabinet, shareholder and creditor approvals were still pending.",
+    "opens": "A single government power financier with a loan book management puts at about ₹12 lakh crore, with claimed synergies in borrowing, lending and capital base.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So as you are aware that both the Boards have passed a merger resolution and REC will get absorbed into PFC."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Very large long-term investment need in Indian power, of which REC claims roughly a quarter market share.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "If we look at certain projections by the NITI Aayog, the NITI Aayog predicts that India will need close to $5 trillion, that is roughly INR500 lakh crores, investment in the next 15-20 years."
+   },
+   {
+    "condition": "Prepayments, which wiped out last year's record disbursements (about ₹1 lakh crore prepaid), have fallen sharply as interest rates start to rise.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "However, if you will notice this year, our prepayments in the first 2 quarters have come down to only INR19,000 crores."
+   },
+   {
+    "condition": "Banks with surplus liquidity are competing on price while borrowing costs rise, squeezing the net interest margin (3.34% in Q1 FY27, 3.22% for the half year).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But let us also accept the fact that we are in a very different phase of competition, where banks are flushed with liquidity and the entire power sector is looking for very low rates."
+   },
+   {
+    "condition": "Government has approved a ₹1.85 lakh crore transmission-strengthening project; guidelines and REC's share are not yet known. Transmission is only about 7% of REC's book today.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Recently, Government of India has announced a INR1.85 lakh crores project for strengthening the transmission sector of the country."
+   },
+   {
+    "condition": "Rupee depreciation caused higher forex expenses in the first half; management says the hit is taken and hedging has been raised.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So as far as forex losses are concerned, we have already taken hit for forex liability and we don't see any new major hit on forex part."
+   }
+  ],
+  "summary": "The biggest new thing at REC is structural: it is being merged into its parent PFC to form a roughly ₹12 lakh crore power financier, with RBI and exchange clearances in hand but Cabinet, shareholder and creditor approvals still pending. Within the business, the genuinely newer lines are infrastructure and logistics lending (begun about three years ago, now about ₹62,000 crore or 10% of loans) and renewable lending (₹86,660 crore, about 14% of loans, up 27% in a year). Both are already meaningful, but renewables carry lower rates than the rest of the book. A thermal capex cycle, including a ₹27,000 crore NTPC Meja financing win, could lift the higher-yielding generation book from ₹1.52 lakh crore toward ₹2.5 lakh crore by 2032. None of this shows in the top line yet: sales were flat at ₹59,050 crore, loans grew 6% in the half year, and management expects margin pressure, hoping only to hold the net interest margin near 3.22%. Management guides to 10% to 12% loan growth this year, resting on prepayments falling from about ₹1 lakh crore last year to ₹19,000 crore in the first half and on about ₹2.5 lakh crore of committed sanctions. Battery storage, data centres, biogas, the India Energy Stack and the ₹500 crore tokenized bond pilot are unsized or immaterial. The call also gives two different first-half disbursement figures (₹56,457 crore in the presentation walkthrough, close to ₹90,000 crore from the chairman), which the documents do not reconcile.",
+  "nothing_new_because": null
+ }
+}

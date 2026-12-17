@@ -1,0 +1,1043 @@
+{
+ "symbol": "ASHOKLEY",
+ "stamp": "17d87b329a8320e2abcdb946bb76115d",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:57:07",
+ "usage": {
+  "input": 108506,
+  "output": 20151,
+  "seconds": 174
+ },
+ "cost_usd": 1.674088,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 62176.0,
+   "sales_prev_ttm_cr": 50977.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 17030.0,
+   "sales_growth_latest_quarter": 0.35405899658106077,
+   "opm_pct": 16.0,
+   "industry": "Commercial Vehicles",
+   "broad_industry": "Agricultural, Commercial & Construction Vehicles",
+   "market_value_rank": 127
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867342",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752040",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655280",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538091",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449835",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Ashok Leyland Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439171",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'an intimation filed by M/s. Hinduja Leyland Finance Limited, a Material Subsidiary of the Company, pursuant to Regulation 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106455227",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106456196",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Acquisition — Ashok Leyland Limited has informed the Exchange that Ashok Leyland UAE LLC (AL UAE), a wholly owned subsidiary of the Company has incorporated a wholly owned subsidiary (One Person Company) in the Kingdom of Saudi Arabia in the name \"Ashok Leyland Saudi Company\" and has made an investment of 5,00,000 Saudi Riyal (SR) towards the initial share capital subscription on November 27, 2025.",
+    "doc_id": "106456897",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106457991",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025 - Sales Volume",
+    "doc_id": "106485131",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Change in Management — change in Management (SMP)",
+    "doc_id": "106486160",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Management — change of Senior Management Personnel (SMP) in Human Resources function",
+    "doc_id": "106508073",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026 (sales Volume)",
+    "doc_id": "106515094",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Ashok Leyland Limited has submitted to the Exchange, the financial results for the quarter ended December 31, 2025.",
+    "doc_id": "106529757",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "News Verification — News about Ashok Leyland Limited. The media had reports that Hinduja said to seek $200 million for Ashok Leyland s electric mobility services unit. The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Ashok Leyland Limited has vide its lett",
+    "doc_id": "106530007",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106531168",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Other Restructuring — Ashok Leyland Limited has informed the Exchange that Ashok Leyland West Africa SA, step-down subsidiary of the Company, has been voluntarily liquidated.",
+    "doc_id": "106539924",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — ''.intimation filed with stock exchange by Hinduja Leyland Finance Limited, a Material Subsidiary of the Company.",
+    "doc_id": "106540483",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106547752",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "News Verification — The Exchange has sought clarification from Ashok Leyland Limited with respect to recent news item captioned Ashok Leyland becomes official sponsor of Chennai Super Kings for upcoming IPL season. The response from the Company is awaited.",
+    "doc_id": "106551559",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-08",
+    "title": "News Verification — The Exchange has sought clarification from Ashok Leyland Limited with respect to recent news item captioned Ashok Leyland becomes official sponsor of Chennai Super Kings for upcoming IPL season. The response from the Company is attached.",
+    "doc_id": "106552380",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release — a press release dated March 11, 2026, titled \"Ashok Leyland Breaks Ground for Battery Pack Manufacturing Facility in Tamil Nadu\".",
+    "doc_id": "106554857",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "News Verification — The Exchange has sought clarification from Ashok Leyland Limited with respect to recent news item captioned Hinduja said to seek $200 million for Ashok Leyland s electric mobility services unit. The response from the Company is attached.",
+    "doc_id": "106558150",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106562452",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106572356",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026",
+    "doc_id": "106577149",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Appointment — Appointment of Mr. Ajay Pratap Singh as General Counsel of the company w.e.f. April 21, 2026.",
+    "doc_id": "106595710",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026",
+    "doc_id": "106607703",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Intimation in terms of SEBI Circular No. SEBI/HO/MIRSD/DOS3/CIR/P/2018/139dated November 6, 2018'.",
+    "doc_id": "106617110",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106632258",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106638089",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106638090",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Ashok Leyland and VRL Logistics Deepen Decades-Long Partnership with anorder for 715 Vehicles\".",
+    "doc_id": "106638997",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Ashok Leyland Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645125",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106645161",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026 - Update on Annual General Meeting.",
+    "doc_id": "106645207",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106645492",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645493",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Mr K M Balaji as Whole-Time Director of the company w.e.f. May 28, 2026.",
+    "doc_id": "106645550",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106650963",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106683065",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI Listing Regulations'.",
+    "doc_id": "106695416",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Change in the scheduled time of 77th AGM'.",
+    "doc_id": "106699709",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Ashok Leyland Limited has informed the Exchange that Ashok Leyland John Deere Construction Equipment Company Private Limited (ALJD), an associate of the Company, has been voluntarily liquidated",
+    "doc_id": "106711441",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106721307",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106721497",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Ashok Leyland Limited has submitted to the Exchange, the unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106743913",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates on rotation on Statutory Auditors",
+    "doc_id": "106743942",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106743956",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106763965",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106804559",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106824942",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106828153",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106838912",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Acquisition — Updates on Scheme of Arrangement - Hinduja Leyland Finance Limited",
+    "doc_id": "106848106",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Other Restructuring — Updates on Scheme of Arrangement - Hinduja Leyland Finance Limited",
+    "doc_id": "106848107",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Ashok Leyland Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861237",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Appointment — Appointment of Mr. Venkatesan Venkataraman as Additional Director in the category of Non-Executive Non-Independent Director of the company w.e.f. November 14, 2026.",
+    "doc_id": "106861247",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106875478",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'price increase across its MHCV and LCV range effective January 2027'.",
+    "doc_id": "106880100",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ashok Leyland makes medium and heavy trucks and buses and light commercial vehicles, mainly for Indian fleet owners and retail operators, state transport undertakings and the armed forces, with exports to the Gulf, Africa and South Asia. Management said in November 2025 that domestic trucks were about 51% of revenue, buses about 13%, light commercial vehicles about 12%, spares about 10% and exports about 7-8%, with Power Solutions (engines) and Defence making up the rest. Subsidiaries include Switch Mobility (electric buses and light vehicles), OHM (electric buses run as a service) and Hinduja Leyland Finance (vehicle and housing finance). In Q2 FY27 standalone revenue was ₹13,364 crore, up 39%, and domestic M&HCV market share was 32.1%.",
+  "new": [
+   {
+    "name": "HIPPO tractors and TAURUS tippers (320 and 360 HP heavy-duty range)",
+    "kind": "product",
+    "what": "A new range of high-horsepower heavy-duty tractors and tippers on the company's own six-cylinder engine, taking it from 250 HP up to 320 and 360 HP. Only a few hundred units had shipped by March 2026; the 360 HP versions were added in Q2 FY27. Management credits the range with a 150 basis point market share gain in M&HCV trucks in Q2 FY27 and says these trucks carry better margins.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched around January-February 2026; shipments began February-March 2026; 360 HP versions added in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects to keep gaining market share for many quarters on these two products; no volume or revenue target is given.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue or unit figure for the range beyond 'a few hundred units' shipped by 31 March 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Domestic trucks are about half of revenue and tippers and tractor-trailers are large segments within that, but the documents give no volume, revenue or share figure for HIPPO and TAURUS themselves.",
+    "earnings_effect": "Positive for mix: management says high-horsepower heavy-duty trucks have a better margin equation and are priced at a premium, though commodity inflation is currently masking this.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Ashok Leyland recently launched the new range of heavy-duty trucks, HIPPO tractors and TAURUS tippers with industry-best power and torque."
+     },
+     {
+      "doc": "T1",
+      "quote": "We continue to witness encouraging customer traction for our recently introduced HIPPO tractors and TAURUS tippers."
+     },
+     {
+      "doc": "T1",
+      "quote": "We further strengthened these new product lines with launch of our 360 horsepower tippers and tractors."
+     }
+    ],
+    "watch": "No sales figures are disclosed, and the company-level EBITDA margin fell to 10.1% from 12.1% a year earlier, so the premium is not yet visible in reported margins."
+   },
+   {
+    "name": "Air suspension multi-axle trucks",
+    "kind": "product",
+    "what": "Multi-axle trucks with air suspension, which management calls an industry first in India, offering up to 4 tons of extra payload against a rival's 2 tons. Only three models have been launched so far, with more variants planned in Q3 and Q4 FY27. Multi-axle vehicles rose from 20% to 25% of the company's truck volume between Q1 and Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Introduced in Q1 FY27 (April-June 2026), with launch described again in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management hoped to more than recover the margin and market share lost in multi-axle trucks in Q1 FY27; no numeric target.",
+     "market": null
+    },
+    "numbers_note": "The 20% to 25% figure is the share of all multi-axle vehicles in truck volume, not of the air suspension models alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Multi-axle vehicles were 25% of truck volume in Q2 FY27, but the documents do not say how much of that is the new air suspension models.",
+    "earnings_effect": "Presented as part of premiumisation, where a higher price is justified by better total cost of ownership; no margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we launched India's first air suspension multi-axle trucks, offering payload advantage of up to 4 tons, superior vehicle stability, ride comfort, and tire life, resulting in best-in-class total cost of ownership for the customer."
+     },
+     {
+      "doc": "T1",
+      "quote": "It was 20% in Q1, it has gone up to 25%."
+     },
+     {
+      "doc": "T2",
+      "quote": "I mean, it's not that air suspension cannot be done by others. I think in 6 months or 12 months, somebody else will also bring it, right?"
+     }
+    ],
+    "watch": "Management itself expects competitors to bring air suspension within 6 to 12 months, so the lead may be short."
+   },
+   {
+    "name": "Battery pack manufacturing plant at Pillaipakkam",
+    "kind": "business_line",
+    "what": "A greenfield battery pack plant near Chennai, the company's first step into battery manufacturing. Ground was broken in March 2026, all approvals are now in place and construction has started. Initial capacity is about 4 gigawatts for captive use by Ashok Leyland and Switch, expandable to 8 or 12; cell manufacturing is a later phase, with a decision possible next financial year.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Decision announced in Q2 FY26 (July-September 2025); ground-breaking on 11 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Initial capacity of about 4 gigawatts with start of production in Q3 of next year, expandable to 8 or 12 gigawatts.",
+     "market": null
+    },
+    "numbers_note": "The press release gives project investment as a range of Rs. 400-500 crore, so no single capex figure is entered. Start of production has slipped: the May 2026 call said Q2 of next year, the November 2026 call says Q3 of next year.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The initial 4 gigawatts is stated to be for the company's own captive demand, so it adds little outside revenue; energy storage and non-captive sales are mentioned as later phases with no figures.",
+    "earnings_effect": "Investment phase now; management expects a commercial benefit from the duty structure once packs are made in-house, but states no amount.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The initial capacity that we are looking at is about 4 gigawatts, which will be sufficient for our own captive demand from both Ashok Leyland and Switch."
+     },
+     {
+      "doc": "T1",
+      "quote": "The construction work has started, and start of production is expected to start in Q3 of next year."
+     },
+     {
+      "doc": "F018",
+      "quote": "The project would incur investment of Rs. 400-500 Cr"
+     }
+    ],
+    "watch": "The start date has already moved by a quarter, and the payoff depends on how fast electric trucks and buses are adopted."
+   },
+   {
+    "name": "Switch Mobility India (electric buses and electric light commercial vehicles)",
+    "kind": "business_line",
+    "what": "The electric vehicle subsidiary delivered 1,530 electric buses (up 238%) and 1,600 electric light vehicles in FY26, turning profitable for the first time with profit after tax above ₹100 crore. Its bus order book grew from 1,600 at March 2026 to about 2,800 at September 2026. It has also started exports, and new 9-metre buses were due for launch.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Existing subsidiary; first net profit in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 238,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Free cash flow positive by FY '27.",
+     "market": null
+    },
+    "numbers_note": "Growth of 238% is FY26 electric bus deliveries in units. The order book is stated in units (about 2,800 e-buses), not rupees. Management declines to disclose Switch revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The order book of about 2,800 e-buses is nearly twice FY26 deliveries of 1,530, but no price or revenue is given to set against group sales of ₹62,176 crore.",
+    "earnings_effect": "Turned from loss to profit: positive EBITDA and PAT, with FY26 profit after tax of ₹100-plus crore; the loss-making UK assembly operation was exited.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Coming to our subsidiaries, Switch Mobility India delivered 439 electric buses and 732 electric LCVs during the first half of the year. Now, its order book stood at approximately 2,800 e-buses at the end of September 2026."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our EV subsidiary, Switch Mobility India delivered a standout performance, attaining net profitability in FY '26, a major milestone in our electrification journey."
+     }
+    ],
+    "watch": "First-half FY27 bus deliveries of 439 are well below the FY26 pace of 1,530, and the parent is still putting in equity to repay Switch UK (Optare) loans."
+   },
+   {
+    "name": "OHM e-mobility-as-a-service, now extending from buses to trucks",
+    "kind": "business_line",
+    "what": "OHM buys electric buses and runs them for state transport bodies under long contracts. Its operating fleet grew from about 1,100 buses in late 2025 to around 2,100 by September 2026. It has now won its first truck contract, to deploy over 200 trucks for cement distribution.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Fleet of about 1,100 buses by November 2025; first truck order reported in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Operating 2,500 plus buses within 12 months (stated November 2025); PAT breakeven hoped for in the near future.",
+     "market": null
+    },
+    "numbers_note": "The parent had invested ₹300 crore in OHM with another ₹300 crore earmarked (February 2026), and invested ₹150 crore in Q2 FY27. These are equity investments, not capex, and no revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give fleet size (around 2,100 buses) and equity invested but no revenue or contract value.",
+    "earnings_effect": "Not yet profitable at the net level; contracts are said to be at healthy double-digit IRR, and the business needs parent funding.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "OHM Mobility increased its operating fleet to around 2,100 electric buses and continues to progress towards its profitability objectives."
+     },
+     {
+      "doc": "T1",
+      "quote": "OHM has also received an order of deploying over 200 trucks for cement distribution on fixed routes under e-MaaS model."
+     }
+    ],
+    "watch": "The model is capital-hungry, and management says outside fundraising will be considered beyond the ₹600 crore earmarked."
+   },
+   {
+    "name": "Defence business",
+    "kind": "business_line",
+    "what": "An existing business that is now growing much faster than the rest. Revenue including the defence subsidiary was about ₹1,200 crore in FY26, up 20%. Growth then accelerated to 64% in Q1 FY27 and 66% in Q2 FY27, when quarterly revenue reached about ₹400 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Long-standing; growth accelerated from Q3 FY26",
+    "numbers": {
+     "revenue_cr": 1200,
+     "revenue_period": "FY26, including defence subsidiary",
+     "share_of_sales_pct": null,
+     "growth_pct": 66,
+     "order_book_cr": 1500,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management hopes to continue at least 20% annual growth for the next two to three years.",
+     "market": null
+    },
+    "numbers_note": "Growth of 66% is Q2 FY27 year on year. The order book of above ₹1,500 crore was stated in May 2026 and is delivered over one to three years.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹400 crore a quarter is roughly 3% of Q2 FY27 standalone revenue of ₹13,364 crore; at the 20% growth management hopes for it stays in the low single digits of total sales.",
+    "earnings_effect": "Management says the non-truck businesses, defence included, earn higher margins than domestic trucks and stabilise the overall margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Revenue from the Power Solutions business increased by 33%, while Defence revenue, including that from our Defence subsidiary, grew by 66%, achieving quarterly revenue of about INR400 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "So it is already above INR1,500 crores, which are the orders in our hand, which are due for execution and supply."
+     }
+    ],
+    "watch": "Revenue depends on government tender timing, so quarterly figures can be lumpy."
+   },
+   {
+    "name": "Saathi light commercial vehicle",
+    "kind": "product",
+    "what": "A light truck aimed at the premium end of sub-2-ton buyers, a part of the market the company did not serve. It passed 1,000 units a month faster than planned with very little cannibalisation of existing models. LCV market share rose to 13.6% in Q2 FY27, and management says new platforms are being considered to lift market coverage further.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Introduced about a year before August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Take LCV market participation to about 80%, 85% levels from currently 55%, 60% through future new platforms.",
+     "market": null
+    },
+    "numbers_note": "In November 2025 Saathi was about 22%-25% of roughly 6,000 monthly units in the 2-4 ton category. No revenue figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "LCVs were about 12% of revenue and Saathi about 22%-25% of 2-4 ton LCV units, which implies roughly 3% of revenue on a unit basis. This is a rough reading, as unit share is not revenue share.",
+    "earnings_effect": "Not stated for Saathi specifically; LCVs as a group are described as higher margin than domestic trucks.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "And already about 22%-25% sales is Saathi now."
+     },
+     {
+      "doc": "T5",
+      "quote": "So basically, SAATHI has been able to address a white space for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "The major jump on this would happen when we create some new platforms in future, which we are thinking about, and we'll come back to you, right, as to how we can take our market participation to about 80%, 85% levels from currently 55%, 60%."
+     }
+    ],
+    "watch": "The larger gain depends on new LCV platforms that management is still only thinking about."
+   },
+   {
+    "name": "ASEAN as a fourth overseas home market (Indonesia, Malaysia, Philippines)",
+    "kind": "geography",
+    "what": "The company is opening South-East Asia alongside the Gulf, Africa and South Asia. It signed an MOU with Indonesia's state-owned PT Pindad for electric buses and defence vehicles, lined up distributors in Malaysia and the Philippines, and in May 2026 the board approved a wholly owned Indonesian subsidiary.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MOU reported in February 2026; Indonesian subsidiary approved 28 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Overall export target of 25,000 units in the next couple of years or maybe 3 years, against about 18,000 in FY26; no ASEAN-specific target.",
+     "market": null
+    },
+    "numbers_note": "All exports together were about ₹3,200 crore in FY26; no ASEAN sales are reported.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No ASEAN volume, revenue or target is stated; all exports together are only about 7-8% of revenue.",
+    "earnings_effect": "Not stated for ASEAN; exports generally are described as having better margins than domestic trucks.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "With distributor partners already lined up in Malaysia and Philippines, we are in the process of establishing ASEAN as our fourth home market outside India."
+     },
+     {
+      "doc": "F034",
+      "quote": "approved the incorporation of a Wholly-owned subsidiary company in Indonesia"
+     }
+    ],
+    "watch": "There are no reported sales yet and the Indonesian subsidiary was still subject to regulatory approvals."
+   },
+   {
+    "name": "Saudi Arabia subsidiary and planned plant",
+    "kind": "capacity",
+    "what": "A wholly owned Saudi company has been incorporated through the UAE subsidiary, and management is trying to bring forward a new plant there. The existing Ras Al Khaimah plant has a capacity of 600 units a month and was being run at 800, and it was disrupted by the West Asia crisis in 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Saudi company incorporated 30 June 2025; share capital subscribed in November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Plant originally planned to be up and running in about 18 to 24 months (stated August 2026), now being expedited.",
+     "market": null
+    },
+    "numbers_note": "Initial share capital is SR 5,00,000, which is very small; no plant capex is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue is stated for the Saudi plant; the only yardstick is the existing Gulf plant's 600 to 800 units a month.",
+    "earnings_effect": "Not stated for the plant; exports are described as carrying very good margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Also, we are now expediting our new plant in Saudi. So originally, the plan was to have it up and running in about 18 to 24 months."
+     },
+     {
+      "doc": "F004",
+      "quote": "has incorporated a wholly owned subsidiary (One Person Company) in the Kingdom of Saudi Arabia"
+     }
+    ],
+    "watch": "Gulf volumes fell about 20% in Q2 FY27 because of the regional crisis, and the plant is not yet built."
+   },
+   {
+    "name": "Vehicle capacity: Lucknow bus plant, debottlenecking and a planned greenfield plant",
+    "kind": "capacity",
+    "what": "The company ran at close to 90% capacity utilisation in Q2 FY27. It is debottlenecking existing plants and progressing plans for a new greenfield plant. This is a change from February 2026, when management saw no major capacity investment for two to three years. The new Lucknow plant takes bus body capacity towards 20,000 a year from roughly 12,000.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Lucknow plant inaugurated around early 2026; greenfield plan first mentioned in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 capex of INR1,000 crores to INR1,200 crores for the whole company; bus body building capacity of 20,000 numbers per year.",
+     "market": null
+    },
+    "numbers_note": "No location, size, cost or date is given for the greenfield plant. The FY27 capex figure is for the whole company, not this project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity or cost for the greenfield plant; only the bus body capacity increase from about 12,000 to 20,000 a year is stated.",
+    "earnings_effect": "Not stated; debottlenecking is described as needing limited capex.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we operated at close to 90% capacity utilization."
+     },
+     {
+      "doc": "T1",
+      "quote": "In parallel, we are also progressing our plans for a greenfield manufacturing facility to support the next phase of growth."
+     },
+     {
+      "doc": "T4",
+      "quote": "With the inauguration of the new Lucknow plant and continued ramp-up of our other bus plants, we shall soon reach bus body building capacity of 20,000 numbers per year."
+     }
+    ],
+    "watch": "The greenfield plant is still only a plan, and at 90% utilisation capacity could limit growth before it arrives."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-25",
+    "what": "Order for 715 vehicles (AVTR 3120 haulage trucks, BOSS 1615 trucks and Oyster staff buses); 300 already delivered at the time of announcement.",
+    "customer": "VRL Logistics",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F029",
+    "quote": "Ashok Leyland and VRL Logistics Deepen Decades-Long Partnership with an order for 715 Vehicles"
+   },
+   {
+    "date": null,
+    "what": "Order for 650 electric buses won by subsidiary Switch Mobility India, reported on the August 2026 call.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Our EV subsidiary, Switch Mobility India, recently bagged an order of 650 electric buses."
+   },
+   {
+    "date": null,
+    "what": "First truck contract for subsidiary OHM: over 200 trucks for cement distribution under the mobility-as-a-service model, reported on the November 2026 call.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "OHM has also received an order of deploying over 200 trucks for cement distribution on fixed routes under e-MaaS model."
+   },
+   {
+    "date": null,
+    "what": "First export orders for Switch electric buses, including 45 buses for Bhutan, reported on the February 2026 call.",
+    "customer": "Bhutan (buyer not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "Switch has now also started exports with the first batch of vehicles supplied to Mauritius and one order of 45 buses obtained from Bhutan."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1500,
+   "as_of": "May 2026 (defence business only; the company states no overall order book; Switch separately had about 2,800 e-buses on order at September 2026)",
+   "doc": "T3",
+   "quote": "So it is already above INR1,500 crores, which are the orders in our hand, which are due for execution and supply."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-03",
+    "kind": "acquisition",
+    "with": "NDL Ventures Limited",
+    "what": "The tribunal sanctioned the merger of finance subsidiary Hinduja Leyland Finance into listed NDL Ventures, with 1 April 2026 as the appointed date; management expects completion within Q4 FY27. HLF's auditors have flagged discrepancies in loan balances between systems, the impact is not yet ascertainable, and an independent review is being set up.",
+    "opens": "A stock market listing for the finance business, which should let it raise its own growth capital.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The NCLT order related to merger of Hinduja Leyland Finance with NDL Ventures was received on 6th of November 2026."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "PT Pindad of Indonesia",
+    "what": "MOU for joint development of electric buses and defence vehicles for Indonesia, reported on the February 2026 call.",
+    "opens": "Entry into Indonesia and the wider ASEAN market.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Quite recently, Ashok Leyland signed an MOU with PT Pindad of Indonesia, a state-owned entity in the defense sector for joint development of electric buses and defense vehicles for the Indonesian market."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "TVS Group",
+    "what": "Distribution tie-up for the National Capital Region with 13 outlets planned, reported on the February 2026 call.",
+    "opens": "Stronger sales and service presence in North India, where market share is below the national average.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "For example, now we have tied up with the TVS Group for our distribution in the NCR area."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "NTPC",
+    "what": "Hydrogen buses put on the road with NTPC, mentioned on the November 2026 call.",
+    "opens": "Early operating experience in hydrogen vehicles, which management sees as a longer-term technology.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We also have some buses that we have put in on the road in partnership with NTPC."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "CALB",
+    "what": "A battery partnership referred to by an analyst on the May 2026 call; management replied only about the battery pack plant and gave no terms.",
+    "opens": "Battery technology for the pack plant, as far as the documents indicate; details are not stated.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "And team, earlier in September, we had talked about the CALB partnership, right, on the battery ecosystem."
+   },
+   {
+    "date": "2026-03-20",
+    "kind": "acquisition",
+    "with": "Optare Plc, UK (existing subsidiary)",
+    "what": "Equity investment approved to repay the UK electric bus subsidiary's loans; a further GBP 25 million was approved in August 2026.",
+    "opens": "Nothing new; it removes debt and interest cost at the UK subsidiary.",
+    "value_cr": 375,
+    "doc": "F020",
+    "quote": "approved investment for a sum not exceeding GBP 30 million (approximately to ₹375 Crs.) in Optare"
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "acquisition",
+    "with": "Hinduja Housing Finance Limited (step-down subsidiary)",
+    "what": "Board approval to buy shares of the housing finance arm from Hinduja Leyland Finance; in November 2026 management said the investment had not yet been made.",
+    "opens": "A separate direct holding of about 8% in the housing finance business alongside the holding in NDL Ventures.",
+    "value_cr": 500,
+    "doc": "F045",
+    "quote": "Investments up to a sum not exceeding ₹500 Crore (Rupees Five Hundred Crores) in equity"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The GST rate cut on commercial vehicles from 28% to 18% in September 2025 lowered truck prices by about 10% and set off a fleet replacement cycle.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "The GST reset provided the much-needed trigger for fresh CV replacement cycle to kick in."
+   },
+   {
+    "condition": "Industry volumes are growing very fast, and management now expects double-digit, possibly mid-teen, M&HCV industry growth for FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The domestic M&HCV industry recorded volume growth of 39% year-on-year during the quarter, while the domestic LCV industry grew by 24%."
+   },
+   {
+    "condition": "Sharp inflation in steel, natural rubber, fuel, freight and conversion costs is squeezing margins; management expects Q3 FY27 to be another bad quarter for inflation.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Material cost as a percentage of revenue increased to 74.9% compared with 71.5% in Q1 of this year, an increase of 340 basis points quarter-on-quarter."
+   },
+   {
+    "condition": "The company is raising prices in tranches of about 1% to 1.5% a quarter and has announced a further increase across its range from January 2027; this recovers only part of the cost inflation so far.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So in Q3 also, we are trying to take about 100 to 150 basis points of price increase."
+   },
+   {
+    "condition": "The West Asia crisis disrupted shipping and the Ras Al Khaimah plant, cutting Gulf volumes; management says the plant is back to almost full capacity.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Coming to export environment, I should tell you that even in quarter two, we had a degrowth in our GCC volumes to the extent of about 20%."
+   }
+  ],
+  "summary": "The biggest new thing at Ashok Leyland is an industry condition rather than a product: the GST cut started a truck replacement cycle, and M&HCV industry volumes grew 39% in Q2 FY27, with the company's revenue up 39% to ₹13,364 crore. Its own new products are the HIPPO and TAURUS high-horsepower trucks, India's first air suspension multi-axle trucks and the Saathi light truck. They are winning market share (32.1% in M&HCV, up 120 basis points), but the documents give no revenue for any of them. Defence is the best-sized growth business at about ₹400 crore a quarter, up 66%, which is roughly 3% of sales. Switch electric buses (order book about 2,800) and OHM's bus-and-truck service fleet are scaling without disclosed revenue. The battery pack plant, at Rs. 400-500 crore, is genuinely new to the company but is captive and not due to produce until Q3 of next year. On earnings, the new trucks and non-truck businesses are said to carry better margins, yet standalone EBITDA margin fell to 10.1% from 12.1% a year earlier because material cost jumped to 74.9% of revenue; the 16% margin given above is consolidated and includes the finance business. Still unproven are whether price increases catch up with commodity costs, whether capacity at about 90% utilisation holds back growth, and the size of the loan-balance discrepancies flagged by the auditors of Hinduja Leyland Finance just as it merges into NDL Ventures.",
+  "nothing_new_because": null
+ }
+}

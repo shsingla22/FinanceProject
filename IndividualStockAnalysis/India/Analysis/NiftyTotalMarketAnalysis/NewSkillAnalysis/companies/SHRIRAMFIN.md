@@ -140,7 +140,7 @@ From the documents:
 - *call of 27 Oct 2026* — “This increase is mainly due to higher fuel and food prices, which rose amid West Asia war-driven supply disruption and delay in seasonal rains.”
 - *call of 27 Oct 2026* — “However, given current state of affair, the income may come down by 50% of what it is now.”
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

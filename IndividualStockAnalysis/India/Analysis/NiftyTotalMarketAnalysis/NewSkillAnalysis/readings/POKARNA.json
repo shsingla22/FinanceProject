@@ -1,0 +1,474 @@
+{
+ "symbol": "POKARNA",
+ "stamp": "dbb22b6cee467de70de67a6a4cad7a81",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:02:52",
+ "usage": {
+  "input": 89522,
+  "output": 8250,
+  "seconds": 71
+ },
+ "cost_usd": 1.046176,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 632.0,
+   "sales_prev_ttm_cr": 776.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 161.0,
+   "sales_growth_latest_quarter": 0.36440677966101687,
+   "opm_pct": 37.0,
+   "industry": "Granites & Marbles",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1130
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439555",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Pokarna Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439581",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106439604",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Cessation — Cessation of Mrs Jayshree as Non- Execut of the company w.e.f. December 23, 2025.",
+    "doc_id": "106475041",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Pokarna Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519720",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106519727",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106546753",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 29, 2026.",
+    "doc_id": "106603881",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106603916",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106603921",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106625467",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 28.05.2026",
+    "doc_id": "106645258",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Pokarna Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645302",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645319",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106675613",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Pokarna Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731272",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 07, 2026.",
+    "doc_id": "106731280",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation — Resignation of Mrs Pratima Khandu Gulankar as Company Secretary & Compliance Officer of the company w.e.f. August 07, 2026.",
+    "doc_id": "106731336",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Mr Om Jaiswal as Company Secretary & Compliance Officer of the company w.e.f. August 07, 2026.",
+    "doc_id": "106731351",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106731395",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753341",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106777689",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Pokarna Limited has submitted to the Exchange, the approved Un-audited Financial Results (Standalone and Consolidated) along with Limited Review Report of the Company for the second quarter and the half year ended on September 30, 2026 & Code of practices and procedures for fair Disclosure of UPSI.",
+    "doc_id": "106842264",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — : Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on Antidumping Duty Administrative Review by the U.S. Department of Commerce",
+    "doc_id": "106846916",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — change in the corporate office address of KFin Technologies Limited, the Registrar and Share Transfer Agent (RTA) of the Company.''.",
+    "doc_id": "106870272",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Pokarna quarries and processes natural granite and, through its wholly owned subsidiary Pokarna Engineered Stone Limited (PESL), makes engineered quartz surfaces under the Quantra brand, mainly for kitchen countertops and vanity tops. In FY 2025-26 consolidated revenue was ₹571.62 crore, of which quartz was ₹549 crore (about 96%) and granite ₹23 crore (about 4%). The annual report says a significant portion of exports goes to the United States. Revenue fell 38.54% in FY 2025-26, which management attributes mainly to high US tariffs; the reported figures show the latest quarter (to Sep 2026) at ₹161 crore, up 36.4% on a year earlier.",
+  "new": [
+   {
+    "name": "KREOS premium quartz line (Breton Kreos technology)",
+    "kind": "product",
+    "what": "PESL is rolling out a new premium, design-led quartz product line made on Breton's Kreos technology, described alongside Chromia as producing ultra-thin and high-definition engineered quartz slabs. The annual report says the products have been commercialised and were well received by customers, and that KREOS should begin contributing to sales in FY 2026-27. It matters because it is the company's stated route to premium pricing in its core quartz business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercialisation continued during FY 2025-26; expected to begin contributing in FY 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to begin contributing during the current financial year with a range of design-led premium products",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, volume, capex or capacity figure for KREOS.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The annual report states only that KREOS is expected to begin contributing in FY 2026-27; it gives no revenue, capacity or target to set against trailing sales of ₹632 crore.",
+    "earnings_effect": "Management expects it to support margin improvement through product diversification and premiumisation; no figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Pokarna is also enhancing its premium product offerings through the rollout of the KREOS line, which is expected to begin contributing during the current financial year with a range of design-led premium products."
+     },
+     {
+      "doc": "R1",
+      "quote": "The successful commercialization of these innovative products has strengthened the Company’s competitive position and is expected to support margin improvement through product diversification and premiumization."
+     }
+    ],
+    "watch": "No sales figure has been disclosed, so the size of customer uptake and any margin benefit is unproven."
+   },
+   {
+    "name": "Chromia line (advanced design and printing on quartz)",
+    "kind": "technology",
+    "what": "Chromia is a second Breton technology that PESL is commercialising, giving it advanced design and printing capability for engineered quartz surfaces. The annual report expects initial contributions in FY 2026-27 and a fuller benefit over the medium term. It adds a design capability the company's earlier quartz lines did not have.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercialisation continued during FY 2025-26; initial contributions anticipated in FY 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "anticipated to commence initial contributions during the year",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, capex or capacity figure for Chromia.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The annual report speaks only of 'initial contributions' in FY 2026-27 and a medium-term benefit, with no figure to size it against trailing sales of ₹632 crore.",
+    "earnings_effect": "Grouped with KREOS as expected to support margin improvement through premiumisation; no figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Further, the Chromia line is anticipated to commence initial contributions during the year and is expected to further strengthen the Company’s advanced design and printing capabilities for engineered quartz surfaces over the medium term."
+     },
+     {
+      "doc": "R1",
+      "quote": "Leveraging Breton’s Kreos and Chromia technologies, we have introduced new products that have received an encouraging response and acceptance from customers."
+     }
+    ],
+    "watch": "Management itself describes the contribution as initial and medium term, so it may stay small for some time."
+   },
+   {
+    "name": "New Bretonstone quartz production line",
+    "kind": "capacity",
+    "what": "The company is adding a new Bretonstone production line to expand quartz manufacturing capacity, with commercial production expected during FY 2026-27. The documents do not state the size of the line or its cost. It is more capacity in the existing quartz business, being added after a year in which revenue fell 38.54%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under way in FY 2025-26; commercial production expected during FY 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commercial production expected to commence during FY 2026–27",
+     "market": null
+    },
+    "numbers_note": "No capacity, capex or revenue-potential figure is given in the part of the annual report provided; the financial statements were left out for length.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not state the new line's capacity or expected revenue, so it cannot be sized against trailing sales of ₹632 crore.",
+    "earnings_effect": "Not stated; the risk section notes that capital expenditure rising beyond revenue generation may adversely affect financial position and cash flows.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "It is progressing with the expansion of its quartz manufacturing capacity through the addition of a new Bretonstone production line, with commercial production expected to commence during FY 2026–27."
+     }
+    ],
+    "watch": "New capacity arrives while US demand is described as muted, so utilisation is unproven."
+   },
+   {
+    "name": "Diversification of quartz sales beyond the United States",
+    "kind": "geography",
+    "what": "The company is building sales outside the US to reduce its dependence on that market. It reports increasing contributions from the Czech Republic, Canada, France, Mexico and Russia, and says its push into Europe and the domestic market has shown encouraging results. It is also setting up an Experience Centre in Hyderabad for domestic brand visibility.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing; emphasised in the FY 2025-26 annual report after the US tariff measures",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue split by country is given in the part of the annual report provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents speak of 'increasing contributions' and 'encouraging results' from non-US markets but state no revenue or share figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company continues to focus on diversifying its geographic presence beyond the U.S. market, with increasing contributions from regions such as the Czech Republic, Canada, France, Mexico and Russia."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our efforts to expand into new geographies, particularly Europe and strengthen our domestic network have shown encouraging results."
+     }
+    ],
+    "watch": "The US remains the main export market by the company's own account, and no figure shows how far other markets offset it."
+   },
+   {
+    "name": "Low-silica quartz products",
+    "kind": "product",
+    "what": "In response to growing regulation of respirable crystalline silica exposure among countertop fabricators, PESL has developed low respirable crystalline silica products and is working on alternative formulations. This is a defensive step to keep its quartz saleable if regulators tighten rules on silica content. The documents do not say whether these products are being sold yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not dated; described in the FY 2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No sales, cost or launch figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, launch date or target for low-silica products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Has proactively developed low respirable crystalline silica products to address evolving industry standards and safety requirements."
+     },
+     {
+      "doc": "R1",
+      "quote": "Furthermore, PESL is proactively working on developing alternative formulations for its products to reduce the crystalline silica content."
+     }
+    ],
+    "watch": "Commercial launch, customer acceptance and cost of the reformulated products are not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Breton SpA, Italy",
+    "what": "Pokarna uses Breton's Kreos and Chromia technologies, in addition to its long-standing Bretonstone technology, to make new premium quartz products. The documents do not date the arrangement or state its value.",
+    "opens": "Premium ultra-thin and high-definition engineered quartz slabs, and advanced design and printing capability.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Leveraging Breton’s Kreos and Chromia technologies, we have introduced new products that have received an encouraging response and acceptance from customers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "High US tariffs on imports cut demand in the company's largest export market; FY 2025-26 consolidated revenue fell 38.54% and profit after tax fell 57%.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The decline in performance was primarily attributable to weaker demand conditions in both our granite and engineered stone businesses, driven largely by the impact of high tariffs imposed by the United States authorities"
+   },
+   {
+    "condition": "US anti-dumping duty on PESL's quartz stays at 0%: the 2024-25 review was preliminarily determined at 0% (F022), and the 2025-26 review was rescinded after the petitioners withdrew.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F024",
+    "quote": "This development provides greater regulatory certainty for export operations of our subsidiary company to the U.S. market."
+   },
+   {
+    "condition": "Regulators in several countries are tightening rules on respirable crystalline silica exposure in quartz countertop fabrication, which may force compliance spending and product changes.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In response to this concern, several international regulatory bodies have taken proactive steps by issuing safety alerts and implementing new regulations to safeguard the well-being of workers in this sector."
+   },
+   {
+    "condition": "Exotic granite and quartzite from Brazil, together with few new granite quarries, is shifting the natural stone market away from the company's granite business.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The availability of exotic granite and quartzite from Brazil, coupled with limited development of new granite quarries, has also led to a gradual shift in market dynamics."
+   },
+   {
+    "condition": "Quartz remains the preferred interior surface while granite moves toward exterior use, which favours the company's dominant quartz segment.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "With evolving global trends, granite is increasingly being used in exterior applications, while quartz continues to remain the preferred choice across interior applications."
+   }
+  ],
+  "summary": "No call transcripts or presentations were supplied, so this rests on the FY 2025-26 annual report and exchange filings. Nothing at Pokarna is a new business: the new items are extensions of its existing quartz operation, namely the KREOS premium line and Chromia printing technology from Breton, a new Bretonstone production line due in FY 2026-27, low-silica products, and a sales push beyond the US into Europe, Canada, Mexico, Russia and India. The documents give no revenue, capex, capacity or target figure for any of them, so their potential share of sales cannot be sized; management says only that KREOS and Chromia should start contributing in FY 2026-27 and support margins through premiumisation. The larger force on the numbers is external: US tariffs cut FY 2025-26 revenue 38.54% to ₹571.62 crore, while the US anti-dumping duty on PESL stays at 0%. The reported figures show the latest quarter's sales up 36.4% year on year at a 37% operating margin, but the documents do not explain that recovery or tie it to the new products. Separately, the company has received a ₹33.40 crore (₹3339.58 lakh) demand from Andhra Pradesh mining authorities over a granite quarry, which it is contesting, and a GST show cause notice. A cut-to-size business is only being explored, with no step taken.",
+  "nothing_new_because": null
+ }
+}

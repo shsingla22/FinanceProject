@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Auto Components & Equipments): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -134,7 +134,7 @@ From the documents:
 - *call of 21 Jul 2026* — “Regarding the stress in MSME, yes, it was there -- it is there and it's going to be there because the MSME are depending on mainly on our economy.”
 - *call of 21 Jul 2026* — “The FCNR we have already done 106 million up till now and we have not done any leveraging up till now, but we are in talk and we'll be going forward with that.”
 
-**Across the industry** (Public Sector Bank): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Public Sector Bank): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

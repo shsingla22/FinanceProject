@@ -198,7 +198,7 @@ From the documents:
 - *call of 25 May 2026* — “Our proactive approach positions our partners to comply seamlessly as this important regulation takes effect, starting in Jan 2027 for new commercial vehicle models and extend into all commercial vehicles by October 2027.”
 - *call of 11 Nov 2026* — “In light of the draft notification released for Phase 3 BS-VII implementation 2029 for passenger cars and 2031 for commercial vehicles, alongside draft 215 test procedures, Bosch has initiated early platform and powertrain architecture consultations with OEMs across all segments.”
 
-**Across the industry** (Auto Components & Equipments): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

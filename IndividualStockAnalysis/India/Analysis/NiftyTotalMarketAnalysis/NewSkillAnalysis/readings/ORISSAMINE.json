@@ -1,0 +1,419 @@
+{
+ "symbol": "ORISSAMINE",
+ "stamp": "2fbf9538ea0608ab1b5b78e2928d5907",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:01:40",
+ "usage": {
+  "input": 100475,
+  "output": 8785,
+  "seconds": 74
+ },
+ "cost_usd": 1.1552,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 103.39,
+   "sales_prev_ttm_cr": 70.10000000000001,
+   "sales_ttm_to": "Jun 2026",
+   "sales_latest_quarter_cr": 28.65,
+   "sales_growth_latest_quarter": 0.4790913784202373,
+   "opm_pct": 31.48,
+   "industry": "Industrial Minerals",
+   "broad_industry": "Minerals & Mining",
+   "market_value_rank": 1133
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466013",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Board meeting held on December 19, 2025.",
+    "doc_id": "106472753",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — OUTCOME OF THE BOARD MEETING",
+    "doc_id": "106472913",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106477587",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Appointment of Chairman'.",
+    "doc_id": "106518646",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530751",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — The Orissa Minerals Development Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530760",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — ''.",
+    "doc_id": "106531562",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Appointment of Managing Director'.",
+    "doc_id": "106560416",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106603801",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106623463",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Appointment of Non Executive Chairman'.",
+    "doc_id": "106641749",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Appointment of LIC Nominee Director'.",
+    "doc_id": "106690504",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Appointment of Independent Director'.",
+    "doc_id": "106702098",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — The Orissa Minerals Development Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106710367",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106713635",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106719641",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106740975",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106774236",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Financial Results for the quarter ended 30.06.2026",
+    "doc_id": "106783165",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106787133",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803975",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806674",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817585",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817598",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 03, 2026.",
+    "doc_id": "106842238",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — ''.",
+    "doc_id": "106851453",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Orissa Minerals Development Company is a government-owned iron ore miner in Keonjhar, Odisha, and a step-down subsidiary of Rashtriya Ispat Nigam Limited (RINL) through Eastern Investments Limited. Its only working mine is Bagiaburu, which restarted in December 2023 and dispatched about 2.04 lakh tonnes in FY 2025-26; iron ore is 100% of turnover and most customers are steel manufacturers. Sales were ₹94.10 crore in FY 2025-26 (₹64.62 crore the year before), with a loss before tax of ₹5.40 crore and negative net worth of ₹54.63 crore. Its two larger leases, Belkundi and Bhadrasahi, are not yet operating.",
+  "new": [
+   {
+    "name": "Belkundi iron and manganese ore mine: environment clearance for 1.8 MTPA iron ore and 0.3 MTPA manganese ore",
+    "kind": "capacity",
+    "what": "The Ministry of Environment granted environment clearance on 12.08.2026 for the Belkundi mine, which has been shut for over ten years. The cleared capacity is 1.8 million tonnes a year of iron ore and 0.3 million tonnes of manganese ore, against 0.36 million tonnes a year at Bagiaburu, the only mine now producing. Before mining can start, the company still needs forest clearance over the full 695.907 ha, execution of the lease deed for 2006-2026, and a 20-year lease extension beyond 15.08.2026. A mine developer and operator (MDO) contract is referred to, but no counterparty or terms are given.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Environment clearance recommended by the appraisal committee on 17.07.2026 and granted on 12.08.2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The annual report says mining at Belkundi is expected to resume in FY 2026-27, subject to the Government of Odisha extending the lease for 16.08.2026 to 15.08.2046.",
+     "market": null
+    },
+    "numbers_note": "No revenue, capex or volume plan is stated for Belkundi. RINL has sanctioned an inter-corporate loan of ₹284.55 crore for bringing Belkundi and Bhadrasahi into operation, of which ₹2.40 crore was drawn in FY 2025-26; this is funding for statutory dues, not a stated capex figure. Manganese ore currently contributes nothing to turnover.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The cleared capacity of 1.8 MTPA iron ore plus 0.3 MTPA manganese ore is roughly five to six times Bagiaburu's 0.36 MTPA, which produced about ₹94 crore of sales in FY 2025-26. The documents give no revenue figure, so the band rests on this capacity comparison alone and only applies if the mine actually starts.",
+    "earnings_effect": "Not stated. The documents give no margin for Belkundi; the company made a loss before tax of ₹5.40 crore in FY 2025-26 and paid ₹19.34 crore of interest, mainly on RINL trade advances.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "with restriction of mining in an area of 920.6 ha for production capacity of 1.8 MTPA Iron Ore and 0.3 MTPA Manganese Ore"
+     },
+     {
+      "doc": "R1",
+      "quote": "Extension of mining lease validity for further 20 years (from 16.08.2026 to 15.08.2046) will be considered after execution of lease deed for the previous 20 years period."
+     },
+     {
+      "doc": "R1",
+      "quote": "The loan has been obtained exclusively for the operationalisation of the Belkundi and Bhadrasahi Iron & Manganese Ore Mines, particularly towards meeting statutory dues and other related obligations necessary for commencement of mining operations."
+     }
+    ],
+    "watch": "The Belkundi lease expired on 15.08.2026 and its extension, the full forest clearance and the lease deed are all still pending, so there is no certainty on when or whether mining starts."
+   },
+   {
+    "name": "Bagiaburu iron ore mine: restarted December 2023 and now the whole of sales",
+    "kind": "capacity",
+    "what": "Bagiaburu is the one mine the company has brought back into production after more than a decade of stoppage. It started in December 2023 with a capacity of 0.36 million tonnes a year and dispatched about 2.04 lakh tonnes in FY 2025-26. It is the source of all current sales.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "December 2023",
+    "numbers": {
+     "revenue_cr": 94.1,
+     "revenue_period": "FY 2025-26",
+     "share_of_sales_pct": 100,
+     "growth_pct": 45.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue from operations was ₹9,409.85 lakh in FY 2025-26 against ₹6,461.59 lakh in FY 2024-25; the 45.6% growth is calculated from these two stated figures. The 100% share is inferred from Bagiaburu being the only operating mine and iron ore being 100% of turnover.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Bagiaburu is already the whole of sales (₹94.10 crore in FY 2025-26). Dispatch of 2.04 lakh tonnes against a 0.36 MTPA run-of-mine capacity leaves limited room to grow from this mine alone.",
+    "earnings_effect": "The loss before tax narrowed to ₹5.40 crore from ₹48.63 crore as sales rose, but the company is still loss-making. The documents do not give a margin for the mine itself.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Mining operation in Bagiaburu mines started in December’2023 with production capacity @ 0.36 MTPA (ROM) in the mine lease area of 21.52 Ha. located at Village Uliburu, Tehsil Barbil, District Keonjhar, Odisha."
+     },
+     {
+      "doc": "R1",
+      "quote": "Dispatch from Bagiaburu mines was 2,03,895.720 MT during FY 2025-26."
+     }
+    ],
+    "watch": "The mine is small and capped at 0.36 MTPA, so further growth depends on iron ore prices or on the other two mines starting."
+   },
+   {
+    "name": "Bhadrasahi iron and manganese ore mine: forest clearance extended, environment clearance not yet applied for in full",
+    "kind": "capacity",
+    "what": "The Odisha government extended the forest clearance for Bhadrasahi to 30.09.2030 on 28.04.2026, matching the lease period. The mine has an approved mining plan, but it still needs environment clearance, and before that a Terms of Reference, which the company is only now seeking. An earlier Terms of Reference expired on 31.03.2025 after a public hearing was postponed.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Forest clearance extension granted 28.04.2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capacity, revenue or capex figure is stated for Bhadrasahi in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no production capacity, volume or revenue for Bhadrasahi, and the lease runs only to 30.09.2030 with environment clearance still several steps away.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "the approval of the State Government has been accorded for extension of validity of the approval granted under the Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980 upto 30.09.2030 i.e. co-terminus with the extended mining lease period."
+     },
+     {
+      "doc": "R1",
+      "quote": "Prior to grant of EC, grant of Terms of Reference (ToR) is required. OMDC is in the process of grant of ToR."
+     }
+    ],
+    "watch": "The environment clearance process has to restart from the Terms of Reference stage and the lease expires in September 2030, leaving a short window."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "On 29.07.2026 the Supreme Court revised its earlier Vanashakti ruling, which had led to the Belkundi clearance proposal being delisted in May 2025. Clearances granted under the 'violation category' route now remain valid and pending applications can proceed, which allowed Belkundi's clearance two weeks later.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F017",
+    "quote": "ECs granted to project proponents under the 2017 Notification and the 2021 OM till date shall remain valid, unless otherwise challenged on merits."
+   },
+   {
+    "condition": "The Belkundi mining lease ran only to 15.08.2026 and its extension is still with the state government, alongside a pending forest clearance for the full forest area.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Extension of mining lease for Belkundi beyond 15.08.2026 is pending with Govt. of Odisha."
+   },
+   {
+    "condition": "Large legal claims and penalty demands hang over the company, including an arbitration claim raised to ₹3,782 crore and ₹2,029.51 crore of compensation on the BPMEL leases carried as a contingent liability.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "EIML has amended its claim by enhancing its prayer for damages to Rs.3,782Crs and has adduced evidence of its 1st witness."
+   },
+   {
+    "condition": "The Supreme Court dismissed the company's appeals in the Jai Balaji arbitration in May 2026, and the resulting provision pushed net worth further negative; review petitions are filed but not yet listed.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The decline in net worth is primarily attributable to the provision recognised during FY 2025-26 in respect of the judicial award."
+   },
+   {
+    "condition": "The three BPMEL leases the company once operated (Thakurani, Dalki, Kolha-Roida) are lost: the Supreme Court upheld the rejection of renewal and dismissed the review petitions in May 2025.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "It is clarified by the Supreme Court that applications filed for renewal of Thakurani and Dalki leases will be treated as rejected or dismissed."
+   }
+  ],
+  "summary": "Nothing here is a new business; what is new is regulatory progress towards reopening the company's own long-shut mines. The main event is the environment clearance granted on 12.08.2026 for the Belkundi mine at 1.8 MTPA of iron ore and 0.3 MTPA of manganese ore, about five to six times the 0.36 MTPA capacity of Bagiaburu, the only mine now producing. Bagiaburu, restarted in December 2023, is the whole of today's sales: ₹94 crore in FY 2025-26, up about 46%, and ₹103 crore over the last four quarters. If Belkundi starts, it could be well over a quarter of sales, but the documents give no revenue, margin or capex figure for it; the only number is a ₹284.55 crore loan sanctioned by parent RINL, of which ₹2.40 crore is drawn. Belkundi still needs a full forest clearance, a lease deed and a lease extension beyond 15.08.2026, and Bhadrasahi is further behind, with environment clearance not yet at the Terms of Reference stage. The company remains loss-making with negative net worth of ₹54.63 crore and faces very large legal claims and contingent liabilities. No call transcripts, presentations, orders or partnerships were in the documents, so this rests on the annual report and exchange filings only.",
+  "nothing_new_because": null
+ }
+}

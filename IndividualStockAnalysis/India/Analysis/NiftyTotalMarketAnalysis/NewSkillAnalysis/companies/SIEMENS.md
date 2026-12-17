@@ -188,7 +188,7 @@ From the documents:
 - *call of 30 Nov 2026* — “we do not see a slowing down of the data center market.”
 - *call of 30 Nov 2026* — “while this has a limited direct impact on our business, it will, however, create an expanded market for us”
 
-**Across the industry** (Heavy Electrical Equipment): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

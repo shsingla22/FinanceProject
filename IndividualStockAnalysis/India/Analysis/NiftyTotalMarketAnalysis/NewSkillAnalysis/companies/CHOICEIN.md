@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Holding Company): of the 3 other companies read, 33% have a condition working for them that is at least moderate.
+**Across the industry** (Holding Company): of the 4 other companies read, 25% have a condition working for them that is at least moderate.
 
 ## Management
 
@@ -54,11 +54,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | — | not read |
 | 1b. A new management | 25 | a new chief financial officer |
-| 1c. New industry conditions | 67 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **46** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 50 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **36** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **20** | 30% of the rating |
-| **Rating** | **31 — D** |  |
+| **Rating** | **26 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Civil Construction): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (Civil Construction): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
 
 ## Management
 

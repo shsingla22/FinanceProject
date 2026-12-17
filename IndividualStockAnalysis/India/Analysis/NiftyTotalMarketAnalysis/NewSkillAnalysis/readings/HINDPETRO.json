@@ -1,0 +1,810 @@
+{
+ "symbol": "HINDPETRO",
+ "stamp": "a330c58914f3c6d11a2cdca7b1dee15c",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:01:55",
+ "usage": {
+  "input": 24977,
+  "output": 9139,
+  "seconds": 75
+ },
+ "cost_usd": 0.565376,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 505081.0,
+   "sales_prev_ttm_cr": 431922.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 134407.0,
+   "sales_growth_latest_quarter": 0.33266240977234873,
+   "opm_pct": 7.0,
+   "industry": "Refineries & Marketing",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 148
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106831144",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714996",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629770",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509590",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106825369",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106707014",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106447611",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'A copy of communication dated November 28, 2025 sent to shareholders requesting them to claim the Unclaimed Dividend(s) before the due date for transfer of dividend(s) / shares to IEPF Authority is enclosed'.",
+    "doc_id": "106457116",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106465288",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — Commissioning of Residue Upgradation Facility with World s first LC-Max Unit at HPCL Visakh Refinery",
+    "doc_id": "106486886",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — HPCL and ADNOC Gas signs Sale Purchase Agreement for supply of LNG on long term basis",
+    "doc_id": "106501332",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106502724",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Hindustan Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503696",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Unaudited Financial Results of the Company for the Quarter / Period Ended December 31, 2025\".",
+    "doc_id": "106503741",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Unaudited Financial Results for the Quarter / Period ended December 31, 2025 - Investor Handout'.",
+    "doc_id": "106503748",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "News Verification — The Exchange has sought clarification from Hindustan Petroleum Corporation Limited with respect to recent news item captioned HPCL, Castrol India team up to develop re-refined base oil ecosystem in India.. The response from the Company is awaited.",
+    "doc_id": "106509519",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "News Verification — The Exchange has sought clarification from Hindustan Petroleum Corporation Limited with respect to recent news item captioned HPCL seeks Venezuelan crude to boost heavy oil runs.. The response from the Company is awaited.",
+    "doc_id": "106509510",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "News Verification — The Exchange has sought clarification from Hindustan Petroleum Corporation Limited with respect to recent news item captioned HPCL, Castrol India team up to develop re-refined base oil ecosystem in India.. The response from the Company is attached.",
+    "doc_id": "106509850",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "News Verification — The Exchange has sought clarification from Hindustan Petroleum Corporation Limited with respect to recent news item captioned HPCL seeks Venezuelan crude to boost heavy oil runs.. The response from the Company is attached.",
+    "doc_id": "106510695",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — HPCL and Oil India Limited enter into Strategic Memorandum of Understanding at India Energy Week 2026 to develop Compressed Bio-Gas project",
+    "doc_id": "106511494",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — HPCL and Thermax collaboration for Clean and New Energy Technologies",
+    "doc_id": "106512939",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"HPCL and IGX sign MoU to enhance access to HPCL s LNG Terminal at Chhara, Gujarat Goa\".",
+    "doc_id": "106513091",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"HPCL Partners with Maraal Aerospace to Power India s Next-Generation Clean-Energy UAV Platforms during IEW 2026 at Goa\".",
+    "doc_id": "106513127",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106515025",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Retirement — Changes in Senior Management",
+    "doc_id": "106547591",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106554051",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106557818",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106564124",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572756",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106593160",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106595290",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106598313",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — ''.",
+    "doc_id": "106600514",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106606761",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106609213",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Hindustan Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620062",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106620090",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Audited Financial Results for the Financial Year ended March 31, 2026\".",
+    "doc_id": "106620099",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106650590",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106650645",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Appointment — Appointment of Shri K Vinod as Chief Financial Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106650654",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106650721",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106662154",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Intimation to the Stock Exchanges regarding HRRL Refinery'.",
+    "doc_id": "106666737",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'A copy of communication dated June 18, 2026 sent to shareholders requesting them to claim the Unclaimed Dividend(s) before the due date for transfer of Dividend(s)/ Shares to IEPF Authority'.",
+    "doc_id": "106667193",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106671224",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106672044",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106688626",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'KYC Intimation to Physical Shareholders (FY 2026-2027)'.",
+    "doc_id": "106700602",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Hindustan Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706686",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106706776",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106706796",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Business Responsibility and Sustainability Reporting",
+    "doc_id": "106719865",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106720497",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'A copy of the Letter dispatched to the shareholders whose email IDs are not registered with the Registrar and Share Transfer Agent(s) of the Company/Depository Participants.'.",
+    "doc_id": "106724341",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106747505",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106763690",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106774346",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106777736",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784587",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106794214",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106796133",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106804306",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Hindustan Petroleum Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824996",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106825067",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Unaudited Financial Results for the Quarter and Half Year ended September 30, 2026\".",
+    "doc_id": "106825076",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875609",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hindustan Petroleum Corporation Limited is a Government of India enterprise that refines crude oil at its Mumbai and Visakh refineries and markets petroleum products across India. In FY26 it reported its highest-ever refinery throughput of 26.04 MMT and marketing sales volume of 51.45 MMT, so it sells roughly twice what it refines. Sales of the last four quarters were ₹505,081 crore, with a 7% operating margin in the latest quarter. The documents supplied give no segment split of sales; the call transcripts and presentations filed are covering letters with web links only, so everything here rests on the exchange filings.",
+  "new": [
+   {
+    "name": "HPCL Rajasthan Refinery (HRRL) – greenfield refinery cum petrochemical complex",
+    "kind": "capacity",
+    "what": "HRRL is a greenfield integrated refinery and petrochemical complex in which HPCL holds 74% and which the filings describe as a joint venture company. After a fire in the crude unit on 20 April 2026 delayed start-up, the crude unit was restarted in June 2026, product sales began, and commercial operations were declared on 22 June 2026. It matters because it is a whole new refinery with a petrochemical intensity of 26%, which gives the group a petrochemical output the filings do not show it having elsewhere.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial operations declared on 22 June 2026; first product sales (LPG, petcoke) reported on 18 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 79459,
+     "target": "Refinery to progressively ramp up production to optimal capacity utilization; no volume or revenue target is stated.",
+     "market": null
+    },
+    "numbers_note": "₹79,459 crore is the revised total project cost of HRRL (up from ₹43,129 crore); HPCL's own equity investment is ₹19,600 crore for its 74% stake. The documents supplied do not state HRRL's refining capacity or any revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filings give the project cost (₹79,459 crore) but no capacity, throughput or revenue for HRRL, and they call it a joint venture company, so it is not clear how much of its sales would appear in HPCL's ₹505,081 crore of sales. Nothing in the documents allows a share to be worked out.",
+    "earnings_effect": "Not stated. The filings say only that the fire's financial impact was prima facie not expected to be material; the project cost nearly doubled, which raises the capital the returns must cover.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "HRRL is a greenfield integrated refinery cum petrochemical complex with high Nelson Complexity Index of 17 and petrochemical intensity of 26%."
+     },
+     {
+      "doc": "F040",
+      "quote": "HRRL has declared to the Lead Banker, State Bank of India (SBI), that the Project has achieved the Actual Date of Commencement of Commercial Operations on 22nd June’ 2026."
+     },
+     {
+      "doc": "F024",
+      "quote": "has advised approval for the revision of HRRL project cost from Rs. 43,129 Crore to Rs. 79,459 Crore and HPCL equity investment of Rs. 19,600 Crore to maintain its equity stake of 74%."
+     }
+    ],
+    "watch": "The refinery has only just started and had a fire during commissioning, so stable operation at full utilisation and a return on a cost that rose from ₹43,129 crore to ₹79,459 crore are both unproven."
+   },
+   {
+    "name": "Residue Upgradation Facility (LC-Max) at Visakh Refinery",
+    "kind": "capacity",
+    "what": "HPCL commissioned a 3.55 MMTPA Residue Upgradation Facility at its 15 MMTPA Visakh Refinery, which it describes as using the world's first LC-Max unit. The unit converts about 93% of bottom oils into higher-value products and lets the refinery raise distillate yield by up to 10% and process heavier or opportunity crudes. The company says this narrows the gap between the diesel it sells and the diesel it refines, reducing outside purchases.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioning announced on 3 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Capability of enhancing distillate yield by up to 10% (from recent pre-capacity expansion levels); Nelson Complexity Index of Visakh Refinery improves to 11.6.",
+     "market": null
+    },
+    "numbers_note": "No cost, revenue or margin figure for the facility is given in the documents supplied.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The facility upgrades 3.55 MMTPA of residue into higher-value products at an existing refinery, so it changes the product mix and margin more than total sales. The documents give no revenue or margin figure to size it against ₹505,081 crore of sales.",
+    "earnings_effect": "The company says the Gross Refining Margins of the Visakh Refinery are set to increase substantially through a better product slate, heavier crude flexibility and higher realisation per barrel; no figure is given.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "With a capacity of 3.55 MMTPA, RUF employs advanced LC-Max based residue hydrocracking technology to achieve about 93% conversion of bottom oils into high-value products."
+     },
+     {
+      "doc": "F004",
+      "quote": "Visakh Refinery will now have the capability of enhancing its distillate yield by up to 10% (from recent pre-capacity expansion levels)."
+     },
+     {
+      "doc": "F004",
+      "quote": "With the commissioning of RUF, the Nelson Complexity Index of Visakh Refinery improves to 11.6, positioning it among India’s most advanced deep-conversion Refineries."
+     }
+    ],
+    "watch": "It is a first-of-its-kind unit, and the documents supplied do not report its actual utilisation or the margin uplift achieved since commissioning."
+   },
+   {
+    "name": "LNG business – Chhara terminal and 10-year ADNOC Gas supply",
+    "kind": "business_line",
+    "what": "HPCL has a 5 million tonne per annum LNG storage and regasification terminal at Chhara, Gujarat. In January 2026 it signed a 10-year agreement to buy LNG from a subsidiary of ADNOC Gas, and an MoU with IGX to widen access to the terminal. The gas is meant for its own refineries, its city gas network and outside customers in fertiliser, power and petrochemicals, which takes the company into gas supply alongside liquid fuels.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Sale Purchase Agreement announced on 19 January 2026; IGX MoU on 30 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filings give the terminal's capacity (5 million tonnes per annum) and the contract term (10 years) but not the contracted volume, price, value or any revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing figure is the terminal's 5 million tonne per annum capacity. The contracted volume and price are not stated, and part of the gas is for the company's own refineries, so a share of sales cannot be worked out.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "Under the terms of this SPA, HPCL will receive LNG at it's 5 Million Tonne per annum LNG Storage and Regasification Terminal at Chhara, Gujarat."
+     },
+     {
+      "doc": "F005",
+      "quote": "The supplies under this agreement will support the requirements of it's own Refineries, City Gas Distribution (CGD) network and Gas demand across key sectors like Fertilizers, Power, Petrochemicals and other Industries, thus meeting the nations growing and evolving energy needs."
+     },
+     {
+      "doc": "F016",
+      "quote": "HPCL and IGX sign MoU to enhance access to HPCL’s LNG Terminal at Chhara, Gujarat"
+     }
+    ],
+    "watch": "The documents do not say how much of the terminal is being used, how much LNG is contracted or at what price, so the commercial return is unproven."
+   },
+   {
+    "name": "In-house clean-energy technologies offered to others (HP RAMP biogas, HP AEM electrolysers)",
+    "kind": "technology",
+    "what": "HPCL signed MoUs at India Energy Week 2026 to put its own technologies to work outside the company. Oil India will build a compressed bio-gas plant using HPCL's HP RAMP technology, and Thermax will jointly develop and commercialise HP AEM electrolysers, CO₂ capture and bio-pyrolysis oil processing. It also announced a partnership with Maraal Aerospace on clean-energy UAV platforms. These are early agreements with no stated value.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoUs signed at India Energy Week 2026, announced 29–30 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value, revenue or investment figure is given for any of these MoUs.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or capacity figure for these technologies. They are memoranda of understanding only, set against sales of ₹505,081 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "As part of the collaboration, OIL will implement a CBG plant using HPCL’s indigenously developed HP RAMP technology."
+     },
+     {
+      "doc": "F015",
+      "quote": "The collaboration will focus on the joint development and commercialization of emerging technologies, including HP AEM Electrolyzers, CO₂ capture solutions, and bio-pyrolysis oil processing."
+     }
+    ],
+    "watch": "These are MoUs with no commercial terms, plants or sales reported, and may never become a visible part of a company this size."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-19",
+    "kind": "partnership",
+    "with": "Abu Dhabi Gas Liquefaction Company (ALNG), a subsidiary of ADNOC Gas, UAE",
+    "what": "A 10-year Sale Purchase Agreement under which HPCL buys LNG, delivered to its Chhara terminal in Gujarat.",
+    "opens": "Long-term LNG supply for its own refineries, its city gas network and industrial gas customers.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "Under the terms of this SPA, HPCL will receive LNG at it's 5 Million Tonne per annum LNG Storage and Regasification Terminal at Chhara, Gujarat."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "mou",
+    "with": "IGX",
+    "what": "An MoU to enhance access to HPCL's LNG terminal at Chhara, Gujarat; the filing gives only the press release title.",
+    "opens": "Wider access to, and potentially more use of, the Chhara LNG terminal.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "HPCL and IGX sign MoU to enhance access to HPCL’s LNG Terminal at Chhara, Gujarat"
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "mou",
+    "with": "Oil India Limited",
+    "what": "An MoU under which Oil India will build a compressed bio-gas plant using HPCL's HP RAMP technology, with HPCL supplying the technology.",
+    "opens": "A first outside use of HPCL's in-house waste-to-biogas technology.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "As part of the collaboration, OIL will implement a CBG plant using HPCL’s indigenously developed HP RAMP technology."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "mou",
+    "with": "Thermax Limited",
+    "what": "An MoU for joint development and commercialisation of clean and new energy technologies.",
+    "opens": "An engineering partner to commercialise HPCL's electrolyser, CO₂ capture and bio-pyrolysis oil technologies.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "The collaboration will focus on the joint development and commercialization of emerging technologies, including HP AEM Electrolyzers, CO₂ capture solutions, and bio-pyrolysis oil processing."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "partnership",
+    "with": "Maraal Aerospace",
+    "what": "A partnership on clean-energy UAV platforms, announced at India Energy Week 2026; the filing gives only the press release title.",
+    "opens": "A possible new use for HPCL's clean-energy offerings in unmanned aerial vehicles.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "HPCL Partners with Maraal Aerospace to Power India’s Next-Generation Clean-Energy UAV Platforms during IEW 2026 at Goa"
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "partnership",
+    "with": "Castrol India",
+    "what": "A reported tie-up to develop a re-refined base oil ecosystem in India. This is known only from a news caption on which the exchange sought clarification; the company's reply is not reproduced in the documents supplied.",
+    "opens": "Re-refined base oil for lubricants, if the company's reply confirms the report.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "HPCL, Castrol India team up to develop re-refined base oil ecosystem in India."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "During what the company calls the ongoing West Asia crisis, its gross refining margin rose to US$ 32.15 per barrel in Q2 FY27 from US$ 8.80 a year earlier (US$ 23.80 against US$ 3.08 in Q1 FY27).",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F060",
+    "quote": "Q2 FY27: US$ 32.15 per barrel (US$ 8.80 per barrel in Q2 FY26)"
+   },
+   {
+    "condition": "Despite record refining margins, the company reported a standalone net loss of ₹11,526 crore in Q1 FY27 and attributed the quarter to the West Asia crisis; the filings supplied do not explain what caused the loss. It returned to a ₹3,483 crore standalone profit in Q2 FY27, leaving a half-year loss of ₹8,044 crore.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F046",
+    "quote": "The performance reflects the impact of the ongoing West Asia crisis and also HPCL’s resilient performance on refining and marketing even in these challenging times."
+   }
+  ],
+  "summary": "What is new at HPCL is mostly new capacity in its existing trade rather than a new business. The 74%-held Rajasthan refinery and petrochemical complex began commercial operations on 22 June 2026 after its project cost was revised to ₹79,459 crore, and the Visakh residue upgradation unit was commissioned in January 2026 to lift distillate yield by up to 10%. The company is also building an LNG business around its 5 million tonne per annum Chhara terminal with a 10-year ADNOC Gas supply contract, and has signed early MoUs to commercialise its own biogas and electrolyser technologies. None of these has a revenue figure in the documents, so their share of the ₹505,081 crore of sales cannot be sized; the Rajasthan refinery is described as a joint venture company, so its sales may not appear in HPCL's sales at all. The biggest force on earnings right now is the West Asia crisis: gross refining margin reached US$ 32.15 per barrel in Q2 FY27, yet the company lost ₹11,526 crore standalone in Q1 FY27 before a ₹3,483 crore profit in Q2. Still unproven are the Rajasthan refinery's ramp-up after a commissioning fire, the actual margin gain at Visakh, and the use and economics of the LNG terminal. The call transcripts and presentations supplied contain only links, so management's commentary and guidance could not be read.",
+  "nothing_new_because": null
+ }
+}

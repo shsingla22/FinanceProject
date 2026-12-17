@@ -1,0 +1,686 @@
+{
+ "symbol": "ESAFSFB",
+ "stamp": "d4eebf1f1673b664d92967e9869d9dff",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:57:40",
+ "usage": {
+  "input": 114439,
+  "output": 10035,
+  "seconds": 87
+ },
+ "cost_usd": 1.316912,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4162.0,
+   "sales_prev_ttm_cr": 3488.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1175.0,
+   "sales_growth_latest_quarter": 0.4329268292682926,
+   "opm_pct": 0.0,
+   "industry": "Other Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 1147
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844256",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106730362",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614915",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525027",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448891",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834081",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719311",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 11, 2025.",
+    "doc_id": "106437350",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — ESAF Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437363",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — the Unaudited Standalone Financial Results for the quarter and half year ended September 30, 2025",
+    "doc_id": "106437417",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106437454",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release on the financial results for the quarter and half year ended September 30, 2025. \".",
+    "doc_id": "106438300",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Certificate confirming interest payment as per Regulation 57 of SEBI LODR Regulations, 2015.'.",
+    "doc_id": "106444829",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — Intimation on the upgrading of ESG Rating to ''CareEdge- ESG 1'' by CareEdge ESG Ratings",
+    "doc_id": "106446235",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — Receipt of Communication from Promoter Company Regarding Revised Scheme of Arrangement.",
+    "doc_id": "106453249",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — outcome of the Board meeting held on December 12, 2025.",
+    "doc_id": "106467137",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106467153",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Receipt of Communication from Reserve Bank of India regarding the Revised Scheme of Arrangement submitted by the Promoter Company of the Bank",
+    "doc_id": "106472807",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — sale of NPA and Technically written off loans to Asset Reconstruction Company (ARC)",
+    "doc_id": "106481648",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — reconstitution of Sub-Committees of the Board.",
+    "doc_id": "106486779",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Key Business Updates for the quarter ended December 31, 2025",
+    "doc_id": "106487558",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — ESAF Small Finance Bank Limited has submitted to the Exchange, the Unaudited Standalone Financial Results for the Quarter and Nine Months ended December 31, 2025.",
+    "doc_id": "106513238",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Press Release on the Unaudited Standalone Financial Results for the Quarter and Nine Months ended December 31, 2025. \".",
+    "doc_id": "106513872",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 27, 2026.",
+    "doc_id": "106546785",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106546812",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576276",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — Key Business Updates for the quarter ended March 31, 2026",
+    "doc_id": "106579744",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — ESAF Small Finance Bank Limited has submitted to the Exchange, the Audited Standalone Financial Results for the Quarter and Financial Year ended March 31, 2026.",
+    "doc_id": "106605723",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 30, 2026.",
+    "doc_id": "106605879",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106605905",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106605950",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Press Release on the Audited Standalone Financial Results of the Bank for the Quarter and Financial Year ended March 31, 2026. \".",
+    "doc_id": "106606533",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 04, 2026.",
+    "doc_id": "106654748",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106654759",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106654784",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Total Business of the Bank Crossing Rs. 50000 Crore.",
+    "doc_id": "106661636",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106665595",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Key Business Updates for the Quarter ended June 30, 2026.",
+    "doc_id": "106684011",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Intimation of the date of the 10th Annual General Meeting of the Bank'.",
+    "doc_id": "106693820",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Intimation of the Book Closure for Annual General Meeting of ESAF Small Finance Bank Limited'.",
+    "doc_id": "106703760",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106703791",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106705626",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — ESAF Small Finance Bank Limited has submitted to the Exchange, the Unaudited Standalone Financial Results for the Quarter ended June 30, 2026.",
+    "doc_id": "106718877",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release on the Financial Results for the Quarter ended June 30, 2026. \".",
+    "doc_id": "106719532",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106745713",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106752291",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 23, 2026.",
+    "doc_id": "106789534",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Key Business Updates for the Quarter ended September 30, 2026.",
+    "doc_id": "106805798",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — upgrading of ESG Score by CareEdge ESG Ratings.",
+    "doc_id": "106805950",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Upgradation of Core Banking System of the Bank.",
+    "doc_id": "106820142",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — Successful completion of migration to the new Core Banking System.",
+    "doc_id": "106827878",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — ESAF Small Finance Bank Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106834014",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release on the financial results for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106834934",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — Receipt of Communication from ESAF Financial Holdings Private Limited (EFHPL), the Promoter Company of the Bank, on NCLT Sanction of the Revised Scheme of Arrangement.",
+    "doc_id": "106867707",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ESAF is a small finance bank that lends mainly to rural and semi-urban households and funds itself with retail deposits; its sales are interest income of ₹1,175 crore in the September 2026 quarter. Gross advances were ₹23,934 crore at 30 September 2026: MARG secured loans (MSME, agri, retail and gold) ₹13,938 crore (58%), Emerging Household loans ₹7,740 crore (32%), legacy microfinance group loans ₹1,704 crore (about 7%) and corporate loans ₹551 crore (about 2%). Deposits were ₹28,466 crore, 89% retail and 71% from Kerala. It has 831 banking outlets across 24 states and 2 union territories.",
+  "new": [
+   {
+    "name": "Emerging Household (EH) loan segment",
+    "kind": "business_line",
+    "what": "EH is a loan book for individuals, small entrepreneurs and farmer interest groups who have moved beyond group microfinance, with household income of ₹3 lakh to ₹15 lakh and loans up to ₹10 lakh. The bank is moving eligible group-loan borrowers into it, so the legacy microfinance book fell 65% year on year while EH more than doubled. It matters because it is the bank's highest-yielding large book (22.6%) and management calls it the next catalyst for growth.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Called a 'renewed focus' on the Q1 FY27 call (August 2026); the presentations show the book at ₹2,577 crore in June 2025, ₹6,421 crore in March 2026 and ₹7,740 crore in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 134,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Over time, we expect emerging households to become one of the largest customer franchises within the bank.",
+     "market": null
+    },
+    "numbers_note": "The documents give the loan book (₹7,740 crore, 32% of gross advances, yield 22.6%), not interest income from it. The 134% growth is on the loan book and partly reflects reclassification and migration from group microfinance loans; the presentation says segments are 'based on internal classifications and are realigned as per the bank strategy'. Individual loans are ₹6,834 crore of the EH book.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A ₹7,740 crore book at the stated 22.6% yield implies roughly ₹1,750 crore of annual interest (my arithmetic, not a stated figure), about 40% of trailing sales of ₹4,162 crore. The book is already 32% of advances and is still growing.",
+    "earnings_effect": "Its yield of 22.6% is above the bank's 17.5% yield on advances, and management says the portfolio quality is good and improves overall asset quality. EH gross NPA was ₹72 crore in September 2026. The documents do not give a separate credit cost for it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This segment has grown 134% Y-o-Y and 5% quarter-on-quarter, while contributing 32% of total gross advances."
+     },
+     {
+      "doc": "T1",
+      "quote": "Rather than forfeiting customer relations, we are progressing eligible borrowers to individual and secured lending relationships under the Emerging Household portfolio."
+     },
+     {
+      "doc": "T2",
+      "quote": "Over time, we expect emerging households to become one of the largest customer franchises within the bank."
+     }
+    ],
+    "watch": "Most of the book is unsecured individual loans to former microfinance borrowers, largely relabelled from the group-loan book, so it has not been through a credit cycle and growth already slowed to 5% in the latest quarter."
+   },
+   {
+    "name": "MARG secured lending, led by gold loans",
+    "kind": "business_line",
+    "what": "MARG is the bank's secured book of MSME, agri, retail and gold loans, built deliberately to replace unsecured microfinance. It rose from 22% of advances in March 2024 to 58% in September 2026, and the gold loan book alone crossed ₹10,000 crore this quarter. It is not new to the bank, but it has only recently become the largest part of the business.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The MARG book was ₹4,055 crore (22% of advances) in March 2024; the MARG strategy was named on the Q3 FY26 call in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 38,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We remain on track to achieve our stated target of 70% secured assets by March 2027.",
+     "market": null
+    },
+    "numbers_note": "Figures are loan book, not revenue: MARG ₹13,938 crore, of which gold ₹10,456 crore, retail ₹2,326 crore, agri ₹749 crore and MSME ₹407 crore. Secured loans were 64% of advances in September 2026. Management said in August 2026 that gold would stay at 40% to 45% of the book. The latest call gives secured growth as 35% in one place and 32% in another; the presentation says 32%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A ₹13,938 crore book at the stated 13.9% yield implies roughly ₹1,940 crore of annual interest (my arithmetic), about 45% of trailing sales of ₹4,162 crore. Loan growth guidance is 22% to 25%, with MARG growing faster than the total.",
+    "earnings_effect": "The yield of 13.9% is below the bank's 17.5% average, but MARG gross NPA is 0.3% and management credits the secured mix for lower slippages and credit cost. Net interest margin still rose to 8.2% and return on assets to 1.5% annualised in the September 2026 quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Q2 FY27, at Rs. 13,938 crores, the MARG portfolio has grown by 38% Y-o-Y and constitutes 58% of the total portfolio."
+     },
+     {
+      "doc": "T1",
+      "quote": "This quarter, a major constituent of MARG, i.e. the Gold Loan portfolio, crossed Rs. 10,000 crores in gross advance to reach Rs. 10,456 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "We remain on track to achieve our stated target of 70% secured assets by March 2027."
+     }
+    ],
+    "watch": "Three-quarters of MARG is gold loans, mostly bullet repayment; early-stage overdue gold loans jumped to about ₹990 crore (SMA-0) and ₹200 crore (SMA-1) after gold prices fell, and book loan-to-value rose from 72% to 76%."
+   },
+   {
+    "name": "ESAF 2.0 StratoNeXt: new core banking system (Oracle FLEXCUBE)",
+    "kind": "technology",
+    "what": "The bank replaced its core banking system with Oracle FLEXCUBE, along with new business applications, loan origination systems and a new data centre. It went live on 26 October 2026 after a weekend migration. Management says it will let the bank launch secured retail products faster and improve automation and controls, with benefits arriving progressively as the platform stabilises.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Went live on 26 October 2026; discussed as a programme on calls since at least February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we aim to maintain cost-to-income ratio of around 60% for the year",
+     "market": null
+    },
+    "numbers_note": "Management declined to give the amount spent on the programme on the October 2026 call and said it would share it later.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an enabling platform, not a revenue line; the documents give no revenue or cost-saving figure for it.",
+    "earnings_effect": "It is a near-term cost: capitalisation starts now and adds expense in the second half of FY27, which is why cost-to-income guidance is about 60% against 58% achieved. Management also said the migration took attention away from lending, so loan growth slowed to 3% quarter on quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am pleased to share that ESAF Small Finance Bank successfully went live with StratoNeXt project on 26th October 2026, marking a major milestone in our technology transformation journey."
+     },
+     {
+      "doc": "T1",
+      "quote": "Because, as we were explaining, the StratoNeXt expenditure capitalization will happen now. So, for the next half year, there will be some additional expenditures on account of that."
+     }
+    ],
+    "watch": "The system was only days old at the time of the call, the stabilisation period is unproven, and neither the spend nor any payback has been disclosed."
+   },
+   {
+    "name": "Foreign exchange (Authorised Dealer Category 1) licence and bank credit card",
+    "kind": "product",
+    "what": "The presentation's timeline lists, in its 2024–2025 entries, the start of foreign exchange operations under an Authorised Dealer Category 1 licence and the launch of a bank credit card. Neither is discussed on any of the five calls and no figures are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Listed under the 2024–2025 entries of the 'Journey So Far' slide.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for either product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Operationalisation of Authorised Dealer Category 1 Licence (Foreign Exchange operations)"
+     },
+     {
+      "doc": "P1",
+      "quote": "Launch of Bank Credit Card"
+     }
+    ],
+    "watch": "With no numbers and no mention on the calls, there is nothing to show either product is material."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-26",
+    "kind": "technology_tie_up",
+    "with": "Oracle (FLEXCUBE core banking system)",
+    "what": "Migration of the bank's core banking system to Oracle FLEXCUBE with upgraded business applications and infrastructure.",
+    "opens": "A scalable platform that management says will support faster launch of secured retail products, more automation and stronger controls.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The implementation involved migrating to Oracle FLEXCUBE as our core banking system, alongside the deployment of upgraded business applications and a modernized technology infrastructure."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Kerala Institute of Local Administration (KILA)",
+    "what": "An MoU to explore joint work on financial literacy, capacity building for local governments and rural development.",
+    "opens": "Community and financial-inclusion programmes; no commercial value is stated.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "ESAF Small Finance Bank and Kerala Institute of Local Administration (KILA) have signed an MoU to explore collaborative opportunities in Financial Literacy and Inclusion"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Asset quality in the microfinance sector has normalised after about two years of stress, sharply reducing the bank's slippages and credit cost.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Normalization of asset quality issues in the MFI sector and the change in portfolio mix has led to improvement in asset quality and lower slippage."
+   },
+   {
+    "condition": "The RBI raised the repo rate by 25 basis points and shifted to calibrated tightening; funding cost is expected to rise marginally in Q3 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Lower slippages, primarily on unsecured, will continue to support margins, but any further upward changes in policy rates may lead to higher interest expenses affecting the NIMs."
+   },
+   {
+    "condition": "Gold prices fell and swung in September and early October 2026, pushing up early-stage overdue gold loans.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, there is a spike in SMA-0 and SMA-1. This is primarily because of the gold price fluctuation in the market."
+   },
+   {
+    "condition": "Drought linked to El Nino in Maharashtra and Karnataka (about 15–16% of the portfolio); collections are not yet affected, but management expects an impact if it lasts the year.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But in Maharashtra, Karnataka, some of these markets, the drought situation is affecting a little bit."
+   },
+   {
+    "condition": "The insurance regulator has issued draft guidelines that could cut the bank's insurance distribution income, which was ₹124 crore in FY26 and ₹25 crore in the latest quarter.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes, for the current quarter, the insurance contribution is Rs. 25 crores. And the draft guideline only is now released."
+   }
+  ],
+  "summary": "ESAF has no wholly new business; what is new is the reshaping of its loan book away from group microfinance, plus a new core banking system. The Emerging Household segment has grown 134% in a year to ₹7,740 crore (32% of advances) at a 22.6% yield, and MARG secured loans have reached ₹13,938 crore (58% of advances), with gold loans alone at ₹10,456 crore. Legacy group microfinance is down to ₹1,704 crore. By my arithmetic from stated book sizes and yields, these two books already produce the bulk of interest income, so each can be well over 25% of sales three years out. Earnings have turned from a ₹116 crore loss in the September 2025 quarter to a ₹160 crore profit a year later, and management now guides to a 2% return on assets and about 2% credit cost for the whole of FY27 (previously 2% return on assets only by year-end), with 1.5% credit cost hoped for in FY28. The Oracle FLEXCUBE system went live on 26 October 2026; it raises costs in the second half (cost-to-income about 60%) and its spend is undisclosed. Still unproven are how the largely unsecured, partly relabelled Emerging Household book behaves in a downturn, whether about ₹1,190 crore of early-stage overdue gold loans clears as management expects, the effect of rate rises on an 8.2% margin, and the terms of a capital raise of about ₹1,000 crore that is under consideration but not decided.",
+  "nothing_new_because": null
+ }
+}

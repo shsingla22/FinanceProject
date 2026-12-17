@@ -144,7 +144,7 @@ From the documents:
 - *call of 23 Jul 2026* — “ECL is effective from 1st of April next year.”
 - *call of 23 Oct 2026* — “Given these measures, we do expect moderation in volumes.”
 
-**Across the industry** (Private Sector Bank): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -1,0 +1,1505 @@
+{
+ "symbol": "NAUKRI",
+ "stamp": "edffb075736dd72c0abc10fbdc7da710",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:00:13",
+ "usage": {
+  "input": 215596,
+  "output": 20651,
+  "seconds": 186
+ },
+ "cost_usd": 2.550808,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3473.0,
+   "sales_prev_ttm_cr": 3068.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 904.0,
+   "sales_growth_latest_quarter": 0.12298136645962732,
+   "opm_pct": 39.0,
+   "industry": "Internet & Catalogue Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 136
+  },
+  "left_out": [
+   "the end of P1 (it runs to 109,343 characters)",
+   "the end of P2 (it runs to 88,726 characters)",
+   "2 older presentations of the year",
+   "the letters of 6 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837439",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743807",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645283",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540316",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448809",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106831681",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734234",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106436435",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Info Edge (India) Limited has submitted to the Exchange, that the Board of Directors of the Company at their meeting held today i.e. on Wednesday, November 12, 2025, have, inter alia, considered and approved the unaudited Standalone & Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2025",
+    "doc_id": "106439094",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"InfoEdge: Q2 Revenue up 14%; Cash generation in the Recruitment business increased by 13% while cash losses continue to reduce in the non-recruitment portfolio\".",
+    "doc_id": "106439132",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106443883",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106450114",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106454996",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106458351",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106462643",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106465079",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — - Outcome of the Board Meeting - December 12, 2025 - Company Update on Investment in Startup Internet Services Ltd. and Agreement to Transfer entire stake held in Shopkirana E Trading Private Limited to Hiveloop E-Commerce Private Limited",
+    "doc_id": "106467025",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Acquisition — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106475197",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Diversification/Disinvestment — Agreement to transfer entire stake held in Agstack Technologies Private Limited through Startup Investments (Holding) Limited, a wholly-owned subsidiary of the Company to Akshamaala Solutions Private Limited along with investment by Startup Investments (Holding) Limited by way of primary infusion in Akshamaala Solutions Private Limited.",
+    "doc_id": "106486964",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Acquisition — Agreement to transfer entire stake held in Agstack Technologies Private Limited through Startup Investments (Holding) Limited, a wholly-owned subsidiary of the Company to Akshamaala Solutions Private Limited along with investment by Startup Investments (Holding) Limited by way of primary infusion in Akshamaala Solutions Private Limited.",
+    "doc_id": "106486965",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106488907",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Company Update for the Quarter and Nine months ended December 31, 2025'.",
+    "doc_id": "106490019",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Resignation — Resignation of Mr Arindam Kumar Bhattacharya as Independent Director of the company w.e.f. January 15, 2026.",
+    "doc_id": "106498126",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Reconstitution and Revision in Committee Composition",
+    "doc_id": "106498724",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Acquisition — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106500862",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Update Regarding Whistle-Blower Complaint in 99acres Business Vertical'.",
+    "doc_id": "106508472",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106510383",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106515010",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — Company Update on Investment in Redstart Labs (India) Limited.",
+    "doc_id": "106516113",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Info Edge (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533557",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"InfoEdge: Q3 Revenue up 14% YoY; Operating margins improve 300bps sequentially, Cash generation remains robust\".",
+    "doc_id": "106533578",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106538079",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Company Update on transfer of entire stake held in Agstack Technologies Private Limited by Startup Investments (Holding) Limited (SIHL), a wholly-owned subsidiary of the Company to Akshamaala Solutions Private Limited along with investment by SIHL by way of primary infusion in Unnati",
+    "doc_id": "106540090",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Acquisition — Outcome of the Board Meeting February 26, 2026 - Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106545377",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106548423",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106563130",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-22",
+    "title": "Change in Management — Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 for appointment of Senior Management Personnel.",
+    "doc_id": "106563272",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106563584",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106571174",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Diversification/Disinvestment — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106571178",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Resignation — Info Edge (India) Limited has informed the Exchange that Mr. Pawan Goyal, Whole-time Director and Chief Business Officer-Naukri, Key Managerial Personnel of the Company, has tendered his resignation as per his resignation letter dated March 31, 2026. Mr. Goyal will be relieved from his responsibilities effective close of business hours on May 31, 2026.",
+    "doc_id": "106577128",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106577146",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106579312",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106580453",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Company Update for the Quarter and Financial Year ended March 31, 2026'.",
+    "doc_id": "106584118",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - First motion Order dated April 7, 2026 passed by Hon ble National Company Law Tribunal, New Delhi Bench",
+    "doc_id": "106584126",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Change in Management — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106589409",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106592485",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106601237",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Management — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106602044",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106606796",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106618727",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106627134",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015- Appeal filed before Hon ble National Company Law Appellate Tribunal against the order dated April 07, 2026 passed by Hon ble National Company Law Tribunal, New Delhi",
+    "doc_id": "106629366",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Info Edge (India) Limited has submitted to the Exchange, that The Board of Directors of the Company at their meeting held today i.e. on Friday, May 22, 2026, have, inter alia, considered and approved the Audited Standalone & Consolidated Financial Results & Financial Statements for the Quarter and Year ended March 31, 2026, Date of AGM and Recommendation of Final Dividend for FY26",
+    "doc_id": "106635718",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"InfoEdge: Q4 Revenue up 17% YoY; Operating margins improve 639 bps YoY, Cash generation remains robust\".",
+    "doc_id": "106635759",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106650346",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106651549",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Updates — 'Disclosure regarding communication to physical shareholders of the Company pursuant to SEBI circular dated February 6, 2026 for furnishing of KYC details'.",
+    "doc_id": "106656719",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Appointment — Outcome of the Board Meeting - June 8, 2026 - Intimation pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106657838",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Appointment — Appointment of Mr Rajesh Magow as Non- Executive Independent Director of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106657839",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Press Release — a press release dated Jun 08, 2026, titled \"Info Edge appoints Ms. Radha Rajappa and Mr. Rajesh Magow as Independent Directors\".",
+    "doc_id": "106657847",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106657867",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Letter to shareholders'.",
+    "doc_id": "106669581",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106672109",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026.",
+    "doc_id": "106677987",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Mr. Himanshu Agarwal as Chief Financial Officer (Key Managerial Personnel), and Additional Director of the Company, to be designated as Whole-time Director and Chief Financial Officer of the Company",
+    "doc_id": "106678016",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Mr. Himanshu Agarwal as Chief Financial Officer (Key Managerial Personnel), and Additional Director of the Company, to be designated as Whole-time Director and Chief Financial Officer of the Company",
+    "doc_id": "106678020",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106678024",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Change in Management — appointment of Mr. Himanshu Agarwal as Chief Financial Officer (Key Managerial Personnel), and Additional Director of the Company, to be designated as Whole-time Director and Chief Financial Officer of the Company",
+    "doc_id": "106678029",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — intimation pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106678032",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Company Update on: (i) transfer of entire stake held in Shop Kirana E Trading Private Limited by Startup Investments (Holding) Limited, a wholly-owned subsidiary of the Company to Trustroot Internet Private Limited; and (ii) investment by way of primary infusion by SIHL in TIPL",
+    "doc_id": "106683765",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106685671",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"Naukri Scales AI-Powered Recruitment Solutions Across Enterprises and Jobseekers\".",
+    "doc_id": "106687006",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106688102",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Company Update for the Quarter ended June 30, 2026'.",
+    "doc_id": "106688428",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106704058",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015-Judgment passed by the Hon ble National Company Law Appellate Tribunal, Principal Bench New Delhi, in connection with the Scheme of Amalgamation",
+    "doc_id": "106713986",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106715125",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Update on Investment in Redstart Labs (India) Limited.",
+    "doc_id": "106718930",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106720095",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106720106",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106720196",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106721681",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Info Edge (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734213",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"InfoEdge: Q1FY27 Billings up 14.4% YoY; Operating PBT Grows 33.4%, Recruitment and 99acres Drive Broad-Based Growth\".",
+    "doc_id": "106734229",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Info Edge (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734714",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106744229",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Diversification/Disinvestment — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106759002",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106772205",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106772694",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106778839",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 14, 2026.",
+    "doc_id": "106779896",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Appointment — Appointment of Mr. Naresh Chand Gupta (DIN: 00172311) as an Additional Director to be designated as Non-Executive Independent Director",
+    "doc_id": "106779897",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Cessation — Cessation of Mr. Ambarish Raghuvanshi as Interim Chief Financial Officer..",
+    "doc_id": "106779898",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106779899",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Change in Management — appointment of Mr. Naresh Chand Gupta (DIN: 00172311) as an Additional Director to be designated as Non-Executive Independent Director and Cessation of Mr. Ambarish Raghuvanshi as Interim Chief Financial Officer and assuming of office by Mr. Himanshu Agarwal as Chief Financial Officer and Additional Director",
+    "doc_id": "106779900",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Press Release — a press release dated September 14, 2026, titled \"Info Edge (India) Ltd.: Leadership Update Appointment of Mr. Naresh Chand Gupta as Additional Director (Independent Category) and Mr. Himanshu Agarwal as Whole-time Director & Chief Financial Officer\".",
+    "doc_id": "106779901",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "General Updates — Intimation pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106779902",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106804976",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Company Update for the Quarter and Six Months ended September 30, 2026'.",
+    "doc_id": "106810560",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106815707",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106826035",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106826314",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Info Edge (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831660",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"InfoEdge: Q2FY27 Billings up 12.8% YoY; Operating PBT up 29.8%; 99acres Billings Growth Accelerates to 21.2%\".",
+    "doc_id": "106831677",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106831810",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106831815",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Intimation pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106831823",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106831944",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation — Intimation for transition of Mr. Hitesh Oberoi from MD & CEO (KMP) to Additional Director (Non-Executive Non-Independent Director - Promoter Category) and appointment/re-designation of Mr. Sanjeev Bikhchandani as Executive Vice Chairman, MD & Group CEO.",
+    "doc_id": "106831951",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Management — Intimation for transition of Mr. Hitesh Oberoi from MD & CEO (KMP) to Additional Director (Non-Executive Non-Independent Director - Promoter Category) and appointment/re-designation of Mr. Sanjeev Bikhchandani as Executive Vice Chairman, MD & Group CEO",
+    "doc_id": "106831957",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Appointment — Intimation for transition of Mr. Hitesh Oberoi from MD & CEO (KMP) to Additional Director (Non-Executive Non-Independent Director - Promoter Category) and appointment/re-designation of Mr. Sanjeev Bikhchandani as Executive Vice Chairman, MD & Group CEO",
+    "doc_id": "106831960",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Appointment — Intimation for transition of Mr. Hitesh Oberoi from MD & CEO (KMP) to Additional Director (Non-Executive Non-Independent Director - Promoter Category) and appointment/re-designation of Mr. Sanjeev Bikhchandani as Executive Vice Chairman, MD & Group CEO",
+    "doc_id": "106831963",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Hitesh Oberoi to transition from MD & CEO role after nearly 27 years; Sanjeev Bikhchandani to assume expanded executive leadership role.\".",
+    "doc_id": "106831967",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106832719",
+    "opened": false
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report",
+    "doc_id": "106839976",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Company Update on Naukri Jobspeak Report.",
+    "doc_id": "106875554",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106875705",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106875739",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Outcome of the Board Meeting - Intimation pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106876247",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — Company Update on completion of Divestment of the Company s stake held in Medcords Healthcare Solutions Private Limited through wholly owned subsidiary, Startup Investments (Holding) Limited.",
+    "doc_id": "106883839",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Info Edge runs online classifieds marketplaces in India: Naukri (recruitment, sold mainly to about 150,000 paying recruiter clients, plus paid services for jobseekers), 99acres (real estate listings for brokers, developers and owners), Jeevansathi and Aisle (matrimony and dating) and Shiksha (education listings). In FY26 standalone revenue was Rs.3,052 crore, of which recruitment was Rs.2,256 crore (about 74%), 99acres Rs.488 crore (about 16%), Shiksha Rs.170 crore and Jeevansathi Rs.138 crore; management says recruitment and 99acres together are around 90% of billings. Recruitment earns an operating margin near 59%, while the other businesses are at or near break-even. The company also holds a venture portfolio of about 135 companies with about Rs.5,000 crore invested, including listed stakes in Eternal and PB Fintech.",
+  "new": [
+   {
+    "name": "AI-Rex (agentic AI hiring product for recruiters)",
+    "kind": "product",
+    "what": "AI-Rex is an AI agent that takes a hiring mandate, searches the Naukri database, contacts and screens candidates and returns a shortlist. It is sold separately at a rate card of Rs.3,500 per mandate for companies and Rs.2,500 for consultants. After free trials to 4,000 and then 10,000 large clients, about 2,000 accounts are now paying to try it, and it was extended to recruitment consultants in Q2 FY27. It matters because it is the main driver of a new AI revenue line that reached about Rs.60 crore in Q2 FY27, and management hopes it lifts Naukri's share of each client's hiring.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Pilots in late 2025 (100+ clients by February 2026); paid sales began in Q1 FY27 (April-June 2026) and scaled up in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our goal for the next, I would say, maybe 24 months is going to be to drive penetration, to get as many customers to use AI-Rex as possible",
+     "market": "Management says AI-Rex could in theory be sold to 40,000 large accounts, perhaps 60,000-80,000 customers over time, and that 10,000-20,000 companies at Rs.2-3 lakh each is the arithmetic to do."
+    },
+    "numbers_note": "The documents give no separate revenue for AI-Rex. All AI-first products together (AI-Rex, Talent Pulse and AI jobseeker services) had Q2 FY27 revenue of about Rs.60 crore, which management annualises to about Rs.240 crore; that total overlaps with the Talent Pulse and Naukri 360 entries below.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's own sizing of 10,000-20,000 companies paying Rs.2-3 lakh each gives Rs.200-600 crore 'over time', against trailing sales of Rs.3,473 crore that are growing about 12-13% a year. The whole AI line is already about Rs.240 crore annualised, roughly 7% of trailing sales, but AI-Rex's own part is not disclosed.",
+    "earnings_effect": "Management calls the AI offerings very high gross margin with little incremental cost once built, and says clients who bought AI offerings paid on average at least 10-15% more. It is pricing for adoption rather than profit, is still investing heavily in AI, and says margins are not the focus now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AI-Rex is new. We got only a little revenue from AI-Rex in Q1, but it scaled up massively in Q2."
+     },
+     {
+      "doc": "T1",
+      "quote": "Right now, the number of accounts who are trying AI-Rex is 2,000."
+     },
+     {
+      "doc": "T1",
+      "quote": "Q2 revenue from AI-first products and services, products which could not have been possible to launch without AI, was around Rs.60 crores."
+     }
+    ],
+    "watch": "Most buyers are small trial purchases and no renewal cycle has been completed, so repeat demand is unproven; management also admits some cannibalisation of existing spend is possible."
+   },
+   {
+    "name": "Talent Pulse (AI salary and talent intelligence data product)",
+    "kind": "product",
+    "what": "Talent Pulse sells on-demand salary benchmarking and talent-planning reports built from Naukri's proprietary data on salaries, skills and talent. It is priced on consumption across base, premium and enterprise versions. Paying customers rose from over 600 in June 2026 to 750 by October 2026. Management says no one else has the data to offer it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched before FY26 (it had revenue in FY26); now being pushed to several thousand more customers.",
+    "numbers": {
+     "revenue_cr": 30,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Encouraged by the early traction, we are now scaling both AI-Rex and Talent Pulse to several thousand more customers over the next few quarters.",
+     "market": "If you can sell Talent Pulse to 8,000, 10,000 of them and get Rs.3-4 lakhs a year, that's a Rs.300-400 crores market opportunity."
+    },
+    "numbers_note": "FY26 revenue was stated as 'about Rs.30-35 crores'; the lower end is entered. It is also part of the Rs.240 crore annualised AI run rate.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Revenue of about Rs.30-35 crore in FY26 with 750 customers, against a management-stated opportunity of Rs.300-400 crore if 8,000-10,000 of its 40,000 larger clients buy. Even a third of that in three years would be about 2-3% of sales.",
+    "earnings_effect": "Described as part of the high-gross-margin AI and data offerings that raise revenue per client; no separate margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There are 750 companies now who use Talent Pulse."
+     },
+     {
+      "doc": "T3",
+      "quote": "We did about Rs.30-35 crores last year from our Talent Pulse offering."
+     },
+     {
+      "doc": "T1",
+      "quote": "If you can sell Talent Pulse to 8,000, 10,000 of them and get Rs.3-4 lakhs a year, that's a Rs.300-400 crores market opportunity."
+     }
+    ],
+    "watch": "The Rs.300-400 crore figure is a management thought experiment, not a target, and it needs a more than tenfold rise in customers."
+   },
+   {
+    "name": "Naukri 360 and AI-led paid services for jobseekers",
+    "kind": "product",
+    "what": "Naukri's paid jobseeker services were rebuilt as Naukri 360, a largely self-serve online offering with AI mock interviews, an AI resume maker and a jobseeker agent called Neo. Paid subscribers rose from 1.3% of monthly active users in January 2025 to 2.7% now. Billings growth moved from the historical 18-20% to 33-37% over the last three quarters, and the margin rose from 35-40% to 64%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The move to Naukri 360 and self-serve began around early 2025; growth stepped up from Q4 FY26.",
+    "numbers": {
+     "revenue_cr": 176,
+     "revenue_period": "FY26 (billings)",
+     "share_of_sales_pct": null,
+     "growth_pct": 37,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "If 10% of all jobseekers on Naukri start using paid services and they start paying us Rs.1,500 a year, I don't know, it's a large market."
+    },
+    "numbers_note": "The Rs.176 crore is FY26 billings, which investor relations put at 6-7% of the business; 37% is Q2 FY27 billings growth. The AI services within it are also counted in the Rs.240 crore annualised AI run rate.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 billings of Rs.176 crore are already about 5-6% of standalone revenue of Rs.3,052 crore and are growing 35-37% against about 13% for the company, so the share should rise. Paid penetration is 2.7% of active users and management talks of 10% as a possibility, without a timeline.",
+    "earnings_effect": "Margin-accretive: the operating PBT margin is 64%, above the 59% recruitment segment margin and up from 35-40% a year or so earlier, because the services are self-serve and delivered by AI.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Beyond B2B, our jobseeker business, Naukri 360, grew billings by 37%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The business operated at an operating PBT margin of 64%."
+     },
+     {
+      "doc": "T3",
+      "quote": "For FY26, it reported Rs. 176 crores in billings, a YOY growth of 19% with an operating profit of Rs.98 crores and a 57% operating profit margin."
+     }
+    ],
+    "watch": "The former interim CFO said part of the demand may be counter-cyclical, because a weak job market pushes jobseekers to pay, so growth could slow when hiring improves."
+   },
+   {
+    "name": "Job Hai (blue- and grey-collar hiring marketplace)",
+    "kind": "business_line",
+    "what": "Job Hai is a freemium hiring platform for the 'value' segment (jobs under about Rs.5 lakh a year) serving SMEs, enterprises hiring full-time and gig workers, and recruitment firms. It was built over several years, proved first in Delhi NCR, began charging about 18 months before August 2026, and is now being taken to 18 cities. It gives Naukri a customer class it did not serve.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built over the last few years; monetisation started around early 2025.",
+    "numbers": {
+     "revenue_cr": 15,
+     "revenue_period": "FY26 (billings)",
+     "share_of_sales_pct": null,
+     "growth_pct": 86,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "This year, we are targeting 100% growth in Job Hai.",
+     "market": "No rupee figure is given; management points to Kanzhun in China, which it says does $1.2 billion with 7 million businesses, and says reaching 20-30% of that size in five to ten years would be a big achievement."
+    },
+    "numbers_note": "The 86% is Q2 FY27 billings growth. FY26 billings were stated as 'close to Rs.15 crores'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Billings of about Rs.15 crore in FY26, targeted to double in FY27, and management says Rs.100 crore is possible in 'maybe two, three years'. That would be about 2% of sales at best, and management says it will not move the top line in the short term.",
+    "earnings_effect": "Loss-making: it burns about Rs.45 crore a year and takes about 2-3 percentage points off the Naukri margin. Management expects break-even at about Rs.100-125 crore of revenue, which may take a couple of years, with the burn not rising.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Job Hai billings last year were close to Rs.15 crores. This year, we are targeting 100% growth in Job Hai."
+     },
+     {
+      "doc": "T1",
+      "quote": "Job Hai burn is around Rs.45 crores a year right now."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our internal calculations show that we can break even at about Rs.100-125 crores of topline in Job Hai."
+     }
+    ],
+    "watch": "Management itself says this segment has low revenue per customer and high churn, and that it is a 5-10 year bet, with competitors Apna and WorkIndia on a similar model."
+   },
+   {
+    "name": "99acres new-projects push, including 99Shorts",
+    "kind": "product",
+    "what": "99acres now leads on traffic, with about half of time spent among the top three portals, and is trying to turn that into revenue from developers' new-project marketing, which today goes mostly to Meta and Google. Its main new tool is 99Shorts, an Instagram-style short-video feed of projects launched in NCR in FY26 and now being taken to more cities, alongside a rebuilt new-homes experience. 99acres as a whole has also moved from losses to near break-even and positive cash flow.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "99Shorts was rolled out in NCR in FY26; expansion to other cities is under way in FY27.",
+    "numbers": {
+     "revenue_cr": 240,
+     "revenue_period": "FY26 (new-home segment, approximate)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect 99acres to generate positive operating cash for FY27, with cash generation strengthening over time.",
+     "market": "New Projects remain a significant opportunity, which we estimate at about Rs.6,000 crores across digital and non-digital spend."
+    },
+    "numbers_note": "Management said it does 'only about maybe Rs.240, 250 crores' in the new-home segment; this is mostly existing revenue, and 99Shorts' own contribution is not disclosed. All of 99acres billed Rs.497 crore in FY26 and grew billings 21% in Q2 FY27. In May 2026 management said it should aim to at least double 99acres over three years.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "New homes are about half of 99acres' Rs.497 crore FY26 billings, i.e. about 7% of company sales today. If 99acres doubles in three years as management aims and new homes hold their share, the segment would be roughly Rs.500 crore, near 10% of sales, but the increment owed to 99Shorts cannot be sized.",
+    "earnings_effect": "Positive for group profit: 99acres' operating loss fell from Rs.23 crore in Q2 FY26 to under Rs.2 crore in Q2 FY27, and it generated Rs.22 crore of cash with marketing spend 13% lower. Management's medium-term aim is a 25-30% margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "New Projects remain a significant opportunity, which we estimate at about Rs.6,000 crores across digital and non-digital spend."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are also taking 99Shorts beyond NCR to more cities."
+     },
+     {
+      "doc": "T1",
+      "quote": "The responses we generate on the platform for new homes are growing 40-50% year on year. But we are still a tiny part of the market."
+     }
+    ],
+    "watch": "Management admits it does not do well with builders at launch time, where most of the marketing money is spent, and two-thirds of billings still come from brokers."
+   },
+   {
+    "name": "Coding Ninjas (upskilling courses, now wholly owned)",
+    "kind": "acquisition",
+    "what": "Info Edge bought the remaining 45.36% of Sunrise Mentors (Coding Ninjas) from its founders for about Rs.40 crore in the quarter to September 2026, making it a wholly owned subsidiary, and then put in about Rs.10 crore more. The plan is to sell its courses, including new one-month courses at Rs.5,000-7,000, directly to jobseekers on Naukri. This takes Naukri from job search into paid upskilling.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Already a subsidiary; full ownership approved on 6 July 2026 and completed in the September 2026 quarter.",
+    "numbers": {
+     "revenue_cr": 97.43,
+     "revenue_period": "FY26 (turnover of Sunrise Mentors)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 39.91,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Rs.39.91 crore is the price for the remaining 45.36% stake. Coding Ninjas was already consolidated as a subsidiary, so its turnover is not new to reported sales. The filing shows an FY26 loss of Rs.13.36 crore and negative net worth of Rs.34.98 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 turnover of Rs.97.43 crore is about 2.8% of trailing sales of Rs.3,473 crore. The documents give no growth target, so the band assumes it roughly holds or modestly raises that share once sold through Naukri.",
+    "earnings_effect": "Loss-making at present (FY26 loss of Rs.13.36 crore per the filing); management has not stated a margin path.",
+    "evidence": [
+     {
+      "doc": "F068",
+      "quote": "Upon completion of the said transaction, the Company shall hold 100% stake in CodingNinjas"
+     },
+     {
+      "doc": "T2",
+      "quote": "We are also excited about upskilling. We've completed our acquisition of Coding Ninjas just some time back."
+     }
+    ],
+    "watch": "Short courses sold on Naukri are described as early-stage experiments, and the business is loss-making with negative net worth."
+   },
+   {
+    "name": "Aisle and Arike (dating apps, now wholly owned)",
+    "kind": "business_line",
+    "what": "Aisle is a dating-for-marriage app acquired a few years ago; Arike is its Malayalam-language app. Info Edge bought the last 3.65% in November 2025 for Rs.5.5 crore and began reporting it with Jeevansathi as a matchmaking portfolio. It moved to a freemium model for women and is growing faster than the matrimony business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired a few years ago; 100% owned from November 2025.",
+    "numbers": {
+     "revenue_cr": 39,
+     "revenue_period": "FY26 (billings)",
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect Aisle to continue on a high-growth trajectory.",
+     "market": null
+    },
+    "numbers_note": "The 40% is Q2 FY27 billings growth.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Billings of Rs.39 crore in FY26 growing about 40% a year would be roughly Rs.100 crore in three years, about 2% of sales at most.",
+    "earnings_effect": "Small loss: an operating loss of Rs.3 crore in Q2 FY27, with the matchmaking segment as a whole near break-even.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Matchmaking billings grew 23% in Q2, with Jeevansathi up 18% and Aisle up 40%."
+     },
+     {
+      "doc": "T3",
+      "quote": "The Aisle business recorded Rs.39 crores in billings in FY26 with 30% YOY growth and reduced operating losses."
+     }
+    ],
+    "watch": "It is small and still loss-making, and management itself says matchmaking will never be as large as Naukri."
+   },
+   {
+    "name": "Shiksha pivot to student counselling with AI voice bots",
+    "kind": "business_line",
+    "what": "Shiksha's listings model depended on search traffic from Google, which AI answers have cut, so billings fell 27% in Q2 FY27. The company is rebuilding it around domestic counselling supported by AI voice bots, to deal with students directly, and is widening study-abroad coverage to the UK, UAE and continental Europe. This is a forced change of business model rather than a growth launch.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Counselling build-out discussed from February 2026; described as 'underway' in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our focus is on returning Shiksha to growth while keeping losses contained during the transition.",
+     "market": null
+    },
+    "numbers_note": "No figure is given for the counselling business. All of Shiksha billed Rs.164 crore in FY26, and H1 FY27 billings were down 24.5% to Rs.55.1 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or market size for counselling. All of Shiksha was about 5% of FY26 standalone revenue and is shrinking.",
+    "earnings_effect": "A drag for now: Shiksha was near break-even at operating level in Q2 FY27 with cash losses from operations of Rs.16 crore, and management speaks of containing losses during the transition.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are building domestic counselling, supported by AI voice bots, to create a direct relationship with students rather than depending on search."
+     },
+     {
+      "doc": "T1",
+      "quote": "Lastly, the Education segment. Shiksha's billings declined 27% and revenue declined 9%."
+     }
+    ],
+    "watch": "Management said in February 2026 that 'time will tell how this pans out', and billings have fallen faster since."
+   },
+   {
+    "name": "Premium hiring offerings (Naukri Top Tier, PremiumX)",
+    "kind": "product",
+    "what": "Naukri has launched Top Tier for senior jobseekers and PremiumX, a dedicated premium-candidate search for recruiters, alongside its iimjobs and Hirist sites. The aim is to gain share in hiring above about Rs.30 lakh a year, where LinkedIn is stronger. PremiumX and several other premium features are still given free, so this is a future pricing lever rather than revenue today.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Top Tier and PremiumX were launched during FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed. Premium jobseeker views on Naukri grew 25% year on year in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, pricing or target for these offerings; they say only that premium hiring is a small part of volume, growing 25-30%.",
+    "earnings_effect": "Not stated; management says only that revenue per hire is structurally higher in the premium segment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the premium segment, which includes Naukri Top Tier, PremiumX, iimjobs and Hirist, several capabilities are packaged at no extra cost today, leaving room for further monetization."
+     },
+     {
+      "doc": "T2",
+      "quote": "PremiumX tool is also free, for example, right now."
+     }
+    ],
+    "watch": "Nothing is charged for yet, and management concedes it is 'not the big daddy in premium', where LinkedIn leads."
+   },
+   {
+    "name": "AmbitionBox employer branding",
+    "kind": "product",
+    "what": "AmbitionBox is a company-reviews site acquired some years ago that Naukri now sells to employers as a social-listening and employer-branding service. Management calls it a new category it is creating, and counts it among the new offerings that produced about a third of recruitment growth in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired several years ago; branding revenue is recent.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says that if 3,000-4,000 companies use it at Rs.3-4 lakh a year, it would bring in Rs.100-200 crore."
+    },
+    "numbers_note": "No current revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management's illustration of Rs.100-200 crore 'over time' would be 2-4% of sales, but no current revenue, customer count or timing is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AmbitionBox, our social listening and employer branding platform, it's a new category we are creating."
+     }
+    ],
+    "watch": "Management notes companies were not spending on this before, so demand at scale is untested."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-06",
+    "kind": "acquisition",
+    "with": "Founders of Sunrise Mentors Private Limited (Coding Ninjas)",
+    "what": "Purchase of the remaining 45.36% of Coding Ninjas for about Rs.39.91 crore, making it wholly owned.",
+    "opens": "Full control of an upskilling-courses business to sell to jobseekers on Naukri.",
+    "value_cr": 39.91,
+    "doc": "F068",
+    "quote": "The Company shall enter into Share Purchase Agreement for acquisition of 74,741 (Seventy Four Thousand Seven Hundred and Forty One) equity shares of CodingNinjas at a price of Rs. 5340.23"
+   },
+   {
+    "date": "2025-11-14",
+    "kind": "acquisition",
+    "with": "Minority seller in Aisle Network Private Limited",
+    "what": "Jeevansathi Internet Services bought the last 3.65% of Aisle for Rs.5.50 crore.",
+    "opens": "Full ownership of the Aisle and Arike dating apps, now reported with Jeevansathi as a matchmaking portfolio.",
+    "value_cr": 5.5,
+    "doc": "F004",
+    "quote": "Aisle will become a step-down wholly-owned subsidiary of the Company on the basis of paid-up share capital of Aisle."
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "acquisition",
+    "with": "Trustroot Internet Private Limited (Udaan)",
+    "what": "The 26.14% stake in joint venture Shopkirana was swapped for preference shares in Udaan's parent valued at about US$32.97 million (about Rs.280 crore at an assumed Rs.85 per US$), plus a US$1.72 million primary investment. It completed in the June 2026 quarter.",
+    "opens": "Nothing operating; it converts a joint-venture holding into a small financial stake in a larger B2B commerce company.",
+    "value_cr": 280,
+    "doc": "F065",
+    "quote": "TIPL shall issue and allot to SIHL 1,04,868 (One Lakh Four Thousand Eight Hundred and Sixty Eight) preference shares of TIPL aggregating to 2.021% on fully converted and diluted basis"
+   },
+   {
+    "date": "2026-02-26",
+    "kind": "partnership",
+    "with": "B8 Fund I (scheme of B8 Trust, a Category II alternative investment fund)",
+    "what": "Commitment of up to Rs.250 crore to a new in-house venture fund.",
+    "opens": "A fresh pool of capital for start-up investing (management described the two new funds as growth-stage and deep-tech); it is a financial investment, not an operating business.",
+    "value_cr": 250,
+    "doc": "F027",
+    "quote": "commit contribution of up to Rs. 250 crore in aggregate, directly and/or through wholly owned subsidiaries"
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "partnership",
+    "with": "A88 Fund I (scheme of A88 Trust, a Category II alternative investment fund)",
+    "what": "Commitment of up to Rs.250 crore to a second new in-house venture fund.",
+    "opens": "More capital for start-up investing; a financial investment, not an operating business.",
+    "value_cr": 250,
+    "doc": "F032",
+    "quote": "Entering into a contribution agreement with A88 Fund I, a scheme launched by A88 Trust"
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "acquisition",
+    "with": "Unboxrobotics Labs Private Limited",
+    "what": "Follow-on investment of about Rs.46.81 crore through Redstart Labs in a robotics company where it already held about 5.49%.",
+    "opens": "Nothing operating; adds to the deep-tech venture portfolio.",
+    "value_cr": 46.81,
+    "doc": "F011",
+    "quote": "has agreed to invest an amount of about Rs. 46.81 Crores in Unboxrobotics Labs Private Limited."
+   },
+   {
+    "date": "2026-01-03",
+    "kind": "acquisition",
+    "with": "Akshamaala Solutions Private Limited (Unnati)",
+    "what": "The stake in agri-tech investee Gramophone was exchanged for 15.75% of Unnati, with a further primary investment taking the holding to 20.25%; Unnati became a joint venture.",
+    "opens": "Nothing operating; a reshuffle within the venture portfolio.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Agreement to transfer entire stake held in Agstack Technologies Private Limited through Startup Investments (Holding) Limited, a wholly-owned subsidiary of the Company to Akshamaala Solutions Private Limited"
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "acquisition",
+    "with": "Udyogtech Ventures Private Limited (Factrika)",
+    "what": "First-tranche investment of about Rs.8.90 crore for 18.58%, with a right to subscribe to a second tranche.",
+    "opens": "Nothing operating; a new early-stage venture holding.",
+    "value_cr": 8.9,
+    "doc": "F081",
+    "quote": "aggregating to 18.58% shareholding of Factrika on fully converted and diluted basis, for a total consideration of approx. Rs. 8.90 Crores"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Generative AI lets the company build and sell products it could not offer before (agentic sourcing, data products, AI interview preparation), on top of proprietary data and a large sales network.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "What AI has done is, it has opened up new market opportunities."
+   },
+   {
+    "condition": "AI answers in search engines have cut referral traffic to content sites, hitting Shiksha's lead delivery and billings.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "AI-driven changes in search behaviour have reduced the referral traffic Shiksha relied on, and this continues to affect delivery outcomes for clients."
+   },
+   {
+    "condition": "Competition in property portals has eased after rival Housing was sold to Aurum, which wants to break even, reducing pressure on 99acres to spend on marketing.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Housing, which was owned by REA earlier, has sold their business to Aurum, and Aurum has gone on record saying that they want to break even over the next four to five quarters."
+   },
+   {
+    "condition": "Mid-market and IT services hiring volumes remain weak, mostly replacement hiring, which also hurts recruitment-consultant clients.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "All said and done, IT companies are not hiring as many people as they were hiring earlier."
+   },
+   {
+    "condition": "Demand is shifting toward premium, higher-paid talent (AI and other new skills, manufacturing), where revenue per hire is higher.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In fact, premium jobseeker views on Naukri grew by 25% year on year in Q2."
+   }
+  ],
+  "summary": "The one new thing that already shows in the numbers is a set of AI-first products inside Naukri: the AI-Rex hiring agent for recruiters, the Talent Pulse data product and AI services for jobseekers. Together they earned about Rs.60 crore in Q2 FY27, which management annualises to about Rs.240 crore, a high single-digit share of recruitment revenue and roughly 7% of trailing sales of Rs.3,473 crore. Management's own illustrations (AI-Rex at 10,000-20,000 companies, Talent Pulse at 8,000-10,000, jobseeker paid penetration rising from 2.7%) would take these to a few hundred crore more, plausibly 10% or more of sales in three years, at high gross margins. The jobseeker business already earns a 64% margin against 59% for recruitment. Alongside this, 99acres has reached traffic leadership and near break-even with billings growth of 21%, helped by a weaker competitor, which lifts group profit even though its new-projects tool 99Shorts is still small. Job Hai, Aisle and Coding Ninjas are new but each is around 2% of sales or less on a three-year view, and Job Hai costs about Rs.45 crore a year. Still unproven: AI-Rex has not been through a renewal cycle, most buyers are small trials priced for adoption, and core mid-market hiring volumes are weak. Shiksha is shrinking, with a counselling pivot that has no numbers yet. The call also announced that the long-time CEO stepped down on 2 December 2026.",
+  "nothing_new_because": null
+ }
+}

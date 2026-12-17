@@ -1,0 +1,869 @@
+{
+ "symbol": "EXICOM",
+ "stamp": "cfa46e49a39db2772e399bbb1e2747a0",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:03:03",
+ "usage": {
+  "input": 113006,
+  "output": 22315,
+  "seconds": 197
+ },
+ "cost_usd": 1.796648,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1384.0,
+   "sales_prev_ttm_cr": 950.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 388.0,
+   "sales_growth_latest_quarter": 0.375886524822695,
+   "opm_pct": 0.5,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 1135
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106861987",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739202",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633745",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538177",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439340",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106856019",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734325",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025 to approve unaudited financial results (both on standalone and consolidated) of the Company for the 2nd quarter and half year ended September 30, 2025 of FY 2025-26 and other businesses.",
+    "doc_id": "106434816",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Exicom Tele-Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434834",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press Release on Unaudited Financial Results of Exicom Tele-Systems Limited for the second quarter and half year ended September 30, 2025\".",
+    "doc_id": "106434838",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — ''inter-se change in the shareholding among certain Promoters Group entities pursuant to approval of the Scheme of Amalgamation \"",
+    "doc_id": "106461009",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Product launch — Product launch \"Exicom One\"",
+    "doc_id": "106471193",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \" Exicom launches an integrated EV charging rollout solution to help CPOs and EV manufacturers scale their charging networks\".",
+    "doc_id": "106471200",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — (i) approval of proposed Material Related Party transactions subject to Shareholders' Approval (ii) Approval of Postal Ballot Notice.",
+    "doc_id": "106484088",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'approval by the board of directors of material subsidiary for conversion of securities.'.",
+    "doc_id": "106522341",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Exicom Tele-Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533600",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533616",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"\"Exicom Delivers a Steady Q3, Expands Order Book and Growth Runway for FY27\"\".",
+    "doc_id": "106533765",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106557883",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Exicom inaugurates Integrated Manufacturing Facility in Hyderabad, Telangana to scale EV Charging and Critical Power Solutions\".",
+    "doc_id": "106557884",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — ''Extension of timeline for utilization of unutilized IPO Proceeds up to September 30, 2026. \"",
+    "doc_id": "106569087",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Action(s) initiated or orders passed — favourable order passed by Court of the Joint Commissioner (Appeal), State Tax, Haldwani, Uttarakhand",
+    "doc_id": "106588159",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'dilution of stake and change in status of Exicom Power Solutions B.V., Netherlands from \"Wholly-owned Subsidiary\" to \"Subsidiary\" of the Company.'",
+    "doc_id": "106597098",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Exicom Tele-Systems Limited has submitted to the Exchange, the financial results ( both standalone and consolidated )for the fourth quarter and period ended March 31, 2026.",
+    "doc_id": "106629338",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Exicom Delivers its Strongest Quarter of FY26 as Both Businesses Return to Sharp Growth\".",
+    "doc_id": "106629368",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — submission of Key Performance Indicators for the financial year ended March 31, 2026",
+    "doc_id": "106629395",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Change in Management — resignation of Mr. Aman Sharma- Head of IT & Applications (Senior Management Personnel), effective from June 30, 2026.",
+    "doc_id": "106677403",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106677435",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Exicom Tele-Systems Limited has informed the Exchange that Board of Directors of Exicom Power Solutions B.V., Netherlands (\"Exicom B.V.\"), a material subsidiary of the Company has approved the conversion of Optionally Convertible Debentures (\"OCDs\") into ordinary equity shares and consequently, Company's shareholding in Exicom BV stand diluted.",
+    "doc_id": "106724042",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Change in Management — the appointment and cessation of the Senior Management Personnel of the Company as detailed in the enclosed intimation.",
+    "doc_id": "106725729",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Exicom Tele-Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734315",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Exicom Opens FY27 with Order Wins Across Both Businesses as Revenue Grows Sharply Year on Year \".",
+    "doc_id": "106734352",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Product launch — Product launch",
+    "doc_id": "106749244",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Exicom Becomes the First Company in India to Manufacture Liquid-Cooled Power Modules for EV Chargers\".",
+    "doc_id": "106749349",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — dispatch of letters to shareholders (non-email cases) providing weblink(s), including exact path(s) and QR Code(s) to access the Notice of the 32nd AGM and Annual Report of the Company for FY 2025-26",
+    "doc_id": "106759050",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106763238",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Exicom Tele-Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844039",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release on Unaudited Financial Results of Exicom Tele-Systems Limited ( the Company ) for the second quarter ended September 30, 2026, of Financial Year 2026-27\".",
+    "doc_id": "106844176",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — ' transition and consolidation of manufacturing operations at Plot No. 75D, Sector 18, Gurugram, Haryana'.",
+    "doc_id": "106844243",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Exicom makes power electronics in two segments: Critical Power (DC power systems, hybrid power systems and lithium-ion batteries for telecom towers, telcos and government fibre projects such as BharatNet) and EV chargers (AC home chargers for car makers, DC fast chargers for charge-point operators, bus and truck fleets). In H1 FY27 consolidated revenue was ₹719.4 crore, of which Critical Power was ₹351.9 crore (about 49%) and EV charging ₹367.6 crore (about 51%). The EV figure includes Tritium, the US/Australia fast-charger subsidiary, which was almost 27% of consolidated revenue and which the board has now decided to sell. On a standalone (India) basis H1 FY27 revenue was ₹513.8 crore, split ₹346.8 crore Critical Power and ₹167.0 crore EV charging.",
+  "new": [
+   {
+    "name": "BharatNet Phase 3 hybrid power supply through system integrators",
+    "kind": "order",
+    "what": "Exicom supplies a full site solution (hybrid power system, lithium-ion battery, smart enclosure, controller) for the government's BharatNet fibre project, sold through system integrators and not to the government directly. The investor presentation shows 77,000 of 160,000 sites allotted to Exicom (48%), with 19,400 delivered. It is the first order that gives the company three years of revenue visibility, and it is followed by a 10-year service contract.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Supplies began at the end of Q1 FY26, with meaningful volume from Q2 FY26 (about 5,000 sites that quarter).",
+    "numbers": {
+     "revenue_cr": 192,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 849,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue visibility of INR235 crores in FY27, INR478 crores in FY28 and the remainder (₹136 crore per the presentation) in FY29; some of FY28 may shift into FY29.",
+     "market": "160K sites in total for BharatNet Phase 3; a further 25–40K sites listed as a medium-term opportunity for FY28–30."
+    },
+    "numbers_note": "The ₹849 crore is the sum of the presentation's FY27–FY29 figures (235 + 478 + 136) and includes advanced pipeline as well as open orders. In August the company put open orders at about ₹700 crore plus about ₹800 crore of service; the November presentation gives confirmed service revenue for FY29–FY38 as ₹426 crore, mainly from PSU projects.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY28 peak of ₹478 crore would be about 35% of the last four quarters' sales of ₹1,384 crore, but it falls to ₹136 crore (about 10%) in FY29. After that, about ₹40 crore a year of service revenue remains unless the next phase is won.",
+    "earnings_effect": "These are fixed-price contracts backed by government tenders, so higher commodity and forex costs cannot be passed on. Management said contribution margin on these supplies dipped in Q4 FY26 for that reason. The service contract adds revenue and profit for 10 years from FY29.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For example, in BharatNet Phase 3 project, in FY '27, there is a revenue visibility of INR235 crores, which almost doubles to INR478 crores in FY '28 and the remainder in FY '29."
+     },
+     {
+      "doc": "T1",
+      "quote": "But moreover, they are backed by government tenders, so price revision is usually not possible like most of the public sector tenders."
+     },
+     {
+      "doc": "T1",
+      "quote": "Not just on the product revenue side, but some of these projects give us incremental service revenue of nearly INR40 crores to INR50 crores over a 10-year period, which will start from fiscal '29."
+     }
+    ],
+    "watch": "The project is lumpy, the price is fixed while input costs are rising, the second half of FY27 needs far more sites than the first half, and revenue drops sharply after FY28 unless new phases are won."
+   },
+   {
+    "name": "Battery energy storage systems (BESS) for commercial, industrial and small-office users",
+    "kind": "business_line",
+    "what": "Exicom has entered battery storage outside telecom, aimed at offices and factories and not at utility-scale projects. It has executed about 35 small projects, appointed three pan-India distributors and added over 100 customers in a year. Management wants to move from pilot-scale revenue in FY27 to about ₹150 crore in FY28.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First breakthrough orders of about ₹10 crore were reported in Q3 FY26 (February 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 20,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Scale to almost INR150 crores of revenue in this segment in the next year (FY28); earlier, a chance for it to become maybe 30% of Critical Power business over 2-3 years.",
+     "market": "Behind-the-meter annual deployment of 1.4 GWh in 2026 rising to 5.7 GWh in 2030 (42% CAGR), 83% of it commercial and industrial."
+    },
+    "numbers_note": "The ₹20 crore order book is the August 2026 figure (15 MWh in hand, plus ₹45 crore or 34 MWh in advanced pipeline). In November the company gave only megawatt-hours: about 30 MWh on the call and 27 MWh in the presentation, with no rupee value. The August presentation's target was a ₹150 crore order book in FY27; the November call speaks of ₹150 crore of revenue in FY28.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY28 target of ₹150 crore is about 11% of the last four quarters' sales of ₹1,384 crore. That rests entirely on management's target; the only stated rupee order book is about ₹20 crore.",
+    "earnings_effect": "Not stated. Management said supply-chain disruption and battery material prices held back execution, and that cells are imported from China, which brings dollar and commodity price risk.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also envision some pilot scale revenue this year to scale to almost INR150 crores of revenue in this segment in the next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have executed about 35 small projects in this segment, which value about 10-megawatt hours and we have a 3x in order book, which is about 30 megawatt hours in hand to execute this."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think we have a chance for this business to become maybe 30% of our Critical Power business over the next 2-3 years, if we are successful."
+     }
+    ],
+    "watch": "The jump from pilot revenue to ₹150 crore in one year is unproven, the market is competitive and cells are imported."
+   },
+   {
+    "name": "EV charger exports from India",
+    "kind": "geography",
+    "what": "Exicom has certified its India-made chargers for Europe (CE), the US and Canada (UL), Saudi Arabia, the UAE and Malaysia. It ran trials in 5 countries in FY26, selling over 4,000 AC chargers, then added 10 new countries and 10 partners in FY27. Management calls FY28 the first fully scaled commercial year for these exports.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Market development began in FY26; repeat orders came in FY27.",
+    "numbers": {
+     "revenue_cr": 32,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": 240,
+     "order_book_cr": null,
+     "order_value_cr": 34,
+     "capex_cr": null,
+     "target": "Grow at least 3x over FY27 export revenue in FY28; at least 30% of revenue from exports over the next 3 years.",
+     "market": "About 2.1 million AC charger units a year in Europe and about 1.1 million in the USA and Canada, per the presentation."
+    },
+    "numbers_note": "The ₹32 crore is the FY26 EV charger export sales to Southeast Asia stated on the May 2026 call. The H1 FY27 export mix of standalone EV revenue was 4.4% (1.8% a year earlier). The 240% is EV export revenue growth in Q2 FY27. The ₹34 crore is the roughly $4 million of repeat orders converted at 85 per US$ (assumed; the documents give no rate).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The aspiration is 30% of EV charging revenue from exports in three years. Thirty percent of the last four quarters' standalone EV revenue of about ₹325 crore is about ₹98 crore, or about 7% of total sales of ₹1,384 crore; today exports are only about 4–5% of EV revenue.",
+    "earnings_effect": "Not stated for EV charger exports specifically. Management describes exports as a buffer if domestic business takes a hit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A lot of those initiatives turned into repeat orders of almost $4 million in the current year, and we added new customers, new geographies."
+     },
+     {
+      "doc": "T1",
+      "quote": "And FY '28 is expected to be the first like fully scaled up commercial year in terms of shipping chargers to these export markets."
+     },
+     {
+      "doc": "T1",
+      "quote": "These markets are quite substantial and can give -- and Exicom aspires to at least have 30% of its revenue coming from exports market over next 3 years' time frame."
+     }
+    ],
+    "watch": "Most orders so far are pilots and small repeat orders, and the 30% export share is an aspiration, not guidance."
+   },
+   {
+    "name": "Critical Power exports to Africa, the Middle East and Southeast Asia",
+    "kind": "geography",
+    "what": "Telecom power systems and batteries are sold to tower companies and operators abroad; the presentation names IHS Towers, American Tower, MTN and East Castle. Exports have risen from under 5% to about 10% of Critical Power revenue. New markets (Ivory Coast, Cameroon) and a first order from the largest African tower company were added over the past year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "An existing export business; export share rose from under 5% in FY25 to about 10% in FY27.",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": 38,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Increase exports from almost INR100 crores in FY26 at a 30% to 40% CAGR every year for the next 2 years; 30% of sales from exports in the next 3 years.",
+     "market": "About 58K new telecom sites a year across regions, plus replacement and upgrades across 1.7M installed sites."
+    },
+    "numbers_note": "The call says almost ₹100 crore for FY26; the presentation chart shows 95 and a growth rate of about 38% CAGR to FY28. Q1 FY27 Critical Power exports were only about ₹15 crore (about 8% of segment sales).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹100 crore growing at 30–40% a year for two years gives roughly ₹170–195 crore by FY28, which is about 12–14% of the last four quarters' sales of ₹1,384 crore.",
+    "earnings_effect": "The presentation says exports carry higher gross margin than domestic sales and give pricing power through less reliance on a few large Indian buyers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So from almost INR100 crores of revenue in exports in FY '26, we are going to increase this at a 30% to 40% CAGR every year for the next 2 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "Export mix has grown from earlier less than 5% to 10%."
+     }
+    ],
+    "watch": "Q1 FY27 exports ran at only about ₹15 crore, well below the pace the growth target needs."
+   },
+   {
+    "name": "Hyderabad integrated manufacturing plant",
+    "kind": "capacity",
+    "what": "A new plant in Hyderabad started commercial production on 16 March 2026 and now makes AC and DC chargers, telecom power systems, lithium-ion battery packs and printed circuit board assemblies. Management says it gives 3x production capability; the presentation shows 2,00,000+ AC chargers and 4,000+ DC chargers a year. The Gurugram plant is being closed and consolidated into Hyderabad and Solan.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Trial production from November 2025; commercial production from March 16, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The capex figure is management's statement that over ₹200 crore was deployed in March 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant enables the existing businesses rather than adding a separate revenue line. The documents give capacity in units but no revenue capacity figure.",
+    "earnings_effect": "Depreciation has stepped up (₹10.8 crore in Q2 FY27 standalone), which holds back profit after tax. Running two plants in parallel added about ₹8.7 crore of fixed cost in Q1 FY27. Operating leverage is now showing: standalone EBITDA margin rose to 9.2% in Q2 FY27 from 6.6% a year earlier.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The Hyderabad facility gives us 3x production capability and capacity, positioning us to better deliver the INR1,400 crores order book that we have and critically serving the demand pipeline that we built for the year -- financial year '27 and beyond."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the first time, we took the entire depreciation of Hyderabad plant, which was INR10.8 crores in Q2, reflecting the full year -- full quarter impact as we deployed over INR200 crores of capex in March '26."
+     }
+    ],
+    "watch": "Higher depreciation and interest must be covered by volume, while supply-chain disruption and input costs have at times stopped the plant being fully used."
+   },
+   {
+    "name": "Liquid-cooled power modules and the TRI-FLEX licence kept after the Tritium sale",
+    "kind": "technology",
+    "what": "In August 2026 Exicom began making liquid-cooled AC/DC and DC/DC power modules at Hyderabad, which it says is a first in India. If Tritium is sold, Exicom keeps a manufacturing agreement to supply these modules to Tritium and a perpetual licence (outside the Americas) to Tritium's TRI-FLEX high-power charger. That gives it a contract-manufacturing revenue stream and a high-power charger to sell in its own export markets.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Product launch announced August 19, 2026; licence and supply terms are part of the Tritium divestment approved by the board on November 4, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says only that module supply will be substantial revenue; no figure is given.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give volumes, exclusivity, tenure or minimum commitments, saying these are still under negotiation.",
+    "earnings_effect": "Not stated. Management expects the opportunity to compensate for the write-down it expects on its Tritium investment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We will continue to manufacture the liquid cooled power modules, which we have set up a line for Tritium in our Hyderabad manufacturing facility to manufacture the substantial part of the cost of the entire system that Tritium makes."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, it will be substantial revenue for us. That much I can say."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also retain rights for the flagship EV charging product, which is Tri-Flex for certain geography."
+     }
+    ],
+    "watch": "The supply agreement may not be exclusive, its terms are not signed, and TRI-FLEX still needs work to be localised and sold by Exicom."
+   },
+   {
+    "name": "Tritium: new DC-FLEX and GRID-FLEX products, now being sold",
+    "kind": "acquisition",
+    "what": "Tritium, the fast-charger maker Exicom acquired, has developed DC-FLEX (fleet charging) and GRID-FLEX (power infrastructure for data centres and microgrids), with bookings and backlog at record levels. The board has nonetheless approved selling 100% of Tritium under a non-binding term sheet at an indicative $85 million, cash-free and debt-free. The stated reasons are that Tritium needs more capital before breakeven and its losses consolidate into Exicom's results.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Tritium has been consolidated since its acquisition; the divestment was approved on November 4, 2026, with closing targeted for December 2026 and possibly spilling into the next quarter.",
+    "numbers": {
+     "revenue_cr": 194,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 27,
+     "growth_pct": 133,
+     "order_book_cr": 195.5,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "DC-FLEX mass production April 2027; GRID-FLEX mass production July 2027; Tritium EBITDA positive Q1 FY28 (per the November presentation).",
+     "market": "Grid Edge about 1.7GW addressable by 2030 (about $1B a year); Large-Scale AI about 6.4GW addressable by 2030 (about $1.9B a year)."
+    },
+    "numbers_note": "The ₹194 crore is computed from management's statement that Tritium was almost 27% of H1 FY27 consolidated revenue of ₹719.4 crore. The backlog of $23 million is converted at 85 per US$ (assumed); the $85 million indicative valuation would be about ₹722 crore at that rate. The 133% is Q2 FY27 year-on-year revenue growth per the presentation. Earlier calls guided to Tritium breakeven in Q4 FY27 and 3x revenue growth; the latest call replaces that with the sale.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "If the sale closes, Tritium's revenue (about 27% of H1 FY27 consolidated sales) leaves the group, and only module supply and the TRI-FLEX licence remain. If it does not close, Exicom must fund Tritium for about another 12 months.",
+    "earnings_effect": "Tritium is why the group loses money: the consolidated EV segment lost ₹44.0 crore before interest and tax in Q2 FY27 while the standalone EV segment made ₹10.3 crore. Selling it would remove those losses and make Exicom net cash, but management expects some write-down.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It contributed to almost 27% of Exicom consolidated revenue in H1 FY '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "But overall, this helps Exicom become a net cash company from a net debt position if we are able to close the transaction successfully in the time period I just mentioned."
+     },
+     {
+      "doc": "T1",
+      "quote": "Point number two, we do expect some level of write-down for Exicom."
+     }
+    ],
+    "watch": "The term sheet is non-binding, the cash Exicom will actually receive is undisclosed, shareholder and regulatory approvals are needed, and a write-down is expected."
+   },
+   {
+    "name": "Exicom One (Harmony One) turnkey charging-site service",
+    "kind": "product",
+    "what": "Launched on December 18, 2025, this bundles chargers with site planning, civil and electrical work, commissioning, remote monitoring software and managed services. It targets car makers and charge-point operators that lack the capacity to build sites themselves. Exicom executed 80 sites in Q4 FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched December 18, 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give site counts (80 in Q4 FY26) but no revenue, order book or target for this offering.",
+    "earnings_effect": "Management says it gives higher revenue per site than hardware alone; the margin is not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "This obviously gives us higher revenue per site than just the hardware, but also puts us in a bracket where very few players operate."
+     },
+     {
+      "doc": "T3",
+      "quote": "We executed 80 sites under this program in Quarter 4."
+     }
+    ],
+    "watch": "No revenue or margin is disclosed, and project work carries execution risk that product sales do not."
+   },
+   {
+    "name": "High-power chargers for electric trucks, buses and defence",
+    "kind": "customer_class",
+    "what": "Exicom is selling 120–240 kW class chargers to truck and bus makers and fleet operators, and directly to industrial sites such as mines and cement plants. It also won approval to supply the defence segment through a vehicle maker partner. Management describes trucks as a newer area where it has made a good mark, though bus tenders are heavily price-driven and its share there is lower than with car makers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Truck and defence wins were first described on the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "More than 6,000 chargers expected for buses and more than 1,000 for trucks under government schemes."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the market in charger units and small individual wins (for example a 240 kW charger order with ₹5 crore potential) but no revenue or target for this customer class.",
+    "earnings_effect": "Not stated. Management says the bus segment is tender-based where cost is the prime determinant.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Some of the newer areas like trucks, we have been able to make a very good mark owing to our product, best-in-class features as well as reliability."
+     },
+     {
+      "doc": "T5",
+      "quote": "In Bus and Truck segment, we partnered with an OEM to enter defense segment, and it's not easy to get approval for defense."
+     }
+    ],
+    "watch": "The segment is crowded and price-led, and Exicom's share is lower here than in passenger-car chargers."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "BharatNet Phase 3 supply of hybrid power systems, lithium-ion batteries and smart enclosures, followed by a 10-year service contract. The November presentation gives the service figure as ₹426 crore confirmed for FY29–FY38.",
+    "customer": "System integrators executing BharatNet (RVNL, HFCL, NCC and ITI are named on the February 2026 call)",
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In BharatNet, ambitious government program that I was talking about, we already have INR700 crores of open orders, which is going to be then followed by almost INR800 crores service order over the next 10 years."
+   },
+   {
+    "date": null,
+    "what": "Tritium: about $30 million of firm purchase order plus forecast for DC fast chargers, deliveries through calendar 2026 (about ₹255 crore at an assumed 85 per US$). Tritium is now being sold.",
+    "customer": "A Fortune 50 US customer (unnamed)",
+    "value_cr": 255,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "At Tritium, we bagged almost a $30 million combination of firm purchase order and forecast for high-speed DCEV charges from a large US customer, from one of the Fortune 50 US customers, with deliveries spread over full calendar year ‘26."
+   },
+   {
+    "date": null,
+    "what": "DC power systems orders won in Q2 FY27, to be executed over FY27.",
+    "customer": "India's leading telco (unnamed)",
+    "value_cr": 140,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Q2 FY27: Won 140Cr+ orders for DC Power systems from India's leading Telco; to be executed over FY'27"
+   },
+   {
+    "date": null,
+    "what": "Large DC power system order reported for Q4 FY26, under execution.",
+    "customer": "A leading Indian telco (unnamed)",
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "we have had a large DC power system order with a leading Indian telco was more than INR 100 crores, which is currently under execution"
+   },
+   {
+    "date": null,
+    "what": "DC power systems order reported for Q1 FY27; it may overlap with the order reported the quarter before.",
+    "customer": "A leading Indian telco (unnamed)",
+    "value_cr": 85,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We also secured large DC power systems order from a leading Indian telco worth INR85 crores and more of these will follow in subsequent quarters."
+   },
+   {
+    "date": null,
+    "what": "BSNL 4G saturation (uncovered villages) Phase 2: purchase order for 250 sites won, with about 2,000 sites and about ₹90 crore targeted. The targeted value is not a confirmed order.",
+    "customer": "System integrators for the BSNL-led programme",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Won 250 sites PO; overall 2K sites targeted with contract value of ~90 Cr in FY27"
+   },
+   {
+    "date": null,
+    "what": "Repeat export orders for India-made EV chargers of almost $4 million (about ₹34 crore at an assumed 85 per US$).",
+    "customer": "Overseas partners in new export countries (unnamed)",
+    "value_cr": 34,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "A lot of those initiatives turned into repeat orders of almost $4 million in the current year, and we added new customers, new geographies."
+   },
+   {
+    "date": null,
+    "what": "Battery energy storage orders in hand for commercial and industrial customers (15 MWh).",
+    "customer": "Direct customers and distributors (unnamed)",
+    "value_cr": 20,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Today, we have about 15 megawatt hours of orders in hand, which are worth roughly INR20 crores and another INR45 crores or 34 megawatt hours of orders in advanced pipeline."
+   },
+   {
+    "date": null,
+    "what": "Supply agreement for power systems and batteries with one of the largest tower companies; value not stated.",
+    "customer": "One of India's largest tower companies (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "we entered into supply agreement for power systems and batteries with one of the largest tower companies, and this is going to be a continuous business."
+   },
+   {
+    "date": null,
+    "what": "Tritium selected as primary vendor for a large fleet DC fast-charging rollout (the DC-fed charger, later DC-FLEX); value not stated. Tritium is now being sold.",
+    "customer": "A fleet-sector customer (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "has been selected as the primary vendor for the largest DC fast charging rollout in the fleet sector for deployment in second half of calendar year '26"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1645,
+   "as_of": "30 September 2026; this is open orders plus advanced pipeline (advanced pipeline is about 20%), split ₹1,275 crore Critical Power and ₹370 crore EV chargers",
+   "doc": "T1",
+   "quote": "The order book, Anant has already mentioned, stands at about INR1,645 crores as of 30 September, and we see this going through till the next few financial years as well."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-04",
+    "kind": "licence",
+    "with": "The buyer of Tritium (unnamed; non-binding term sheet)",
+    "what": "As part of the proposed 100% sale of Tritium, Exicom keeps a perpetual licence to the TRI-FLEX high-power charger outside the Americas.",
+    "opens": "A high-power, liquid-cooled fast charger that Exicom can localise and sell in India and its export markets.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We also retain rights for the flagship EV charging product, which is Tri-Flex for certain geography."
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "partnership",
+    "with": "Tritium, after its sale",
+    "what": "A manufacturing agreement under which Exicom's Hyderabad plant keeps making Gen 2 liquid-cooled power modules for Tritium; terms, tenure and exclusivity are still being negotiated.",
+    "opens": "Contract manufacturing of high-value power modules for a global charger and power-infrastructure maker.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Exicom retains MSA for Gen 2 power module manufacturing"
+   },
+   {
+    "date": "2026-02-05",
+    "kind": "partnership",
+    "with": "A UK-based private equity investor (unnamed)",
+    "what": "$10 million of optionally convertible debentures in Exicom Power Solutions B.V., Tritium's holding company. $7 million had been converted by August 2026, taking Exicom's stake to 90.29%. About ₹85 crore at an assumed 85 per US$.",
+    "opens": "Outside funding for Tritium that limited Exicom's own investment exposure.",
+    "value_cr": 85,
+    "doc": "T4",
+    "quote": "We secured $10 million in equity capital from a UK-based PE, which we are drawing on as we speak, as well as there are progressive discussions ongoing with multiple other players for minority stake."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A vehicle maker (unnamed)",
+    "what": "Partnership to supply chargers into the defence segment; 43 chargers were to be supplied under this project.",
+    "opens": "Approval to sell in the defence segment.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "In Bus and Truck segment, we partnered with an OEM to enter defense segment, and it's not easy to get approval for defense."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Hubject",
+    "what": "Partnership for Plug & Charge, listed in the company's 2025 milestones.",
+    "opens": "Automatic authentication and payment at the charger.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Partnership with Hubject for Plug & Charge"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Electric vehicle sales in India are rising sharply, lifting demand for home and fast chargers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In the first half of FY '27, we have, as a nation, crossed the electric vehicle sales, which were done in whole of FY '26."
+   },
+   {
+    "condition": "Rising commodity, semiconductor and forex costs are eating into the gains from operating leverage and cannot be passed on in fixed-price government-backed contracts.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Some of those gains have been offset by rising commodity, semiconductor and forex costs."
+   },
+   {
+    "condition": "The 5G rollout raises the power and battery needed at each telecom site.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "5G being the latest technology requires much higher load power, let's say, per site."
+   },
+   {
+    "condition": "Intense competition in EV chargers, together with cost increases that are hard to pass on, is squeezing unit margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And this time, usually companies deal with margin compression, especially when it's not the easiest thing to pass the cost increase straight away to your customers."
+   },
+   {
+    "condition": "State building codes and EV policies now mandate charging points (Haryana building code, Delhi EV Policy 2026, PM E-DRIVE sanctions).",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Three notifications move charging from incentive to obligation. AC charger demand now has a building-code floor, not just a subsidy."
+   }
+  ],
+  "summary": "The biggest change at Exicom is a subtraction: the board has approved selling Tritium, which was almost 27% of H1 FY27 consolidated revenue and the source of the group's losses, under a non-binding term sheet at an indicative $85 million. If it closes, reported sales shrink but the company becomes net cash and is left with the profitable India business (standalone Q2 FY27 revenue ₹277 crore, EBITDA margin 9.2%), a TRI-FLEX licence and a module-supply contract of undisclosed size. What is genuinely new and sizeable in the remaining business is the BharatNet Phase 3 order (₹235 crore in FY27, ₹478 crore in FY28, then tapering) and the new Hyderabad plant with about 3x capacity. Smaller and earlier are battery storage for commercial users (FY28 target ₹150 crore against a stated order book of about ₹20 crore) and exports of chargers and telecom power, where management aspires to 30% of sales in three years from roughly 10% now. The core domestic EV charger business is also growing fast on the back of rising EV sales, with standalone EV revenue crossing ₹100 crore in a quarter for the first time. On earnings, the positives are operating leverage and the removal of Tritium's losses; the negatives are higher depreciation, rising input costs, fixed-price government-backed contracts and charger price competition. Still unproven are the closing and net proceeds of the Tritium sale (with a write-down expected), the storage scale-up, export growth, and what replaces BharatNet revenue after FY28; FY28 guidance has not yet been given.",
+  "nothing_new_because": null
+ }
+}

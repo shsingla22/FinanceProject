@@ -162,7 +162,7 @@ From the documents:
 - *call of 16 May 2026* — “it has overall been a challenging Q4 with the Middle East conflict resulting in the shortage of LPG and a substantial increase in commodity prices and consumables.”
 - *call of 20 Nov 2025* — “Today, imports are allowed, but there is a huge anti-dumping duty.”
 
-**Across the industry** (Auto Components & Equipments): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

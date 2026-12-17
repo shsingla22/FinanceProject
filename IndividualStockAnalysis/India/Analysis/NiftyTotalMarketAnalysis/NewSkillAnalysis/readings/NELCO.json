@@ -1,0 +1,388 @@
+{
+ "symbol": "NELCO",
+ "stamp": "a841b99905a5e59ed89dc40d8e688d57",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:59:20",
+ "usage": {
+  "input": 89473,
+  "output": 7514,
+  "seconds": 67
+ },
+ "cost_usd": 1.016344,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 315.65,
+   "sales_prev_ttm_cr": 297.36,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 78.14,
+   "sales_growth_latest_quarter": 0.05125790394188079,
+   "opm_pct": 11.59,
+   "industry": "Computers Hardware & Equipments",
+   "broad_industry": "IT - Hardware",
+   "market_value_rank": 1140
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106454069",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106454071",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates on Tax Litigation",
+    "doc_id": "106474168",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — NELCO Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498147",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Clarification on Media Reports Regarding UL GMPCS Application'.",
+    "doc_id": "106513466",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Updates — 'Intimation of Appointment of Internal Auditor'.",
+    "doc_id": "106541830",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Update on Tax litigations'.",
+    "doc_id": "106554761",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Reminder Letter to shareholders for claiming unclaimed dividends'.",
+    "doc_id": "106555973",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Intimation of appointment of Internal Auditor of wholly-owned subsidiary of the Company..'.",
+    "doc_id": "106594247",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Outcome of Board Meeting — NELCO Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106594615",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 01, 2026.",
+    "doc_id": "106606902",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 01, 2026.",
+    "doc_id": "106606907",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106620584",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — change in Designation of Senior Management Personnel",
+    "doc_id": "106647041",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — ''Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106650984",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106671231",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106671237",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — NELCO Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700400",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Strategic Investment in Lunar Holdco, Inc.",
+    "doc_id": "106746954",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — NELCO Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106822149",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Action(s) taken or orders passed — DemandNotice received by the Company's wholly owned subsidiary, from theAccess Services Wing under Department of Telecommunications.",
+    "doc_id": "106879591",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nelco is a Tata group satellite communication (Satcom) company that sells VSAT connectivity services, related equipment, maintenance and allied services to enterprises, government, maritime and aviation customers in India. It reports a single segment, Network Systems, and says it holds a roughly 40%+ revenue share of the Indian Satcom market. Consolidated revenue for FY2025-26 was ₹306.6 crore (₹304.9 crore the year before) and net profit fell to ₹3.3 crore from ₹9.5 crore. The wholly owned subsidiary Nelco Network Products (equipment, in-flight and maritime connectivity) had revenue of ₹109.8 crore and a loss of ₹3.1 crore.",
+  "new": [
+   {
+    "name": "LEO satellite services and hybrid GEO-LEO (multi-orbit) connectivity",
+    "kind": "technology",
+    "what": "Nelco plans to sell Low Earth Orbit (LEO) satellite services and hybrid GEO-LEO offerings, which it says will open customer segments that today's GEO-based services cannot address and raise bandwidth use in existing ones. The services cannot yet be sold because industry-wide regulatory approvals in India are pending. Nelco has prepared by obtaining a UL VNO-VSAT authorisation (June 2025) and a UL VNO-GMPCS authorisation (November 2025), which let it resell services from GMPCS licensees. Management calls this the pivotal catalyst for a return to growth.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "UL VNO-VSAT authorisation obtained June 2025 and UL VNO-GMPCS in November 2025; commercial launch awaits regulatory approvals.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No figure; management says the company \"remains well-positioned to return to a sustained growth trajectory in the coming years\" once clearances are granted.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, order or market-size figure for LEO services.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target, order book or capacity figure for LEO services. They say only that the delay has held back growth; consolidated revenue rose 0.57% in FY2025-26.",
+    "earnings_effect": "Not stated as a margin. The delay in approvals is described as tempering revenue growth and delaying equipment sales at the subsidiary, which made a loss of ₹3.1 crore in FY2025-26.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The commercial ramp-up of LEO services – currently pending regulatory approvals in India – remains a pivotal catalyst, and this delay is directly impacting growth across multiple segments."
+     },
+     {
+      "doc": "R1",
+      "quote": "Nelco is however well-poised to offer these services as soon as the approvals are in place."
+     },
+     {
+      "doc": "F005",
+      "quote": "These enable Nelco to resell VSAT services from GMPCS licensees under its Unified License (VNO)."
+     }
+    ],
+    "watch": "The timing of approvals is outside Nelco's control, it would be a reseller of others' LEO capacity under a VNO authorisation, and global players are entering the Indian market."
+   },
+   {
+    "name": "Maritime and in-flight (Aero) connectivity",
+    "kind": "business_line",
+    "what": "Nelco's subsidiary provides in-flight and maritime connectivity (IFMC) services in India. Management says these two verticals showed strong traction and robust incremental growth in FY2025-26 and are among the emerging segments offsetting declines in traditional ones. The documents give no revenue figure for them.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated in the documents; the annual report says the subsidiary \"has become operational\" with IFMC services.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No segment revenue is disclosed. The subsidiary that houses IFMC had total revenue of ₹109.8 crore in FY2025-26 (₹99.3 crore the year before), but that also includes equipment sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents describe the growth only in words (\"robust incremental growth\") and give no revenue, order or target figure for maritime or aero. The subsidiary's ₹109.8 crore revenue is not split.",
+    "earnings_effect": "Not stated for these verticals. The subsidiary that provides them moved to a loss after tax of ₹3.1 crore from ₹0.6 crore, which management attributes to declining legacy equipment revenue and cost pressures.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company registered strong traction across Maritime and Aero in flight connectivity verticals, with these segments delivering robust incremental growth."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company’s wholly owned subsidiary, Nelco Network Products Ltd. has become operational with Inflight and Maritime Connectivity (IFMC) services in India."
+     }
+    ],
+    "watch": "Growth here has so far only offset declines elsewhere, since consolidated revenue was flat in FY2025-26, and the size of these verticals is not disclosed."
+   },
+   {
+    "name": "US$20 million investment in Lunar Holdco, Inc.",
+    "kind": "partnership",
+    "what": "On 17 August 2026 Nelco signed agreements to invest US$20 million in compulsorily convertible debentures of Lunar Holdco, Inc., a Delaware company, after board and shareholder approval. The filing calls it a strategic investment. The text provided does not say what Lunar does or what the investment gives Nelco. It is very large for Nelco, at more than half of its last twelve months' sales.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Agreements signed 17 August 2026; shareholder approval obtained 13 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 170,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$20 million converted at ₹85 per US$ (the filing gives no rate) is about ₹170 crore. This is a financial investment in debentures, shown under capex for want of a better field. The newness rating is a guess, because the filing extract does not describe Lunar's business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filing states only the investment amount of US$20 million (about ₹170 crore against trailing sales of ₹316 crore). It gives no revenue, capacity or commercial arrangement to size a sales contribution.",
+    "earnings_effect": "Not stated. For scale, the outlay compares with FY2025-26 consolidated net profit of ₹3.3 crore, and the debt-equity ratio had already risen to 0.46 from 0.30 before this investment.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "for an investment of USD 20,000,000 (United States Dollar Twenty Million) by way of subscription to Compulsorily Convertible Debentures (CCDs) of Lunar."
+     }
+    ],
+    "watch": "The documents do not say what Lunar does, how the investment is funded or what Nelco gets commercially, so the return on a very large outlay cannot be judged."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-17",
+    "kind": "partnership",
+    "with": "Lunar Holdco, Inc. (Delaware, USA)",
+    "what": "Nelco agreed to subscribe US$20 million of compulsorily convertible debentures of Lunar Holdco, described as a strategic investment.",
+    "opens": "Not stated in the documents provided.",
+    "value_cr": 170,
+    "doc": "F019",
+    "quote": "for an investment of USD 20,000,000 (United States Dollar Twenty Million) by way of subscription to Compulsorily Convertible Debentures (CCDs) of Lunar."
+   },
+   {
+    "date": "2025-11-25",
+    "kind": "licence",
+    "with": "Department of Telecommunications, Government of India",
+    "what": "Grant of an additional UL VNO-GMPCS authorisation under Nelco's existing Unified License (Virtual Network Operator).",
+    "opens": "With the UL VNO-VSAT authorisation of June 2025, it lets Nelco resell VSAT services from GMPCS licensees.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "Since the withdrawal, Nelco obtained a VSAT Virtual Network Operator (UL VNO-VSAT) authorization in June 2025 and a UL VNO-GMPCS authorization in November 2025."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Regulatory approvals for LEO satellite services in India are still pending, so hybrid GEO-LEO offerings cannot be sold.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Furthermore, customers are increasingly expecting hybrid GEO-LEO offerings, which are not yet commercially deployable due to the same regulatory hold."
+   },
+   {
+    "condition": "Global satellite players are entering the Indian market and competition is rising.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The entry of global players into the Indian market, alongside established domestic entities, is intensifying competition."
+   },
+   {
+    "condition": "Some traditional Satcom segments are shrinking as they reach the end of their life cycle.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Select segments are also experiencing natural lifecycle contractions, further dampening near-term revenue growth."
+   },
+   {
+    "condition": "Input costs are rising because of the geopolitical situation.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Additionally, input costs are rising due to the prevailing geopolitical situation, exerting further pressure on margins."
+   },
+   {
+    "condition": "India is seen as a growing Satcom market, with large areas still unconnected.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In the global satellite communication industry, India is fast emerging as an important growth market."
+   }
+  ],
+  "summary": "The main new thing at Nelco is LEO and hybrid GEO-LEO satellite services, for which it has obtained reseller authorisations, but which cannot be sold until regulatory approvals arrive; today they contribute no revenue. Maritime and in-flight connectivity are growing, by management's description, but no figures are given, and in FY2025-26 they only offset declines in older segments, leaving consolidated revenue flat at ₹306.6 crore. In August 2026 Nelco also agreed to invest US$20 million (about ₹170 crore at ₹85 per US$) in Lunar Holdco, Inc., a very large sum against sales of ₹316 crore, though the documents do not say what Lunar does. None of these can be sized against sales, because the documents give no revenue target, order book or market figure. Earnings are currently weak: FY2025-26 net profit fell 65% to ₹3.3 crore, with rising input costs and a loss at the subsidiary. Still unproven are the timing of LEO approvals, Nelco's economics as a reseller against incoming global players, and the purpose and return of the Lunar investment. No call transcripts or presentations were provided, so this rests on the annual report and exchange filings only.",
+  "nothing_new_because": null
+ }
+}

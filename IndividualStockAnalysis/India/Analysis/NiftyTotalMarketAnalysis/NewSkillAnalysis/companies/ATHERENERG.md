@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (2/3 Wheelers): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (2/3 Wheelers): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

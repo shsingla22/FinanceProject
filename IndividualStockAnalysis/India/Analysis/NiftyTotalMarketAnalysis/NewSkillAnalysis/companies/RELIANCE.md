@@ -215,6 +215,8 @@ From the documents:
 - *call of 1 Nov 2026* — “See on the retail side, the competition, I would say still quite intense on the online side.”
 - *call of 1 Nov 2026* — “Inflation is on a two year high, which is impacting the purchasing power for people.”
 
+**Across the industry** (Refineries & Marketing): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*

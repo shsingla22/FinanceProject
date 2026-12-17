@@ -79,11 +79,13 @@ The year's larger orders, as the documents give them:
 
 | When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
 |---|---|---|---|---:|---:|---|
-| 6 Nov 2026 | Three-year ONGC contract for owned rig Discovery-I at an effective day rate of ₹51.99 lakh (USD 54,633.36); the company's order book shows it as ₹551 crore, May 2027 to May 2030. | Oil & Natural Gas Corporation Limited (ONGC) | — | — | — |  |
-| 30 Jul 2026 | Three-year ONGC contract for owned rig Jindal Pioneer at a fixed rupee effective day rate of ₹45.83 lakh; the order book shows about ₹471 crore at 30 September 2026 (₹477 crore at 30 June 2026). | Oil & Natural Gas Corporation Limited (ONGC) | — | — | — |  |
+| 6 Nov 2026 | Three-year ONGC contract for owned rig Discovery-I at an effective day rate of ₹51.99 lakh (USD 54,633.36); the company's order book shows it as ₹551 crore, May 2027 to May 2030. | Oil & Natural Gas Corporation Limited (ONGC) | ₹551 cr* | — | — |  |
+| 30 Jul 2026 | Three-year ONGC contract for owned rig Jindal Pioneer at a fixed rupee effective day rate of ₹45.83 lakh; the order book shows about ₹471 crore at 30 September 2026 (₹477 crore at 30 June 2026). | Oil & Natural Gas Corporation Limited (ONGC) | ₹471 cr* | — | — |  |
 | 29 Nov 2026 | Three-year ONGC contract for rented rig Jindal Star at an effective day rate of ₹52.51 lakh (USD 55,172.45), up from $44,000 on the expiring contract. Contract value not stated. | Oil & Natural Gas Corporation Limited (ONGC) | — | — | — |  |
 | 29 Nov 2026 | Three-year ONGC contract for rented rig Virtue-I at an effective day rate of ₹51.99 lakh (USD 54,632.02), down from $80,633 on the expiring contract. Contract value not stated. | Oil & Natural Gas Corporation Limited (ONGC) | — | — | — |  |
 | 16 Nov 2025 | Rented rig Jindal Explorer began a three-year ONGC contract at a low effective day rate of USD 35,138.71; ₹243 crore of it remained in the order book at 30 September 2026. Original contract value not … | Oil and Natural Gas Corporation Limited (ONGC) | — | — | — |  |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 From the documents:
 

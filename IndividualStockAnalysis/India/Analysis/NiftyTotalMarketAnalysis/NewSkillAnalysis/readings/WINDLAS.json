@@ -1,0 +1,497 @@
+{
+ "symbol": "WINDLAS",
+ "stamp": "fc0979e230ad5ba988f8298f7c320f50",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:04:10",
+ "usage": {
+  "input": 126017,
+  "output": 9051,
+  "seconds": 85
+ },
+ "cost_usd": 1.3701759999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 983.0,
+   "sales_prev_ttm_cr": 830.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 264.0,
+   "sales_growth_latest_quarter": 0.18918918918918926,
+   "opm_pct": 11.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1127
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858206",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744171",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645003",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529853",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437446",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847621",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734567",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Windlas Biotech Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521968",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \" Windlas Biotech Limited Reports its 9M & Q3FY26 Financial Results \".",
+    "doc_id": "106522117",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106522196",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106522225",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Sub: Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106528398",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 17, 2026.",
+    "doc_id": "106592609",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Buyback — submission of Letter of Offer for Buyback",
+    "doc_id": "106601452",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609989",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Closure of Buy Back — Closure of Buy Back with effect from May 16, 2026",
+    "doc_id": "106627995",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Update regarding Labour Protest in Dehradun",
+    "doc_id": "106628503",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Windlas Biotech Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026, and recommendation of dividend",
+    "doc_id": "106633969",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \" Windlas Biotech Limited Reports its Q4 and FY26 Financial Results \".",
+    "doc_id": "106634081",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 regarding grant of Stock Options/ Units under WBL Employee Stock Option Scheme 2023 ( ESOS 2023 ) and Windlas Plan 2025 ( Plan )",
+    "doc_id": "106634384",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — record date/ cut-off date for the purpose of AGM",
+    "doc_id": "106683754",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — completion of despatch of Notice of 25th AGM and the Annual Report for FY26",
+    "doc_id": "106684502",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Windlas Biotech Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734489",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"press release on \"Windlas Biotech Limited Reports its Q1 FY27 Financial Results\"\".",
+    "doc_id": "106734576",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106814906",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106814926",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Cyber Security Incident",
+    "doc_id": "106837281",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Windlas Biotech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847479",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation — Resignation of Mr. Ashok Kumar Windlass as Executive Director of the company w.e.f. November 05, 2026.",
+    "doc_id": "106847863",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — Mr. Ashok Kumar Windlass appointed as Founder President (Senior Management Personnel) effective from November 6, 2026",
+    "doc_id": "106847907",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Windlas Biotech Limited Reports its H1 & Q2 FY27 Financial Results\".",
+    "doc_id": "106847982",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106848229",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Windlas Biotech makes generic drug formulations (tablets, capsules, liquids, sachets and, since 2024, injectables) at plants in Dehradun. In H1 FY27 its contract development and manufacturing (CDMO) work for other pharma companies was 82% of sales, its own-brand trade generics and institutional supplies 13%, and exports to semi-regulated markets 5%. About 95% of sales are in India; it served 926 customers in FY26 and the largest was 6.5% of sales. Sales over the last four quarters were ₹983 crore, and the latest quarter's reported EBITDA margin was 11.1% (13.7% before non-cash ESOP cost).",
+  "new": [
+   {
+    "name": "Plant 6 oral-solids capacity (with the earlier Plant 2 extension)",
+    "kind": "capacity",
+    "what": "Plant 6, a new oral solid dosage plant, was commercialised on about 28 September 2026, following the Plant 2 extension that has run since Q4 FY25. It extends the core tablets and capsules business and serves all three verticals, mainly in India. Management says the company can now serve up to ₹1,100 crore of revenue, with more available through debottlenecking, and plans no further capacity capex for now.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercialised in September 2026 (about 28 September); capex began in FY25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "With Plant 6, as we have mentioned earlier, we can serve up to INR1,100 crores at company level.",
+     "market": null
+    },
+    "numbers_note": "Capex was stated as ₹50-60 crore; the upper end is shown. Plant 6 adds 200 million tablets and capsules to 8,522 million existing. The ₹1,100 crore is a company-level ceiling (about ₹1,000 crore excluding injectables plus about ₹100 crore of injectables), not Plant 6 revenue. Management put the extra depreciation at about ₹3 crore a quarter initially.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated company ceiling of ₹1,100 crore, plus the ₹100-150 crore of efficiency upside management says it clearly sees, gives ₹1,200-1,250 crore against trailing sales of ₹983 crore. That is headroom of roughly 12-27% of today's sales, though the documents do not say how much of it is Plant 6 alone.",
+    "earnings_effect": "Plant 6 operating cost and depreciation start in full from Q3 FY27, ahead of the revenue. Management says overall EBITDA margin can improve over time but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With Plant 6, as we have mentioned earlier, we can serve up to INR1,100 crores at company level."
+     },
+     {
+      "doc": "T1",
+      "quote": "the commercialization of Plant 6 in September 2026 marks a key addition to our manufacturing infrastructure"
+     },
+     {
+      "doc": "T4",
+      "quote": "On which the expected capex is about INR50 crores to INR60 crores."
+     }
+    ],
+    "watch": "The latest quarter already annualises to about ₹1,056 crore against the ₹1,100 crore ceiling, and no next capacity project has been started, so growth could run into a capacity limit if debottlenecking falls short."
+   },
+   {
+    "name": "Injectables facility (Plant 5)",
+    "kind": "business_line",
+    "what": "Windlas entered injectables, a dosage form it did not make before, with a plant commissioned in 2024 that makes ampoules, liquid vials and lyophilised vials. It supplies domestic CDMO and trade generics customers and after a slow start is described as back on track. It received Philippines GMP certification in FY26 and EU GMP certification in Q2 FY27 at the first attempt. Management says the line can fill GLP-1 vials but has no such product or customer yet.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Plant 5 commissioned in 2024; EU GMP certificate received in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "excluding injectables, which is about 100 cr, we can deliver about 1,000 cr revenue with Plant 6",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose injectables revenue or utilisation; about ₹100 crore is the stated revenue capacity of the existing facility, not current sales. A further line would take 6 to 8 months once decided.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated revenue capacity of about ₹100 crore is roughly 10% of trailing sales of ₹983 crore, and less than that of a larger company three years out unless a second line is added.",
+    "earnings_effect": "Management says injectables exports carry much higher margins than domestic injectables, and domestic injectables are better than CDMO; no figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have been successful in our first attempt with EU GMP for injectables"
+     },
+     {
+      "doc": "T1",
+      "quote": "Injectables exports of course have much higher margin in comparison to the domestic business, but domestic is also lucrative in comparison to CDMO."
+     },
+     {
+      "doc": "T3",
+      "quote": "There was a lag earlier in terms of timeline against what we were thinking. And we seem to be catching up in line with where we want it to be"
+     }
+    ],
+    "watch": "Management refuses to disclose revenue, utilisation or ramp-up, the ramp ran behind plan earlier, and export sales of injectables await product approvals that have no fixed timeline."
+   },
+   {
+    "name": "Exports vertical scaling in semi-regulated markets",
+    "kind": "geography",
+    "what": "Exports to rest-of-world and semi-regulated markets (Southeast Asia, CIS, Africa) are the smallest vertical but the fastest growing, as dossier filings, product registrations and plant approvals made over several years turn into supplies. South Africa and, in FY26, Philippines plant approvals have been added, and the export business development and regulatory teams have been enlarged.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Long-standing vertical; growth picked up in FY26 after South Africa and Philippines approvals",
+    "numbers": {
+     "revenue_cr": 46,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 5,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "H1 FY27 export revenue was ₹23 crore, up 46%; Q2 FY27 was ₹12 crore, up 26%. Management gives no guidance and declined to confirm an analyst's suggested 10-15% share.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports are already 5% of sales (₹46 crore in FY26) and growing at 40-46% against company growth of 18-19%, so the share rises if that gap persists. Management gives no target and calls the outcomes binary.",
+    "earnings_effect": "Management describes exports as a high-margin vertical, with higher margin realisations than domestic across products; no figures are given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our export vertical revenue grew by 40% to INR46 crores in FY '26, while Q4 FY '26 increased by 67% Y-o-Y to INR17 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "this is our smallest vertical in terms of revenue as of now, but one where we see a lot of potential"
+     },
+     {
+      "doc": "P1",
+      "quote": "Revenue Contribution as of Q2FY27: 5%"
+     }
+    ],
+    "watch": "Growth comes off a small base, quarterly numbers swing (Q4 FY26 ₹17 crore, Q2 FY27 ₹12 crore), and management says results depend on registrations that are slow and often binary."
+   },
+   {
+    "name": "Europe as a new export market after EU GMP for Plants 4 and 5",
+    "kind": "geography",
+    "what": "Plant 4 (oral solids) and Plant 5 (injectables) received EU GMP certification in Q2 FY27. The company has no sales to Europe today; it has filed product dossiers there but has no product approvals yet. Management says the model will be a mix of contract manufacturing and its own marketing authorisations, and that the certificate also helps with domestic customers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "EU GMP certification received in Q2 FY27 (July-September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, timeline or target is given; management explicitly declined to give a date for first European revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order, filing count or target for Europe, and management says timing depends on regulators who are not time-bound.",
+    "earnings_effect": "Not stated for Europe specifically; management says export markets have a different, higher margin profile than domestic business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During Q2 FY27, Plant 4 and Plant 5 injectable facility received EU GMP certification, in line with our long-term export strategy."
+     },
+     {
+      "doc": "T1",
+      "quote": "As you know, we have filings for sure, but so far there are no approvals, and we are expecting some of them to come."
+     },
+     {
+      "doc": "T4",
+      "quote": "we have 0 sales to U.S. and 0 sales to Europe"
+     }
+    ],
+    "watch": "There are no product approvals or customers in Europe yet, so any revenue is unproven and undated."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Uttarakhand's drug regulator suspended manufacture of codeine-containing cough syrup in February 2026, and Windlas has since discontinued these products. The line had contributed ₹55.21 crore in FY26 up to 9 February 2026, and trade generics and institutional revenue fell 30% to ₹36 crore in Q2 FY27.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F005",
+    "quote": "The authority has temporarily suspended the manufacturing of Codeine-containing cough syrup."
+   },
+   {
+    "condition": "Enforcement of the revised Schedule M manufacturing standard has tightened sharply, with plant closures and far more market sampling. Management expects this to favour organised, audited manufacturers like Windlas in a fragmented contract-manufacturing industry.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Many plants have been shuttered, and the regulator has been doing testing."
+   },
+   {
+    "condition": "Indian pharma market volume growth remains low (2.3% in Q2 FY27, 3.4% in Q1 FY27, 2.7% in FY26). Windlas as a contract manufacturer earns on volume rather than price, though it has so far grown well ahead of the market.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The Indian pharmaceutical market reported volume growth of 2.3% during the quarter."
+   },
+   {
+    "condition": "API prices and availability have been volatile since the West Asia crisis and the crude price surge. Windlas is largely cost-plus and passes changes through, but had to carry more inventory during Q1 FY27; management would not say how much of revenue growth came from API prices.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "We have been seeing a lot of volatility though."
+   },
+   {
+    "condition": "Labour costs in Uttarakhand have risen: the state raised minimum wages with retrospective effect, and a statewide labour protest briefly stopped work at some sites on 18 May 2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "there has been further increase in the minimum wage by Uttarakhand government"
+   }
+  ],
+  "summary": "Little at Windlas is new in kind; most of the growth is more of its existing CDMO business, which grew 34% in Q2 FY27 as customers gave it a larger share of their portfolios. The new elements are Plant 6 (oral solids, commercialised September 2026), the injectables plant commissioned in 2024, a fast-growing but small exports vertical (₹46 crore in FY26, 5% of sales), and EU GMP certification that opens Europe, where there are filings but no approvals or sales. Plant 6 takes the stated company revenue ceiling to ₹1,100 crore (₹1,200-1,250 crore with debottlenecking) against trailing sales of ₹983 crore; injectables are sized at about ₹100 crore of capacity. Management says exports and injectables carry better margins than CDMO, but Plant 6 costs and depreciation arrive from Q3 FY27, and non-cash ESOP charges keep reported EBITDA margin near 11% against 13.7% adjusted. Against this, the loss of codeine cough syrups (about ₹55 crore a year) has cut trade generics revenue by about 30%, and replacement launches have not yet filled the gap. A ₹25-30 crore efficiency capex project and a new dosage form, by acquisition or own build, are under consideration with nothing finalised. Still unproven are injectables revenue and utilisation (undisclosed), European approvals, trade generics recovery, and whether capacity will be enough beyond ₹1,100-1,250 crore; management gives no guidance on any of these.",
+  "nothing_new_because": null
+ }
+}

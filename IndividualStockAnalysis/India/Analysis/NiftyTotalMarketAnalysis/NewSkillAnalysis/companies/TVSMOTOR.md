@@ -189,6 +189,8 @@ From the documents:
 - *call of 4 Nov 2026* — “the material cost increase was almost 1.9%, and we have increased selling prices by 1.6%.”
 - *call of 4 Nov 2026* — “I think it's about 1.3%, 1.4% of the turnover.”
 
+**Across the industry** (2/3 Wheelers): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*

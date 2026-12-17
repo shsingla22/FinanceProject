@@ -1,0 +1,1932 @@
+{
+ "symbol": "JSWENERGY",
+ "stamp": "66693a07be1e7a608971f328e3a3fc2f",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:58:36",
+ "usage": {
+  "input": 168474,
+  "output": 25711,
+  "seconds": 225
+ },
+ "cost_usd": 2.376232,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20156.0,
+   "sales_prev_ttm_cr": 15948.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6368.0,
+   "sales_growth_latest_quarter": 0.2300560169982615,
+   "opm_pct": 57.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 128
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 29 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840410",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712600",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627339",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510207",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832112",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706428",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Commissioning of 85 MW of renewable energy capacity'.",
+    "doc_id": "106434112",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Commissioning of Green Hydrogen plant'.",
+    "doc_id": "106436298",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Credit Rating Update Step-down Subsidiaries'.",
+    "doc_id": "106437952",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Allotment of Non-Convertible Debentures",
+    "doc_id": "106440178",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Assignment of Credit Rating - O2 Power Private Limited'.",
+    "doc_id": "106442825",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Resignation — Resignation of Mr Pritesh Vinay as Executive Director (Director Finance) of the company w.e.f. January 01, 2026.",
+    "doc_id": "106447816",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Resignation — Resignation of Mr Pritesh Vinay as Chief Financial Officer of the company w.e.f. January 01, 2026.",
+    "doc_id": "106447820",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106447831",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — Approval of the Company s resolution plan for Raigarh Champa Rail Infrastructure Private Limited by the Committee of Creditors",
+    "doc_id": "106450983",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Assignment of Credit Rating - Clean Solar Power (Bhainsada) Private Limited.",
+    "doc_id": "106464485",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates about Power Purchase Agreement for 400 MW with Karnataka DISCOMS.",
+    "doc_id": "106466971",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 12th December, 2025",
+    "doc_id": "106467015",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Issue of Securities — Preferential issue of equity shares of face value of Rs. 10 each (the Equity Shares ) and convertible warrants of face value of Rs. 10 each (the Warrants ) by the Company.",
+    "doc_id": "106467023",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Preferential issue — Preferential issue Preferential issue of equity shares of face value of Rs. 10 each (the Equity Shares ) and convertible warrants of face value of Rs. 10 each (the Warrants ) by the Company.",
+    "doc_id": "106467026",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — raising of Fund",
+    "doc_id": "106467029",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Appointment — Appointment of Mr Chandrasekaran Prabhakaran as Chief Financial Officer of the company w.e.f. January 01, 2026.",
+    "doc_id": "106467030",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Change in Management — appointment of Mr. Chandrasekaran Prabhakaran as the Chief Financial Officer and a Key Managerial Personnel of the Company with effect from 1st January, 2026",
+    "doc_id": "106467033",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'In terms of Regulation 30 (5) of the SEBI Listing Regulations, 2015, Mr. Chandrasekaran Prabhakaran, in addition to the Joint Managing Director & Chief Executive Officer and the Company Secretary, would be the Key Managerial Personnel authorized to determine the materiality of an event or information and for making disclosures to the Stock Exchanges as per the Company s Policy on Criteria for Det",
+    "doc_id": "106467037",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — the Assignment of Credit Rating - O2 Companies.",
+    "doc_id": "106470206",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — Update - Material litigation under Regulation 30(4) of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106477346",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — Assignment of Credit Rating - XL Xergi Power Private Limited'.",
+    "doc_id": "106482989",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Assignment of Credit Rating - JSW Renew Energy Seventeen Limited'.",
+    "doc_id": "106484565",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Preferential issue — approval of Preferential issue by members of the Company at the Extraordinary General Meeting held on 3 January, 2026",
+    "doc_id": "106486866",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Issue of Securities — approval of issue of equity shares, etc. by members of the Company at the Extraordinary General Meeting of the Company held on 3 January, 2026.",
+    "doc_id": "106486870",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Assignment of Credit Rating - O2 Renewable Energy VII Private Limited",
+    "doc_id": "106488811",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — update on material litigation under Regulation 30(4) of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations)",
+    "doc_id": "106493687",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, on clarifications regarding to the Notice of Extraordinary General Meeting as amended and supplemented by the corrigendum thereto.",
+    "doc_id": "106494740",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — JSW Energy Secures Supply of Turbine Generators for 1,600 MW Salboni Plant",
+    "doc_id": "106498424",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — JSW Energy Secures Supply of Turbine Generators for 1,600 MW Salboni Plant",
+    "doc_id": "106498436",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, in relation to the in-principle approval for the issuance of 95,23,809 equity shares and 4,76,19,047 convertible warrants on a preferential basis.",
+    "doc_id": "106502105",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Power Purchase agreement for 1,600 MW with West Bengal DISCOM",
+    "doc_id": "106502520",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, in relation to the in-principle approval for the issuance of 95,23,809 equity shares and 4,76,19,047 convertible warrants on a preferential basis.",
+    "doc_id": "106503598",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, in relation to the allotment of 95,23,809 equity shares and 4,76,19,047 convertible warrants on a preferential basis.",
+    "doc_id": "106503802",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Company s Resolution Plan for Raigarh Champa Rail Infrastructure Private Limited - Update",
+    "doc_id": "106504581",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — JSW Energy Limited has submitted to the Exchange outcome of the Board Meeting held on 23rd January, 2026",
+    "doc_id": "106506640",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Board meeting held on January 23, 2026.",
+    "doc_id": "106506654",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Appointment — Appointment of Munesh Khanna as Non- Executive Independent Director of the company w.e.f. March 26, 2026.",
+    "doc_id": "106506671",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "News Verification — The Exchange has sought clarification from JSW Energy Limited with respect to recent news item captioned JSW Energy to set up its first nuclear power plant by 2030.. The response from the Company is awaited.",
+    "doc_id": "106511372",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — acquisition of Tidong Power Generation Private Limited by JSW Neo Energy Limited - Update",
+    "doc_id": "106512096",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "News Verification — The Exchange has sought clarification from JSW Energy Limited with respect to recent news item captioned JSW Energy to set up its first nuclear power plant by 2030.. The response from the Company is attached.",
+    "doc_id": "106513092",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — assignment of Credit Rating - Solalite Power Private Limited",
+    "doc_id": "106537115",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, in relation to the Listing approval for 95,23,809 equity shares allotted on a preferential basis",
+    "doc_id": "106543744",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — assignment of Credit Rating - JSW Energy (Kutehr) Limited",
+    "doc_id": "106543843",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — Intimation regarding Newspaper advertisement of Notice of Postal Ballot dated 23rd February, 2026",
+    "doc_id": "106544309",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, in relation to the Trading approvals for 95,23,809 equity shares allotted on a preferential basis",
+    "doc_id": "106545897",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — assignment of Credit Rating - JSW Hydro Energy Limited",
+    "doc_id": "106547026",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Assignment of Credit Rating Jaigad PowerTransco Limited",
+    "doc_id": "106553131",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — assignment of Credit Rating - Mytrah Vayu (Tungabhadra) Private Limited",
+    "doc_id": "106568369",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — material litigation under Regulation 30(4) of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )- Update",
+    "doc_id": "106569969",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — acquisition of Raigarh Champa Rail Infrastructure Private Limited on implementation of the Resolution Plan under the Insolvency and Bankruptcy Code, 2016.",
+    "doc_id": "106570425",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Demerger — Demerger",
+    "doc_id": "106578427",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 in relation to the exercise of Call Option for acquiring the balance 26% Equity Stake in JSW Mahanadi Power Company Limited by the Company",
+    "doc_id": "106585643",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — material litigation under Regulation 30(4) of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106595922",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — assignment of Credit Rating - JSW Green Energy Eight Limited",
+    "doc_id": "106609731",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106610289",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — affirmation of Credit Rating - JSW Renew Energy Twenty Limited",
+    "doc_id": "106610837",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Material litigation under Regulation 30 of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106611786",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Re-affirmation of Credit Rating - Mytrah Vayu (Indravati) Private Limited",
+    "doc_id": "106615227",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — JSW Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616851",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — JSW Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616879",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106616884",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'convening the 32nd Annual General Meeting of the Members of the Company on Thursday, 9th July 2026 '.",
+    "doc_id": "106616901",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106624646",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — intimation of sale of partial stake in JSW Steel Limited",
+    "doc_id": "106626938",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — acquisition of additional equity shares of Toshiba JSW Power Systems Private Limited from Toshiba Corporation",
+    "doc_id": "106629485",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — the submission of the Audited Standalone and Consolidated Financial Statements for the Financial Year ended 31st March 2026",
+    "doc_id": "106630986",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Outcome of Finance Committee Meeting",
+    "doc_id": "106632482",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106632487",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — The Finance Committee of the Board, at its meeting held today has, inter alia, passed the following resolutions: a. Approving the closure of the Issue today; b. Determining and approving the allocation of 7,61,90,476 Equity Shares at an Issue price of Rs 525 per Equity Share; c. Approving and finalizing the confirmation of allocation note; d. Approving and adopting the Placement Document",
+    "doc_id": "106640171",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106640175",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — The Finance Committee of the Board, at its meeting held today has, inter alia, passed the following resolutions: a. Approving the closure of the Issue today; b. Determining and approving the allocation of 7,61,90,476 Equity Shares at an Issue price of Rs 525 per Equity Share; c. Approving and finalizing the confirmation of allocation note; d. Approving and adopting the Placement Document",
+    "doc_id": "106640181",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Qualified Institutional Placement — allotment of securities pursuant to QIP",
+    "doc_id": "106640486",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — allotment of equity shares pursuant to QIP",
+    "doc_id": "106640507",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — allotment of equity shares pursuant to QIP",
+    "doc_id": "106640521",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — the receipt of Order of the Hon ble National Company Law Tribunal, Mumbai Bench ( Hon ble Tribunal ) for holding meetings of the Equity Shareholders and Unsecured Creditors of the Company",
+    "doc_id": "106654046",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — affirmation of Credit Rating - JSW Hydro Energy Limited",
+    "doc_id": "106656340",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — commissioning of Halol Wind Blade Manufacturing Plant",
+    "doc_id": "106657471",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — affirmation of Credit Rating - JSW Hydro Energy Limited",
+    "doc_id": "106658678",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Newspaper Publication",
+    "doc_id": "106658974",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Newspaper Publication",
+    "doc_id": "106660833",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Newspaper Advertisement Notice to Equity Shareholders",
+    "doc_id": "106660990",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — commissioning of 150 MW Hydro Project of Tidong Power Generation Private Limited ( Tidong Power )",
+    "doc_id": "106662044",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — acquisition of Maruti Clean Coal and Power Limited by the Company",
+    "doc_id": "106662650",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — Newspaper Advertisement Notice of the 32nd Annual General Meeting (AGM)",
+    "doc_id": "106665674",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — the Notice of NCLT convened meeting of the Equity Shareholders of JSW Energy Limited to be held on 20th July 2026 as per the directions of the Hon ble National Company Law Tribunal, Mumbai Bench",
+    "doc_id": "106667226",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — the Notice of NCLT convened meeting of the Unsecured Creditors of JSW Energy Limited to be held on 20th July 2026 as per the directions of the Hon ble National Company Law Tribunal, Mumbai Bench",
+    "doc_id": "106667252",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Newspaper Advertisement Notice of the NCLT convened meetings of Equity Shareholders and Unsecured Creditors to approve the proposed scheme of arrangement between GE Power India Limited (\"Demerged Company\") and JSW Energy Limited (\"Company\" or \"Resulting Company\") and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013.",
+    "doc_id": "106667935",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — letter to the Members providing web-link and QR code for accessing the Integrated Annual Report for the Financial Year 2025-26",
+    "doc_id": "106668346",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — affirmation of Credit Rating - Barmer Lignite Mining Company Limited",
+    "doc_id": "106668374",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — affirmation of Credit Rating - JSW Energy (Barmer) Limited",
+    "doc_id": "106668381",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Notice of the NCLT convened meetings of Equity Shareholders and Unsecured Creditors to approve the proposed scheme of arrangement between GE Power India Limited (\"Demerged Company\") and JSW Energy Limited (\"Company\" or \"Resulting Company\") and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013.",
+    "doc_id": "106668706",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Notice of the NCLT convened meetings of Equity Shareholders and Unsecured Creditors to approve the proposed scheme of arrangement between GE Power India Limited (\"Demerged Company\") and JSW Energy Limited (\"Company\" or \"Resulting Company\") and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013.",
+    "doc_id": "106668742",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — assignment of Credit Rating - JSW Renew Energy Three Limited",
+    "doc_id": "106677972",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Capacity Addition",
+    "doc_id": "106691099",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — JSW Energy PSP Eleven Limited secures BESS and PCS orders from Bondada Renewable Energy",
+    "doc_id": "106693964",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — the Outcome and Proceedings of the meetings of Equity Shareholders and Unsecured Creditors convened pursuant to the Order dated 2nd June 2026 of the Hon ble National Company Law Tribunal, Mumbai Bench ( NCLT )",
+    "doc_id": "106704095",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — update on acquisition of additional equity shares of Toshiba JSW Power Systems Private Limited from Toshiba Corporation",
+    "doc_id": "106705476",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — upgrade in credit rating - JSW Renewable Energy (Vijayanagar) Limited",
+    "doc_id": "106705811",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Environmental, Social and Governance rating",
+    "doc_id": "106705816",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — the Voting Results and Scrutinizer's Reports Under Regulation 44 (3) Of The Securities and Exchange Board of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106706294",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — JSW Energy Limited has submitted to the Exchange, Outcome of the Board Meeting held on 22nd July 2026",
+    "doc_id": "106706415",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — upgrade and affirmation of Credit Rating JSW Energy (Utkal) Limited",
+    "doc_id": "106708501",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — assignment of Credit Rating JSW Renew Energy Twelve Limited",
+    "doc_id": "106716118",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — assignment of Credit Rating JSW Renew Energy Twelve Limited",
+    "doc_id": "106716130",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — affirmation of Credit Rating JSW Renew Energy Ten Limited",
+    "doc_id": "106722848",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Assignment and Affirmation of Credit Rating JSW Renewable Energy (Cement) Limited",
+    "doc_id": "106726288",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — assignment of Credit Rating JSW Renew Energy Thirty Two Limited",
+    "doc_id": "106729602",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — assignment of Credit Rating JSW Renewable Energy Dolvi Three Limited",
+    "doc_id": "106729630",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"JSW Energy Completes 300 MW Maruti Clean Coal Acquisition, taking installed capacity to 14,835 MW\".",
+    "doc_id": "106730402",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — the update on the acquisition of Maruti Clean Coal and Power Limited by the Company.",
+    "doc_id": "106730415",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — assignment and Re-affirmation of Credit Rating - JSW Mahanadi Power Company Limited",
+    "doc_id": "106730592",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 08, 2026.",
+    "doc_id": "106733156",
+    "opened": false
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106733172",
+    "opened": false
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Capacity Addition",
+    "doc_id": "106734666",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — execution of Shareholders Agreement by JSW Neo Energy Limited with Druk Green Power Corporation Limited for the joint development of the 920 MW Punatsangchhu-III Hydroelectric Project, Bhutan",
+    "doc_id": "106738763",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — assignment and affirmation of Credit Rating JSW Mahanadi Power Company Limited",
+    "doc_id": "106745533",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — update on Material litigation under Regulation 30(4) of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106750855",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — the affirmation of Credit Rating - JSW Renew Energy Two Limited",
+    "doc_id": "106751126",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — update on Material litigation under Regulation 30(4) of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106752414",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — resignation of Senior Management Personnel",
+    "doc_id": "106763681",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — reaffirmation and upgrade of Credit Rating - O2 Companies",
+    "doc_id": "106764489",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — JSW Energy surpasses 15 GW of capacity milestone; adds 1,572 MW in FY27",
+    "doc_id": "106769414",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — reaffirmation and assignment of Credit Rating - O2 Companies",
+    "doc_id": "106771576",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — assignment and affirmation of Credit Rating JSW Energy Limited",
+    "doc_id": "106776614",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — assignment and affirmation of Credit Rating",
+    "doc_id": "106779429",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — assignment and affirmation of Credit Rating JSW Neo Energy Limited",
+    "doc_id": "106779666",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — affirmation of Credit Rating JSW Renewable Energy (Coated) Limited",
+    "doc_id": "106782397",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — update on Material litigation under Regulation 30(4) of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations)",
+    "doc_id": "106785339",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — JSW Energy secures Turbine-Generators for entire 3,200 MW Salboni Thermal Project with 1,600 MW Phase-II Order with Toshiba JSW Power Systems Private Limited ( Toshiba JSW )",
+    "doc_id": "106793559",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — allotment of 50,000 Non- Convertible Debentures of face value Rs. 1,00,000/- each",
+    "doc_id": "106799045",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — assignment of Credit Rating JSW Thermal Energy Limited",
+    "doc_id": "106801173",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — assignment of Credit Rating Maruti Clean Coal & Power Limited",
+    "doc_id": "106801182",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Intimation of receipt of copy of order sanctioning the Scheme of Arrangementbetween GE Power India Limited ( GEPIL or Demerged Company ) and JSW Energy Limited ( Company or Resulting Company ) and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013 ( Scheme )",
+    "doc_id": "106805660",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — JSW Energy s Installed Capacity Reaches 15.1 GW; Adds 1.7 GW since April 2026",
+    "doc_id": "106807427",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Intimation regarding newspaper publication of the Notice of Postal Ballot",
+    "doc_id": "106809601",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — assignment of Credit Rating JSW Renewable Energy Dolvi Three Limited",
+    "doc_id": "106811692",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — assignment of Credit Rating JSW Renew Energy Thirty Two Limited",
+    "doc_id": "106811700",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — affirmation of Credit Rating JSW Renew Energy Limited",
+    "doc_id": "106813029",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — assignment of Credit Rating - O2 Companies",
+    "doc_id": "106816342",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — intimation of receipt of certified copy of order sanctioning the Scheme of Arrangement between GE Power India Limited ( GEPIL or Demerged Company ) and JSW Energy Limited ( Company or Resulting Company ) and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013 ( Scheme )",
+    "doc_id": "106816988",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — assignment of Credit Rating",
+    "doc_id": "106827653",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — JSW Energy Limited has submitted to the Exchange, outcome of the Board meeting held on 28th October, 2026",
+    "doc_id": "106832104",
+    "opened": false
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — raising of long-term funds.",
+    "doc_id": "106832136",
+    "opened": false
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — extending the validity of existing approval from the Members of the Company for fund raise.",
+    "doc_id": "106832157",
+    "opened": false
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Appointment — Appointment of Mr. Chandrasekaran Prabhakaran as an Additional and Whole-time Director designated as Director (Finance) of the company w.e.f. October 28, 2026.",
+    "doc_id": "106832173",
+    "opened": false
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Capacity Addition",
+    "doc_id": "106850909",
+    "opened": true
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — assignment of Credit Rating",
+    "doc_id": "106851558",
+    "opened": true
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — material litigation under Regulation 30(4) of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) - Update",
+    "doc_id": "106864772",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — change in address of the Registrar and Share Transfer Agent's Corporate Office",
+    "doc_id": "106871778",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — allotment of 75,000 Non-Convertible Debentures of face value of Rs. 1,00,000 each",
+    "doc_id": "106873139",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — acquisition of Sapana Sakar Buildcon Private Limited by JSW Renew Energy Seventeen Limited",
+    "doc_id": "106873348",
+    "opened": true
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Intimation regarding newspaper publication of the Notice of Postal Ballot",
+    "doc_id": "106875221",
+    "opened": true
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — reaffirmation and assignment of Credit Rating",
+    "doc_id": "106877043",
+    "opened": true
+   },
+   {
+    "id": "F154",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — assignment of Credit Rating",
+    "doc_id": "106878085",
+    "opened": true
+   },
+   {
+    "id": "F155",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — Capacity Addition - JSW Energy s installed capacity scales to 15.3 GW approximately 1.9 GW added since April 2026",
+    "doc_id": "106879818",
+    "opened": true
+   },
+   {
+    "id": "F156",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — withdrawal of Credit Rating assigned to certain step-down subsidiaries",
+    "doc_id": "106882983",
+    "opened": true
+   },
+   {
+    "id": "F157",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — affirmation of Credit Rating JSW Renewable Energy (Dolvi) Limited",
+    "doc_id": "106882988",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JSW Energy generates and sells electricity in India. As of 5 October 2026 it had 15,147 MW installed: 5,958 MW thermal (39%) and 9,189 MW renewable (wind 3,125 MW, solar 2,426 MW, hybrid 1,857 MW, hydro 1,781 MW). About 96% of capacity is sold under long-term power purchase agreements to state distribution companies, SECI, JSW Group companies (group captive, about 20% of capacity) and other commercial and industrial buyers; about 4% is open for merchant sale. In Q2 FY27, revenue from operations was ₹6,368 crore, of which the thermal segment was ₹3,815 crore (about 60%) and renewables ₹2,532 crore (about 40%).",
+  "new": [
+   {
+    "name": "Battery storage container assembly plant, Pune (5 GWh) and first external order",
+    "kind": "business_line",
+    "what": "The company commissioned a 5 GWh a year battery container assembly plant in Pune in Q4 FY26 and has begun selling battery storage systems to outside buyers as well as using them for its own projects. In July 2026 its subsidiary won its first large outside order, ₹443.74 crore for 200 MW / 400 MWh, from Bondada Renewable Energy. This is equipment manufacturing and sale, which the company did not do before; cells are still imported and there is no long-term cell supplier tie-up.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Plant commissioned in Q4 FY26; first large external order in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 443.74,
+     "capex_cr": null,
+     "target": "Management said the plant at full running gives a margin of about $2.75 to $3 per kWh, about $15 million a year, which it put at close to ₹150-odd crore of EBITDA.",
+     "market": null
+    },
+    "numbers_note": "The $15 million a year converts to about ₹128 crore at 85 per US$; management itself said about ₹150-odd crore. No revenue has been disclosed for this business.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The one disclosed order of ₹443.74 crore is about 2.2% of trailing sales of ₹20,156 crore. That order covers 400 MWh against 5 GWh of annual capacity, so more is possible, but part of the output goes to the company's own projects and no external sales target is given.",
+    "earnings_effect": "Thin assembly margin: about ₹150 crore of EBITDA a year at full capacity as management put it, small against quarterly EBITDA of ₹3,907 crore. Management said this is the return profile of what it has invested, with cell making under evaluation.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On the 5 GWh battery plant which we have commissioned in Q4FY26, we have received our first large external order of about ₹ 440 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "If you look at the overall capacity running, it will be about $15 million in a year."
+     },
+     {
+      "doc": "T3",
+      "quote": "Further, our 5 GWh battery assembly facility in Pune was commissioned in Q4 FY26, and the commercial sales of the battery storage have already commenced."
+     }
+    ],
+    "watch": "Only one external order is disclosed, cells are imported from China with no long-term supplier tie-up, and the margin per kWh is small."
+   },
+   {
+    "name": "Own thermal equipment supply: GE Power India boiler business (Durgapur) and larger stake in Toshiba JSW",
+    "kind": "acquisition",
+    "what": "The company is acquiring GE Power India's boiler manufacturing business at Durgapur through a scheme of arrangement, which the NCLT sanctioned on 1 October 2026; closing is still awaited. In July 2026 it also raised its stake in Toshiba JSW Power Systems, the turbine-generator maker, to 10.7% on a fully diluted basis. It has placed the boiler order for the whole 3,200 MW Salboni project with Durgapur and all four turbine-generator orders with Toshiba JSW, so the equipment for its thermal build is sourced in-house or from an associate.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Scheme approved by the board in September 2025; NCLT sanction on 1 October 2026; Toshiba JSW stake increase completed 21 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Durgapur nameplate capacity is 1.1 GW a year as is, to be raised to 1.6 GW (two 800 MW boilers a year) with de-bottlenecking and minor investment.",
+     "market": null
+    },
+    "numbers_note": "No purchase price, revenue or order value is given for the boiler business in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The boilers are for the company's own Salboni project, so the benefit shows up as lower project cost and timing certainty rather than as sales. The documents give no external sales figure or target.",
+    "earnings_effect": "Not stated as profit; management says it lets the company build thermal capacity at one of the lowest capital costs in the industry and removes equipment supply risk.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have placed the boiler order for the entire Salboni project with the Durgapur facility, which sits in the same state as the project."
+     },
+     {
+      "doc": "T2",
+      "quote": "That has a nameplate capacity as of now, as is where is basis is 1.1 GW, means if we say 800 MW boiler, it can make 1.3 boilers in a year."
+     },
+     {
+      "doc": "T1",
+      "quote": "we raised our stake in Toshiba JSW Power Systems to 10.7% in July."
+     }
+    ],
+    "watch": "The boiler transaction had not closed as of the last call, and the company has no record of running a boiler factory on the timelines its PPAs require."
+   },
+   {
+    "name": "Wind blade manufacturing at Halol (and Chitradurga)",
+    "kind": "capacity",
+    "what": "The company commissioned its own wind blade plant at Halol, Gujarat on 8 June 2026, with capacity of up to 450 blades a year, enough for about 600 MW of wind projects. A second plant at Chitradurga, Karnataka was on track for completion in Q3 FY27. The blades are for the company's own wind projects, to cut logistics and foreign exchange cost.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Halol commissioned 8 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annual capacity of up to 450 blades, about 600 MW of wind installations a year; Chitradurga completion in Q3 FY27.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The blades are made for the company's own wind projects and no outside sales are described, so it adds nothing to reported sales directly.",
+    "earnings_effect": "Lowers the capital cost of wind projects and so improves project returns, as management puts it; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Halol wind blade facility has been producing blades for our wind projects since its commissioning in June, and the Chitradurga facility remains on track for completion in Q3 FY27."
+     }
+    ],
+    "watch": "The cost saving is not quantified anywhere in the documents."
+   },
+   {
+    "name": "Utkal plant moved from merchant sale to long-term contracts",
+    "kind": "order",
+    "what": "The 700 MW Utkal thermal plant, which sold mostly in the short-term market, began supplying 400 MW (net) to Karnataka distribution companies under a 25-year PPA at ₹5.78 per unit from 1 April 2026, plus 115 MW to Assam under a two-year PPA. This cut the company's open capacity to about 4% and lifted Utkal's results sharply once the plant ran well in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "PPA disclosed 12 December 2025; supply from 1 April 2026",
+    "numbers": {
+     "revenue_cr": 694,
+     "revenue_period": "Q2 FY27 (JSW Energy (Utkal) revenue from operations)",
+     "share_of_sales_pct": 10.9,
+     "growth_pct": 71,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Tariff of ₹5.78 per unit in year one, of which ₹4.04 is fixed and ₹1.74 variable, for 25 years.",
+     "market": null
+    },
+    "numbers_note": "Share and growth are computed from the presentation: Utkal revenue of ₹694 crore in Q2 FY27 against ₹406 crore a year earlier, and consolidated revenue from operations of ₹6,368 crore. Utkal EBITDA was ₹368 crore against ₹107 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Utkal was already about 11% of consolidated revenue from operations in Q2 FY27 (₹694 crore of ₹6,368 crore); H1 FY27 revenue was ₹1,211 crore. It is a fixed 700 MW plant, so its share will drift down as the rest of the company grows.",
+    "earnings_effect": "Utkal EBITDA more than tripled year on year to ₹368 crore in Q2 FY27, on PPA realisations well above the exchange prices of a year earlier and better plant running.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Utkal had an exceptional quarter, now that it operates under long-term PPAs."
+     },
+     {
+      "doc": "T4",
+      "quote": "So as I told you, this is the exact tariff is ₹5.78, out of which, the fixed part is ₹4.04 and ₹1.74 variable cost."
+     }
+    ],
+    "watch": "Q1 FY27 was weak because of an outage; the fixed charge depends on keeping the plant available, and the Assam contract runs only two years."
+   },
+   {
+    "name": "Maruti Clean Coal & Power acquisition (300 MW thermal, Chhattisgarh)",
+    "kind": "acquisition",
+    "what": "The company completed the purchase of 100% of Maruti Clean Coal & Power in August 2026 at an enterprise value of ₹1,410 crore. The 300 MW domestic-coal plant has 195 MW (net) under a long-term PPA with Rajasthan distribution companies with about 14 years left, and about 64 MW open for merchant sale. Management also sees an option to expand capacity at the site.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Agreement signed 13 June 2026; completed August 2026",
+    "numbers": {
+     "revenue_cr": 129,
+     "revenue_period": "55 days from acquisition to 30 September 2026 (within Q2 FY27)",
+     "share_of_sales_pct": 2.0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1410,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1,410 crore is the enterprise value paid, not capex. The Q1 FY27 presentation gave estimated FY26 EBITDA of ₹279 crore. The share of sales is ₹129 crore against Q2 revenue from operations of ₹6,368 crore, for only 55 days.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Revenue of ₹129 crore in 55 days works out to roughly ₹850 crore over a full year, about 4% of trailing sales of ₹20,156 crore.",
+    "earnings_effect": "Management says it is EBITDA and profit accretive from day one and lowers net leverage; it earned about ₹45 crore of EBITDA in 55 days.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We completed the acquisition of Maruti Clean Coal & Power in August at an enterprise value of ₹1,410 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Q2, this plant generated about ₹45 crore of EBITDA in just 55 days, from our acquisition on August 6th to the end of the quarter."
+     }
+    ],
+    "watch": "It is a small subcritical plant, and the brownfield expansion management mentions is only an option with no step taken."
+   },
+   {
+    "name": "KSK Mahanadi brownfield expansion (1,800 MW more)",
+    "kind": "capacity",
+    "what": "The company is doubling the Mahanadi thermal plant from 1,800 MW to 3,600 MW. The 600 MW fourth unit is due in FY28 and the remaining 1,200 MW in FY29; equipment orders are placed and common infrastructure for 3,600 MW already exists. No PPA is signed yet for the new units, and management may keep part of it for merchant sale.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Fourth unit work under way since the plant was acquired in March 2025; the 1,200 MW was moved to under construction in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "600 MW fourth unit in FY28 and the balance 1,200 MW by FY29, at capex per MW at least 25% to 30% below the industry average.",
+     "market": null
+    },
+    "numbers_note": "The existing 1,800 MW earned revenue of ₹1,481 crore and EBITDA of ₹655 crore in Q2 FY27; the documents give no revenue or tariff for the new units.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The existing 1,800 MW produced ₹2,775 crore of revenue in H1 FY27, about ₹5,500 crore a year. A second 1,800 MW at similar realisations would be of that order, against trailing sales of ₹20,156 crore that will themselves be larger by FY29.",
+    "earnings_effect": "Management says the low fuel cost (the plant is next to the mine) and low capex per MW make it attractive whether sold under PPA or merchant; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At KSK, the 600 MW fourth unit remains on track for FY28, and the balance 1,200 MW by FY29."
+     },
+     {
+      "doc": "T1",
+      "quote": "the investment in Mahanadi expansion, doubling the capacity will be at least 25% to 30% lower cost per MW capex as compared to the industry average."
+     }
+    ],
+    "watch": "No PPA is signed for the 1,800 MW, and an analyst on the call questioned whether a three-year build is optimistic."
+   },
+   {
+    "name": "Salboni greenfield thermal project, West Bengal (3,200 MW)",
+    "kind": "capacity",
+    "what": "The company holds two 1,600 MW PPAs with the West Bengal distribution company for a four-unit, 3,200 MW ultra-supercritical plant at Salboni; the second PPA was signed in January 2026. Land and environmental clearance are in place, site work on Phase I has started, and turbine-generator orders for all four units and the boiler order are placed. The first unit is expected by 2030, and only 800 MW is counted in the 30 GW target for 2030.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "First PPA in FY25; second 1,600 MW PPA signed January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 16000,
+     "target": "First unit by 2030; fixed charge of about ₹3.6 per unit for Phase I and ₹4.06 for Phase II, with fuel passed through.",
+     "market": null
+    },
+    "numbers_note": "The ₹16,000 crore is management's figure for Phase I (2 x 800 MW) only. The Q2 FY27 presentation shows total tariffs of ₹5.45 and ₹5.81 per unit for the two phases.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The first unit is expected only by 2030, so nothing reaches sales within about three years. The remaining 2,400 MW falls beyond the 2030 target.",
+    "earnings_effect": "Not stated in rupees; management describes the fixed tariffs as among the most attractive of recent thermal bids and all projects as meeting mid-teen return thresholds.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At Salboni, Turbine Generator orders for all four 800 MW units, totalling 3,200 MW, are now in place, with the Phase II turbines ordered from Toshiba JSW in September."
+     },
+     {
+      "doc": "T1",
+      "quote": "Site work on Phase I is progressing well, and the first unit is expected by 2030."
+     }
+    ],
+    "watch": "This is a four-year-plus greenfield build that depends on boilers from a factory the company has not yet taken over."
+   },
+   {
+    "name": "Renewable build-out of about 3 GW a year (including the O2 Power platform)",
+    "kind": "capacity",
+    "what": "The company is adding wind, solar and hybrid capacity at about 3 GW a year, against about 1.2 GW of organic additions in all of FY26. It commissioned 1.4 GW in H1 FY27 and says the remaining 1.6 GW for FY27 has land, connectivity and PPAs fully secured. Part of the pipeline is the O2 Power platform acquired in April 2025.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "O2 Power acquired April 2025; the 3 GW a year pace began in FY27",
+    "numbers": {
+     "revenue_cr": 2532,
+     "revenue_period": "Q2 FY27 (whole renewable segment, including hydro)",
+     "share_of_sales_pct": 39.8,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20000,
+     "target": "3 GW of renewable commissioning in FY27 and 2.5 GW to 3 GW every year after; 30 GW of total generation capacity by 2030.",
+     "market": null
+    },
+    "numbers_note": "Revenue, share and growth are for the whole renewable segment, not only the newly added capacity. The ₹20,000 crore is total FY27 capex guidance, of which management said ₹4,000-5,000 crore is for thermal and pumped storage. O2 Power alone had revenue of ₹442 crore in Q2 FY27 against ₹309 crore a year earlier.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management gave about ₹75 lakh of steady-state EBITDA per MW for wind and solar, so each 3 GW year adds about ₹2,250 crore of EBITDA and three years about ₹6,750 crore. That is large against trailing sales of ₹20,156 crore, though thermal sales will also grow.",
+    "earnings_effect": "Renewable segment EBITDA rose 31% to ₹2,195 crore in Q2 FY27. Management says profit after tax lags at first because depreciation and interest start at commissioning, and improves over 4-5 years as assets stabilise.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The pipeline is substantially de-risked, and we are confident of achieving our 3 GW commissioning target for FY27, supported by planned capex of around ₹20,000 crore."
+     },
+     {
+      "doc": "T3",
+      "quote": "you can say that almost INR 75 lakh MW is what you can take as the steady state EBITDA for full year capacity available."
+     }
+    ],
+    "watch": "Grid evacuation delays and curtailment (₹59 crore of revenue lost in Q2 FY27) could slow commissioning, and 2,761 MW of the pipeline still has no signed PPA."
+   },
+   {
+    "name": "Commercial, industrial and group captive supply growing to over 8.5 GW",
+    "kind": "customer_class",
+    "what": "Capacity sold to JSW Group companies and outside commercial and industrial buyers stands at 3.7 GW, about 25% of operating capacity, and management expects over 8.5 GW by 2030. The group's round-the-clock power need is expected to more than double to about 7 GW by 2032 as JSW Steel expands. Management says this customer class is its focus area and is more attractive on pricing and returns; third-party customers named include Amazon, a cement company and Indus Towers, with data centre discussions under way.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Group MoUs for 6.2 GW were signed in Q2 FY24; third-party C&I pipeline rose in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "C&I including group captive to grow from 3.7 GW to over 8.5 GW by 2030; 2 GW of group captive is under advanced discussion.",
+     "market": "The JSW Group's round-the-clock power requirement is expected to more than double to around 7 GW by 2032."
+    },
+    "numbers_note": "The documents give capacity only, not revenue, for this customer class; it overlaps with the renewable build-out above.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The additional roughly 4.9 GW (3.7 GW to 8.6 GW) is about 16% of the 30 GW targeted for 2030. This is a capacity share, used because no revenue is disclosed, and much of it arrives after three years.",
+    "earnings_effect": "Management finds C&I more attractive on pricing and returns than utility contracts, and off-grid group captive is insulated from grid curtailment; all projects must meet mid-teen returns.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our installed C&I portfolio, including group captive, stands at 3.7 GW, about 25% of our total operating capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect it to grow to over 8.5 GW by 2030, with Group companies contributing a large share."
+     },
+     {
+      "doc": "T1",
+      "quote": "Of the 6.2 GW of MoUs signed with Group companies in Q2FY24, 4.5 GW is yet to be tied up, and 2 GW of this is under advanced discussion."
+     }
+    ],
+    "watch": "4.5 GW of the group MoUs is not yet contracted, and the demand depends on related-party expansion plans."
+   },
+   {
+    "name": "Energy storage as a service: battery projects and pumped hydro",
+    "kind": "business_line",
+    "what": "The company has 29.6 GWh of storage locked in: 3.2 GWh of battery storage and 26.4 GWh of pumped hydro. It expects to commission about 1 GWh of standalone battery projects in FY27, mainly in Rajasthan and Kerala. Two 12 GWh pumped hydro projects (Bhavali for Maharashtra, due FY2030; Kandhaura for Uttar Pradesh, due FY2031) have signed agreements. Storage is a revenue stream the company does not have today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Battery project commissioning expected in FY27; pumped hydro contracts due FY2030 and FY2031",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "40 GWh of energy storage by 2030; about 1 GWh of battery storage commissioned in FY27.",
+     "market": null
+    },
+    "numbers_note": "Pumped hydro tariffs are ₹84.6 lakh per MW a year for the 1,500 MW Maharashtra contract and ₹77.2 lakh per MW a year for the 1,500 MW Uttar Pradesh contract, which works out to about ₹1,269 crore and ₹1,158 crore a year. No capex figure is given by the company.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Within about three years only the roughly 1 GWh of battery projects will be earning, and no revenue is given for them. The two pumped hydro contracts work out to about ₹2,427 crore a year but start only in FY2030 and FY2031.",
+    "earnings_effect": "Management says pumped hydro returns will be well above its mid-teen benchmark, in the high teens; the business is in its investment phase now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Further, on our energy storage pursuits, we expect to commission about 1 GWh of projects in FY27."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our locked-in storage capacity now stands at 29.6 GWh, of which 3.2 GWh are in Battery Energy Storage and 26.4 GWh in the remunerative Pumped Hydro space."
+     }
+    ],
+    "watch": "Kandhaura still awaits forest clearance and grid connectivity, 1.5 GWh of battery and 2.4 GWh of pumped hydro have no signed agreement, and the 40 GWh target exceeds what is locked in."
+   },
+   {
+    "name": "Green hydrogen plant at Vijayanagar",
+    "kind": "business_line",
+    "what": "In November 2025 the company commissioned its first green hydrogen plant, next to JSW Steel's Vijayanagar works. It supplies 3,800 tonnes a year of green hydrogen and 30,000 tonnes a year of green oxygen to JSW Steel under a seven-year offtake agreement, for low-carbon steel making.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commissioned 11 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give volumes (3,800 tonnes a year) but no price, revenue or expansion target, so it cannot be sized against sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "The plant will supply 3,800 tons per annum (TPA) of green hydrogen, along with green oxygen of 30,000 TPA to JSW Steel for low-carbon steel production."
+     }
+    ],
+    "watch": "It is a single plant with one related-party customer and was not discussed in the last three calls."
+   },
+   {
+    "name": "Bhutan hydro joint venture (920 MW Punatsangchhu-III)",
+    "kind": "geography",
+    "what": "In August 2026 a subsidiary signed a shareholders' agreement with Druk Green Power Corporation, owned by the Royal Government of Bhutan, to jointly develop the 920 MW Punatsangchhu-III hydro project, with the JSW side holding 49%. It is the company's first generation venture outside India. The project is at the detailed project report stage, and cost and timelines are expected by June 2027.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Shareholders' agreement signed 12 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management lists it as a growth driver beyond 2030.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No cost, tariff or commissioning date is given, and the company would hold a 49% minority stake, so it may not be consolidated in sales at all.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F115",
+      "quote": "in which DGPC and JSWNEL shall hold 51% and 49% equity stake, respectively."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are working. It is at a DPR stage."
+     }
+    ],
+    "watch": "Nothing is built, the joint venture company is still being formed, and the project falls after 2030."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-20",
+    "what": "Second 1,600 MW power purchase agreement for the Salboni thermal project, taking the site to 3,200 MW",
+    "customer": "West Bengal distribution company (WBSEDCL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "I am pleased to announce the signing of our second 1,600 MW PPA with West Bengal Discom for a second thermal power project at Salboni, increasing our total capacity at the site to 3,200 MW."
+   },
+   {
+    "date": null,
+    "what": "Pumped hydro storage agreements of 1,500 MW each (12 GWh each) for the Bhavali project in Maharashtra and the Kandhaura project in Uttar Pradesh",
+    "customer": "MSEDCL and UPPCL",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "One is the Bhavali project in Maharashtra with MSEDCL of 1,500 MW."
+   },
+   {
+    "date": "2025-12-12",
+    "what": "25-year power purchase agreement for 400 MW from the Utkal plant at ₹5.78 per unit, from 1 April 2026",
+    "customer": "Karnataka distribution companies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Currently, our open capacity stands at approximately 8%, which will further reduce to around 5% from April 1, 2026, following the securing of a 400 MW 25-year PPA for our Utkal plant with Karnataka discoms."
+   },
+   {
+    "date": "2026-07-10",
+    "what": "First large external order for the Pune battery plant: battery storage and power conversion systems for 200 MW / 400 MWh",
+    "customer": "Bondada Renewable Energy Private Limited",
+    "value_cr": 443.74,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "On the 5 GWh battery plant which we have commissioned in Q4FY26, we have received our first large external order of about ₹ 440 crore."
+   },
+   {
+    "date": null,
+    "what": "Short-term (two-year) power purchase agreement for 115 MW from the Utkal plant",
+    "customer": "Assam distribution company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Additionally, we have also signed a 115 MW Short term PPA at Utkal with Assam discom which further reduces our exposure towards merchant markets."
+   },
+   {
+    "date": "2025-11-11",
+    "what": "Seven-year offtake for 3,800 tonnes a year of green hydrogen and 30,000 tonnes a year of green oxygen",
+    "customer": "JSW Steel",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F002",
+    "quote": "The plant will supply 3,800 tons per annum (TPA) of green hydrogen, along with green oxygen of 30,000 TPA to JSW Steel for low-carbon steel production."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-07",
+    "kind": "acquisition",
+    "with": "Maruti Clean Coal and Power Limited (bought from Kolahai Infotech and SFI Parcel Services)",
+    "what": "Purchase of 100% of a 300 MW domestic-coal thermal plant in Chhattisgarh",
+    "opens": "Adds contracted thermal capacity with 64 MW of merchant exposure and an option to expand at the site",
+    "value_cr": 1410,
+    "doc": "T1",
+    "quote": "We completed the acquisition of Maruti Clean Coal & Power in August at an enterprise value of ₹1,410 crore."
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "GE Power India Limited (boiler business, Durgapur)",
+    "what": "Scheme of arrangement to take over the boiler manufacturing business; NCLT sanction received, closing awaited",
+    "opens": "In-house boiler supply for the Salboni project and future thermal units",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have placed the boiler order for the entire Salboni project with the Durgapur facility, which sits in the same state as the project."
+   },
+   {
+    "date": "2026-07-21",
+    "kind": "partnership",
+    "with": "Toshiba JSW Power Systems Private Limited (shares bought from Toshiba Corporation)",
+    "what": "Stake raised to 10.7% on a fully diluted basis from 2.4%",
+    "opens": "Secures turbine-generator supply; all four Salboni turbine orders are placed with this associate",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we raised our stake in Toshiba JSW Power Systems to 10.7% in July."
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "joint_venture",
+    "with": "Druk Green Power Corporation Limited (Royal Government of Bhutan)",
+    "what": "Shareholders' agreement to jointly develop the 920 MW Punatsangchhu-III hydro project on a build-own-operate-transfer basis",
+    "opens": "First generation venture outside India",
+    "value_cr": null,
+    "doc": "F115",
+    "quote": "in which DGPC and JSWNEL shall hold 51% and 49% equity stake, respectively."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Tidong Power Generation Private Limited (from Statkraft)",
+    "what": "Purchase of a 150 MW run-of-river hydro project in Himachal Pradesh, acquired in January 2026 and fully commissioned on 12 June 2026",
+    "opens": "A fourth hydro plant, with 75 MW under PPA to Uttar Pradesh and the rest open for merchant sale",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We also acquired the 150 MW Tidong hydropower plant from Statkraft, which is at an advanced stage of completion."
+   },
+   {
+    "date": "2026-04-09",
+    "kind": "acquisition",
+    "with": "JSW Mahanadi Power Company Limited (KSK Mahanadi) minority holders",
+    "what": "Notice served to exercise the call option on the remaining 26% stake; the price was not yet fixed",
+    "opens": "Full ownership of the Mahanadi plant, cutting the profit that goes to minority holders",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we have already serviced a notice to exercise our call option in KSK Mahanadi to acquire the balance 26% stake"
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "acquisition",
+    "with": "Raigarh Champa Rail Infrastructure Private Limited",
+    "what": "Acquired through an insolvency resolution plan; it provides rail infrastructure to the Mahanadi plant",
+    "opens": "Control of coal logistics for the Mahanadi plant and its expansion",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we have also received the NCLT approval in relation to the Resolution Plan submitted by the Company for Raigarh Champa Rail Infrastructure Private Limited, which provides rail infrastructure to our KSK plant."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Electricity demand has swung from 0.9% growth in FY26 to double-digit growth, with peak demand around 270 GW",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Power demand in Q2 FY27 grew about 11.1% year-on-year, building on 8.3% growth in Q1."
+   },
+   {
+    "condition": "State buyers are shifting procurement towards firm, dispatchable power, including long-term thermal contracts at higher tariffs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "States awarded around 17 GW of long-term thermal capacity at tariffs of about ₹5.4 to ₹6.3 per unit in FY26, and a further 18 GW of thermal tenders are currently under bidding."
+   },
+   {
+    "condition": "Exchange power prices have risen sharply on tight coal supply and strong demand; the company has only about 4% of capacity open to benefit",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Day-Ahead Market prices averaged ₹5.7 per unit in Q2 FY27."
+   },
+   {
+    "condition": "Imported coal prices are up on the Middle East conflict; the company says its shift to domestic coal and job-work arrangements shield it",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "API4 benchmark coal prices averaged close to US$115 per tonne in Q2 FY27, up around 28% year-on-year from US$90 per tonne."
+   },
+   {
+    "condition": "Grid evacuation constraints are curtailing renewable output, mainly in Rajasthan and Gujarat",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In Q2, our curtailed units stood at ~225 MUs with a Revenue impact of Rupees 59 Crores."
+   }
+  ],
+  "summary": "Most of what is new at JSW Energy is more of its existing business at larger scale: about 3 GW of renewables a year, the Utkal plant moving to long-term contracts (already about 11% of quarterly revenue, with EBITDA tripled), the Maruti acquisition (about 4% of sales annualised) and the 1,800 MW Mahanadi expansion due in FY28-FY29. These are what drove sales up 23% in the latest quarter. They can add materially to sales over three years; management's ₹75 lakh of EBITDA per MW implies about ₹2,250 crore of EBITDA for each 3 GW year. The genuinely new businesses are small today: battery container assembly (one ₹444 crore outside order, about ₹150 crore of EBITDA at full capacity), in-house boilers and wind blades (cost savings rather than sales), green hydrogen (no figures), and storage, where the two pumped hydro contracts work out to about ₹2,400 crore a year but start only in FY2030-31. The Salboni plant and the Bhutan hydro venture also fall at or beyond 2030. Compared with earlier calls, the latest one shows the Maruti deal closed, the boiler scheme sanctioned, the Mahanadi 1,200 MW moved to under construction and demand and merchant prices far stronger. Still unproven are a PPA for the Mahanadi expansion, the boiler business closing and delivering on time, the 4.5 GW of group MoUs not yet contracted, and reported profit, which lags because depreciation and interest (₹1,615 crore in the quarter) rise with each commissioning.",
+  "nothing_new_because": null
+ }
+}

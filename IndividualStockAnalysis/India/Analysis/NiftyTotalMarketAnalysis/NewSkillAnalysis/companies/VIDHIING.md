@@ -133,7 +133,7 @@ From the documents:
 - *call of 19 May 2026* — “So, when the 50% tariff was applicable in Indian products, of course, the inventory levels at the customer end was on a much lower side than what they used to be.”
 - *call of 19 May 2026* — “The U.S. was never planning to ban synthetic food colors.”
 
-**Across the industry** (Specialty Chemicals): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Specialty Chemicals): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

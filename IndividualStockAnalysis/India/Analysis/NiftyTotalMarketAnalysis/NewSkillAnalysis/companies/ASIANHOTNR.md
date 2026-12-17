@@ -78,6 +78,8 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “The Indian hospitality sector continues to witness significant capacity additions by domestic and international hotel operators, alternate accommodation providers, and online travel platforms.”
 - *annual report, year to 31 Mar 2026* — “Foreign exchange fluctuations have also impacted the operations of the Company.”
 
+**Across the industry** (Hotels & Resorts): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -107,11 +109,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 15 | 1 × 12 + 0.3 × 8 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 40 | a new chairman |
-| 1c. New industry conditions | 0 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **28** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 40 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **36** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **13** | 30% of the rating |
-| **Rating** | **19 — E** |  |
+| **Rating** | **24 — E** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

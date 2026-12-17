@@ -197,7 +197,7 @@ From the documents:
 - *call of 5 Nov 2026* — “Our exports to be honest with you, our exports out of India into West Asia or going shipped through West Asia, that area are still underperforming because there are challenges in that space.”
 - *call of 12 Aug 2026* — “See, this category is facing intense competition.”
 
-**Across the industry** (Specialty Chemicals): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Specialty Chemicals): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

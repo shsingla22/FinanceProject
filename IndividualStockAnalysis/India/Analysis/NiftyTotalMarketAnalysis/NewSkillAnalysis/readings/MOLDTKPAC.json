@@ -1,0 +1,633 @@
+{
+ "symbol": "MOLDTKPAC",
+ "stamp": "6f4c0a1a5d0f4dd56492bfbbd1f17ca1",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:59:00",
+ "usage": {
+  "input": 92768,
+  "output": 17016,
+  "seconds": 152
+ },
+ "cost_usd": 1.422784,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1010.0,
+   "sales_prev_ttm_cr": 845.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 274.0,
+   "sales_growth_latest_quarter": 0.3047619047619048,
+   "opm_pct": 18.0,
+   "industry": "Packaging",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1145
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849969",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717029",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625269",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536214",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839478",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106711779",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"Press Release regarding MoU with Vibe Generation Holdings (UK) to produce High-Precision Caps and Closures\".",
+    "doc_id": "106459163",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates- Intimation of Demand Notice",
+    "doc_id": "106506684",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Mold-Tek Packaging Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526253",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release\".",
+    "doc_id": "106526281",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — General Updates- Intimation of Demand Notice",
+    "doc_id": "106558197",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Declaration of first Interim Dividend",
+    "doc_id": "106594003",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Mold-Tek Packaging Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616767",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Press Release\".",
+    "doc_id": "106616797",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106625264",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Mold-Tek Packaging Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711744",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Press Release\".",
+    "doc_id": "106711760",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Bonus — Mold-Tek Packaging Limited has informed the Exchange that the Board of Directors at its meeting held on August 26, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106757196",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Press Release — a press release dated August 26, 2026, titled \"Press Release for Bonus Issue\".",
+    "doc_id": "106757542",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Mold-Tek Packaging Limited has informed the Exchange that 29th Annual General Meeting of the Company is scheduled to be held on Monday, September 21, 2026",
+    "doc_id": "106757914",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Mold-Tek Packaging Limited has informed the Exchange that the Board of Directors of the Company have recommended the Final Dividend of Rs. 3 per share.",
+    "doc_id": "106757918",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106757950",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Book Closure and Record date for Final Dividend 2025-26",
+    "doc_id": "106758083",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Annual Report",
+    "doc_id": "106761716",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — BRSR for FY 2025-26",
+    "doc_id": "106761717",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates- Intimation of Demand Notice",
+    "doc_id": "106805215",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Mold-Tek Packaging Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839439",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Press Release\".",
+    "doc_id": "106839466",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mold-Tek Packaging makes rigid plastic packaging by injection moulding (pails, thin-wall containers, square 'Qpack' packs, pharma bottles and caps), most of it decorated with in-mould labels (IML, about 77% of volume). It sells mainly to paint companies (about 46% of sales and 50% of volume, including Asian Paints and Aditya Birla Group), food and FMCG brands (about 24% of sales, 28-29% with Qpack), lubricant companies (about 17-20%) and, since recently, pharma companies (about 3.5% of sales). It runs 10 plants with about 66,900 tonnes a year of capacity; FY26 revenue was ₹886.6 crore on 42,629 tonnes.",
+  "new": [
+   {
+    "name": "Pharma packaging (bottles, caps, effervescent tubes, canisters)",
+    "kind": "business_line",
+    "what": "A pharma packaging line that had its first full year of operations in FY26 and is the company's fastest-growing and highest-margin segment. Revenue rose from about ₹10.7 crore in FY25 to about ₹34.3 crore in FY26, and reached ₹24 crore in the first half of FY27. More than 50 pharma companies have audited or listed the company, about 20-25 are ordering, and new lines (squeeze-lock CRC caps, vial holders) were added in H1 FY27.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "FY26 was described as year 1 of full operations",
+    "numbers": {
+     "revenue_cr": 34.3,
+     "revenue_period": "FY26 (H1 FY27: about 24; Q2 FY27: 13.63)",
+     "share_of_sales_pct": 3.5,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "INR50 crores plus in FY27 and probably INR70 crores, INR75 crores in FY28; thereafter 30% to 35% growth a year",
+     "market": null
+    },
+    "numbers_note": "Growth of 32% is the H1 FY27 figure in the presentation; Q2 FY27 volume growth was 26.3% and FY26 revenue growth about 219% off a small base. Capex is the ₹25-30 crore earmarked for pharma within the FY27 budget (T2).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management targets ₹70-75 crore in FY28, about 7% of the ₹1,010 crore of trailing sales. The 30-35% growth targeted after that would take it towards ₹95-100 crore a year later, still under 10% of sales, which the company expects to pass ₹1,000 crore in FY27.",
+    "earnings_effect": "Much higher margin than the rest of the business: pharma EBITDA is put at ₹120-140 per kg, against ₹30-35 for paint pails and a company average of about ₹46.5. Management says roughly ₹3 per kg of the recent EBITDA-per-kg gain came from pharma and FMCG together. It also stretches working capital, because pharma needs about three months of stock and pays in 90-110 days.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think we reached a turnover of INR24 crores for the first half, and we hope we may continue to grow at a good pace and reach the INR50-plus crores turnover in pharma as projected."
+     },
+     {
+      "doc": "T1",
+      "quote": "And going this rate, we'll be able to maintain our projection of INR50 crores plus in the full year this year and probably INR70 crores, INR75 crores for the next financial year."
+     },
+     {
+      "doc": "T4",
+      "quote": "For the paint and pails and even Q-Packs, it is in the region of around INR30 to INR35, and Food and FMCG it's close to INR70 to INR80 and Pharma it's about INR120 to INR140, depending upon the product range."
+     }
+    ],
+    "watch": "The FY27 target needs about ₹26 crore or more in the second half against ₹24 crore in the first, and the third quarter is seasonally weak for pharma."
+   },
+   {
+    "name": "Vibe Generation specialty caps, closures and spouts (for US and Europe)",
+    "kind": "partnership",
+    "what": "Under a December 2025 MoU with UK-based Vibe Generation, Mold-Tek develops moulds and manufactures patented, high-precision closures for chemicals and lubricants, while Vibe handles marketing, mainly in the US and Europe; Mold-Tek may also sell them in India. Seven products have been developed and approved by Vibe and went to client trials in November 2026, and seven more components are due by end-December. The timeline has slipped: in July management expected a couple of crores of revenue in Q4 FY27, but the latest call puts commercial production in March-April 2027 and revenue in FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU announced December 2, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "at least $5 million to $6 million, let's say, INR50 crores to INR60 crores top line in 2 years, with EBITDA of somewhere around 30%",
+     "market": "The December 2025 press release puts the opportunity for this segment at about USD 1 billion (the filing text is garbled at this point)"
+    },
+    "numbers_note": "Capex is management's ₹10-15 crore for Phase 1 (moulds and machines), said to support ₹40-50 crore of turnover. The rupee equivalent of the dollar target is management's own (about ₹100 per US$).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's target of ₹50-60 crore in two years is about 5-6% of today's ₹1,010 crore of sales, and somewhat under 5% of the larger sales base expected by then. No commercial order exists yet.",
+    "earnings_effect": "Management expects EBITDA of around 30%, 'far better than even pharma', against a company EBITDA margin of about 18-19%. The investment is small because existing machines and clean rooms can be used.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, 2 years down the line, we should be able to see at least $5 million to $6 million, let's say, INR50 crores to INR60 crores top line, with a very strong EBITDA of somewhere around 30%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So based on that, the investment will be in the tune of around INR10 crores to INR15 crores in the Phase 1, which will be sufficient to give us a turnover close to INR40 crores to INR50 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Already a set of 7 products are developed and approved by Vibe."
+     }
+    ],
+    "watch": "There are no commercial orders yet, end-client trials are still running, and the start date has already been pushed back by roughly two quarters."
+   },
+   {
+    "name": "North India food, FMCG and Qpack supply from the Panipat plant",
+    "kind": "geography",
+    "what": "The Panipat plant was built to supply paint pails to Aditya Birla Group, and now also makes thin-wall food and FMCG packs (started around September-October 2025) and Qpacks for northern customers the company could not serve economically before. Sales of these products from Panipat went from nil to about ₹3-3.5 crore in March 2026, and four more thin-wall machines were due in July 2026 to double that capacity. Management expects the real growth from Panipat in the next season, from January-February 2027.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Qpack from Panipat around mid-2025; thin-wall from September-October 2025",
+    "numbers": {
+     "revenue_cr": 3.25,
+     "revenue_period": "month of March 2026 (about ₹3-3.5 crore, Qpack and food together)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR35 crores to INR40 crores of new addition in business can come from North in Qpack and Food together",
+     "market": null
+    },
+    "numbers_note": "The revenue figure is the midpoint of a one-month range of ₹3-3.5 crore. Food and Qpack capacity at Panipat was to rise to about 2,000-2,500 tonnes a year.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's indication of ₹35-40 crore of new business from the North is about 3.5-4% of ₹1,010 crore of sales, and that is described as less than 50% capacity utilisation there.",
+    "earnings_effect": "Food and FMCG earns about ₹70-80 EBITDA per kg, roughly double paint pails, and filling the under-used Panipat plant should lift utilisation.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So going forward, that itself is indication that INR35 crores to INR40 crores of new addition in business can come from North in Qpack and Food together."
+     },
+     {
+      "doc": "T3",
+      "quote": "As I said, in the month of March, we have made some sales worth around INR3 crores, INR3.5 crores for the -- both the Qpack and Food together, which was zero last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we hope next year, a real growth in food and FMCG can come through Panipat plant."
+     }
+    ],
+    "watch": "Thin-wall utilisation at Panipat was only about 20-25% in May 2026, and the company faces established local competitors and price-sensitive Qpack buyers."
+   },
+   {
+    "name": "Aditya Birla Group (Grasim) paints as a large pail customer",
+    "kind": "order",
+    "what": "Mold-Tek built dedicated capacity of about 12,000 tonnes at Panipat, Cheyyar and Mahad (via Satara) for Aditya Birla Group's new paint business. ABG volumes grew about 60% in FY26, towards roughly 6,000 tonnes, and ABG is now a top-10 customer. It supplied about 10 points of the 14% paint growth in FY26. The product is the same paint pail the company has always made; what is new is the customer and the plants.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Not stated; described in FY26 as a new player whose prior-year base was much smaller",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ABG plants to reach 70% plus capacity utilisation in FY27; 'strong double digits for next couple of years'",
+     "market": null
+    },
+    "numbers_note": "Growth is ABG volume growth in FY26. ABG volume was about 4,400 tonnes in the first nine months of FY26 with a hope of 6,000 for the year. No rupee revenue is given for ABG.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 6,000 tonnes in FY26 is roughly 14% of the company's 42,629 tonnes, and the dedicated 12,000 tonnes is about 18% of total capacity. Its share of sales will be lower than its share of volume, because pails carry lower value per kg; no rupee figure is given.",
+    "earnings_effect": "Paint pails earn about ₹30-35 EBITDA per kg, below the company average, so this adds volume more than margin. Utilisation of these plants rising from the 50s to about 65% has helped absorb the heavy capex of the last three years.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So the volume also has shot up by more than 60% in ABG compared to the last year because this last year base was much smaller."
+     },
+     {
+      "doc": "T3",
+      "quote": "So total 12,000 tons of capacity has been created, which is running around 65% capacity as of now, utilization as of now, which was better than last year, which was in 50s."
+     },
+     {
+      "doc": "T4",
+      "quote": "Yes, ABG this quarter was around 1,480 tons, and so far it is around 4,400 tons, and we hope to hit the 6,000 mark by end of this year."
+     }
+    ],
+    "watch": "Growth depends on one customer's market-share gains in paints, and the latest call no longer gives ABG figures separately."
+   },
+   {
+    "name": "Ophthalmic eye-dropper packs",
+    "kind": "product",
+    "what": "A new pharma product range in three sizes. Moulds have been ordered and some are being made in-house, with moulds expected by January 2027, trial runs after that, and commercial production around April-May 2027. It is being set up in a new 25,000 sq ft block at the existing Sultanpur site. Nasal sprays were mentioned earlier in the year as a possible follow-on, but not in the latest call.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Pilot moulds under development from early 2026; commercial moulds ordered by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "to start contributing from at least Q1, Q2 of FY28",
+     "market": null
+    },
+    "numbers_note": "No separate revenue target is given; any contribution sits inside the pharma target of ₹70-75 crore for FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or capacity figure for the ophthalmic range on its own.",
+    "earnings_effect": "Not stated separately; it is part of pharma, which earns ₹120-140 EBITDA per kg.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In case of ophthalmic eye dropper packs, we have already ordered the molds, and some molds are being made in-house."
+     },
+     {
+      "doc": "T1",
+      "quote": "But ophthalmic, yes, it will start contributing from at least Q1, Q2 onwards for the next year."
+     }
+    ],
+    "watch": "No customer or order is named, and the product still has to pass trial runs and client testing."
+   },
+   {
+    "name": "Auto-injector / dosing pens for diabetes and semaglutide (GLP-1) drugs",
+    "kind": "business_line",
+    "what": "The company wants to make disposable injector pens for Indian pharma companies making diabetes and semaglutide-type products. It needs a patent, so it is talking to a couple of patent owners in China about a JV or technology tie-up, with a trip planned for December 2026; samples are being assessed by clients. The latest call is more cautious than July's: nothing is expected in the next six months, and any start would be as trading of the partner's pens before making them in India. A 2.5-acre plot next to the Sultanpur plant, registered in late October 2026, is reserved for this or semiconductor trays.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First discussed in the May-July 2026 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "1 million pens per month as the minimum starting capacity (July 2026 call); no revenue target given",
+     "market": null
+    },
+    "numbers_note": "Capex is the minimum plant size of ₹25-30 crore given in July 2026 (about ₹10 crore of building and ₹10-15 crore of machinery); it has not been committed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, price or order figure; there is only a notional starting capacity of 1 million pens a month and no signed partner.",
+    "earnings_effect": "Management says pricing and EBITDA margins would be more than double those of regular pharma products; nothing is earned yet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the case of auto-injector pens, we need a patent, for which we are looking for a partner."
+     },
+     {
+      "doc": "T1",
+      "quote": "These are targeted for the domestic pharma companies, which will be manufacturing either diabetes or the semaglutide kind of products."
+     },
+     {
+      "doc": "T2",
+      "quote": "So minimum INR25 crores to INR30 crores minimum plant size is required in the beginning and which need to be ramped up depending upon the growth in the business."
+     }
+    ],
+    "watch": "No partner or patent licence is signed, and without one management says development would take two to three years."
+   },
+   {
+    "name": "Semiconductor (JEDEC) tray packaging",
+    "kind": "business_line",
+    "what": "The company is studying precision trays used to carry semiconductor chips, for the chip plants being set up in India. It has met three of the top semiconductor companies in India to discuss specifications and volumes, and is seeking a JV or technology partner in China, Korea or Taiwan. Management calls it a long shot, with business from 2028 onwards; no moulds, machines or orders exist yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "First mentioned in the July 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or order figure, and management says it depends on how the semiconductor industry fares in India.",
+    "earnings_effect": "Management guesses EBITDA of ₹150-200 per kg, at least double pharma, but says it has only basic data; nothing is earned yet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As I said, semiconductors is a business for next -- '28 onwards, but we are getting ready right now to find good partners and start a product range that will be most suitable, because different semiconductors will have different applications and different types of trays, JEDEC trays they use."
+     },
+     {
+      "doc": "T1",
+      "quote": "And at least 3 semiconductor companies have invited us to -- for discussions, and we are meeting them and taking it forward."
+     },
+     {
+      "doc": "T2",
+      "quote": "EBITDA margin, it could be very high, something like INR150, INR200, I guess, we are still having basic data."
+     }
+    ],
+    "watch": "This is talks only, with no partner, order or investment, and it depends on Indian chip production actually starting at scale."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Iodex balm packs: a project on hold for more than three years has been cleared, with commercial production expected in December 2026 or January 2027 and volumes described as millions of pieces a month.",
+    "customer": "Iodex (brand owner not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Food and both Qpack will certainly see very good numbers because several new products are being added with backup orders and Iodex also is starting."
+   },
+   {
+    "date": null,
+    "what": "A Qpack order from a major detergent player, with supplies to start from end-November 2026; this takes the square Qpack beyond edible oil and cashew.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "And the Qpack business is now growing into other segments in a big way, especially detergents. And there, we have another major player given us an order."
+   },
+   {
+    "date": null,
+    "what": "Three new food and FMCG products developed for three multinationals, to launch around end-December 2026 or January 2027.",
+    "customer": "Three unnamed MNCs",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And again, coming to another 3 new products have been under development for 3 MNCs of sizable quantities, and they all will be launched somewhere in the end of December or January, contributing towards the growth of food and FMCG further in the next coming years also."
+   },
+   {
+    "date": null,
+    "what": "Veedol added as a private-sector lubricant customer, partly filling the gap left by losing the BPCL tender on price.",
+    "customer": "Veedol",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So hopefully next year we should come back to at least recover this loss because we have added Veedol recently and they started picking up volumes for last couple of months"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-02",
+    "kind": "mou",
+    "with": "Vibe Generation Holdings (UK)",
+    "what": "Mold-Tek develops the moulds and manufactures Vibe's patented high-precision caps and closures, Vibe markets them mainly in the US and Europe, and Mold-Tek may also sell them in India. Management referred to it as a JV on the latest call, and Vibe has agreed to share about $50,000 of mould cost.",
+    "opens": "A new line of patented specialty closures for chemicals and lubricants, and an export market in the US and Europe.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "we enclose herewith the press release regarding MoU with Vibe Generation Holdings (UK) to produce High-Precision Caps & Closures."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Swiggy",
+    "what": "An MoU signed around January 2026 makes Mold-Tek a preferred packaging vendor, with Swiggy directing its restaurants and partners to buy food packs from the company.",
+    "opens": "Wider reach into restaurants and food-delivery packaging, at food and FMCG margins of about ₹70-80 EBITDA per kg; management could not size it and it is not mentioned in later calls.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So we have been selected as a preferred vendor for Swiggy restaurants."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Polypropylene prices rose about 60% in six months after the West Asia war. The company passes the cost on to customers in the following month, which inflates reported sales (H1 FY27 revenue up 28% on volume up 8%), raises working capital and finance cost (about 5% of revenue, up from 4.1%), and pushed some price-sensitive Qpack buyers back to tin.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It's already gone up by 60% in this last 6 months, raw material price."
+   },
+   {
+    "condition": "Supply-chain disruption has made customers lean on larger, reliable packaging suppliers; Berger and Nerolac raised their call-ups and the company got raw material through its long relationships with resin makers.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "On the contrary to your expectation, in fact, we are finding our clients coming back in herds because they are worried about the connectivity, material procurement abilities, and ability to quickly react to the international scenario."
+   },
+   {
+    "condition": "Paint companies, led by Asian Paints and Aditya Birla, are adopting in-mould-labelled pails for more brands, which favours the company's in-house label and robot capability; paint volume grew 8.6% in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "One of the heartening points is in Asian Paints, the IML adoption is increasing, which is also one of the reasons why we see a healthy growth in paint industry."
+   },
+   {
+    "condition": "Base-oil shortages at private lubricant makers, on top of the loss of the BPCL tender, cut lubricant pack volumes by 17% in Q1 FY27 and 12.3% in Q2; management expects declines every quarter this year.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "It's mainly because of base oil unavailability with a couple of private companies who could not -- due to the war in Iran, their base oil procurements have been affected, which impacted their sales and volumes and which in turn affected our sales in lube segment."
+   },
+   {
+    "condition": "Recycled plastic content is now mandatory in paint and lubricant packs (pharma and food are exempt). The company had to refit machine screws, a one-time maintenance cost in Q4 FY26, and says the cheaper recycled material is passed through to customers without hurting EBITDA.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "30% is mandatory now, and it's going to be 40% from next April."
+   }
+  ],
+  "summary": "The one new business that is already real is pharma packaging: about ₹34 crore in FY26, ₹24 crore in the first half of FY27, and targets of ₹50 crore plus for FY27 and ₹70-75 crore for FY28, which would be roughly 7% of today's ₹1,010 crore of sales. It earns three to four times the EBITDA per kg of paint pails. Next closest is the Vibe Generation tie-up for patented export closures, targeted at ₹50-60 crore in two years at about 30% EBITDA, but it has no commercial orders and its start has slipped to FY28. Food and FMCG supply from the Panipat plant in North India has begun and is indicated at ₹35-40 crore, and Aditya Birla's paint business has become a large customer (about 14% of volume) for the company's traditional pails. Ophthalmic packs are due around April-May 2027, while auto-injector pens and semiconductor trays are still talks with no partner, order or sales, so their size cannot be judged. Reported sales growth of about 28-30% is mostly raw-material price pass-through, with volume up only 8-10%. The earnings gain has come from mix and from merging five Hyderabad units into two: EBITDA per kg rose to about ₹46.5 from ₹39.4, and management targets about ₹250 crore of EBITDA in FY27 against ₹173.7 crore in FY26. Taken together, the sized new lines could reach perhaps 15% of sales in two to three years if targets are met, but only pharma and Aditya Birla are proven in the numbers today.",
+  "nothing_new_because": null
+ }
+}

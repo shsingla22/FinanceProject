@@ -106,7 +106,7 @@ From the documents:
 - *presentation of 17 Oct 2026* — “Net credit cost9 at 0.45%, down 28 bps YOY and 18 bps QOQ”
 - *presentation of 17 Oct 2026* — “Cost of funds decreased by 8 bps YOY”
 
-**Across the industry** (Private Sector Bank): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

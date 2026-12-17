@@ -1,0 +1,787 @@
+{
+ "symbol": "MAZDOCK",
+ "stamp": "03fb9fe948a7303b822a884fc1229d33",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:57:32",
+ "usage": {
+  "input": 38653,
+  "output": 15626,
+  "seconds": 136
+ },
+ "cost_usd": 0.934264,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12840.0,
+   "sales_prev_ttm_cr": 11873.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2446.0,
+   "sales_growth_latest_quarter": -0.16490269716626837,
+   "opm_pct": 8.0,
+   "industry": "Ship Building & Allied Services",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 131
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-09-23",
+    "title": "Investor presentation",
+    "doc_id": "106789106",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-04-30",
+    "title": "Investor presentation",
+    "doc_id": "106606562",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106449060",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Signing of MOU with the Brazilian Navy and the Indian Navy'.",
+    "doc_id": "106465194",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — a change in Senior Management of the Company.",
+    "doc_id": "106484277",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Mazagon Dock Shipbuilders Limited with respect to recent news item captioned India, Germany in talks for $8 billion submarine manufacturing deal. The response from the Company is awaited.",
+    "doc_id": "106492606",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "News Verification — The Exchange has sought clarification from Mazagon Dock Shipbuilders Limited with respect to recent news item captioned India, Germany in talks for $8 billion submarine manufacturing deal. The response from the Company is attached.",
+    "doc_id": "106495115",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'acquisition of 41.73% stake in Colombo Dockyard PLC, Sri Lanka'.",
+    "doc_id": "106503165",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Resignation — Resignation of Mr Chandu Sambasiva Rao as Independent Director of the company w.e.f. January 23, 2026.",
+    "doc_id": "106506799",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — submission of additional details in accordance with the Clause 7B of Para A of Part A of Schedule III read with Regulation 30 of the SEBI (LODR) Regulation 2015 with regard to the resignation of Shri Chandu Sambasiva Rao, Independent Director of the company.",
+    "doc_id": "106511953",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106517338",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — MAZDOCK: Mazagon Dock Shipbuilders Limited has submitted to the Exchange, the financial results (standalone and consolidated) for the period ended December 31, 2025.",
+    "doc_id": "106521868",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Corporate Investors Presentation on Company s Performance for the period ended on 31.12.2025.'.",
+    "doc_id": "106522144",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — communication with respect to Tax Deduction at Source (TDS) on 2nd Interim Dividend for the FY 2025-26.",
+    "doc_id": "106522281",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Cessation — Cessation of Mr Dattaprasad Kholkar as Non- Executive Independent Director of the company w.e.f. February 23, 2026.",
+    "doc_id": "106542466",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "News Verification — The Exchange has sought clarification from Mazagon Dock Shipbuilders Limited with respect to recent news item captioned Mazagon Dock shares climb 6% amid report of Rs 99,000 crore defence deal. The response from the Company is awaited.",
+    "doc_id": "106550301",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "News Verification — The Exchange has sought clarification from Mazagon Dock Shipbuilders Limited with respect to recent news item captioned Mazagon Dock shares climb 6% amid report of Rs 99,000 crore defence deal. The response from the Company is attached.",
+    "doc_id": "106550700",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Disclosure of material issue — Mazagon Dock Shipbuilders Limited (MDL) has entered into a contract with ShippingCorporation of India Limited (SCI) for the construction and sale of one 3000 DWT MethanolDual Fuel Platform Supply Vessel (PSV).",
+    "doc_id": "106560373",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'conclusion of further acquisition of 3,66,49,271 fully paid ordinary shares in Colombo Dockyard PLC (CDPLC), resulting in total acquisition of 51% stake as on date'.",
+    "doc_id": "106571795",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Press Release — a press release dated April 03, 2026, titled \"Strengthening Maritime Prowess: INS Taragiri Commissioned into the Indian Navy\".",
+    "doc_id": "106579222",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Cessation — Cessation of Mr (Dr.) Vivek Atul Bhuskute as Independent Director of the company w.e.f. April 21, 2026.",
+    "doc_id": "106594612",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Cessation — Cessation of Mrs Veni Thapar as Independent Director of the company w.e.f. April 21, 2026.",
+    "doc_id": "106594618",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Mazagon Dock Shipbuilders Limited has submitted to the Exchange, the Audited Financial Results (Consolidated and Standalone) for the quarter and year ended 3 1 March 2026.",
+    "doc_id": "106606491",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — appointment of Shri. Dinesh Mahur as the Government Nominee Director of the Company in place of Shri. Rajeev Prakash.",
+    "doc_id": "106606507",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106618069",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Management — change in Senior Management of the company due to Internal Promotion.",
+    "doc_id": "106663629",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Change in Management — changes in Senior Management of the company due to Internal Promotions",
+    "doc_id": "106686197",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Press Release — a press release dated July 11, 2026, titled \"A New Sentinel for the Seas: INS Mahendragiri Commissioned into the Indian Navy\".",
+    "doc_id": "106694715",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Mazagon Dock Shipbuilders Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone & Consolidated) for the quarter ended on 30 June 2026.",
+    "doc_id": "106717741",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — the Corporate Investors Presentation on Company's Performance for the quarter ended on 30 June 2026.",
+    "doc_id": "106717778",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — web-link letter dispatched to the Members, for accessing the Annual Report and Notice of the 93rd AGM for the FY 2025-26.",
+    "doc_id": "106726877",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106738650",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Appointment of Part-time Non-official (Independent) Director.",
+    "doc_id": "106754290",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Bagging/Receiving of orders/contracts — receipt of an Order from MSETCL for Al based comprehensive Infrasecure Project",
+    "doc_id": "106770414",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Appointment — Appointment of Mr K M Ravikumar as Non- Executive Independent Director of the company w.e.f. September 07, 2026.",
+    "doc_id": "106773269",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Signing of MoU with National Shipbuilding & Heavy Industries Park Maharashtra Limited (NSHIPML) '.",
+    "doc_id": "106782276",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Signing of MoU with National Shipbuilding & Heavy Industries Park Andhra Pradesh (NSHIPAP)'.",
+    "doc_id": "106784541",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106788853",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106796823",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Rumour Verification - Regulation 30(11) — Mazagon Dock Shipbuilders Limited has clarified the Exchange about the news item appearing in www.hindubusinessline.com regarding Thoothukudi Shipyard project.",
+    "doc_id": "106805982",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Mazagon Dock Shipbuilders Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter and period ended on 30 September 2026.",
+    "doc_id": "106830108",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Increase in Authorised Capital — increase in authorized share capital of the company from Rs. 323.72 Crores to Rs. 900 Crores and consequent alteration of the capital clause of MoA.",
+    "doc_id": "106830121",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Corporate Investors Presentation on Company's Performance for the quarter and period ended on 30 September 2026.",
+    "doc_id": "106830700",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Communication with respect to Tax Deduction at Source (TDS) on Interim Dividend for the FY 2026-27 is attached herewith.",
+    "doc_id": "106830878",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106840155",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mazagon Dock Shipbuilders is a Government of India (Ministry of Defence) shipyard in Mumbai that builds and refits warships and conventional submarines, mainly for the Indian Navy and the Indian Coast Guard. It reports two divisions, Shipbuilding and Submarine & Heavy Engineering, but the documents do not give a sales split between them. Its three big naval programmes (four P15B destroyers, four P17A frigates, six Kalvari/Scorpene submarines) have all been delivered. The remaining order book of ₹18,218 crore at 30 June 2026 is a mix of residual naval work, Coast Guard vessels, ONGC offshore work, an AIP order for the Ministry of Defence, submarine refit and a few commercial vessels.",
+  "new": [
+   {
+    "name": "Colombo Dockyard PLC (51% subsidiary, Sri Lanka)",
+    "kind": "acquisition",
+    "what": "The company bought control of Colombo Dockyard PLC, a Colombo-listed Sri Lankan shipbuilding and ship-repair company. It took 41.73% in January 2026 through unsubscribed rights shares and reached 51% in March 2026 through a mandatory offer. This gives it a first yard outside India and a larger ship-repair and commercial shipbuilding base.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First disclosed 27 June 2025; 41.73% acquired by 21 January 2026; 51% reached by 27 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 236.95,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹236.95 crore is the approximate price paid for the 51% stake, not an order value. The documents give no revenue, profit or order book for Colombo Dockyard.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the purchase price of about ₹236.95 crore, with no sales or order-book figure for Colombo Dockyard. FY26 revenue in the presentations is ₹13,006 crore on one basis and ₹12,840 crore on another, but the gap is not attributed to the subsidiary.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "the Company in CDPLC stands at 51% as on date."
+     },
+     {
+      "doc": "P2",
+      "quote": "PLC (CDPLC) for approximately Rs 236.95 crore."
+     },
+     {
+      "doc": "P1",
+      "quote": "Colombo Stock Exchange-listed Sri Lankan shipbuilding and ship repair company"
+     }
+    ],
+    "watch": "The documents say nothing about Colombo Dockyard's sales, profitability or financial health, so its effect on consolidated earnings cannot be judged."
+   },
+   {
+    "name": "Offshore oil and gas work for ONGC",
+    "kind": "business_line",
+    "what": "The company has won three ONGC orders (PRPP, DSF II and PRP 8 Grade A) with a combined project value of ₹6,487 crore. It built offshore platforms and jack-up rigs in the past, so this is a return to an older line and its main diversification away from the Ministry of Defence. The new 37-acre Nhava yard is named as the primary site for the DSF II jackets and topsides.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated in the documents; the three orders were already in the order book at 31 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2774,
+     "order_value_cr": 6487,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Project value ₹6,487 crore and balance ₹3,320 crore are as of 31 March 2026 (P2). The balance of INR 27,740 million (₹2,774 crore) is as of 30 June 2026 (P1). Revenue booked from ONGC is not stated; the stage is inferred from the balance being less than half the project value.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ONGC balance of ₹2,774 crore is about 15% of the ₹18,218 crore order book. Executed over two to three years it is roughly ₹900-1,400 crore a year against sales of ₹12,840 crore, and beyond that it depends on new ONGC orders, which the documents do not mention.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Successfully secured three orders from ONGC in the Oil & Gas sector"
+     },
+     {
+      "doc": "P1",
+      "quote": "Nhava Greenfield Shipyard: 37-acre facility for larger ships/offshore"
+     }
+    ],
+    "watch": "The documents give no margin for ONGC work and show no follow-on orders, so this could run down within two to three years."
+   },
+   {
+    "name": "Commercial and export vessels, including a methanol dual-fuel vessel",
+    "kind": "customer_class",
+    "what": "The company is building six multipurpose hybrid-powered vessels for Navi Merchants of Denmark, an export order worth ₹806 crore. In March 2026 it signed a contract with Shipping Corporation of India for one 3000 DWT methanol dual-fuel platform supply vessel, described as the first of its kind to be built in India. Keels for the first two Navi vessels were laid in April and November 2025.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Navi Merchants keel laying began 2 April 2025; SCI contract signed 18 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1062,
+     "order_value_cr": 1171,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Order value is ₹806 crore (Navi Merchants) plus ₹365 crore (SCI), both from P2. The SCI filing states about USD 39 million, and ₹365 crore is the rupee figure the company itself shows. Order book at 30 June 2026 is INR 6,950 million plus INR 3,670 million, i.e. ₹1,062 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The combined balance of ₹1,062 crore, executed over about three years, is roughly ₹350 crore a year, or under 3% of sales of ₹12,840 crore. A larger share would need more commercial orders or the proposed greenfield yards.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "The contract value is approxffnately USD 39 million."
+     },
+     {
+      "doc": "F016",
+      "quote": "Corporation of India Limited (SCI) for the construction and sale of one 3000 DWT Methanol"
+     },
+     {
+      "doc": "P1",
+      "quote": "Vessels for Navi Merchants in Denmark"
+     }
+    ],
+    "watch": "Commercial shipbuilding is price-competitive and the documents give no margin or delivery dates for these vessels."
+   },
+   {
+    "name": "Anchor shipyard in two proposed greenfield shipbuilding clusters (Dighi and Dugarajapatnam)",
+    "kind": "capacity",
+    "what": "In September 2026 the company signed two MoUs to be the anchor shipyard in proposed greenfield shipbuilding clusters, at Dighi in Maharashtra and Dugarajapatnam in Andhra Pradesh. Each envisages annual capacity of at least 1.2 million gross tonnage. The company describes Dighi as its expansion from warships and submarines into large-scale commercial shipbuilding.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoUs disclosed 16 September 2026 (Maharashtra) and 18 September 2026 (Andhra Pradesh)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annual shipbuilding capacity of at least 1.2 million Gross Tonnage at each proposed shipyard",
+     "market": null
+    },
+    "numbers_note": "No investment, timetable, funding or revenue figure is given; these are MoUs only.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the envisaged capacity of at least 1.2 million gross tonnage per site. There is no capex, timeline, order or revenue figure to size it against sales of ₹12,840 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "The proposed world-class shipyard envisages an annual shipbuilding capacity of at least 1.2 million"
+     },
+     {
+      "doc": "F034",
+      "quote": "submarine construction into large-scale commercial shipbuilding and represents a significant"
+     },
+     {
+      "doc": "F035",
+      "quote": "The proposed shipyard envisages an annual shipbuilding capacity of at least 1.2 million Gross Tonnage"
+     }
+    ],
+    "watch": "These are MoUs for proposed clusters with no stated capex, land, funding or orders, and large commercial shipbuilding is a business the company has not run at this scale."
+   },
+   {
+    "name": "Mumbai-area capacity expansion: Nhava yard, South Yard Annex and floating dry dock",
+    "kind": "capacity",
+    "what": "The company is developing a 37-acre greenfield yard at Nhava for larger ships and offshore platforms. It is also developing 15 acres taken from Mumbai Port Authority in April 2024 (South Yard Annex), which it says will nearly double build and repair capacity, and building a 12,000-tonne floating dry dock. Completed modernisation has already raised concurrent capacity from 8 to 10 warships and from 6 to 11 submarines.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "South Yard Annex land acquired April 2024; floating dry dock targeted for completion July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "South Yard Annex to nearly double shipbuilding and refit capacity; 12,000T Floating Dry Dock target completion July 2026",
+     "market": null
+    },
+    "numbers_note": "No capex figure is stated for any of these projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state a near doubling of build and refit capacity but give no revenue expected from it. The order book of ₹18,218 crore is only about 1.4 times annual sales, so the added capacity needs new orders to matter.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "• South Yard Annex: 15-acre MbPA land under development to nearly double shipbuilding and refit capacity"
+     },
+     {
+      "doc": "P1",
+      "quote": "• Warship capacity increased from 8 to 10; submarine capacity increased from 6 to 11"
+     },
+     {
+      "doc": "P1",
+      "quote": "Nhava Greenfield Shipyard: 37-acre facility for larger ships/offshore"
+     }
+    ],
+    "watch": "The floating dry dock was still shown as under construction in the September 2026 presentation despite a July 2026 target, and no large new naval order is disclosed to fill the capacity."
+   },
+   {
+    "name": "AI-based substation security project for MSETCL",
+    "kind": "business_line",
+    "what": "In September 2026 the company received a purchase order from Maharashtra State Electricity Transmission Co. to supply, install and commission an AI-based 'Comprehensive Infrasecure Project' at five substations, to be completed in 24 months. This is outside shipbuilding altogether. The presentation separately lists 'AI Enabled / VR / AR Products' among its products.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Purchase order disclosed 4 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 118.0,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "INR 117,99,71,564.90 (about ₹118.0 crore) includes GST at 18% and other duties, so the value excluding GST is about ₹100 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹118 crore over 24 months is roughly ₹59 crore a year, under 0.5% of sales of ₹12,840 crore. No further orders of this kind are disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "placed a Purchase Order on Mazagon Dock Shipbuilders Ltd for Supply, Installation and"
+     },
+     {
+      "doc": "F032",
+      "quote": "Commissioning of Al based Comprehensive Infrasecure Project for 05 Substations for an"
+     }
+    ],
+    "watch": "This is a single small order in a field far from the company's core skills, with no evidence yet of repeat business."
+   },
+   {
+    "name": "Overseas Scorpene submarine sustainment and export",
+    "kind": "geography",
+    "what": "The company is trying to turn its Scorpene submarine experience into overseas work. It signed a trilateral MoU with the Brazilian Navy and Indian Navy on maintenance of Scorpene-class submarines, cites Malaysian submarine-related inspection and engineering orders, and signed an exclusive MoU with Naval Group to offer evolved Scorpene submarines to a friendly country. No values are given.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Brazil MoU signed 9 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is stated for the Malaysian orders or for any of the MoUs.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order value, revenue or target for overseas submarine work. The Brazil MoU covers exchange of information, not a contract.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "December 2025 for exchange of information related to maintenance of Scorpène class"
+     },
+     {
+      "doc": "P2",
+      "quote": "MDL signed an exclusive MoU with Naval Group, France for offering the evolved Scorpene submarines"
+     },
+     {
+      "doc": "P1",
+      "quote": "Malaysia submarine-related inspection / engineering"
+     }
+    ],
+    "watch": "These are MoUs and unquantified small orders, and no export submarine contract is disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-18",
+    "what": "Construction and sale of one 3000 DWT methanol dual-fuel platform supply vessel; contract value about USD 39 million, shown as ₹365 crore in the company's order-book table.",
+    "customer": "Shipping Corporation of India Limited",
+    "value_cr": 365,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "The contract value is approxffnately USD 39 million."
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Supply, installation and commissioning of an AI-based Comprehensive Infrasecure Project for five substations, to be completed in 24 months; value includes 18% GST.",
+    "customer": "Maharashtra State Electricity Transmission Co. Ltd. (MSETCL)",
+    "value_cr": 118.0,
+    "new_segment": true,
+    "doc": "F032",
+    "quote": "Commissioning of Al based Comprehensive Infrasecure Project for 05 Substations for an"
+   }
+  ],
+  "order_book": {
+   "value_cr": 18218,
+   "as_of": "2026-06-30",
+   "doc": "P1",
+   "quote": "Total Order Book as on June 30, 2026"
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-27",
+    "kind": "acquisition",
+    "with": "Colombo Dockyard PLC (Sri Lanka); tripartite agreement with Onomichi Dockyard Co. Ltd.",
+    "what": "Acquisition of a 51% controlling stake, first 41.73% via unsubscribed rights shares and then the rest via a mandatory offer.",
+    "opens": "A first overseas yard and a larger ship-repair and commercial shipbuilding base in Sri Lanka.",
+    "value_cr": 236.95,
+    "doc": "F017",
+    "quote": "the Company in CDPLC stands at 51% as on date."
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "mou",
+    "with": "National Shipbuilding & Heavy Industries Park Maharashtra Limited (NSHIPML)",
+    "what": "MoU to be the anchor shipyard in a proposed greenfield shipbuilding cluster at Dighi, Maharashtra, with envisaged capacity of at least 1.2 million gross tonnage a year.",
+    "opens": "Large-scale commercial shipbuilding, which the company does not do today.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "(NSHIPML) to participate as the Anchor Shipyard in the proposed Greenfield Shipbuilding Industrial"
+   },
+   {
+    "date": "2026-09-18",
+    "kind": "mou",
+    "with": "National Shipbuilding & Heavy Industries Park Andhra Pradesh (NSHIPAP)",
+    "what": "MoU to be the anchor shipyard in a proposed greenfield shipbuilding cluster at Dugarajapatnam, Andhra Pradesh, with envisaged capacity of at least 1.2 million gross tonnage a year.",
+    "opens": "A second possible large commercial shipyard, on the east coast.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "participate as the Anchor Shipyard in the proposed Greenfield Shipbuilding Industrial Cluster at"
+   },
+   {
+    "date": "2025-12-09",
+    "kind": "mou",
+    "with": "Brazilian Navy and Indian Navy",
+    "what": "Trilateral MoU for exchange of information on maintenance of Scorpene-class submarines and other military ships, also covering procurement opportunities and joint research.",
+    "opens": "A possible route into overseas submarine sustainment and support work.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "December 2025 for exchange of information related to maintenance of Scorpène class"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Swan Defence and Heavy Industries (SDHI)",
+    "what": "Teaming agreement, signed at IMMW 2025, to collaborate on design and construction of Landing Platform Docks for the Indian Navy under a public-private model.",
+    "opens": "A bid position for a future Landing Platform Dock programme, a ship type not in the company's delivered list.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "to collaborate on the design and construction of Landing Platform Docks for the Indian Navy."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Naval Group, France",
+    "what": "Exclusive MoU to offer evolved Scorpene submarines to a friendly country for its ongoing submarine acquisition programme.",
+    "opens": "A possible first submarine export.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "MDL signed an exclusive MoU with Naval Group, France for offering the evolved Scorpene submarines"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The company's three large naval programmes have all been delivered and no replacement order of similar size is disclosed. The order book fell from ₹20,535 crore at 31 March 2026 to ₹18,218 crore at 30 June 2026, and latest-quarter sales fell 16.5% on a year earlier.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Delivered all 6 Scorpene submarines through collaboration with Naval Group, France"
+   },
+   {
+    "condition": "Government financial assistance for shipbuilders, for state-owned and private yards on each ship built, payable after delivery; the presentation says the policy has cabinet approval.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "To be granted to both state owned & private shipbuilders on each ship built"
+   },
+   {
+    "condition": "Maritime Amrit Kaal Vision 2047 is driving state-backed greenfield shipbuilding clusters, in which the company has signed up as anchor shipyard in Maharashtra and Andhra Pradesh.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Greenfield shipyard expansion being explored with Maharashtra"
+   },
+   {
+    "condition": "The push for indigenous content in naval ships and submarines, where the company reports a rising local share and 116 major systems indigenised.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Indigenous content increased from 42% (P15 Delhi Class) to 75% (P17A Nilgiri Class) by FY2026"
+   },
+   {
+    "condition": "Naval modernisation is cited by the company as the basis of its outlook, and it nearly tripled spending on concept and design for future bids in FY26; no new large naval contract is disclosed.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "₹1,006.0 mn FY26 investment in concept & design for future bids | vs ₹357.2 mn in prior year"
+   }
+  ],
+  "summary": "No call transcript was supplied, so this reading rests on two presentations and the year's exchange filings. What is new is diversification away from a naval order book that is running down: all four destroyers, all four frigates and all six Scorpene submarines are delivered, the order book is ₹18,218 crore at 30 June 2026 (about 1.4 times annual sales of ₹12,840 crore), and latest-quarter sales fell 16.5% with an 8% operating margin. The largest new line with numbers is ONGC offshore work (₹6,487 crore of orders, ₹2,774 crore left), which could be 5-10% of sales while it lasts; commercial and export vessels (about ₹1,062 crore left) are 2-5%, and the MSETCL AI security order (about ₹118 crore) is under 2%. An AIP order for the Ministry of Defence (project value ₹1,758 crore, ₹1,542 crore left at June 2026) is also in the order book, but the documents do not describe it. The 51% stake in Colombo Dockyard (about ₹236.95 crore), the near doubling of Mumbai-area capacity and the two greenfield shipyard MoUs of at least 1.2 million gross tonnage each could matter far more, but the documents give no revenue, capex or timeline to size them. The documents state no margin for any new line; the only stated earnings effect is that bid spending of ₹100.6 crore in FY26 (against ₹35.72 crore the year before) was charged to profit. Still unproven is the main point: whether a large new naval contract arrives. The exchange asked about press reports of an $8 billion submarine deal and a ₹99,000 crore defence deal, but the company's replies are not in the documents and no such order is disclosed.",
+  "nothing_new_because": null
+ }
+}

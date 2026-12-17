@@ -1,0 +1,830 @@
+{
+ "symbol": "FISCHER",
+ "stamp": "978d251f559203c0b718dbe500e606d8",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:59:15",
+ "usage": {
+  "input": 37168,
+  "output": 14046,
+  "seconds": 120
+ },
+ "cost_usd": 0.859184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 388.0,
+   "sales_prev_ttm_cr": 170.66,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 107.44,
+   "sales_growth_latest_quarter": 0.24495944380069523,
+   "opm_pct": 8.32,
+   "industry": "Medical Equipment & Supplies",
+   "broad_industry": "Healthcare Equipment & Supplies",
+   "market_value_rank": 1143
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441803",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-09-07",
+    "title": "Investor presentation",
+    "doc_id": "106772365",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Province of Bulacan has inaugurated the country s first locally funded Magnetic Resonance Imaging (MRI) facility developed by Time Medical Philippines Inc, a step-down subsidiary of Fischer Medical Ventures Limited\".",
+    "doc_id": "106436500",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release (Revised) — a revised press release dated November 11, 2025, titled \"Province of Bulacan has inaugurated the country s first locally funded Magnetic Resonance Imaging (MRI) facility marketed by Time Medical Philippines Inc and developed by Time Medical International Ventures (India) P Ltd, wholly owned subsidiary of Fischer Medical Ventures Limited\".",
+    "doc_id": "106436841",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Award of Order Worth &#8377;9.29 Crore by Tamil Nadu Animal Husbandry Department \".",
+    "doc_id": "106440991",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — Time Medical International Ventures (India) Pvt Ltd, a wholly owned subsidiary of the Company announces New Low-Field TOF MRI Platform for Nationwide Aneurysm Screening, Developed in Collaboration with Dr. Iype Cherian",
+    "doc_id": "106447000",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Time Medical International Ventures (India) Pvt Ltd, awholly owned subsidiary of the Company enters Indonesia through TB EradicationPartnership with the City of Jember\".",
+    "doc_id": "106457846",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485784",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106503760",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Fischer Medical Ventures Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513339",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106513351",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Disclosure of material issue — Fischer Medical Ventures Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106513393",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513404",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513429",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Resignation — Resignation of Mr ARAVINDKUMAR V as Company Secretary & Compliance Officer of the company w.e.f. February 10, 2026.",
+    "doc_id": "106513469",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"IRIA-2026\".",
+    "doc_id": "106526431",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548912",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 24, 2026.",
+    "doc_id": "106565186",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575791",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release on Landmark Collaboration Between WFNS Innovation & Technology Committee and Time Medical International Ventures (India) Pvt. Ltd., a WOS of Fischer Medical Ventures Limited\".",
+    "doc_id": "106622191",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Fischer Medical Ventures Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648773",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Outcome of Board Meeting — Fischer Medical Ventures Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.- Revised",
+    "doc_id": "106650427",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release on Fischer Medical Ventures Secures CDSCO Import Approval for Spincare India's First Regulatory Clearance for a Portable Electrospun Wound Care System\".",
+    "doc_id": "106717196",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Time Medical International Ventures (India) Pvt Ltd, a wholly owned subsidiary of Fischer Medical Ventures Limited, announces partnership for installation of Inter-Op MRI Suite.\".",
+    "doc_id": "106718640",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — allotment of Equity shares pursuant to conversion of warrants",
+    "doc_id": "106737106",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — allotment of equity shares pursuant to conversion of warrants",
+    "doc_id": "106739865",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — about allotment of equity shares pursuant to conversion of warrants",
+    "doc_id": "106742660",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Fischer Medical Ventures Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745569",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106745587",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Fischer Medical Ventures Limited has informed the Exchange on allotment of Equity shares pursuant to conversion of warrants",
+    "doc_id": "106745666",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106746104",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106746108",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Fischer Medical Ventures Limited has informed the Exchange on the allotment of Equity shares pursuant to conversion of warrants",
+    "doc_id": "106747235",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"Catanduanes Integrated Digital Healthcare Project Awarded to Time Medical Philippines Advancing the Digitalization of Universal Health Care in the Philippines\".",
+    "doc_id": "106754164",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press release dated August 28, 2026, titled \"Time Medical International Ventures Launches Next-Generation CLARION 64/128-Slice AI-Driven CT System at India Health Expo 2026\".",
+    "doc_id": "106760589",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — outcome of Board meeting held on 03/09/2026",
+    "doc_id": "106767790",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106767793",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Chairman's Letter to Shareholders'.",
+    "doc_id": "106781866",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Presentation of Investor/Analyst meeting'.",
+    "doc_id": "106783297",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 24, 2026.",
+    "doc_id": "106792857",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106798546",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 14, 2026.",
+    "doc_id": "106817004",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — dispatch of Postal Ballot Notice dtd 14th October 2026, to Shareholders",
+    "doc_id": "106820464",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Disclosure of material issue — Fischer Medical Ventures Limited has informed that Mr. Chan Sing En has been appointed as an Independent Director on the Board of Directors of FMV Global Innovations Pte. Ltd., Singapore, an unlisted material wholly owned subsidiary of the Company, with effect from 27.10.2026 (Today).",
+    "doc_id": "106830141",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Fischer Medical Ventures Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861433",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106880465",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Fischer Medical Ventures makes MRI systems in India through its wholly owned subsidiary Time Medical International Ventures (India), at a plant in the Andhra Pradesh MedTech Zone with capacity of about 80 MRI machines a year on one shift. Through its wholly owned subsidiary FlynnCare it also sells preventive-health screening (health kiosks, AI and cloud platforms, paid per screening or by subscription). On the November 2025 call management said preventive healthcare was the 'larger half' of first-half FY26 revenue of ₹110 crore, and about 70% of revenue came from India and 30% from outside. Sales of the last four quarters to September 2026 were ₹388 crore against ₹171 crore in the four quarters before.",
+  "new": [
+   {
+    "name": "Preventive healthcare platform (FlynnCare)",
+    "kind": "business_line",
+    "what": "FlynnCare runs a screening platform that combines bought-in hardware (health kiosks) with its own AI and analytics software, paid per screening or by subscription. It drove the company's growth in the first half of FY26 and was described as the larger half of revenue. The company has added a tuberculosis programme platform, the Flynn OncoCare cancer platform and a school health-kiosk rollout on subscription. It does not make the hardware, so management says it can scale without much load.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "FY25 was described as the first full year of operations after the reverse merger in FY24; preventive healthcare drove growth in H1 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in 2 to 3 years, we are expecting the revenue split to be almost equal between these 2 segments",
+     "market": null
+    },
+    "numbers_note": "Management said only that preventive healthcare was the 'larger half' of H1 FY26 revenue of ₹110 crore; no rupee figure or exact percentage was given for the segment.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It was already the larger half of H1 FY26 revenue of ₹110 crore, and management expects a roughly equal split between imaging and preventive healthcare in 2 to 3 years, which is about half of sales.",
+    "earnings_effect": "Management said preventive healthcare solutions carry higher margins and helped lift EBITDA margin to 21% in Q2 FY26. The reported operating margin of the latest quarter (September 2026) is 8%, so that margin has not held; the documents do not explain why.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, the growth was driven by Preventive Healthcare, while our Radiology business continued to sustain as per FY '25."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in terms of the split between our Imaging business and Preventive Healthcare, in 2 to 3 years, we are expecting the revenue split to be almost equal between these 2 segments."
+     },
+     {
+      "doc": "T1",
+      "quote": "The strong profitability is primarily on account of operating leverage, cost-optimization strategies, and our growing share of export sales and preventive healthcare solutions, which carry higher margins."
+     }
+    ],
+    "watch": "The company gives no segment revenue, customer names or contract terms for preventive healthcare, and the school rollout was still at a first version in November 2025."
+   },
+   {
+    "name": "Export markets (Philippines, Indonesia and other Asian, MENA and African markets)",
+    "kind": "geography",
+    "what": "Revenue from outside India rose from about 5-10% of sales in FY25 to about 30% in the first half of FY26. In the last year a Philippine province inaugurated an MRI facility using the company's machine, a Philippine step-down subsidiary was awarded a province-wide digital healthcare project in Catanduanes, and the company entered Indonesia through a tuberculosis partnership with the City of Jember. A Singapore subsidiary also invested 75% in a newly incorporated Indonesian company.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Exports were about 5 to 10% of sales in FY25 and about 30% in H1 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY26",
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around 15% to 20% is what we are hoping to get.",
+     "market": "Global MRI market of around $11 billion to $12 billion, growing at 8% to 9% a year, with the main growth in Asia-Pacific."
+    },
+    "numbers_note": "The 30% share is management's approximate figure for H1 FY26; no rupee export revenue was stated. The 15% to 20% market-share hope covers the domestic and Asian MRI device markets together. No later export share is given in the documents.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Exports were already about 30% of H1 FY26 revenue against 5-10% a year earlier, and management said it sees good traction in export markets.",
+    "earnings_effect": "Management said export sales carry higher margins than the rest of the business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, in this half year, predominantly or approximately 70% of our revenues is from India, and the balance 30% is from outside India."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, export sales was, I would say around 5 to 10%."
+     },
+     {
+      "doc": "F005",
+      "quote": "enters Indonesia through TB Eradication Partnership with the City of Jember"
+     }
+    ],
+    "watch": "Management said international expansion is slow because country-by-country regulatory approvals are still awaited, and no value is stated for any overseas project."
+   },
+   {
+    "name": "CLARION 64/128-slice CT system",
+    "kind": "product",
+    "what": "The company has moved from MRI into CT scanners. In November 2025 it said CT was in development and that a manufacturing facility expansion for CT was on the table. In August 2026 its subsidiary launched the CLARION 64/128-slice AI-driven CT system at India Health Expo 2026. It is a second imaging product for the same radiology customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "In development as of November 2025; launched August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no CT orders, revenue, capacity, price or target to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "marked an important milestone with the launch of the CLARION 64/128-Slice AI-Driven CT System in India"
+     },
+     {
+      "doc": "T1",
+      "quote": "We do have plans for expansion into the CT market."
+     }
+    ],
+    "watch": "No CT order, sale or dedicated manufacturing capacity is stated in the documents."
+   },
+   {
+    "name": "Intra-operative MRI (iMRI) suite",
+    "kind": "product",
+    "what": "The company is developing an AI-enabled portable MRI for use inside the operating theatre during brain surgery, in collaboration with Dr. Iype Cherian. In May 2026 it announced a collaboration with the WFNS Innovation & Technology Committee, and in July 2026 a partnership for installation of an Inter-Op MRI Suite. Management said it has no direct competition in this range.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Described as about to launch in November 2025; installation partnership announced July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no price, order value, number of installations or target for the intra-operative MRI.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is AI-enabled interop MRs, which we are about to launch."
+     },
+     {
+      "doc": "F022",
+      "quote": "announces partnership for installation of Inter-Op MRI Suite"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, as of now, we don't have any current direct competition in that range."
+     }
+    ],
+    "watch": "The documents show one installation partnership with no named customer or value, and no regulatory clearance or sale is stated."
+   },
+   {
+    "name": "Spincare electrospun wound-care system (Nanomedic)",
+    "kind": "product",
+    "what": "Spincare is a portable device for wound care, especially burn wounds, from Nanomedic; it takes the company into a product area outside imaging and screening. In November 2025 it was on pilot in a couple of Indian hospitals under a test licence. In July 2026 the company announced CDSCO import approval, described as India's first regulatory clearance for such a system.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Hospital pilots as of November 2025; CDSCO import approval announced July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "On the November 2025 call management expected approval by the end of November 2025 and commercial deployment that quarter or the next; the approval was announced in July 2026, about eight months later.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management said it expects very good demand but gave no revenue, price, volume or target, and declined to size it when asked.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "Fischer Medical Ventures Secures CDSCO Import Approval for Spincare — India's First Regulatory Clearance for a Portable Electrospun Wound Care System"
+     },
+     {
+      "doc": "T1",
+      "quote": "And we expect, being a new device, we expect a very good demand for especially the wounds from burn wounds."
+     }
+    ],
+    "watch": "The product is imported under an approval that came later than management had guided, and no commercial sale is reported in the documents."
+   },
+   {
+    "name": "MICA and QUIN 1.5 Tesla MRI platforms",
+    "kind": "product",
+    "what": "These are the company's 1.5 Tesla MRI systems, in helium and helium-free versions, which management says match leading makers on core performance while using less power and needing less maintenance. They were formally launched at IRIA 2026 in February 2026. They extend the existing MRI business into the mainstream 1.5T segment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described on the November 2025 call; launched at IRIA 2026 in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around 15% to 20% is what we are hoping to get.",
+     "market": "About 500 MRIs a year in India growing at around 15% a year, which management expects could exceed 1,000 a year in 3 to 4 years."
+    },
+    "numbers_note": "The market-share hope and market size are for the company's MRI business as a whole, not for these two models. Stated plant capacity is about 80 MRI machines a year on one shift and 150 to 160 on two shifts.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management expects imaging as a whole to be about half of revenue in 2 to 3 years, but the documents give no orders, units or revenue for MICA and QUIN specifically.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "launch of its next-generation 1.5T MRI platforms – MICA and QUIN – at IRIA 2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "So in comparison to GE, Philips and Siemens, we are at least 20% to 35% in terms of the capex, and in terms of the opex also, we are lower by 10% to 15%."
+     }
+    ],
+    "watch": "Radiology revenue was only described as sustaining at FY25 levels in H1 FY26, so MRI growth from the new platforms is not yet visible in what the documents state."
+   },
+   {
+    "name": "Low-field TOF MRI for aneurysm screening",
+    "kind": "technology",
+    "what": "In November 2025 the subsidiary announced a new low-field time-of-flight MRI platform intended for nationwide aneurysm screening, developed with Dr. Iype Cherian. The documents give no detail beyond the announcement.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced 17 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No orders, pricing, approvals or targets are stated for this platform.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "announces New Low-Field TOF MRI Platform for Nationwide Aneurysm Screening, Developed in Collaboration with Dr. Iype Cherian"
+     }
+    ],
+    "watch": "There is no evidence in the documents of a screening programme, customer or approval behind the announcement."
+   },
+   {
+    "name": "Veterinary digital radiography order (Tamil Nadu)",
+    "kind": "order",
+    "what": "The company received a ₹9.29 crore order from the Tamil Nadu Animal Husbandry Department for supply and installation of 65 digital radiography units. This is a product (digital X-ray) and a customer class (state veterinary services) outside its MRI and preventive-health lines.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order announced 13 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 9.29,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The single order of ₹9.29 crore is about 2.4% of the last four quarters' sales of ₹388 crore, and the documents state no follow-on orders or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "award of order worth ₹9.29 crore by the Tamil Nadu Animal Husbandry Department for supply and installation of 65 Digital Radiography Units"
+     }
+    ],
+    "watch": "It is a one-off government order with no stated repeat business."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-13",
+    "what": "Supply and installation of 65 digital radiography units",
+    "customer": "Tamil Nadu Animal Husbandry Department",
+    "value_cr": 9.29,
+    "new_segment": true,
+    "doc": "F003",
+    "quote": "award of order worth ₹9.29 crore by the Tamil Nadu Animal Husbandry Department for supply and installation of 65 Digital Radiography Units"
+   },
+   {
+    "date": "2026-08-24",
+    "what": "Province-wide digital healthcare project combining health kiosks with the FlynnCare Clinic Management System, awarded to step-down subsidiary Time Medical Philippines; no value stated",
+    "customer": "Catanduanes Province, Philippines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "has been awarded a province-wide digital healthcare project for rollout across Catanduanes Province"
+   },
+   {
+    "date": "2025-11-11",
+    "what": "MRI facility inaugurated by a Philippine province using the company's MRI system (an installation, not a newly announced order); no value stated",
+    "customer": "Province of Bulacan, Philippines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "Province of Bulacan has inaugurated the country’s first locally funded Magnetic Resonance Imaging (MRI) facility marketed by Time Medical Philippines Inc and developed by Time Medical International Ventures (India) P Ltd"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2025-11-07",
+   "doc": "T1",
+   "quote": "but we do have a strong order book to fulfil in the rest of the H2 of FY '26."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-01",
+    "kind": "partnership",
+    "with": "City of Jember, Indonesia",
+    "what": "Tuberculosis eradication partnership through the subsidiary Time Medical International Ventures (India)",
+    "opens": "Entry into Indonesia",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "enters Indonesia through TB Eradication Partnership with the City of Jember"
+   },
+   {
+    "date": "2026-03-03",
+    "kind": "joint_venture",
+    "with": "PT Fischer Pariko Medical Ventures (newly incorporated healthcare company)",
+    "what": "The Singapore subsidiary FMV Global Innovations took a 75% stake in the new entity",
+    "opens": "A majority-owned operating entity, described as newly incorporated and in healthcare; the country is not stated in the excerpt",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "FMV Global Innovations Pte Limited is a 100% subsidiary of the Company and it has invested 75% in PT Fischer Pariko Medical Ventures"
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "partnership",
+    "with": "Counterparty not named in the filing",
+    "what": "Partnership for installation of an Inter-Op MRI Suite",
+    "opens": "First stated installation of the intra-operative MRI",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "announces partnership for installation of Inter-Op MRI Suite"
+   },
+   {
+    "date": "2026-05-14",
+    "kind": "partnership",
+    "with": "WFNS Innovation & Technology Committee",
+    "what": "Collaboration with the subsidiary Time Medical International Ventures (India); terms are not given in the filing",
+    "opens": "Not stated in the filing",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "Landmark Collaboration Between WFNS Innovation & Technology Committee and Time Medical International Ventures (India) Pvt. Ltd."
+   },
+   {
+    "date": "2025-11-17",
+    "kind": "technology_tie_up",
+    "with": "Dr. Iype Cherian",
+    "what": "Joint development of a low-field TOF MRI platform for aneurysm screening; the same collaborator is behind the intra-operative MRI programme",
+    "opens": "Screening and neurosurgical MRI applications",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "announces New Low-Field TOF MRI Platform for Nationwide Aneurysm Screening, Developed in Collaboration with Dr. Iype Cherian"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Sikkim Government",
+    "what": "MoU for MRI installations on a lease model, alongside the company's outright sales",
+    "opens": "A lease revenue model with a state government",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So, we have entered into an MOU with the Sikkim Government in terms of a lease model for the installations, and we have also done outright sales as well."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Nanomedic",
+    "what": "Bringing the Spincare wound-care device to India; hospital pilots in 2025 and CDSCO import approval in July 2026",
+    "opens": "Wound care, a product area outside imaging and screening",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "As you know, it is a very novel technology for wound care management, which Nanomedic addresses."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government health programmes requiring tertiary hospitals to have an MRI are expected to roughly double annual MRI demand in India",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "all tertiary hospitals are mandated to have an MRI, which puts the demand over the next 3 to 4 years to around maybe even more than 1000 MRIs per year"
+   },
+   {
+    "condition": "Government push for domestic manufacturing and import replacement in medical devices",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And with Government policies of pushing Make-In-India and Atmanirbhar Bharat, we see a lot of pavements for the sector as such."
+   },
+   {
+    "condition": "Shift towards preventive healthcare, early screening and digital diagnostics",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Preventive healthcare has also emerged as a defining focus area for India as a whole"
+   },
+   {
+    "condition": "Country-by-country regulatory approvals are slowing international expansion",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The delay and you know, the fast growth expansion internationally is a little slow, because we are still waiting for regulatory where we have applied for, and we are waiting for individual country regulatory to come across."
+   },
+   {
+    "condition": "Global majors dominate high-end imaging and competition is increasing",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The diagnostic imaging and medical technology landscape is becoming increasingly competitive with global majors, continuing to dominate the high-end segment through the legacy systems"
+   }
+  ],
+  "summary": "Much of this company is new: it began full operations only in FY25 after a reverse merger, and sales of the last four quarters were ₹388 crore against ₹171 crore in the four before. The two new things already large in the numbers are the FlynnCare preventive-health platform, described as the larger half of H1 FY26 revenue, and exports, which rose from 5-10% of sales to about 30%. Management expects imaging and preventive healthcare to be roughly equal in 2 to 3 years and said both exports and preventive healthcare carry higher margins. The newer products are a CT scanner launched in August 2026, an intra-operative MRI with one installation partnership, the Spincare wound-care device approved for import in July 2026, 1.5T MRI platforms and a veterinary radiography order of ₹9.29 crore; apart from that order, none has a stated revenue, order value or target, so their size cannot be judged. The September 2025 presentation also lists biologics and hospital-digitisation entities in the group structure, with no step or figure described. What is unproven is considerable: the company gives no order-book figure, no segment revenue and no customer names. The operating margin of the latest quarter is 8% against the 21% EBITDA margin management reported for Q2 FY26, and the only call transcript is from November 2025, so later developments rest on filing headlines alone.",
+  "nothing_new_because": null
+ }
+}

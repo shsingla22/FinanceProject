@@ -113,7 +113,7 @@ From the documents:
 - *call of 23 Oct 2026* — “But one thing, yes, indeed, the cut down in the commission rates is quite high.”
 - *call of 24 Jul 2026* — “So because of the floor there will be enhancement, but then the way we look today and look forward from here, it would be some impact but nothing material in terms of the impact.”
 
-**Across the industry** (Private Sector Bank): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

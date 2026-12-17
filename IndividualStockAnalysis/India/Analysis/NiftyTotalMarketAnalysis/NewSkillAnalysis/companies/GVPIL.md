@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Heavy Electrical Equipment): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

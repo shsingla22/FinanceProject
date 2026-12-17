@@ -154,7 +154,9 @@ The year's larger orders, as the documents give them:
 | 14 Aug 2026 | Supply of 30 sets of loiter munition system (300 loiter munitions) with test equipment and accessories, Buy (Indian) category, fast-track procurement; value inclusive of taxes and duties | Indian Army, Ministry of Defence, Government of India | ₹563 cr | 121.9% — large | — | yes |
 | 2 Jan 2026 | Manufacturing and supply of ground equipment, accessories and ammunition for the Universal Rocket Launcher System; value inclusive of taxes and duties | Indian Army, Ministry of Defence, Government of India | ₹293 cr | 63.4% — large | — |  |
 | 4 May 2026 | Letter of award to subsidiary Nibe Space Private Limited for GIS survey, mapping and data preparation of the utility's distribution network; value inclusive of taxes | Maharashtra State Electricity Distribution Co. Ltd (MSEDCL) | ₹13 cr | 2.7% | — | yes |
-| 18 Aug 2026 | Letter of award to subsidiary Nibe Space Private Limited for the same-titled GIS survey project; value exclusive of GST; may be the May award restated | Maharashtra State Electricity Distribution Co. Ltd (MSEDCL) | — | — | — | yes |
+| 18 Aug 2026 | Letter of award to subsidiary Nibe Space Private Limited for the same-titled GIS survey project; value exclusive of GST; may be the May award restated | Maharashtra State Electricity Distribution Co. Ltd (MSEDCL) | ₹12 cr* | — | — | yes |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 Those with a stated value add up to ₹869 cr: 188% of the sales of the last four quarters.
 

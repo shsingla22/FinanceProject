@@ -159,7 +159,7 @@ From the documents:
 - *call of 13 Nov 2026* — “We continue to witness sustained customer interest and program activity across the peptide fragments, with several products currently under validation or progressing through customer qualification.”
 - *call of 29 May 2026* — “See the currency benefit, because we are mostly an export-oriented company, it would definitely benefit is what we would foresee.”
 
-**Across the industry** (Pharmaceuticals): of the 9 other companies read, 78% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 18 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -138,7 +138,7 @@ From the documents:
 - *presentation of 17 Aug 2026* — “Banks’ NPAs at record-low levels ~1.8%”
 - *presentation of 17 Aug 2026* — “o INR may face headwinds from global events”
 
-**Across the industry** (Private Sector Bank): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

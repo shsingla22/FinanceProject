@@ -175,7 +175,7 @@ From the documents:
 - *call of 23 Oct 2026* — “We have since August stopped doing short-tenor schemes as a firm.”
 - *call of 4 Aug 2026* — “So out of, let's say, 40% average growth, 20% is on account of SKU price increase and 20% is organic growth.”
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

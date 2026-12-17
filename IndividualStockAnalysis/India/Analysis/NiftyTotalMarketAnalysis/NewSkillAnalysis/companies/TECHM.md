@@ -123,7 +123,7 @@ The year's larger orders, as the documents give them:
 
 | When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
 |---|---|---|---|---:|---:|---|
-| 16 Jan 2026 | Five-year modernization of a European telco's applications across CIO and CTO domains; all net new revenue, delivery starting in H1 FY27 | A leading European telco (not named) | — | — | — |  |
+| 16 Jan 2026 | Five-year modernization of a European telco's applications across CIO and CTO domains; all net new revenue, delivery starting in H1 FY27 | A leading European telco (not named) | ₹4,470 cr* | — | — |  |
 | 2 Mar 2026 | Five-year global partnership counted by management as its second mega deal; value not stated | Orange Business | — | — | — |  |
 | 16 Jul 2026 | Large-scale AI operations engagement in BPS, the largest BPS deal of Q1 FY27 | A large high-tech player (not named) | — | — | — | yes |
 | 16 Jul 2026 | Multi-year engagement to build an AI-first private cloud platform | Telefonica Germany | — | — | — |  |
@@ -133,6 +133,8 @@ The year's larger orders, as the documents give them:
 | 22 Apr 2026 | Sole strategic partner for infrastructure, cloud, service desk and end-user computing | A Fortune 500 energy major (not named) | — | — | — |  |
 | 16 Jan 2026 | Support engineering across all aircraft programs | A leading European aerospace manufacturer (not named) | — | — | — |  |
 | 16 Jan 2026 | Transformation and systems integration, consolidating operations under a single partner | A leading US-based communications provider (not named) | — | — | — |  |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 From the documents:
 
@@ -185,7 +187,7 @@ From the documents:
 - *call of 22 Jul 2026* — “Clearly, there is a ton of competition out and our competition at times is doing irrational things, but aside from that we remain as they would say cautiously optimistic about the demand environment for the rest of the year and our ability to execute.”
 - *call of 22 Jul 2026* — “As you know, memory prices and chip prices are increasing significantly, and we are not willing to guarantee those for the customer, right?”
 
-**Across the industry** (Computers - Software & Consulting): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

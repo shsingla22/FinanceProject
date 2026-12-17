@@ -86,6 +86,8 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “In the backdrop of challenges in thermal power sector in India and global markets as”
 - *annual report, year to 31 Mar 2026* — “Lower order inflows in the conventional thermal power”
 
+**Across the industry** (Civil Construction): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -116,11 +118,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 45 | 1 × 40 + 0.3 × 18 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 25 | a new chief financial officer |
-| 1c. New industry conditions | 0 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **33** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 40 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **41** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **18** | 30% of the rating |
-| **Rating** | **24 — E** |  |
+| **Rating** | **28 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,0 +1,732 @@
+{
+ "symbol": "RAMCOSYS",
+ "stamp": "79ee7fffc715865c336e82e27282d0fa",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:57:13",
+ "usage": {
+  "input": 97688,
+  "output": 11617,
+  "seconds": 104
+ },
+ "cost_usd": 1.246184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 718.6,
+   "sales_prev_ttm_cr": 648.95,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 181.97,
+   "sales_growth_latest_quarter": 0.03521447263624977,
+   "opm_pct": 14.18,
+   "industry": "Software Products",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 1150
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Intimation/update on Re-lodgment of Physical Share Transfers'.",
+    "doc_id": "106435752",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Ramco Systems Clinches Multiple Wins at the HRVendors of the Year Awards 2025, Reinforcing Payroll Leadership\".",
+    "doc_id": "106454687",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Updates on Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106463468",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"Powerhouse Engines Selects Ramco Systems to Transform Engine MRO Operations\".",
+    "doc_id": "106471394",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Re-lodgment of Transfer Requests of Physical Shares '.",
+    "doc_id": "106492056",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Ramco Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510212",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Ramco Systems posts Q3 revenue of USD 20.18m\".",
+    "doc_id": "106510320",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Global Aviation Solutions Provider ST Engineering Signs MoU with Ramco Systems\".",
+    "doc_id": "106521460",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Ramco Systems Introduces Chia, an Enterprise-Grade Conversational AI Agent for Better Customer Experience\".",
+    "doc_id": "106531604",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Update on Trading Plans given by Mr. Rohit Mathur, Executive Vice President and Mr. Rajiv Kumar, Chief Human Resource Officer on 13th October 2025'.",
+    "doc_id": "106539454",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"Sahar Group Selects Ramco Systems\".",
+    "doc_id": "106549478",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106551764",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Tata Advanced Systems Limited Selects Ramco Systems\".",
+    "doc_id": "106553623",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Anna University and Ramco Systems Sign MOU to Establish an Intelligent ERP Lab for Industrial Engineering Students\".",
+    "doc_id": "106558015",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Korean Air goes live with Ramco Aviation\".",
+    "doc_id": "106589860",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Ramco Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634755",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Ramco Systems posts FY26 revenue of USD79.9m; grows13% YoY\".",
+    "doc_id": "106634772",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 02, 2026.",
+    "doc_id": "106684887",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Ramco Systems appoints Sandesh Bilagi as Chief Executive Officer\".",
+    "doc_id": "106684899",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684935",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Ramco Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708666",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Ramco Systems posts Q1 revenue of USD 18.38m\".",
+    "doc_id": "106708697",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106714249",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"CFS Aero Selects Ramco Aviation\".",
+    "doc_id": "106715301",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled Aurecon goes live on Ramco Payce which is being released to the press from our end.\".",
+    "doc_id": "106716733",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Royal Jordanian Airlines Selects Ramco Systems to Power Its Next Phase of Growth\".",
+    "doc_id": "106733873",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Pem-Air Selects Ramco Aviation\".",
+    "doc_id": "106750010",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates -Approval of Employee Stock Option Scheme 2026 (ESOS 2026) by the shareholders on August 20, 2026",
+    "doc_id": "106753068",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \"Ornge achieves paperless maintenance operations with Ramco's Digital Task Card and Mobile Apps\".",
+    "doc_id": "106755924",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \" Ramco Systems Announces Successful Implementation of Ramco Payce for Cromwell \".",
+    "doc_id": "106758442",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Ramco Systems Signs MoU with Safran Helicopter Engines\".",
+    "doc_id": "106768257",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Ramco Systems Marks Three Decades in Malaysia at Ramco Now & Next Celebration, Previews New AI-Native Platform\".",
+    "doc_id": "106777584",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106804525",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Page Copyright 2026, Ramco Systems Limited. Information subject to change. All rights acknowledged. 1 of 2Ramco Systems strengthens its payroll presence in the UAE and Saudi Arabia through partnership with Altron\".",
+    "doc_id": "106806755",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"Ramco Systems and Baker Tilly SM Envoy Consultancy LLC partner to simplify payroll for UAE businesses\".",
+    "doc_id": "106809388",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Ramco Aviation Receives Frost & Sullivan's 2026 Global Technology Innovation Leadership Recognition\".",
+    "doc_id": "106815881",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Ramco Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826912",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Ramco Systems posts Q2 revenue of USD 19.20m, up 4% QoQ\".",
+    "doc_id": "106826957",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"The Canadian Coast Guard Goes Live with Ramco Aviation Software\".",
+    "doc_id": "106866523",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Ramco Systems recognised a Leader for the 5th consecutiveyear in Everest Group s 2026 APAC Multi-country Payroll (MCP) Solutions PEAK Matrix®\".",
+    "doc_id": "106870621",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Cessation — Cessation of Ravikula Chandran R as Chief Financial Officer of the company w.e.f. November 30, 2026.",
+    "doc_id": "106874653",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Appointment — Appointment of Mrs Gayathri R as Chief Financial Officer of the company w.e.f. December 01, 2026.",
+    "doc_id": "106875380",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875399",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Ramco Systems Earns Frost & Sullivan s 2026 Asia-Pacific Technology Innovation Leadership Recognition for Payroll Solutions Innovation\".",
+    "doc_id": "106877440",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106887571",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ramco Systems sells enterprise software, mostly cloud and subscription based, to companies worldwide through three main product lines: HR & Payroll (Ramco Payce, 500+ payroll customers), Aviation maintenance (MRO) software (90+ aviation organisations) and ERP including Logistics. The documents do not give each segment's share of sales. FY 2025-26 consolidated revenue was ₹700.95 crore (USD 79.9 million, up 13%), of which about 57% was recurring. EBITDA margin for that year was 24%, against 14% the year before, and profit after tax was ₹41.84 crore.",
+  "new": [
+   {
+    "name": "Chia – AI-native conversational and workflow agent platform",
+    "kind": "product",
+    "what": "Chia is a new product that answers customer or employee queries and carries out workflows across a company's systems. Ramco calls it its first AI-native product and its entry into the agentic AI segment; it was launched by press release on 12 February 2026. One live case, at a cement maker, has handled over 8,000 conversations, and early deployments report query deflection of up to 70%. It matters because it is a fourth product next to Payroll, Aviation and ERP, but the documents give no revenue, customer count or pricing for it.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Formally launched in FY 2025-26; press release dated 12 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figures given are customer outcomes (up to 70% query deflection, up to 50% support cost reduction, 72% resolution rate), not Ramco's revenue from Chia.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no revenue, order value, customer count, pricing or target for Chia, so there is nothing to set against the ₹719 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Building on that momentum, the formal launch of Chia, our first AI-Native product and entry into the Agentic AI product segment, extended our brand into new territory."
+     },
+     {
+      "doc": "R1",
+      "quote": "Chia has since engaged in over 8,000 customer conversations, achieving a 72% resolution rate and an average CSAT score of 4.39 out of 5."
+     }
+    ],
+    "watch": "Evidence is limited to early deployments and one named case study, with no sign yet that Chia brings in meaningful revenue."
+   },
+   {
+    "name": "Korean Air engine MRO go-live and 2027 engine maintenance cluster",
+    "kind": "order",
+    "what": "Ramco's Aviation Suite went live at Korean Air's Engine Maintenance Center (press release 15 April 2026). The annual report calls it one of the most strategically significant deployments in the aviation business's history. The same software is set to run Korean Air's new engine maintenance cluster due in 2027, described as Asia's largest engine MRO hub on opening. It is a reference customer for engine MRO, where Ramco also reported several other wins in the year.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Go-live announced 15 April 2026; the cluster is expected in 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No contract value is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no contract value or revenue for Korean Air or for the engine MRO sub-segment.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Ramco Aviation Suite is also set to power Korean Air’s upcoming engine maintenance cluster in 2027, which upon opening will be Asia’s largest engine MRO hub, extending the relationship into one of the most significant aviation infrastructure developments in the region."
+     },
+     {
+      "doc": "F015",
+      "quote": "Korean Air goes live with Ramco Aviation"
+     }
+    ],
+    "watch": "The 2027 cluster is not yet open and its value to Ramco is not stated."
+   },
+   {
+    "name": "ST Engineering MoU for AI-enabled aviation MRO software",
+    "kind": "partnership",
+    "what": "In February 2026 Ramco signed an MoU with the Commercial Aerospace business of ST Engineering, which the annual report describes as the world's largest MRO. The aim is to explore a long-term business and technology partnership and co-develop next-generation digital, AI-enabled aviation MRO technology. It is an MoU only; no product, revenue or financial terms are disclosed.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Press release dated 5 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, product or timeline is stated, and an MoU is not a binding commercial contract.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "Global Aviation Solutions Provider ST Engineering Signs MoU with Ramco Systems"
+     }
+    ],
+    "watch": "An MoU to explore a partnership may never turn into a product or revenue."
+   },
+   {
+    "name": "Workday Global Payroll Connect certification and Platinum partner status",
+    "kind": "partnership",
+    "what": "Ramco Payce received Workday Global Payroll Connect certification, and Ramco became a Workday Platinum Level Innovation Partner in FY 2025-26. This gives certified, pre-built payroll integrations for companies that run Workday for HR, which is a sales channel for the payroll business. The payroll business added 18 enterprise customers and about 70,000 employees on the platform in the year, but the documents do not say how much came through Workday.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or customer numbers are attributed to the Workday channel.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Deeper alignment with Workday, including achieving Workday Global Payroll Connect certification and becoming a Platinum Level Innovation Partner, further solidified our ecosystem positioning."
+     }
+    ],
+    "watch": "The contribution of the Workday channel to payroll sales is not disclosed."
+   },
+   {
+    "name": "New AI-native platform previewed in Malaysia",
+    "kind": "product",
+    "what": "In September 2026 Ramco previewed a new AI-native platform at an event marking thirty years in Malaysia. The filing gives only the press release title, so the documents do not say what the platform does, which product line it belongs to or when it will be sold.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Press release dated 10 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a preview is disclosed, with no figures of any kind.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "Ramco Systems Marks Three Decades in Malaysia at Ramco Now & Next Celebration, Previews New AI-Native Platform"
+     }
+    ],
+    "watch": "It is a preview with no stated launch date, customers or detail."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-10",
+    "what": "Royal Jordanian Airlines selected Ramco; the title gives no product detail and no value.",
+    "customer": "Royal Jordanian Airlines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "Royal Jordanian Airlines Selects Ramco Systems to Power Its Next Phase of Growth"
+   },
+   {
+    "date": "2026-03-10",
+    "what": "Tata Advanced Systems Limited selected Ramco; no value or product detail is stated.",
+    "customer": "Tata Advanced Systems Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "Tata Advanced Systems Limited Selects Ramco Systems"
+   },
+   {
+    "date": "2025-12-18",
+    "what": "Powerhouse Engines selected Ramco for its engine MRO operations; value not stated.",
+    "customer": "Powerhouse Engines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Powerhouse Engines Selects Ramco Systems to Transform Engine MRO Operations"
+   },
+   {
+    "date": "2026-07-23",
+    "what": "A US engine MRO and component services provider chose Ramco Aviation Software, reported in the Q1 FY27 results; value not stated.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "A leading U.S.-based engine MRO and component services provider chose to streamline its operations"
+   },
+   {
+    "date": "2026-07-29",
+    "what": "CFS Aero selected Ramco Aviation; value not stated.",
+    "customer": "CFS Aero",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F024",
+    "quote": "CFS Aero Selects Ramco Aviation"
+   },
+   {
+    "date": "2026-08-19",
+    "what": "Pem-Air selected Ramco Aviation; value not stated.",
+    "customer": "Pem-Air",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "Pem-Air Selects Ramco Aviation"
+   },
+   {
+    "date": "2026-03-04",
+    "what": "Sahar Group selected Ramco; no product or value is stated.",
+    "customer": "Sahar Group",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "Sahar Group Selects Ramco Systems"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1525,
+   "as_of": "2026-09-30",
+   "doc": "F038",
+   "quote": "Unexecuted Order Book increased to USD 161m, reflecting good order closures in Q2"
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-05",
+    "kind": "mou",
+    "with": "ST Engineering (Commercial Aerospace business)",
+    "what": "MoU to explore a long-term business and technology partnership on digital aviation MRO software.",
+    "opens": "Co-development of AI-enabled MRO technology with a very large MRO operator; nothing commercial is disclosed yet.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Global Aviation Solutions Provider ST Engineering Signs MoU with Ramco Systems"
+   },
+   {
+    "date": "2026-09-03",
+    "kind": "mou",
+    "with": "Safran Helicopter Engines",
+    "what": "MoU signed; the filing gives only the title.",
+    "opens": "Not stated in the documents.",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "Ramco Systems Signs MoU with Safran Helicopter Engines"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Workday",
+    "what": "Workday Global Payroll Connect certification for Ramco Payce and Platinum Level Innovation Partner status, achieved in FY 2025-26.",
+    "opens": "Certified, pre-built payroll integrations for companies that use Workday for HR.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Deeper alignment with Workday, including achieving Workday Global Payroll Connect certification and becoming a Platinum Level Innovation Partner, further solidified our ecosystem positioning."
+   },
+   {
+    "date": "2026-10-05",
+    "kind": "partnership",
+    "with": "Altron",
+    "what": "Partnership for payroll in the UAE and Saudi Arabia.",
+    "opens": "A local partner route to sell payroll in two Gulf markets where Ramco already operates.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "Ramco Systems strengthens its payroll presence in the UAE and Saudi Arabia through partnership with Altron"
+   },
+   {
+    "date": "2026-10-07",
+    "kind": "partnership",
+    "with": "Baker Tilly SM Envoy Consultancy LLC",
+    "what": "Partnership on payroll for businesses in the UAE.",
+    "opens": "A consultancy channel for payroll in the UAE.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "Ramco Systems and Baker Tilly SM Envoy Consultancy LLC partner to simplify payroll for UAE businesses"
+   },
+   {
+    "date": "2026-03-16",
+    "kind": "mou",
+    "with": "Anna University",
+    "what": "MoU to set up an ERP lab for industrial engineering students.",
+    "opens": "An academic lab; no commercial opening is stated.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "Anna University and Ramco Systems Sign MOU to Establish an Intelligent ERP Lab for Industrial Engineering Students"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Enterprise software is moving to AI built into the product, which is pushing Ramco to rebuild its products around AI and to launch Chia.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Enterprise software is entering a new era. Intelligence is no longer an added layer. It is becoming part of how systems think, respond, and deliver outcomes."
+   },
+   {
+    "condition": "Large employers are consolidating payroll across countries onto single platforms, which is the market Ramco Payce serves.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Enterprises increasingly seek to consolidate fragmented payroll environments into scalable, intelligence-led global platforms."
+   },
+   {
+    "condition": "Airlines and MRO shops are digitising maintenance for faster turnaround and compliance.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The aviation industry is entering a phase where execution predictability, turnaround efficiency, and compliance-led digital operations will become critical differentiators."
+   },
+   {
+    "condition": "Changes to India's Labour Code led to a one-time exceptional charge of ₹21.5 crore in the December 2025 quarter.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F007",
+    "quote": "With the recent changes in the Labour Code, after considering a one-time exceptional item of USD 2.43m"
+   }
+  ],
+  "summary": "The one genuinely new product is Chia, an AI agent platform launched in February 2026, but the documents give no revenue, customer count or target for it, so its possible share of the ₹719 crore of trailing sales cannot be sized. The other new items are the Korean Air engine MRO go-live (with a larger cluster due in 2027), MoUs with ST Engineering and Safran Helicopter Engines, Workday payroll certification, and a previewed AI-native platform; none carries a stated value. The clearest hard number is the unexecuted order book of USD 161 million at 30 September 2026, about ₹1,525 crore at the roughly ₹94.7 per dollar implied by that release, or about twice trailing sales; it was USD 149.74 million in December 2025. FY 2025-26 was a turnaround year, with profit after tax of ₹41.84 crore against a loss of ₹34.25 crore. Since then EBITDA has fallen from USD 5.24 million in the December 2025 quarter to USD 2.87 million in the September 2026 quarter, and net profit was only ₹0.24 crore. No earnings-call transcripts or presentations were supplied, the annual report's financial statements were cut for length, and the litigation and regulatory-action filings (F012, F033, F045) are given by title only. What is unproven is whether Chia and the AI rebuild bring in revenue, and whether the FY 2025-26 margin can be regained.",
+  "nothing_new_because": null
+ }
+}

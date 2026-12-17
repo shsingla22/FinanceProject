@@ -164,14 +164,16 @@ The year's larger orders, as the documents give them:
 
 | When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
 |---|---|---|---|---:|---:|---|
-| 2 Jul 2026 | AI-driven transformation and management of global digital workplace and enterprise networks; initial term July 2026 to December 2031, extendable by five years. | A Europe-headquartered Fortune Global 50 firm (not named) | — | — | — |  |
-| — | Five-year engagement to modernise the client's application and data landscape using AI Force 2.0; won in the December 2025 quarter. | A global apparel retailer (not named) | — | — | — |  |
-| — | Expansion of an AI Factory program for AI data centre build-out; June 2026 quarter. | A global technology major (not named) | — | — | — | yes |
+| 2 Jul 2026 | AI-driven transformation and management of global digital workplace and enterprise networks; initial term July 2026 to December 2031, extendable by five years. | A Europe-headquartered Fortune Global 50 firm (not named) | ₹9,690 cr* | — | — |  |
+| — | Five-year engagement to modernise the client's application and data landscape using AI Force 2.0; won in the December 2025 quarter. | A global apparel retailer (not named) | ₹4,020 cr* | — | — |  |
+| — | Expansion of an AI Factory program for AI data centre build-out; June 2026 quarter. | A global technology major (not named) | ₹1,530 cr* | — | — | yes |
 | — | AI Factory program to build and operate next-generation AI data centres; March 2026 quarter. | A global technology major (not named) | ₹850 cr | 0.6% | — | yes |
 | 16 Jul 2026 | New seven-year agreement for AI-powered modernisation across technology and operations, alongside the purchase of the client's India operations company. | The Guardian Life Insurance Company of America | — | — | — |  |
 | — | Large AI factory program to integrate and operationalise a production-ready AI factory; September 2026 quarter. | A US-based AI research company (not named) | — | — | — | yes |
 | — | Turnkey silicon development program from design through delivery; September 2026 quarter. | A global semiconductor leader (not named) | — | — | — | yes |
 | — | Build and scale AI-native architecture and infrastructure for a neocloud provider; September 2026 quarter. | A US-based neocloud provider (not named) | — | — | — | yes |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 Those with a stated value add up to ₹850 cr: 1% of the sales of the last four quarters.
 
@@ -226,7 +228,7 @@ From the documents:
 - *call of 15 Jul 2026* — “Global datacenter demand is set to triple by 2030 with AI driving roughly 70% of that growth, and in India that growth is expected to happen at an even faster pace.”
 - *call of 15 Oct 2026* — “However, we know that the environment has been fluid and very dynamic, and the demand is influenced by various factors, so we remain cautious.”
 
-**Across the industry** (Computers - Software & Consulting): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

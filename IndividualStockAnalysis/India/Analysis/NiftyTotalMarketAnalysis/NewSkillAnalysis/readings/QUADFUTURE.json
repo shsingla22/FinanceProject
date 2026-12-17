@@ -1,0 +1,505 @@
+{
+ "symbol": "QUADFUTURE",
+ "stamp": "38624ee21b6158647a5b2e7c542044d8",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:57:18",
+ "usage": {
+  "input": 91268,
+  "output": 9863,
+  "seconds": 88
+ },
+ "cost_usd": 1.124664,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 167.65,
+   "sales_prev_ttm_cr": 148.61,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 37.22,
+   "sales_growth_latest_quarter": 0.08197674418604661,
+   "opm_pct": -11.53,
+   "industry": "Cables - Electricals",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1148
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Quadrant Future Tek Limited has submitted to the Exchange, the Unaudited financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106440486",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Cessation — Cessation of Mr. Sagar Tambi and Mr. Ashish Negi, both senior management personnel of the company w.e.f. November 13, 2025.",
+    "doc_id": "106444336",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Investor presentation for the Quarter and Half year ended 30th September 2025",
+    "doc_id": "106445092",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Resignation — Resignation of Abhigyan Kotnala as Chief Executive Officer of the company w.e.f. November 29, 2025.",
+    "doc_id": "106457671",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 10, 2026.",
+    "doc_id": "106493851",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from CLW for Installation of KAVACH 4.0 worth Rs. 287 Crores.",
+    "doc_id": "106497208",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from ICF for Installation of KAVACH 4.0 worth Rs. 230 Crores",
+    "doc_id": "106510758",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from BLW for Installation of KAVACH 4.0 worth Rs. 181.56 Crores",
+    "doc_id": "106529393",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Quadrant Future Tek Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534409",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Investor Presentation for the Quarter and Nine Months ended 31st December, 2025",
+    "doc_id": "106535431",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Action(s) taken or orders passed — orders passed by Regional Director, Northern Region on appeal filed by the Company",
+    "doc_id": "106547238",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, regarding approval process w.r.t KAVACH System (Ver 4.0)\".",
+    "doc_id": "106556052",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Resignation — Resignation of Mr. Suresh Kumar Bopparaju as Senior Management personal of the company w.e.f. March 31, 2026.",
+    "doc_id": "106577704",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders from PLW for installation of KAVACH 4.0",
+    "doc_id": "106590715",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on Regional Director order",
+    "doc_id": "106631867",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — update on approval process w.r.t KAVACH System (Version 4.0)",
+    "doc_id": "106641051",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Quadrant Future Tek Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644456",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Re-Appointment of M/s Anand Narang & Associates as Internal Auditor of the company for FY 26-27.",
+    "doc_id": "106644575",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Investor presentation for the Quarter and year ended 31st March 2026",
+    "doc_id": "106647306",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Quadrant Future Tek Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737314",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Re-Appointment of M/s SDM & Associates as Cost Auditor of the company for the Financial year 2026-27.",
+    "doc_id": "106737442",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Investor presentation for the Quarter ended 30th June 2026",
+    "doc_id": "106739498",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Typographical error in Segment Reporting Section of Unaudited financial results for the Quarter ended 30th June 2026",
+    "doc_id": "106740973",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Dispatch of Letters to Shareholders whose email address is not registered with Company/RTA/DP providing weblink from where Notice of AGM and Annual Report for the Financial Year 2025-26 can be accessed",
+    "doc_id": "106762569",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Quadrant Future Tek Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854323",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — receipt of prior intimation under regulation 10(5) of SEBI (SAST) Regulations, 2011",
+    "doc_id": "106878916",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — receipt of TUV certifications for solar cables",
+    "doc_id": "106882731",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — receipt of disclosures from member of promoter and promoter group under regulations 29(1), 29(2) and 10(6) of SEBI (SAST) Regulations, 2011",
+    "doc_id": "106885653",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Quadrant Future Tek makes electron-beam irradiated specialty cables at a single plant at Basma, Mohali, mainly for railway rolling stock and naval defence. Public sector and government buyers, chiefly Indian Railways and naval defence, were 70% of the customer mix in FY26. The Specialty Cable Division produced ₹152.96 crore of the ₹152.97 crore FY26 revenue, which is virtually all of it. The second division, Train Control & Signalling (KAVACH train-collision-avoidance systems), has a large order book but no meaningful revenue yet and is loss-making.",
+  "new": [
+   {
+    "name": "KAVACH 4.0 train collision avoidance system (Train Control & Signalling division)",
+    "kind": "business_line",
+    "what": "The company has developed in-house its own version of KAVACH 4.0, Indian Railways' automatic train protection system, and is one of a limited pool of vendors working towards RDSO approval. It has the interim independent safety assessment and RDSO approval to start passenger trials, which it calls the final stage of testing, but commercial certification is still pending. In the last year it accepted onboard-equipment orders from four railway locomotive and coach factories, and it has built inventory ahead of rollout. It matters because the order book of this division is several times the company's whole annual sales, which today come almost entirely from cables.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The annual report's milestone list records the start of TCAS (KAVACH) development and a later first KAVACH order from South Central Railways, but the years are not legible in the extract; RDSO approval to start passenger trials of version 4.0 is the latest milestone, reported for FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 805.4,
+     "order_value_cr": 720.01,
+     "capex_cr": null,
+     "target": null,
+     "market": "The annual report cites a Rs. 1.2 lakh crore government allocation for railway safety and Rs. 7,500 crore for signalling and telecommunication in FY2026-27; KAVACH 4.0 is commissioned on 2,633 route km with work under way on about 21,794 more."
+    },
+    "numbers_note": "Order book is ₹8,054 million as of 31 March 2026. Order value is my sum of the four orders disclosed between January and April 2026 (₹287.83, ₹230.42, ₹181.57 and ₹20.19 crore), all stated including taxes. The documents give no revenue figure for the division, only that it is not yet meaningful. R&D spending in FY26 was ₹42.18 crore charged to profit and ₹2.68 crore capitalised. Inventory rose to ₹105.4 crore from ₹44.5 crore, mainly stocking for KAVACH.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The TCAS order book of ₹805.4 crore is about 4.8 times the ₹168 crore sales of the last four quarters, so even if executed over several years it would exceed a quarter of sales. The documents give no execution timetable, and deliveries depend on final RDSO certification.",
+    "earnings_effect": "It is currently the cause of the company's losses: the division reported a FY26 segment loss of ₹46.3 crore while cables made a small profit, and company EBITDA was minus ₹34.0 crore. Management says profitability should turn around once the division moves into commercial execution, but gives no margin figure.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Our Train Control Division, particularly our Kavach programme, has not yet started contributing meaningful revenues."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Train Control and Signalling segment maintained an order book of ₹8,054 million as of 31 March 2026, reflecting sustained traction in the Company’s KAVACH business."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Interim ISA Report was received, and passenger trials with BIU, being the final stage of testing, are currently in progress."
+     }
+    ],
+    "watch": "Final RDSO certification has not been received, and the company itself says any delay in trials or approval would push out deployment and revenue while cash losses continue (the auditor flagged a ₹31.0 crore cash loss in FY26)."
+   },
+   {
+    "name": "Solar cables for export",
+    "kind": "geography",
+    "what": "The company is extending its electron-beam cable plant into solar (photovoltaic) cables and says it is entering the solar cable export market. It already had BIS approval, and on 9 December 2026 it reported two TÜV Rheinland certifications to the international IEC 62930 and European EN 50618 standards. No solar sales or orders are disclosed, and FY26 foreign exchange earnings were nil.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "BIS approval for solar cables is listed among recent milestones in the FY 2025-26 annual report; the TÜV Rheinland certifications were reported on 9 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, order or capacity figure is given for solar cables. The ₹55.8 crore cable order book and the 1,900 MT per annum capacity cover the whole cable division.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls it a potential substantial vertical within the Cable Division, but the documents give no revenue, order, capacity allocation or target to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Another important development is our entry into the Solar Cable export market."
+     },
+     {
+      "doc": "F027",
+      "quote": "Quadrant Future Tek Limited has successfully obtained two product certifications from TÜV Rheinland, Germany"
+     }
+    ],
+    "watch": "Certification is not a sale: there is no disclosed export customer, order or revenue yet."
+   },
+   {
+    "name": "Electronic Interlocking system and other signalling products (MSDAC)",
+    "kind": "product",
+    "what": "The company plans to reuse its SIL-4 KAVACH platform for adjacent railway safety products, namely Electronic Interlocking systems and a Multi Section Digital Axle Counter. The IPO set aside ₹24.4 crore for Electronic Interlocking development, of which only ₹1.6 crore had been spent by 30 June 2026. This is at an early development stage with no orders or revenue stated.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Funded as an object of the IPO (shares listed 14 January 2025); described as a planned expansion in the FY 2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 24.38,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is the ₹243.75 million IPO allocation; ₹16.45 million had been used by 31 March 2026 and the figure was unchanged at 30 June 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target for Electronic Interlocking or MSDAC, and only about 7% of the earmarked capex has been spent.",
+    "earnings_effect": "Not stated for these products; the report says only that reusing the SIL-4 platform should reduce development time and cost for future products.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In addition to KAVACH, the Company is expanding its portfolio towards adjacent railway safety products such as Electronic Interlocking (EI) Systems and Multi Section Digital Axle Counter (MSDAC), which are aligned with the broader modernisation and safety priorities of Indian Railways."
+     },
+     {
+      "doc": "R1",
+      "quote": "The generic product approval initiative is expected to facilitate the reuse of the SIL-4 platform for other railway applications, including EIS."
+     }
+    ],
+    "watch": "It depends on KAVACH certification coming first and on a product that is barely funded so far."
+   },
+   {
+    "name": "EV and submarine cables",
+    "kind": "product",
+    "what": "The cable division is developing electron-beam irradiated cables for electric vehicles and EV charging, and submarine-grade cables for defence, alongside its established railway and naval cables. The annual report describes these as ongoing development and scale-up. No sales, orders or customers are given.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Development of EV cables is listed among earlier milestones; the FY 2025-26 report still describes it as ongoing.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Third-party research cited in the annual report puts the India specialty wire and cable market at about USD 0.98 billion in FY2025, rising to about USD 2.14 billion by FY2033 (10.24% CAGR)."
+    },
+    "numbers_note": "The market figure is for all specialty cables in India, not EV or submarine cables alone; it is left in US dollars as the document states it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order book or target is given for EV or submarine cables separately.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "With BIS approval for solar cables and ongoing scale-up of electron-beam irradiated EV cables, the Company is positioned to serve applications in EV charging infrastructure and utility-scale solar installations."
+     }
+    ],
+    "watch": "These remain development claims with no disclosed customer or revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-14",
+    "what": "Supply, installation, testing and commissioning of 353 onboard KAVACH 4.0 loco equipment sets, with warranty and long-term annual maintenance",
+    "customer": "Chittaranjan Locomotive Works (CLW)",
+    "value_cr": 287.83,
+    "new_segment": true,
+    "doc": "F006",
+    "quote": "value of the contract is worth Rs. 2,87,82,91,400/- (Including taxes)"
+   },
+   {
+    "date": "2026-01-29",
+    "what": "Supply, retro-fitment, testing and commissioning of 192 onboard KAVACH 4.0 equipment sets, with warranty and long-term annual maintenance (offer received 28 January 2026)",
+    "customer": "Integral Coach Factory (ICF), Chennai",
+    "value_cr": 230.42,
+    "new_segment": true,
+    "doc": "F007",
+    "quote": "The value of the contract is worth Rs. 2,30,42,04,238/- (Including taxes)"
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Supply, installation, testing and commissioning of 223 onboard KAVACH 4.0 loco equipment sets, with warranty (offer received 10 February 2026)",
+    "customer": "Banaras Locomotive Works (BLW)",
+    "value_cr": 181.57,
+    "new_segment": true,
+    "doc": "F008",
+    "quote": "of the contract is worth Rs. 1,81,56,66,000/- (Including taxes)"
+   },
+   {
+    "date": "2026-04-15",
+    "what": "Letter of acceptance for supply, installation, testing and commissioning of onboard KAVACH 4.0 loco equipment, with warranty",
+    "customer": "Patiala Locomotive Works (PLW)",
+    "value_cr": 20.19,
+    "new_segment": true,
+    "doc": "F014",
+    "quote": "value of the contract is worth Rs. 20,19,27,500/- (Including taxes)"
+   }
+  ],
+  "order_book": {
+   "value_cr": 861.2,
+   "as_of": "FY 2025-26 annual report; the TCAS part (₹805.4 crore) is stated as of 31 March 2026, and specialty cables are ₹55.8 crore",
+   "doc": "R1",
+   "quote": "₹8,612 Mn active order book, ₹8,054 Mn in TCAS"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "RailTel",
+    "what": "An exclusive memorandum of understanding under which Quadrant is the original equipment maker for KAVACH equipment; the documents do not give its date, so it may predate the last year.",
+    "opens": "A route to KAVACH deployment work alongside RailTel, which the company says strengthens execution visibility.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Exclusive MoU with RailTel — positioning Quadrant as OEM for KAVACH equipment, strengthening execution visibility."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian Railways is rolling out KAVACH 4.0 across the network, moving from policy to execution.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Version 4.0 commissioned on 2,633 route kilometres as of 31 July 2026"
+   },
+   {
+    "condition": "Record railway capital spending, with emphasis shifting to safety and signalling.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Indian Railways’ capital expenditure was scaled to a record-breaking ₹2,93,030 crores, marking a robust 10.5% increase over the previous fiscal year."
+   },
+   {
+    "condition": "Copper and raw material costs rose sharply and squeezed cable margins; the report elsewhere attributes part of the rise to stocking for orders.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "the cost of materials consumed spiked significantly by 77% year-on-year, escalating to Rs. 1,894 million in FY26 compared to Rs. 1,072 million in FY25."
+   },
+   {
+    "condition": "Only a few vendors are approved for KAVACH and safety certification is demanding, which limits competition but also holds back the company's own revenue until it is certified.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Limited RDSO-approved vendor pool for KAVACH, stringent safety and formal approval create high barriers to entry and execution visibility as deployment scales"
+   },
+   {
+    "condition": "Higher defence spending and indigenisation support demand for the company's approved naval cables.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the defence sector received an allocation of ₹7.85 lakh crore"
+   }
+  ],
+  "summary": "The genuinely new thing at Quadrant is its KAVACH 4.0 train-protection business, which today earns no meaningful revenue; the company's roughly ₹168 crore of annual sales is almost all specialty cables. Against that, the KAVACH order book was ₹805.4 crore at 31 March 2026, and four factory orders worth about ₹720 crore including taxes were disclosed between January and April 2026, so it could become well over a quarter of sales if delivered. For now it is the source of the losses: the division lost ₹46.3 crore in FY26, company EBITDA was minus ₹34.0 crore, net loss was ₹42.9 crore, the auditor flagged a ₹31.0 crore cash loss, and the latest quarter's operating margin was still minus 12%. Management expects a turnaround once commercial execution begins but gives no timetable or margin. The key unproven step is final RDSO certification, with passenger trials still in progress. Smaller new items (TÜV-certified solar cables aimed at export, Electronic Interlocking, EV and submarine cables) are at approval or development stage with no revenue or orders disclosed. No call transcripts or presentation contents were supplied, so this rests on the annual report and exchange filings only.",
+  "nothing_new_because": null
+ }
+}

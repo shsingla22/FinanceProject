@@ -114,7 +114,7 @@ From the documents:
 - *call of 7 Nov 2026* — “The Indian FMCG industry has demonstrated encouraging growth during Q2, with several leading consumer product companies reporting improved volume growth across home care, personal care, and beauty categories.”
 - *call of 26 May 2026* — “The tariffs overhang on the India-US trade has eased compared to the earlier part of FY’25-26 and that should support a gradual recovery in order flow from North America.”
 
-**Across the industry** (Specialty Chemicals): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Specialty Chemicals): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

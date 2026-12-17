@@ -204,6 +204,8 @@ From the documents:
 - *call of 23 Apr 2026* — “Third, we witnessed a steep increase in treasury yields in late March 2026 driven by geopolitical tensions.”
 - *call of 22 Oct 2026* — “This allows us to continuously optimize unit economics, improve process turnaround times, and scale our operating volume without a linear increase in cost structure.”
 
+**Across the industry** (Investment Company): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
@@ -235,11 +237,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 100 | 1 × 90 + 0.3 × 50 + 0.15 × 32 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 25 | a new chief financial officer |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **73** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **79** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **91** | 15% of the rating |
 | **3. New high off a proper base** | **6** | 30% of the rating |
-| **Rating** | **56 — B** |  |
+| **Rating** | **59 — B** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

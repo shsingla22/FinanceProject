@@ -121,7 +121,7 @@ From the documents:
 - *call of 20 Jan 2026* — “this is very common news and biggest threat to any pharma company, where their plant get, shut down.”
 - *call of 20 Jan 2026* — “So that gives a lot of stability in this time, you know, when there is a lot of international turmoil.”
 
-**Across the industry** (Computers - Software & Consulting): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

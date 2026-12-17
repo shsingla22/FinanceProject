@@ -1,0 +1,834 @@
+{
+ "symbol": "SRF",
+ "stamp": "c7ceaa74ba65556ab2b44465033e37ab",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T19:02:23",
+ "usage": {
+  "input": 48242,
+  "output": 15702,
+  "seconds": 140
+ },
+ "cost_usd": 1.014016,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 18265.0,
+   "sales_prev_ttm_cr": 15263.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4904.0,
+   "sales_growth_latest_quarter": 0.34725274725274735,
+   "opm_pct": 19.0,
+   "industry": "Commodity Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 146
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832571",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714905",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106619349",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509831",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106824197",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106707111",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Reporting of violations under SEBI (Prohibition of Insider Trading) Regulations,2015.'.",
+    "doc_id": "106458445",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106469269",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482589",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — SRF Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502096",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Appointment — Appointment of Samir Kashyap as Chief Financial Officer of the company w.e.f. January 27, 2026.",
+    "doc_id": "106502107",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Press Release\".",
+    "doc_id": "106502109",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Appointment — Appointment of Mr. Kartik Bharat Ram as Joint Managing Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106502120",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Appointment — Appointment of Mr. Pramod Gopaldas Gujarathi as Director (Safety & Environment) & Occupier of the company w.e.f. April 01, 2026.",
+    "doc_id": "106502126",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106502131",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Tax Deducted at Source (TDS) on Dividend'.",
+    "doc_id": "106503455",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106505072",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106575370",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106582171",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106595974",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — SRF Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609617",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Press release\".",
+    "doc_id": "106609623",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Capital Expenditure proposal approved by the Board'.",
+    "doc_id": "106609650",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106609657",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106609666",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106625582",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Updates — 'Shareholder letter'.",
+    "doc_id": "106656818",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Mr. Kartik Bharat Ram as Joint Managing Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106681521",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Mr. Pramod Gopaldas Gujarathi as Director (Safety & Environment) & Occupier of the company w.e.f. April 01, 2026.",
+    "doc_id": "106681522",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — SRF Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706431",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106706443",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press Release\".",
+    "doc_id": "106706458",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Tax Deducted at Source (TDS) on Dividend'.",
+    "doc_id": "106708260",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106712262",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Resignation — Resignation of Ms. Geeta Shamrao Jadhav as President & CHRO of the company w.e.f. September 23, 2026.",
+    "doc_id": "106789927",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106805320",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Appointment — Appointment of Mrs. Jyothsana Vasudevan as President & CHRO of the company w.e.f. October 05, 2026.",
+    "doc_id": "106807358",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — SRF Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106823321",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106823335",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Press release\".",
+    "doc_id": "106823357",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106846777",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Intimation for Change in Corporate Office Address of Kfin Technologies Limited , Registrar and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106847461",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106867925",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Resignation — Resignation of Mr. Puneet Yadu Dalmia as Non- Executive Independent Director of the company w.e.f. December 10, 2026.",
+    "doc_id": "106885021",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106885029",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106885322",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106885336",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SRF is a diversified chemicals and materials company. It makes fluorochemicals (refrigerant gases, propellants, industrial chemicals, fluoropolymers) and specialty chemicals (mainly agrochemical and pharma intermediates), packaging films (BOPET, BOPP) and aluminium foil, and technical textiles (tyre cord and belting fabrics, industrial yarn), plus coated and laminated fabrics. In FY26 consolidated revenue was ₹15,787 crore: Chemicals 49% (₹7,779 crore), Performance Films & Foil 37% (₹5,764 crore), Technical Textiles and Others 14%; exports were 51% of revenue and Chemicals gave 75% of operational EBIT. In Q2 FY27 revenue was ₹4,904 crore, with Films & Foil 43.3%, Chemicals 42.4%, Technical Textiles 12.1% and Others 2.2%.",
+  "new": [
+   {
+    "name": "Fourth-generation refrigerants (HFOs) and integrated HF complex at Gopalpur, Odisha",
+    "kind": "capacity",
+    "what": "SRF is building a new site in Odisha with 20,000 MTPA of HFO plants (fourth-generation refrigerants), a 30,000 MTPA anhydrous hydrogen fluoride plant with forward integration into value-added HF products, and utilities. In May 2026 the Board raised the outlay from ₹1,100 crore to ₹2,285 crore because the scope was enlarged. By October 2026 environmental clearance had been received and the project was on track for capitalisation in Q4 FY28. It matters because HFC production is being capped under the Kigali framework, so growth in refrigerants has to come from the next generation of gases.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board first approved ₹1,100 crore on October 22, 2024; scope and outlay enlarged on May 5, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2285,
+     "target": "Project expected to be completed by February 28, 2028; presentation says capitalisation in Q4 FY28",
+     "market": "Part of the sunrise sectors the company calls a 'Billion $+ Revenue Opportunity'; no HFO-specific market figure given"
+    },
+    "numbers_note": "The documents give capacity and capex but no revenue, price or margin figure for HFOs.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "No revenue guidance is given. As a rough yardstick only, ₹2,285 crore of capex at the company's stated FY26 asset turnover of 0.65 would be about ₹1,485 crore, roughly 8% of trailing sales of ₹18,265 crore, and the plant is due only around early 2028.",
+    "earnings_effect": "Not stated. It is in the investment phase until about February 2028, financed by a mix of debt and internal accruals; management said those who build capex- and opex-efficient plants for new-generation gases will benefit.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "approved an enhanced capital outlay of ₹2,285 crores."
+     },
+     {
+      "doc": "F019",
+      "quote": "Setting up 20,000 MTPA Hydrofluoroolefins (HFOs) plants to produce fourth-generation refrigerants;"
+     },
+     {
+      "doc": "P1",
+      "quote": "Next-gen HFO capex is progressing as planned; key regulatory approvals secured."
+     }
+    ],
+    "watch": "The outlay has already more than doubled, nothing is built or sold yet, and the documents give no customers, prices or revenue for HFOs."
+   },
+   {
+    "name": "Aluminium foil for battery applications (SRF Altech, Jetapur)",
+    "kind": "business_line",
+    "what": "In October 2026 the Board approved a plant to make aluminium foil used as the cathode current collector in batteries, at the existing foil site of wholly owned subsidiary SRF Altech in Madhya Pradesh. The project costs about ₹600 crore in two phases of ₹300 crore each, with 12,000 MTPA stated for the first phase, due by 30 September 2028; the second phase is due by 30 September 2030. It takes SRF's foil business from packaging into energy storage and EV batteries.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on October 21, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "Phase I by 30th September 2028; Phase II by 30th September 2030",
+     "market": "The presentation cites India's ACC PLI scheme outlay of ₹18,100 crore, 40 GWh awarded and 58 GWh additional waitlisted capacity; no foil market value is given"
+    },
+    "numbers_note": "Capex of ₹600 crore is for both phases; the 12,000 MTPA capacity is stated for the first phase.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue figure is given. Phase I is ₹300 crore of capex due by September 2028, which at the company's stated asset turnover of 0.65 is roughly ₹195 crore, about 1% of trailing sales of ₹18,265 crore; this is a rough yardstick, not company guidance.",
+    "earnings_effect": "Not stated beyond the company calling battery foil a high-value growth segment; it is in the investment phase for at least two years.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "an estimated project cost of approximately Rs. 600 Crores, to be implemented in two"
+     },
+     {
+      "doc": "P1",
+      "quote": "For battery applications. Board approval obtained in Oct 26."
+     },
+     {
+      "doc": "P1",
+      "quote": "SRF can build on its existing aluminium foil capabilities"
+     }
+    ],
+    "watch": "This is only a Board approval; no customer qualification, order or pricing for battery foil is stated, and it depends on Indian cell manufacturing actually scaling up."
+   },
+   {
+    "name": "Capacitor-grade BOPP film line at Indore",
+    "kind": "product",
+    "what": "SRF commissioned and capitalised the first phase of a capacitor-grade BOPP film line on 15 May 2026 at about ₹277 crore, with a second phase of about ₹6 crore expected in September 2026. By October 2026 approvals were secured from many key customers and commercial sales had started. It moves the films business from packaging film into an electrical and electronics application.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approval intimated 27.10.2023; commissioned 15.05.2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 283,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is ₹277 crore for phase one plus about ₹6 crore for phase two; no revenue figure is disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue is stated. About ₹283 crore of capex at the company's stated asset turnover of 0.65 is roughly ₹185 crore, about 1% of trailing sales of ₹18,265 crore; this is a rough yardstick only.",
+    "earnings_effect": "Not stated in figures; it is presented as part of the value-added portfolio.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "15.05.2026 at an aggregate cost of INR 277 Crores (approx.)."
+     },
+     {
+      "doc": "P1",
+      "quote": "Capacitor-grade films is scaling up well, with key customer approvals secured"
+     }
+    ],
+    "watch": "Sales have only just begun and no volume, revenue or margin has been disclosed."
+   },
+   {
+    "name": "BOPET thick film line (industrial, electronic and solar uses)",
+    "kind": "product",
+    "what": "In July 2026 the Board approved a 25,000 MTPA BOPET thick film line in India for ₹250 crore, to be added within 24 months. Thick film is a new substrate for SRF, aimed at cable and motor insulation and solar panel backsheets, and the company says it does not follow the same cycle as commodity thin films. Separately, in May 2026 the Board indefinitely delayed a ₹490 crore commodity BOPP film line at Indore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on July 22, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "24 months from the date of Board approval",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue is stated. ₹250 crore of capex at the company's stated asset turnover of 0.65 is roughly ₹160 crore, under 1% of trailing sales of ₹18,265 crore, and the line is due only around mid-2028.",
+    "earnings_effect": "The company says the product is less cyclical than commodity thin films and that limited domestic capacity reduces volatility; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "setting up of a BOPET Thick Film Line at a projected cost of Rs. 250 Crores."
+     },
+     {
+      "doc": "F025",
+      "quote": "BOPET thick film is a specialized product with applications in"
+     }
+    ],
+    "watch": "The line is about two years from production and no customers or volumes are stated."
+   },
+   {
+    "name": "New fluoropolymers (PVDF, FEP) and plants supplying Chemours",
+    "kind": "product",
+    "what": "Beyond PTFE, SRF is commissioning PVDF (for battery cathode binders, separator coatings, solar backsheets and semiconductor equipment), with capitalisation targeted for Q3 FY27 and sample approvals expected in the coming months. FEP for wire and data-cable insulation is slated for Q1 FY28 capitalisation. Separately it is building plants to make higher-end fluoropolymers for supply to Chemours, which the October 2026 presentation says remain on track.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plants described in January 2026 as coming up during calendar 2026; PVDF in final commissioning in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "PVDF capitalisation in Q3 FY27; FEP capitalisation in Q1 FY28",
+     "market": null
+    },
+    "numbers_note": "The documents provided give no capex, capacity or revenue for these fluoropolymer projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, contract value, capex or revenue is stated for PVDF, FEP or the Chemours supply, so it cannot be sized against sales of ₹18,265 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "PVDF commissioning is on track for Q3 FY27 capitalization"
+     },
+     {
+      "doc": "T4",
+      "quote": "No, PTFE was never a part of the transaction. This is for much higher-end fluoropolymers."
+     },
+     {
+      "doc": "P1",
+      "quote": "Chemours projects remains on track and is progressing well."
+     }
+    ],
+    "watch": "Customer sample approvals for PVDF are still pending, and management said the Chemours plants use equipment the company has never handled before."
+   },
+   {
+    "name": "Semiconductor process chemicals and gases",
+    "kind": "business_line",
+    "what": "SRF lists semiconductors as a sunrise sector it is entering, with electronic-grade HF for wafer cleaning and wet etching (site work underway, capitalisation in Q3 FY28), and AHCl and CHF3/CH2F2 gases for wafer cleaning and plasma etching. The gases are at the product sampling and optimisation stage. This is a customer class the company does not serve today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First set out in the October 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Electronic-grade HF capitalisation in Q3 FY28",
+     "market": "Sunrise sectors together described as 'A Billion $+ Revenue Opportunity'"
+    },
+    "numbers_note": "The billion-dollar figure covers all six sunrise sectors together, not semiconductors alone, and no period is attached to it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue is stated for the semiconductor products.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "For wafer & reactor cleaning. Product sampling and optimization is underway."
+     },
+     {
+      "doc": "P1",
+      "quote": "For plasma etching. Product sampling and optimization is underway."
+     }
+    ],
+    "watch": "The products are at sampling stage with no customer approval or sale stated, and semiconductor qualification is demanding."
+   },
+   {
+    "name": "Pharma intermediates and second pharma intermediate plant (PIP-2)",
+    "kind": "capacity",
+    "what": "Pharma was about 10% of the specialty chemicals business in January 2026 and management wants it to reach at least 20%, growing faster than agro to reduce dependence on the agrochemical cycle. The Board approved a second pharma intermediate plant at Dahej for ₹180 crore, a non-CGMP plant, to be added by September 30, 2026. The October 2026 presentation reports encouraging traction in select molecules with key western customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "PIP-2 approved on January 20, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 180,
+     "target": "Management wants pharma to go from close to 10% to at least 20% of the specialty chemicals business, with no date given",
+     "market": null
+    },
+    "numbers_note": "The 10% and 20% figures are shares of specialty chemicals, not of company sales; the company does not split specialty chemicals revenue out of the Chemicals segment in the quarterly documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Specialty chemicals revenue is not disclosed separately. The whole Chemicals segment was 49% of FY26 sales, so 20% of specialty chemicals would be well under 10% of company sales, but the documents do not allow a tighter figure.",
+    "earnings_effect": "Not stated; management presents it as reducing the risk from agrochemical cycles.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "At the moment, broadly speaking, the pharma business is, maybe in the region of close to 10%"
+     },
+     {
+      "doc": "F009",
+      "quote": "processes for production of Pharma products at a projected cost of Rs. 180 Crores at Dahej, Gujarat."
+     },
+     {
+      "doc": "P2",
+      "quote": "New pharma products are demonstrating early market acceptance, with"
+     }
+    ],
+    "watch": "The documents do not confirm that PIP-2 has been commissioned, and management itself said the 20% share will not come overnight."
+   },
+   {
+    "name": "Agrochemical active ingredients (AIs)",
+    "kind": "product",
+    "what": "SRF is moving from agrochemical intermediates towards active ingredients. In January 2026 management said it was on track to launch one AI and then a couple more in FY27, with one registration believed done. The October 2026 presentation says customer registrations for select AIs in key initial markets have progressed, improving visibility of future demand.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed as on track in January 2026; registration progress reported in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or capacity is stated for the active ingredients.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Recent progress on customer registrations for select active ingredients"
+     }
+    ],
+    "watch": "Sales depend on customer registrations and on an agrochemical market that still faces Chinese pricing pressure."
+   },
+   {
+    "name": "HFC capacity expansion beyond 65,000 MTPA",
+    "kind": "capacity",
+    "what": "In May 2026 the Board approved ₹88 crore to expand HFC capacity beyond 65,000 MTPA, to be completed in 8 months. The stated purpose is to use fully the company's eligible HFC production allowance arising from its HCFC-22 production in 2009–10. It is more of the existing refrigerant business, but it matters because future production quotas are tied to baseline-period output.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on May 5, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 88,
+     "target": "Project expected to be completed in 8 months",
+     "market": null
+    },
+    "numbers_note": "The size of the capacity increase is not stated, only that capacity will go beyond 65,000 MTPA.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No added tonnage or revenue is stated; the capex is ₹88 crore against trailing sales of ₹18,265 crore, so the increment is small.",
+    "earnings_effect": "Not stated. Separately, the October 2026 presentation shows Chemicals segment EBIT margin at 25% in Q2 FY27 against 29% a year earlier.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "inform you that Board of Directors at its meeting held on May 5, 2026, has approved an investment of ₹88 crore"
+     },
+     {
+      "doc": "P1",
+      "quote": "Focus remains on full utilization of HFC capacities during the baseline period."
+     }
+    ],
+    "watch": "In January 2026 management said no further HFC capacity could be added under the Kigali framework, so the benefit rests on the allowance interpretation the filing describes."
+   },
+   {
+    "name": "PTFE ramp-up into value-added grades",
+    "kind": "product",
+    "what": "The PTFE plant is still ramping up, and the mix is shifting from commodity grades towards value-added grades such as fine-cut, micropowder and pre-sintered. The company is also starting customer sampling of PTFE for high-frequency cable insulation and semiconductor equipment uses.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ramp-up ongoing; described in January 2026 with benefits expected by early next year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "PTFE revenue and capacity are not disclosed.",
+    "earnings_effect": "The July 2026 presentation says PTFE growth from ramp-up, export mix and value-added capacity should support margin improvement.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "PTFE ramp-up is progressing strongly, with the product mix evolving favourably towards"
+     }
+    ],
+    "watch": "No volumes or revenue are disclosed, so the ramp-up cannot be checked against the numbers."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Qualification of SRF's aluminium foil for aseptic packaging, which the company says opens revenue from a new value-added application; this is a customer qualification, not a valued order.",
+    "customer": "Tetra Pak (named as one of the global leaders)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Aseptic packaging qualification with global leaders like Tetra Pak establishes revenue"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Chemours",
+    "what": "SRF is building plants to manufacture higher-end fluoropolymers (not PTFE) for supply to Chemours; in January 2026 the plants were due during calendar 2026, and in October 2026 the projects were reported on track.",
+    "opens": "Contract manufacturing of high-end fluoropolymers for a global fluorochemicals company, which management believes can grow into a substantially larger relationship.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "No, PTFE was never a part of the transaction. This is for much higher-end fluoropolymers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "HFC refrigerant production is moving to a quota regime under the Kigali framework, based on 2024–2026 baseline production. China is already restricting supply by quota, which has kept global HFC prices firm and lifted SRF's volumes and realisations.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Strong Q2 revenue growth led by higher HFC volumes and improved realization."
+   },
+   {
+    "condition": "Geopolitical supply disruptions lifted margins in packaging films in Q1 FY27, when the films business had its best-ever quarter; the company expects demand to return to normal as customers cut inventories.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Supply disruptions linked to geopolitical factors positively impacted"
+   },
+   {
+    "condition": "Chinese competitors are pricing aggressively in specialty chemicals, squeezing margins; the July 2026 presentation says the pricing pressure continues.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "persistent pricing pressure from customers, driven largely by irrational pricing from Chinese"
+   },
+   {
+    "condition": "Agrochemical demand is starting to recover in parts after a long downturn, though the July 2026 presentation said broad-based demand had yet to pick up.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Recovery in agrochemical volumes is visible across select pockets"
+   },
+   {
+    "condition": "US refrigerant demand is soft amid tariff uncertainty; SRF is offsetting it with volumes in new markets.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Aggressive expansion in new markets helped offset softness in the US market."
+   }
+  ],
+  "summary": "SRF's recent growth (Q2 FY27 revenue up 35% to ₹4,904 crore) comes mainly from its existing businesses: firm HFC refrigerant prices and volumes under the quota regime, and a sharp rebound in packaging films helped by supply disruptions. What is genuinely new is a set of projects still being built: a ₹2,285 crore HFO and hydrogen fluoride complex in Odisha due around February 2028, a ₹600 crore battery-foil plant approved in October 2026, new fluoropolymers (PVDF, FEP) and plants supplying Chemours, semiconductor chemicals at sampling stage, a ₹250 crore BOPET thick film line, a second pharma intermediates plant and agrochemical active ingredients. Only capacitor-grade BOPP film has begun commercial sales, and none of these has a disclosed revenue figure. On a rough yardstick using the company's own asset turnover of 0.65, the HFO project could be around 8% of current sales and the others about 1% each; that is my arithmetic, not company guidance. The documents give no margin for any of the new projects, and Chemicals segment margin fell to 25% in Q2 FY27 from 29% a year earlier while group operational EBIT dropped from ₹1,116 crore in Q1 to ₹816 crore in Q2. Still unproven are HFO customers and pricing, PVDF and semiconductor customer approvals, battery-foil demand, and whether the films upswing lasts once customers run down inventories. The three most recent call transcripts (T1–T3) were supplied only as cover letters, so the latest position here comes from the October 2026 presentation and filings, with management commentary from the January 2026 call.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1111 @@
+{
+ "symbol": "GODREJCP",
+ "stamp": "5a9747ecfd1ac6ff08b2755b7a451941",
+ "model": "claude-fable-5-2",
+ "prompt_version": "3",
+ "read_at": "2026-12-16T18:57:34",
+ "usage": {
+  "input": 103767,
+  "output": 16284,
+  "seconds": 145
+ },
+ "cost_usd": 1.481496,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 16536.0,
+   "sales_prev_ttm_cr": 14652.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4413.0,
+   "sales_growth_latest_quarter": 0.1901294498381878,
+   "opm_pct": 19.0,
+   "industry": "Personal Care",
+   "broad_industry": "Personal Products",
+   "market_value_rank": 130
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845428",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106773900",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746001",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736598",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620953",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-09-02",
+    "title": "Investor presentation",
+    "doc_id": "106766101",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-11",
+    "title": "Investor presentation",
+    "doc_id": "106616234",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Completion of Acquisition of FMCG business of Triology Solutions Private Limited (TSPL)",
+    "doc_id": "106435740",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106447693",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106449024",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Quarterly Update Q3 FY26'.",
+    "doc_id": "106489321",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Godrej Consumer Products Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506259",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Q3 FY 2026 Results\".",
+    "doc_id": "106506276",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Communication in respect of deduction of tax at source on Dividend",
+    "doc_id": "106506747",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Opening of Special Window for Transfer and Dematerialisation of Physical Securities",
+    "doc_id": "106531550",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106537027",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Godrej Consumer Products Named World s No.1 Sustainable FMCG Company on Dow Jones Best in Class Index 2025\".",
+    "doc_id": "106555532",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Appointment — Appointment of Mr M. Pradeep Kumar as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106570296",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Quarterly Update Q4 FY26'.",
+    "doc_id": "106580828",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Newspaper Advertisement Public Notice Loss of Share Certificates",
+    "doc_id": "106590183",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106599294",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — Cessation of Harshdeep Chhabra as Other of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106606257",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606309",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Godrej Consumer Products Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611260",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 06, 2026.",
+    "doc_id": "106611286",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 06, 2026.",
+    "doc_id": "106611287",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Press Release\".",
+    "doc_id": "106611296",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106611304",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106611323",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates Communication in respect of deduction of tax at source on Dividend",
+    "doc_id": "106611765",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates - Newspaper Advertisement Registration / Updation of Email Address",
+    "doc_id": "106633408",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Notice To Shareholders Of The Company For Transfer Of Equity Shares To The Investor Education And Protection Fund (IEPF) Account",
+    "doc_id": "106633994",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106636790",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Reg.24(A)-Annual Secretarial Compliance'.",
+    "doc_id": "106639736",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Quarterly Update Q1 FY27'.",
+    "doc_id": "106685928",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates - Letter To The Shareholders - Annual & Integrated Report F.Y. 2025-26",
+    "doc_id": "106699324",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106699327",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates - Update on investment in Godrej Pet Care Limited",
+    "doc_id": "106707029",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Godrej Consumer Products Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730573",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation — Resignation of Ms Amisha Jain as Non- Executive Independent Director of the company w.e.f. August 07, 2026.",
+    "doc_id": "106730593",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Double-digit revenue and profit growth \".",
+    "doc_id": "106730599",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106730605",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106731359",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates - Communication to Shareholders in respect of deduction of tax at source on Dividend",
+    "doc_id": "106732368",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106736671",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Godrej Consumer Products appoints Aasif Malbari as Managing Director & CEO\".",
+    "doc_id": "106736696",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr Aasif Malbari as Managing Director & CEO of the company w.e.f. August 12, 2026.",
+    "doc_id": "106736704",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Cessation — Cessation of Mr Aasif Malbari as Chief Financial Officer of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736708",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation — Resignation of Mr Sudhir Sitapati as Managing Director & CEO of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736713",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr Vishal Kedia as Interim Chief Financial Officer of the company w.e.f. August 12, 2026.",
+    "doc_id": "106736718",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106737121",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753619",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Press Release — a press release dated August 26, 2026, titled \"Godrej Consumer Products marks key milestone with the inauguration of its 4th manufacturing unit at Malanpur\".",
+    "doc_id": "106757348",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Newspaper Advertisement Public Notice Loss of Share Certificates",
+    "doc_id": "106783031",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Disclosure regarding transactions in Equity Shares by Members of the Promoter and Promoter Group'.",
+    "doc_id": "106792363",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Quarterly Update Q2 FY27'.",
+    "doc_id": "106807379",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Godrej Consumer Products Expands in Indonesia with New Manufacturing Facility in Kendal\".",
+    "doc_id": "106808438",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — General Updates - Newspaper Advertisement Public Notice Loss of Share Certificates",
+    "doc_id": "106826065",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106826576",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Godrej Consumer Products Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834328",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Double Digit Revenue and Profit Growth\".",
+    "doc_id": "106834357",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106834377",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106835375",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates - Newspaper Advertisement Public Notice Loss of Share Certificates",
+    "doc_id": "106850448",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — General Updates - Copy of Newspaper Publication",
+    "doc_id": "106863482",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — submission of Notice to Equity Shareholders of the Company regarding transfer of Equity Shares to Investor Education and Protection Fund (IEPF) Account",
+    "doc_id": "106866551",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — Submission of copies of Newspaper Advertisement of Notice of Transfer of Equity Shares of the Company to Investor Education and Protection Fund",
+    "doc_id": "106867266",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881277",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 08, 2026.",
+    "doc_id": "106881780",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Appointment — Appointment of Ms Suman Satyanath Hegde as Chief Financial Officer of the company w.e.f. January 11, 2027.",
+    "doc_id": "106881783",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Cessation — Cessation of Mr Vishal Kedia as Chief Financial Officer of the company w.e.f. January 10, 2027.",
+    "doc_id": "106881789",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Resignation — Resignation of Mr Ashwin Moorthy as Senior Management Personnel of the company w.e.f. March 08, 2027.",
+    "doc_id": "106881791",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106881793",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \"Godrej Consumer Products appoints Suman Hegde asChief Financial Officer\".",
+    "doc_id": "106881794",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Godrej Consumer Products sells household and personal care products: household insecticides, air fresheners, home care liquids (liquid detergent, toilet cleaner, dishwash), soaps and skin cleansing, hair colour, hair fashion (Africa), and perfumes and deodorants. It sells in India (the standalone business), Indonesia, Africa/USA/Middle East (called GAUM) and Latin America; the documents do not give each segment's share of sales. Management says its first six categories make up close to 90% of revenue. In the September 2026 quarter consolidated sales grew 19% with 8% underlying volume growth; in India, Home Care grew 19% and Personal Care 8%.",
+  "new": [
+   {
+    "name": "Godrej Fab liquid detergent",
+    "kind": "product",
+    "what": "Godrej Fab is the company's liquid detergent brand, which management says came from nowhere to an annual run rate of about ₹500 crore in gross sales value. It started in South India and is now described as a national brand. It is the largest of the new home care liquids and the clearest proof of the company's entry model of a differentiated product at a keen price.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated; described in May 2026 as having come from nowhere to about ₹500 crore run rate.",
+    "numbers": {
+     "revenue_cr": 450,
+     "revenue_period": "Annualised run rate in Q4 FY26 (net sales value)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management calls liquid detergent a ₹4,000 crore market in India; separately it says home care liquids are half a billion dollars today and likely a 3 billion to 4 billion dollar market over the next 15 years."
+    },
+    "numbers_note": "₹450 crore is an annualised run rate on net sales value, not reported revenue; on gross sales value it is about ₹500 crore. Growth is described only as strong double-digit.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A ₹450 crore run rate is about 2.7% of the ₹16,536 crore trailing sales. Management gives only 'strong double-digit' growth and no revenue target, so a share above 5% in three years cannot be supported from the documents.",
+    "earnings_effect": "Management said the brand broke even in Q4 FY26, but detergent input cost (LABSA) trebled in Q1 FY27 and detergent margins are still described as below normative levels, with more price increases planned.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "I think our ARR is about on GSV terms, about INR500 crores in quarter 4 and maybe INR450 crores in NSV terms."
+     },
+     {
+      "doc": "T5",
+      "quote": "It's also kind of broken even in quarter 4."
+     },
+     {
+      "doc": "T1",
+      "quote": "Godrej Fab maintained a strong double-digit growth trajectory and continued to strengthen its market position."
+     }
+    ],
+    "watch": "The company is a price follower rather than leader in this category, and rivals have responded with sharper pricing while input costs remain high."
+   },
+   {
+    "name": "Africa FMCG portfolio and global roll-out of air care",
+    "kind": "geography",
+    "what": "The company has taken its air freshener products, largely made in India, into Africa and other overseas markets and doubled media spend behind FMCG products there. Management says it reached double-digit market share in air care within six months of launching in South Africa, and reports success in Nigeria, Kenya, Argentina, Chile and the US. Household insecticide incense sticks have also been launched in Africa, and new wet-hair and styling products have been added.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated precisely; the South Africa air care launch was about six months before August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects to sustain volume-led outperformance in GAUM 'for a while' and says about 75% of GAUM growth should come from FMCG.",
+     "market": null
+    },
+    "numbers_note": "The 40% is rupee sales growth of the whole GAUM region in Q2 FY27 (23% in constant currency, 16% volume), not of air care alone. GAUM's share of company sales and air care revenue are not stated. Part of the rupee growth is a currency tailwind that management expects to fade late in the second half.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for overseas air care or for GAUM as a whole. They say only that FMCG was about half of GAUM in FY26 and should supply about 75% of its growth.",
+    "earnings_effect": "Described as margin-accretive: GAUM EBITDA margin moved from high single digit to a mid-teens level that management says it can hold, and GAUM EBITDA grew 43% in Q2 FY27 despite doubled media spend.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Now to give you a perspective, in the last 6 months after launch in South Africa, we are at double-digit market share in Air care."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sales grew 40% in INR terms and 23% in constant currency terms, supported by underlying volume growth of 16%."
+     },
+     {
+      "doc": "T4",
+      "quote": "There has also been a structural improvement in EBITDA from high single digit to a consistent mid-teens level, and we are confident of holding this going forward."
+     }
+    ],
+    "watch": "The former CEO called Africa a volatile continent and doubted 17% volume growth is sustainable long term, and the current currency tailwind is expected to reduce."
+   },
+   {
+    "name": "Incense sticks in household insecticides (with the RNF molecule)",
+    "kind": "product",
+    "what": "The company entered the low-cost incense stick format of mosquito repellents, a segment that had been taking share from it for a decade, and uses its own RNF molecule in its products. It now holds 16% of the incense stick segment and gained overall household insecticide share in Q1 FY27 for the first time in almost a decade, with a further gain in Q2. The premium liquid vaporiser, relaunched with RNF, has by management's own admission done only 'okay'.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "RNF is described in May 2026 as having been around for about a year; the incense stick launch date is not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said share gain in household insecticides should now be structural and pointed to its roughly 45% share elsewhere as where incense stick share ends up eventually.",
+     "market": "Household insecticide penetration is put at about 80%, with two-thirds of the category still in low-cost burning formats."
+    },
+    "numbers_note": "No revenue figure is given for incense sticks.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a 16% segment share but no revenue for incense sticks or size of the incense stick segment in rupees.",
+    "earnings_effect": "The chairperson said incense sticks earn about 85% of the company's normative margin, so slightly below the existing business.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "After almost a decade, we gained overall market share in the household insecticide category in Q1 FY27."
+     },
+     {
+      "doc": "T4",
+      "quote": "Now we are now 16% share of incense stick."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think it's an 85 sort of percent of our normative margin."
+     }
+    ],
+    "watch": "The premium liquid vaporiser has not met expectations after RNF, and the category remains heavily weather-dependent."
+   },
+   {
+    "name": "Godrej Spic toilet cleaner",
+    "kind": "product",
+    "what": "Godrej Spic is the company's entry into toilet cleaners, sold on a claim of five-day protection. It was test-marketed in Tamil Nadu, met its repeat-purchase milestones and was taken national during Q1 FY27. Management reports healthy repeat and sequential growth with distribution still to be built.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Tamil Nadu pilot first; scaled nationally in Q1 FY27 (April to June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management declined to share numbers for Spic.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, market size or target for Spic.",
+    "earnings_effect": "Not stated for Spic itself; management says new home care categories need investment at the EBITDA level for a few more years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Godrej Spic, which was scaled nationally during Q1, continues to witness healthy consumer repeat and sequential growth with significant distribution headroom still available."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we've gone national on Spic."
+     }
+    ],
+    "watch": "No sales or share figure has been disclosed, so national success is asserted rather than shown."
+   },
+   {
+    "name": "Godrej Rizz liquid dishwash",
+    "kind": "product",
+    "what": "Godrej Rizz is the company's entry into liquid dishwash, priced at an MRP of ₹79 and sold on grease-cutting ability. It was announced in August 2026, launched in Maharashtra on 2 September 2026 and is now in selected markets in West and South India. An earlier attempt at dishwash under the Protect brand was acknowledged on the call.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Maharashtra from 2 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Liquid dishwash is described as a ₹2,500 crore to ₹3,000 crore category growing in strong double digits."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole category is ₹2,500 to ₹3,000 crore; even a 10% share would be ₹250 to ₹300 crore, under 2% of the ₹16,536 crore trailing sales. No target is given.",
+    "earnings_effect": "Investment phase; management says new category entries put extra pressure on short and medium-term profit.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Liquid dishwash is a INR2,500 crores to INR3,000 crore category, which is growing in strong double digits as consumers are upgrading from bars to liquids."
+     },
+     {
+      "doc": "T1",
+      "quote": "During this quarter, we launched Godrej Rizz in selected markets across West and South India."
+     }
+    ],
+    "watch": "It is weeks old in a few states, with only a statement that it has been received well."
+   },
+   {
+    "name": "Godrej Zap stain remover",
+    "kind": "product",
+    "what": "Godrej Zap is a stain remover launched online only, based on a product the company already sells in Indonesia under ProClean. It is the company's first step into stain removers in India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (announced 2 September 2026, launched online shortly after).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management itself calls stain removers a small category and the launch is digital-only; no figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also launched Godrej Zap, our entry into stain removers online."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's a small category, but a high-growth category."
+     }
+    ],
+    "watch": "It is an online-only launch in a small category with no disclosed sales."
+   },
+   {
+    "name": "Pet care (Godrej Pet Care Limited)",
+    "kind": "business_line",
+    "what": "Pet food is the company's first business outside home and personal care, run through a wholly owned subsidiary with its own plant in Nashik, supply chain and sales force. It was piloted in Tamil Nadu for about a year and a half, took six to seven months to find product-market fit, and is now expanding across South India with a cat product being added. The company put a further ₹200 crore into the subsidiary in July 2026.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Entry disclosed on 7 August 2024; in Tamil Nadu for about 1.5 years as of August 2026.",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "Annual run rate as of September 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Take the annual run rate to close to ₹50 crore by the end of FY27 and scale to a ₹500 crore business 'somewhere by FY30', possibly a year or two earlier or later.",
+     "market": null
+    },
+    "numbers_note": "₹10 crore is an annual run rate, not reported revenue. ₹500 crore is the capital management said it committed to pet care at launch, of which ₹200 crore was invested through a rights issue on 22 July 2026; it is not all plant capex.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹500 crore FY30 target is about 3% of today's ₹16,536 crore sales, and nearer 2% of a larger FY30 sales base. This rests entirely on the target; today's run rate is ₹10 crore.",
+    "earnings_effect": "Loss-making; management says these are long-gestation businesses and one has to be prepared to take losses for a few years.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And we do stay committed to scaling this business to a INR500 crores business somewhere by FY30."
+     },
+     {
+      "doc": "T2",
+      "quote": "We do feel that we can take the ARRs of this business to close to INR50 crores by the end of this financial year."
+     },
+     {
+      "doc": "T4",
+      "quote": "These are long gestation businesses with an entirely new supply chain, entirely new sales force."
+     }
+    ],
+    "watch": "On the latest call the CEO did not repeat the milestones and asked for another quarter before saying how he thinks about this business, and he has said he would have incubated it with less investment."
+   },
+   {
+    "name": "Muuchstac face wash (acquired) and Cinthol body wash",
+    "kind": "acquisition",
+    "what": "The company bought Muuchstac, a digital-first face wash brand, and launched a Cinthol foam body wash, to move from soaps into the wider skin cleansing market. Management says Muuchstac has grown 70% to 80% from its run rate at takeover, is profitable, and that its digital marketing methods are being applied to other brands. On the latest call it was said to be running ahead of the business plan.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Muuchstac was acquired about six to eight months before August 2026; Cinthol body wash within the last year and a half.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Skin cleansing as a whole is said to grow at high single digit."
+    },
+    "numbers_note": "Growth is management's '70% or 80% from the run rate' since takeover, not a year-on-year figure. No revenue or purchase price is stated in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for Muuchstac or Cinthol body wash.",
+    "earnings_effect": "Management calls Muuchstac highly profitable and accretive to earnings per share from day one.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I think since we took over the acquisition itself, I think we have grown by about 70% or 80% from the run rate."
+     },
+     {
+      "doc": "T4",
+      "quote": "It's a digital-first brand and one of the few digital-first brands that are profitable."
+     },
+     {
+      "doc": "T1",
+      "quote": "Cinthol body wash continues to scale sequentially, while Muuchstac face wash progressed in line with our business plan."
+     }
+    ],
+    "watch": "Size is undisclosed and management itself said it is too early to call the acquisition a win."
+   },
+   {
+    "name": "Perfumes and deodorants (acquired brands, KS99)",
+    "kind": "acquisition",
+    "what": "The company entered deodorants and fragrances by acquisition, and its KS99 perfume has been scaled across India. The category is now growing in strong double digits, though sexual wellness within the acquired portfolio has declined. The new CEO admits the integration was not executed well and says he would probably have entered organically.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquisition date not stated in these documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it will solve the integration issues over the next few quarters.",
+     "market": null
+    },
+    "numbers_note": "Growth is given only as strong double-digit.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or market size is given for perfumes and deodorants.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Perfumes and deodorants delivered strong double-digit growth, supported by healthy underlying volume growth in deodorant and continued momentum in perfumes and EDP."
+     },
+     {
+      "doc": "T2",
+      "quote": "We definitely didn't get the execution right when it came to acquiring Playgard, AXE and integrating it."
+     }
+    ],
+    "watch": "Management concedes the acquisition was poorly integrated, and the sexual wellness part of it has shrunk."
+   },
+   {
+    "name": "G Labs and Godrej Hair Lab premium hair colour",
+    "kind": "product",
+    "what": "G Labs is a new internal unit, described as a company within a company, meant to take science-led products quickly to consumers through digital channels and feed the proven ones into the main business. Its first product is Godrej Hair Lab, a patented single-step premium hair colour sold direct to consumers, which takes the company into premium hair colour. It was announced in September 2026; the documents do not confirm sales yet.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced on 2 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given; management says premium hair colour is a small segment today.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "G Labs is more like a company within a company."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's a single-step easy application, no gloves, no mixing."
+     }
+    ],
+    "watch": "It is a concept with one product and no reported sales, and the latest call did not mention it."
+   },
+   {
+    "name": "New plants in Malanpur and Indonesia, plus Africa capacity and an R&D centre",
+    "kind": "capacity",
+    "what": "The company opened a fourth manufacturing unit at Malanpur, Madhya Pradesh, in August 2026 and began commercial production at a new household insecticide plant at Kendal, Indonesia, on 23 October 2026, which will also serve exports. In Africa, management says some long-held businesses are capacity-constrained and expansions are due in the next few months. It is also building a new R&D centre that doubles R&D capacity.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Malanpur inaugurated 26 August 2026; Kendal in production from 23 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 480,
+     "target": "Management says the big capex cycle mostly completes this year and that after FY28 capex should fall to the level of depreciation.",
+     "market": null
+    },
+    "numbers_note": "₹480 crore is the stated investment in the Malanpur fourth unit only ('over ₹480 crore'). The R&D centre is a separate investment of close to ₹150 crore; the Kendal plant's cost is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not state the output or revenue the new units can support.",
+    "earnings_effect": "Not stated for the plants. Separately, management plans about ₹200 crore a year of extra operating cost on R&D, overseas sales teams and digital marketing, reached within about 12 months.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "With this expansion, the site is adding its 4th manufacturing unit at an investment of over ₹480 crore."
+     },
+     {
+      "doc": "F052",
+      "quote": "The facility is dedicated to the manufacture of Household Insecticide products and has been established to cater to the Indonesian market as well as support export requirements."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we've reached capacity utilizations, which are now kind of constraining our growth."
+     }
+    ],
+    "watch": "Management says the new automated lines and factories still need their utilisation raised."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-10",
+    "kind": "acquisition",
+    "with": "Triology Solutions Private Limited (TSPL)",
+    "what": "The company completed the acquisition of the FMCG business of Triology Solutions Private Limited. The filing headline does not name the brand or the price.",
+    "opens": "Not stated in the filing headline.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Completion of Acquisition of FMCG business of Triology Solutions Private Limited (TSPL)"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Muuchstac",
+    "what": "Acquisition of the Muuchstac digital-first face wash brand, described by management as both a business and a capability acquisition.",
+    "opens": "Entry into face wash and a lower-cost social and influencer marketing method that is being applied to the company's mainstream brands.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have also kind of got a good insight in terms of an entrepreneurial way of ensuring that we get reach much faster and larger with lower cost as we acquired Muuchstac."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "WPP",
+    "what": "The company is moving its global media buying for television and connected TV to WPP as a single agency.",
+    "opens": "Management expects stronger reach at lower cost, with a sizable benefit over the following 12 months.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Some of you all would have picked up in the news that we are also moving to WPP globally in terms of our media agency."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp input cost inflation in crude-linked derivatives, palm oil and other commodities, with a high single-digit cost impact in India and Indonesia; management expects commodity inflation to be mildly higher in Q3 than Q2.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This led to one of the highest inflationary impacts in the last many years."
+   },
+   {
+    "condition": "Industry-wide price increases and grammage cuts in soaps and detergents, lifting revenue growth above volume growth, though margins in both are still below normative levels and more pricing is planned.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As I mentioned, both in soaps and detergents, I think there has been a reasonably aggressive price increase, which the entire industry and we have taken."
+   },
+   {
+    "condition": "El Nino weather: more mosquito infestation in Indonesia lifted household insecticide demand there, while a weak monsoon mildly hurt household insecticides in India in the first half.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, we have benefited from El Nino tailwind in Indonesia, leading to increased mosquito infestation."
+   },
+   {
+    "condition": "Detergent buyers are moving from local unorganised makers to branded ones and from powders to liquids, which supports Godrej Fab.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "What we have seen in the last couple of quarters on detergents is that actually you get the benefit of formalization of the industry because there is still a bit of the local formalization and hence, there is also a reasonable amount of movement from powders to liquids."
+   },
+   {
+    "condition": "African currency appreciation is inflating reported rupee sales growth in GAUM (40% in rupees against 23% in constant currency in Q2 FY27); management expects this to fade.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Arnab, it's likely to stay for another 4 to 5 months and towards the lag end of second half, it is likely to reduce."
+   }
+  ],
+  "summary": "Godrej Consumer has several genuinely new things, but each is small against sales of ₹16,536 crore. The largest disclosed is Godrej Fab liquid detergent at about ₹450 crore annual run rate (under 3% of sales), followed by newer home care launches — Spic toilet cleaner (now national), Rizz dishwash and Zap stain remover — for which no sales are given. The change most visible in the numbers is overseas: air care and other FMCG products in Africa helped GAUM sales grow 40% in rupees in the latest quarter at mid-teens margins, though part of that is currency. Incense sticks have also ended a decade of share loss in Indian household insecticides. Pet care is the only business truly new to the company; it runs at about ₹10 crore a year against a ₹500 crore target by FY30, is loss-making, and the new CEO has asked for another quarter before restating its milestones. On earnings, the new categories are in an investment phase, and management is adding about ₹200 crore a year of spending on R&D, overseas sales teams and digital marketing while still guiding to double-digit consolidated EBITDA growth for FY27. What remains unproven is whether these launches can lift a core business that management itself calls flattish, against sharp input cost inflation and the trade inventory correction in India.",
+  "nothing_new_because": null
+ }
+}

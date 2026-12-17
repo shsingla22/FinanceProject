@@ -20,7 +20,7 @@ Not read.
 
 Not read.
 
-**Across the industry** (Refineries & Marketing): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (Refineries & Marketing): of the 4 other companies read, 75% have a condition working for them that is at least moderate.
 
 ## Management
 

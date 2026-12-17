@@ -107,12 +107,14 @@ The year's larger orders, as the documents give them:
 
 | When | What | Customer | Value | Of a year's sales | Of the order book | A new segment? |
 |---|---|---|---|---:|---:|---|
-| 23 Nov 2026 | Four-year contact-centre and operational services contract won by subsidiary Netcom, worth USD 10.8 million in total (about ₹92 crore at an assumed ₹85 per US$), or roughly USD 2.7 million a year. | Costa Rica's National Training Institute (Instituto Nacional de Aprendizaje, INA) | — | — | — |  |
+| 23 Nov 2026 | Four-year contact-centre and operational services contract won by subsidiary Netcom, worth USD 10.8 million in total (about ₹92 crore at an assumed ₹85 per US$), or roughly USD 2.7 million a year. | Costa Rica's National Training Institute (Instituto Nacional de Aprendizaje, INA) | ₹92 cr* | — | — |  |
 | 20 Mar 2026 | Three-year customer experience operations contract. | Piramal Finance Limited | ₹60 cr | 11.9% — large | — |  |
 | 23 Sep 2026 | Customer Experience Centre of Excellence mandate covering contact centre, physical experience centres, back office and digital service, with ResolX deployed alongside. | A leading power utility company (not named) | ₹39 cr | 7.8% — large | — |  |
 | 16 Nov 2026 | Three-year mandate for customer support and billing operations plus an omnichannel contact-centre platform, CRM, ticketing and email automation; no value stated. | National Securities Depository Limited (NSDL) | — | — | — |  |
 | 7 Aug 2026 | Three-year customer experience mandate for passenger support, delivered from Bengaluru; no value stated. The company calls it an expansion into travel and transportation. | Vijayanand Travels Pvt. Ltd. (VRL Logistics group) | — | — | — | yes |
 | 12 Dec 2025 | New account in premium automotive, later described as a ResolX deployment that turned a customer-engagement channel into a lead-management system; no value stated. | Ducati India | — | — | — |  |
+
+\* The reading's figure, which could not be matched to a figure written out in the document (a number in a table or a chart): shown, and left out of the shares and the sum.
 
 Those with a stated value add up to ₹99 cr: 20% of the sales of the last four quarters.
 
