@@ -1,0 +1,733 @@
+{
+ "symbol": "FACT",
+ "stamp": "bfed1b6a09f7eaae4fd37fb89dcaca53",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:43:12",
+ "usage": {
+  "input": 94825,
+  "output": 12927,
+  "seconds": 100
+ },
+ "cost_usd": 0.63784,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5769.0,
+   "sales_prev_ttm_cr": 4674.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1464.0,
+   "sales_growth_latest_quarter": -0.10128913443830567,
+   "opm_pct": 7.0,
+   "industry": "Fertilizers",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 199
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Cessation — Cessation of Mr S C MUDGERIKAR as Chairman & Managing Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106484971",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106487798",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498536",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Fertilizers and Chemicals Travancore Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509512",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106516634",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Appointment — Appointment of Shri S Sakthimani as Chairman & Managing Director of the company w.e.f. February 02, 2026.",
+    "doc_id": "106516640",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106517977",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577300",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Resignation — Resignation of Mr Billeswar Sinha as Non- Executive Independent Director of the company w.e.f. March 30, 2026.",
+    "doc_id": "106578300",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106599663",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Cessation — Cessation of Dr Aruna Kamineni as Non- Executive Independent Director of the company w.e.f. May 05, 2026.",
+    "doc_id": "106609926",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — the Commencement of production of Di-Ammonium Phosphate (DAP)",
+    "doc_id": "106622904",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Fertilizers and Chemicals Travancore Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646921",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106647619",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Cessation — Cessation of Dr. K. Jayachandran as Director (Technical) of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106650945",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106657896",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106666646",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Cessation — Cessation of Mr M. Chandran as Non- Executive Independent Director of the company w.e.f. Jun 20, 2026.",
+    "doc_id": "106668619",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Cessation — Cessation of Mr Anupam Misra as Director (Marketing) of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682840",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106688112",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Appointment — Appointment of Shri Sajo K.F as Director (Technical) of the company w.e.f. July 27, 2026.",
+    "doc_id": "106712512",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr Narpat Singh Rathore as Non- Executive Independent Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106742795",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr Ramawater Rajgarhia as Non- Executive Independent Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106742796",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Fertilizers and Chemicals Travancore Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744178",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106746550",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Clarification - Regulation 30 of the SEBI (Listing Obligations andDisclosure Requirements) Regulations 2015'.",
+    "doc_id": "106747318",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Comments of the Board of Directors of the Company'.",
+    "doc_id": "106758770",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'The Penal interest charged on the outstanding Government of India Loan'.",
+    "doc_id": "106766151",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — ' Business Responsibility and Sustainability Report for the FY 2025-26'.",
+    "doc_id": "106771850",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106805692",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Cessation — Cessation of Shri. Niranjan Suryabhan Sonak as Director (Marketing) of the company w.e.f. October 06, 2026.",
+    "doc_id": "106808532",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106818870",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Fertilizers and Chemicals Travancore Limited has submitted to the Exchange, the unaudited financial results for the period ended September 30, 2026.",
+    "doc_id": "106858510",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Comments of the Board of Directors of the Company'.",
+    "doc_id": "106875167",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Appointment — Appointment of Mr Raj Kumar Gautam as Government Nominee Director of the company w.e.f. December 01, 2026.",
+    "doc_id": "106876707",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-06",
+    "title": "Cessation — Cessation of Shri Manoj Sethi as Government Nominee Director of the company w.e.f. December 06, 2026.",
+    "doc_id": "106879736",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Resubmission of Machine Readable Form / Legible Copy of Financial Results'.",
+    "doc_id": "106883702",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "FACT is a government-controlled fertiliser maker in Kochi, Kerala. Its main product is the NP complex fertiliser Factamfos (20:20:0:13), and it also makes Ammonium Sulphate. It sells mainly to farmers across South India through about 5,796 dealers. In 2025-26 it reported Revenue from Operations of ₹5,723.76 crore and a loss of ₹39.60 crore. It sold 13.37 lakh MT of fertilisers: 8.07 LMT of NP 20:20:0:13, 2.99 LMT of Ammonium Sulphate, 1.86 LMT of imported fertilisers (DAP, TSP, NPK 15:15:15, MoP) and 0.275 LMT of traded organic fertilisers and SSP. The documents give no split of sales by value. Its Caprolactam plant was idle, and its engineering units (FEDO, FEW) are very small, with FEDO turnover of ₹31.24 lakh.",
+  "new": [
+   {
+    "name": "New 1,650 TPD NP fertiliser plant at Cochin Division",
+    "kind": "capacity",
+    "what": "This is a new NP/NPK complex fertiliser plant at Ambalamedu, being built on a lump-sum turnkey (LSTK) basis. Major equipment is on site, and commissioning was expected in 2026. Management says it lifts the company's fertiliser manufacturing capability from about 10 lakh MT a year to about 15 lakh MT, close to 50% more. That is the single biggest change to the company's own production base.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Part of the capital programme the Union Cabinet approved in 2019-20; described as 'approaching commissioning' in the August 2026 Chairman's message.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "increase our fertiliser manufacturing capability from around 10 lakh MT annually to approximately 15 lakh MT annually",
+     "market": null
+    },
+    "numbers_note": "The plant's own cost is not stated. The ₹608 crore Cabinet-approved CAPEX covers 'essential capital jobs' generally and is not attributed to this plant.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 5 lakh MT of added capacity, set against 13.37 lakh MT of 2025-26 total sales, would be roughly 27% of a combined 18.4 lakh MT at full use. Ramp-up, stabilisation and raw-material constraints make a 10-25% share of sales in about three years the more defensible band.",
+    "earnings_effect": "Management says the added capacity, with trading volumes, 'can considerably increase the turnover and profit'. Margins depend on input costs, which pushed FY26 into a loss with an operating margin of 3.67%.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Our new 1,650 TPD NP plant at Cochin Division is approaching commissioning."
+     },
+     {
+      "doc": "R1",
+      "quote": "Once commissioned and stabilised, the new plant has the potential to increase our fertiliser manufacturing capability from around 10 lakh MT annually to approximately 15 lakh MT annually."
+     },
+     {
+      "doc": "R1",
+      "quote": "The project is expected to be commissioned in 2026."
+     }
+    ],
+    "watch": "No filing up to December 2026 confirms commissioning, and supply of raw materials such as sulphur, sulphuric acid, phosphoric acid and ammonia has already limited output."
+   },
+   {
+    "name": "DAP (Di-Ammonium Phosphate) manufacture at Udyogamandal",
+    "kind": "product",
+    "what": "The Department of Fertilizers allowed FACT to make DAP in its existing Udyogamandal facilities and to claim subsidy under the NBS scheme. Production began on 15 May 2026, and the annual report shows the plant inauguration and the first lorry dispatch of FACT DAP. Until then the company sold DAP only as an imported, traded product.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Permission intimated in April 2026; production from 15 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No volume, capacity or revenue figure is given for DAP production.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no DAP capacity, output or sales figure. It is made in existing facilities, so it may partly replace other grades rather than add volume.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "has intimated Permission / induction to manufacture DAP in the existing facilities of FACT under the NBS Scheme."
+     },
+     {
+      "doc": "F012",
+      "quote": "the Company is commencing production of DAP from its Udyogamandal plant from 15th May 2026."
+     }
+    ],
+    "watch": "Approval is 'subject to obtaining necessary approvals and in compliance with the required conditions', and the volumes and profitability of DAP are not disclosed."
+   },
+   {
+    "name": "Imported and traded fertilisers (DAP, TSP, NPK 15:15:15, MoP, SSP)",
+    "kind": "product",
+    "what": "In 2025-26 FACT broadened its basket with imported DAP, imported TSP, NPK 15:15:15 and MoP, plus traded SSP and organic fertilisers. Imported sales reached 1.86 LMT and traded products 0.275 LMT, together about 16% of the 13.37 lakh MT sold. CIF imports of traded products rose to ₹1,108.94 crore from ₹438.42 crore. Management plans to increase trading further.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Broadened during 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "1.50 lakh MT of imported products and 0.64 lakh MT of traded products for the ensuing financial year",
+     "market": null
+    },
+    "numbers_note": "Sales value of traded products is not stated. ₹1,108.94 crore is the CIF import cost of traded products in 2025-26 (prior year ₹438.42 crore), about 19% of FY26 revenue on a cost basis. The ~16% share is by volume.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Imported plus traded volumes were 2.14 LMT of 13.37 LMT sold in 2025-26 (about 16%). The FY27 targets of 2.14 LMT against a total 16.39 LMT (about 13%) and import cost of about 19% of revenue keep it in the 10-25% band.",
+    "earnings_effect": "Management says trading of different NPK products is meant 'to strengthen both top and bottom-line metrics'. The margin on traded products is not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We also broadened our product basket through imported DAP, imported TSP and traded SSP."
+     },
+     {
+      "doc": "R1",
+      "quote": "achieving the targeted sales of 14.25 lakh MT of indigenous products, 1.50 lakh MT of imported products and 0.64 lakh MT of traded products for the ensuing financial year."
+     },
+     {
+      "doc": "R1",
+      "quote": "Company is also planning to increase fertilizer trading activities this year."
+     }
+    ],
+    "watch": "Trading margins are thin and exposed to the rupee and to global prices. The FY27 imported-volume target of 1.50 LMT is below the 1.86 LMT sold in FY26."
+   },
+   {
+    "name": "Entry into Chhattisgarh and Uttar Pradesh",
+    "kind": "geography",
+    "what": "FACT has traditionally sold in South India, where it holds over 30% share of NPK 20:20:0:13. In 2025-26 it began supplying Chhattisgarh and Uttar Pradesh. It also lists Maharashtra, Bihar, West Bengal, Odisha and Madhya Pradesh as growth markets. The new markets matter for placing the extra output of the new NP plant.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "During 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Dealer counts outside the South are small (e.g. Maharashtra 105, Odisha 56, West Bengal 25, Bihar 25). No count is given for Chhattisgarh or UP.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figures for the new states are given.",
+    "earnings_effect": "not stated. Management lists distance from major consuming regions and the resulting higher logistics costs as a weakness.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, FACT entered newer markets including Chhattisgarh and Uttar Pradesh."
+     }
+    ],
+    "watch": "Higher freight to distant markets may erode margins, and the dealer networks there are still thin."
+   },
+   {
+    "name": "Urea plant under CAPEX 2.0 / NIPU-2026",
+    "kind": "business_line",
+    "what": "FACT has no urea plant today. It proposes a new 1,500 MTPD urea plant at Udyogamandal as an add-on to its existing ammonia plant, and is exploring partners under the new National Investment Policy for Urea – 2026. The Board has given in-principle approval to CAPEX 2.0, which totals ₹6,350 crore, and the proposal awaits Government of India approval.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "CAPEX 2.0 proposed and NIPU-2026 approved during 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6350,
+     "target": "New 1500 MTPD Urea Plant at Udyogamandal Division as add-on to existing Ammonia Plant.",
+     "market": null
+    },
+    "numbers_note": "₹6,350 crore is the total outlay for all of CAPEX 2.0 (phosphoric acid, sulphuric acid, handling, ammonia storage and urea), not for the urea plant alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No timeline, cost split or revenue figure is given, and approval is pending. It is unlikely to contribute within three years.",
+    "earnings_effect": "not stated. It would be a large investment for a company with a debt-equity ratio of 3.42 and an FY26 loss.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Against this backdrop, the Company is exploring the feasibility of establishing a new urea manufacturing facility, including possibilities for appropriate strategic partnerships."
+     },
+     {
+      "doc": "R1",
+      "quote": "Your Company is among the few major fertiliser enterprises in the country without its own urea manufacturing facility."
+     }
+    ],
+    "watch": "It depends on Government of India approval, financing and gas supply. The company is already seeking restructuring of its Government loans."
+   },
+   {
+    "name": "Backward integration in phosphoric and sulphuric acid (CAPEX 2.0)",
+    "kind": "capacity",
+    "what": "CAPEX 2.0 proposes a 700 MTPD phosphoric acid plant and a 2,200 MTPD sulphuric acid plant at Cochin Division. It also includes bulk-handling upgrades and a 20,000 MT ammonia storage tank at Willingdon Island. The aim is to cut dependence on the imported intermediates whose price spikes caused the FY26 loss.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board in-principle approval reported in the 2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6350,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹6,350 crore is the outlay for the whole CAPEX 2.0 package, including the urea plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The intermediates are mainly for captive use and would lower costs rather than add sales. No figures are given.",
+    "earnings_effect": "Intended to reduce raw-material cost and volatility. No quantified margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Board of Directors of FACT has accorded in-principle approval for capacity expansion projects CAPEX 2.0 and the project is presently under the consideration of Government of India."
+     },
+     {
+      "doc": "R1",
+      "quote": "b) New 2200 MTPD Sulphuric Acid Plant at Cochin Division."
+     }
+    ],
+    "watch": "There is no government approval, financing plan or timeline yet."
+   },
+   {
+    "name": "Organic fertilisers / PM-PRANAM products",
+    "kind": "product",
+    "what": "FACT sells organic fertilisers (FACT-FOM, FACT-PDM, FACT-PROM) under the PM-PRANAM scheme and reached an all-time high in 2025-26. Volumes remain small against total sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Record sales in 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Chairman's message and Board's report give 27,505 MT, while the MD&A gives 25,035 MT for organic fertilisers.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "27,505 MT is about 2% of 13.37 lakh MT sold by volume, and organic products are lower-priced, so the share by value is likely below 2%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We also recorded an all-time high sale of 27,505 MT of organic fertilisers"
+     }
+    ],
+    "watch": "The volumes are too small to move results, and the two sections of the report give different figures."
+   },
+   {
+    "name": "Magnesium-fortified calcium nitrate (R&D)",
+    "kind": "product",
+    "what": "In-house laboratory and pilot trials have shown magnesium-fortified calcium nitrate is technically feasible. Steps towards commercial-scale production are under way.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Reported in the 2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total R&D spend in FY26 was ₹155.67 lakh revenue (₹1.56 crore) and ₹96.65 lakh capital (₹0.97 crore).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or sales figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Laboratory-scale and pilot-scale trials have successfully demonstrated the technical feasibility and process stability for producing magnesium fortified calcium nitrate."
+     }
+    ],
+    "watch": "It is still pre-commercial, with no plant or launch date."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "IOCL",
+    "what": "Five-year RLNG supply agreement",
+    "opens": "Secures gas for the ammonia plant after RLNG constraints hurt FY26 margins.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "IOCL: Five-year agreement for the supply of Regasified Liquefied Natural Gas (RLNG) to support the operation of the Ammonia Plant."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "BPCL & MRPL",
+    "what": "Long-term sulphur procurement agreements",
+    "opens": "Covers the company's entire sulphur requirement domestically.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "BPCL & MRPL: Long-term agreements for procurement of Sulphur to meet the Company’s entire requirement."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "SNPT, Togo",
+    "what": "Three-year rock phosphate supply agreement",
+    "opens": "Steady supply of rock phosphate for phosphoric acid production.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "SNPT, Togo: Three-year agreement for the continuous supply of Rock Phosphate."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "CIL",
+    "what": "Monthly phosphoric acid supply agreement",
+    "opens": "Supplies 4,000 MT a month of phosphoric acid.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "CIL: Agreement for the monthly supply of 4,000 MT of Phosphoric Acid."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "ICAR (with other government/cooperative fertiliser companies)",
+    "what": "Joint funding of ICAR's Nano Urea project",
+    "opens": "Research exposure to nano urea.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "to fund Nano Urea Project by ICAR, as per the direction from Ministry of Chemicals and Fertilizers."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Kerala Agricultural University",
+    "what": "Field research on FACT's fertiliser formulations",
+    "opens": "Field validation of new formulations.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "An MoU entered with KAU to establish a collaborative framework for field based research and evaluation of FACT’s fertiliser formulations"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Vegetable and Fruit Promotion Council Keralam (VFPCK)",
+    "what": "Nutri Gardens in Schools project",
+    "opens": "Community outreach; no commercial significance stated.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "MoU with Vegetable and Fruit Promotion Council Keralam (VFPCK) to implement the Project Nutri Gardens in Schools"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp rise in sulphur and sulphuric acid prices, adverse currency moves and limited RLNG supply linked to the West Asia conflict",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Sharp escalation in sulphur and sulphuric acid prices, adverse foreign-exchange movements and constraints in the availability of RLNG placed considerable pressure on operating margins."
+   },
+   {
+    "condition": "Raw-material shortages cut production in Q1 2026-27",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "During the first quarter of 2026-27, the production has been affected by non-availability of raw materials coupled with high cost of raw materials owing to West Asia crisis."
+   },
+   {
+    "condition": "Rising national fertiliser requirement and record foodgrain output",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the assessed requirement of major fertilisers increased from approximately 649 LMT in 2024–25 to 677 LMT in 2025–26."
+   },
+   {
+    "condition": "New urea investment policy (NIPU-2026) encourages gas-based urea capacity",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "One particularly important development during 2026 has been the Government of India’s approval of the National Investment Policy for Urea – 2026, or NIPU-2026."
+   },
+   {
+    "condition": "Government charged penal interest on FACT's Government of India loan: ₹389.51 crore for 2018-2026 and ₹48.69 crore for FY27",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F028",
+    "quote": "penal interest has been charged on the outstanding Government of India Loan with effect from 01st April, 2018."
+   }
+  ],
+  "summary": "FACT is mainly a South Indian maker of NP 20:20:0:13 and Ammonium Sulphate. What is new is a larger production base and a broader product basket. The biggest item is the 1,650 TPD NP plant at Cochin, which management says lifts manufacturing capability from about 10 to about 15 lakh MT a year. At full use that could be roughly a quarter of volumes, but commissioning had not been confirmed in filings by December 2026. FACT also began making DAP at Udyogamandal from 15 May 2026, and imported and traded products reached about 16% of FY26 sales volume (1.86 LMT imported, 0.275 LMT traded). It has also entered Chhattisgarh and Uttar Pradesh. A ₹6,350 crore CAPEX 2.0 programme covering phosphoric acid, sulphuric acid, ammonia storage and a first-ever urea plant has Board in-principle approval but awaits government sanction. The earnings picture is weak: FY26 had a ₹39.60 crore loss on input-cost spikes, Q1 FY27 production was hit by raw-material shortages, and the latest quarter's sales fell 10.1% year on year at a 7% margin. The government has also levied penal interest of about ₹389.5 crore for past years plus ₹48.7 crore for FY27. The scale-up is therefore real in capacity terms, but its profit contribution remains unproven while raw-material supply and the balance-sheet restructuring are unresolved.",
+  "nothing_new_because": null
+ }
+}

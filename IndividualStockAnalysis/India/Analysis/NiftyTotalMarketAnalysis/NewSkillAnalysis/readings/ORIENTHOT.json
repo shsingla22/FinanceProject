@@ -1,0 +1,319 @@
+{
+ "symbol": "ORIENTHOT",
+ "stamp": "e50954ba555a262a4d81af92485f3bf2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:43:52",
+ "usage": {
+  "input": 91563,
+  "output": 7303,
+  "seconds": 58
+ },
+ "cost_usd": 0.512312,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 504.94,
+   "sales_prev_ttm_cr": 472.56,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 117.75,
+   "sales_growth_latest_quarter": 0.0658037653874004,
+   "opm_pct": 23.03,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 1090
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Outcome of Board Meeting — Oriental Hotels Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106495743",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Press release\".",
+    "doc_id": "106495904",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — General Updates - Newspaper Publication",
+    "doc_id": "106497554",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106608056",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — Appointment of Non- Executive Independent Director of the company w.e.f. May 05, 2026.",
+    "doc_id": "106608062",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106608149",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Retirement — Retirement",
+    "doc_id": "106617275",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Retirement — Retirement",
+    "doc_id": "106636532",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Physical letters to shareholders '.",
+    "doc_id": "106690986",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Oriental Hotels Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106698413",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106698542",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Appointment — Appointment of Mr. Venkatesh & Mr. Suraj as Non- Executive Independent Director of the company w.e.f. May 05, 2026.",
+    "doc_id": "106720026",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Rating",
+    "doc_id": "106737450",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106753713",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"IHCL AND ORIENTAL HOTELS LIMITED ANNOUNCE MERGER\".",
+    "doc_id": "106753745",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Oriental Hotels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818702",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"OHL ANNOUNCES Q2 AND H1 FY 2026-2027 FINANCIAL RESULTS\".",
+    "doc_id": "106818795",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Oriental Hotels Limited owns, leases or licenses seven hotels in South India, with 825 rooms in total. The hotels are Taj Coromandel and Taj Fisherman's Cove in Chennai, Taj Malabar in Cochin, Vivanta Coimbatore, Vivanta Mangalore, Gateway Madurai and Gateway Coonoor. All are operated by its promoter, The Indian Hotels Company Limited (IHCL), which holds 37.09% of the company. In FY2025-26, standalone total income was ₹500.66 crore. Room income was ₹262.83 crore (about 52%), food, beverage and banqueting ₹196.08 crore (about 39%) and other operating income ₹32.53 crore (about 6.5%), at 75% occupancy and an average room rate of ₹11,628. Sales for the four quarters to September 2026 were ₹505 crore.",
+  "new": [
+   {
+    "name": "Proposed amalgamation of OHL into IHCL",
+    "kind": "acquisition",
+    "what": "On 24 August 2026 the Board approved a Scheme of Arrangement under which OHL would be merged into its promoter and operator IHCL. The Board acted on the recommendation of its Audit Committee and its Committee of Independent Directors. IHCL describes the merger as simplifying the group's holding structure and unlocking the full potential of OHL's portfolio. This is the largest change for OHL shareholders, but it is a corporate restructuring, not a new source of sales: OHL would stop existing as a separate listed company.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 24 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents shown give no share-exchange ratio, valuation or timeline.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The merger does not add hotels or revenue to OHL. It folds OHL's business into IHCL, so no sales share can be sized from the documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "today announces that Oriental Hotels Limited (OHL) will be merged with IHCL through a Scheme of Arrangement. The Scheme is subject to statutory approvals and clearances."
+     },
+     {
+      "doc": "F014",
+      "quote": "approved the Scheme of Arrangement between the Company, The Indian Hotels Company Limited (‘IHCL’ or ‘Transferee Company’), and their respective shareholders"
+     }
+    ],
+    "watch": "The merger still needs NCLT, shareholder, creditor, stock exchange and SEBI approvals, and the swap terms are not given in these documents."
+   },
+   {
+    "name": "Completed asset upgrades across key hotels",
+    "kind": "capacity",
+    "what": "In FY2025-26 the company completed major renovation and enhancement work across key hotels, with capital expenditure of ₹34.74 crore for the year. Management cites these upgrades as the basis for future performance. RevPAR (revenue per available room) grew 11% in FY26 and 9% in Q2 FY27. This is refurbishment of existing hotels, not a new business or new rooms.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Completed during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 34.74,
+     "target": "well positioned to deliver a strong performance in the coming quarters",
+     "market": null
+    },
+    "numbers_note": "Capex is ₹3,473.58 lakh converted to crore. It covers total FY26 capital expenditure, not only the upgrades.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No incremental revenue is attributed to the upgrades. Latest-quarter sales of ₹118 crore grew only 6.6% year on year.",
+    "earnings_effect": "Renovation-related write-offs added to FY26 expenses. H1 FY27 operating EBITDA was ₹50 crore against ₹51 crore a year earlier, so no margin gain is visible yet.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, we completed major asset enhancement initiatives across key hotels in the portfolio, reinforcing our commitment to delivering world-class hospitality experiences."
+     },
+     {
+      "doc": "R1",
+      "quote": "The increase is mainly due to higher employee benefit expenses and fixed costs, including renovation related write-offs for hotel upkeep and upgrades."
+     },
+     {
+      "doc": "F017",
+      "quote": "Enabled by key asset upgradation in the OHL portfolio, we are well positioned to deliver a strong performance in the coming quarters."
+     }
+    ],
+    "watch": "Revenue growth slowed to about 5-7% in H1 FY27 and EBITDA was flat, so the payback from the upgrades is not yet shown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-24",
+    "kind": "acquisition",
+    "with": "The Indian Hotels Company Limited (IHCL)",
+    "what": "Scheme of Arrangement to amalgamate OHL into IHCL",
+    "opens": "OHL shareholders would become part of IHCL. It adds no new business to OHL itself.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "today announces that Oriental Hotels Limited (OHL) will be merged with IHCL through a Scheme of Arrangement. The Scheme is subject to statutory approvals and clearances."
+   },
+   {
+    "date": "2026-05-04",
+    "kind": "partnership",
+    "with": "The Indian Hotels Company Limited (IHCL)",
+    "what": "New 20-year Hotel Management Agreements for all seven hotels, effective 1 August 2026, replacing the existing Hotel Operating Agreements. Total related-party transactions with IHCL are estimated at ₹102.30 crore for FY2026-27, or 20.36% of the prior year's turnover.",
+    "opens": "Continuity of the Taj, Vivanta and Gateway brands, IHCL's management, and its loyalty and reservation systems on uniform long tenures. This is a continuation of existing arrangements, not a new capability.",
+    "value_cr": 102.3,
+    "doc": "R1",
+    "quote": "The HMAs are in the nature of continuing arrangements entered into for long-term operation of the Company’s hotel units and are broadly in line with the existing arrangements under the HOAs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Room supply in Indian hotels is growing more slowly than demand, which supports occupancy and room rates.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Supply additions are expected to remain measured due to higher land and construction costs, longer approval timelines and talent availability, which may continue to support occupancy and ADR levels."
+   },
+   {
+    "condition": "Industry-wide room rates and RevPAR rose about 8.5-8.7% in 2025.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "As per Horwath HTL, national occupancy stood at 64% in 2025 (2024: 63.0%), while ADR increased to ₹8,624 (+8.5% Y-o-Y) and RevPAR rose to ₹5,522 (+8.7% Y-o-Y)."
+   },
+   {
+    "condition": "The West Asia conflict and global uncertainty are weighing on travel sentiment and costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "While uncertainties arising from global economic conditions and geopolitical developments, including those in West Asia, warrant continued vigilance, the underlying demand drivers for the Indian hospitality market remain strong."
+   },
+   {
+    "condition": "GST on hotel rooms priced up to ₹7,500 a day was cut to 5% without input tax credit. This is relevant mainly to OHL's midscale hotels, since its average room rate is ₹11,628.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "priced up to ₹7,500 per day was reduced to 5% (without input tax credit), improving affordability, simplifying taxation, and supporting demand in the mid scale and budget segments"
+   }
+  ],
+  "summary": "OHL is a mature IHCL-operated owner of seven South Indian hotels, and the documents show no new business line, product, geography or large order. The only genuinely new event is the Board-approved Scheme of Arrangement of 24 August 2026 to merge OHL into IHCL. That merger would end OHL as a separate listed company rather than add sales, and the documents shown do not give a swap ratio. Alongside it, the company moved all seven hotels to new 20-year management agreements with IHCL from 1 August 2026, broadly in line with the old terms. It also completed major hotel upgrades in FY26, with ₹34.74 crore of capex for the year. FY26 was a record year, with ₹500.66 crore of revenue and ₹70.77 crore of profit after tax. Growth has since slowed: Q2 FY27 sales of ₹118 crore were up 6.6%, and H1 FY27 operating EBITDA was flat at ₹50 crore. Industry conditions remain supportive, with demand growing faster than supply and room rates firm, while West Asia tensions are a risk. Nothing here can be sized as a new share of sales. The key unknowns are the merger's approvals and terms, and whether the upgrades lift growth again.",
+  "nothing_new_because": null
+ }
+}

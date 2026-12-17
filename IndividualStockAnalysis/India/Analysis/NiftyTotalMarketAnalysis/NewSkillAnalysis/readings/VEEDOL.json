@@ -1,0 +1,635 @@
+{
+ "symbol": "VEEDOL",
+ "stamp": "27e06db1055681b74e941aeca2b5aca6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:40:05",
+ "usage": {
+  "input": 32195,
+  "output": 6356,
+  "seconds": 52
+ },
+ "cost_usd": 0.2559,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2403.0,
+   "sales_prev_ttm_cr": 2037.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 649.0,
+   "sales_growth_latest_quarter": 0.27504911591355596,
+   "opm_pct": 9.0,
+   "industry": "Lubricants",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 1104
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-09-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106786138",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Veedol Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436044",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Appointment — Appointment of Mr Abhijit Tikekar as Company Secretary & Compliance Officer of the company w.e.f. November 10, 2025.",
+    "doc_id": "106436058",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Cessation — Cessation of Shri P. S. Bhattacharyya as Non - Executive Independent Director of the company w.e.f. November 12, 2025.",
+    "doc_id": "106436194",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Cessation — Cessation of Shri P. Y. Gurav as Non - Executive Independent Director of the company w.e.f. November 12, 2025.",
+    "doc_id": "106436195",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — TDS Communication to the Shareholders.",
+    "doc_id": "106439307",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — a Notice is hereby given to shareholders that in terms of SEBI Circular No. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated 2nd July, 2025, a Special Window has been opened for a period of six months, from 7th July, 2025 to 6th January, 2026, to facilitate re-lodgement of transfer requests of physical shares. This facility is available for transfer deeds that were lodged prior to 1st April, 2019 but w",
+    "doc_id": "106444752",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Disposal of office space situated at JVL Plaza",
+    "doc_id": "106458512",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Machine Readable / legible copy of Standalone & Consolidated Financial Results for the period ended 30th September, 2025'",
+    "doc_id": "106461828",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — the Resignation of Statutory Auditor of Material Subsidiary of the Company",
+    "doc_id": "106462485",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Intimation regarding receipt of ISO 31000:2018 Onsite Assessment Certificate",
+    "doc_id": "106466178",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — the Notice to Shareholders for Updation of Bank Account Details in terms of SEBI (Listing Obligations and Disclosure Requirements) (Fifth Amendment) Regulations, 2025 notified on 18th November, 2025",
+    "doc_id": "106466251",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — closure of Veedol Deutschland GmbH, Germany, a wholly owned subsidiary of the Company, the liquidation has now officially been entered in the German commercial register and thus, the said Company stands closed. The said closure would not have any impact on the business operations of the Company.",
+    "doc_id": "106498258",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Resignation — Resignation of Brajesh Kumar Srivastava as Non- Executive Director of the company w.e.f. January 16, 2026.",
+    "doc_id": "106499085",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — the Appointment of Statutory Auditor of Material Subsidiary of the Company.",
+    "doc_id": "106511193",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Veedol Corporation Limited has submitted to the Exchange, the financial results for the quarter and nine months period ended 31st December, 2025 and declared 2nd Interim Dividend of Rs. 14 per ordinary share of face value of Rs. 2 each for the financial year 2025-26.",
+    "doc_id": "106516686",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Appointment — Appointment of Shri Kulbhushan Malhotra (DIN: 11507259) as Additional Director designated as as Non-Executive & Non-Independent Director of the company w.e.f. February 03, 2026.",
+    "doc_id": "106516691",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — TDS communication to shareholders.",
+    "doc_id": "106521905",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Disclosure under Regulation 30 (LODR) - Strikes / Lockouts / Disturbances",
+    "doc_id": "106533674",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Change in Management — change in Management regarding Resignation of Senior Management Personnel",
+    "doc_id": "106554133",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Extension of Time for Repayment of Unsecured Loan granted to Andrew Yule & Company Limited",
+    "doc_id": "106564505",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Re-designation of Mr. Abhijit Tikekar as CSR Head in addition to Company Secretary & Head Legal",
+    "doc_id": "106575928",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — the Resignation Letter as received from Dr. Manish Khodaskar, Head HR, Admin & CSR.",
+    "doc_id": "106584778",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106593120",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — the resignation letter as received from Mr Sanjeev Wangoo, Executive Director, Group Supply Chain Management (SMP)",
+    "doc_id": "106596231",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation — Resignation of Mr. Arijit Basu as Managing Director of the company w.e.f. November 03, 2026.",
+    "doc_id": "106609233",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation — Resignation of Mr. ARIJIT BASU as Managing Director of the company w.e.f. November 03, 2026.",
+    "doc_id": "106609254",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106609275",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation — Resignation of Mr. Mandar Ghatnekar as Head - Marketing of the company w.e.f. August 03, 2026.",
+    "doc_id": "106610041",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106610058",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended Receipt of Insurance Claim Repudiation Letter",
+    "doc_id": "106616021",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Veedol Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632564",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr. Rajendra Nath Ghosal as Managing Director of the company w.e.f. June 01, 2026.",
+    "doc_id": "106632578",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended - TDS communication to shareholders",
+    "doc_id": "106700252",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended - TDS communication to shareholders",
+    "doc_id": "106701859",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Veedol Corporation Limited has submitted to the Exchange the Unaudited Standalone and Consolidated Financial Results for the quarter ended 30th June, 2026.",
+    "doc_id": "106735666",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation — Resignation of Mr. Tapas Saha, Head - IT (SMP) of the company with effect from close of business on Tuesday, 6th October, 2026.",
+    "doc_id": "106739848",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106739873",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106740131",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106740955",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "General Updates — circulation of Postal Ballot Notice in relation to obtaining approval of shareholders for Material Related Party Transactions with Standard Grease and Technologies Private Limited.",
+    "doc_id": "106746205",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ESG Rating",
+    "doc_id": "106779922",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended Transcript of the 103rd Annual General Meeting (AGM) of the Company held on Monday, 24th August, 2026.",
+    "doc_id": "106786138",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — the newspaper advertisements published in respect of declaration of voting results on the resolutions as specified in the Postal Ballot Notice dated 15th August, 2026.",
+    "doc_id": "106787207",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — the Outcome of Board Meeting held on 28th September, 2026.",
+    "doc_id": "106797426",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Resignation — Veedol Corporation Limited has informed the Exchange that Mr. Murli Vasudevan, Vice President Sales (After Market) (SMP) has tendered his resignation from the services of the company with effect from close of business on Thursday, 24th December, 2026.",
+    "doc_id": "106808512",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106808533",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Resignation — Resignation of Mr. Ranesh Sinha as Vice President Manufacturing (SMP) of the company w.e.f. November 24, 2026.",
+    "doc_id": "106824802",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106824828",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Veedol Corporation Limited has submitted to the Exchange the Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended 30th September, 2026",
+    "doc_id": "106848500",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation — Resignation of Shri Rajendra Nath Ghosal as Managing Director of the company w.e.f. November 19, 2026.",
+    "doc_id": "106848515",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Shri Rohit Ghanshyamdas Totla as an Additional Director and Managing Director of the company w.e.f. November 20, 2026.",
+    "doc_id": "106848522",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106848531",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106848555",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Veedol Corporation (formerly Tide Water Oil Company (India)) makes and sells lubricants, mainly automotive engine oils, gear oils and related fluids, through mechanics, workshops, fleet operators and a distribution network in India. It also sells industrial lubricants and has subsidiaries in the UK (Veedol UK and Granville) and in the Middle East. Management says automotive has made up about 80% of its India business for roughly 30 years, because industrial demand is mostly public-sector tenders. In FY2025-26 standalone revenue was ₹1,546.96 crore and consolidated revenue was ₹2,168.54 crore. OEM business sits in a joint venture with ENEOS, for which Veedol does the manufacturing, logistics and working-capital financing.",
+  "new": [
+   {
+    "name": "Next Generation Fully Synthetic range (EstoBioLides chemistry)",
+    "kind": "product",
+    "what": "During FY2025-26 the company launched a fully synthetic lubricant range. It is built on its proprietary Engine Power Retention technology and, the company says, India's first use of EstoBioLides, a sustainable lubricant chemistry. The launch is part of a stated strategy of premiumisation. Management admits that the past push into premium products cost margin to win market share.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26 ('During the year')",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India lubricants market of USD 4.92 billion; global market USD 178.98 billion (2025)"
+    },
+    "numbers_note": "No sales figure for the synthetic range is given. The India market of USD 4.92 billion would be about ₹41,820 crore at 85 per US$, a rate the document does not state.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the range. Its contribution cannot be set against trailing sales of ₹2,403 crore.",
+    "earnings_effect": "Not stated for this range. Management says the earlier premium push gave up margin to gain share, that 'margin corrections have been made now', and that it hopes margins improve in the coming years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the year, we also launched our Next Generation Fully Synthetic range, built on our proprietary Engine Power Retention technology and India's first application of EstoBioLidesTM, a sustainable lubricant chemistry."
+     },
+     {
+      "doc": "T1",
+      "quote": "The margin corrections have been made now and hopefully with the foothold and the share of that side remaining in the coming years we'll see the improvement in the margins in the book."
+     }
+    ],
+    "watch": "Management itself says premium products turn mass-market within a few years and that the premium push has so far cost margin, so the range's profit benefit is unproven."
+   },
+   {
+    "name": "Technology Centre at Turbhe (incl. EV-related applications)",
+    "kind": "technology",
+    "what": "The company opened a new Technology Centre in Turbhe during the year. It now anchors R&D in premium synthetic lubricants, industrial fluids and EV-related applications. This gives the company an in-house base to develop fluids for new powertrains. Management says EV demand will mainly be for coolants and similar fluids and that this demand is still far off in India.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No cost or revenue figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an R&D facility with no stated products, orders or revenue tied to it. Management says the EV share of India's vehicle park is not growing by even 1%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This was complemented by the inauguration of our new Technology Centre in Turbhe, which now anchors our R&D efforts across premium synthetic lubricants, industrial fluids and EV-related applications."
+     }
+    ],
+    "watch": "No product, customer or revenue from EV or industrial-fluid work has been disclosed."
+   },
+   {
+    "name": "Middle East operations turning profitable",
+    "kind": "geography",
+    "what": "The Middle East business turned profitable in FY2025-26 and paid dividends to the company for the first time. Together with the UK businesses, it adds to international cash flows. Management presents this as part of Veedol becoming an increasingly international brand.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY2025-26 (first profit and first dividends)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No Middle East revenue or profit figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no Middle East sales figure to set against consolidated trailing sales of ₹2,403 crore.",
+    "earnings_effect": "Positive: the unit moved from loss to profit and began paying dividends to the parent, but no amounts are stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Middle East operations turned profitable and began contributing dividends for the first time, while our UK businesses, Veedol UK and Granville, continued to strengthen our international cash flows."
+     }
+    ],
+    "watch": "The size and lasting power of the Middle East profit are undisclosed, and the region faces the Strait of Hormuz disruption the chairman mentions."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-24",
+    "kind": "joint_venture",
+    "with": "ENEOS VCL India Private Limited (JV with ENEOS, formerly Mitsubishi Oil / Nippon Oil)",
+    "what": "Shareholders were asked to approve related-party transactions with the JV of up to ₹751 crore until the next AGM. This is an existing JV formed in 2014 by transferring Veedol's OEM business. Veedol manufactures, ships and finances working capital for the JV's products, and the JV receives selling price minus cost as a franchise fee.",
+    "opens": "Nothing new. It continues the OEM factory-fill business, which sits inside the JV.",
+    "value_cr": 751,
+    "doc": "T1",
+    "quote": "To approve related party transactions with ENEOS VCL India Private Limited [formerly ENEOS Tide Water Lubricants India Private Limited] up to an amount of Rs. 751 crores till the date of the 104th AGM."
+   },
+   {
+    "date": "2026-08-24",
+    "kind": "partnership",
+    "with": "Standard Greases & Specialities Private Limited",
+    "what": "Shareholders were asked to approve related-party transactions with this related grease company of up to ₹610 crore until the next AGM. A separate postal ballot for material related-party transactions with it was passed in September 2026.",
+    "opens": "Nothing new is stated. A shareholder asked about merging it into the company, and no answer was given.",
+    "value_cr": 610,
+    "doc": "T1",
+    "quote": "To approve related party transactions with Standard Greases & Specialities Private Limited up to an amount of Rs. 610 crores till the date of the 104th AGM."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Lubricant raw-material prices have more than doubled since end-February 2026, which ties up much more working capital. The company is using its cash balance to fund this and is deferring capex.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "You may be aware that the price of raw material in the lube industry has more than doubled since the end of February this year."
+   },
+   {
+    "condition": "Geopolitical tension and energy-market volatility after disruptions around the Strait of Hormuz are expected to slow global growth.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "but growth is expected to moderate this year, shaped by geopolitical tensions and volatility in energy markets, particularly following the disruptions around the Strait of Hormuz."
+   },
+   {
+    "condition": "Indian demand is supported by infrastructure, industrial output and a resilient auto sector.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "India, in contrast, continued to stand out, supported by infrastructure investment, industrial output and a resilient automotive sector."
+   },
+   {
+    "condition": "Premium lubricant grades become mass-market as engine technology moves on, which limits how long the premium mix lifts margins.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This is a very strange industry, you know, the premium doesn't remain premium over continuous period of time."
+   },
+   {
+    "condition": "Electric vehicles threaten engine-oil demand over the long run. Management says the EV share of India's vehicle park is still under 1% growth, so the effect is years away.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But if new EV sales are growing even by 18 to 20%, the park, which is the population of existing vehicles, the share of EV is not growing by even 1%."
+   }
+  ],
+  "summary": "Little at Veedol is genuinely new. The company remains an automotive-heavy lubricant maker with UK and Middle East subsidiaries and an OEM joint venture with ENEOS dating from 2014. The new items in the documents are three. First, a Next Generation Fully Synthetic range using a bio-based EstoBioLides chemistry. Second, a new Technology Centre at Turbhe covering premium synthetics, industrial fluids and EV-related applications. Third, the Middle East business turning profitable and paying its first dividends. None of these is given any revenue figure, so their potential against trailing sales of ₹2,403 crore cannot be sized. Management concedes that its premium push has so far cost margin, and that premium grades become commodity within a few years. Recent sales growth (+27.5% in the September 2026 quarter, +18% trailing) comes while raw-material prices have more than doubled; the documents do not split price from volume. Management says utilisation is about 70% and no capex is planned while it works through the oil-price crisis.",
+  "nothing_new_because": null
+ }
+}

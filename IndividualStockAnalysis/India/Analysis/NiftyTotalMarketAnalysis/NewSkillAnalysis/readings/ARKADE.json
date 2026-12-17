@@ -1,0 +1,769 @@
+{
+ "symbol": "ARKADE",
+ "stamp": "8b72421a5ae4d87b2d720a6f16523f2e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:35:18",
+ "usage": {
+  "input": 83575,
+  "output": 14759,
+  "seconds": 119
+ },
+ "cost_usd": 0.62948,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 686.0,
+   "sales_prev_ttm_cr": 779.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 145.0,
+   "sales_growth_latest_quarter": -0.4507575757575758,
+   "opm_pct": 24.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 1121
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840324",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747142",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652517",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516182",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834136",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738972",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Demerger — Scheme of Arrangement",
+    "doc_id": "106457014",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Incorporation of a wholly owned subsidiary company.",
+    "doc_id": "106460246",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Arkade Developers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511137",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Arkade Developers Limited has informed the Exchange regarding a press release dated January 29,2026 titled \"Unaudited Financial Results (Standalone and Consolidated) for the quarter and nine month ended December 31, 2025\".",
+    "doc_id": "106511162",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Disclosure Under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106517524",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Disclosure Under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106519508",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release on Business Updates\".",
+    "doc_id": "106521165",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Disclosure Under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106523650",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, regarding Business Updates.",
+    "doc_id": "106536658",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — name change of Subsidiary Company",
+    "doc_id": "106549655",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Disclosure Under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106555867",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Demerger — the pronouncement of order by Hon'ble National Company Law Tribunal regarding Scheme of Arrangement on March 16, 2026.",
+    "doc_id": "106558443",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — being awardedwith two ISO Certifications.",
+    "doc_id": "106565389",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Business Updates\".",
+    "doc_id": "106566858",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Demerger — Receipt of a certified copy of the order on the Scheme of Arrangement.",
+    "doc_id": "106568465",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Business Updates",
+    "doc_id": "106575816",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Action(s) taken or orders passed — Order received from CGST Authority.",
+    "doc_id": "106607301",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, regarding \"Business Updates\".",
+    "doc_id": "106642851",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Arkade Developers Limited has submitted to the Exchange, regarding the approval of audited financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106643523",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, regarding \"Audited Financial Results (Standalone and Consolidated) for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106643567",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — clarification on the exceptional item accounted in the Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106646870",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Cessation — Termination of service of Senior Management Personnel of the company",
+    "doc_id": "106667108",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Appointment — Appointment of Senior Management Personnel of the company",
+    "doc_id": "106667130",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Clarification On Volume Movement In Our Scrip",
+    "doc_id": "106689527",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed under GST Act 2017",
+    "doc_id": "106694043",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Fraud/Default/Arrest — Intimation of Fraud",
+    "doc_id": "106714203",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — launch of Arkade Sapphire at Santacruz West.",
+    "doc_id": "106717321",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Arkade Developers Limited has submitted to the Exchange, regarding the approval of the unaudited financial results (Standalone & Consolidated) for the quarter ended Jun 30, 2026.",
+    "doc_id": "106736873",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, regarding regarding \"unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026.",
+    "doc_id": "106737072",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, regarding \"Business Update\".",
+    "doc_id": "106749387",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Intimation related to Occupation Certificate (OC)",
+    "doc_id": "106755440",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Intimation of dispatch letters to shareholders whose email id is not registered",
+    "doc_id": "106762329",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release on marking a milestone of 2 years of IPO and growth journey.",
+    "doc_id": "106790936",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Arkade Developers Limited has submitted to the Exchange, regarding the approval of the unaudited financial results (Standalone & Consolidated) for the quarter and half-year ended September 30, 2026.",
+    "doc_id": "106832495",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release on unaudited Financial Results (Standalone and Consolidated) for the quarter and half-year ended September 30, 2026",
+    "doc_id": "106832636",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates regarding acquisition of Woollen and Textile Industries Limited",
+    "doc_id": "106841370",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Acquisition of Woollen & Textile Industries Limited\".",
+    "doc_id": "106841385",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106857282",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Arkade Developers Limited has informed the Exchange Receipt of Letter of Intent for redevelopment project in Tardeo",
+    "doc_id": "106868802",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Receipt of Letter of Intent for redevelopment project in Tardeo\".",
+    "doc_id": "106868806",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates for cyber security incident",
+    "doc_id": "106874437",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Arkade Developers builds and sells premium flats to home buyers in the Mumbai Metropolitan Region. It works through two routes: rebuilding old housing-society buildings (redevelopment) and building on land it owns outright (greenfield). It has nine ongoing projects with a gross development value (GDV) of about ₹2,567 crore, split 45% redevelopment and 55% greenfield by GDV; the documents give no split of sales by segment. FY26 revenue was ₹816 crore, while revenue for the four quarters to September 2026 fell to ₹686 crore because no new project crossed the 25%-construction threshold at which revenue starts to be recognised. Two small side services, home-loan facilitation (Finroof) and facility management (Assist 360), support the main business.",
+  "new": [
+   {
+    "name": "Filmistan ultra-luxury greenfield project, Goregaon West",
+    "kind": "acquisition",
+    "what": "In FY26 Arkade bought the 4-acre Filmistan Studios land for ₹165 crore and the tenancy rights for about ₹182.6 crore through Filmistan Pvt. Ltd. The tribunal approved the demerger in March 2026, which led to a one-time write-off of ₹182 crore. The company plans a landmark ultra-luxury residential project, far larger than anything it has built before; its past projects ran at about ₹500–2,000 crore of GDV. It matters because one project of this size is several times the company's current annual sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Acquired in FY26 (land paid January 2025); demerger order March 2026; launch now targeted for Q1 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected GDV of INR 40 Bn (₹4,000 crore); est. cumulative bottom-line contribution INR 10–12 Bn (₹1,000–1,200 crore) over 3–5 years; launch Q1FY28",
+     "market": null
+    },
+    "numbers_note": "The acquisition cost was land ₹165 crore plus tenancy rights of about ₹182.6 crore; this is not capex. Expected GDV was raised from ₹3,500 crore (May and August 2026) to ₹4,000 crore (October 2026). Launch slipped from 'by this year-end, financial year-end' (FY27, said in May 2026) to Q1 FY28.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "GDV of ₹4,000 crore, which management expects to deliver over 3–5 years, works out to roughly ₹800–1,300 crore a year. That exceeds the ₹686 crore of sales in the last four quarters. However, revenue is booked only after 25% of construction is done, so little may show up within three years of a Q1 FY28 launch.",
+    "earnings_effect": "Higher margin than the existing business. The CFO guided about 30% PAT margin for Filmistan, against 17–19% for redevelopment and 25–27% for greenfield. The ₹182 crore written off in FY26 will reduce the project's cost base.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The company intends to develop a landmark uber-luxury residential project."
+     },
+     {
+      "doc": "T3",
+      "quote": "Estimated cumulative bottom-line contribution over next 3-5 years Rs. 1000-1200 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "For Filmistan, it will be about 30%, PAT margin I am talking about."
+     }
+    ],
+    "watch": "Approvals are still pending and the launch has already slipped from FY27 to Q1 FY28; selling ultra-luxury homes at this scale is unproven for Arkade."
+   },
+   {
+    "name": "Entry into Thane with a large greenfield project (Kasarvadavali)",
+    "kind": "geography",
+    "what": "Arkade bought a 6.28-acre land parcel in Thane, its first project in that market. The planned project has five towers with about 9.6 lakh sq ft of saleable carpet area, to be launched tower by tower over about two years. The company has the first approval (LOI) and is waiting for the commencement certificate before applying for RERA registration.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land acquired by January 2026; launch targeted for Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Total GDV of INR 20,000 Mn (₹2,000 crore); expected launch Q4FY27; phase-wise launches 'over the next two years'",
+     "market": null
+    },
+    "numbers_note": "The Journey slide still shows 'Projected GDV of Rs. 1,900 cr'; the project table shows ₹2,000 crore. The October 2026 call cites ₹2,850 crore of launches 'in Q3 FY27', which appears to include Thane, yet the presentation table lists Thane for Q4 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "GDV of ₹2,000 crore, launched in phases over two years from Q4 FY27, against ₹686 crore of annual sales. Phasing and the 25%-construction rule for booking revenue mean only part of it is likely to be recognised within three years.",
+    "earnings_effect": "Not stated for Thane specifically. Management puts greenfield PAT margin at about 25–27%, against 17–19% for redevelopment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have got the first initial approval that is there, that is called as LOI in the Thane market. And we are awaiting our CC as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, it will be a phase-wise launch. We have currently planned five towers in six acres and we are planning to launch it tower-wise."
+     },
+     {
+      "doc": "P1",
+      "quote": "Entry to Thane with a Projected GDV of Rs. 1,900 cr"
+     }
+    ],
+    "watch": "The commencement certificate and RERA registration are still pending, and the documents give conflicting launch quarters."
+   },
+   {
+    "name": "Re-entry into South Mumbai redevelopment (Tardeo)",
+    "kind": "geography",
+    "what": "In November 2026 Arkade received a Letter of Intent for a 2-acre redevelopment in Tardeo, which it calls a strategic re-entry into South Mumbai. It has built there before (Fortuna in Tardeo, Arkade Rise in Carmichael Road, Wallace Fortuna in Mazgaon). Management is also among the top three bidders for another South Mumbai society. Homes in this market carry bigger ticket sizes than its suburban projects.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Letter of Intent received November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1500,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹1,500 crore is the projected GDV, not a contract value. No launch date is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The GDV of ₹1,500 crore is about twice the ₹686 crore of annual sales. But no launch timeline is stated and only a Letter of Intent exists, so revenue within three years cannot be sized.",
+    "earnings_effect": "Not stated for this project. Management said land can take up to about half of GDV in South Mumbai, against 15–20% in the northern suburbs.",
+    "evidence": [
+     {
+      "doc": "F039",
+      "quote": "The redevelopment project is spread across approximately 2 acres with a projected Gross Development Value (GDV) of approximately Rs. 1,500 crore."
+     },
+     {
+      "doc": "F039",
+      "quote": "announcing a strategic re-entry into the coveted South Mumbai (SoBo) real estate market."
+     },
+     {
+      "doc": "T2",
+      "quote": "In South Mumbai, out of this 100, 50 rupee may go towards the land acquisition."
+     }
+    ],
+    "watch": "A Letter of Intent is not a development agreement, and higher costs in South Mumbai may squeeze margins."
+   },
+   {
+    "name": "Planned commercial (annuity-income) vertical",
+    "kind": "business_line",
+    "what": "In August 2026 management described a planned commercial development vertical meant to diversify the business and earn steady rental (annuity) income. The only concrete step in the documents is Arkade Sapphire in Santacruz West, launched in July 2026 with both residential and commercial premises. The October 2026 call and presentation do not mention the vertical.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "First described in the Q1 FY27 presentation and call (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to provide an additional avenue for business diversification while creating a steady stream of annuity income over the long term",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No project, capex or revenue figure is given for the commercial vertical.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Complementing this robust residential pipeline is the Company's planned commercial vertical, which is expected to provide an additional avenue for business diversification while creating a steady stream of annuity income over the long term."
+     },
+     {
+      "doc": "F027",
+      "quote": "an exclusive limited edition, boutique development in Santacruz West designed to have residential and commercial premises."
+     }
+    ],
+    "watch": "The latest call and presentation are silent on this vertical, so it may have been put on hold."
+   },
+   {
+    "name": "Arkade Finroof home-loan facilitation",
+    "kind": "product",
+    "what": "Arkade Finroof is a home-loan facilitation business that earns commission by arranging loans from lenders for buyers. It is not a lender itself. It serves buyers in Arkade projects and is also open to buyers of other developers' projects. Management says most of its buyers' purchases are funded by home loans.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as a new diversification in the January 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Rs. 600 crores - Rs. 700 crores of home loans on Rs. 800–900 crores of annual sales in Arkade's own projects"
+    },
+    "numbers_note": "No commission rate or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the loan volume on its own buyers' purchases (₹600–700 crore) is stated. Without a commission rate, the revenue cannot be sized.",
+    "earnings_effect": "Management says it is 'making money for the company'; no margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "it does get revenue in terms of commission payouts and it is a very healthy business as of now making money for the company."
+     },
+     {
+      "doc": "T4",
+      "quote": "It is a company coordinating home finance. Like it is, we are not an NBFC ourselves, but we are coordinating for the buyer to get home loan from NBFC."
+     }
+    ],
+    "watch": "Commission income is likely to stay small next to property sales, and no figures are disclosed."
+   },
+   {
+    "name": "Assist 360 facility management subsidiary",
+    "kind": "product",
+    "what": "Arkade set up a wholly owned subsidiary in December 2025, renamed Assist 360 Facility Management in March 2026. It looks after the upkeep of completed Arkade projects. Management sees it as a follow-on revenue stream after handover.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Incorporated 3 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Subscribed capital was ₹1 lakh (₹0.01 crore).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract or target figure is given; it currently serves only Arkade's own completed projects.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The 360 division that is the facility management is currently catering to only Arkade projects which are completed recently and they are looking after the upkeep of the project, the Arkade project only."
+     },
+     {
+      "doc": "T4",
+      "quote": "This has the potential to be a natural follow-up revenue stream for most of our projects."
+     }
+    ],
+    "watch": "It serves only the company's own projects and has no disclosed revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-29",
+    "what": "Appointed preferred developer for four society redevelopments in Malad, Kandivali and Borivali (including Yogi Nagar, GDV ₹3,000 crore); development agreements are still to be completed",
+    "customer": "Housing societies in Malad, Kandivali and Borivali West",
+    "value_cr": 5000,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "These projects collectively span approximately 11 acres, with an estimated saleable carpet area of 15 lakh square feet and a combined GDV potential of approximately Rs. 5000 crore."
+   },
+   {
+    "date": "2026-11-23",
+    "what": "Letter of Intent for a 2-acre redevelopment project in Tardeo, South Mumbai",
+    "customer": null,
+    "value_cr": 1500,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "The redevelopment project is spread across approximately 2 acres with a projected Gross Development Value (GDV) of approximately Rs. 1,500 crore."
+   },
+   {
+    "date": "2026-05-27",
+    "what": "MOU for cluster redevelopment of 9 societies at Ashok Nagar, Kandivali East",
+    "customer": "9 housing societies at Ashok Nagar",
+    "value_cr": 1100,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "last evening we signed an MOU for securing the rights for cluster redevelopment of 9 societies at Ashok Nagar in Kandivali East having an estimated RERA carpet area of 3.25 lakh square feet with a GDV projected of Rs. 1100 crores."
+   },
+   {
+    "date": "2026-02-16",
+    "what": "Development agreement registered for cluster redevelopment at SV Road, Malad West",
+    "customer": "Shree Rani Sati Nagar Co-operative Housing Society Limited",
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "the company has registered a Development Agreement for a cluster redevelopment project with a projected GDV of INR 700 crores."
+   },
+   {
+    "date": "2026-02-05",
+    "what": "Development agreement registered for a mixed-use redevelopment in Goregaon West",
+    "customer": null,
+    "value_cr": 350,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "Arkade Developers Limited has registered a Development Agreement for mixeduse redevelopment project at Goregoan West with projected GDV of INR 350 crores."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-03",
+    "kind": "acquisition",
+    "with": "Woollen and Textile Industries Limited (WTIL)",
+    "what": "Bought 100% of WTIL's shares through a share purchase agreement, making it a wholly owned subsidiary that holds the Woollen Mills land in Bhandup",
+    "opens": "A 3.5-acre greenfield project in Bhandup with ₹1,800 crore GDV, planned for launch in Q2 FY28",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "the Company has executed a Share Purchase Agreement (SPA) for the acquisition of 100% shares in Woollen and Textile Industries Limited (WTIL), pursuant to which WTIL became the wholly owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-03-16",
+    "kind": "acquisition",
+    "with": "Filmistan Pvt. Ltd. (land bought from Aspen Properties and Kamanwala Housing)",
+    "what": "Bought the Filmistan land (₹165 crore) and the tenancy rights through Filmistan Pvt. Ltd. (about ₹182.6 crore); the rights were demerged into Arkade under a tribunal order on 16 March 2026",
+    "opens": "Arkade's largest project and its first ultra-luxury development, with ₹4,000 crore GDV",
+    "value_cr": 347.6,
+    "doc": "T3",
+    "quote": "Pursuant to the transaction, Filmistan Pvt. Ltd. became a wholly owned subsidiary of Arkade Developers."
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "acquisition",
+    "with": "Not named (land sellers in Thane)",
+    "what": "Bought a 6.28-acre land parcel in Thane; the press release gives one combined ₹535 crore value for the Filmistan and Thane purchases",
+    "opens": "Entry into the Thane market",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "Successfully acquired land parcels valued at ₹535 crore at Filmistan Pvt. Ltd. and Thane"
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "mou",
+    "with": "9 housing societies at Ashok Nagar, Kandivali East",
+    "what": "MOU securing the rights for a cluster redevelopment",
+    "opens": "A large cluster redevelopment with ₹1,100 crore GDV",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "last evening we signed an MOU for securing the rights for cluster redevelopment of 9 societies at Ashok Nagar in Kandivali East having an estimated RERA carpet area of 3.25 lakh square feet with a GDV projected of Rs. 1100 crores."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Competition among developers for Mumbai redevelopment projects has risen sharply in the last 12–18 months",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, there has been fair share of participation now. It has increased drastically in the last 12-18 months."
+   },
+   {
+    "condition": "Greenfield land in Mumbai is scarce, so redevelopment is becoming the main source of new housing supply, which suits Arkade's long redevelopment record",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "With the availability of greenfield land becoming increasingly limited, redevelopment has emerged as a key driver of future residential supply."
+   },
+   {
+    "condition": "Buyers in MMR are shifting towards larger, premium and luxury homes",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The share of luxury segment sales in MMR has sharply climbed to 44% in the nine-month FY26, up from 31% in FY21 in terms of area sold, driven by an evolving consumer preference for larger premium homes."
+   },
+   {
+    "condition": "Middle East tensions and a weaker global economy led some buyers to defer purchases in 2026; Arkade's pre-sales fell about 20% year on year in Q2 FY27",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "sales volumes moderated as the geopolitical tensions in the Middle East prompted some homebuyers to defer their purchase decisions."
+   },
+   {
+    "condition": "Approval bottlenecks, including a stay that halted environmental clearances, have delayed launches; a wireless station in Dahisar also limits building heights for the Anand Nagar project",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So, launches got a bit delayed because the environmental clearances were taking time for the projects to be approved."
+   }
+  ],
+  "summary": "Arkade remains a Mumbai residential developer. What is genuinely new is the scale and reach of its pipeline rather than a different business: the ultra-luxury Filmistan project (₹4,000 crore GDV), its first project in Thane (₹2,000 crore), and a re-entry into South Mumbai through a ₹1,500 crore Tardeo Letter of Intent. Together with new suburban redevelopments, these lift the upcoming pipeline to about ₹19,160 crore of GDV, against only ₹686 crore of sales in the last four quarters. None of these projects has yet produced revenue. Thane is due to launch around Q3–Q4 FY27 and Filmistan in Q1 FY28, and revenue is booked only after 25% of construction, so the sales effect is likely a few years away. If they are delivered, Filmistan alone could exceed today's annual sales over its 3–5 year life, and management guides about 30% PAT margin on it, against 17–19% for redevelopment. The planned commercial (rental-income) vertical, the Finroof home-loan service and Assist 360 facility management are small or not yet sized. The main uncertainties are repeated launch delays (FY27 launch guidance fell from ₹5,000–7,000 crore in January 2026 to about ₹2,850 crore), pending approvals, sharper competition for redevelopment, and the company's untested ability to sell ultra-luxury homes at scale.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,725 @@
+{
+ "symbol": "GLAXO",
+ "stamp": "c28b5cc1aa380e2465e593ccd7ef1dad",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:24",
+ "usage": {
+  "input": 97697,
+  "output": 10518,
+  "seconds": 85
+ },
+ "cost_usd": 0.601148,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4158.0,
+   "sales_prev_ttm_cr": 3708.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1184.0,
+   "sales_growth_latest_quarter": 0.2081632653061225,
+   "opm_pct": 34.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 211
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852882",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729730",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627342",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536914",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434537",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843851",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722010",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450238",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467394",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106471433",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106473714",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106484465",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106485167",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — GlaxoSmithKline Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526208",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release\".",
+    "doc_id": "106526252",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106542224",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106547427",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 02, 2026.",
+    "doc_id": "106547979",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106547982",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106552074",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106552228",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106558388",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106565144",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106575971",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Appointment — Appointment of as Other of the company w.e.f. April 20, 2026.",
+    "doc_id": "106595178",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange Disclosure under Regulation 30(5) of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106595296",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — GlaxoSmithKline Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620398",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated 0 , , titled \"Press release \".",
+    "doc_id": "106620521",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Cessation — Cessation of Dr Simrat Sohal as Other of the company w.e.f. August 05, 2026.",
+    "doc_id": "106646739",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106646761",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — BRSR Report",
+    "doc_id": "106656402",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Letter for weblink for Annual Report '.",
+    "doc_id": "106657253",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106673983",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — GlaxoSmithKline Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722014",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release\".",
+    "doc_id": "106722023",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106722028",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Cessation — Cessation of Subesh Wiliams as Non- Executive Director of the company w.e.f. August 03, 2026.",
+    "doc_id": "106722048",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106722049",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106722052",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106722855",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106729726",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106749826",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General UpdatesCorrigendum to the Notice of Postal Ballot dated August 3, 2026",
+    "doc_id": "106765656",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Reconciliation of Share Capital Audit'.",
+    "doc_id": "106815918",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — GlaxoSmithKline Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842581",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Appointment of Saneep Seth as Other of the company w.e.f. November 03, 2026.",
+    "doc_id": "106842591",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Press Release — a press release dated November 24, 2026, titled \"Approved BLENREP for Treatment of Relapsed/Refractory Multiple Myeloma\".",
+    "doc_id": "106869517",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106871660",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Change In Corporate Office Address Of Registrar And Share Transfer Agent For Correspondence.'.",
+    "doc_id": "106872822",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106875663",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106887802",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GlaxoSmithKline Pharmaceuticals (GSK India) sells branded prescription medicines and vaccines in India, mostly locally made. It has three businesses. General medicines (Augmentin, Calpol, T-Bact, Ceftum, Neosporin and others) is still 'more than 75%-78% of our topline revenue' (T4). Pediatric and adult vaccines form the second business. A newer specialty business covers respiratory, oncology and soon liver disease. The patented 'innovation' portfolio (oncology, new respiratory and the Shingrix adult vaccine) made up 7% of sales in the September 2026 quarter, against 3% a year earlier. Quarterly standalone revenue was ₹1,180 crore at a 34% EBITDA margin.",
+  "new": [
+   {
+    "name": "Oncology business: Jemperli (dostarlimab) and Zejula (niraparib)",
+    "kind": "business_line",
+    "what": "GSK India returned to oncology on 15 August 2025 with Jemperli for endometrial cancer and Zejula for ovarian cancer. It built a separate team of key account managers for this, now about 50 people across solid tumours and blood cancers. In December 2025 Jemperli won approval for first-line endometrial cancer, which raised the eligible patient pool from about 800 to about 6,000. Management says about 300 patients a quarter are now treated with the two drugs.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Launched 15 August 2025 (Q2 FY26); first-line Jemperli approval in the second half of December 2025",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "per month (as stated in the Q1 FY27 call, August 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Freshness index (new launches including oncology, Shingrix, RSV vaccine, Blenrep) 'should be in the range of that 10%-15% mark'; 20%-25% over 5 to 7 years",
+     "market": "About 6,000-7,000 first-line endometrial cancer patients eligible; 17,000-19,000 new endometrial cancer patients diagnosed a year"
+    },
+    "numbers_note": "The ₹10 crore a month is management's spoken run-rate for the oncology team. It works out to roughly ₹120 crore a year if sustained, but no annual figure is stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A run-rate of about ₹10 crore a month is about ₹120 crore a year, or about 2.9% of trailing sales of ₹4,158 crore. Further indications, such as rectal cancer, are not yet approved.",
+    "earnings_effect": "Imported innovative products carry lower margins than locally made general medicines. Launch costs are heavier, and Q1 FY27 operating expenses rose with front-loaded oncology promotion. Management still expects to hold the group margin at about 34%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Exactly a year ago, last year in Q2, we had launched our oncology portfolio, beginning with the gynac malignancies in ovarian for Zejula, and endometrial second line with Jemperli."
+     },
+     {
+      "doc": "T2",
+      "quote": "when you have a small team like Oncology already doing INR10 crores a month it's a completely different productivity."
+     },
+     {
+      "doc": "T4",
+      "quote": "So from almost 800 eligible patients for second line, we now have almost 6,000 patients as eligible patients for endometrial cancer in first line."
+     }
+    ],
+    "watch": "Uptake so far comes from self-paying private patients. Public 'CARE' accounts and insurance cover are not yet unlocked, and other indications still depend on trials and approvals."
+   },
+   {
+    "name": "Blenrep (belantamab mafodotin) for multiple myeloma",
+    "kind": "product",
+    "what": "Blenrep is an antibody-drug conjugate for relapsed or refractory multiple myeloma in patients who have had at least one prior therapy. It takes GSK India into blood cancers. It was approved by the Indian regulator (CDSCO) and launched on 24 November 2026, supported by a newly hired haematology team. Management calls it one of its most significant opportunities and says brands like this could each reach ₹300-400 crore.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched 24 November 2026; marketing authorization announced in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Specialty brands such as this 'represent a potential of upwards of INR300 crores to INR400 crores individually at a brand level'",
+     "market": "About 8,000-10,000 patients on second- and third-line treatment at any time; 17,529 new multiple myeloma cases in India a year"
+    },
+    "numbers_note": "The ₹300-400 crore figure is a per-brand potential with no date attached.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹300-400 crore set against trailing sales of ₹4,158 crore is about 7-10%. Management gives no timeline, so reaching this within three years is unproven.",
+    "earnings_effect": "It is an imported innovative product, which the documents describe as lower margin than general medicines. It needs launch investment, but management targets an unchanged group margin.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "announced the launch of BLENREP (belantamab mafodotin) in India"
+     },
+     {
+      "doc": "T1",
+      "quote": "Each of these brands or the therapies in which we will operate, they represent a potential of upwards of INR300 crores to INR400 crores individually at a brand level."
+     },
+     {
+      "doc": "T1",
+      "quote": "And at any given point of time, we have about 8,000 to 10,000 patients who are on treatment for second line and third line in multiple myeloma."
+     }
+    ],
+    "watch": "It has only just launched. Pricing, access and how fast haematologists adopt it are untested, and competing myeloma therapies already exist."
+   },
+   {
+    "name": "Shingrix adult shingles vaccine",
+    "kind": "product",
+    "what": "Shingrix, launched about three years ago, has created an adult vaccination category in India. It is now growing quickly by positioning shingles prevention to cardiovascular and metabolic specialists. Sales roughly doubled year on year in Q2 FY27 after 65% growth in Q1. The brand has crossed ₹100 crore on a moving annual total basis.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched about three years ago; the cardiovascular-metabolic push started in 2025-26",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "moving annual total, as of August 2026 (stated as crossed ₹100 crore); calendar 2025 was ₹70-75 crore",
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "More than 10 to 12 million adults aged 50 plus with the relevant disposable income (stated for adult vaccination)"
+    },
+    "numbers_note": "₹100 crore is a floor ('crossed that number'). Growth of 100% refers to Q2 FY27 sales 'doubling'.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹100 crore or more against ₹4,158 crore of sales is about 2.4% today. Doubling and 65% quarterly growth could lift this toward the upper end of the band.",
+    "earnings_effect": "It is an imported vaccine. The documents say vaccines and specialty carry lower margins than general medicines, but group margins have held while vaccines grew.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In adult vaccines, we saw Shingrix, doubling its sales versus the same quarter last year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Answer is yes. On a MAT basis, we've crossed that number."
+     },
+     {
+      "doc": "T4",
+      "quote": "In terms of values, it roughly translates around INR70 crores-INR75 crores."
+     }
+    ],
+    "watch": "Adult vaccination is self-paid and has to be built as a category. Growth from a small base may slow as the early adopters are vaccinated."
+   },
+   {
+    "name": "Specialty respiratory: Nucala and Trelegy Ellipta",
+    "kind": "product",
+    "what": "Nucala (mepolizumab) for severe eosinophilic asthma and Trelegy Ellipta (a single-inhaler triple therapy) are the company's first specialty platform. New Nucala patients doubled to about 100-120 a month, and more than 4,000 severe asthma patients have now been treated. Trelegy has held about 10,000-12,000 units a month despite 8-12 generic versions following loss of patent on one ingredient.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched a few years before 2025 (stated as begun 'a few years ago')",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "70 million to 80 million COPD patients in India (stated for Trelegy's market)"
+    },
+    "numbers_note": "In Q2 FY26 Nucala and Trelegy together were stated to have grown more than 20%. No revenue is stated for either.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the respiratory products alone. They sit within the 7% innovation share together with oncology and Shingrix.",
+    "earnings_effect": "Imported products with lower margins than general medicines, as the documents describe them.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we were touching about 50, 60 new patients every month exactly the same quarter last year. This year for Q1, that number has doubled."
+     },
+     {
+      "doc": "T2",
+      "quote": "We still hold at 10,000-12,000 units on a monthly basis."
+     }
+    ],
+    "watch": "Generic triple-therapy inhalers threaten Trelegy's share and price."
+   },
+   {
+    "name": "Hepatology: bepirovirsen (Hibsago) for chronic hepatitis B",
+    "kind": "business_line",
+    "what": "Bepirovirsen is described as the first potential functional cure for chronic hepatitis B. It would take GSK India into liver disease, and India took part in the global trial. The company is applying to the Indian regulator and is planning a separate specialty team. Management hopes to launch within about 12 months.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Global trial readout in December 2025; Indian regulatory application under way as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch 'in the coming 12 months' (T1)",
+     "market": "More than 40 million chronic hepatitis B patients in India"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, pricing or patient-funnel figures are given. Management deferred sizing to later calls.",
+    "earnings_effect": "Not stated, beyond the investment needed for a new specialty team and the general target of holding margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We should have the launch hopefully in India. We are applying to the regulators for the launch for the approvals."
+     },
+     {
+      "doc": "T2",
+      "quote": "I mean we have more than 40 million patients who have chronic hepatitis B."
+     }
+    ],
+    "watch": "Approval timing has already slipped from earlier guidance, and pricing for a therapy that may be either a cure or a chronic treatment is unresolved."
+   },
+   {
+    "name": "Arexvy RSV adult vaccine",
+    "kind": "product",
+    "what": "Arexvy is the first adult vaccine against respiratory syncytial virus (RSV) and would extend the adult vaccination platform built with Shingrix. The company says it already has marketing authorization. It is listed among upcoming launches, alongside Ojjaara.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Marketing authorization stated in August 2026; launch expected within 18 to 24 months of that",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "More than 10 to 12 million adults aged 50 plus with relevant disposable income"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume target is stated. Management itself says the RSV category must be built from scratch.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we already got the marketing authorization for Arexvy, which will be the first adult vaccine for preventing respiratory syncytial virus."
+     },
+     {
+      "doc": "T2",
+      "quote": "there are more than 10 to 12 million adults who are 50 plus who have the relevant disposable income"
+     }
+    ],
+    "watch": "It was not mentioned in the latest call, so the launch timing is uncertain and awareness of RSV is low."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "GoApptiv",
+    "what": "Super-distributor arrangement for tail-end products",
+    "opens": "Reach into tier 3 and tier 4 towns and the rural interior for smaller brands",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we also have an arrangement where the partner that you mentioned does work as a super distributor for our tail-end products."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Input costs are rising because of the rupee and oil-linked raw materials, cutting gross margin by about 120 basis points in Q2 FY27",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And this is really the impact of rupee appreciation and there's some oil-linked, inflation on our raw materials, which is having some impact."
+   },
+   {
+    "condition": "Government trade-margin rationalization (30% cap) on oncology drugs. Management says it has no impact because GSK was already within the cap.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "It has not had any impact for us because our prices remain the same."
+   },
+   {
+    "condition": "The Indian pharma market returned to volume growth, with industry growth of about 14-15%",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "after a long time, you've seen a volume growth."
+   },
+   {
+    "condition": "Anti-infectives, the company's core acute therapy area, grew at about half the market rate",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "at 7.1%, it was almost half of what the industry delivered at 14%."
+   },
+   {
+    "condition": "Much of the general medicines portfolio is under government price control (NLEM)",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "almost 44%, 45% of our GenMeds portfolio is under price control."
+   }
+  ],
+  "summary": "GSK India is still mainly a general medicines and pediatric vaccines company. What is new is a patented 'innovation' portfolio that rose from 3% to 7% of quarterly sales within a year. The newest part is oncology: Jemperli and Zejula, launched in August 2025, run at about ₹10 crore a month, and Blenrep, launched in November 2026, takes the company into blood cancers. Management sizes brands like Blenrep at ₹300-400 crore each, which would be 7-10% of today's ₹4,158 crore sales, though it gives no timeline. Shingrix has passed ₹100 crore a year and doubled its sales in the latest quarter. A hepatitis B therapy (bepirovirsen) and an RSV vaccine (Arexvy) are approved or in regulatory processes but not yet selling. Management targets 10-15% of sales from new launches in the near term and 20-25% over 5-7 years, within an ambition of ₹8,000 crore of revenue by 2031. Two-fifths of that growth is expected from the pipeline. The documents say imported specialty products earn lower margins than locally made general medicines, but management expects to hold group EBITDA margin near 34%. Unproven: how fast Blenrep and the hepatitis B therapy ramp up, whether public and insurance access opens for oncology, and whether margins really hold as the mix shifts while input costs rise.",
+  "nothing_new_because": null
+ }
+}

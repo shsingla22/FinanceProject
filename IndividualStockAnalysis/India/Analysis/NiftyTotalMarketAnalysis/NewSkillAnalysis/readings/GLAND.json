@@ -1,0 +1,929 @@
+{
+ "symbol": "GLAND",
+ "stamp": "2fff2ea8e8aec66e433b8c956fa4d885",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:13",
+ "usage": {
+  "input": 186544,
+  "output": 14818,
+  "seconds": 120
+ },
+ "cost_usd": 1.042536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7072.0,
+   "sales_prev_ttm_cr": 5802.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1834.0,
+   "sales_growth_latest_quarter": 0.23335574983187635,
+   "opm_pct": 26.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 208
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857087",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746734",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631071",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517876",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106850863",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734655",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a press release dated January 07, 2026, titled \"Gland Pharma receives approval from the United States Food and Drug Administration (USFDA) for Olopatadine Hydrochloride Ophthalmic Solution USP, 0.7% (OTC)\".",
+    "doc_id": "106490280",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Gland Pharma Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509816",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"UFR Q3FY26\".",
+    "doc_id": "106509837",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106511378",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Gland Pharma Receives Approval for Zoledronic Acid Injection, 4 mg/100 mL (0.04 mg/ mL) Single-Dose Bags\".",
+    "doc_id": "106523015",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Appointment — Appointment of Mr Jitendra Gangwal as Other of the company w.e.f. February 18, 2026.",
+    "doc_id": "106538917",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Resignation — Resignation of Mr Shyamakant Giri as Chief Executive Officer of the company w.e.f. April 30, 2026.",
+    "doc_id": "106549053",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"Gland Pharma Receives Tentative Approval for Brimonidine Tartrate Ophthalmic Solution, 0.025% (OTC)\".",
+    "doc_id": "106549319",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Action(s) taken or orders passed — Order passed by the GST Authority",
+    "doc_id": "106551466",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Appointment — Appointment of Mr Prasadha rao Lysetti as Other of the company w.e.f. April 06, 2026.",
+    "doc_id": "106580143",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 09, 2026.",
+    "doc_id": "106585483",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Clarification with respect to Announcement made on 13th April , 2026, regarding Postal Ballot Notice'.",
+    "doc_id": "106601039",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Intimation of ESOP Compensation Committee Meeting'.",
+    "doc_id": "106618853",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106623082",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Gland Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624776",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Q4FY26 Audited Financial results\".",
+    "doc_id": "106624836",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'The 48th AGM of the Company will be held on August 25, 2026'.",
+    "doc_id": "106624935",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Allotment of 203259 Equity shares on exercise of Employee Stock Options'.",
+    "doc_id": "106652364",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 15, 2026.",
+    "doc_id": "106663452",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106663464",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106663519",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'General'.",
+    "doc_id": "106664518",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106700187",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106704181",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Gland Pharma receives approval for Sugammadex Injection 200 mg/2 mL (100 mg/mL) and 500 mg/5 mL (100 mg/mL) Single-Dose Vials\".",
+    "doc_id": "106714883",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Allotment of Equity Shares on exercise of ESOPS'.",
+    "doc_id": "106717493",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'BRSR Report for the year ended March 31, 2026'.",
+    "doc_id": "106720118",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Letter to Shareholders regarding the dispatch of 48th AGM Notice and Annual report for the FY 2025-26'.",
+    "doc_id": "106720136",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Gland Pharma and Neuland Laboratories Announce Strategic Collaboration for Sterile API Manufacturing\".",
+    "doc_id": "106726428",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106733601",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Press Release — a press release dated August 09, 2026, titled \"Gland Pharma Announces Strategic CDMO Partnership with aGlobal Pharmaceutical Company\".",
+    "doc_id": "106733603",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Gland Pharma Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734611",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release on Q1FY27 Financial Results\".",
+    "doc_id": "106734642",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Mr Deepak Sapra as Chief Executive Officer of the company w.e.f. November 16, 2026.",
+    "doc_id": "106743426",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764260",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "General Updates — Board comments on fines levied by the Exchanges",
+    "doc_id": "106779871",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "General Updates — Allotment of 44,193 Equity Shares on exercise of ESOPs",
+    "doc_id": "106779874",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 13, 2026.",
+    "doc_id": "106779876",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-13",
+    "title": "General Updates — acquisition of 100% of the equity share capital of Gland Pharma USA Inc. , a wholly-owned step down subsidiary of the Company, from Gland Pharma International Pte. Ltd, a wholly-owned subsidiary of the Company",
+    "doc_id": "106779878",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 01, 2026.",
+    "doc_id": "106804836",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Investment by Gland Pharma Limited in Gland Pharma USA Inc. and Investment by Gland Pharma USA Inc. into Novelstar Pharma Inc.",
+    "doc_id": "106804861",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106804928",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Conclusion of USFDA Unannounced Inspection at Company s Formulation Facility at Dundigal, Hyderabad",
+    "doc_id": "106826498",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — the Appointment of Chief Executive Officer for Gland Pharma International Pte. Ltd (Wholly-owned subsidiary of Gland Pharma Limited)",
+    "doc_id": "106836608",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Gland Pharma Receives Approval for Methylprednisolone Acetate Injectable Suspension USP, Single-Dose and Multiple-Dose Vials\".",
+    "doc_id": "106841277",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Gland Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850708",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release on Q2FY27 Financial Results \".",
+    "doc_id": "106850854",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Appointment — Appointment of Mr Xiao Le as the Chief Investment Officer for Gland Pharma International Pte. Ltd (Wholly- owned subsidiary of Gland Pharma Limited), effective November 09, 2026",
+    "doc_id": "106853020",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — Allotment of 3739 equity shares to employees on exercise of Esops",
+    "doc_id": "106862488",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Appointment — Appointment of Mr Ajay Sahni as the President of Phixen SAS, a wholly-owned step down subsidiary of the Gland Pharma Limited w.e.f. November 30, 2026.",
+    "doc_id": "106867548",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — Receipt of EIR from USFDA for Company's VSEZ Sterile Oncology Formulations Facility",
+    "doc_id": "106869527",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"Gland Pharma receives PAS approval from the United States Food and Drug Administration (USFDA) for Additional Formulation Drug Manufacturing Site\".",
+    "doc_id": "106883967",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gland Pharma makes sterile injectable medicines in India and, through its French subsidiary Cenexi, in Europe. It sells them mainly to pharmaceutical partners in the US, Europe and other markets. It reports two segments. CDMO is manufacturing products owned by other companies, and Cenexi sits wholly inside it; CDMO was ₹823 crore, or 45% of Q2 FY27 revenue, and about 47% of H1 FY27. Critical Injectables is Gland's own developed products; it was ₹1,011 crore, or 55% of Q2. By geography, the US was 64% of Q2 revenue, Europe 20%, the rest of the world 11%, India 2% and other core markets 2%.",
+  "new": [
+   {
+    "name": "Strategic CDMO partnership with a global pharmaceutical company",
+    "kind": "order",
+    "what": "In August 2026 Gland signed a long-term agreement to take over manufacturing of a portfolio of sterile injectables for a global specialty pharma company. The first scope is 55 SKUs across three Gland sites, with Cenexi handling European release. Technology transfer started and is 'advancing according to plan', and more dossiers have since been added. It is the largest single contract described and shows the 'end-to-end supplier to big pharma' model working.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Signed August 2026 (press release 9 August 2026); revenue expected from calendar 2029",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annualized revenue potential of approximately USD 90–100 million once all products are commercialized; revenue to commence from calendar year 2029 (Q1 FY27 presentation and call)",
+     "market": null
+    },
+    "numbers_note": "USD 90–100 million is converted at ₹85 per US$ because the documents give no rate. That makes about ₹765–850 crore a year at full run-rate. In the Q1 call management said the contract would 'cover almost like 12% of our current revenue'. The ramp runs from CY2029 to CY2030.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹765–850 crore at full run-rate is about 11–12% of current trailing sales of ₹7,072 crore. Revenue only begins in CY2029 and ramps to CY2030, and total sales should be larger by then. On that basis it should be roughly 5–10% of sales about three years out.",
+    "earnings_effect": "Management says CDMO margins are about 5–10 percentage points better than the own-product business. It says contracts that move commercial products out of costly US and European sites carry a better margin. Capex is needed, including a ₹165 crore isolator line in the oncology plant.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "Gland Pharma Announces Strategic CDMO Partnership with aGlobal Pharmaceutical Company"
+     },
+     {
+      "doc": "P1",
+      "quote": "CDMO partnership with A Global Pharmaceutical Company: Technology transfer activities are advancing according to plan. Further expanded the partnership by adding a few more technology transfer dossiers to the list."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the margins are better, probably 5% better in, 5%-10% better in CDMO."
+     }
+    ],
+    "watch": "No revenue arrives until 2029, and the ramp depends on tech transfer, regulatory filings and approvals in several markets."
+   },
+   {
+    "name": "GLP-1 / cartridge contract manufacturing",
+    "kind": "business_line",
+    "what": "Gland is building a contract-manufacturing position in GLP-1 drugs (liraglutide, semaglutide, tirzepatide) for generic partners. It has expanded cartridge fill-finish capacity from 40 million to 140 million units. Eight GLP-1 contracts were signed by May 2026, and more (including semaglutide and tirzepatide for the US and EU) were signed later. Today revenue is mainly tech-transfer fees and exhibit batches.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Contracts signed through FY26; new 100 million-unit line installed in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management gives no GLP-1 guidance and excludes GLP-1 from its growth guidance; it calls GLP-1 an upside. The major volume is expected from the US 'when it goes in FY30, '31'.",
+     "market": null
+    },
+    "numbers_note": "The capacity of 140 million units comes from the Q4 FY26 and Q3 FY26 calls. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no revenue figure or guidance. It says the major US volume comes only around FY30–31, after patent expiry. Insulin cartridges and vials (30–40 million units) are meant to fill the line until then.",
+    "earnings_effect": "Not stated. Management says it does not want to sell at an unworkable price.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have a bunch of CDMO projects which will be launched, including GLP-1 projects as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "Maybe some launches will happen in the first quarter or the second quarter of next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, we are not giving guidance for GLP-1 products now."
+     }
+    ],
+    "watch": "Volumes depend on partners' approvals and on GLP-1 pricing after patent expiry, and none of this is quantified."
+   },
+   {
+    "name": "Microsphere and respiratory CDMO contracts",
+    "kind": "technology",
+    "what": "In Q2 FY27 Gland added respiratory-product capability. It signed manufacturing contracts for microspheres (long-acting depot injectables) and respiratory products. Three microsphere projects are signed and the first exhibit batch has been made. These are royalty-based contracts, with tech-transfer income in the early years.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Q2 FY27 (quarter to September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue 'in the post 2029-2030'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract size is disclosed. Revenue starts only after 2029–2030, mostly as royalties.",
+    "earnings_effect": "Not stated for these contracts. Management has described microsphere manufacturing as high-value CDMO 'where the margins are very high'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we expanded our capabilities in respiratory products and secured manufacturing contracts for both microspheres and respiratory products."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have just taken one exhibit batch of one of the projects, and there are two more in line."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the revenue is in the post 2029-2030."
+     }
+    ],
+    "watch": "These are long, technically complex development programmes with no disclosed value, and revenue is five or more years away."
+   },
+   {
+    "name": "In-licensed patented long-acting injectables from China",
+    "kind": "product",
+    "what": "Gland has in-licensed two patented complex products from Chinese developers. The first is a liposomal product for the US and Europe, which it will transfer to India, manufacture, bioequivalence-test and file. The second, signed as a term sheet in Q2 FY27, is a long-acting injectable that will be made in China, with Gland running the clinicals and commercialising it. This moves Gland from generics toward differentiated, partly branded-style products.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First signed in Q1 FY27; second term sheet signed in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Meaningful revenue contribution expected from FY30 (Q1 call). The second product's timeline is 'three years'.",
+     "market": "Second product: 'a $2 billion product'. First product: described in T1 as about a $800 million product; the Q1 call described it as USD 1.6 billion globally with a US market of about USD 600–700 million."
+    },
+    "numbers_note": "Market sizes are for the reference products, not Gland's expected revenue. The two calls describe the first product's market size differently.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue expectation is given. Only reference market sizes are stated, and launches are around FY30.",
+    "earnings_effect": "Not stated. It needs investment in clinicals and a dedicated compounding suite, which management says will add to R&D spend.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have signed term sheet to in-license another long-acting injectable product from China. This is the second product we signed in the past two quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's a $2 billion product, still under patent. The timelines will be three years."
+     }
+    ],
+    "watch": "These are patented products that need clinicals, approvals and patent timing to go right, and the second is still only a term sheet."
+   },
+   {
+    "name": "Recent US launches: Dalbavancin, multivitamin, Sugammadex, methylprednisolone suspension",
+    "kind": "product",
+    "what": "Launches since early 2026 are driving US revenue. These include Dalbavancin and the multivitamin (MVI, which has CGT exclusivity) on the CDMO side, plus Sugammadex and other own products. In November 2026 Gland received approval for methylprednisolone acetate suspension, a generic of Pfizer's Medrol that management calls a large product. US revenue grew 42% year on year in Q2, and US CDMO revenue grew 81%.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Dalbavancin launched Feb–Mar 2026, MVI in Q1 FY27, Sugammadex in Q2 FY27, methylprednisolone approved November 2026",
+    "numbers": {
+     "revenue_cr": 321.2,
+     "revenue_period": "Q2 FY27 US CDMO revenue (includes Dalbavancin and MVI)",
+     "share_of_sales_pct": null,
+     "growth_pct": 81,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In the Q4 FY26 call, Dalbavancin, MVI and a few other products were said to contribute about $40 million to FY27 growth",
+     "market": null
+    },
+    "numbers_note": "$40 million at ₹85 per US$ is about ₹340 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About $40 million (≈₹340 crore) of incremental FY27 revenue is roughly 5% of ₹7,072 crore of trailing sales. That share should dilute as the company grows and as competition enters Dalbavancin.",
+    "earnings_effect": "Management called Dalbavancin a 'product with high margin'. These launches supported the rise in margin to a 26% reported EBITDA margin.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The company launched 4 molecules in the USA this quarter, including Sugammadex, Erythromycin, Fluorouracil and Atropine sulfate."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also, we have just announced we got approval in methylprednisolone suspension also, which is a generic of Medrol from Pfizer. So that's also a large product."
+     }
+    ],
+    "watch": "Generic injectables face competition and price erosion, and Dalbavancin already has competitors."
+   },
+   {
+    "name": "Ready-to-use infusion bags",
+    "kind": "product",
+    "what": "Gland has filed 24 ready-to-use (RTU) bag products and has 18 approved. Management calls the bag portfolio a major growth driver. Additional bag capacity installed this year is waiting for a US FDA inspection, and bags are currently capacity-constrained.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Portfolio built over recent years; new bag line installed during 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Approximately $640 million in the US"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the addressable US market of about $640 million is given. Gland's own bag revenue is not disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The total RTU bag portfolio addresses a market opportunity of approximately $640 million in the US."
+     },
+     {
+      "doc": "T1",
+      "quote": "Additional bag manufacturing capacity installed during the year is awaiting US FDA inspection, post which we could commercialize products from this line"
+     }
+    ],
+    "watch": "Growth depends on the US FDA inspecting and clearing the new bag line, which management had expected earlier in the year."
+   },
+   {
+    "name": "Capacity build-out: ₹2,000 crore programme, ₹1,000 crore Pashamylaram brownfield, Vizag greenfield",
+    "kind": "capacity",
+    "what": "Liquid-vial capacity is at 92% utilisation and is expected to reach about 102% next year. Gland is executing a ₹2,000 crore programme, which adds new technologies (blow-fill-seal and ophthalmic suspension lines) as well as isolator oncology lines. It has added a ₹1,000 crore brownfield block with three isolator vial lines for FY2030, and has bought land for a greenfield site at Vizag SEZ.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "₹2,000 crore programme announced in FY26; brownfield approved November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "The ₹3,000 crore would add 300–400 million units to the current ~1.7 billion units. The greenfield capex is not yet announced. FY27 capex was guided at about ₹500–550 crore.",
+     "market": null
+    },
+    "numbers_note": "₹3,000 crore excludes the Vizag greenfield project, whose cost has not been announced.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is capacity, not a separate revenue line. Adding 300–400 million units to 1.7 billion is about 18–24% more capacity, mostly from FY2030.",
+    "earnings_effect": "This is an investment phase. Management's hurdle rate is 20% IRR, and it targets an asset turn of about 3x on the new capacity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The total capex outlay is expected to be approximately INR 10,000 million, with commercial operations anticipated to commence from FY2030 onwards."
+     },
+     {
+      "doc": "T1",
+      "quote": "And with the INR 3,000 crores, we probably will add another 300 or 400 million units of capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are already 92% capacity utilization for that, and next year, we are anticipating like close to 102%, so we do not have enough capacity for that."
+     }
+    ],
+    "watch": "The new capacity arrives only around FY2030, so near-term growth may be held back by full lines, and not all of the contracts behind it are take-or-pay."
+   },
+   {
+    "name": "US expansion via 60% stake in Novelstar Pharma",
+    "kind": "acquisition",
+    "what": "In October 2026 the Board approved investing USD 21 million in Gland Pharma USA. Gland Pharma USA will use the money to subscribe to 60% of Novelstar Pharma Inc., which will become a step-down subsidiary. The stated aim is to expand Gland's business in the United States.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 1 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 178.5,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "USD 21 million is converted at ₹85 per US$ (no rate given), which is about ₹178.5 crore. Novelstar's business and turnover are not described in the extracts provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or size for Novelstar.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "Gland USA proposes to utilize the funds to subscribe to 60% of the equity share capital of Novelstar Pharma Inc."
+     },
+     {
+      "doc": "F041",
+      "quote": "The proposed investment is intended to facilitate expansion of the Company’s business in the United States of America."
+     }
+    ],
+    "watch": "It is unclear what Novelstar does and how it fits the stated aim of buying a profitable US biologics asset."
+   },
+   {
+    "name": "Innovative medicines for India, sourced from China",
+    "kind": "geography",
+    "what": "Gland plans to build an Indian business by in-licensing innovative, not generic, products from Chinese companies, including subsidiaries of its parent Fosun. It has hired a head of strategy and innovative medicines in India and a China-based business-development head. India is currently only about 2% of revenue.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Hires made in 2026; described in the Q2 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No products, revenue or targets are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Primarily, the idea is how to expand our business in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "The idea is to get the innovative products to Indian market."
+     }
+    ],
+    "watch": "No product has been named, and India revenue fell in H1 FY27."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-09",
+    "what": "Long-term manufacturing and supply agreement for 55 SKUs of sterile injectables, with an annual revenue potential of about USD 90–100 million from CY2029",
+    "customer": "A global (specialty) pharmaceutical company, unnamed",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "Gland Pharma Announces Strategic CDMO Partnership with aGlobal Pharmaceutical Company"
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Manufacturing contracts for microsphere and respiratory products (three microsphere projects, royalty-based)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "During the quarter, we expanded our capabilities in respiratory products and secured manufacturing contracts for both microspheres and respiratory products."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "An additional GLP-1 CDMO project signed",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have also signed up one more project recently."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-09",
+    "kind": "partnership",
+    "with": "Unnamed global pharmaceutical company",
+    "what": "Tech transfer, manufacturing and supply of a portfolio of sterile injectables from Gland's Indian sites, with Cenexi handling European release",
+    "opens": "A large multi-product outsourcing relationship with big pharma, worth about USD 90–100 million a year at full run-rate",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "Gland Pharma Announces Strategic CDMO Partnership with aGlobal Pharmaceutical Company"
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "technology_tie_up",
+    "with": "Neuland Laboratories",
+    "what": "Strategic collaboration to manufacture sterile APIs for microparticle depot products in a new dedicated block",
+    "opens": "Sterile API capability for long-acting depot injectables, offered end-to-end to clients",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Gland Pharma and Neuland Laboratories Announce Strategic Collaboration for Sterile API Manufacturing"
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "licence",
+    "with": "China-based developers (two products)",
+    "what": "In-licensing of a liposomal product (to be made in India) and of a second patented long-acting injectable (to be made in China, with Gland running clinicals and marketing)",
+    "opens": "Patented complex products for regulated markets, with launches around FY30",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "This product, unlike the first one, the first product what we signed last quarter, it's like $800 million product, that will be transferred to India and we're going to manufacture that."
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "Novelstar Pharma Inc. (60% stake via Gland Pharma USA)",
+    "what": "USD 21 million investment through the US subsidiary",
+    "opens": "A direct business presence in the United States",
+    "value_cr": 178.5,
+    "doc": "F041",
+    "quote": "Gland USA proposes to utilize the funds to subscribe to 60% of the equity share capital of Novelstar Pharma Inc."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand for sterile injectable capacity exceeds Gland's supply; liquid vials, ophthalmics and bags are constrained",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And as we speak, we are actually struggling for a couple of, whether it is ophthalmic, whether it is bags, even now liquid vials, we are struggling for capacities."
+   },
+   {
+    "condition": "Innovators and specialty pharma are outsourcing sterile injectables and moving production from costly sites",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The market opportunity for high-quality sterile injectable outsourcing continues to expand globally"
+   },
+   {
+    "condition": "Delay of Saudi NUPCO tender awards hit rest-of-world sales, which fell 21% in Q2",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Performance was impacted by certain market-specific supply and tender-related dynamics, especially delay of announcement of NUPCO tender results from Saudi Arabia."
+   }
+  ],
+  "summary": "Gland is shifting from a generic-injectables supplier toward a contract manufacturer (CDMO) and a maker of complex products. CDMO revenue is already 45–47% of sales and grew 31% in Q2 FY27. The biggest new item is the August 2026 partnership with a global pharma company. It is worth about USD 90–100 million a year (≈₹765–850 crore at ₹85/$, about 11–12% of today's ₹7,072 crore sales), but only from CY2029–30. Nearer term, recent US launches such as Dalbavancin, the multivitamin and Sugammadex are scaling: US revenue rose 42% and US CDMO revenue 81% in Q2, which management says carries higher margins. Several newer bets are real but unsized or still years away. These are GLP-1 cartridge manufacturing (no guidance, with major volume around FY30–31), microsphere and respiratory contracts (revenue after 2029–30), two patented long-acting injectables in-licensed from China (around FY30), a 60% stake in US company Novelstar, and a plan to sell innovative Chinese medicines in India. Capacity is nearly full, and the ₹3,000 crore of committed capex plus an unpriced greenfield site will add 300–400 million units mostly from FY2030. Near-term growth therefore rests on existing lines, and the larger new revenue streams remain unproven until approvals and launches arrive after 2028.",
+  "nothing_new_because": null
+ }
+}

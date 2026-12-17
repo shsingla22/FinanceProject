@@ -1,0 +1,819 @@
+{
+ "symbol": "APLAPOLLO",
+ "stamp": "b1cebd6ae10a2f1b99ded653b1c9e6a7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:40:21",
+ "usage": {
+  "input": 103861,
+  "output": 14568,
+  "seconds": 117
+ },
+ "cost_usd": 0.706804,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 24860.0,
+   "sales_prev_ttm_cr": 21643.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7002.0,
+   "sales_growth_latest_quarter": 0.2659555234134876,
+   "opm_pct": 8.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 183
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835298",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726289",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611521",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508167",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828226",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106720762",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Updates — 'Environmental, Social and Governance Report for Financial Year 2024-25'.",
+    "doc_id": "106479556",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Q3FY26 Sales Volume\".",
+    "doc_id": "106485110",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Intimation of Issuance Of Commercial Paper Of Rs 200 Crores'.",
+    "doc_id": "106492732",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — APL Apollo Tubes Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504693",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Q3FY26 Financial Performance\".",
+    "doc_id": "106504707",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Intimation of Issuance of Commercial Paper Of Rs 100 Crores'.",
+    "doc_id": "106531511",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Intimation of Issuance of Commercial Paper Of Rs 100 Crores'.",
+    "doc_id": "106533666",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"Exchange Release on Company s rankings in S&P Global Corporate Sustainability Assessment 2025\".",
+    "doc_id": "106539091",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Q4FY26 Sales Volume (All-time high)\".",
+    "doc_id": "106577087",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — ' Intimation of Issuance of Commercial Paper Of Rs 200 Crores.'.",
+    "doc_id": "106595493",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Intimation of Issuance of Commercial Paper Of Rs 100 Crores.'.",
+    "doc_id": "106596663",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — APL Apollo Tubes Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607329",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106607338",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Press Release — a press release dated May 02, 2026, titled \"Q4FY26 Financial Performance\".",
+    "doc_id": "106607341",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Resignation — Resignation of Mr. Pankaj Sharma, Chief Human Resources Officer of the company w.e.f. closure of business hours of June 17, 2026.",
+    "doc_id": "106657835",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106657851",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 27, 2026.",
+    "doc_id": "106678251",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Diversification/Disinvestment — Disinvestment",
+    "doc_id": "106678274",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Q1FY27 Sales Volume\".",
+    "doc_id": "106683163",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — APL Apollo Tubes Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106720722",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106720731",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Q1FY27 Financial Performance\".",
+    "doc_id": "106720761",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — the date of Annual General Meeting",
+    "doc_id": "106749405",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — APL Apollo Tubes Limited has received order of revised demand from Deputy Commissioner (Appeals), Hosur under Section 73 of the TNGST Act. 2017 for FY 2019-20.",
+    "doc_id": "106753439",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — APL Apollo Tubes Limited has received various order of revised demand from Deputy Commissioner (Appeals), Hosur under Section 74 of the CGST Act, 2017.",
+    "doc_id": "106753448",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778036",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \" Q2FY27 Performance . \".",
+    "doc_id": "106804649",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — APL Apollo Tubes Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828190",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — the acquisition of additional stake of 31% in SG Enterprise Solutions Private Limited",
+    "doc_id": "106828208",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Q2FY27 Financial Performance\".",
+    "doc_id": "106828227",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106866911",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 22, 2026.",
+    "doc_id": "106868389",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106868390",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 23, 2026.",
+    "doc_id": "106868409",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106868410",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106868411",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106868417",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Public Announcement-Open Offer — Kotak Mahindra Capital Company Limited has Submitted to the Exchange a copy of public announcement for the attention of the public shareholders of APL APOLLO TUBES LIMITED under Regulation 3(1) and Regulation 4 read with Regulations 13, 14 and 15(1) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 and subsequent amendments thereto.",
+    "doc_id": "106868744",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — update on Open offer by Tata Steel Limited for acquisition of up to 7,28,06,387 fully paid -up equity shares of the company representing 26.00% of the expanded Voting share capital - Extension of time for publication of the detailed public statement.",
+    "doc_id": "106873188",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-29",
+    "title": "General Updates — the intimation of Board Meeting to consider stakeholder feedback on the proposed transactions with Tata Steel Limited",
+    "doc_id": "106873692",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026.",
+    "doc_id": "106875788",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Amendment(s) — Amendment(s)",
+    "doc_id": "106875816",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875848",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Public Announcement-Open Offer — Kotak Mahindra Capital Company Limited has Submitted to the Exchange a copy of detailed public statement in terms of Regulation 3(1) and Regulation 4 read with Regulation 13(4), Regulation 14(3), Regulation 15(2) and other applicable Regulations of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended, to the public shareholders ",
+    "doc_id": "106881340",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881730",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106887212",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "APL Apollo Tubes makes and sells structural steel tubes and related products, mostly to the construction market, through more than 800 distributors, 50,000+ retailers and 200,000+ fabricators. It runs 11 plants with 5 Mn ton of capacity in India and the UAE. It reports four volume categories. In Q2FY27 the APL Apollo brand sold 774,751 tons, about 80% of the 963,143-ton total. Roofing products sold 135,255 tons (about 14%), the low-priced SG Premium brand 26,910 tons and UAE operations 26,227 tons. By H1FY27 revenue, applications were housing 64%, commercial buildings 19%, infrastructure 13% and others 4%. Q2FY27 revenue was ₹70,017 Mn (₹7,002 crore) at ₹5,999 EBITDA per ton.",
+  "new": [
+   {
+    "name": "Proposed acquisition of Tata Steel Colors and Tata Steel's tubes business",
+    "kind": "acquisition",
+    "what": "On 22 November 2026 the board approved two acquisitions from Tata Steel. The first is 100% of Tata Steel Colors Private Limited. The second is Tata Steel Limited's tubes business, bought as a going concern by slump sale. Both are subject to conditions including regulatory approvals. A day later the company became a party to an agreement under which a promoter-group entity will sell 26.38% of the company to Tata Steel, which triggers an open offer. After feedback from shareholders, including minority shareholders, the board met on 1 December 2026 to deliberate on the way forward; the outcome is not given in the documents.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 22 November 2026 (F033)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no purchase price or revenue for either business. The text of the 1 December 2026 board outcome and the amendment filing (F041, F042) is not reproduced.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or consideration is stated for Tata Steel Colors or the Tata Steel tubes business, so their size against the company's ₹24,860 crore of trailing sales cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "the acquisition by the Company of the tubes business undertaking of Tata Steel Limited as a going concern by way of a slump sale, pursuant to a business transfer agreement"
+     },
+     {
+      "doc": "F035",
+      "quote": "Under the Agreement, the Seller will sell 7,38,60,062 equity shares of the Company, representing 26.38% of the equity share capital of the Company on a fully diluted basis, to Tata Steel Limited in three tranches."
+     },
+     {
+      "doc": "F040",
+      "quote": "a meeting of the Board of Directors of the Company is scheduled to be held on Tuesday, 1 December 2026, inter alia, to consider the feedback received and to deliberate on the way forward in respect of the proposed transactions."
+     }
+    ],
+    "watch": "Shareholder pushback led to a board review, and the deal also needs regulatory approval, so its terms or completion may change."
+   },
+   {
+    "name": "Roofing products scale-up",
+    "kind": "product",
+    "what": "Roofing products include sheets for housing, solar and industrial roofing, as well as PUF panels. They have become the fastest-growing category after new lines started in July 2026. Quarterly volume rose to 135,255 tons in Q2FY27 from 105,071 tons a year earlier. Management targets 175,000 tons a quarter against a stated capacity of 7 lakh tons a year. Management names this, together with the APL Apollo brand, as the main source of margin.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Sold since at least FY24 (272,704 tons); new lines started July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 28.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are targeting roofing product volumes of 175,000 this quarter",
+     "market": null
+    },
+    "numbers_note": "Growth is volume growth: 135,255 tons in Q2FY27 against 105,071 tons in Q2FY26. Roofing was about 14% of Q2FY27 volume (135,255 of 963,143 tons). Revenue for the category is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Roofing is already about 14% of volume. The target of 175,000 tons a quarter (about 0.7 Mn tons a year) against roughly 3.5-4 Mn tons of total yearly volume would keep it in the 10-25% band.",
+    "earnings_effect": "Higher margin than the group average: management targets ₹6,000-7,000 EBITDA per ton for Apollo and roofing products, and credits roofing capacity for the expansion in EBITDA per ton.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As for roofing products, some of our lines got off to a good start in July. So, I think we are targeting roofing product volumes of 175,000 this quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "For Apollo and roofing products, we are targeting an EBITDA of INR6,000 per ton to INR7,000 per ton, with an SG premium of around INR500 per ton."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, just to add to it Sailesh, 50% goes into housing, 25% go into commercial and industrial, and 25% go into other industrial applications."
+     }
+    ],
+    "watch": "Roofing volume has not yet reached the 175,000-ton quarterly target, and segment margins are no longer disclosed."
+   },
+   {
+    "name": "Defence and aerospace tubes",
+    "kind": "business_line",
+    "what": "A recently commissioned specialised tube mill can make sizes up to 250 x 250 mm with 16 mm thickness, aimed at defence and aerospace uses. The company has mapped applications and is giving samples to authorities and agencies, including a development line for ISRO and DRDO items. Management expects results in two to three months and says approval could lift margins significantly.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mill recently commissioned; first discussed on the Q2FY27 call (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume, capacity or market size is given for defence and aerospace products, only that samples are being submitted for approval.",
+    "earnings_effect": "Management says margins would increase significantly if the items are approved; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have started to see the product line for Defence and Aerospace sectors also on the back of recently commissioned specialized tube mill which can produce sizes from 250 by 250 millimeter diameter with 16 millimeter thickness."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, we have now started a line to develop many items for ISRO and DRDO."
+     }
+    ],
+    "watch": "Approvals can take one to four months by management's own account, and no orders have been reported."
+   },
+   {
+    "name": "Super-specialty tubes through global joint ventures",
+    "kind": "partnership",
+    "what": "In January 2026 management set out a plan for 2 Mn tons of super-specialty tube capacity beyond the 8 Mn ton structural plan, to reach 10 Mn tons by 2030. The plan targets EV, aerospace, petrochemical, oil and gas and heavy engineering uses through joint ventures with Japanese, Korean, European and American companies. Management said it was talking to a few targets. No joint venture has been disclosed in the year's filings.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced on the Q3FY26 call, January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "8 million tons of structural steel tube capacity by FY '28, and overall 10 million tons of steel tube capacity by 2030",
+     "market": null
+    },
+    "numbers_note": "Management cites peer EBITDA spreads of ₹10,000-15,000 per ton for specialty tubes.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The 2 Mn ton target is set for 2030, beyond three years, and no partner, capex or timeline has been fixed, so near-term sales cannot be sized.",
+    "earnings_effect": "Higher margin if achieved: management said whatever it does here should earn above ₹10,000 EBITDA per ton, against about ₹6,000 for the current business.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "This incremental 2 million tons will be in the super specialty segment, wherein we are identifying various targets worldwide for the JVs with Japanese, Korean, and European and American companies to offer products in specialized segments like EV category, aerospace, petrochem, oil and gas, and heavy engineering."
+     },
+     {
+      "doc": "T4",
+      "quote": "whatever we do, it should be above INR10,000 per ton EBITDA."
+     }
+    ],
+    "watch": "No partner or deal has been named since January 2026, and the later calls do not revisit the plan."
+   },
+   {
+    "name": "SG Premium low-price brand",
+    "kind": "product",
+    "what": "SG Premium is a lower-priced brand launched in FY26 to take share from sponge-iron ('patra') pipe makers and small regional players. It sold 230,862 tons in FY26. Volume then fell to 26,910 tons in Q2FY27 because the price gap between primary and secondary steel widened. Management now says it will push the brand only when that gap narrows.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26 (no volume shown for FY25); pushed harder from October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Under 10%, Kumar.",
+     "market": null
+    },
+    "numbers_note": "Volumes are in tons. SG Premium was about 2.8% of Q2FY27 volume (26,910 of 963,143 tons). Its price is about ₹58,000 per ton, 6-7% below the APL Apollo brand.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management guided SG Premium at under 10% of volume, and it is now about 2.8% of volume. Because it is priced 6-7% below the main brand, its share of sales would be slightly lower than its share of volume.",
+    "earnings_effect": "Lower margin: EBITDA of ₹0-1,000 per ton. Management says higher SG volume would cut EBITDA per ton to about ₹5,500-5,600 while adding to absolute EBITDA.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "EBITDA spreads range from INR0 to INR1,000 per ton depending on market opportunity, what kind of volume we want to gain in one micro market."
+     },
+     {
+      "doc": "T1",
+      "quote": "But it does not matter because there is no margin in SG Premium brand."
+     }
+    ],
+    "watch": "Volume depends entirely on the primary-versus-secondary steel price gap, and the brand earns little."
+   },
+   {
+    "name": "Solar structure products",
+    "kind": "customer_class",
+    "what": "The company has launched two or three tube and coated-sheet products for rooftop, ground-mounted and tracker solar structures. Management says traction is there but the contribution is still low. It expects solar to reach 4-5% of volume in two to three years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched within the last two years (exact date not stated)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over the next two, three years we expect this to contribute 4%, 5% to the total volume",
+     "market": "830,000 Ton market opportunity for APL Apollo products by 2030 from 33.3GW annual solar installation (P2)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's own target is 4-5% of total volume within two to three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Right now, the contribution is a bit low, but over the next two, three years we expect this to contribute 4%, 5% to the total volume."
+     }
+    ],
+    "watch": "No solar volume or revenue has been disclosed, so progress cannot be checked."
+   },
+   {
+    "name": "East India plants (Gorakhpur and Siliguri)",
+    "kind": "geography",
+    "what": "Two greenfield plants, Gorakhpur (200,000 tons) and Siliguri (300,000 tons), take the company into East India. Management says its market share there is negligible today because freight costs are too high to serve the region. Gorakhpur was expected to start in September 2026 and Siliguri in Q4FY27. The Q2FY27 call does not confirm either start.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Part of the 8 Mn ton plan set out in 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Gorakhpur, which is 200,000-ton plant, then Siliguri 300,000-ton plant",
+     "market": null
+    },
+    "numbers_note": "Total capex to go from 5 to 8 Mn tons is about ₹1,500 crore (₹1,300 crore greenfield and brownfield, ₹200 crore debottlenecking). No separate figure is given for these two plants.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "0.5 Mn tons of new capacity against about 3.5-4 Mn tons of current yearly volume would add up to roughly 10% of volume at high utilisation, and less at the group's stated 70-75% utilisation.",
+    "earnings_effect": "Management says the new greenfield plants are small and will not add much to fixed costs; a lower freight cost is the rationale.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Number two, our Gorakhpur plant in the east zone will start at any time in September."
+     },
+     {
+      "doc": "T2",
+      "quote": "our Gorakhpur plant and Siliguri plant which are coming, these two plants are in totally different regions which will directly impact increasing our volume because right now our market share there is nothing, very negligible because our freight cost is so high that we are unable to service."
+     }
+    ],
+    "watch": "Commissioning has not been confirmed, and demand in a region new to the company is untested."
+   },
+   {
+    "name": "New Malur value-added plant",
+    "kind": "capacity",
+    "what": "The company is building a plant of about 1 Mn tons at New Malur in South India. Management describes it as a totally value-added plant, including lighter structures where existing capacity is fully used. It is expected by December 2027 and should lift value-added products to 75-80% of the mix from about 65%.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Part of the 8 Mn ton plan; completion expected around Q3-Q4 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "That will come from our Malur plant, Bharat bhai, by December '27. By Q4 of next year, our share of value-added product will come to 75% to 80%.",
+     "market": null
+    },
+    "numbers_note": "No plant-specific capex is stated; it sits within the roughly ₹1,500 crore programme for 5 to 8 Mn tons.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A 1 Mn ton plant is one-eighth of the planned 8 Mn ton capacity. At the group's 70-75% utilisation it would be about 0.7 Mn tons a year, roughly 15% of volume.",
+    "earnings_effect": "Higher margin: management expects EBITDA of ₹8,000 plus per ton, against about ₹6,000 for the group.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "But that 1-million-ton plant of ours is a totally value-added plant where we are thinking that our EBITDA margin will be 8,000 plus."
+     }
+    ],
+    "watch": "The plant will not be ready until late 2027, and the ₹8,000 per ton margin is a target, not a result."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-22",
+    "kind": "acquisition",
+    "with": "Tata Steel Limited and Tata Steel Downstream Products Limited",
+    "what": "Purchase of 100% of Tata Steel Colors Private Limited under a share purchase agreement.",
+    "opens": "A business owned by a major steel producer; the documents do not describe its products or size.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "the acquisition by the Company of 100% (one hundred per cent) of the issued and paid-up equity share capital of Tata Steel Colors Private Limited"
+   },
+   {
+    "date": "2026-11-22",
+    "kind": "acquisition",
+    "with": "Tata Steel Limited",
+    "what": "Purchase of Tata Steel's tubes business as a going concern by slump sale.",
+    "opens": "Adds a competitor's tubes business to the company.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "the acquisition by the Company of the tubes business undertaking of Tata Steel Limited as a going concern by way of a slump sale, pursuant to a business transfer agreement"
+   },
+   {
+    "date": "2026-11-23",
+    "kind": "acquisition",
+    "with": "Tata Steel Limited and S Gupta Holding Private Limited (promoter group)",
+    "what": "Agreement, to which the company is a party for limited purposes, under which Tata Steel buys a 26.38% stake from the promoter group in three tranches, triggering an open offer for up to 26% more.",
+    "opens": "Tata Steel as a large shareholder; the company receives no consideration.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "Under the Agreement, the Seller will sell 7,38,60,062 equity shares of the Company, representing 26.38% of the equity share capital of the Company on a fully diluted basis, to Tata Steel Limited in three tranches."
+   },
+   {
+    "date": "2026-10-26",
+    "kind": "acquisition",
+    "with": "SG Enterprise Solutions Private Limited (group shared services company)",
+    "what": "An additional 31% stake bought for ₹1,55,000, taking the holding from 20% to 51% and making the company a subsidiary. It provides common HR, IT and branding services to group companies.",
+    "opens": "Shared corporate services across group companies to cut costs; no new market.",
+    "value_cr": 0.0155,
+    "doc": "F029",
+    "quote": "Upon completion of the acquisition, the Company’s equity shareholding in SSC will increase from 20% to 51%, consequent to which SSC will become a subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East disruption has cut the UAE plant to about 40% of past volumes and blocked exports from India through high container freight.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Dubai volume was only 40% for what we achieved in past, because neither the material can be imported nor it can be exported from there."
+   },
+   {
+    "condition": "Domestic steel is short because of mill shutdowns, which limits volume, especially in low-margin products. Management expects normal supply from December 2026.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If you look at the market, there is a shortage of steel."
+   },
+   {
+    "condition": "A wide price gap between primary (HR coil) steel and secondary sponge-iron ('patra') material makes the low-price SG Premium brand uncompetitive.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "If there is a gap of 10 to 12 rupees a kilo between the primary and secondary, as it is today, we don't have much of a play in it"
+   },
+   {
+    "condition": "Firm or rising steel prices reduce the sales discounts the company otherwise has to give, which supports its brand premium.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "If steel prices rise slightly, the extra monthly discounts of Rs. 2, Rs. 4, or Rs. 5 crores that we have to offer to push sales stop, which benefits us."
+   },
+   {
+    "condition": "Large new blast-furnace steel capacity being built in India is expected to narrow the primary-secondary gap and favour HR-coil-based tubes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Lloyd Steel has announced a capacity of 15 million tons and work on it is going very fast."
+   }
+  ],
+  "summary": "APL Apollo is India's largest structural steel tube maker. Its newest and potentially biggest development came after the Q2 results. In November 2026 the board approved buying Tata Steel Colors and Tata Steel's tubes business, while Tata Steel agreed to buy 26.38% of the company from the promoter group and make an open offer. Shareholder feedback then sent these deals back to the board on 1 December 2026, and the documents state no price, size or outcome. Within the existing business, roofing products are the clearest growth engine. Roofing volume grew about 29% year on year to 135,255 tons, roughly 14% of volume, with a 175,000-ton quarterly target. Management cites ₹6,000-7,000 EBITDA per ton for roofing, above the group's ₹5,999. Other new lines are small or not yet selling. Solar structures are targeted at 4-5% of volume. Defence and aerospace tubes are at the sample stage with ISRO and DRDO. SG Premium, the low-margin brand, has shrunk to under 3% of volume. Planned 2 Mn tons of specialty tubes through global joint ventures has no partner named. New capacity in East India (0.5 Mn tons) and a 1 Mn ton value-added plant at Malur, targeted at ₹8,000+ EBITDA per ton, could each add a meaningful share of volume by FY28. None of it has been commissioned or confirmed. Compared with earlier calls, the October call dropped company-wide volume guidance, which had stood at 15-20% in May and August. Management now commits only to 15-20% growth for the Apollo brand and roofing, and to about ₹2,200 crore EBITDA for FY27.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,773 @@
+{
+ "symbol": "HINDOILEXP",
+ "stamp": "2fdc0eb381b6bce9e33a34b664aea2c0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:35:28",
+ "usage": {
+  "input": 138592,
+  "output": 16107,
+  "seconds": 128
+ },
+ "cost_usd": 0.876508,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 107.0,
+   "sales_prev_ttm_cr": 584.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 124.0,
+   "sales_growth_latest_quarter": -0.6063492063492064,
+   "opm_pct": 26.0,
+   "industry": "Oil Exploration & Production",
+   "broad_industry": "Oil",
+   "market_value_rank": 1125
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859907",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750977",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106667921",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106544395",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106456819",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106851486",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741184",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Hindustan Oil Exploration Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444267",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444272",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106501047",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 23, 2026.",
+    "doc_id": "106506371",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533684",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Hindustan Oil Exploration Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533724",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106540362",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Resignation — Resignation of Mrs Bhavani Balasubramanian as Non- Executive Independent Director of the company w.e.f. February 22, 2026.",
+    "doc_id": "106542513",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 25, 2026.",
+    "doc_id": "106544438",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106544443",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 24, 2026.",
+    "doc_id": "106565442",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106565483",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106574624",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106609531",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106619297",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106626935",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106627031",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106643490",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645600",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106659564",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Outcome of Board Meeting — Hindustan Oil Exploration Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106661323",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-14",
+    "title": "Retirement — Retirement",
+    "doc_id": "106662919",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662920",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106683531",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106702141",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Hindustan Oil Exploration Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739532",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106739620",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106741499",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106749651",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106763736",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — AGM and Book Closure Notice",
+    "doc_id": "106766070",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 13, 2026.",
+    "doc_id": "106816139",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106816173",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106816263",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817031",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation — Resignation of Ms Josephin Daisy as Company Secretary & Compliance Officer of the company w.e.f. November 02, 2026.",
+    "doc_id": "106840258",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106840282",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Hindustan Oil Exploration Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106851423",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hindustan Oil Exploration (HOEC) is an Indian oil and gas producer. It sells crude oil, condensate and natural gas from its own and joint-venture fields: the B-80 offshore oil and gas field in Mumbai High (100%), the Dirok gas and condensate field in Assam (27%, its largest producer at 4,684 BOEPD gross in Q2 FY27), the Kharsang oil field in Arunachal (35%), the PY-1 offshore gas field in the Cauvery basin (100%) and small Cambay fields. Buyers are refiners and gas offtakers: B-80 gas is sold on the gas exchange, Dirok gas goes to Oil India and Assam Gas Company at a government-set price, and crude goes to refiners such as IOCL. Net production in Q2 FY27 was 1,963 BOEPD. The documents give no revenue split by field. The trailing four-quarter sales of ₹107 crore are depressed by the reversal of a ₹259 crore crude sale to HPCL in Q4 FY26. Consolidated revenue was ₹151.78 crore in Q2 FY27, of which about ₹57.79 crore came from selling the old HPCL crude stock.",
+  "new": [
+   {
+    "name": "B-174 discovered-field block (DSF Round IV)",
+    "kind": "capacity",
+    "what": "The government awarded HOEC a new Mumbai offshore contract area with 100% interest. It contains several discovered gas and oil fields with DGH-estimated 2P reserves of about 21 MMBOE. The revenue sharing contract was signed on 22 October 2026. The award lifts HOEC's net 2P reserves above 100 MMBOE. Drilling is planned to start only in October 2028, followed by about two years of development.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Award communicated by DGH letter dated 31 August 2026; RSC executed 22 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Company target of 30,000-32,000 BOEPD net by 2029 'because B-174 would have kicked off'",
+     "market": "21 MMBOE 2P (DGH estimate); 6 gas and 2 oil discoveries"
+    },
+    "numbers_note": "The reserve figure is a DGH estimate, not an independent certification. No capex or production figure is given for the block.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Drilling starts October 2028 and development takes about two years, so meaningful sales fall roughly at or after the three-year horizon. No volume is attributed to B-174 alone; it is only part of the step from 22,000 to 30,000-32,000 BOEPD.",
+    "earnings_effect": "Not stated. Management says new facilities, or tolling through ONGC facilities, will be needed, which implies an investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "That has come about because last month or middle of the year, we were awarded B-174, which has multiple discoveries and DGH cited 2P reserves or DGH-quoted 2P reserves of 21 million barrels of oil equivalent."
+     },
+     {
+      "doc": "P1",
+      "quote": "RSC was executed on 22-October-2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "From October 2028, we'll start drilling in B-174. B-174 will take us two years for complete development because they are spread out field and multiple accumulations are there."
+     }
+    ],
+    "watch": "The development concept, funding and timing are all still open, and first production is years away."
+   },
+   {
+    "name": "B-15 offshore field development",
+    "kind": "capacity",
+    "what": "B-15 is a discovered Mumbai offshore field (16.34 MMBOE 2P, 100% interest) awarded under a special DSF round. HOEC obtained the petroleum lease in March 2026 and is preparing the field development plan. Management says the field could add 3,000-3,500 barrels a day by June 2028, more than HOEC's entire current net production.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Petroleum lease obtained March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "on stream by June of 2028, and that will give us additional 3,000 barrels -- 3,000 to 3,500 barrels",
+     "market": "16.34 MMBOE 2P reserves"
+    },
+    "numbers_note": "The drilling date varies across documents. P2 said FY28, P1 is truncated at 'Nov', and T1 says October 2027.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A targeted 3,000-3,500 BOEPD against current net production of 1,963 BOEPD would more than double output. Even against the 22,000 BOEPD company target it would be about 14-16% of volumes.",
+    "earnings_effect": "Not stated. In August 2026 management said cash flows should fund B-15 from late 2027.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "then we'll have B-15, which we are hoping to develop in the quarter 1 -- quarter 4 of '27, '28, and that will be on stream by June of 2028, and that will give us additional 3,000 barrels -- 3,000 to 3,500 barrels."
+     },
+     {
+      "doc": "P1",
+      "quote": "Obtained petroleum lease in March 2026"
+     }
+    ],
+    "watch": "The FDP is not yet approved, the development concept is unselected, and the timeline depends on finishing the B-80 campaign first."
+   },
+   {
+    "name": "B-80 workover and three-new-well campaign",
+    "kind": "capacity",
+    "what": "B-80 is HOEC's flagship offshore field, but output has fallen to about 350 BOEPD because one well is watered out. HOEC has awarded the rig contract and ordered tubulars. It plans to work over two subsea wells from late November or December 2026, then drill three new wells before mid-May 2027. Funding comes partly from a ₹125 crore loan, with a further ₹600-700 crore bank facility being sought.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Campaign planned since FY26; deferred after the HPCL dispute; rig contract awarded by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 552.5,
+     "target": "workovers will get us around 1,000 to 1,500 barrels of crude per day -- of oil per day and gas in the range of 5 million to 7 million SCFs; company net production of 10,000 BOEPD by June 2027",
+     "market": "35.53 MMBOE net 2P reserves"
+    },
+    "numbers_note": "Capex of USD 65 million (USD 45 million wells plus USD 15 million workover per T1) is converted at 85 ₹/US$ because no rate is given. P2 had stated USD 45 million; T1 says USD 60-65 million was always the total.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Workovers alone target 1,000-1,500 bopd plus 5-7 MMSCFD gas, against 350 BOEPD from B-80 today and 1,963 BOEPD net for the whole company. Earlier calls put the full B-80 target at 4,000-6,000 barrels a day.",
+    "earnings_effect": "Management states B-80 margins of USD 30-40 per barrel and opex of USD 20-30 per barrel. It also says B-80 has the highest operating cost in the portfolio, so higher volumes should spread fixed vessel costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And the well -- workovers will get us around 1,000 to 1,500 barrels of crude per day -- of oil per day and gas in the range of 5 million to 7 million SCFs."
+     },
+     {
+      "doc": "P1",
+      "quote": "Estimated capex to be incurred in FY27: USD 65 million ( workover and 3 new wells)"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have raised a decent amount of loan, INR125 crores for the workovers because some of our monies are locked in the HPCL sale of crude."
+     }
+    ],
+    "watch": "The workover was first promised for Q4 FY26 and has slipped repeatedly. Subsea interventions and monsoon timing (the rig must leave by 15 May) could cut volumes."
+   },
+   {
+    "name": "Dirok gas evacuation unlock (DNPL pipeline restored and linked to the national grid)",
+    "kind": "capacity",
+    "what": "Dirok can produce about 1.2 MMSCMD gross, but pipeline limits have held sales lower; output has risen to about 0.7 MMSCMD from 0.4-0.5. Regulator PNGRB has made the DNPL pipeline a common carrier. NRL is building a bypass to the national gas grid so the line can be restored to 2.5 MMSCMD at 90 bar, which management expects by end-December 2026. Three more DGH-approved wells could take Dirok to 2 MMSCMD once evacuation is fully debottlenecked.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "DNPL common-carrier status shown in the August 2026 presentation; completion now expected by 30 December 2026",
+    "numbers": {
+     "revenue_cr": 23.78,
+     "revenue_period": "Q3 FY26, Dirok field revenue (T4)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ramp to 1.2 million standard cubic meters within 1-2 days of debottlenecking; 2 million with additional approved wells",
+     "market": null
+    },
+    "numbers_note": "Dirok gross gas output rose from 15.3 MMSCFD in Q1 FY27 to 22.1 MMSCFD in Q2 FY27 (P1). HOEC holds 27%. Realisation is linked to the Indian crude basket and is about USD 12/MMBTU now, against about USD 7.8 in August.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Dirok already earned ₹23.78 crore a quarter at 13 MMSCFD. Moving from about 22 MMSCFD (0.7 MMSCMD) to the 1.2 MMSCMD capacity adds roughly 70% more Dirok volume, and higher prices add to that.",
+    "earnings_effect": "Likely accretive. Management put Dirok production cost below USD 0.75/MMBTU and calls Assam its lowest-opex production. Management also hopes for USD 9-11/MMBTU once grid sales open.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So as soon as the bottleneck on the pipeline evacuation of this gas is lifted, we should be able to ramp up within a matter of 1 or 2 days."
+     },
+     {
+      "doc": "T1",
+      "quote": "But that said, we have additional wells which have been approved by DGH, and that will bring our production from 1.2 million standard cubic meters to 2 million standard cubic meters."
+     },
+     {
+      "doc": "P2",
+      "quote": "DNPL Line made a common carrier by the PNGRB"
+     }
+    ],
+    "watch": "The grid link has been promised as 'months away' since November 2025 (FY26, then March 2026, then 1-2 months, then December). HOEC does not control the work, and other producers will compete for the new capacity."
+   },
+   {
+    "name": "Takeover of the Hollong gas processing plant (HMGPP) at Dirok",
+    "kind": "acquisition",
+    "what": "On behalf of the Dirok JV, HOEC took over operation and ownership of the Dirok gas processing plant from Expro North Sea on 14 October 2026, and Expro's staff moved to HOEC. The company says this lets the JV expand plant capacity for the new Dirok, North Dirok and Greater Dirok volumes.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "14 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No consideration is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It enables processing capacity but has no separate revenue; its value shows up through Dirok volumes.",
+    "earnings_effect": "Not stated. The filing mentions 'higher efficiency of operations'.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "As on 14th of October 2026, the operations of the plant have been taken over by HOEC."
+     },
+     {
+      "doc": "F035",
+      "quote": "This takeover gives the Dirok JV, the ability to expand plant capacity to process higher volumes from the three new wells that have been approved for drilling by the partners and DGH in the Dirok field"
+     }
+    ],
+    "watch": "Running the plant directly adds operating responsibility and cost, and the extra capacity is only useful if evacuation is fixed."
+   },
+   {
+    "name": "Kharsang phase-2 drilling and newly found gas",
+    "kind": "capacity",
+    "what": "HOEC doubled Kharsang oil output with nine wells in FY26. It has awarded a rig and ordered tubulars for nine more wells starting January-February 2027, aiming to double oil again. The phase-1 wells also found gas, testing 3.4-8.6 MMSCFD, but these wells are shut in until a 24 km pipeline (about 14-18 months away) or local buyers such as tea gardens can take the gas.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Phase 1 drilled FY26; phase 2 drilling expected January-February 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "oil will be doubled from 680-700 barrels per day to 1,200 barrels to 1,400 barrels per day (gross)",
+     "market": "3.23 MMBOE net 2P"
+    },
+    "numbers_note": "Production figures are gross; HOEC holds 35%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "An extra 500-700 bopd gross is about 175-245 bopd net to HOEC, roughly 9-12% of today's 1,963 BOEPD net but a smaller share if other projects deliver. Gas upside cannot be sized until the pipeline is built.",
+    "earnings_effect": "Not stated. Management says Kharsang 'is paying for itself'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Hopefully, January, early February, we'll start drilling again. Then we will again double the production in Kharsang."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have filed gas horizons, 2 wells have gas potential of 8 million to 9 million standard cubic feet as we speak, but we have to keep it shut in because we cannot sell the gas"
+     }
+    ],
+    "watch": "Phase 2 was delayed by partner issues, and the gas pipeline needs forest clearances."
+   },
+   {
+    "name": "PY-1 gas field revival",
+    "kind": "capacity",
+    "what": "PY-1 is a 100%-owned offshore gas field now producing only 0.2 MMSCFD. PetroVietnam assessed that it can still make 15-20 MMSCFD. HOEC has contracted SLB for a coiled-tubing job in January 2027 to reach 3-4 MMSCFD, and plans two new wells costing USD 20-25 million, but only after a take-or-pay contract with IOCL or GAIL. The CEO rates the chance of that contract next year at 50%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "PetroVietnam study before November 2025; SLB contract awarded by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 191.25,
+     "target": "3-4 MMSCFD after intervention; new wells will target 12-15 MMSCFD (P1); 15 MMSCFD roughly 1,500-2,000 BOE per day by end-2027 (T1)",
+     "market": "10.38 MMBOE 2P"
+    },
+    "numbers_note": "Capex is the midpoint of the stated USD 20-25 million, converted at 85 ₹/US$ (₹170-212.5 crore); no rate is given in the documents. Q2 FY27 realisation was about USD 7/MMBTU.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "1,500-2,000 BOEPD would equal 75-100% of today's net production, but only about 7-9% of the 22,000 BOEPD company target. Gas realisation is low (about USD 7/MMBTU), and the new wells depend on a 50/50 contract.",
+    "earnings_effect": "Not stated directly. Earlier management said the project is economic even at government-set gas prices because of 'substantial unrecovered costs'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "they have come back with the report that we can still make 15 million to 20 million SCFs of gas in this field."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, whether I'll sign a take-or-pay agreement next year, I give it a P50 chance because rented compressors have a cost and it has to go through a Board."
+     },
+     {
+      "doc": "P1",
+      "quote": "Coiled tubing intervention job planned in three wells in Jan of 2027."
+     }
+    ],
+    "watch": "Without a firm offtake contract and compression at IOCL's station, the new wells will not be drilled, and the intervention had already slipped from before the monsoon."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-31",
+    "what": "Award of Mumbai offshore DSF Round-IV contract area (B-174, five discovered fields) at 100% interest; RSC executed 22 October 2026",
+    "customer": "Government of India / DGH",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "HOEC is pleased to inform you that the Government of India has approved the award of Contract Area MB/OSDSF/MUMBAI OFFSHORE/2025 under the Discovered Small Field (DSF) Bid Round-IV to Hindustan Oil Exploration Company Limited (HOEC)."
+   },
+   {
+    "date": null,
+    "what": "Dirok revised field development plan approved, extending the production sharing contract by 10 years to 2035",
+    "customer": "MoPNG / DGH",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Revised Field Development Plan approved by MoPNG/DGH, enabling PSC extension for another 10 years."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "10-year PSC extension for Cambay block CB-ON/7",
+    "customer": "Government of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "CB-ON/7: 10-year PSC extension granted on 17 August 2026, effective 23 November 2025."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-14",
+    "kind": "acquisition",
+    "with": "Expro North Sea Limited (UK), on behalf of JV partners Oil India and IOCL",
+    "what": "Takeover of the operations and ownership of the Dirok gas processing plant",
+    "opens": "Control over plant capacity expansion for new Dirok, North Dirok and Greater Dirok volumes",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "On behalf of the JV partners (Oil India Ltd. and Indian Oil Corporation Ltd.), HOEC has executed a definitive agreement to take over the operations and ownership of the HMGPP (Hollong Modular Gas Processing Plant) in the Dirok Gas and Condensate field in Assam"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "PetroVietnam (PVEP-ITC)",
+    "what": "Technical assessment of the PY-1 fractured granite basement reservoir",
+    "opens": "A redevelopment plan of two directional wells for 15-20 MMSCFD",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "PetroVietnam (PVEP-ITC), Vietnam who operates a similar granite"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "SLB",
+    "what": "Contract for coiled-tubing intervention on three PY-1 wells",
+    "opens": "Near-term PY-1 output increase to 3-4 MMSCFD",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have a firm contract with SLB for this, and that will increase production from PY-1."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "GSPC",
+    "what": "Joint effort to raise output from the Cambay fields, including possible enhanced oil recovery",
+    "opens": "Making the small Cambay assets material",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are teaming up with GSPC to put our heads together to produce the limits of the world from Cambay."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gulf supply disruptions keep oil prices supported despite weaker demand",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The Gulf supply disruptions have supported prices even as higher fuel costs and weaker economic activity have curbed consumption."
+   },
+   {
+    "condition": "High Asian LNG prices after Strait of Hormuz disruptions, lifting domestic gas realisations (Dirok now about USD 12/MMBTU)",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Even so, the IEA estimates Asian spot LNG averaged around $21.5 per MMBTU from March to October."
+   },
+   {
+    "condition": "PNGRB declared the Assam DNPL pipeline a common carrier, opening a route for Dirok gas",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "DNPL Line made a common carrier by the PNGRB"
+   },
+   {
+    "condition": "Rig shortage as high oil prices spur drilling, raising cost and contingency needs",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The rigs have come in very short supply now. As the oil prices increase, everybody wants to drill."
+   },
+   {
+    "condition": "Higher diesel and commodity costs raise offshore operating costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, the cost of running your operations, especially if you are relying on diesel and other stuff in the offshore, the prices of those commodities have really shot up."
+   }
+  ],
+  "summary": "Nothing at HOEC is a new business; what is new is a pipeline of field projects and acreage inside its existing oil and gas business, plus favourable prices. The newest items are the B-174 award (about 21 MMBOE, contract signed October 2026), which took net 2P reserves to about 104 MMBOE, and the takeover of the Dirok gas plant. The nearer-term drivers are the B-80 workover and three-well campaign (about USD 65 million) and the long-promised Dirok pipeline unlock, now expected by end-December 2026. B-15 is targeted for June 2028, and Kharsang and PY-1 add smaller increments. Management targets net production of 10,000 BOEPD by June 2027 and 22,000 BOEPD by FY28-29, against 1,963 BOEPD today; if delivered, sales would be several times current levels. Today almost none of this shows in sales: Q2 FY27 revenue of ₹151.78 crore relied on about ₹57.79 crore of old HPCL crude stock, and B-80 produces only about 350 BOEPD. Earnings should benefit from stated B-80 margins of USD 30-40 per barrel and very low Dirok costs, but the next few quarters are a debt-funded investment phase. Unproven are the subsea workovers, the third-party pipeline timing (missed repeatedly since 2025), PY-1's offtake contract (a stated 50% chance) and funding for the later fields.",
+  "nothing_new_because": null
+ }
+}

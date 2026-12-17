@@ -1,0 +1,685 @@
+{
+ "symbol": "SAKAR",
+ "stamp": "4a8808284aa6fe29690b0a86bde4d6ca",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:23",
+ "usage": {
+  "input": 92684,
+  "output": 16998,
+  "seconds": 135
+ },
+ "cost_usd": 0.710696,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 301.0,
+   "sales_prev_ttm_cr": 204.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 87.0,
+   "sales_growth_latest_quarter": 0.5,
+   "opm_pct": 28.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1088
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839740",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721918",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636178",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537996",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447902",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828333",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713464",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release - Consolidated and Standalone Unaudited Financial Results for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106436509",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Investor Presentation on the Unaudited Financial Results for the period ended 30th September 2025.",
+    "doc_id": "106436513",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — ACCORD Healthcare, UK secures EU variation approval for Imatinib (100 mg & 400 mg) with Sakar now positioned to supply their European market.",
+    "doc_id": "106472126",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — 'Certificate under Regulation 74 (5) of the SEBI (Depositories and Participants) Regulations, 2018 for the Quarter Ended 31st December 2025.",
+    "doc_id": "106493668",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — the Board meeting is scheduled on 5th February 2026 to consider and approve the financial results for the period ended December 31, 2025 and other business matters",
+    "doc_id": "106512763",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106520944",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Sakar Healthcare Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520947",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Consolidated and Standalone Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106524957",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Certificate under Regulation 74 (5) of the SEBI (Depositories and Participants) Regulations, 2018 for the Quarter Ended 31st March 2026.",
+    "doc_id": "106582185",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — SAKAR, awarded by Ethiopian Pharmaceutical Supply Services in recognition of its remarkable performance and excellence in fulfilling contractual commitments during the year of 2024/25",
+    "doc_id": "106605119",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Resignation — Resignation of M/s. Nishant Pandya & Associates, Practising Company Secretaries from Secretarial Auditors of the Company w.e.f. May 06, 2026.",
+    "doc_id": "106611203",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Board Meeting to be held on 12-May-2026 to consider and approve the Yearly Audited Financial results of the Company for the period ended March 2026 and Other business",
+    "doc_id": "106611211",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Sakar Healthcare Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618203",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Appointment — Appointment of M/s Kashyap R. Mehta & Partners as Secretarial Audit of the Company for the financial year 2025-26 w.e.f. May 12, 2026.",
+    "doc_id": "106618260",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Sakar Healthcare Limited has submitted to the Exchange, declaration with respect to non-applicability of Large Entities framework.",
+    "doc_id": "106618382",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press Release - Consolidated and Standalone Audited Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106619774",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Sakar enters it s 40th agreement signed with Zydus Lifesciences to cater oncology products to GCC and other emerging markets, in parallel to building momentum on strong execution and expanding Business Opportunities",
+    "doc_id": "106633212",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Certificate under Regulation 74 (5) of the SEBI (Depositories and Participants) Regulations, 2018 for the Quarter ended 30th June 2026",
+    "doc_id": "106690176",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — the intimation of Board Meeting for taking on record Unaudited Financial Results for the quarter ended on 30th June, 2026 and other matter.",
+    "doc_id": "106703526",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Sakar Healthcare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709410",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Consolidated and Standalone Un-audited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106710457",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Sakar receives 14 oncology product new approvals in the EU (Europe), UK & Canada with 7 business partners",
+    "doc_id": "106763788",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Appointment of M/s. Kashyap R. Mehta & Partners as Secretarial Auditors of the Company for the term of 5 years w.e.f. September 22, 2026.",
+    "doc_id": "106787737",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Certificate under Regulation 74 (5) of the SEBI (Depositories and Participants) Regulations, 2018 for the Quarter ended 30th Sept 2026",
+    "doc_id": "106812407",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Sakar s global export model expands with oncology products",
+    "doc_id": "106817134",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Sakar Healthcare Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826059",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Press Release - Consolidated and Standalone Unaudited Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106828327",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sakar Healthcare makes medicines in two Gujarat plants. The Changodar plant serves the non-oncology business: contract manufacturing for Indian drug companies and its own branded generics (cephalosporins, injectables, oral solids and liquids) exported to emerging markets. The newer EU-GMP-approved Bavla plant integrates cancer drug ingredients (APIs) with finished formulations and supplies domestic contract-manufacturing partners, external API buyers and, increasingly, export partners. Oncology was 21% of revenue in FY25 and 38% in FY26. In the September 2026 quarter it was roughly ₹50 crore of ₹87 crore of sales, which management calls 'almost on 50%'. Non-oncology that quarter was about ₹29 crore of exports and ₹7.3–7.4 crore of domestic sales.",
+  "new": [
+   {
+    "name": "Oncology platform at the Bavla plant (API plus finished formulations)",
+    "kind": "business_line",
+    "what": "Over the last few years the company built a dedicated, API-integrated, EU-GMP-approved oncology plant at Bavla to move from a diversified contract manufacturer to an oncology-led exporter. Oncology rose from 21% of revenue in FY25 to 38% in FY26 and about half of sales in Q2 FY27. Its main sources are domestic contract manufacturing for Indian partners, external API sales and early exports. Management says the plant can support ₹800–1,000 crore of revenue at optimal use without major new capex, yet utilisation is only about 26%.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Built over the last few years; oncology was 21% of revenue in FY25 and 38% in FY26.",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "Quarter ended September 2026 (about ₹85 crore in H1 FY27)",
+     "share_of_sales_pct": 50,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Analyst asked whether ₹300 crore of oncology sales next year (FY28) is achievable; management answered 'Yeah'. Management also aims for oncology to cross 60% of sales in a couple of years. The plant can support ₹800–1,000 crore at optimal utilisation over 4–5 years.",
+     "market": "Global oncology drugs market valued at USD 256.46 billion in 2025, projected to reach USD 697.59 billion by 2034 (P1)."
+    },
+    "numbers_note": "The share of about 50% is management's own description; ₹50 crore against ₹87.4 crore quarterly revenue gives about 57%. Growth of '35% plus' is management's current-year oncology growth estimate. In July (T2) management had guided to doubling oncology to about ₹200 crore in FY27; in October (T1) it spoke of 35%+ growth and an FY28 target of ₹300 crore. The capex figure (₹39 crore in 9M FY26) was company-wide and is not shown here.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Oncology is already about ₹50 crore of an ₹87 crore quarter. The FY28 target of ₹300 crore roughly equals the company's entire last-four-quarter sales of ₹301 crore, and management expects oncology to cross 60% of sales.",
+    "earnings_effect": "Higher margin than the existing business. Management puts oncology EBITDA at about 30% against about 26% for non-oncology, and the presentation says oncology delivers about 2x the margins of general formulations. Company EBITDA margin rose from 20% to 28% year on year in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It will be roughly around INR50 crores is around oncology"
+     },
+     {
+      "doc": "T3",
+      "quote": "In comparison to the last financial year where it was oncology was only contributing 21% of the total revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "The Bavla oncology facility has been designed with significant growth potential and we believe it can support revenues of INR800 crores to INR1,000 crores at optimal utilization over the next 4 to 5 years without requiring any major incremental capital expenditure."
+     }
+    ],
+    "watch": "Guidance has been softened during the year: the FY27 oncology target fell from doubling to 35%+ growth. Most oncology sales are still domestic contract manufacturing and API, not the higher-margin regulated exports the story relies on."
+   },
+   {
+    "name": "Tech-transfer / site-variation supply to Accord-Intas, Torrent, Heumann and Tillomed for Europe and the UK",
+    "kind": "customer_class",
+    "what": "Large generic companies are transferring products they already sell in Europe and the UK to Sakar's Bavla plant, so Sakar manufactures for their existing marketing authorisations. The first EMA approval, for Accord's Imatinib, came in December 2025. By October 2026, 11 site variations had been approved out of 33 submitted, including 8 of Accord's 11 molecules. More than six of these products have been commercialised. This is Sakar's first manufacturing role for regulated European markets.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "December 2025 (EMA approval adding Sakar as a manufacturing site for Accord's Imatinib).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Accord portfolio: 'The potential somewhat is INR50 crores to INR150 crores', with 'around INR100 crores as an average figure' (T1). The earlier statement was ₹50–100 crore (T3, T4).",
+     "market": null
+    },
+    "numbers_note": "Q2 FY27 oncology exports were ₹8.2 crore, of which about ₹3.5 crore was the company's own export and 'the rest will be the CDMO business'. Part of the Accord/Intas and Torrent volume is booked as domestic 'deemed export'. The potential range widened from ₹50–100 crore (May 2026) to ₹50–150 crore (October 2026).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹100 crore average potential stated for the Accord portfolio would be about a third of today's ₹301 crore annual sales. Against the larger company management targets in about three years, it falls in the 10–25% band.",
+    "earnings_effect": "Management said this partner-supply business earns an EBITDA margin of roughly 24–26%, broadly in line with the company. It also adds plant utilisation in a plant running at about 26%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Accord has received 6 more product site variations approval by EMA (total now becomes 8 of 11 molecules) at our oncology site"
+     },
+     {
+      "doc": "T1",
+      "quote": "And thereby, we expect and we can take around INR100 crores as an average figure, which we can look forward to with this portfolio."
+     },
+     {
+      "doc": "T4",
+      "quote": "See, currently we are doing the business with all the players and that is giving us an EBITDA of around 25% margin. So you can understand this will be ranging between 25%, 24% to 26% only."
+     }
+    ],
+    "watch": "Management itself said Accord's forecast is a business plan with no binding commitment, and Accord has other sites it can buy from."
+   },
+   {
+    "name": "Licensed-out and own-filed oncology dossiers / marketing authorisations for export (EU, UK, LatAm, APAC, Canada)",
+    "kind": "geography",
+    "what": "Sakar prepares its own EU-standard oncology dossiers and licenses them to partners, who register the products abroad; it also files some in its own name. By October 2026 it had shared 351 dossiers, 191 had been submitted and 22 marketing authorisations had been granted (11 Europe/UK, 6 Latin America, 4 APAC, 1 Canada). Around 6 of the 22 approved molecules are commercialised. The company holds its first own MA in the Balkans and has 16 own EU filings.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First MAs came from Bulgaria and Bosnia by early 2026; first purchase orders were being dispatched in mid-2026.",
+    "numbers": {
+     "revenue_cr": 3.5,
+     "revenue_period": "Quarter ended September 2026 (own oncology exports, approximate)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Analyst: 'INR20 crores, INR25 crores next year, and then INR60 crores, INR70 crores the year after'. Management: 'Yeah, something you can look for.' (T1)",
+     "market": null
+    },
+    "numbers_note": "The ₹20–25 crore FY28 and ₹60–70 crore FY29 figures were proposed by an analyst and endorsed by management, not volunteered by it. In July (T2) management expected 100+ MAs in FY28 and about ₹60–70 crore of FY27 oncology exports; Q2 FY27 oncology exports were only ₹8.2 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹60–70 crore in the year after FY28, as endorsed by management, would be about 20–23% of today's ₹301 crore annual sales, and a smaller share of a larger future base.",
+    "earnings_effect": "Management expects exports, especially with in-house API, to carry EBITDA margins of roughly 35% or more, above the current company margin of about 28%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have now shared 351 oncology dossiers globally, with 191 submissions made to regulatory agencies and 22 marketing authorizations granted."
+     },
+     {
+      "doc": "T1",
+      "quote": "Okay, so INR20 crores, INR25 crores next year, and then INR60 crores, INR70 crores the year after. That is a good number to pencil."
+     },
+     {
+      "doc": "T1",
+      "quote": "currently will be around INR3.5 crores will be roughly around export what we are doing, what we have done, and the rest will be the CDMO business."
+     }
+    ],
+    "watch": "Approval timing is outside the company's control and first supplies have repeatedly slipped (Bulgaria dispatches expected March–April, then mid-2026). Exports remain small against earlier guidance."
+   },
+   {
+    "name": "External sales of in-house oncology APIs",
+    "kind": "product",
+    "what": "The Bavla plant makes 21 cytotoxic APIs in-house, 8 of them commercialised, including platins such as oxaliplatin, carboplatin and cisplatin. Sakar sells these to Indian oncology manufacturers. In H1 FY27 these external sales reached about ₹36–37 crore, equal to the whole of the previous year. Management now prefers to use more of this output captively rather than grow third-party API sales.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built with the Bavla plant; about 30% of FY26 oncology sales (around ₹27–28 crore).",
+    "numbers": {
+     "revenue_cr": 36.5,
+     "revenue_period": "H1 FY27 (stated as ₹36–37 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "For FY27: 'the year figure will be double or more than that'; after that the priority is captive consumption 'rather than boosting the API sale maybe further up' (T1).",
+     "market": null
+    },
+    "numbers_note": "₹36.5 crore is the midpoint of the stated ₹36–37 crore. Arithmetically this is about 23% of H1 FY27 revenue of ₹160.4 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹36–37 crore in H1 against ₹160 crore of company revenue is roughly 23% today. Management expects FY27 to be double the H1 figure, then plans to divert supply to captive use, so the share is unlikely to rise.",
+    "earnings_effect": "Management says moving API to captive use will raise the blended margin of API plus finished formulations. No separate margin is given for external API sales.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "API sale will be something around INR36 crores, INR37 crores, which has equaled the last year's sale."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, everything is oncology because we do only oncology cytotoxics API."
+     }
+    ],
+    "watch": "External API sales are being deliberately de-prioritised, so this sizeable revenue line may flatten or shrink as supply shifts to captive use."
+   },
+   {
+    "name": "Backward integration of APIs into regulated-market formulations (CEP approvals)",
+    "kind": "technology",
+    "what": "To supply Europe with its own APIs, Sakar needs CEP certificates. It has 21 in-house APIs, 16 with written confirmation, and 2 of 7 CEP applications approved. Once integrated, management expects these products to lift oncology EBITDA margins to about 35% or more.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Two CEP approvals were in hand by May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA 'will be pushing more than 35%' once 15–20 key molecules are integrated, which 'will take another couple of years' (T1).",
+     "market": null
+    },
+    "numbers_note": "The two approved CEPs are named as Gefitinib and Capecitabine in T3 but Gefitinib and Cytarabine in T2. The timeline lengthened from 'two to three quarters' (T2) to 'another couple of years' (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a margin lever rather than a separate revenue stream; the documents give no sales figure for it.",
+    "earnings_effect": "Management expects margins to rise from about 28–30% today to about 35% or more as APIs are integrated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "21 APIs developed in-house; 16 with Written Confirmation; 8 commercialised; 2 of 7 CEP applications approved, 5 currently"
+     },
+     {
+      "doc": "T1",
+      "quote": "So once that gets integrated, then obviously it will be pushing more than 35%."
+     }
+    ],
+    "watch": "The CEP and integration timeline has already lengthened from a few quarters to a couple of years."
+   },
+   {
+    "name": "Complex oncology formulations (liposomal, HME, peptides)",
+    "kind": "product",
+    "what": "R&D has developed complex products in-house, including liposomal doxorubicin, nab-paclitaxel-type products, peptides and hot-melt-extrusion products (apalutamide, olaparib, enzalutamide). They are still being evaluated for commercial feasibility before pilot batches and scale-up.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mentioned from the Q3 FY26 call (February 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or timeline for these products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Developing Liposomal (Doxorubicin) & HME products (Apalutamide, Olaparib, Enzalutamide)"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, that is in the evaluation phase commercially and but in-house we have developed those type of those range of products for which we do have the potential."
+     }
+    ],
+    "watch": "No commercial decision, pilot batches or filings are reported yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-19",
+    "what": "EMA approval adding Sakar's Bavla plant as a manufacturing source for Accord's Imatinib 100/400 mg tablets for Europe, the first of Accord's tech-transfer products",
+    "customer": "Accord Healthcare (UK) / Intas",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F003",
+    "quote": "With these now Sakar’s oncology unit has become the manufacturing source to Accord’s European market"
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Six more Accord site-variation approvals by EMA, bringing the total to 8 of 11 molecules",
+    "customer": "Accord Healthcare",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Accord has received 6 more product site variations approval by EMA (total now becomes 8 of 11 molecules) at our oncology site"
+   },
+   {
+    "date": "2026-07-29",
+    "what": "Torrent's German arm won tenders in Germany for Letrozole and Exemestane made at Sakar",
+    "customer": "Torrent (Germany / UK)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Exemestane also has received they have received means Letrozole and Exemestane both they have been awarded the tender in Germany."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "First purchase orders for three products under marketing authorisations obtained in Bulgaria",
+    "customer": "Partner in Bulgaria (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Those three products purchase order has already been processed and we are expecting that that will be dispatched in couple of months’ time"
+   },
+   {
+    "date": "2026-10-27",
+    "what": "69 oncology product contracts executed, with 45 further opportunities in discussion",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the period, we executed 69 oncology product contracts and are actively engaged in discussions for an additional 45 opportunities across international markets."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-21",
+    "kind": "partnership",
+    "with": "Zydus Lifesciences",
+    "what": "Agreement to supply oncology products for the GCC and other emerging markets, Sakar's 40th anti-cancer product agreement; about 16 dossiers are under approval",
+    "opens": "GCC and nearby emerging markets for oncology",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "The Zydus Lifesciences partnership for GCC and other emerging markets marked Sakar’s 40th global anti-cancer product agreement."
+   },
+   {
+    "date": "2025-12-19",
+    "kind": "technology_tie_up",
+    "with": "Accord Healthcare / Intas",
+    "what": "Transfer of Accord's oncology products to Sakar's plant for European supply",
+    "opens": "Contract manufacturing for the regulated EU and UK markets",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The Accord Intas portfolio alone comprising 10 oncology products to be manufactured by Sakar represents a potential opportunity of INR50 crores to INR100 crores depending on the commercialization strategy across Europe."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Torrent UK and Heumann (Germany)",
+    "what": "European partners taking Sakar-made oncology products to their markets",
+    "opens": "UK and German tender and generic markets",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Out of which for example I'm just telling you, out of which we have the partnership with Torrent UK, we have partnership with Heumann in Germany as well."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Emcure / Tillomed (UK)",
+    "what": "Tech transfer so that Emcure's UK partner Tillomed receives products from Sakar",
+    "opens": "Additional UK supply",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "And along with that we'll be adding up also Emcure because their partner company Tillomed in UK which is also a big name, so they will be also receiving the products from us."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Accord-Intas, Torrent, Emcure, Glenmark, Zydus",
+    "what": "33 ongoing oncology technology-transfer projects",
+    "opens": "A role as strategic manufacturing partner to large drug companies",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We currently have 33 ongoing oncology technology transfer projects with leading pharmaceutical companies, including Accord-Intas, Torrent, Emcure, Glenmark, and Zydus."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Partners in Bulgaria and Bosnia",
+    "what": "Licensed-out dossiers registered by partners, the first European marketing authorisations",
+    "opens": "Own-dossier exports into Europe",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Further 6 MAs procured through partners in Bulgaria and Bosnia"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government cap on trade margins for non-scheduled anti-cancer drugs in India. Management says manufacturers are not affected because Sakar sells to principals under fixed contracts.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And since our presence directly into the domestic market is not there at all, we operate through different principals, so we do not have any impact on that particular mandate which has been passed or about to be passed rather."
+   },
+   {
+    "condition": "Higher platinum prices are raising platin API and finished-drug prices. Sakar makes these APIs in-house, and platins are about 8–10% of its oncology products.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But having said that, definitely it's a concern that the platinum, which is an integral part of platins, rate has gone up in and thereby the API has increased, and thereby the overall the product, finished product rates have increased globally."
+   },
+   {
+    "condition": "Growing global oncology drug market",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The global oncology drugs market size was valued at USD 256.46 billion in 2025."
+   },
+   {
+    "condition": "Scarce slots for marketing-authorisation applications in Europe, slowing approvals",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Because getting a slot to apply for the MAs is basically the challenge in Europe presently."
+   },
+   {
+    "condition": "Middle East conflict may raise API and logistics costs. Contracts allow pass-through above a threshold.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The second part is that yes, obviously if something is happening there in Middle East, the impact may come over indirectly to us in terms of API or logistic or something else."
+   }
+  ],
+  "summary": "What is new at Sakar is its oncology business, built on an EU-GMP, API-integrated plant at Bavla. It has grown from 21% of revenue in FY25 to about half of sales in the September 2026 quarter, roughly ₹50 crore of ₹87 crore. Today it is mostly domestic contract manufacturing and about ₹36–37 crore per half-year of external API sales; regulated exports were only ₹8.2 crore in the quarter. The newer export legs are manufacturing transferred European products for Accord-Intas, Torrent, Heumann and Tillomed (Accord potential stated at ₹50–150 crore, about ₹100 crore on average) and partner-registered dossiers (22 MAs, about 6 commercialised; ₹20–25 crore in FY28 rising to ₹60–70 crore later, per figures management endorsed). Management targets ₹300 crore of oncology sales in FY28, about equal to the company's entire sales today, with the plant able to support ₹800–1,000 crore at full use. Management puts oncology EBITDA at about 30% versus 25–26% for non-oncology, and expects about 35% once in-house APIs gain CEP approval and are integrated, a step now pushed out to a couple of years. Still unproven: guidance has slipped this year (doubling became 35%+ growth), exports remain small, partner forecasts are non-binding, and approval timing is outside the company's control.",
+  "nothing_new_because": null
+ }
+}

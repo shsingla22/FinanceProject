@@ -1,0 +1,1546 @@
+{
+ "symbol": "ZAGGLE",
+ "stamp": "52bedf4e0737b1284fea1ff848c7149b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:40:01",
+ "usage": {
+  "input": 174436,
+  "output": 19061,
+  "seconds": 147
+ },
+ "cost_usd": 1.078964,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2147.0,
+   "sales_prev_ttm_cr": 1513.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 580.0,
+   "sales_growth_latest_quarter": 0.34259259259259256,
+   "opm_pct": 7.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 1108
+  },
+  "left_out": [
+   "the end of P1 (it runs to 108,439 characters)",
+   "2 older presentations of the year",
+   "the letters of 10 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867678",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752775",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632065",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540491",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448729",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-11",
+    "title": "Investor presentation",
+    "doc_id": "106884354",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859033",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Zaggle Prepaid Ocean Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437194",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release on performance of the Company for the quarter and half year ended on September 30, 2025\".",
+    "doc_id": "106437266",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates- Monitoring Agency Report",
+    "doc_id": "106444609",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates -Pursuant to regulation 30 of SEBI (LODR) Regulations, 2015, this is to inform you that Zaggle has been selected among top 10 DGEMS 2025 by Forbes India partnered with D Globalist",
+    "doc_id": "106451006",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106451158",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts-Update on Agreement dated September 04, 2025 entered with Pernod Ricard India Private Limited",
+    "doc_id": "106459167",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Zaggle Prepaid Ocean Services Limited has informed the Exchange that the Board of Directors of Zaggle Prepaid Ocean Services Limited (Company) at its meeting held today i.e. December 04, 2025, has, inter alia, approved the following business(es):1.Acquisition of 81,429 Equity Shares and 16,407 Compulsory Convertible Preference Shares for consideration upto Rs. 22 Crores from the existing sharehold",
+    "doc_id": "106460958",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Outcome of Board Meeting — Zaggle Prepaid Ocean Services Limited has informed that the Board of Directors of Zaggle Prepaid Ocean Services Limited (Company) at its meeting held today i.e. December 04, 2025, has, inter alia, approved the following business(es):1.Acquisition of 81,429 Equity Shares and 16,407 Compulsory Convertible Preference Shares for consideration upto Rs. 22 Crores from the existing shareholders of Rivpe ",
+    "doc_id": "106460960",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Update on Investment in and Acquisition of Greenedge Enterprises Private Limited",
+    "doc_id": "106464135",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106464506",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Agreements — Agreements-Intimation For Execution of Warrant Subscription Agreement with Bennett Coleman And Company Limited",
+    "doc_id": "106468727",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Agreements — Agreements- Intimation for execution of advertisement agreement with Bennett Coleman and Company Limited",
+    "doc_id": "106468791",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Board meeting held on December 16, 2025.",
+    "doc_id": "106469271",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Board meeting held on December 16, 2025.",
+    "doc_id": "106469279",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106483992",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106490818",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts- Update on Agreement dated December 3, 2024 entered with AGP City Gas Private Limited",
+    "doc_id": "106491899",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106497484",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106502424",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106505635",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106505637",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106505902",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Intimation for conversion of Statutory Auditor s Firm into an LLP'.",
+    "doc_id": "106505917",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106510963",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106513572",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106517083",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106527721",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106528448",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106531132",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates -Intimation for Grant of Options under Zaggle Employee Stock Option Scheme 2022 pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106531548",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Zaggle Prepaid Ocean Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531927",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Press Release on performance of the Company for the quarter and nine months ended December 31, 2025.\".",
+    "doc_id": "106531989",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106532360",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates- Intimation of receipt of awards",
+    "doc_id": "106532622",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates - Monitoring Agency Report for the Quarter ended December 31, 2025.",
+    "doc_id": "106534004",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Incorporation of a wholly owned subsidiary- Zaggle Payments IFSC Limited",
+    "doc_id": "106545408",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106545921",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106545922",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106545923",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — Newspaper Publication of Postal Ballot Notice",
+    "doc_id": "106549020",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106550484",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106553379",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106570474",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Intimation Of Receipt Of Recognition'.",
+    "doc_id": "106575037",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates-Update on Acquisition of equity stake in Rivpe Technology Private Limited.",
+    "doc_id": "106575723",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106576532",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Intimation of presentation on AI Strategy April 2026'.",
+    "doc_id": "106576667",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Intimation of Investment in Rivpe Technology Private Limited",
+    "doc_id": "106578397",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 03, 2026.",
+    "doc_id": "106579462",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106579463",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — update on acquisition of Effiasoft Private Limited",
+    "doc_id": "106579466",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Resignation — Resignation of Mr Venkata Aditya Kumar Grandhi, CFO as Chief Financial Officer of the company w.e.f. April 03, 2026.",
+    "doc_id": "106579470",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-05",
+    "title": "General Updates — Newspaper Publication of Postal Ballot Notice",
+    "doc_id": "106579798",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106587412",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106592501",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106611152",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106611957",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Update on acquisition of Dice Enterprises Private Limited",
+    "doc_id": "106614443",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Update on acquisition of Dice Enterprises Private Limited",
+    "doc_id": "106614449",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106615486",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Zaggle Prepaid Ocean Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620578",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates on acquisition of Dice Enterprises Private Limited",
+    "doc_id": "106620607",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press Release\".",
+    "doc_id": "106620678",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026.",
+    "doc_id": "106620763",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — the appointment of Group Chief Financial Officer and cessation of Interim Chief Financial Officer",
+    "doc_id": "106620772",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Cessation — Cessation of Mr Rajesh Tummalaganti as Interim Chief Financial Officer of the company w.e.f. May 17, 2026 upon closure of business hours",
+    "doc_id": "106620790",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Appointment of M/s. R Y M AND CO LLP as Internal Auditor of the company w.e.f. May 13, 2026.",
+    "doc_id": "106620815",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — the Monitoring Agency Report for the quarter ended March 31, 2026",
+    "doc_id": "106621420",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106624541",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Cessation — Cessation of Mr. Srikanth Gaddam as Senior Management of the company w.e.f. May 27, 2026.",
+    "doc_id": "106637736",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106637973",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106660705",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Update on Acquisition of Compulsory Convertible Preference Shares in Rivpe Technology Private Limited",
+    "doc_id": "106662464",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106668180",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106680949",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106683132",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Empanelment with Canara Bank'.",
+    "doc_id": "106683468",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Pursuant to regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you, the Board of Directors of Zaggle Prepaid Ocean Services Limited (Company) at its meeting held today i.e. July 21, 2026, has, inter alia, approved the investment of upto Rs. 7.97 Crores, in one or more tranches, in Unobanc Private Limite",
+    "doc_id": "106704767",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Intimation of Details of the Key Managerial Personnel of the Company under Regulation 30(5) of the SEBI(LODR) Regulations, 2015",
+    "doc_id": "106704784",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — intimation of Investment in Unobanc Private Limited",
+    "doc_id": "106704790",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Zaggle Prepaid Ocean Services Limited has informed the Exchange that the Company has been recognized as one of the \"World's Top FinTech Companies 2026\" in the category of Enterprise Fintech by CNBC and Statista.",
+    "doc_id": "106707735",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — the Intimation of investment in Unobanc Private Limited",
+    "doc_id": "106707864",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106711879",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Bagging/Receiving of orders/contracts — Zaggle Prepaid Ocean Services Limited has informed that in furtherance to our announcement vide letter No. ZAGGLE/26-27/46 dated June 30, 2026, we have informed that Zaggle Prepaid Ocean Services Limited (Zaggle) has entered into an Agreement dated June 29, 2026 (Original Agreement) with APAC Financial Services Private Limited.In continuation to the above, we would like to inform you that the Zagg",
+    "doc_id": "106732917",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Intimation for Grant of Options under Zaggle Employee Stock Option Scheme 2022",
+    "doc_id": "106743970",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Zaggle Prepaid Ocean Services Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106744584",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Press Release on performance of the Company for the quarter ended on June 30, 2026\".",
+    "doc_id": "106744637",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106745179",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Monitoring Agency Report for the quarter ended June 30, 2026",
+    "doc_id": "106745504",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "General Updates — Update to the disclosure made on May 24, 2024",
+    "doc_id": "106746294",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — newspaper publication",
+    "doc_id": "106761458",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year 2025-26",
+    "doc_id": "106773914",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Newspaper Publication",
+    "doc_id": "106774859",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — Update to the disclosure made on March 26, 2026",
+    "doc_id": "106776877",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106784360",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Re-Appointment of Statutory Auditor of the Company",
+    "doc_id": "106801326",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Re-designation of Mr. Arun Vijaykumar Gupta from Non-Executive Independent Director to Non-Executive Non-Independent Director of the Company",
+    "doc_id": "106801343",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 06, 2026.",
+    "doc_id": "106808282",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Incorporation of a wholly owned subsidiary",
+    "doc_id": "106808290",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Intimation of receipt of awards",
+    "doc_id": "106812463",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — Incorporation of a wholly owned subsidiary",
+    "doc_id": "106824788",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106832232",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — intimation of receipt of Awards",
+    "doc_id": "106838225",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Bagging/Receiving of orders/contracts — Zaggle Prepaid Ocean Services Limited has informed the Exchange that the Company has entered into an Amendment Agreement to the Original Agreement with Siemens Limited",
+    "doc_id": "106849595",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026 for change in Key Managerial Personnel",
+    "doc_id": "106851261",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Management — change in Key Managerial Personnel",
+    "doc_id": "106851319",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106851354",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Zaggle Prepaid Ocean Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858953",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Zaggle Prepaid Ocean Services Limited - Quarter & Half yearly performance highlights\".",
+    "doc_id": "106859011",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Monitoring Agency Report for the quarter ended September 30, 2026",
+    "doc_id": "106859503",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — correction of Nomenclature of a line item of Consolidated Financial Results of Zaggle Prepaid Ocean Services Limited (the Company) for the quarter and half-year ended September 30, 2026",
+    "doc_id": "106860859",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106871635",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106872607",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106874152",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — Change in the corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent of the Company, with effect from December 01, 2026",
+    "doc_id": "106876008",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Zaggle sells spend-management software to Indian companies, with payment instruments built in: corporate credit cards, prepaid cards, QR/UPI payments and gift vouchers, issued with 19 partner banks. Its three platforms are Save (employee expenses, tax-benefit wallets and travel), Zoyer (vendor payments, procure-to-pay and branch expenses) and Propel (channel-partner and employee rewards). It serves 4,200+ corporates and about 4 million users. In Q2 FY27, consolidated revenue of about ₹580 crore split into Propel Points (voucher redemptions, booked gross) ₹369 crore (about 64%), program fees (interchange and network incentives) ₹195 crore (about 34%) and SaaS fees ₹16 crore (under 3%). Adjusted EBITDA margin was about 7.7%, and management now guides to around 7–8% for FY27.",
+  "new": [
+   {
+    "name": "GreenEdge (golf privileges and NPCI/RuPay rewards)",
+    "kind": "acquisition",
+    "what": "Zaggle bought 100% of GreenEdge, which runs golf privilege programs for banks and networks such as ICICI and Amex, and the reward program for NPCI. It sits inside the Propel rewards line. It is already the largest new contributor to consolidated revenue: Q1 FY27 revenue of about ₹44 crore and Q2 FY27 revenue of about ₹58 crore, against about ₹580 crore of group sales.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquisition completed in December 2025; Zaggle had worked with the business before that.",
+    "numbers": {
+     "revenue_cr": 57.8,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 10,
+     "growth_pct": 160,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45,
+     "target": "stand-alone revenue growth from GreenEdge to range anywhere between 40% to 50% (FY27)",
+     "market": null
+    },
+    "numbers_note": "Revenue is ₹577.7 Mn per P2. The 160% growth is Q1 FY27 against Q1 FY26 (₹17 crore to ₹44 crore). The ₹45 crore is the acquisition consideration of ₹20 crore plus a ₹25 crore investment, per P2. The share is about 10% of Q2 sales, and H1 FY27 revenue of about ₹102 crore is about 10% of H1 consolidated revenue of ₹1,003 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "GreenEdge is already about 10% of consolidated sales (₹57.8 crore of ₹580 crore in Q2). It is guided to grow 40–50% in FY27, faster than the group's guided 40%.",
+    "earnings_effect": "It is a low-margin business. Q2 EBITDA of about ₹2.6 crore on ₹58 crore of revenue is roughly 4.5%, and EBITDA fell sequentially from ₹4.3 crore in Q1. Management says margins need not rise as revenue grows, and it is spending on security.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The revenues grew significantly to around INR58 crores. EBITDA stood at about INR2.6 crores in Q2 FY27, and PAT was around the same number."
+     },
+     {
+      "doc": "T3",
+      "quote": "In '27, we project stand-alone revenue growth from GreenEdge to range anywhere between 40% to 50%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Revenues grew significantly at around 160% from INR17 crores to around INR44 crores in Q1 FY27."
+     }
+    ],
+    "watch": "Revenue is concentrated in a few bank and NPCI programs and is booked gross at thin margins, so it adds sales far faster than profit, and P2 shows negative operating cash flow of ₹6.1 crore."
+   },
+   {
+    "name": "Zagg.Money (Rivpe) – retail co-branded credit cards and UPI app",
+    "kind": "business_line",
+    "what": "Zaggle bought Rivpe (rebranded Zagg.Money), its first consumer business. It runs co-branded retail credit cards with Yes Bank, AU Small Finance Bank and Punjab National Bank, plus a UPI third-party app. It sells to the salaried employees of Zaggle's corporate clients, and the bank carries all credit risk. Card acquisition reached an annualized run rate of about 84,000 cards, and the app handles over 3 million UPI transactions a month.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquisition completed in March 2026 (100% of CCPS in June 2026); the AU retail co-brand was announced in November 2025.",
+    "numbers": {
+     "revenue_cr": 2.99,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 0.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 72,
+     "target": "5-year goal ... of INR500 crores revenue and a INR65 crores EBITDA milestone",
+     "market": null
+    },
+    "numbers_note": "Revenue of ₹29.9 Mn and Adj. EBITDA of –₹27.8 Mn are from P2. The ₹72 crore is ₹22 crore acquisition plus ₹50 crore investment, per P2. In T4 management said it had earmarked more than ₹100 crore of primary capital. The November 2025 call gave the target as ₹500–600 crore of revenue and ₹50–60 crore of EBITDA in year four or five.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's target is about ₹500 crore of annual revenue in year four or five, which is about 23% of today's ₹2,147 crore of sales. The current run rate is about ₹12 crore a year (under 1%), so three years out the target path supports at most a mid-to-high single-digit share. This band is not a stated figure.",
+    "earnings_effect": "Loss-making in an investment phase: Q2 Adj. EBITDA was –₹2.8 crore and PAT –₹3.0 crore, after a ₹2.5 crore loss in Q1. Management expects burn for the next few quarters. A UPI merchant discount rate (MDR) is the hoped-for profit lever.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "with an estimated INR 500 crore to INR 600 crore of revenue and EBITDA of about INR 50 crore to INR 60 crore over the next four to five years, this will be a completely new line of business"
+     },
+     {
+      "doc": "T3",
+      "quote": "our 5-year goal, which we have also said multiple times of INR500 crores revenue and a INR65 crores EBITDA milestone."
+     },
+     {
+      "doc": "T1",
+      "quote": "because today we are doing huge volumes of transactions, over 3 million transactions a month, and those are all going to generate some amount of revenue going forward."
+     }
+    ],
+    "watch": "Revenue is still tiny against a ₹500 crore target, the unit is burning cash (–₹4.6 crore of operating cash flow in H1), and much of the hoped-for UPI income depends on an MDR the government has not yet set."
+   },
+   {
+    "name": "Dice AI spend-management assets (SaaS)",
+    "kind": "acquisition",
+    "what": "Zaggle bought Dice's spend-management software, intellectual property and customer contracts, and took on about 100 AI professionals. The deal was restructured from a share purchase to an asset purchase for about ₹68 crore, down from an initial ₹123 crore valuation. By Q2 FY27, 65–70% of contracts had been transferred to Zaggle (novated), bringing customers such as Hindalco, Trident, IDFC First Bank and HDB Financial. Management says Dice is accelerating its AI roadmap across Save and Zoyer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Agreements signed on May 13, 2026; revenue began from Q2 FY27 (July 1, 2026).",
+    "numbers": {
+     "revenue_cr": 14,
+     "revenue_period": "Dice's revenue in the year before acquisition (T1); T2 said about ₹12 crore",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 67.9,
+     "target": "anywhere between INR15 crores to INR16 crores this year",
+     "market": null
+    },
+    "numbers_note": "The ₹67.9 crore is the asset-purchase consideration excluding taxes (F059). Dice's prior-year revenue was given as about ₹12 crore in T2 and about ₹14 crore in T1. Group SaaS revenue was ₹16 crore in Q2 FY27, of which only 'a small part' came from Dice.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Stated Dice revenue of ₹14–16 crore a year against ₹2,147 crore of group sales is under 1%. Even with growth and cross-sold payments it is unlikely to exceed 2% from the stated figures.",
+    "earnings_effect": "Gross margin is stated at 90% or more, but the full cost of about 100 employees now sits on the P&L. In Q1 about ₹3 crore of cost came with no revenue, and Dice was loss-making in FY25. The acquisition helped push group EBITDA margin down from about 10% to about 7–8%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, about INR16 crores that we have, a small part of it is coming from Dice contracts."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we expect that at least we are able to achieve anywhere between INR15 crores to INR16 crores this year, okay?"
+     },
+     {
+      "doc": "T1",
+      "quote": "Last year, their overall steady revenues was about INR14-odd crores."
+     }
+    ],
+    "watch": "30–35% of contracts were still to be novated, revenue lags novation, and the payroll cost already exceeds the stated revenue run rate."
+   },
+   {
+    "name": "Agentic AI accounts-payable and procure-to-pay deployments (Zoyer)",
+    "kind": "technology",
+    "what": "Zaggle has gone live with a full-stack accounts-payable platform that embeds seven AI agents. They handle invoice capture, fraud and duplicate checks, PO/GRN matching and TDS compliance, at a large metals and minerals client. Similar deployments are under way at a textile conglomerate and a large EPC company. This moves Zaggle toward larger, more complex enterprise contracts that management says carry higher contract values.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Phase one went live at the metals and minerals client in Q2 FY27; the work was described in the Q1 FY27 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is given for these deployments. All SaaS fees were ₹16 crore in Q2 FY27, under 3% of sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no contract values. SaaS as a whole is about 2–3% of sales (₹16 crore of ₹580 crore in Q2), and the stated benefit is partly the cross-sale of payments, which would show up in program fees.",
+    "earnings_effect": "Management says solving complex problems leads to higher contract values and margins, and that AI has cut people costs by 10–15%. However, AI and technology costs are now being expensed rather than capitalized, which lowers reported margins today.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As part of the deployment, we have embedded seven specialized AI agents within the accounts payable workflow."
+     },
+     {
+      "doc": "T1",
+      "quote": "including approximately 60% touchless processing of invoices with zero human intervention"
+     },
+     {
+      "doc": "T3",
+      "quote": "As you can see, our SaaS platform contributes to around 2.2% of our overall revenue."
+     }
+    ],
+    "watch": "The results are expected targets at a few named clients, and there is no evidence yet that the deployments are lifting SaaS or program-fee revenue."
+   },
+   {
+    "name": "Fleet program and HPCL Driver Track Plus tie-up",
+    "kind": "customer_class",
+    "what": "Zaggle offers fuel and fleet spend management to city-gas distributors, including Adani Total Gas, IRM Energy and AGP, where it says it leads the market. In June 2026 it signed its first oil marketing company: a 5-year aggregator agreement with HPCL's Driver Track Plus fleet card, under which HPCL-funded loyalty points go to Zaggle's corporate, fleet and retail users. Daimler India also contracted Zatix and corporate credit cards for its fleet partners.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "City-gas contracts from 2025; the HPCL agreement was signed on June 30, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure is an annualized fleet spend rate of about ₹100 crore (Q1 FY27). This is transaction value, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls fleet revenue 'fairly small' and gives only a ₹100 crore annualized transaction value. It gives no take rate or revenue for the HPCL program.",
+    "earnings_effect": "Management says the HPCL deal includes incentives for driving spend, so 'Zaggle also get bottom line benefit'. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We signed a 5-year agreement with HPCL as an aggregator for their flagship Driver Track Plus, DT Plus program to facilitate purchase of petroleum products and enable additional discounts and benefits to the entire corporate and retail base of Zaggle."
+     },
+     {
+      "doc": "T2",
+      "quote": "which has reached an annualized spend rate of INR100 crores as of today."
+     },
+     {
+      "doc": "T5",
+      "quote": "Even currently, the revenue from fleet as of now is fairly small."
+     }
+    ],
+    "watch": "The HPCL program had no stated go-live or monetization date, and management has repeatedly declined to size fleet revenue."
+   },
+   {
+    "name": "International expansion – Zaggle Holding Limited, Abu Dhabi (ADGM)",
+    "kind": "geography",
+    "what": "Zaggle incorporated a wholly owned subsidiary in the Abu Dhabi Global Market in October 2026, as its base for the Middle East. It plans to enter with Save, Zoyer and Propel, using customer relationships inherited from Dice. A US launch has been pushed to around financial year-end, and a GIFT City subsidiary was approved in February 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary incorporated on October 22, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no revenue, investment or target for the UAE or US. They mention only 'early customer and partner conversations'.",
+    "earnings_effect": "Management says initial investment will be needed but that these markets eventually generate much higher margins.",
+    "evidence": [
+     {
+      "doc": "F101",
+      "quote": "Zaggle Holding Limited has been incorporated as a wholly owned subsidiary of Zaggle Prepaid Ocean Services Limited (Company) in the Abu Dhabi Global Market (ADGM), Abu Dhabi, United Arab Emirates."
+     },
+     {
+      "doc": "T1",
+      "quote": "While remaining mindful of regional volatility, we are seeing great traction in early customer and partner conversations."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are on track to kick start our U.S. operations by financial year-end."
+     }
+    ],
+    "watch": "There are no customers or revenue yet, and management itself cites regional war and volatility as having delayed the plans."
+   },
+   {
+    "name": "Cross-border payments and forex (Unobanc stake, ZIP, WSFX)",
+    "kind": "partnership",
+    "what": "Zaggle took a 19.9% stake in Unobanc (moneyHOP), which holds an RBI Authorised Dealer Category-II licence, to add forex cards, cross-border payments and remittances to Save and Zoyer. It also signed a tripartite deal in which WSFX acts as authorised dealer for Zaggle's expense-management customer Yokohama.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Unobanc investment in July 2026; Yokohama/WSFX agreement in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7.96,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹7.96 crore is the investment for the 19.9% stake (F082).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target. It is a minority stake plus single-customer arrangements.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F082",
+      "quote": "Consequently, the Company holds 19.9% equity stake in Unobanc Private Limited."
+     },
+     {
+      "doc": "T2",
+      "quote": "The investment strategically aligns with our Save and Zoyer products to further enable forex cards, cross-border payments and remittances for our corporate and retail base in the future."
+     }
+    ],
+    "watch": "This is a minority stake with only a stated future intent to enable forex products, and no revenue has been reported."
+   },
+   {
+    "name": "Smart Employee Purchase Program (device leasing)",
+    "kind": "product",
+    "what": "Zaggle arranges leasing of mobile phones for clients' employees through leasing partners such as Tata Capital and Jio Credit. It earns commissions and uses none of its own working capital. Contracts were signed with Cubastion, Forever New, Hexalog and Aye Finance.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in 2025 per the Investor Day timeline; contracts signed in January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given.",
+    "earnings_effect": "Management calls it highly profitable, with 'fairly thick' commissions and no working capital.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "It's a highly profitable program for us."
+     },
+     {
+      "doc": "T4",
+      "quote": "we have 0 working capital that gets deployed in this solution whatsoever."
+     }
+    ],
+    "watch": "It has not been mentioned in the last three calls, so its scale is unknown."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-25",
+    "what": "Zaggle Save employee expense and benefits platform, 5 years; fee depends on active users",
+    "customer": "Infosys Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F112",
+    "quote": "Zaggle shall provide Zaggle Save (Employee expense management and benefits) to Infosys Limited"
+   },
+   {
+    "date": "2026-11-30",
+    "what": "Zatix virtual card platform for ICICI Bank's corporate customers, 5 years",
+    "customer": "ICICI Bank Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F114",
+    "quote": "Zaggle shall provide its Zaggle Zatix Virtual Card Platform to corporate customers of ICICI Bank for availing commercial card services"
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Aggregator for HPCL's Driver Track Plus fleet card program, 5 years",
+    "customer": "Hindustan Petroleum Corporation Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F076",
+    "quote": "Zaggle has partnered with HPCL for their Flagship Fleet programme - Driver Track Plus to provide Loyalty reward points funded by HPCL for the purchase of Petroleum Products"
+   },
+   {
+    "date": "2026-06-19",
+    "what": "Co-branding partner for a retail credit card, 5 years",
+    "customer": "Punjab National Bank",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F074",
+    "quote": "Zaggle would be the cobranding Partner with objective to drive acquisition, marketing and promotion of the Cobranded Retail Credit Card Product."
+   },
+   {
+    "date": "2026-07-27",
+    "what": "Zatix and corporate credit card program for fleet partners, 3 years",
+    "customer": "Daimler India Commercial Vehicles",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F083",
+    "quote": "Zaggle shall provide Zaggle Zatix & Corporate Credit Card Program to DICV for their Fleet partners"
+   },
+   {
+    "date": "2026-06-10",
+    "what": "Zaggle Save platform, 5 years",
+    "customer": "Crompton Greaves Consumer Electricals Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F072",
+    "quote": "Zaggle shall provide Zaggle Save (Employee expense management & benefits) to Crompton Greaves Consumer Electricals Limited"
+   },
+   {
+    "date": "2026-11-27",
+    "what": "Expense management with WSFX as forex authorised dealer",
+    "customer": "Yokohama Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F113",
+    "quote": "Zaggle shall provide Expense Management System (EMS), while WSFX shall act as the Authorised Dealer for forex services, to the Customer"
+   },
+   {
+    "date": "2026-04-17",
+    "what": "Zaggle Save platform, 3 years",
+    "customer": "The Federal Bank Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F055",
+    "quote": "Zaggle shall provide Zaggle Save (Employee expense management & benefits) to The Federal Bank Limited"
+   },
+   {
+    "date": "2026-09-18",
+    "what": "Zaggle Zoyer platform",
+    "customer": "Bandhan AMC Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F095",
+    "quote": "Zaggle shall provide Zaggle Zoyer platform to Bandhan AMC Limited"
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Empanelment as a fintech with Canara Bank, 2 years",
+    "customer": "Canara Bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F077",
+    "quote": "has been empanelled by Canara Bank through Expression of Interest (EOI) for empanelment of Fintech Companies."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-13",
+    "kind": "acquisition",
+    "with": "Dice Enterprises Private Limited",
+    "what": "Asset purchase of Dice's software, intellectual property and contracts, with transfer of about 100 employees",
+    "opens": "AI-led travel-and-expense and procure-to-pay software, new enterprise customers, and contacts in the Middle East",
+    "value_cr": 67.9,
+    "doc": "F059",
+    "quote": "for a consideration of approx Rs. 67.9 Crores plus taxes, if applicable."
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Rivpe Technology Private Limited (Zagg.Money)",
+    "what": "100% acquisition plus a ₹50 crore rights investment",
+    "opens": "Consumer co-branded credit cards and a UPI third-party app",
+    "value_cr": 72,
+    "doc": "F045",
+    "quote": "Zaggle Prepaid Ocean Services Limited (Company) has acquired 100% equity stake i.e. 67,813 Equity shares of Face Value of Rs. 10 each, in Rivpe Technology Private Limited (RTPL)."
+   },
+   {
+    "date": "2025-12",
+    "kind": "acquisition",
+    "with": "GreenEdge Enterprises",
+    "what": "100% acquisition (₹20 crore) plus a ₹25 crore investment",
+    "opens": "Golf privilege programs and the NPCI/RuPay reward program for Propel",
+    "value_cr": 45,
+    "doc": "P2",
+    "quote": "Loyalty Experiences and Rewards focused on golf based corporate engagement"
+   },
+   {
+    "date": "2026-07-23",
+    "kind": "acquisition",
+    "with": "Unobanc Private Limited (moneyHOP)",
+    "what": "19.9% equity stake",
+    "opens": "Forex cards, cross-border payments and remittances through an AD Category-II licence holder",
+    "value_cr": 7.96,
+    "doc": "F082",
+    "quote": "Consequently, the Company holds 19.9% equity stake in Unobanc Private Limited."
+   },
+   {
+    "date": "2025-12-31",
+    "kind": "partnership",
+    "with": "Visa Worldwide",
+    "what": "7-year growth agreement for co-branded domestic prepaid cards",
+    "opens": "Spend-linked network incentives that feed program fees",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have signed a 7-year agreement with Visa for co-branded domestic prepaid cards, which offer spend-linked incentives."
+   },
+   {
+    "date": "2025-12-09",
+    "kind": "partnership",
+    "with": "Mastercard Asia/Pacific",
+    "what": "5-year agreement for credit cards",
+    "opens": "Spend-linked incentives and referral bonuses",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we have also signed a 5-year contract with Mastercard for credit cards offering spend-linked incentives along with referral bonuses."
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "partnership",
+    "with": "Hindustan Petroleum Corporation",
+    "what": "Aggregator for the Driver Track Plus fleet card",
+    "opens": "Zaggle's first oil marketing company in fleet",
+    "value_cr": null,
+    "doc": "F076",
+    "quote": "Zaggle has partnered with HPCL for their Flagship Fleet programme - Driver Track Plus to provide Loyalty reward points funded by HPCL for the purchase of Petroleum Products"
+   },
+   {
+    "date": "2026-06-19",
+    "kind": "partnership",
+    "with": "Punjab National Bank",
+    "what": "Co-branded retail credit card",
+    "opens": "A third bank partner for the consumer card business",
+    "value_cr": null,
+    "doc": "F074",
+    "quote": "Zaggle would be the cobranding Partner with objective to drive acquisition, marketing and promotion of the Cobranded Retail Credit Card Product."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "partnership",
+    "with": "WSFX Global Pay",
+    "what": "Tripartite forex arrangement with customer Yokohama",
+    "opens": "Forex services bundled with expense management",
+    "value_cr": null,
+    "doc": "F113",
+    "quote": "Zaggle shall provide Expense Management System (EMS), while WSFX shall act as the Authorised Dealer for forex services, to the Customer"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "New income-tax rules extend meal, gift and other allowances to the new tax regime and raise the limits (meal 4x, gift 3x), sharply increasing loads on Zaggle Save cards",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "It is a 6x growth in terms of the loads."
+   },
+   {
+    "condition": "A proposed merchant discount rate on high-value merchant UPI transactions would let Zagg.Money and associate 86400 earn on UPI volumes, but the timing and rate are unknown",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "When will it get implemented? Of course, sir, that's dependent on the government."
+   },
+   {
+    "condition": "AI agents are replacing coded software workflows; management says this speeds its product delivery and cuts its costs",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "generating an approximately 10% to 15% gain in people cost efficiency."
+   },
+   {
+    "condition": "Card acceptance is shrinking while UPI QR acceptance grows, which favours Zaggle's Scan & Pay branch-expense product",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "card machines fell from 1.21 crore to 1.04 crore in the year to September 2026 and Bharat QR codes fell 12%, while Scan & Pay QR codes grew 15% (RBI)."
+   },
+   {
+    "condition": "War and volatility in the Middle East have delayed the UAE entry and pushed back the US launch",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "we remain mindful of the regional volatility which is there and this war, which is taking a little bit more time to subside."
+   }
+  ],
+  "summary": "Most of what is new at Zaggle has come through acquisitions in the last year. GreenEdge (golf and NPCI rewards) is already about 10% of consolidated sales (₹58 crore in Q2 FY27) and is guided to grow 40–50%, but at an EBITDA margin of only about 4–5%. Zagg.Money takes Zaggle into consumer co-branded credit cards and UPI. Management targets about ₹500 crore of revenue in four to five years, close to a quarter of today's ₹2,147 crore of sales, but Q2 revenue was only ₹3 crore and it lost ₹2.8 crore at EBITDA. The Dice asset purchase (₹68 crore) adds AI spend-management software worth about ₹14–16 crore a year, under 1% of sales, and its payroll cost arrived before its revenue. Fleet (including the first oil-company deal, with HPCL), agentic-AI accounts-payable deployments, forex/cross-border and the Abu Dhabi subsidiary are all early, and the documents give no revenue for them. Together these moves have pulled the consolidated adjusted EBITDA margin down from about 10% to about 7.7%. The November 2025 guidance of 10–11% is now replaced by 'around 7%, 8%' for FY27, while operating cash flow turned positive in Q2. What is unproven is whether Zagg.Money and the AI/SaaS investments can scale into profit, and whether the UPI merchant discount rate and the overseas entries actually happen.",
+  "nothing_new_because": null
+ }
+}

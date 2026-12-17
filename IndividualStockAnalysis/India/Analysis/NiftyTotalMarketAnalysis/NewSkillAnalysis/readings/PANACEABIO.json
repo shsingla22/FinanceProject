@@ -1,0 +1,959 @@
+{
+ "symbol": "PANACEABIO",
+ "stamp": "833efb10442e9e5b13cc4514e84730aa",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:35:37",
+ "usage": {
+  "input": 103648,
+  "output": 18012,
+  "seconds": 137
+ },
+ "cost_usd": 0.774832,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 722.0,
+   "sales_prev_ttm_cr": 604.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 190.0,
+   "sales_growth_latest_quarter": 0.34751773049645385,
+   "opm_pct": 8.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1126
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106437348",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — change in Senior Management Personnel in the Company s material wholly owned subsidiary viz. Panacea Biotec Pharma Limited ( PBPL",
+    "doc_id": "106442375",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on November 14, 2025.",
+    "doc_id": "106444669",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Panacea Biotec Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444708",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Resignation — Resignation of Mr. Devender Gupta as Chief Financial Officer of the company w.e.f. December 15, 2025.",
+    "doc_id": "106455096",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106455097",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Details of Shares dematerialized during November 2025'.",
+    "doc_id": "106460967",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Appointment — Appointment of Mr. Vinod Goel as Chief Financial Officer of the company w.e.f. December 16, 2025.",
+    "doc_id": "106468591",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Cessation — Cessation of Mr. Vinod Goel as Company Secretary & Compliance Officer of the company w.e.f. December 15, 2025.",
+    "doc_id": "106468592",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Appointment — Appointment of Mr. Ankit Jain as Company Secretary & Compliance Officer of the company w.e.f. December 16, 2025.",
+    "doc_id": "106468593",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — Panacea Biotec Limited has informed the Exchange that the Board of directors in its meeting held on 15.12.2025, considered and adopted the revised Policy for determining Materiality of Events / Information and also authorised few persons as KMP for the purpose of determining materiality of an event or information & making disclosures to the stock exchange(s)'.'.",
+    "doc_id": "106468614",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106476728",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106478951",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — Details of Shares dematerialized during December 2025.",
+    "doc_id": "106490414",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106490681",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Outcome of Inspection by National Centre for Public Health and Pharmacy, Hungary at manufacturing facility of material subsidiary, Panacea Biotec Pharma Limited at Baddi, Himachal Pradesh'.",
+    "doc_id": "106521545",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Details of Shares dematerialized during January 2026'.",
+    "doc_id": "106523596",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Panacea Biotec Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530715",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530720",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106548003",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Details of Shares dematerialized during February 2026'.",
+    "doc_id": "106551365",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106551616",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106554056",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106554811",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106571955",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Resignation — Resignation of Mr CA Rajesh Jain as Non- Executive Independent Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106574434",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106576123",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Cessation — Cessation of Mr Mukul Gupta (DIN: 00254597) as Non- Executive Independent Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576750",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106576753",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the receipt of rectified Assessment Order dated 06.04.2026 from the Deputy Commissioner of Income Tax. Under this order, the errors have been corrected, and the Company's tax liability for AY 2015-16 has been determined as Nil.",
+    "doc_id": "106581775",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the receipt of rectified Assessment Order dated 06.04.2026 from the Deputy Commissioner of Income Tax. Under this order, the errors have been corrected, and the Company's tax liability for AY 2016-17 has been determined as Nil.",
+    "doc_id": "106581785",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Details of Shares dematerialized during March 2026 under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018'.",
+    "doc_id": "106581815",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106586621",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Central Medical Services Society, Ministry of Health and Family Welfare, Government of India ( CMSS ) for supply of Diphtheria and Tetanus Vaccine (Absorbed) for Adults and Adolescents IP ( Td Vaccine ) in several tranches to CMSS for the value aggregating to INR 20.79 Crore.",
+    "doc_id": "106587498",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106605167",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Disruption of Operations — a fire incident occurred on Thursday, April 30, 2026, at around 12:23 P.M. due to short circuit at the Oncology Quality Control Laboratory of the Company s wholly owned subsidiary, Panacea Biotec Pharma Limited ( PBPL ) at Baddi, Himachal Pradesh.",
+    "doc_id": "106605998",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Details of Shares dematerialized during April 2026 under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018'.",
+    "doc_id": "106612403",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — change in directors in the Company's material wholly owned subsidiary, Panacea Biotec Pharma Limited",
+    "doc_id": "106647221",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Panacea Biotec Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106650130",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106650134",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Details of Shares dematerialized during May 2026 under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018'.",
+    "doc_id": "106656117",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Press Release — a press release dated Jun 08, 2026, titled \"Launch of the DENSTAR project: advancing the licensure of a tetravalent liveattenuateddengue vaccine (DengiAll®) in sub-Saharan Africa and to facilitate its global access\".",
+    "doc_id": "106657707",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106689683",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Details of Shares dematerialized during June 2026'.",
+    "doc_id": "106690117",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106700120",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106709116",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106725613",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Details of Shares dematerialized during July 2026'.",
+    "doc_id": "106725630",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Panacea Biotec Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742590",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Details of Shares dematerialized during August 2026'.",
+    "doc_id": "106773084",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates - Confirmation on letter being sent to the concerned shareholders providing the weblink for accessing the Annual Report for financial year 2025-26 and the Notice of the ensuing AGM, to be held on September 29, 2026, through Video Conferencing / Other Audio-Visual Means.",
+    "doc_id": "106773395",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates - Book closure for the purpose of AGM",
+    "doc_id": "106773469",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106780680",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106795965",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106800637",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Details of Shares dematerialized during September 2026'.",
+    "doc_id": "106809784",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Details of Shares dematerialized during October 2026'.",
+    "doc_id": "106850901",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Panacea Biotec Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861265",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Intimation regarding withdrawal of non-compliance report previously issued by National Centre for Public Health and Pharmacy, Hungary for manufacturing facility of the Company's wholly owned subsidiary, Panacea Biotec Pharma Limited at Baddi, Himachal Pradesh",
+    "doc_id": "106871566",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Details of Shares dematerialized during November 2026'.",
+    "doc_id": "106878837",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Panacea Biotec makes and sells vaccines and pharmaceutical, nutrition and baby-care products. Most of its vaccine sales go to institutional buyers: UNICEF, PAHO and the Government of India. In FY2025-26 consolidated revenue was ₹639.8 crore. Vaccines brought in ₹410.3 crore (about 64.6%), of which ₹277.2 crore was exports, mainly bivalent oral polio vaccine (Bi-OPV), the pentavalent Easyfive-TT and the hexavalent EasySix. Pharmaceuticals and nutrition, run mainly through the wholly owned subsidiary Panacea Biotec Pharma Ltd (PBPL), brought in ₹229.5 crore. Sales over the four quarters to September 2026 rose to ₹722 crore from ₹604 crore. The latest quarter was ₹190 crore (+34.8%) at an 8% operating margin, after an EBITDA loss of ₹4.7 crore in FY2025-26.",
+  "new": [
+   {
+    "name": "Hexavalent vaccine capacity expansion at Lalru",
+    "kind": "capacity",
+    "what": "The company is expanding drug-substance capacity at Lalru for whole-cell pertussis (wP) and diphtheria toxoid (DT) to 70 million doses a year. The aim is to supply hexavalent (EasySix) and other combination vaccines to UN agencies as countries move from separate pentavalent and polio shots to a single hexavalent shot. The new facility is built and technology transfer is done. Indian regulatory approval has been received for wP and applied for for DT, and the WHO prequalification application is targeted for the current year. The U.S. DFC has sanctioned a loan of up to US$20 million for the project.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Ongoing project; the facility expansion was reported complete in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "scaling up of manufacturing capacities for whole-cell pertussis (wP) and diphtheria toxoid (DT) to 70 million doses per annum",
+     "market": "Gavi scenarios: hexavalent demand from ~18 million doses in 2026 to 74-125 million doses in 2030 and 92-167 million doses by 2035"
+    },
+    "numbers_note": "The documents give no capex figure. The DFC loan of up to US$20 million is about ₹188 crore at the report's ₹93.99/US$, but it is financing, not stated capex. No price per dose is given, so the revenue from 70 million doses cannot be computed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity of 70 million doses a year is set against Gavi hexavalent demand of 74-125 million doses in 2030. Without a stated price or volume share, the revenue cannot be sized against ₹722 crore of sales.",
+    "earnings_effect": "Not stated. FY2025-26 depreciation was ₹33.1 crore and net fixed assets rose on this project.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the Company is currently executing a major capacity expansion project at the Lalru site for scaling up of manufacturing capacities for whole-cell pertussis (wP) and diphtheria toxoid (DT) to 70 million doses per annum."
+     },
+     {
+      "doc": "R1",
+      "quote": "The latest Gavi's 73 Supported Countries demand scenarios indicate that hexavalent demand may increase from ~18 million doses in 2026 to 74 - 125 million doses in 2030, depending upon the pace of transition."
+     }
+    ],
+    "watch": "DT approval, WHO prequalification, signing of the DFC loan and the pace of country transitions to hexavalent are all still pending."
+   },
+   {
+    "name": "DengiAll single-dose dengue vaccine",
+    "kind": "product",
+    "what": "DengiAll is a single-dose live-attenuated tetravalent dengue vaccine, described as India's first. Its Phase III trial with ICMR enrolled and dosed all 10,335 participants by December 2025, and participants are now in two-year follow-up. Separately, the EU-funded DENSTAR consortium launched in June 2026 to pursue licensure in sub-Saharan Africa. This would be a new disease area for the company.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Phase III initiated August 2024; enrolment completed December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The vaccine is expected to be launched in 2027-28 subject to successful completion of the clinical trial and receipt of necessary regulatory approvals.",
+     "market": null
+    },
+    "numbers_note": "The documents give no market size. DENSTAR has €11.1 million of EU funding, which is not company revenue. The January 2026 filing said 'by 2027', while the annual report says 2027-28, so the stated timing has slipped slightly.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No market size, price or volume is stated, and launch is guided for 2027-28, near the edge of a three-year window.",
+    "earnings_effect": "Not stated. It is in the investment and trial phase.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The vaccine is expected to be launched in 2027-28 subject to successful completion of the clinical trial and receipt of necessary regulatory approvals."
+     },
+     {
+      "doc": "F015",
+      "quote": "DengiAll® will be the first indigenous single-shot dengue vaccine in India and is expected to enter the markets by 2027."
+     },
+     {
+      "doc": "R1",
+      "quote": "DENSTAR project has received €11.1 million funding support from EU (EDCTP3 Program), and one of the objectives of the program is to support marketing authorization of DengiAll® in Africa for use in adults and children."
+     }
+    ],
+    "watch": "The trial's efficacy readout and regulatory approval are still to come, and launch timing has already moved from 2027 to 2027-28."
+   },
+   {
+    "name": "NuCoVac-11 pneumococcal conjugate vaccine",
+    "kind": "product",
+    "what": "NuCoVac-11 is an 11-valent pneumococcal conjugate vaccine. Its Phase II/III trial in India is complete and the report has been submitted to the drug regulator (DCGI). The company expects to launch it in the current financial year, subject to approval. It would add a pneumococcal vaccine to a portfolio built on polio and DTP-based combinations.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Last trial dose September 2025; report submitted to DCGI",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected to be launched in the current financial year subject to receipt of necessary regulatory approvals",
+     "market": "approximately ₹1,000 million (₹100 crore) annual pneumococcal vaccine market in India"
+    },
+    "numbers_note": "₹1,000 million = ₹100 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The whole Indian market the company names is ₹100 crore, about 14% of ₹722 crore of sales. A partial share of that market would be a few percent of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Subject to receipt of applicable regulatory approvals, NuCoVac®-11 is expected to compete in the approximately ₹1,000 million annual pneumococcal vaccine market in India."
+     },
+     {
+      "doc": "R1",
+      "quote": "The 'primary series' (3+0 schedule) Phase II/III study has been completed successfully and the report has been submitted to the DCGI."
+     }
+    ],
+    "watch": "Approval is pending, and the stated market is small and already served by other suppliers."
+   },
+   {
+    "name": "TedShot / Td vaccine for adults and adolescents",
+    "kind": "product",
+    "what": "TedShot is a tetanus-diphtheria (Td) vaccine for adults and adolescents. It has marketing authorisation in India and is being prepared for launch. The company has won a ₹20.79 crore government (CMSS) order for Td vaccine, with supplies running from September/October 2026 to November/December 2028. This takes the company beyond paediatric vaccines into the adolescent and adult segment.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "CMSS Letter of Award dated April 10, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 20.79,
+     "capex_cr": null,
+     "target": "We expect it to compete in the annual ₹250 million private market in India and the public market procurement.",
+     "market": "annual ₹250 million (₹25 crore) private market in India plus public procurement"
+    },
+    "numbers_note": "₹250 million = ₹25 crore. The CMSS order is spread over about two years.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹20.79 crore order over roughly two years is about ₹10 crore a year, or 1.4% of ₹722 crore. The whole ₹25 crore private market would be a further 3.5%.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "As per the LOA, the Company will supply Diphtheria and Tetanus Vaccine (Absorbed) for Adults and Adolescents IP (“Td Vaccine”) in several tranches to CMSS starting from September / October 2026 till November / December 2028 for the value aggregating to INR 20.79 Crore."
+     },
+     {
+      "doc": "R1",
+      "quote": "We expect it to compete in the annual ₹250 million private market in India and the public market procurement."
+     }
+    ],
+    "watch": "The private-market launch has not yet happened, and the market is small."
+   },
+   {
+    "name": "Consumer nutrition and baby-care brands (ChilRun, NikoMom skin care, Staart Prime, Power Gummies)",
+    "kind": "business_line",
+    "what": "PBPL is building a consumer healthcare business: ChilRun child nutrition (launched June 2023), NikoMom diapers and wipes, and, in FY2025-26, NikoMom baby skin care and Staart Prime infant formula. It sells through more than 30,000 chemists and e-commerce, including its own 7Nshop.com, and has a ~6 tons per day nutrition plant at Baddi. It also acquired the Power Gummies brand assets for gummy nutrition. These are consumer categories outside its core vaccines and generics.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "ChilRun June 2023; nutrition plant April 2023; skin care and infant formula launched in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Indian baby food and infant formula market over US$10 billion; Indian baby care products US$5.51-5.57 billion in 2026"
+    },
+    "numbers_note": "No separate revenue is given. Domestic pharma plus nutrition revenue was ₹85.37 crore in FY2025-26 (₹65.42 crore the year before), but the company attributes the rise mainly to contract manufacturing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or capacity-based sales figure for the consumer brands.",
+    "earnings_effect": "Not stated. Other expenses fell in FY2025-26, partly from reduced sales promotion.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Strategic expansion into Baby Care Products: The Company’s wholly owned subsidiary, Panacea Biotec Pharma Limited (“PBPL”) has launched India’s first 100% toxin-free and safe Baby Skin Care products (Baby Massage Oil, Baby Head to Toe Wash, Baby Daily Lotion and Diaper Rash Cream)"
+     },
+     {
+      "doc": "R1",
+      "quote": "Today, PBPL's brands are available at more than 30,000 chemists which are catered through 1800+ distributors."
+     },
+     {
+      "doc": "R1",
+      "quote": "The domestic revenues from pharmaceutical formulations and nutrition business increased to ₹853.70 million from ₹654.24 million during previous"
+     }
+    ],
+    "watch": "There is no disclosed revenue, and consumer brands in a crowded market need sustained promotion spending."
+   },
+   {
+    "name": "International private vaccine markets (17 registrations, AMRH route in Africa)",
+    "kind": "geography",
+    "what": "Beyond UN tenders, the company is registering its vaccines for private markets abroad. It is registered in 17 countries, including through the African Medicines Regulatory Harmonization route, which it says opens about 32 African countries, and registrations in another 17 countries are in progress. This is a new customer class abroad for a business that has sold mainly to institutions.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Ongoing; reported in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for international private sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "As part of its strategy to expand into the international private vaccine market, the Company has already registered its vaccines in 17 countries, including through the African Medicines Regulatory Harmonization (AMRH) initiative."
+     }
+    ],
+    "watch": "Registrations have not yet been shown to turn into meaningful sales."
+   },
+   {
+    "name": "PBPL regulated-market complex generics (PacliAll / Paclitaxel in EU and US) and new export markets",
+    "kind": "geography",
+    "what": "PBPL has filed marketing applications for PacliAll (protein-bound paclitaxel) in 11 EU countries and expects the first approval this year. It awaits US approval for paclitaxel and cyclosporine, and Apotex owes it US$2.5 million on final US approval of the paclitaxel product. It has also entered Algeria, Egypt, Libya, Oman, Qatar and South Africa, with launches due in 1-2 years. The Hungarian EU GMP non-compliance finding on the Baddi plant was withdrawn in November 2026, removing a barrier to EU supply. Pharma exports fell to ₹144.1 crore in FY2025-26 from ₹183.8 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "PacliAll EU filings and new ROW market entries reported in FY2025-26; EU GMP non-compliance withdrawn November 25, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expand its ROW markets footprint from ~40 operational countries to 54 over the next five years",
+     "market": null
+    },
+    "numbers_note": "The Apotex milestone of US$2.5 million is about ₹23.5 crore at ₹93.99/US$. The CMD letter cites ₹1,791 million of pharma exports, while the MD&A gives ₹1,441.48 million; the two figures in the documents differ.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given for EU or US launches, and existing pharma exports declined last year.",
+    "earnings_effect": "Not stated. In Canada and the US, Apotex takes a larger profit share on paclitaxel until set profit thresholds are reached.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Launch of Paclitaxel protein bound particles for injectable suspension, Cyclosporine and other products, which are currently under approval, in USA."
+     },
+     {
+      "doc": "R1",
+      "quote": "PBPL entered markets such as Algeria, Egypt, Libya, Oman, Qatar, and South Africa, with product launches scheduled in the next 1-2 years."
+     },
+     {
+      "doc": "F059",
+      "quote": "the Company’s wholly owned subsidiary, Panacea Biotec Pharma Limited has received an email dated 25 November 2026 from National Centre for Public Health and Pharmacy, Hungary, (“NCPHP”) regarding withdrawal of noncompliance report previously issued by NCPHP, following the re-inspection conducted at Baddi, Himachal Pradesh, India (“Baddi Facility”) from 7 to 11 September 2026."
+     }
+    ],
+    "watch": "The oncology facility remains under a USFDA warning letter, which may delay US approvals."
+   },
+   {
+    "name": "Pandemic-preparedness vaccines (beta-coronavirus with CEPI, VaxiPox mpox)",
+    "kind": "technology",
+    "what": "With the government institute BRIC-THSTI, the company is developing two candidates. One is a broadly protective beta-coronavirus nanoparticle vaccine, co-funded by CEPI with US$12.5 million and moving toward Phase I. The other is a multi-epitope mpox vaccine, VaxiPox. Both are early-stage and grant-supported.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Phase I for the beta-coronavirus candidate planned for the second half of the current financial year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "global mpox vaccine market ~US$114.06 million in 2025-26, projected ~US$372.85 million by 2035"
+    },
+    "numbers_note": "CEPI's US$12.5 million is grant co-funding, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Both candidates are pre-clinical or entering Phase I, so no meaningful revenue is plausible within three years.",
+    "earnings_effect": "Not stated. The work is grant-supported R&D.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The program is cofunded by The Coalition for Epidemic Preparedness Innovations (CEPI) (US$12.5 million) and is advancing towards Phase I human safety studies."
+     }
+    ],
+    "watch": "These are early-stage programmes with high failure risk."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-10-03",
+    "what": "UNICEF long-term agreement award for bivalent oral polio vaccine (bOPV) for Q2 CY2026 and CY2027",
+    "customer": "UNICEF",
+    "value_cr": 315,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "bOPV worth ~₹3,150 million for period of Q2 CY2026 and CY2027"
+   },
+   {
+    "date": null,
+    "what": "Government of India acceptance of the company's bOPV tender offer, supplied over 90-480 days",
+    "customer": "Central Medical Services Society, Government of India",
+    "value_cr": 127.2,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "the Central Medical Services Society, Ministry of Health and Family Welfare, Government of India (“CMSS”) has accepted the Company’s offer for supply of bOPV worth ~₹1,272 million in several tranches over a period of 90 - 480 days, against the tender issued by it in this regard."
+   },
+   {
+    "date": "2025-12-24",
+    "what": "Amended UNICEF Easyfive-TT award: +₹23 crore for 2026, +₹24 crore for 2027, plus an additional ₹33 crore award for 2027 (about ₹80 crore in total)",
+    "customer": "UNICEF",
+    "value_cr": 80,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "an additional Award for supply of Easyfive-TT® worth ~US$ 3.68 million (~Rs.33 Crore) in the year 2027."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "UNICEF award for bOPV supply in CY2028",
+    "customer": "UNICEF",
+    "value_cr": 78.24,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "in terms of the aforesaid Long-Term Agreement, the Company has received Letter of Award for supply of bOPV in 10 and 20 dose presentation worth ~US$ 8.205 million (~Rs.78.24 Crore) in Calendar Year 2028."
+   },
+   {
+    "date": null,
+    "what": "Additional UNICEF bOPV award for Q3 CY2025",
+    "customer": "UNICEF",
+    "value_cr": 44,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "the Company has received an additional award from United Nations Inernational Children's Emergency Fund (UNICEF) for supply of bOPV worth ~₹440 million in Q3 calendar year (CY) 2025."
+   },
+   {
+    "date": "2025-11-11",
+    "what": "PAHO long-term agreement award for Easyfive-TT for CY2026-27",
+    "customer": "Pan American Health Organization",
+    "value_cr": 41,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "The total award to the Company is for supply of Easyfive-TT Vaccine aggregating ~US$ 4.75 million (~Rs.41 Crore) during Calendar Year 2026 and 2027."
+   },
+   {
+    "date": "2026-04-11",
+    "what": "CMSS award for Td vaccine for adults and adolescents, September 2026 to December 2028",
+    "customer": "Central Medical Services Society, Government of India",
+    "value_cr": 20.79,
+    "new_segment": true,
+    "doc": "F034",
+    "quote": "As per the LOA, the Company will supply Diphtheria and Tetanus Vaccine (Absorbed) for Adults and Adolescents IP (“Td Vaccine”) in several tranches to CMSS starting from September / October 2026 till November / December 2028 for the value aggregating to INR 20.79 Crore."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-08",
+    "kind": "partnership",
+    "with": "DENSTAR consortium coordinated by Sclavo Vaccines Association (10 partners, EU EDCTP3-funded)",
+    "what": "A four-year project to advance licensure of DengiAll in sub-Saharan Africa",
+    "opens": "A path to dengue vaccine approval and sales in Africa and global use",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "Panacea Biotec is pleased to inform the launch of the DENSTAR project which will work to advance the licensure of the dengue vaccine DengiAll® in sub-Saharan Africa (sSA) and to facilitate its broader global use."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "CEPI and BRIC-THSTI",
+    "what": "Co-funded development of a broadly protective beta-coronavirus vaccine using the company's EmulsiPan adjuvant",
+    "opens": "Pandemic-preparedness vaccines funded by grants",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The program is cofunded by The Coalition for Epidemic Preparedness Innovations (CEPI) (US$12.5 million) and is advancing towards Phase I human safety studies."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "BRIC-THSTI",
+    "what": "Joint development of the VaxiPox multi-epitope mpox vaccine",
+    "opens": "An mpox vaccine",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company is also developing a multi-epitope recombinant mpox vaccine, VaxiPoxTM designed against highly conserved antigens across mpox clades, jointly with BRIC-THSTI."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Power Gummies brand (seller not named)",
+    "what": "PBPL acquired trademarks, formulations, know-how and digital assets of the Power Gummies brand",
+    "opens": "Gummy-based nutrition products",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "PBPL has acquired trademarks, copyrights, patents, designs, domain names, product formulations and technical know-how, customer database and digital marketing assets, etc. inter-alia, in relation to the brand name, Power Gummies."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gavi-supported countries are switching from separate pentavalent and polio shots to a single hexavalent vaccine, which could multiply hexavalent demand by 2030",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The latest Gavi's 73 Supported Countries demand scenarios indicate that hexavalent demand may increase from ~18 million doses in 2026 to 74 - 125 million doses in 2030, depending upon the pace of transition."
+   },
+   {
+    "condition": "The EU GMP non-compliance finding on PBPL's Baddi plant, which had halted non-vital EU supplies, was withdrawn after re-inspection",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F059",
+    "quote": "the Company’s wholly owned subsidiary, Panacea Biotec Pharma Limited has received an email dated 25 November 2026 from National Centre for Public Health and Pharmacy, Hungary, (“NCPHP”) regarding withdrawal of noncompliance report previously issued by NCPHP, following the re-inspection conducted at Baddi, Himachal Pradesh, India (“Baddi Facility”) from 7 to 11 September 2026."
+   },
+   {
+    "condition": "The USFDA warning letter on the oncology facility remains in place",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The above facility continues to be under the warning letter issued by the USFDA."
+   },
+   {
+    "condition": "Non-market, grant-funded supply by international organisations puts pressure on vaccine prices",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Non-market activities under taken by international organisations without competitive process may discourage private investments in development of vaccines"
+   },
+   {
+    "condition": "US reciprocal tariffs add uncertainty for Indian pharma exports",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Reciprocal tariﬀs introduced by the United States have added uncertainty to the outlook."
+   }
+  ],
+  "summary": "Most of the recent growth comes from established vaccines, mainly polio vaccine and Easyfive-TT, sold to UNICEF, PAHO and the Indian government. Over FY2026-28 the company has won about ₹700 crore of awards, the largest being ₹315 crore of UNICEF bOPV, which supports sales that reached ₹722 crore over the last four quarters. What is genuinely new is still mostly ahead. The largest new driver is the Lalru capacity expansion to 70 million doses a year for the hexavalent transition, which Gavi sees rising from about 18 million doses in 2026 to 74-125 million in 2030; it awaits diphtheria toxoid approval and WHO prequalification, and no price is given to size it. Two new vaccines are near market: NuCoVac-11, aimed at a ₹100 crore Indian market and so worth a few percent of sales at most, and the Td vaccine, which already has a ₹20.79 crore government order. DengiAll, a new disease area for the company, is guided for launch in 2027-28 with no market size stated. The consumer nutrition and baby-care brands, international private-market vaccine registrations and EU/US complex generics are launched or developing but have no disclosed revenue. On earnings, the documents state only that higher vaccine sales cut the EBITDA loss to ₹4.7 crore in FY2025-26, and the latest quarter showed an 8% operating margin. There is no earnings guidance for any new item, and approvals (DT, WHO prequalification, DengiAll, NuCoVac-11, USFDA) remain the key unproven steps.",
+  "nothing_new_because": null
+ }
+}

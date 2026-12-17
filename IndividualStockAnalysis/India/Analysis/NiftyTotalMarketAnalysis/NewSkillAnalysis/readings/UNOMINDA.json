@@ -1,0 +1,1361 @@
+{
+ "symbol": "UNOMINDA",
+ "stamp": "0c4425c7749ac807827c03b701424789",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:35:53",
+ "usage": {
+  "input": 144964,
+  "output": 20189,
+  "seconds": 154
+ },
+ "cost_usd": 0.983636,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 22566.0,
+   "sales_prev_ttm_cr": 18015.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6655.0,
+   "sales_growth_latest_quarter": 0.3824262567511425,
+   "opm_pct": 11.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 159
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855118",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734581",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734484",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636136",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528472",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846997",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723536",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Loss of share certificate by a shareholder'.",
+    "doc_id": "106437667",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Updates — 'One on one Investor Meet at CLSA Conference, Mumbai'",
+    "doc_id": "106446383",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Loss of share certificate by a shareholder'.",
+    "doc_id": "106449202",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — newspaper clippings",
+    "doc_id": "106452465",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2025.",
+    "doc_id": "106457893",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106457894",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Rescission/termination(s) — execution of Joint Venture Termination Agreement",
+    "doc_id": "106462390",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Acquisition — update of Acquisition",
+    "doc_id": "106462392",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Loss of share certificate by shareholder'.",
+    "doc_id": "106464275",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Loss of Share certificate by a shareholder'.",
+    "doc_id": "106465175",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Loss of share certificate by a shareholder'.",
+    "doc_id": "106467158",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Acquisition — completion of transaction",
+    "doc_id": "106468402",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Redemption of Commercial Papers'.",
+    "doc_id": "106469551",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Agreements — execution of restated Joint Venture Agreement",
+    "doc_id": "106475455",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Issuance of Commercial Paper'.",
+    "doc_id": "106476770",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed in respect of its Wholly Owned Subsidiary",
+    "doc_id": "106484173",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106485180",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106487807",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — ' Participation In Consumer Electronics Show Organised By Consumer Technology Association'.",
+    "doc_id": "106489882",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Redemption of Commercial Papers'.",
+    "doc_id": "106493019",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Loss of Share certificate by a Shareholder'.",
+    "doc_id": "106494918",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Acquisition — Acquisition of Equity stake in Special Purpose Vechicle for sourcing power through renewal energy",
+    "doc_id": "106500544",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Committee meeting held on January 19, 2026.",
+    "doc_id": "106500554",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Communication sent to shareholders for submission of Tax Declaration and Updation of KYC'.",
+    "doc_id": "106518247",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on february 05, 2026",
+    "doc_id": "106521096",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Capacity addition — board approval of setting up of manufacturing facility at Sambhajinagar, Maharashtra.",
+    "doc_id": "106521119",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Uno Minda Delivers strong Q3 FY26 Performance with Diversified Growth Across Core and Emerging Businesses\".",
+    "doc_id": "106521430",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — the Newspaper Publication of Financial Results under Regulation 47 and 52 of SEBI LODR.",
+    "doc_id": "106523129",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Issuance of Unlisted Commercial Paper.",
+    "doc_id": "106524040",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — redemption of commercial papers",
+    "doc_id": "106528263",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — Board comments on fine levied by the Exchange.",
+    "doc_id": "106538376",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — the newspaper advertisement for issuing notice to the shareholders of erstwhile Harita Seating Systems Limited for claiming their unclaimed interim dividend for 2018-19 onwards and opening of another special Window for Re-lodgement of Transfer request of Physical shares.",
+    "doc_id": "106544666",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "News Verification — The Exchange has sought clarification from UNO Minda Limited with respect to recent news item captioned Uno Minda launches advanced trumpet horn range for aftermarket. The response from the Company is awaited.",
+    "doc_id": "106552902",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "News Verification — The Exchange has sought clarification from UNO Minda Limited with respect to recent news item captioned Uno Minda launches advanced trumpet horn range for aftermarket. The response from the Company is attached.",
+    "doc_id": "106553626",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Loss of share certificate by a shareholder'.",
+    "doc_id": "106555066",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106555069",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Action(s) taken or orders passed — Corrigendum to the Intimation Submitted today i.e. March 11, 2026 under Sub-Para 20 Of Para A of Part A of Schedule III of SEBI LODR",
+    "doc_id": "106555191",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — the redemption of Commercial papers issued on February 06, 2026.",
+    "doc_id": "106562473",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed on its Subsidiary Company",
+    "doc_id": "106572565",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106573985",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106573989",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed on its Subsidiary Company",
+    "doc_id": "106576389",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Action(s) taken or orders passed — Intimation under regulation 30 for penalty order received.",
+    "doc_id": "106579492",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-19",
+    "title": "Appointment — Appointment of Mr Vivek Shripad Joshi as CEO-LPS Domain of the company w.e.f. April 19, 2026.",
+    "doc_id": "106593675",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106610071",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — UNO Minda Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626485",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Press Release: Uno Minda Delivers strong Q4 FY26 and FY26 Performance with Diversified Growth Across Core and Emerging Businesses\".",
+    "doc_id": "106626509",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Press Release: Uno Minda expands EV footprints with announcement of second plant for 4W EV Powertrain\".",
+    "doc_id": "106626523",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Change in Management — reappointment of Cost Auditors, Internal Auditors and statutory Auditors",
+    "doc_id": "106626536",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106626539",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Acquisition — change in consideration amount Acquisition in its Subsidiary company",
+    "doc_id": "106626541",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106626546",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — communication sent to the Shareholders of the Company - Intimation on Tax Deduction on dividend.",
+    "doc_id": "106639700",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106652647",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106665804",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Intimation for PN3 approval received for proposed investment in wholly owned subsidiary.",
+    "doc_id": "106668858",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates on earlier intimation dated July 11, 2025, Regulation 30 read with Sub-Para 20 of Para A of Part A of Schedule Ill ofSEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106675394",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Annual General Meeting scheduled on July 31, 2026.",
+    "doc_id": "106684447",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — UNO Minda Limited has submitted to the Exchange Business Responsibility and Sustainability Report for FY 2025-26 along with Assurance Report.",
+    "doc_id": "106685597",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Change in Management — change in role of SMP.",
+    "doc_id": "106686273",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Outcome of Board Meeting — change in role of SMP.",
+    "doc_id": "106686279",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — dispatch of Notice of 34th Annual General Meeting and Integrated Annual Report for FY 2025-26 to the shareholders",
+    "doc_id": "106686674",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Disclosure under Regulation 30 and 30A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106689105",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Outcome of Board Meeting — Outcome of Meeting held on July 07, 2026.",
+    "doc_id": "106689374",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Acquisition — further investment in Uno Minda Tachi-S Seating Pvt. Ltd., JV Company.",
+    "doc_id": "106689401",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Capacity addition — Capacity addition.",
+    "doc_id": "106689415",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"Uno Minda Enters into 4W Passenger Vehicle Seating Systems; Announces Greenfield Plant in Chhatrapati, Sambhajinagar with &#8377;320 Crore Investment.",
+    "doc_id": "106689444",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106695907",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Acquisition — update on Acquisition.",
+    "doc_id": "106718103",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — UNO Minda Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723359",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Uno Minda DeliversRecord Quarterly Revenue, Robust Performance Across Segments\".",
+    "doc_id": "106723392",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106723854",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — outcome of Board Meeting concluded on August 04, 2026 for scheme of merger of Minda Onkyo India Pvt. Ltd. with Uno Minda Ltd.",
+    "doc_id": "106723870",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106740185",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106764215",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106768528",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 14, 2026.",
+    "doc_id": "106780111",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 14, 2026.",
+    "doc_id": "106780113",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Capacity addition — Board approval for Capacity addition of Company and its subsidiary/associate.",
+    "doc_id": "106780115",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Issue of Securities — Board approval for issuance of Non Convertible Debentures upto INR 600 Cr. in one or more tranches.",
+    "doc_id": "106780117",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Uno Minda Announces four Major Strategic Expansions Across Multiple Divisions with combined investment of Rs. 1,415 crore.\".",
+    "doc_id": "106780318",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106792167",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Issue of Securities — issue of Commercial Papers",
+    "doc_id": "106793965",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — UNO Minda Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846689",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Capacity addition — Capacity addition for its Sunroof Division",
+    "doc_id": "106846700",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106846708",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Uno Minda Delivers Record Q2 FY27 Performance with 38% YoY Revenue and PAT Growth.\".",
+    "doc_id": "106846973",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Record dates for redemption of Commercial Papers''.'.",
+    "doc_id": "106883695",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Record dates for redemption of Commercial Papers''.'.",
+    "doc_id": "106883696",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Redemption of Commercial Paper (ISIN: INE405E14315)",
+    "doc_id": "106887639",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Issue of Securities — Issuance of Unlisted Commercial Paper.",
+    "doc_id": "106887816",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Uno Minda makes auto components and systems, sold mainly to vehicle makers (OEMs, 94% of Q2 FY27 sales) and through its own aftermarket (6%). Sales split by vehicle type was 48% four-wheelers, 43% two-wheelers, 4% commercial vehicles and 3% three-wheelers, and 91% of sales were in India. In Q2 FY27 consolidated revenue was ₹6,655 crore. By segment: switches ₹1,609 crore (24%), castings/alloy wheels ₹1,441 crore (22%), lighting ₹1,381 crore (21%), green mobility ₹649 crore (10%), seating ₹476 crore (7%) and others (sensors/ADAS, acoustics, blow moulding, controllers, aftermarket) ₹1,099 crore (17%). Management guides to an EBITDA margin of about 11% plus or minus 50 basis points.",
+  "new": [
+   {
+    "name": "Green mobility: 2W/3W EV systems (chargers, DC-DC converters, motors)",
+    "kind": "business_line",
+    "what": "The company sells EV chargers, DC-DC converters, electric motors and related parts for electric two- and three-wheelers through Uno Minda EV Systems and the EV part of its controller business. In FY26 it began reporting these together with alternate-fuel (CNG) systems as a separate green mobility vertical. In Q2 FY27 the whole vertical reached ₹649 crore, about 10% of sales. Within it, the 2W/3W EV systems grew 53% to ₹291 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Green mobility reporting segment introduced in Q4 FY26 (May 2026 call); EV systems built over prior years, including the acquisition of UMEVSPL shares and technologies from FRIWO",
+    "numbers": {
+     "revenue_cr": 291,
+     "revenue_period": "Q2 FY27 (e-2W and e-3W EV systems); full green mobility vertical ₹649 crore",
+     "share_of_sales_pct": 10,
+     "growth_pct": 53,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "e-2W penetration crossed 11% and e-3W penetration above 60%, per the calls"
+    },
+    "numbers_note": "The 10% share and the 102% growth refer to the whole green mobility vertical. That vertical includes the existing CNG/alternate-fuel business (₹187 crore) and Uno Minda Auto Innovations (₹156 crore). The ₹291 crore figure is the 2W/3W EV systems alone.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹291 crore a quarter is roughly ₹1,160 crore a year, about 5% of trailing sales of ₹22,566 crore. It is growing about 53% a year, which supports 5–10%. The whole green mobility vertical is already about 10%.",
+    "earnings_effect": "Management says some green mobility businesses earn more than the group average and newly started ones earn less. Electronics carry lower gross margins but a better asset turn, which management says largely offsets at the EBITDA level.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the newly constituted green mobility vertical achieved a robust 102% year-on-year growth in Q2 FY27, reaching INR649 crores and contributing 10% to the company's total consolidated revenues."
+     },
+     {
+      "doc": "P1",
+      "quote": "e-2W and e-3W EV systems grew by 53% posting Rs 291 Cr revenue supported by rising penetrations and new programs"
+     },
+     {
+      "doc": "T2",
+      "quote": "Certain businesses that just started, obviously, they are lower than group profitability."
+     }
+    ],
+    "watch": "Growth depends on EV adoption and customer volumes that management says are 'not in our hand', and the electronics carry lower gross margins."
+   },
+   {
+    "name": "Four-wheeler EV powertrain (e-axle/EDU and hybrid transmissions)",
+    "kind": "business_line",
+    "what": "Subsidiary Uno Minda Auto Innovations is building plants to make electric drive units (EDUs/e-axles) and dedicated hybrid transmissions (DHTs) for passenger cars. The EDU technology comes from Chinese partner Inovance. Two plants are under way: Khed City (₹437 crore, Phase 1 commissioning by end FY27) and Chhatrapati Sambhajinagar (₹549 crore, Q2 FY28), plus a ₹210 crore EV casting plant. The company began supplying EDUs ahead of its own plant, earning about ₹46 crore in Q4 FY26. Management says the projects are backed by an anchor customer.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Initial EDU supplies in Q4 FY26; second plant approved May 16, 2026",
+    "numbers": {
+     "revenue_cr": 46,
+     "revenue_period": "Q4 FY26 (EDU supplies)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1196,
+     "target": "more than INR2,500 crores at least, potentially above ₹3,000 crore at peak, on about ₹1,200 crore of capex",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹1,196 crore is the sum of the stated project costs: Khed ₹437 crore, Sambhajinagar ₹549 crore and EV casting ₹210 crore. Management calls it 'almost INR1,200-odd crores'. Uno Minda Auto Innovations reported ₹156 crore in Q2 FY27, but that entity also covers 2W/3W EV businesses, so the figure is not pure 4W.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹2,500 crore of revenue would be about 11% of today's ₹22,566 crore of sales. However, the second plant only starts in Q2 FY28, revenue reaches full levels by about the third year of production, and company sales are growing more than 20% a year. So about three years out it is more likely 5–10%.",
+    "earnings_effect": "The business is in its investment phase. Management targets 18–20% pre-tax ROCE in the third full year of production. Newly started businesses earn below group profitability at first.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we have initiated supplies of electric drive unit, resulting in revenues of around INR 46 crores during the quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "So with this capex, we do expect the revenues to be north of 2x, as I said, more than INR2,500 crores at least."
+     },
+     {
+      "doc": "T1",
+      "quote": "Number two, in terms of ramp-up of Inovance, that also the project is currently under execution phase, and we expect to commission this plant by end of the current fiscal year in the Khed City."
+     }
+    ],
+    "watch": "The Inovance joint venture still needs approval in China, where the rules for such technology partnerships were tightened. Volumes from the anchor customer are not disclosed."
+   },
+   {
+    "name": "Sunroofs",
+    "kind": "product",
+    "what": "Sunroofs are a new product line, made under a technology licence. A plant at Bawal is under construction, with commissioning expected around the end of FY27. Before the plant is even running, the sunroof order book has passed ₹500 crore, including a second OEM customer for panoramic sunroofs and an order for electric roller shades. In November 2026 the Board approved ₹85 crore of extra capacity to serve these orders.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Plant under construction through FY26–FY27; order book built over FY26–Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 500,
+     "order_value_cr": null,
+     "capex_cr": 148,
+     "target": "Business to start around March/April of FY27, ramp up that year, and reach full sales from FY28–FY29",
+     "market": null
+    },
+    "numbers_note": "Capex is the original ₹63 crore project plus the additional ₹85 crore approved in November 2026. The order book is described as having 'crossed INR500 crores' and refers to annual peak values.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "An order book of more than ₹500 crore is about 2.2% of trailing sales of ₹22,566 crore. That puts the business in the 2–5% band if orders keep coming.",
+    "earnings_effect": "Not stated specifically. Start-up costs are included in the overall margin guidance.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Together with these orders, our total sunroof order book have crossed INR500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "As you would have noticed, the Board also approved additional capex of around INR85 crores for sunroof facility at Bawal to serve the incremental orders received and announced in last few quarters."
+     }
+    ],
+    "watch": "Nothing has been produced yet. Execution of the plant's first year and the customers' launch timing are unproven."
+   },
+   {
+    "name": "Four-wheeler passenger-car seating",
+    "kind": "business_line",
+    "what": "Through its joint venture with Japan's Tachi-S, the company is entering complete seats for passenger cars. Until now it made two-wheeler and commercial-vehicle seating. It has won an anchor customer and is building a ₹320 crore greenfield plant at Chhatrapati Sambhajinagar. Management says seats can carry a kit value of ₹30,000–40,000 per car, possibly more than alloy wheels.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Announced July 7, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 320,
+     "target": "Revenue of more than 2x the ₹320 crore capex",
+     "market": "INR30,000–40,000 kit value per car"
+    },
+    "numbers_note": "Start of production is given as Q2 FY28 in the Q1 FY27 call but as Q4 FY28 in the press release and both presentations.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "More than 2x of ₹320 crore is over ₹640 crore of revenue, about 2.8% of trailing sales of ₹22,566 crore.",
+    "earnings_effect": "Not stated. Management describes the market as very highly competitive.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "During the quarter, we also announced entry into the 4-wheel passenger vehicle seating systems segment."
+     },
+     {
+      "doc": "T2",
+      "quote": "On four-wheel seating business, the INR3.2 billion capex, we can do revenue of more than 2x as we speak."
+     }
+    ],
+    "watch": "There is only one model and one anchor customer so far, in what management calls a very highly competitive market."
+   },
+   {
+    "name": "Exports from India, led by seating orders in Europe and North America",
+    "kind": "geography",
+    "what": "Physical exports from India, mainly two-wheeler switches and seating, are growing quickly. They were about ₹600 crore in FY26 and ₹218 crore in Q2 FY27, against ₹123 crore a year earlier. New seating export orders worth about ₹390 crore a year from three new commercial-vehicle customers in Europe and North America start in FY28. Management expects exports to pass ₹1,500 crore in a few years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Seating export orders won in Q4 FY26",
+    "numbers": {
+     "revenue_cr": 218,
+     "revenue_period": "Q2 FY27 (exports from India)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 390,
+     "capex_cr": null,
+     "target": "we do expect this to cross INR 1,500 crores mark",
+     "market": null
+    },
+    "numbers_note": "International business as a whole, including overseas plants, was about 9% of Q2 FY27 revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹1,500 crore export target is about 6.6% of trailing sales of ₹22,566 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Building on this traction, the business secured new export orders with an expected annual peak value of approximately INR 390 crores from 3 new customers from Europe and North America in the CV segment."
+     },
+     {
+      "doc": "T4",
+      "quote": "in next few years, we do expect this to cross INR 1,500 crores mark based on what we know now."
+     },
+     {
+      "doc": "T1",
+      "quote": "Exports from India stood at approximately INR218 crores during the quarter as against INR123 crores in the corresponding quarter."
+     }
+    ],
+    "watch": "The new seating export orders only start contributing from late FY28, and trade and logistics disruption could delay them."
+   },
+   {
+    "name": "Alloy wheel and aluminium casting capacity build-out, including HPDC technology",
+    "kind": "capacity",
+    "what": "Castings is the fastest-growing segment, up 57% to ₹1,441 crore in Q2 FY27, though part of that growth reflects higher aluminium prices. Four-wheeler alloy wheel capacity is 6.3 million wheels a year and is going to 9 million, including a ₹792 crore LPDC plant at Sambhajinagar. Two-wheeler capacity is going to about 11.8 million. The company entered HPDC alloy wheel manufacturing at Bawal and approved a ₹510 crore aluminium casting plant at Hosur that includes EV/powertrain parts.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Ongoing through FY26–FY27; HPDC lines commissioned in Q2 FY27",
+    "numbers": {
+     "revenue_cr": 1441,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 22,
+     "growth_pct": 57,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "4W alloy wheel capacity to 9 million wheels per annum; 2W to about 11.8 million",
+     "market": "2W alloy wheel penetration around 70%, 4W around 40%"
+    },
+    "numbers_note": "Management puts the aluminium price pass-through in casting at about ₹260–270 crore in the quarter.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Castings are already 22% of sales, and capacity is being raised by roughly 40–50%.",
+    "earnings_effect": "Management says casting earns a better margin than the company average, needed because of its high capital cost. Raw-material pass-through without markup dilutes margin percentages.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A key milestone during the quarter was commissioning of our HPDC alloy wheel facility at Bawal, where four of the six planned production lines became operational, adding approximately 1 million units of annual capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "Looking ahead, the capacity will be further enhanced by over 40% to 9 million wheels per annum, with ongoing expansion at CSN and remaining capacity expansion at Kharkhoda and Bawal."
+     },
+     {
+      "doc": "T2",
+      "quote": "And in terms of margin also, they are not margin dilutive. Actually, it's a better margin versus company average because of higher capital cost and to achieve our ROCE targets"
+     }
+    ],
+    "watch": "Reported growth is inflated by aluminium prices, and alloy wheel penetration softened in FY26 before recovering."
+   },
+   {
+    "name": "ADAS camera modules and sensors",
+    "kind": "product",
+    "what": "The company started commercial production of ADAS camera modules with Indian OEMs and has won a camera order from a Japanese passenger-car maker. It also developed sensors that do not depend on rare-earth magnets. Sensors and ADAS together generated ₹261 crore in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Camera module production started around Q3 FY26",
+    "numbers": {
+     "revenue_cr": 261,
+     "revenue_period": "Q2 FY27 (sensors and ADAS combined)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹261 crore includes the existing sensor business; camera revenue is not given separately.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Sensors and ADAS run at about ₹1,040 crore a year (₹261 crore a quarter), about 4.6% of trailing sales. The camera portion within this is not sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "With the start of commercial production at our camera module lines, revenues have increased following SOP with the Indian OEMs."
+     }
+    ],
+    "watch": "Camera revenue is not disclosed, and segment growth has been modest (₹235 crore to ₹261 crore over three quarters)."
+   },
+   {
+    "name": "Acoustic vehicle alerting systems (AVAS) for EVs",
+    "kind": "product",
+    "what": "A new government rule makes sound-alert systems mandatory on electric vehicles from October 2026, with existing models required to comply by October 2027. The company has developed AVAS and won its first order on an electric passenger-car program.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order secured in Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for AVAS.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "During the quarter, we have secured an order for AVAS in electric passenger vehicle program, making an important step in the commercialization of this capability and reinforcing our readiness to address upcoming compliance driven demand."
+     }
+    ],
+    "watch": "There is no figure to size it, and competitors can supply the same mandated part."
+   },
+   {
+    "name": "In-house infotainment and display platforms",
+    "kind": "product",
+    "what": "The company's R&D centre developed an Android-based car infotainment platform, which won a ₹600 crore-a-year order for the Denso Ten joint venture with production starting in Q3 FY29. It also developed a two-wheeler display unit that won an order worth about ₹200 crore a year, starting in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders announced May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 800,
+     "capex_cr": null,
+     "target": "Denso JV revenue could exceed ₹1,500 crore by FY30 (analyst suggestion, agreed by management)",
+     "market": null
+    },
+    "numbers_note": "The ₹800 crore is the sum of the ₹600 crore infotainment order and the ₹200 crore display order. The infotainment revenue will sit in the Denso joint venture and is not consolidated; only a share of its profit reaches Uno Minda.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only the ₹200 crore display order counts in consolidated sales, under 1% of ₹22,566 crore. The ₹600 crore infotainment order reaches earnings only through the joint venture's share of profit.",
+    "earnings_effect": "The infotainment order adds to share of profit from joint ventures, not to consolidated revenue.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "secure a sizable order of INR 600 crores estimated peak annual value compared to our FY26 JV revenues of INR 846 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "This will be not part of standalone consol. This is going to be part of our joint venture with Denso, in the Denso JV, which is not part of our consolidated revenues."
+     }
+    ],
+    "watch": "The infotainment start of production is almost three years away (Q3 FY29), and both values depend on customer volumes."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-18",
+    "what": "Android-based infotainment platform order for the Denso Ten JV; start of production Q3 FY29",
+    "customer": null,
+    "value_cr": 600,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "secure a sizable order of INR 600 crores estimated peak annual value compared to our FY26 JV revenues of INR 846 crores."
+   },
+   {
+    "date": "2026-05-18",
+    "what": "Two-wheeler lighting for models it did not previously serve; start of production H2 FY28",
+    "customer": null,
+    "value_cr": 450,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "A key highlight during the quarter was the receipt of a significant new order for unserved models, with an annual peak value of approximately INR 450 crores for the supply of 2-wheeler lighting products, with SOP scheduled in second half of FY28."
+   },
+   {
+    "date": "2026-05-18",
+    "what": "Commercial-vehicle seating export orders from three new customers; supplies from FY28",
+    "customer": "3 new customers in Europe and North America",
+    "value_cr": 390,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Building on this traction, the business secured new export orders with an expected annual peak value of approximately INR 390 crores from 3 new customers from Europe and North America in the CV segment."
+   },
+   {
+    "date": "2026-05-18",
+    "what": "Two-wheeler display unit; start of production Q4 FY27",
+    "customer": null,
+    "value_cr": 200,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Additionally, CREAT, our R&D center has developed a silver box display unit for 2-wheeler applications for which we have secured an order with an estimated annual peak value of around INR 200 crores."
+   },
+   {
+    "date": "2026-08-04",
+    "what": "Panoramic sunroofs from a new OEM customer",
+    "customer": null,
+    "value_cr": 130,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Ahead of commission of our first plant, we are pleased to inform of having added a new OEM customer for panoramic sunroof with an INR130 crores of annual peak order value."
+   },
+   {
+    "date": "2026-05-18",
+    "what": "Additional sunroof order",
+    "customer": null,
+    "value_cr": 85,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "Further strengthening our order book, we secured an additional order with an annual peak value of estimated to be INR 85 crores, taking the total sunroof order book potential to over INR 350 crores."
+   },
+   {
+    "date": "2026-08-04",
+    "what": "Electric roller shades",
+    "customer": null,
+    "value_cr": 40,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We have also secured order for electric roller shades for INR40 crores."
+   },
+   {
+    "date": "2026-05-16",
+    "what": "EDU and DHT systems for the second 4W EV powertrain plant",
+    "customer": "key anchor customer (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F048",
+    "quote": "This strategic expansion is backed by significant new orders for EDU and DHT systems from a key anchor customer."
+   },
+   {
+    "date": "2026-08-04",
+    "what": "Anchor customer for four-wheeler passenger-car seating",
+    "customer": "anchor customer (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "The facility is expected to commence operations by Q2 FY28, and we have already secured business from an anchor customer."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Pixel-based headlamps and tail lamps from a newly added global passenger-car OEM",
+    "customer": "global OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "On the business development front, building on our entry into new global OEM program in the previous quarter, we have secured additional orders for advanced pixel-based headlamps and tail lamps from the same customer in the PV segment."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-20",
+    "kind": "joint_venture",
+    "with": "Inovance Automotive (HK)",
+    "what": "Proposed investment by Inovance in subsidiary Uno Minda Auto Innovations to form the 4W EV powertrain joint venture; Indian Press Note 3 approval received",
+    "opens": "Electric drive unit (e-axle) technology for passenger cars",
+    "value_cr": null,
+    "doc": "F056",
+    "quote": "While the approval received is an important interim step, the Proposed Investment by the lnovance HK is contingent upon, and subject to, the receipt of necessary regulatory, statutory, and governmental approvals in the respective foreign jurisdictions i.e. China/Hong Kong."
+   },
+   {
+    "date": "2026-07-07",
+    "kind": "joint_venture",
+    "with": "Tachi-S Company Ltd., Japan",
+    "what": "The Tachi-S seating JV will execute the passenger-car seating plant; up to ₹93 crore of further equity approved",
+    "opens": "Four-wheeler passenger-car seating",
+    "value_cr": 93,
+    "doc": "F065",
+    "quote": "The Committee has also approved the further investment upto Rs. 93.00 crores in the Equity Capital of UMTS, in one or more tranches."
+   },
+   {
+    "date": "2026-05-16",
+    "kind": "partnership",
+    "with": "Strategic customer (unnamed)",
+    "what": "Dedicated hybrid transmissions to be made through a customer partnership",
+    "opens": "Hybrid powertrain products",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "The DHT will be assembled and manufactured through strategic customer partnership."
+   },
+   {
+    "date": "2025-12-15",
+    "kind": "acquisition",
+    "with": "Buehler Motor GmbH, Germany",
+    "what": "Bought Buehler's 49.90% stake in Uno Minda Buehler Motor, making it wholly owned, with an amended technology licence",
+    "opens": "Full ownership of the motors business",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "We wish to inform that the Company has completed the aforesaid acquisition today and UMBM has become a Wholly Owned Subsidiary of the Company."
+   },
+   {
+    "date": "2026-07-30",
+    "kind": "acquisition",
+    "with": "Onkyo Sound Corporation, Japan",
+    "what": "Bought a further 19% of Minda Onkyo India, taking the stake to 99%; the Board then approved merging it into Uno Minda",
+    "opens": "Full control of the speakers/acoustics joint venture",
+    "value_cr": null,
+    "doc": "F069",
+    "quote": "With this acquisition, now the stake of the Company in MOIPL stand increased to 99%."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "FRIWO",
+    "what": "Acquired shares in UMEVSPL and associated EV technologies",
+    "opens": "EV charger and electronics technology for 2W/3W",
+    "value_cr": 200,
+    "doc": "T4",
+    "quote": "Additionally, the company has incurred a cash flow of INR 200-odd crores towards the acquisition of shares in UMEVSPL and associated technologies from FRIWO."
+   },
+   {
+    "date": "2026-09-14",
+    "kind": "joint_venture",
+    "with": "Toyoda Gosei (TGSIN, associate)",
+    "what": "New plant at Chhatrapati Sambhajinagar for interior/exterior parts, airbags, hoses and body sealing",
+    "opens": "More airbag and sealing capacity in the associate",
+    "value_cr": 670,
+    "doc": "T1",
+    "quote": "facility at CSN by TGSIN JV, involving an investment of approximately INR670 crores."
+   },
+   {
+    "date": "2026-01-19",
+    "kind": "acquisition",
+    "with": "Hexa Sunshine Private Limited (SPV)",
+    "what": "Equity in a renewable-power SPV for Gujarat units",
+    "opens": "Wind and solar power sourcing",
+    "value_cr": 6.5,
+    "doc": "F022",
+    "quote": "for sourcing power through wind and solar energy for their units situated in the state of Gujarat."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong vehicle demand after GST 2.0, tax relief and new launches",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The total automotive production crossed 109 lakh units, a growth of around 18% year-on-year, while domestic sales rose 18.2% to 83.9 lakh units."
+   },
+   {
+    "condition": "Rapid EV adoption in two-wheelers and cars",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Electric two-wheeler adoption accelerated further, with registrations rising 91% year-on-year to around 5.9 lakh units in the quarter and penetration crossing 11% for the quarter."
+   },
+   {
+    "condition": "Energy and commodity inflation from the West Asia conflict; passed through to customers but without markup, which dilutes margins",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The geopolitical conflicts have pushed up energy and commodity prices, disrupted key shipping and logistics routes, increased transportation and input costs for businesses across the world."
+   },
+   {
+    "condition": "Sharp minimum-wage increases under the new labour codes",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "It's almost like a couple of hundred crores for what we call Haryana and Gujarat."
+   },
+   {
+    "condition": "Mandatory sound-alert systems (AVAS) for electric vehicles",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "The Ministry of Road Transport and Highways has notified mandatory implementation of acoustic vehicle alerting systems called as AVAS for electric vehicles, including e-rickshaws and e-cars effective from October 26."
+   }
+  ],
+  "summary": "Uno Minda's core switch, lighting, alloy wheel and seating businesses are growing quickly, but the genuinely new things are a set of new product lines rather than one big change. The most visible is the green mobility vertical. It is already about 10% of sales (₹649 crore in Q2 FY27, up 102%), with 2W/3W EV systems at ₹291 crore a quarter growing 53%. The largest bet is a four-wheeler EV powertrain business with Inovance and an anchor customer. About ₹1,200 crore is being invested, against management's target of at least ₹2,500 crore of revenue. That is about 11% of today's sales, but it will reach full size only around FY30–FY31, and it earned only about ₹46 crore a quarter at first. Sunroofs (order book above ₹500 crore), passenger-car seating (more than ₹640 crore of potential revenue) and a growing export business (target above ₹1,500 crore) could each add roughly 2–7% of sales. Infotainment wins sit mainly in a non-consolidated joint venture. Management keeps its 11% plus or minus 0.5% EBITDA margin guidance. It says new businesses start below group profitability and target 18–20% pre-tax ROCE by the third year. What remains unproven: Chinese approval for the Inovance joint venture, first production of sunroofs and passenger-car seats, and how much of the casting growth is just aluminium price pass-through.",
+  "nothing_new_because": null
+ }
+}

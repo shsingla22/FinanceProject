@@ -1,0 +1,1083 @@
+{
+ "symbol": "HINDCOPPER",
+ "stamp": "194ee9cdad632366b1071afa3ddee1fe",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:25",
+ "usage": {
+  "input": 115986,
+  "output": 14610,
+  "seconds": 114
+ },
+ "cost_usd": 0.756144,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3954.0,
+   "sales_prev_ttm_cr": 2293.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1175.0,
+   "sales_growth_latest_quarter": 0.6364902506963788,
+   "opm_pct": 60.0,
+   "industry": "Copper",
+   "broad_industry": "Non - Ferrous Metals",
+   "market_value_rank": 210
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Hindustan Copper Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436902",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106449787",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450071",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106450095",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457437",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106457441",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459414",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Code Of Fair Disclosure And Code Of Conduct To Regulate, Monitor And Report Trading By Designated Persons'.",
+    "doc_id": "106478821",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Board Comments on Fine Levied by the Exchanges for the Quarter Ended 30.09.2025'.",
+    "doc_id": "106484005",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Cessation — Cessation of Mr Anil Kumar Singh as GM (M&C), Corporate Office w.e.f. January 06, 2026(A/N).",
+    "doc_id": "106489239",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498867",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106507278",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507293",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106517180",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Hindustan Copper Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521488",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106522445",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release issued by Hindustan Copper Limited regarding Financial Results for the Quarter Ended 31.12.2025 is submitted.\".",
+    "doc_id": "106524161",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524311",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106525943",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106534741",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541339",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106541782",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547428",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Board Comments on fine levied by the exchanges for the quarter ended 31.12.2025'.",
+    "doc_id": "106559323",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106564258",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106574608",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574710",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106576404",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106578455",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579161",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Press Release — a press release dated April 03, 2026, titled \"Strong Operational Performance for FY 2025-26\".",
+    "doc_id": "106579603",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "News Verification — The Exchange has sought clarification from Hindustan Copper Limited with respect to recent news item captioned Codelco in talks with Hindustan Copper for Chile copper joint venture. The response from the Company is awaited.",
+    "doc_id": "106591350",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "News Verification — The Exchange has sought clarification from Hindustan Copper Limited with respect to recent news item captioned Codelco in talks with Hindustan Copper for Chile copper joint venture. The response from the Company is attached.",
+    "doc_id": "106591690",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106593380",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"Press Release issued by Hindustan Copper Ltd regarding Annual Plan Meeting for the Financial Years 2026 27 and 2027 28 \".",
+    "doc_id": "106594665",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106608030",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106608356",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106608383",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106613315",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106616140",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106621424",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106623458",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Hindustan Copper Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624764",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106624766",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106625641",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Revised Statement of Standalone Cashflow Statement for the year ended 31st March, 2026 of Hindustan Copper Ltd'.",
+    "doc_id": "106630156",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106644900",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106645689",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106647091",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106650961",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106652488",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106657575",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106661176",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Notice received from BSE and NSE for payment of fine for non-compliance of corporate governance requirement of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106664785",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106672039",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106681294",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106682791",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106683669",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Hindustan Copper Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734216",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106744275",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106744286",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Mr Ashish Kumar Khetan as Non- Executive Independent Director of the company w.e.f. August 14, 2026.",
+    "doc_id": "106745712",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106746099",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106748075",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 2,90,10,721 Equity shares of face value of INR 5/- each of Hindustan Copper Limited. Date and time of the opening of the offer for Non-Retail Investors: August 25, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: August 25, 2026 at 3:30 p.m.; Date and time of the open",
+    "doc_id": "106754761",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 2,90,10,721 equity shares.",
+    "doc_id": "106755949",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757987",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Prior intimation for Approval for raising of funds through issue of Equity Shares through Qualified Institution Placement (QIP) method and through to offer, issue and allot, in one or more tranches, secured or unsecured non-convertible Debentures/ Bonds on private placement basis '.",
+    "doc_id": "106759500",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Communication sent on 27.08.2026 to the Shareholders of Hindustan Copper Ltd regarding TDS on Final Dividend for the FY 2025-26.'.",
+    "doc_id": "106759528",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106759557",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106786655",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106787136",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106789321",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106795612",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106812730",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106813963",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106814982",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106829122",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836535",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106842097",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Hindustan Copper Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855757",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Board Comments on Notice received from BSE and NSE for payment of fine for non-compliance of corporate governance requirement of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106855803",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873412",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hindustan Copper is a government-owned company and, by its own description, India's only integrated copper mining company. It mines copper ore at three units: Malanjkhand in Madhya Pradesh, Khetri in Rajasthan and Indian Copper Complex in Jharkhand. It sells mainly copper concentrate to smelters in India and abroad, and it makes copper wire rod at Taloja through third-party tolling. In FY 2025-26 standalone sales were ₹3,054.40 crore, up 49%, and profit after tax was ₹920.67 crore. Its own cathode and wire-rod production stayed suspended because selling concentrate directly 'gives better realization', and export sales earned ₹406.48 crore, about 13% of sales. The documents give no segment split; nearly all revenue comes from copper metal sold as concentrate, at prices that follow the global copper price.",
+  "new": [
+   {
+    "name": "Kendadih mine reopened (Indian Copper Complex)",
+    "kind": "capacity",
+    "what": "Kendadih is a closed underground copper mine in Jharkhand. Forest and environmental clearances and a lease deed running to 2043 were obtained, and underground mining restarted on 15 January 2026. Ore output at Indian Copper Complex rose from 0.30 lakh tonnes to 2.43 lakh tonnes in FY26. The chairman says the unit dispatched its first rake of concentrate in three years.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Mining operations commenced 15.01.2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "enhance the ore production capacity from 0.21 MTPA to 0.40 MTPA",
+     "market": null
+    },
+    "numbers_note": "No revenue is given for Kendadih on its own.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated capacity rises by about 0.19 MTPA, which is roughly 5% of the company's FY26 ore output of 3.67 million tonnes. The revenue it adds depends on ore grade, which is not given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "underground mining operations at Kendadih Copper Mine, Ghatshila, Jharkhand (a unit of Hindustan Copper Ltd) has successfully commenced on 15.01.2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "Subsequently, the lease deed has been executed till 02.06.2043, enabling the commencement of mining operations to enhance the ore production capacity from 0.21 MTPA to 0.40 MTPA."
+     }
+    ],
+    "watch": "The mine is small and has only just restarted, so a sustained ramp-up to 0.40 MTPA is still unproven."
+   },
+   {
+    "name": "Rakha mine revival through a mine developer-operator (MDO)",
+    "kind": "capacity",
+    "what": "Rakha is a closed mine in Jharkhand. It is being revived under a revenue-sharing contract with South West Mining Ltd, which the company calls the first such model in underground metal mining in India. Clearances and a lease deed to 2041 are in place. The operator is doing preliminary work on an underground mine at Chapri and a new concentrator plant at Rakha.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MDO contract awarded in 2024; clearances obtained in FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "enhance the ore production capacity from 0.30 MTPA to 3.00 MTPA through Mine Developer and Operator (MDO) mode",
+     "market": null
+    },
+    "numbers_note": "The documents do not state the company's share of revenue under the revenue-sharing contract.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A 3.0 MTPA mine would be large next to FY26 total ore output of 3.67 million tonnes. However, no timeline or revenue-share terms are stated, so its contribution to the company's own sales cannot be sized.",
+    "earnings_effect": "not stated; the operator builds and runs the mine under a revenue-sharing model, which limits the company's own capital spending",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Subsequently, the lease deed has been executed till 28.08.2041, enabling the commencement of mining operations to enhance the ore production capacity from 0.30 MTPA to 3.00 MTPA through Mine Developer and Operator (MDO) mode."
+     },
+     {
+      "doc": "R1",
+      "quote": "Preliminary activities for development of underground mine at Chapri and commissioning of new matching capacity concentrator plant at Rakha for an initial contract period of twenty (20) years with a provision for further extension of ten (10) years is under process by South West Mining Ltd (the MDO)."
+     }
+    ],
+    "watch": "Nothing has been built yet, and the economics of the revenue-sharing model for the company have not been disclosed."
+   },
+   {
+    "name": "Malanjkhand expansion and new 3.0 MTPA concentrate plant",
+    "kind": "capacity",
+    "what": "Malanjkhand is the company's largest mine, with 24.25 lakh tonnes of FY26 ore. It is being deepened underground to raise capacity from 2.5 to 5.0 MTPA. In March 2026 the board awarded Ardee Engineering a turnkey contract for a new 3.0 MTPA copper concentrate plant, to be built over 27 months. Meanwhile, Malanjkhand ore output fell 11% in FY26 because of geotechnical problems.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Underground development contracts awarded FY 2022-23; concentrate plant work order approved 30.03.2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 469.55,
+     "target": "enhance the ore production capacity from 2.5 MTPA to 5.0 MTPA",
+     "market": null
+    },
+    "numbers_note": "The filing states 'Rs.469.55 plus GST' without a unit; it is read here as ₹ crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Doubling Malanjkhand adds 2.5 MTPA of capacity, about 68% of FY26 company ore output. But the concentrate plant takes 27 months from March 2026, and the company roadmap shows total ore only reaching 5.90 MT by FY29, so the near-term addition is a fraction of that.",
+    "earnings_effect": "not stated; FY26 capital spending of ₹464.53 crore was funded from internal accruals",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "approved the proposal to place work order to Ardee Engineering Limited for construction of new 3.0 MTPA Copper Concentrate Plant at Malanjkhand Copper Project (MCP), Madhya Pradesh, India on turnkey basis, over a period of twenty-seven (27) months with financial implication of Rs.469.55 plus GST."
+     },
+     {
+      "doc": "R1",
+      "quote": "while corrective measures have been initiated at Malanjkhand Copper Project to address geological challenges and restore production momentum."
+     }
+    ],
+    "watch": "Geotechnical problems already cut Malanjkhand output in FY26, and the underground expansion has been under way since FY23."
+   },
+   {
+    "name": "Company-wide plan to triple ore capacity to 12.2 MTPA by FY2030",
+    "kind": "capacity",
+    "what": "Management plans to raise ore capacity from about 4 MTPA to about 12.2 MTPA by FY2030. The plan combines brownfield expansion at Khetri/Kolihan (1.0 to 2.9 MTPA), Surda (0.4 to 0.9 MTPA) and the projects above. The annual report roadmap shows ore output of 3.67 MT in FY26, then 4.71, 5.18 and 5.90 MT in the next three years, and 12.20 MT in FY30. Shareholders were asked to renew an enabling approval for a QIP of up to 9.70 crore shares and bonds of up to ₹500 crore to fund it.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Ongoing; restated in the FY 2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 464.53,
+     "target": "to increase ore production capacity from around 4 million tonnes per annum to nearly 12.2 million tonnes per annum by FY2030",
+     "market": null
+    },
+    "numbers_note": "The capex figure is total FY26 capital expenditure on mine expansion, development, replacements and exploration. The year-by-year ore figures come from a chart.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The roadmap shows ore output of 5.90 MT in FY29 against 3.67 MT in FY26, about 60% more ore at constant grade and prices. Most of the jump to 12.2 MT falls in FY30.",
+    "earnings_effect": "not stated; funded from internal accruals so far, with an equity raise (dilution) authorised if required",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has embarked on an ambitious expansion programme to increase ore production capacity from around 4 million tonnes per annum to nearly 12.2 million tonnes per annum by FY2030."
+     },
+     {
+      "doc": "R1",
+      "quote": "stood at ₹464.53 crore which was funded through internal accruals of the Company"
+     }
+    ],
+    "watch": "FY26 ore output grew only 6% and Malanjkhand declined, so tripling capacity in four years is ambitious and may need equity dilution."
+   },
+   {
+    "name": "Restart of Gujarat Copper Plant with Lohum Materials",
+    "kind": "partnership",
+    "what": "The Gujarat Copper Project is the company's idle secondary smelting and refining plant. In May 2026 the board approved awarding Lohum Materials a contract to restart it on a revenue-sharing model for 20 years, extendable by 5 years. This would bring an idle asset back into use, in secondary (recycled) copper.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 29.05.2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes, revenue share or start date are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F049",
+      "quote": "The proposal to award Contract to Lohum Materials Pvt. Ltd. for restarting the Operations of Gujarat Copper Plant, a unit of HCL on “Revenue Sharing Model\" for a period of 20 years and extendable for further 5 years."
+     }
+    ],
+    "watch": "Only board approval is disclosed; the plant's restart date and economics are unknown."
+   },
+   {
+    "name": "Overseas copper assets in Chile with CODELCO",
+    "kind": "geography",
+    "what": "The company signed an MoU with Chile's state copper miner CODELCO in April 2025. It has since executed a non-disclosure agreement, hired a transaction advisor to enter the Chilean mining sector and pursue an acquisition, and sent a team to visit exploration sites in April 2026. The company has no overseas mines today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU 01.04.2025; NDA and advisor reported 15.05.2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No asset, size or value has been identified.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "the Company has executed Non-Disclosure and Confidentiality Agreement (NDA) with CODELCO and engaged a Transaction Advisor for entering the Chilean Mining sector and further acquisition."
+     },
+     {
+      "doc": "F045",
+      "quote": "Also, a team of HCL along with team of its MOU partners have visited few Exploration Sites at Chile from 20th – 30th April, 2026 for site study of Copper Blocks."
+     }
+    ],
+    "watch": "No deal has been struck, and any acquisition would need capital and carry overseas execution risk."
+   },
+   {
+    "name": "New mineral blocks: Baghwari-Khirkhori, Bodal and Chandmari",
+    "kind": "capacity",
+    "what": "The company won the auction as preferred bidder for a composite licence on the Baghwari-Khirkhori copper block in Madhya Pradesh. The licence deed is still in progress. The Bodal block in Chhattisgarh was allotted for three years of exploration, and forest clearance was granted for the Chandmari copper mine lease in Rajasthan. These add to the resource base beyond the existing leases.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Auction concluded 22.01.2026; Chandmari clearance June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These blocks are at exploration or licensing stage, and no resource or production figures are given.",
+    "earnings_effect": "not stated; exploration is an investment phase",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "Since, HCL had submitted the highest final price offer, it has been declared as the Preferred Bidder for this auction."
+     },
+     {
+      "doc": "R1",
+      "quote": "Bodal block in Chhattisgarh has been allotted to HCL by Government of Chhattisgarh for a period of 3 years to undertake exploration work."
+     },
+     {
+      "doc": "F055",
+      "quote": "has granted Forest Clearance Co-terminus to Chandmari copper mine lease period in District Jhunjhunu, Rajasthan of Hindustan Copper Ltd."
+     }
+    ],
+    "watch": "Exploration may not prove economic deposits, and mining would be years away."
+   },
+   {
+    "name": "Rising export sales of concentrate",
+    "kind": "geography",
+    "what": "Foreign exchange earned from export sales rose from ₹148.29 crore in FY25 to ₹406.48 crore in FY26. That is about 13% of FY26 sales and comes alongside the shift to selling concentrate directly instead of refining it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": 406.48,
+     "revenue_period": "FY 2025-26",
+     "share_of_sales_pct": 13.3,
+     "growth_pct": 174,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is calculated against FY26 standalone sales of ₹3,054.40 crore; growth is calculated from ₹148.29 crore to ₹406.48 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Exports are already about 13% of sales; the documents give no target.",
+    "earnings_effect": "Management says direct sale of copper concentrate 'gives better realization'; no export-specific margin is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY 2025-26, the Company earned foreign exchange of ₹406.48 crore as against ₹148.29 crore during FY 2024-25 on account of export sales."
+     }
+    ],
+    "watch": "Export volumes depend on the copper price and on domestic smelter demand, and no buyers or contracts are disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-15",
+    "kind": "partnership",
+    "with": "CODELCO (Chile)",
+    "what": "NDA executed and transaction advisor engaged under the 2025 cooperation agreement",
+    "opens": "A possible entry into Chilean copper mining through an acquisition",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "the Company has executed Non-Disclosure and Confidentiality Agreement (NDA) with CODELCO and engaged a Transaction Advisor for entering the Chilean Mining sector and further acquisition."
+   },
+   {
+    "date": "2026-05-29",
+    "kind": "partnership",
+    "with": "Lohum Materials Pvt. Ltd.",
+    "what": "20-year revenue-sharing contract to restart the Gujarat Copper Plant",
+    "opens": "Reuse of an idle secondary refining plant",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "The proposal to award Contract to Lohum Materials Pvt. Ltd. for restarting the Operations of Gujarat Copper Plant, a unit of HCL on “Revenue Sharing Model\" for a period of 20 years and extendable for further 5 years."
+   },
+   {
+    "date": "2025-12-02",
+    "kind": "mou",
+    "with": "NTPC Mining Ltd",
+    "what": "MoU to bid jointly for copper and critical-mineral blocks and to co-invest",
+    "opens": "Joint bidding and capital for new blocks",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "HCL has executed an MoU with NML on 02.12.2025 to jointly participate in copper, critical minerals block auctions, develop and operationalize blocks for exploration, mining and processing of minerals."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "RITES, Indian Oil, Coal India, GAIL, Oil India, NTPC Mining, CSIR-IMMT, MDI Murshidabad, MECON",
+    "what": "MoUs on copper and critical-mineral exploration, extraction and refining in India and abroad",
+    "opens": "Partners for domestic and overseas mineral projects",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "HCL has signed Memorandum of Understanding (MoU) with various entities like RITES Ltd, Indian Oil Corporation Ltd, Coal India Ltd, GAIL (India) Ltd, Oil India Ltd, NTPC Mining Ltd, CSIR-IMMT, MDI Murshidabad and MECON Ltd"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "South West Mining Ltd",
+    "what": "Mine developer-operator for Rakha mine and a new concentrator",
+    "opens": "A path to 3.0 MTPA at Rakha without the company building the mine itself",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Preliminary activities for development of underground mine at Chapri and commissioning of new matching capacity concentrator plant at Rakha for an initial contract period of twenty (20) years with a provision for further extension of ten (10) years is under process by South West Mining Ltd (the MDO)."
+   },
+   {
+    "date": "2025-10-07",
+    "kind": "joint_venture",
+    "with": "NALCO and MECL (Khanij Bidesh India Ltd)",
+    "what": "Board approved raising the company's stake in the overseas-minerals joint venture from 30% to 35%, pending Ministry/DIPAM clearance",
+    "opens": "A larger share in overseas strategic-mineral acquisitions",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "altering the shareholding ratio of NALCO, HCL and MECL from existing 40:30:30 to 60:35:05 respectively."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Supply disruptions at major mines and strong demand pushed copper prices to record levels",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Temporary supply disruptions at major international mines, coupled with strong demand from renewable energy, electric vehicles, power transmission, data centres and advanced manufacturing, pushed copper prices to record levels."
+   },
+   {
+    "condition": "Global mine supply growth revised down, which constrains concentrate availability",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In 2026, world mine production growth has been revised down to 1.6% from the 2.3% as anticipated in October 2025 forecasts"
+   },
+   {
+    "condition": "Refined copper market forecast to swing to a surplus in 2026",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "World reﬁned copper balance projections indicate a surplus of approx. 96,000 tonnes for 2026, which compares to the deﬁcit of 150,000 tonnes forecast in October."
+   },
+   {
+    "condition": "Water shortage at the Khetri complex",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "To address water shortage at KCC, the Company has taken up with the Government of Rajasthan the matter of"
+   }
+  ],
+  "summary": "Little here is a new business. Hindustan Copper remains a copper concentrate miner, and its sharp revenue and margin gains come mainly from record copper prices plus modestly higher volumes: latest-quarter sales rose 63.6% at a 60% operating margin, and FY26 ore output rose only 6%. What is new is a capacity push. Kendadih mine restarted in January 2026, Rakha is being revived through a revenue-sharing operator to 3.0 MTPA, and a 3.0 MTPA concentrate plant is being built at Malanjkhand (about ₹469.55 crore over 27 months). The overall roadmap targets ore output of 5.90 MT by FY29 and 12.2 MT by FY30, against 3.67 MT in FY26; if met, volumes could rise about 60% within three years. Optional newer avenues are a possible Chilean acquisition with CODELCO, restarting the idle Gujarat refinery with Lohum, and new exploration blocks; none has any revenue or stated size. Export sales nearly tripled to ₹406.48 crore, about 13% of sales. Still unproven are execution, since Malanjkhand output fell on geotechnical problems; funding, since a QIP of up to 9.70 crore shares is authorised; the persistence of copper prices against a forecast 2026 refined surplus; and repeated exchange fines over the incomplete board. The documents state no order wins or order book, which fits a commodity seller.",
+  "nothing_new_because": null
+ }
+}

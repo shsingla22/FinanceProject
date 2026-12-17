@@ -1,0 +1,720 @@
+{
+ "symbol": "GICRE",
+ "stamp": "43b0acbfe65db945bb558844e0239dd0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:39:53",
+ "usage": {
+  "input": 93908,
+  "output": 9573,
+  "seconds": 78
+ },
+ "cost_usd": 0.567092,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 54993.0,
+   "sales_prev_ttm_cr": 51731.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 14985.0,
+   "sales_growth_latest_quarter": 0.17483339866718928,
+   "opm_pct": 23.0,
+   "industry": "General Insurance",
+   "broad_industry": "Insurance",
+   "market_value_rank": 185
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859181",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751066",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106657769",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536723",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451971",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106849028",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-15",
+    "title": "Investor presentation",
+    "doc_id": "106746016",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — General Insurance Corporation of India has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440477",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"GIC Re announces Financial Performance for the Half Year ended 30.09.2025\".",
+    "doc_id": "106440484",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106480045",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Appointment — Appointment of Uday Laxmandas Devi as OtherChief Vigilance officer of the company w.e.f. December 29, 2025.",
+    "doc_id": "106486575",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106490591",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106501862",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106513992",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — General Insurance Corporation of India has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525318",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"GIC Re announces Financial Performance for the quarter ended 31.12.2025\".",
+    "doc_id": "106525338",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Update on appointment of Company Secretary and Compliance Officer'.",
+    "doc_id": "106554168",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Cessation — Cessation of Ms Vinita Kumari as Non- Executive Independent Director of the company w.e.f. March 23, 2026.",
+    "doc_id": "106564462",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106587280",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106612049",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106625660",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'In Principle Approval For Infusion Of Funds Into The Corporation S Labuan (Malaysia) Branch'.",
+    "doc_id": "106625670",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — General Insurance Corporation of India has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642337",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"GIC Re announces Financial Performance for the year ended 31.03.2026\".",
+    "doc_id": "106642339",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — General Insurance Corporation of India has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642408",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106651238",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 3,50,88,000 Equity shares of face value of INR 5/- each of General Insurance Corporation of India. Date and time of the opening of the offer for Non-Retail Investors: June 16, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: June 16, 2026 at 3:30 p.m.; Date and time o",
+    "doc_id": "106663715",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 5,26,32,000 equity shares.",
+    "doc_id": "106664632",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106664848",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Appointment — Appointment of Mr Rajesh Laheri as Chief Financial Officer of the company w.e.f. Jun 18, 2026.",
+    "doc_id": "106667029",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Cessation — Cessation of Mr V. Balkrishna as Chief Financial Officer of the company w.e.f. Jun 18, 2026.",
+    "doc_id": "106667035",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106667097",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Disclosure received from Promoter under Regulation 7(2) of SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106668040",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106668379",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Second 100 days campaign -Saksham Niveshak'.",
+    "doc_id": "106671375",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — communication sent to shareholders regarding transfer of dividend/shares to IEPFA",
+    "doc_id": "106680271",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106702142",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106740639",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — General Insurance Corporation of India has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741350",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106741361",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"GIC Re announces Financial Performance for the Quarter ended 30.06.2026\".",
+    "doc_id": "106741380",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106743425",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106746068",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Corrigendum Investor Presentation Q1 FY 2027 Financial Results Presentation '.",
+    "doc_id": "106750292",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106781042",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 09, 2026, wherein the Board approved the temporary relocation and appointment of Chief Risk Officer of the Corporation.",
+    "doc_id": "106813018",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106813022",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106813026",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — General Insurance Corporation of India has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837452",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026.",
+    "doc_id": "106837453",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"GIC Re announces Financial Performance for the period ended 30.09.2026\".",
+    "doc_id": "106837460",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Appointment — Appointment of Mr. Suresh Sindhi as Appointed Actuary (Life) and Key Managerial Person of the Corporation w.e.f. November 09, 2026.",
+    "doc_id": "106853550",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106866886",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106867680",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Change in Corporate Office address of the RTA of the Corporation'.",
+    "doc_id": "106872625",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873574",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "General Insurance Corporation of India (GIC Re) is India's largest reinsurer. It takes on part of the risks written by Indian and overseas insurers in exchange for a share of their premiums, and it earns a large investment income on the float this creates. In H1 FY27 its gross premium was ₹24,704 crore: 80% domestic and 20% international. About 37% of domestic premium came from the 4% obligatory cession every Indian non-life insurer must give it, and about 63% from voluntary business. Its main lines are fire/property, health, motor, agriculture/crop, life and miscellaneous. Property was described as about 30% of the domestic book and almost 70% of the foreign book. Investment income was ₹7,504 crore in the same half-year.",
+  "new": [
+   {
+    "name": "Rapid growth in health reinsurance (big-ticket quota shares, standalone health insurers)",
+    "kind": "customer_class",
+    "what": "From the 1 April 2026 renewals, GIC Re won several large health quota-share contracts and larger signings from standalone health insurers. This drove domestic premium growth of 15.9% in H1 FY27 while its property book shrank. Management says the contracts are already written and will keep booking in Q3 and Q4. Health is an existing line, but the non-obligatory part is now the main growth engine.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "1 April 2026 renewals (FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "These are contracts which we have already written. The same, they will get booked in Q3, Q4, and you will see the same kind of growth.",
+     "market": null
+    },
+    "numbers_note": "The documents give no health premium figure. The product-mix chart in the presentation cannot be reliably matched to its labels. In Feb 2026 management said about 64% of health premium was obligatory.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No health premium figure or target is stated. Management says only that growth of the kind seen in H1 FY27 will continue through H2 from contracts already written.",
+    "earnings_effect": "Lower margin for now. Management says it is strengthening health reserves and that this shows in the H1 health result. An analyst noted underwriting losses in health. Management says its focus is on retail rather than group health, which it sees as more profitable.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Health contracts that we have been writing are big ticket contracts, the quota shares of various insurance companies as well as SAHI."
+     },
+     {
+      "doc": "T1",
+      "quote": "We got better signings from standalone health insurance companies this year. All this has contributed to the health book showing a pronounced growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "At the same time, we need to keep strengthening our reserves, and as a result, you are seeing the reflection of that in our health portfolio result at the half-yearly stage."
+     }
+    ],
+    "watch": "Large non-obligatory health contracts can be lost at renewal or restructured by insurers, and pricing pressure plus reserve strengthening could keep this growth unprofitable."
+   },
+   {
+    "name": "Push into life reinsurance",
+    "kind": "business_line",
+    "what": "Life reinsurance is a declared focus area. GIC Re wrote additional life contracts in FY27 and has about a 20% market share. Several quarters of reserve strengthening on old long-term individual and credit-life contracts weighed on results. Management says that strengthening is now sufficient and that Life Re results improved in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growing over the last 5-6 years per an analyst; new contracts added in FY27",
+    "numbers": {
+     "revenue_cr": 975,
+     "revenue_period": "Domestic life earned premium, H1 FY26 (stated Nov 2025), versus about ₹880 crore a year earlier",
+     "share_of_sales_pct": null,
+     "growth_pct": 11,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "life is a focus area and will continue to grow",
+     "market": null
+    },
+    "numbers_note": "The ₹975 crore figure is the life actuary's Nov 2025 statement for domestic life earned premium. No FY27 life premium figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹975 crore per half-year, or roughly ₹2,000 crore a year, is about 3.5% of trailing sales of ₹54,993 crore. Management promises further growth but gives no number.",
+    "earnings_effect": "Life has been loss-making: the domestic life combined ratio was 114% in H1 FY26 because of reserve strengthening. Management says results improved in Q2 FY27 and expects the improvement to continue for the rest of the year.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I agree with you that for us, life is a focus area and will continue to grow."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our book in life has been fairly stable at around a 20% market share."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have sufficiently done that strengthening, and that is the reason why, if you see this quarter, the Life Re results have improved over the previous quarter, and we expect to see this improvement in rest of the year."
+     }
+    ],
+    "watch": "Long-term life contracts priced years ago have already needed repeated reserve top-ups, so profitability is still unproven."
+   },
+   {
+    "name": "Rebuilding the international book after the A- rating restoration",
+    "kind": "geography",
+    "what": "After its AM Best A- rating was restored in October 2024, GIC Re is trying to win back overseas business it lost after the 2020 downgrade. It has started broker outreach ahead of the 1 January 2027 renewals. The foreign book has been flat at about ₹4,909 crore per half-year. Its combined ratio improved to 108.24% in H1 FY27 from 119.87% a year earlier.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Rating restored October 2024; broker outreach before the January 2027 renewals",
+    "numbers": {
+     "revenue_cr": 11028,
+     "revenue_period": "International gross premium FY26 (25% of gross premium)",
+     "share_of_sales_pct": 20,
+     "growth_pct": 0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Medium-term geographic mix of 60/40 domestic/international. A return to about ₹18,000 crore of foreign premium 'maybe 3 or 4 years'. Foreign combined ratio of 95 'in a span of 2 to 3 years'.",
+     "market": null
+    },
+    "numbers_note": "The 20% share is of standalone gross premium in H1 FY27, when international premium was ₹4,909 crore, broadly unchanged year-on-year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Going from ₹11,028 crore to the stated ₹18,000 crore would add about ₹7,000 crore, around 13% of trailing sales of ₹54,993 crore, but over 3-4 years. The whole international book is already about 20% of premium.",
+    "earnings_effect": "Positive if the targets are met. The foreign book is still loss-making at 108% combined in H1 FY27, against a stated target of 95%. Management says it will not chase growth at the expense of profitability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There has been an initiative from our side for broker outreach. We have reached out to international brokers so that we get to see more opportunities, and we hopefully will increase our foreign book during the 1st Jan renewal."
+     },
+     {
+      "doc": "T2",
+      "quote": "Maybe not in a couple of years because of the significant softening trends, the same exposure is coming at a lesser premium. But maybe not in 2 years, maybe 3 or 4 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "The international portfolio recorded an improvement in its combined ratio to 108.24% in H1 27 from 119.87% in H1 FY 2026."
+     }
+    ],
+    "watch": "A soft global market with abundant capital is expected to last another year, so the January 2027 renewal may not deliver the hoped-for growth."
+   },
+   {
+    "name": "International specialty and casualty classes",
+    "kind": "business_line",
+    "what": "Management says it wants to grow casualty and specialty classes internationally and rebalance away from property catastrophe exposure. It acknowledges this needs a different skill set and a calibrated approach. No premium or contracts are disclosed.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated on the Q1 FY27 call (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figure, target or contract value for specialty or casualty business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So given the market share that GIC has on the international book, the scope is tremendous. All the classes, specialty classes, casualty. But it also requires a different level of skill set."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we have to have a calibrated approach, and that is what we are planning to pursue."
+     }
+    ],
+    "watch": "The company lacks stated expertise in these lines, and casualty is long-tailed, so mistakes would surface only years later."
+   },
+   {
+    "name": "Emerging solutions: parametric, surety and cyber covers",
+    "kind": "product",
+    "what": "The investor presentation lists parametric alternative-risk-transfer covers as a new initiative. It names surety bonds, cyber and parametric covers as expected growth areas in India. No premium, contracts or targets are given.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Listed in the 2026 investor presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract or market-size figure is given for these covers.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Offering parametric ART covers – GIC Re’s Emerging Solutions"
+     },
+     {
+      "doc": "P1",
+      "quote": "Growth expected in diversified areas such as Surety bonds, Cyber risk covers, Parametric covers etc."
+     }
+    ],
+    "watch": "It is unproven whether these covers produce any meaningful premium; none was mentioned on any call."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "A soft global reinsurance market with abundant traditional and alternative capital. Competitive pressure is expected for another year, ahead of the January 2027 renewals.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "there is abundant capital in the foreign market, both in the traditional segment and on the alternative capital side. The competitive pressures are expected to remain for another year."
+   },
+   {
+    "condition": "New domestic competition: two new Indian reinsurers set up just before April 2026, alongside GIFT City IFSC offices and foreign reinsurance branches.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And additionally, there are 2 reinsurers that have been set up just prior to 1st of April. So the competition is at our doorstep."
+   },
+   {
+    "condition": "Domestic fire/property rates had slid steeply. After IRDAI directives, insurers have halted the slide and rates have held since September 2026.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we see that they have been able to control that slide, and the rates are holding up from September onward till date."
+   },
+   {
+    "condition": "The 4% obligatory cession to GIC Re has been continued for 2026-27. Management sees possible future pressure but no immediate change.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "As regards -- obligatory, as you may be aware, that for the year '26, '27 also, obligatory 4% has been declared to GIC Re."
+   },
+   {
+    "condition": "Coming risk-based capital rules could push Indian insurers to cede more business to reinsurers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Capital requirement post Risk Based Capital implementation for Solvency pressures on Indian insurers could lead to higher cessions"
+   }
+  ],
+  "summary": "Little at GIC Re is truly new; it remains a reinsurer whose growth tracks the Indian insurance market. The visible change is mix. Health premium is growing fast from large quota-share contracts and standalone health insurers, helping domestic premium rise 15.9% in H1 FY27. Life reinsurance is a stated focus area, at roughly ₹2,000 crore of earned premium a year (about 3.5% of trailing sales), with results improving after heavy reserve strengthening. The international book, about 20% of premium and flat, is meant to grow back towards ₹18,000 crore over 3-4 years using the restored A- rating. That would add around 13% of current sales, but a soft global market makes this uncertain. Specialty/casualty and parametric/surety/cyber covers are stated ambitions with no figures. Earnings in Q2 FY27 also got a one-off ₹1,082 crore gain from selling NSE shares in an offer for sale, while underwriting losses rose to ₹1,709 crore in H1. Health and life growth currently carries reserve strengthening and losses, so it is unproven whether the new growth adds to profit.",
+  "nothing_new_because": null
+ }
+}

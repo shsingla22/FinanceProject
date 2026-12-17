@@ -1,0 +1,528 @@
+{
+ "symbol": "SBC",
+ "stamp": "ca558266eeb85260a5a5566f8500711c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:44:29",
+ "usage": {
+  "input": 90013,
+  "output": 10866,
+  "seconds": 85
+ },
+ "cost_usd": 0.577372,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 531.0,
+   "sales_prev_ttm_cr": 325.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 164.0,
+   "sales_growth_latest_quarter": 0.9294117647058824,
+   "opm_pct": 9.0,
+   "industry": "Garments & Apparels",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1089
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts From Management Development Institute (MDI Gurgaon)",
+    "doc_id": "106467019",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts by the Indian Institute of Technology (IIT Jodhpur)",
+    "doc_id": "106468302",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Dubai Based company M/s HUXXE Readymade GarmentsTrading LLC.",
+    "doc_id": "106503457",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts by the Ministry of Electronics and Information Technology through NICSI",
+    "doc_id": "106513406",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026. for consideration of Financial Result for the Quarter and Nine Month ended on 31st December 2025",
+    "doc_id": "106521775",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — SBC Exports Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521788",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release in respect of results for the Quarter and Nine Month ended on December 31, 2025.\".",
+    "doc_id": "106522095",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — Annual Disclosure Under Regulation 31(4) Of SEBI (Substantial Acquisition Of Shares & Takeover) Regulations, 2011.",
+    "doc_id": "106578245",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — 'Format of the Initial Disclosure to be made by an entity identified as a Large Corporate : Annexure A'.",
+    "doc_id": "106589402",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — ' Intimation Of Appointment Of Internal Auditor For The FY 2026-27' Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106609993",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — SBC Exports Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026 and the issuance of equity shares to promoters and promoter group by conversion of existing unsecured loans on a preferential basis.",
+    "doc_id": "106647775",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — the Approved the issuance of equity shares to promoters and promoter group by conversion of existing unsecured loans on a preferential basis.",
+    "doc_id": "106647907",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Press Release — a press release dated May 30, 2026, titled \"Press Release in respect of results for the Quarter and Year ended on March 31, 2026.\".",
+    "doc_id": "106649816",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from dubai based company HUXXE Readymade Garments Trading LLC amounting INR 18 cr.",
+    "doc_id": "106652370",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Launching of F-route Clothing brand Website",
+    "doc_id": "106652395",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — Hold on Preferential Issue Approved by the Board on 29th May, 2026 Due to Procedural Complexities",
+    "doc_id": "106656100",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Mahamana Pandit Madan Mohan Malaviya Cancer Centre & Homi Bhabha Cancer Hospital (MPMMCC), Banaras Hindu University (BHU), Varanasi amounting approx 32cr.",
+    "doc_id": "106684536",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Ministry of Electronics and Information Technology through (NICSI). for an amount of Rs. 52,19,862/-",
+    "doc_id": "106711780",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting for unaudited Standalone and Consolidated Financial Result of the Company for the Quarter ended on June 30, 2026,",
+    "doc_id": "106739580",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — SBC Exports Limited has informed the withdrawal/cancellation of the resolution relating to the issuance of equity shares to promoters and promoter Group by conversion of existing unsecured loans on a preferential basis and all ancillary Resolutions related thereof approved by the Board at its meeting held on 29th May, 2026.",
+    "doc_id": "106739645",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — SBC Exports Limited has informed the withdrawal/cancellation of the proposed Preferential Issue of 27516513 Equity Share of the face value of INR 1 each at an price of INR 36.00, upon the conversion unsecured Loan of INR 99,05,94,474/- only, to promoters and promoter Group on a preferential basis and all ancillary Resolutions related thereof earlier approved by the Board of Directors at its meetin",
+    "doc_id": "106739920",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"For decleration of the Financial Result for Quarter ended on 30th June 2026\".",
+    "doc_id": "106750868",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Dubai based Company HUXXE Readymade Garments Trading LLC for an amount of INR 7.5 crore",
+    "doc_id": "106770058",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from a Dubai-based Company M/s GAWGEE BROTHERS WHOLESALERS CO. LLC for an amount of INR 22 Crores",
+    "doc_id": "106770064",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Intimation pursuant to Regulation 36(1)(b) of the SEBI (LODR) Regulations, 2015 Dispatchof Letter with Web-Link to Annual Report",
+    "doc_id": "106771544",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — SBC Exports Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106819228",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Ministry of Electronics and Information Technology through (NICSI) for an amount of INR 1.22 cr.",
+    "doc_id": "106870593",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SBC Exports Limited runs three businesses. It manufactures and sells garments (T-shirts, denims, sweatshirts, trousers, jackets and hosiery under the F-Route, SBC Design+ and IEDEE brands, plus some handmade carpets) in India and to buyers in Dubai. It supplies IT support and manpower services, mainly to government bodies and institutions. Through its wholly owned subsidiary Mauji Trip Limited it sells travel and tour services. In FY2025-26 segment revenue was ₹171.23 crore from garments (about 42%), ₹130.19 crore from IT support services (about 32%) and ₹104.07 crore from tour and travel (about 26%), out of ₹405.49 crore in total. Consolidated revenue from operations was ₹403.21 crore. Growth has continued since then: Q1 FY2027 revenue was ₹121.08 crore against ₹72.46 crore a year earlier, and trailing four-quarter sales reached ₹531 crore.",
+  "new": [
+   {
+    "name": "Mauji Trip travel and tourism business",
+    "kind": "business_line",
+    "what": "This is a travel business run through a wholly owned subsidiary, Mauji Trip Limited. It sells tour packages, flight and hotel bookings, visa help and corporate travel. It is unrelated to the company's garment roots. Revenue went from about ₹19.7 crore in FY2023-24 to ₹104.07 crore in FY2025-26, so it is already about a quarter of segment revenue. The company has also launched a new Mauji Trip website and calls travel a key future growth contributor.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Mauji Trip Limited was incorporated in 2021.",
+    "numbers": {
+     "revenue_cr": 104.07,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 25.7,
+     "growth_pct": 47.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "position Mauji Trip as one of the key contributors to the Company's future growth journey",
+     "market": null
+    },
+    "numbers_note": "The share is ₹104.07 crore out of total segment revenue of ₹405.49 crore. Growth is computed from ₹70.46 crore in FY2024-25. The FY2023-24 figure was ₹1,973.02 lakh, which is ₹19.73 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Travel was ₹104.07 crore, or 25.7% of FY2025-26 segment revenue. It grew about 48% against about 34% for the whole company, so on stated trends its share stays at or above a quarter.",
+    "earnings_effect": "This is a low-margin business. Segment PBIT was ₹4.71 crore on ₹104.07 crore of revenue (about 4.5%), against ₹32.59 crore on ₹171.23 crore (about 19%) for garments. Its growth therefore adds sales much faster than profit, although its PBIT tripled from ₹1.53 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Revenue from the Tour & Travel Services segment increased to ₹104.07 crore in FY 2025-26, compared with ₹70.46 crore in FY 2024-25."
+     },
+     {
+      "doc": "R1",
+      "quote": "The segment's Profit Before Tax and Interest increased to ₹4.71 crore, compared with ₹1.53 crore in FY 2024-25."
+     },
+     {
+      "doc": "R1",
+      "quote": "recorded Revenue from Operations of ₹10,406.74 Lakhs, as compared to ₹7,045.69 Lakhs in the financial year 2024–25"
+     }
+    ],
+    "watch": "Travel booking revenue is high-volume and thin-margin, so faster growth here may dilute group margins unless profitability improves."
+   },
+   {
+    "name": "Garment exports to Dubai and the Middle East",
+    "kind": "geography",
+    "what": "The company has started winning repeated garment export orders from Dubai-based buyers HUXXE Readymade Garments Trading and Gawgee Brothers Wholesalers. In the last year these four orders added up to about ₹54.5 crore. The company calls these orders the key to entering the global market. It names export order inflows as a main driver of FY2026 revenue acceleration.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The first order in the filings is a ₹7 crore 'repeat' order in January 2026, which implies earlier smaller shipments. The ₹22 crore Gawgee order came in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 54.5,
+     "capex_cr": null,
+     "target": "the Company expects its export business to become an increasingly meaningful contributor to its overall growth",
+     "market": "Middle East, particularly Dubai and surrounding markets"
+    },
+    "numbers_note": "Order value is the sum of four disclosed orders: ₹7 crore (F003), ₹18 crore (F014), ₹7.5 crore (F023) and ₹22 crore (F024). The FY2025-26 foreign exchange inflow is stated as USD 7,894.40 thousand. At 85 per US$ that is about ₹67 crore; the document gives no rate for this line. The order filings imply about ₹94-96 per US$.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Export orders of about ₹54.5 crore in the last year equal about 10% of trailing sales of ₹531 crore. Management says it will keep focusing on and expanding exports.",
+    "earnings_effect": "Not stated for exports specifically. Garments as a whole earned PBIT of ₹32.59 crore on ₹171.23 crore in FY2025-26. Orders carry 90-day payment terms.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "Our Company was consistently striving to enter in the Global market and this Export order can be seen as the key to unlock new opportunities outside the country."
+     },
+     {
+      "doc": "R1",
+      "quote": "During FY2026, strong garment and export order inflows emerged as important drivers of revenue acceleration, supported by improved execution capabilities and a healthy order pipeline."
+     }
+    ],
+    "watch": "Exports depend on two Dubai buyers paying 90 days after delivery, so concentration and receivable risk are high."
+   },
+   {
+    "name": "F-Route direct-to-consumer website and brand building",
+    "kind": "product",
+    "what": "In June 2026 the company launched an F-Route Clothing website. This is its move from B2B trading into direct-to-consumer (D2C) sales. It backs this with sales on Amazon, Flipkart, Myntra and Meesho, a Punjab Kings IPL associate sponsorship and celebrity brand ambassadors. The aim is to turn F-Route into a recognised domestic consumer apparel brand.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The website launched on 2026-06-02. The Punjab Kings association was during FY2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "transform F-Route into a more recognisable apparel brand",
+     "market": "India's apparel and textile market"
+    },
+    "numbers_note": "No revenue or marketing-spend figures are given for F-Route or D2C.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, target or spend figures for the D2C channel or the brand.",
+    "earnings_effect": "The company expects higher gross margins from moving from B2B to D2C sales. Sponsorships and celebrity endorsements add marketing cost, but no amount is stated.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "the Company has now expanded into the direct-to-consumer (D2C) segment through this dedicated digital platform."
+     },
+     {
+      "doc": "F015",
+      "quote": "Transitioning from traditional B2B trading to D2C sales enables the Company to bypass intermediary"
+     },
+     {
+      "doc": "R1",
+      "quote": "through its association with the Punjab Kings (PBKS) cricket team as a Sponsored Associate Partner."
+     }
+    ],
+    "watch": "No sales have been disclosed, so it is unproven whether brand spending turns into meaningful, profitable consumer revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-02",
+    "what": "Extension of an existing contract for technical and non-technical manpower services",
+    "customer": "Mahamana Pandit Madan Mohan Malaviya Cancer Centre & Homi Bhabha Cancer Hospital, BHU, Varanasi",
+    "value_cr": 32,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "Banaras Hindu University (BHU), Varanasi amounting approx 32cr."
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Export order for T-shirts, trousers, shorts and other garments",
+    "customer": "Gawgee Brothers Wholesalers Co. LLC, Dubai",
+    "value_cr": 22,
+    "new_segment": false,
+    "doc": "F024",
+    "quote": "for a value of US $ 2302400.00 (INR 22 Crores Approx) from M/s GAWGEE BROTHERS WHOLESALERS CO. LLC, a Dubai based Textile Company."
+   },
+   {
+    "date": "2026-06-02",
+    "what": "Repeat garment export order",
+    "customer": "HUXXE Readymade Garments Trading LLC, Dubai",
+    "value_cr": 18,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "for a value of ₹ 18 Crore (Rupees Eighteen Crore only ) from a Dubai based Textile Company."
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Repeat garment export order",
+    "customer": "HUXXE Readymade Garments Trading LLC, Dubai",
+    "value_cr": 7.5,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "for a value of USD$ 794110.15 (INR 7.5 Crore) (Rupees Seven Crore Fifty lakhs only )"
+   },
+   {
+    "date": "2026-01-21",
+    "what": "Repeat garment export order",
+    "customer": "HUXXE Readymade Garments Trading LLC, Dubai",
+    "value_cr": 7,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "for a value of ₹ 7 Crore (Rupees Seven Crore only ) from a Dubai based Textile Company."
+   },
+   {
+    "date": "2026-11-25",
+    "what": "Manpower supply work order",
+    "customer": "Ministry of Electronics and Information Technology through NICSI (ICSI, New Delhi)",
+    "value_cr": 1.22,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "Bagging/Receiving of orders/contracts from Ministry of Electronics and Information Technology through (NICSI) for an amount of INR 1.22 cr."
+   },
+   {
+    "date": "2026-07-27",
+    "what": "Manpower supply work orders",
+    "customer": "Ministry of Electronics and Information Technology through NICSI (ICSI, New Delhi)",
+    "value_cr": 0.52,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "Bagging/Receiving of orders/contracts from Ministry of Electronics and Information Technology through (NICSI). for an amount of Rs. 52,19,862/-"
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Office support, project management support and rollout services",
+    "customer": "Ministry of Electronics and Information Technology through NICSI",
+    "value_cr": 0.26,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "The aggregate purchase order cost of the said Work-Order is ₹ 25,53,464/-"
+   },
+   {
+    "date": "2025-12-15",
+    "what": "Manpower services contract, initially for one year and extendable up to 3 years",
+    "customer": "Indian Institute of Technology, Jodhpur",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "Work Order for providing Service of Manpower has been awarded to us by Indian Institute of Technology"
+   },
+   {
+    "date": "2025-12-12",
+    "what": "Manpower services contract for one year from 1 January 2026",
+    "customer": "Management Development Institute, Gurgaon",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "Subject: Work Order Awarded by the Management Development Institute (MDI Gurgaon)"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Punjab Kings (IPL cricket team)",
+    "what": "F-Route is a Sponsored Associate Partner of the team",
+    "opens": "National consumer visibility for the F-Route apparel brand, especially among younger buyers",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "through its association with the Punjab Kings (PBKS) cricket team as a Sponsored Associate Partner."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Amazon, Flipkart, Myntra and Meesho",
+    "what": "E-commerce marketplace tie-ups for F-Route",
+    "opens": "Online, nationwide reach for its apparel brand",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "strategic tie-ups with leading e-commerce platforms such as Amazon, Flipkart, Myntra, and Meesho"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "International buyers are diversifying sourcing away from China towards India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Growing global demand, coupled with the \"China+1\" sourcing strategy adopted by international buyers, has created new opportunities for Indian textile manufacturers."
+   },
+   {
+    "condition": "Trade connectivity with West Asia is reopening, which lets deferred export volumes recover",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The reopening and strengthening of trade connectivity across the West Asia region also creates an opportunity to pursue deferred export opportunities, recover impacted volumes and develop new customer relationships."
+   },
+   {
+    "condition": "Prices of raw materials such as cotton, yarn and packaging are volatile",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Significant variations in input costs may impact margins."
+   },
+   {
+    "condition": "Demand for organised staffing and manpower outsourcing is growing in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "India is expected to remain one of the fastest-growing staffing markets globally, supported by favourable demographics,"
+   }
+  ],
+  "summary": "Three things are new at SBC Exports. The largest is the Mauji Trip travel subsidiary, set up in 2021. It already brings in ₹104 crore, about 26% of segment revenue, after growing about 48% in FY2025-26, but at only about a 4.5% PBIT margin against about 19% in garments. The second is garment exports to Dubai buyers. Disclosed orders in the last year total about ₹54.5 crore, roughly 10% of trailing sales of ₹531 crore, and the company credits exports with driving its revenue jump. The third is the June 2026 launch of a direct-to-consumer website for the F-Route brand, backed by an IPL sponsorship and marketplace listings. The company expects D2C to lift gross margins but gives no sales figure. The IT/manpower orders (largest about ₹32 crore from BHU) are ordinary work for an existing business, and no order-book figure is disclosed. What is unproven: travel's ability to earn better margins, dependence on two Dubai buyers paying on 90-day terms, and whether brand spending produces consumer sales. Investors should also note two governance-sensitive items. Shareholders were asked to approve up to ₹200 crore a year of packaging purchases from Korporate Bizmax, a related party linked to the promoters, with ₹21.50 crore already bought by June 2026. A ₹99 crore promoter loan-to-equity conversion was approved and then withdrawn.",
+  "nothing_new_because": null
+ }
+}

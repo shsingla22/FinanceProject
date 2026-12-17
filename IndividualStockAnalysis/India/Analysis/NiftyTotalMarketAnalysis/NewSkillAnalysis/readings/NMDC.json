@@ -1,0 +1,943 @@
+{
+ "symbol": "NMDC",
+ "stamp": "9c9266ac52942763fcedd3669171175b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:35:20",
+ "usage": {
+  "input": 60271,
+  "output": 15105,
+  "seconds": 120
+ },
+ "cost_usd": 0.543184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 32387.0,
+   "sales_prev_ttm_cr": 26690.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6638.0,
+   "sales_growth_latest_quarter": 0.0407651301348384,
+   "opm_pct": 29.0,
+   "industry": "Industrial Minerals",
+   "broad_industry": "Minerals & Mining",
+   "market_value_rank": 160
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653273",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-30",
+    "title": "Investor presentation",
+    "doc_id": "106648774",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-04",
+    "title": "Investor presentation",
+    "doc_id": "106518968",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106443934",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — Prices of Iron Ore w.e.f. 15th November 2025 Reg.",
+    "doc_id": "106446237",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Details of Production & Sales of Iron Ore (Provisional) for and upto November, 2025.",
+    "doc_id": "106458460",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — General Updates - Clarification sought on volume movement in the shares of NMDC Limited.",
+    "doc_id": "106468369",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates - MoU with the Colorado School of Mines for Academic & Research Collaboration",
+    "doc_id": "106476736",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025 - Details of Production & Sales of Iron Ore (Provisional) for and upto December, 2025.",
+    "doc_id": "106485189",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106490757",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Prices of Iron Ore w.e.f. 09th January 2026 Reg.",
+    "doc_id": "106492653",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106493390",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106498337",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Disclosure of material issue — NMDC Limited has informed regarding Disclosure of material issue - Commencement of Coal Mining Operation.",
+    "doc_id": "106506067",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106509432",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "News Verification — The Exchange has sought clarification from NMDC Limited with respect to recent news item captioned NMDC exploring coal reserves in Canada to boost steel capacity.. The response from the Company is awaited.",
+    "doc_id": "106512630",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106512878",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106515129",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026 - Details of Production & Sales of Iron Ore (Provisional) for and upto January, 2026.",
+    "doc_id": "106516707",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — NMDC Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517509",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates-Prices of Iron Ore w.e.f. 10th February 2026.",
+    "doc_id": "106527415",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "News Verification — The Exchange has sought clarification from NMDC Limited with respect to recent news item captioned NMDC exploring coal reserves in Canada to boost steel capacity.. The response from the Company is attached.",
+    "doc_id": "106538998",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026-Details of Production & Sales of Iron Ore (Provisional) for and upto February, 2026.",
+    "doc_id": "106548159",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — Prices of Iron Ore w.e.f. 06th March 2026",
+    "doc_id": "106550994",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106557192",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — General Updates-Memorandum of Understanding (MoU) with the Gujarat Mineral Development Corporation Limited (GMDC)",
+    "doc_id": "106558572",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General Updates-Intimation of the receipt of order issued by Ministry of Steel, Government of India in respect of appointment of Shri Krishna Kumar Thakur as Director (Personnel) on the Board of the Company",
+    "doc_id": "106559550",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates - Intimation of the receipt of order issued by Ministry of Steel, Government of India in respect of appointment of Shri Anurag Kapil as Director (Finance) on the Board of the Company.",
+    "doc_id": "106560575",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106561844",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106575547",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106575551",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576555",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026-Details of Production & Sales of Iron Ore (Provisional) for and upto March, 2026.",
+    "doc_id": "106577351",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-05",
+    "title": "General Updates — General Updates - Prices of Iron Ore w.e.f. 05th April 2026 Reg.",
+    "doc_id": "106579792",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — General Updates - Disclosure under Regulation 31(4) of SEBI (Substantial Acquisition of Shareand Takeovers) Regulations, 2011.",
+    "doc_id": "106581923",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106589959",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026 - Monthly Production and Sales.",
+    "doc_id": "106607281",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106610532",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — NMDC Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648098",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106651222",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates - Prices of Iron Ore w.e.f. 03rd June 2026",
+    "doc_id": "106653267",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106683385",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106693763",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Prices of Iron Ore w.e.f. 10th July 2026",
+    "doc_id": "106693789",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates-Intimation of the receipt of order issued by Ministry of Steel, Government of India in respect of appointment of Shri Vivek Nishant Nath as Director (Commercial) on the Board of the Company",
+    "doc_id": "106698428",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106702811",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719386",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106721063",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106732802",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — NMDC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745117",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106745346",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106754082",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Cessation — Cessation of Mr Ashish Chatterjee as Government Director of the company w.e.f. August 24, 2026.",
+    "doc_id": "106759368",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764912",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106767194",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106772962",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106773088",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Newspaper publication Notice to Shareholders regarding special window for transfer and dematerialization (Demat) of physical securities.",
+    "doc_id": "106774508",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106775804",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106785016",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106796272",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Details of Production & Sales of Iron Ore (Provisional) for and upto September, 2026.",
+    "doc_id": "106804994",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106816301",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Appointment — Appointment of Ms Sarita Chauhan as Non- Executive - Government Director of the company w.e.f. October 12, 2026.",
+    "doc_id": "106816392",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Details of Production & Sales of Iron Ore (Provisional) for and upto October, 2026.",
+    "doc_id": "106839765",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106856004",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — NMDC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857627",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106857658",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875876",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106880929",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885691",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NMDC is a government-controlled miner (the President of India holds 60.79%). It mines and sells iron ore lump and fines from Chhattisgarh (Kirandul, Bacheli) and Karnataka (Donimalai, Kumaraswamy) to Indian steel makers, among them NMDC Steel, RINL, JSW, AMNS, JSPL and secondary steel plants around Raipur. In FY26 revenue from operations was ₹31,554 crore. Iron ore sales were ₹24,723 crore, about 78%. 'Other sales' were ₹6,831 crore, about 22%, and the call attributes this line mainly to a one-off trade in NMDC Steel's hot-rolled coils. The company also has ore made into pellets under a job-work arrangement with KIOCL and has a small gold operation in Australia through Legacy Iron Ore.",
+  "new": [
+   {
+    "name": "Coal mining in Jharkhand (Tokisud North thermal coal, Rohne coking coal)",
+    "kind": "business_line",
+    "what": "NMDC has entered coal, a new mineral in a new state. It began mining operations at the Tokisud North thermal coal mine (2.3 MT a year) in January 2026 and plans to open the Rohne coking coal block (8 MT a year peak) around the end of Q3 FY27. Management says most of the coal will be sold by auction at prices well above those of Coal India's fuel supply agreements. The statutory auditor has now appointed a branch auditor for a 'Coal Mining Project, Hazaribagh', which confirms it is being set up as a separate operating unit.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mining operations at Tokisud North began on 23 January 2026. The date of commercial production was still to be announced.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Tokisud about 1 million ton of coal in FY27. Peak 2.3 MT at Tokisud and 8 MT at Rohne within one and a half to two years. 'within three years you will have a coal top line of sales of not less than INR5,000 crores to INR8,000 crores'",
+     "market": null
+    },
+    "numbers_note": "Management gives about ₹500–600 crore of revenue per million tons, calling it 'very preliminary and approximate'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's three-year coal sales target of ₹5,000–8,000 crore equals about 15–25% of the last four quarters' sales of ₹32,387 crore. The share would be lower if iron ore sales grow as planned.",
+    "earnings_effect": "Management indicates an average EBITDA margin of 30–40% on coal. That is below the roughly 42% it says the standalone iron ore business earns, so coal would dilute margins somewhat while adding profit.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "Annual Production Capacity of the Tokisud North Coal Mine is 2.30 MT of Thermal Coal."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, no, they are all open cast mines and within three years you will have a coal top line of sales of not less than INR5,000 crores to INR8,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So if 1 million ton is there, I think approximately that should account for around INR500 to INR600 crores, I think. And if we take an average EBITDA of 30 to 40%, so that would be the first year revenue."
+     }
+    ],
+    "watch": "Several approvals for Rohne were still pending, and no filing shows commercial coal production or coal revenue yet, so both the ₹5,000–8,000 crore target and the auction prices are unproven."
+   },
+   {
+    "name": "Deposit 4 and Deposit 13 iron ore mines and the push to 100 MT",
+    "kind": "capacity",
+    "what": "After about 50 years NMDC has opened a new Bailadila iron ore mine, Deposit 4. It sits in NCL, a joint venture with CMDC in which NMDC holds 51%. A second new mine, Deposit 13, is planned for this year. These two mines are part of a plan to roughly double output from 53 MT in FY26 to 100 MT by 2030, backed by about ₹6,000 crore of capex in FY27 and ₹7,000–10,000 crore a year after that. This is more of the same product, but it is a large step-up in volume.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Deposit 4 was opened before the 1 June 2026 call, with commercial mining expected from July 2026. Deposit 13 was expected to start around Q2 FY27, subject to clearances.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Deposit 4: about 1 MT in FY27, 2 MT next year, then a peak of 7 MT. Deposit 13: about 0.5 MT in FY27, about 2 MT next year, initial peak of 10 MT, rising to 20–21 MT in 4–5 years. Company-wide: 60 MT in FY27 and 100 MT by the end of the decade.",
+     "market": null
+    },
+    "numbers_note": "No revenue or capex figure is given for these two mines on their own. The share band below is based on tonnage, not rupees.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Peak capacity of 7 MT at Deposit 4 plus an initial 10 MT at Deposit 13 is 17 MT, about a third of FY26 sales volume of 50.2 MT. Against a larger company three years out, and with Deposit 13 still ramping, the share of sales would fall roughly in the 10–25% band at the company's ore prices.",
+    "earnings_effect": "Not stated for these mines. Management guides the company-wide EBITDA margin at 42–43% for FY27 and says cost per ton has fallen from about ₹1,000 to about ₹800 in Bailadila.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "followed by once the infrastructure is all ready by another one and a half to two years, then it will be ramped up to 7 million ton, which is the peak rated capacity of Deposit 4."
+     },
+     {
+      "doc": "T1",
+      "quote": "and then the peak rated capacity initially is 10 million ton, but we plan to ramp it up to 20 to 21 million ton in 4 years to 5 year’s time."
+     },
+     {
+      "doc": "T1",
+      "quote": "We'll not be able to do 100 without this, but 60 we can."
+     }
+    ],
+    "watch": "Production in April–November 2026 rose to 38.33 MT from 31.48 MT, but sales were flat at 30.18 MT against 30.29 MT, so the extra output is not yet turning into extra sales."
+   },
+   {
+    "name": "Pellets: Nagarnar slurry pipeline and pellet plant, and DR-grade pellets via KIOCL",
+    "kind": "capacity",
+    "what": "In September 2026 NMDC commissioned a ₹5,427 crore complex in Bastar. It includes an iron ore processing plant, a slurry pipeline (15 MT, from Bacheli to Nagarnar) and a pellet plant. Separately, KIOCL turns NMDC ore into pellets under a job-work arrangement: 30.08 lakh tons of ore went to it in FY26, and NMDC targets 3–3.3 MT of pellets this year. NMDC is also trying to make 67% Fe direct-reduction (DR) grade pellets, which it says would be a first in India and could earn a premium of $20–30 a ton.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The KIOCL job work grew in FY26. The Bastar complex was commissioned around 27 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5427,
+     "target": "3–3.3 MT through KIOCL in FY27, and 'around 15 million tons of pellet making capacity' by the end of the decade",
+     "market": null
+    },
+    "numbers_note": "No pellet revenue is disclosed. FY26 pellet job-work expenses were ₹1,361 crore. The DR-grade premium is stated in US$ and has not been converted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give pellet volumes and a capacity target but no pellet price or revenue, so the share of sales cannot be sized from them.",
+    "earnings_effect": "Management expects DR-grade pellets to earn a premium of $20–30 a ton. Job-work costs rose 428% in FY26. Pellet margins are not stated.",
+    "evidence": [
+     {
+      "doc": "F058",
+      "quote": "Please find enclosed a Press Release titled ‘NMDC commissions Rs 5,427 crore Iron ore processing plant, slurry pipeline and pellet plant in Bastar, Chhattisgarh’."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect the current premium is around $20 to $30 for the DR grade pellet, that is what we are targeting to achieve that."
+     },
+     {
+      "doc": "T1",
+      "quote": "especially now that we plan by that time having around 3 plus 3 plus 7, around 15 million tons of pellet making capacity at that time."
+     }
+    ],
+    "watch": "The new plant has only just started up and DR grade had not yet been reached (66.5% Fe against a 67% target), so pellet volumes, quality and margins are unproven."
+   },
+   {
+    "name": "Branded blended iron ore from a Vizag blending yard",
+    "kind": "product",
+    "what": "The board has sanctioned about ₹3,000 crore for a blending yard at Vizag. It will mix ores from different stockpiles into a consistent branded grade, which management says no Indian miner sells today. The site is a port-based land parcel taken from RINL, which may later also host a pellet plant and critical-mineral processing. The target is to sell branded ore within about three years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Sanctioned by the board before the 1 June 2026 call. Completion expected in about 2–2.5 years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "NMDC 'would be the first company in 3 years' time will be selling branded iron ore'",
+     "market": "Steel plants near Vizag (RINL, Anakapalli, Steel Exchange) and the coastal market on India's west side"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or price for branded ore is given, so the share of sales cannot be sized.",
+    "earnings_effect": "Management expects branded ore to 'fetch a substantial premium'. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Board has sanctioned INR3,000 crores for the blending yard at Vizag and that will be our first output would be the, the branded iron ore from there, which I'm sure will fetch a substantial premium in the market because it increases blast furnace efficiency very substantially."
+     }
+    ],
+    "watch": "No Indian market for branded ore yet exists, and the premium is management's expectation, not a result."
+   },
+   {
+    "name": "Rare earths and critical minerals",
+    "kind": "business_line",
+    "what": "NMDC has set up a subsidiary dedicated to rare earths and other critical minerals. It signed a non-binding MoU with GMDC to jointly develop a rare earth mine in Gujarat and build processing facilities. Its main thrust is overseas, where management says it is scouting assets but has nothing concrete yet apart from the GMDC proposal.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoU with GMDC signed on 16 March 2026. The subsidiary was mentioned on the 1 June 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says profitability and investment 'cannot be predicted' and gives no size.",
+    "earnings_effect": "Not stated. Management says it cannot give a profitability guidance.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have actually also opened a subsidiary which is now completely dedicated to rare earths and other critical materials."
+     },
+     {
+      "doc": "F023",
+      "quote": "executed a Non-binding Memorandum of Understanding (MoU) on 16.03.2026 with Gujarat Mineral Development Corporation Limited (GMDC), a Government of Gujarat Enterprise to explore collaboration in Rare Earth Elements (REE) and associated minerals."
+     }
+    ],
+    "watch": "The MoU is non-binding and no asset has been secured, so this may never produce revenue."
+   },
+   {
+    "name": "Overseas mineral asset acquisitions (with a GIFT City subsidiary)",
+    "kind": "acquisition",
+    "what": "Management says a few overseas assets are at very advanced stages of acquisition, and it expects to spend ₹2,000–3,000 crore on overseas acquisitions this year. In September 2026 it incorporated NMDC Global IFSC Limited, a wholly owned subsidiary in GIFT City. Its existing Australian gold operation (Legacy Iron Ore) only broke even and has been cut back to focus on exploration.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Intent stated on the 1 June 2026 call. GIFT City subsidiary incorporated on 2 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we hope to acquire a couple of assets abroad as well' this year",
+     "market": null
+    },
+    "numbers_note": "Management gives the acquisition spend as a range of ₹2,000–3,000 crore for the year, not a single figure. No asset has been named.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No target asset, mineral or revenue is disclosed.",
+    "earnings_effect": "Not stated. Management says it would borrow only if 'big ticket global acquisitions fructify'; otherwise it would fund internally.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But I think overall the capex on acquisition, the back of the envelope calculation is wherever we stand today as of today, we should be spending INR2,000 crores to INR3,000 crores on acquisition of assets abroad this year."
+     },
+     {
+      "doc": "F052",
+      "quote": "NMDC Global IFSC Limited (CIN: U66190GJ2026GOI183169), has been incorporated as a wholly owned Subsidiary of NMDC Limited in International Financial Services Centre (IFSC), GIFT City, Gujarat on 2nd September 2026."
+     }
+    ],
+    "watch": "No deal had been announced in the filings up to December 2026, and the existing overseas gold venture has only broken even."
+   },
+   {
+    "name": "Trading of NMDC Steel's HR coils (temporary)",
+    "kind": "business_line",
+    "what": "In FY26 NMDC bought hot-rolled (HR) coils from NMDC Steel, which was short of cash, and resold them. 'Other sales' rose to ₹6,831 crore and purchases of traded goods to ₹3,942 crore. Management calls this a one-time measure, with no such trades in Q1 FY27 and very few expected afterwards. It is listed here because it inflated FY26 revenue and cut margins, not because it is a lasting new business.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "FY26, mostly in Q4 (other sales of ₹3,893 crore in that quarter).",
+    "numbers": {
+     "revenue_cr": 6831,
+     "revenue_period": "FY26 'Other Sales'",
+     "share_of_sales_pct": 21.6,
+     "growth_pct": 690,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'hopefully such transaction would be very minimal if at all it happens this year'",
+     "market": null
+    },
+    "numbers_note": "The documents do not split 'Other Sales' between HR coils and anything else. The share is ₹6,831 crore divided by FY26 revenue from operations of ₹31,554 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the trading has stopped and will be minimal if it recurs.",
+    "earnings_effect": "It lowered the margin. FY26 EBITDA margin fell to 34% from 42% and Q4 to 27% from 37%, while management says standalone iron ore stayed at about 42%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you see our EBITDA, it has come down from 42% to 33%, essentially because of steel business."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's been done and dusted. We have had no transaction of that sort in Q1 as of date."
+     }
+    ],
+    "watch": "The trade could recur if NMDC Steel needs cash again, and NMDC still has large dues to recover from NMDC Steel (and RINL)."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-16",
+    "kind": "mou",
+    "with": "Gujarat Mineral Development Corporation Limited (GMDC)",
+    "what": "Non-binding MoU to work together on rare earth elements, including joint development of GMDC's rare earth mine in Gujarat and joint processing.",
+    "opens": "Rare earths and critical minerals within India",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "The MoU aims to strengthen cooperation towards securing India’s critical mineral supply chain and developing an integrated rare earth value chain in India covering exploration, mining, processing, separation and downstream manufacturing."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "CMDC (through NCL)",
+    "what": "Joint venture in which NMDC holds 51%, through which the Deposit 4 iron ore mine was opened and Deposit 13 is planned.",
+    "opens": "New Bailadila iron ore deposits",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "That is of course under the NCL banner, NMDC-CMDC banner, where we have 51% stake."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "KIOCL",
+    "what": "Job-work arrangement under which KIOCL turns NMDC ore into pellets, with trials aimed at DR-grade pellets.",
+    "opens": "Pellet sales and possibly DR-grade pellets",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "But we'll do 3.3 million ton out of KIOCL."
+   },
+   {
+    "date": "2025-12-24",
+    "kind": "mou",
+    "with": "Colorado School of Mines (USA)",
+    "what": "Research collaboration in mining, mineral processing, metallurgy and AI/ML.",
+    "opens": "Research and technology access, with no commercial line",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "to establish a framework for research collaboration in mining, mineral processing, metallurgy, AI/ML in mining and related areas."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steel makers are adding a great deal of capacity, both secondary plants around Raipur and large customers, which supports demand for NMDC's low-phosphorus ore.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "There's no doubt that plant usage has been a huge amount of capacity expansion in the secondary sector in the Raipur area where we are the dominant supplier."
+   },
+   {
+    "condition": "Iron ore prices fell in FY26 (average realization down 4% to ₹4,921 a ton) and management expects them to stay range-bound rather than rise sharply. Notified lump prices moved between ₹5,250 and ₹5,700 a ton from April to December 2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "they would be fairly range-bound rather than having a, I don't expect a sharp increase, they would be rather range-bound."
+   },
+   {
+    "condition": "Consent-to-operate limits sit below environmental clearance capacity, which caps how much NMDC may produce.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now we have an EC capacity of 64.8, but a CTO of around 55.4."
+   },
+   {
+    "condition": "A 30% export duty on iron ore makes exporting ore uneconomic.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "With a 30% export duty, it doesn't make too much of a sense to do that."
+   },
+   {
+    "condition": "Completing the doubling of the rail line from Bailadila lifts the amount of ore that can be moved out.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So the capacity of course will increase to around 40 million ton immediately once it is done from the present 28 to 30."
+   }
+  ],
+  "summary": "NMDC is still essentially an iron ore miner. Its most material new business is coal: Tokisud North thermal coal (2.3 MT) began mining operations in January 2026 and Rohne coking coal (8 MT) is due to open around Q3 FY27. Management targets ₹5,000–8,000 crore of coal sales within three years, about 15–25% of the last four quarters' sales of ₹32,387 crore, at a 30–40% EBITDA margin that is somewhat below iron ore's roughly 42%. Volume growth from the new Deposit 4 and Deposit 13 mines (17 MT at initial peak), a ₹5,427 crore pellet plant and slurry pipeline commissioned in September 2026, and a ₹3,000 crore Vizag blending yard for branded ore extend the core business. However, none of these has disclosed revenue yet. Rare earths and overseas acquisitions (₹2,000–3,000 crore planned this year) are at the intent stage, with only a non-binding MoU and a new GIFT City subsidiary so far. The jump in FY26 revenue came largely from one-off HR coil trading for NMDC Steel, which cut the EBITDA margin to 34% and has since stopped. What is unproven: coal has no reported revenue yet, iron ore sales volumes for April–November 2026 were flat year on year despite 22% higher production, and the latest quarter's 29% operating margin is below the 42–43% management guided.",
+  "nothing_new_because": null
+ }
+}

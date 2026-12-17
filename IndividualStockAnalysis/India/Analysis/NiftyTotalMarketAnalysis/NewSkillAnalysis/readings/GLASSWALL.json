@@ -1,0 +1,490 @@
+{
+ "symbol": "GLASSWALL",
+ "stamp": "84b2c8bba88ba9ae18eff88fad4b05b4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:39:13",
+ "usage": {
+  "input": 71169,
+  "output": 11251,
+  "seconds": 91
+ },
+ "cost_usd": 0.5096959999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 484.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 131.0,
+   "sales_growth_latest_quarter": 0.03149606299212593,
+   "opm_pct": 29.0,
+   "industry": "Other Construction Materials",
+   "broad_industry": "Other Construction Materials",
+   "market_value_rank": 1107
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852381",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106816069",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842950",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-06",
+    "title": "Investor presentation",
+    "doc_id": "106808915",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Intimation under Regulation 6 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106783322",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — Intimation under Regulation 7 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015''.",
+    "doc_id": "106783330",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Intimation Under Regulation 8(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106783337",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Intimation under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106783345",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Resignation — Resignation of Mr Prakash Bagla as Non- Executive Director of the company w.e.f. September 18, 2026.",
+    "doc_id": "106784888",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Reconstitution of Audit Committee, Nomination and Remuneration Committee and Stakeholders Relationship Committee consequent to the resignation of Mr. Prakash Bagla (DIN: 03043874) from the office of Director of the Company w.e.f. September 18, 2026'.",
+    "doc_id": "106795448",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Glass Wall Systems (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106808894",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Appointment — Appointment of Mr Amit Jawahar Hemrajani as Non- Executive Director of the company w.e.f. October 06, 2026.",
+    "doc_id": "106808901",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Press Release\".",
+    "doc_id": "106808913",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Intimation for change in Corporate Identification Number (CIN) and Listing Status of Glass Wall Systems (India) Limited'.",
+    "doc_id": "106810191",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Bagging/Receiving of orders/contracts — Intimation regarding receipt of Letter of Intent (\"LOI\")",
+    "doc_id": "106819245",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Glass Wall Systems (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842880",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release\".",
+    "doc_id": "106842903",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Bagging/Receiving of orders/contracts — intimation regarding receipt of order",
+    "doc_id": "106864809",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 24, 2026.",
+    "doc_id": "106869825",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Glass Wall Systems designs, makes and installs building façades: aluminium-and-glass curtain walls, window walls, cladding, railings and louvres. It makes them at a single factory at Vile Bhagad in Maharashtra and works through three verticals. The first is domestic turnkey façades for Grade A developers such as Bagmane, Prestige, K Raheja, Embassy and Lodha, at ~49% of FY26 sales (₹223 crore). The second is international façade product supply to façade contractors in the US and Australia, at ~45% (₹207 crore). The third is ultra-luxury fenestration (premium windows and doors) through Yes Systems/ORIA, at ~6% (₹27 crore). In H1 FY27 the split was domestic ₹140 crore, international ₹76 crore and fenestration ₹22 crore, out of ₹239 crore in total.",
+  "new": [
+   {
+    "name": "In-house Glass Processing Unit (backward integration)",
+    "kind": "capacity",
+    "what": "The company is building its own glass processing unit at Vile Bhagad so that it no longer buys processed glass from third parties. Civil construction is at an advanced stage, all machinery orders are placed and advances have been paid. The project is funded partly by the IPO fresh issue. It will not add sales to outside customers, but management expects it to lift EBITDA margin and give tighter control of quality and lead times.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Funded from the September 2026 IPO; construction underway as of the Q1 FY27 call (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80,
+     "target": "commissioning expected by August 2027; expected to improve EBITDA margins by ~100–150 basis points over time",
+     "market": null
+    },
+    "numbers_note": "The presentations and the Q1 call give project cost as ₹80 crore: ₹50 crore from IPO proceeds (₹35 crore to be deployed in FY27 and ₹15 crore in FY28) and the rest from internal accruals. In the Q2 call the MD called it 'around Rs.70-odd crores'. The Q1 call said commissioning would start in about 8 months; the latest call says July–August 2027.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is captive capacity that feeds the company's own façades, not a new revenue line. Its stated effect is on margin: +1 to 1.5 percentage points of EBITDA margin, starting around Q3–Q4 FY28.",
+    "earnings_effect": "Management expects EBITDA margin to rise by about 1–1.5 percentage points once the unit runs. Depreciation will rise on roughly ₹70–80 crore of capex.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The facility is expected to improve EBITDA margins by ~100–150 basis points over time, while reducing dependence on external processed-glass suppliers and enhancing supply-chain control."
+     },
+     {
+      "doc": "T2",
+      "quote": "The entire project cost was Rs.80 crores. We have raised Rs.50 crores through primary and the rest was through internal accruals."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are already in an advanced stage of civil construction."
+     }
+    ],
+    "watch": "Commissioning has already shifted from about 8 months out (October call) to July–August 2027, and the 1–1.5 point margin gain is unproven until the plant runs."
+   },
+   {
+    "name": "Ultra-luxury fenestration (Yes Systems / ORIA)",
+    "kind": "business_line",
+    "what": "This is a premium windows-and-doors business for ultra-luxury residences. It uses engineering from European partner companies, with assembly and installation done by Glass Wall in India. It came in through the Yes Systems acquisition in 2025-26 and is led by director Amit Hemrajani. It is shifting from one-off private homes (B2C) to luxury residential projects (B2B). It is growing fastest of the three verticals, and management says it bids on very large jobs, such as a ₹450 crore quote in Delhi.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Yes Systems acquired in 2025-26; fenestration was 12% of FY25 and 6% of FY26 sales",
+    "numbers": {
+     "revenue_cr": 22,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 9.2,
+     "growth_pct": 82,
+     "order_book_cr": 169,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "management expects 'substantial order booking in this particular segment' in Q3 and Q4 and calls it 'a huge growth driver for us maybe in the next year and continuing ahead'",
+     "market": "T2: a ₹1,000 crore market growing at 25% CAGR toward ₹3,000 crore; the presentations cite a 'Rs. 408 Bn fenestration market' (₹40,800 crore)"
+    },
+    "numbers_note": "Share of sales (9.2%) is ₹22 crore out of ₹239 crore H1 FY27 revenue. In Q2 FY27 alone fenestration was ₹16 crore, up 69%, or about 12% of quarterly revenue. The ₹169 crore order book is as of 31 July 2026. The two market-size figures in the documents are inconsistent.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Fenestration is already 9.2% of H1 FY27 sales and about 12% of Q2. Its ₹169 crore order book is about 17% of the ₹982 crore total book (July 2026) and about 35% of last-four-quarter sales of ₹484 crore. Management also guides to large bookings in Q3–Q4.",
+    "earnings_effect": "Management calls it a higher-margin business than domestic façades. It cited the mix shift toward fenestration as one reason for Q2's higher margin.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Fenestration business grew by 82% on a y-o-y basis to Rs. 22 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "and you would see that they are massive projects by size and obviously at a better margin just by the nature of that segment that we are in."
+     },
+     {
+      "doc": "P2",
+      "quote": "Domestic Rs. 626 Cr, International Rs. 186 Cr, Fenestration Rs.169 Cr"
+     }
+    ],
+    "watch": "Revenue depends on lumpy project execution (the MD warns not to read too much into 82% growth), and the large bids in Delhi and Mumbai are not yet won."
+   },
+   {
+    "name": "International façade product supply (US, Australia)",
+    "kind": "geography",
+    "what": "Since FY23 the company has engineered and manufactured ready-to-install façade panels for façade contractors in the US (mainly Reflection Window Wall) and Australia (SRG Global, Multiplex), without doing installation itself. It is a relatively recent business that has already grown to nearly half of sales. Glass Wall says it is India's largest façade exporter. The business shrank in H1 FY27 because of project timing, and management expects a strong second half from export jobs already funded and on the factory floor.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Exports began FY23 (first US contract about $2 million); Australia added in 2024-25",
+    "numbers": {
+     "revenue_cr": 76,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 31.8,
+     "growth_pct": -14,
+     "order_book_cr": 186,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "management expects 'a couple of jobs' to be awarded in the US in Q3–Q4 and sees export as a 'solid growth driver' on a 3-year view",
+     "market": "T2: the US façade market for an importer-supplier like the company is 'close to 30,000 crores', growing at around 6.5–7%"
+    },
+    "numbers_note": "Share of sales (31.8%) is ₹76 crore out of ₹239 crore H1 FY27 revenue. FY26 international revenue was ₹207 crore (45% of sales), up 80%. The ₹186 crore order book is as of 31 July 2026. From FY27, export revenue includes pass-through freight (₹14 crore in H1).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The business was 45% of FY26 sales (₹207 crore of ₹457 crore) and 32% in H1 FY27. Management intends to keep a similar segment balance.",
+    "earnings_effect": "Higher margin than domestic façades. In Q1 FY27 the CFO said lower export contribution hurt margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So it's a purely product supply sort of a business, where B2B product supply, where obviously margins are slightly better, and we don't hold the execution risk of projects."
+     },
+     {
+      "doc": "P1",
+      "quote": "International Façade business de-grew by 14% on a y-o-y basis to Rs. 76 crores"
+     }
+    ],
+    "watch": "New US awards are being held back by developers amid war-driven freight and commodity costs and the US midterms, so the export order book (₹186 crore in July) may not be replenished quickly."
+   },
+   {
+    "name": "Entry into Israel (and Canada) for façade exports",
+    "kind": "geography",
+    "what": "The MD visited Israel and Canada in October 2026 to open new export markets. In Israel, local players are short of capacity and are discussing jobs with Glass Wall. Management expects a first order in Q3 or Q4 FY27, probably a smaller job below about ₹50 crore, and bigger jobs over 1.5–2 years. Canada is at an exploratory stage.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Management visits in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'maybe in quarter 3 and quarter 4 we should have some sort of an order booking into Israel'; first job 'in the range of Rs.50-odd crores to start with'",
+     "market": null
+    },
+    "numbers_note": "No order has been booked yet. The ~₹50 crore figure is management's expectation for a first job.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A first job of up to ~₹50 crore is about 10% of last-four-quarter sales of ₹484 crore. Spread over a roughly 12-month export execution cycle, and set against a company guiding to 20–25% annual growth, it would be a low single-digit share unless the larger jobs management talks about follow.",
+    "earnings_effect": "Not stated specifically, though export supply is described as higher margin than domestic work.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also exploring a relationship into Israel, and that we find is very attractive."
+     },
+     {
+      "doc": "T1",
+      "quote": "I envisage that they will start with us on a smaller job, maybe below Rs.50 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "why I'm here is to basically try to develop Canada as a country where we could possibly export panels into."
+     }
+    ],
+    "watch": "No Israeli or Canadian order has been announced, and Israel's attractiveness is tied to a region affected by war."
+   },
+   {
+    "name": "Building-integrated photovoltaics (BIPV) façades",
+    "kind": "technology",
+    "what": "The company's R&D team is working on solar panels built into façade glass. The idea is to add machinery alongside the new glass processing line so it can make BIPV as a Glass Wall product. Management sees it becoming large over a five-year view and wants to be the first Indian façade maker to manufacture BIPV.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "R&D underway as of the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'from a 5-year standpoint, BIPVs will be huge'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capex, revenue target or timeline beyond a five-year view, so there is nothing to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So right now, as we speak, there's our R&D team working across BIPVs."
+     },
+     {
+      "doc": "T1",
+      "quote": "I find that maybe from a 5-year standpoint, BIPVs will be huge."
+     }
+    ],
+    "watch": "This is R&D only, with no product, machinery order or customer disclosed; management itself says it is 'exploring this angle'."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Façade job for a hotel project in Mumbai, booked in Q2 FY27",
+    "customer": null,
+    "value_cr": 90,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "See, in this past quarter, Q2, we booked a hotel project in Mumbai, right. It's close to a Rs.90-crores job"
+   },
+   {
+    "date": null,
+    "what": "Two data-centre façade jobs in south India, booked in Q2 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "and we booked 2 data center jobs in south of India, which is around Rs.35 crores, Rs.40 crores."
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Two 'Regular' letters of intent (each up to ₹50 crore) for domestic façade design, engineering, manufacture and installation",
+    "customer": "An Indian customer (not named in the excerpt)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "has received following two Regular* Letter of Intent (“LOI”) from an Indian customer on October 14, 2026"
+   },
+   {
+    "date": "2026-11-17",
+    "what": "A 'regular' work order (below ₹50 crore) for domestic façade work",
+    "customer": "An Indian customer (not named in the excerpt)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "received a following regular* Work Order from an Indian customer on November 17, 2026"
+   }
+  ],
+  "order_book": {
+   "value_cr": 957,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Our order book as of September end stands at around Rs.957 crores."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Yes Systems (ORIA brand)",
+    "what": "Acquisition of a premium fenestration business, listed under 2025-26 in the company's timeline",
+    "opens": "The ultra-luxury windows and doors segment, now the fastest-growing vertical",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Combine Yes Systems with the core façade business and expand ORIA in a Rs. 408 Bn fenestration market"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "European fenestration companies (not named)",
+    "what": "Imported engineering with local assembly and installation, with exclusivity for supply into India",
+    "opens": "High-end fenestration products the company could not engineer itself",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have tie-ups with companies in Europe and all around the world where we import the engineering, we do the local assembly, and we do the local installation."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Dowsil",
+    "what": "Exclusive supply agreement for low-carbon and carbon-neutral silicone",
+    "opens": "Low-embodied-carbon façade products for sustainability-focused clients",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Exclusive agreement for highquality low-carbon and carbon-neutral silicone"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong demand for new commercial, hospitality and residential projects in India's Tier 1 cities, with a domestic bid pipeline above ₹3,000 crore",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "For the domestic market, what we see today in all the Tier 1 cities of the country is tremendous demand in terms of the new projects that are getting built on the commercial side as well as the hospitality side as well as the residential side."
+   },
+   {
+    "condition": "US developers are delaying new façade jobs because of war-driven shipping and commodity costs and the US midterm elections",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I found that at least in US right now people are a little bit cautious about launching new jobs."
+   },
+   {
+    "condition": "Façade job sizes in India have grown, with ₹80–100 crore jobs now normal and single bids of ₹400–500 crore",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Today I see that that Rs.80 crores-Rs.100 crores job has become a normal sort of a job, right?"
+   },
+   {
+    "condition": "Overseas buyers want to reduce reliance on China for façade products (China-plus-one)",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So I think there's huge opportunity in the export segment also for a company like us, who is playing around with a China-plus-one model"
+   },
+   {
+    "condition": "US import duties, now borne under delivered-duty-paid terms and passed through to clients, may slow overall US construction demand",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So yes, demand overall of construction is going to get a little bit slower, I assume."
+   }
+  ],
+  "summary": "Glass Wall is a façade maker that recently listed (September 2026). Most of what looks new is an extension of its existing business rather than a new line. The most material change already in the numbers is the luxury fenestration business from the Yes Systems acquisition: ₹22 crore in H1 FY27 (9% of sales, up 82%) with a ₹169 crore order book. Management describes it as higher-margin and expects large bookings, so it could plausibly reach 10–25% of sales. The export business that started in FY23 is already about 45% of FY26 sales. It fell 14% in H1, and new US awards are stalled by war-related costs and US politics, while Israel and Canada are being courted but have no orders yet. The ₹70–80 crore in-house glass processing unit is due for commissioning by July–August 2027 and is guided to add 1–1.5 points to EBITDA margin rather than sales. BIPV is only at the R&D stage. In the latest call, management trimmed FY27 revenue growth guidance from about 25% to 20–22% (net of freight) while keeping 23–25% EBITDA margins. Part of Q2's 28.5% margin came from ₹6 crore of escalation claims whose costs were booked earlier, and the order book slipped from ₹982 crore (July) to ₹957 crore (September), so the hoped-for ₹500 crore of H2 bookings remains to be proven.",
+  "nothing_new_because": null
+ }
+}

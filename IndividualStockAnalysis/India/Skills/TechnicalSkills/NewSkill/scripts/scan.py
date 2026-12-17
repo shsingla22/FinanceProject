@@ -178,6 +178,7 @@ def build(only: list[str] | None = None, workers: int = 6) -> tuple[list[R.Co], 
                 tally[k] = tally.get(k, 0) + v
     meta = {"as_of": as_of.isoformat(), "run_at": dt.datetime.now().isoformat(timespec="seconds"), "companies": len(cos),
             "read": len(read), "model": RD.MODEL, "prompt_version": RD.PROMPT_VERSION, "tally": tally,
+            "models": {m: sum(1 for c in read if c.reading_meta.get("model") == m) for m in sorted({c.reading_meta.get("model") or "" for c in read})},
             "given": {k: sum(c.reading_meta["given"][k] for c in read) for k in ("transcript", "presentation", "report", "filing")},
             "letters_opened": sum(c.reading_meta["letters_opened"] for c in read),
             "management_skill": skill["meta"], "management_covered": sum(1 for c in cos if c.mgmt is not None)}
@@ -530,6 +531,15 @@ def page(co: R.Co, r: dict, rec: dict) -> str:
 
 # ------------------------------------------------------------------ the report
 
+def models_words(meta: dict) -> str:
+    """Which model read how many companies: "claude-fable-5-2 (289) and claude-opus-5-5 (961)"."""
+    ms = [(m, n) for m, n in (meta.get("models") or {}).items() if m and n]
+    if not ms:
+        return meta.get("model") or "the reading model"
+    words = [f"{m} ({n:,})" for m, n in sorted(ms, key=lambda x: -x[1])]
+    return words[0] if len(words) == 1 else ", ".join(words[:-1]) + " and " + words[-1]
+
+
 def by_score(recs: list[dict]) -> list[dict]:
     return sorted(recs, key=lambda r: (-r["score"], r["symbol"]))
 
@@ -553,7 +563,7 @@ def top_rows(recs: list[dict], n: int) -> list[list]:
 
 def top50(recs: list[dict], meta: dict) -> str:
     L = [f"# The {K.TOP} companies that rate best on what is new", "",
-         f"Judged on {long_date(meta['as_of'])}. {meta['read']:,} of {len(recs):,} companies were read by {meta['model']}: the year's calls, presentations and "
+         f"Judged on {long_date(meta['as_of'])}. {meta['read']:,} of {len(recs):,} companies were read by {models_words(meta)}: the year's calls, presentations and "
          "filings of each. The rating comes after the findings — each company's page sets out what is new and how big it can be. "
          "Method: [the report](NEW_REPORT.md).", ""]
     L += table(TOP_HEAD, top_rows(by_score(recs), K.TOP), TOP_ALIGN)
@@ -574,7 +584,7 @@ def report(recs: list[dict], meta: dict, themes: list[dict] | None = None) -> st
     quotes = sum(t.get(k, 0) for k in (C.EXACT, C.CLOSE, C.ELSEWHERE, C.MISSING))
     L = ["# What is new — company by company", "",
          f"**{n:,} companies** (the Nifty Total Market and the 1,250 largest by market value), judged on **{long_date(meta['as_of'])}**. "
-         f"**{len(read):,} were read by {meta['model']}**: every call transcript of the last year, the two latest presentations and the year's filings of each — "
+         f"**{len(read):,} were read by {models_words(meta)}**: every call transcript of the last year, the two latest presentations and the year's filings of each — "
          "to find what is genuinely new and how much it can add to the business. Built from *New*: \"It takes something new to produce a startling advance in "
          "the price of a stock.\"", "",
          "The findings come first; the rating is at the end and is built from them.", "",
@@ -691,7 +701,7 @@ def report(recs: list[dict], meta: dict, themes: list[dict] | None = None) -> st
 
     dropped = {k[8:]: v for k, v in sorted(t.items()) if k.startswith("dropped_")}
     L += ["", "## 10. What was read, and how far to trust it", "",
-          f"- **{meta['read']:,} companies read** by {meta['model']} (prompt version {meta['prompt_version']}): {meta['given']['transcript']:,} call transcripts, "
+          f"- **{meta['read']:,} companies read** by {models_words(meta)} (prompt version {meta['prompt_version']}): {meta['given']['transcript']:,} call transcripts, "
           f"{meta['given']['presentation']:,} presentations, {meta['given']['report']:,} annual reports (their openings, for companies with no call or presentation on file) and "
           f"{meta['given']['filing']:,} filings of the year, {meta['letters_opened']:,} of them with the letter opened. {n - meta['read']:,} companies were not read.",
           f"- **Every quote was looked for again in its document.** Of {quotes:,} quotes: {t.get(C.EXACT, 0):,} found word for word, {t.get(C.CLOSE, 0):,} found with small differences, "

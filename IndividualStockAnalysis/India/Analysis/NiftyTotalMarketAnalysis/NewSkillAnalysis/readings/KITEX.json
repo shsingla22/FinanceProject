@@ -1,0 +1,477 @@
+{
+ "symbol": "KITEX",
+ "stamp": "53c9038e2878bd337b83be88a391ef5a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:36:31",
+ "usage": {
+  "input": 91953,
+  "output": 9113,
+  "seconds": 72
+ },
+ "cost_usd": 0.5500719999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 709.0,
+   "sales_prev_ttm_cr": 895.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 203.0,
+   "sales_growth_latest_quarter": 0.6639344262295082,
+   "opm_pct": 22.0,
+   "industry": "Garments & Apparels",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1118
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Kitex Garments Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439858",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — conversion of M S K A & Associates, Chartered Accountants, the statutory auditors of the Company into M S K A & Associates LLP, Chartered Accountants.",
+    "doc_id": "106499041",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Report on re-lodgement of transfer requests of physical shares'.",
+    "doc_id": "106508061",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Kitex Garments Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534138",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — investment in the equity shares of the subsidiary company",
+    "doc_id": "106576136",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — adjournment of board meeting to May 30, 2026",
+    "doc_id": "106647721",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Kitex Garments Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649735",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106656876",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Cessation — Cessation of Mr. C P Philipose as Non- Executive Independent Director of the company w.e.f. Jun 06, 2026.",
+    "doc_id": "106656877",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106656885",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Scheme of Arrangement — update on Scheme of Arrangement between Kitex Childrenswear Limited and Kitex Garments Limited and their respective shareholders and creditors (Scheme) - Notice for convening of the meetings",
+    "doc_id": "106670664",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Mr. Bijoy Philipose as Non- Executive Independent Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106681677",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Reconstitution of Committees of Board of Directors'.",
+    "doc_id": "106681714",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Scheme of Arrangement — update on Scheme of Arrangement between Kitex Childrenswear Limited and Kitex Garments Limited and their respective shareholders and creditors - Addendum to notice of meeting of equity shareholders.",
+    "doc_id": "106694106",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Scheme of Arrangement — Update on Scheme of Arrangement being the proceedings of meetings convened on July 24, 2026 pursuant to the order of Hon''ble NCLT, Kochi Bench for considering the Scheme of Arrangement between Kitex Childrenswear Ltd and Kitex Garments Ltd and their respective shareholders and creditors",
+    "doc_id": "106710743",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Scheme of Arrangement — update on Scheme of Arrangement being the voting results along with scrutinizers report with respect to equity shareholders and unsecured creditors meetings held on July 24, 2026.",
+    "doc_id": "106712636",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Kitex Garments Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744467",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Fund Raising",
+    "doc_id": "106744508",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026.",
+    "doc_id": "106744518",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — date of 34th Annual General Meeting of the Company",
+    "doc_id": "106762954",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates of issuance of notice to shareholders holding physical shares for furnishing PAN and KYC details.",
+    "doc_id": "106788091",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Kitex Garments Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840187",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Submission of machine readable form or legible copy of financial results for the period ended September 30, 2026'.",
+    "doc_id": "106882700",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kitex Garments makes knitted apparel, mainly infant and children's wear, in Kizhakkambalam, Kerala. It runs an integrated yarn-to-garment process and sells mostly to large customers in the USA and Europe. Exports were 93.36% of FY26 revenue and domestic sales 6.64%. Standalone revenue fell about 40% in FY26 to ₹591.69 crore (₹59,169.06 lakh), and consolidated revenue was ₹719.28 crore (₹71,928 lakh), against ₹1,001.35 crore the year before. Management blamed US tariffs and geopolitical problems.",
+  "new": [
+   {
+    "name": "Warangal (Telangana) integrated apparel plant under subsidiary Kitex Apparel Parks Ltd",
+    "kind": "capacity",
+    "what": "Kitex Apparel Parks Ltd (KAPL) is a subsidiary owned 70% by Kitex and 30% by promoter company Kitex Childrenswear. It has built a large integrated garment plant at Warangal, Telangana, with installed capacity of 160.35 million pieces, and the plant began operating during FY26. Management says substantial production lines are being added in FY27 and the expansion will be fully implemented in FY28. It is the company's main growth engine and a structural step-up from the Kerala base of 4.32 lakh garments a day.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Project conceived in 2021. Operations began in FY26: the MD&A says 15 September 2025, the Chairman says August 2025, and the timeline says production started in April 2025.",
+    "numbers": {
+     "revenue_cr": 134.05,
+     "revenue_period": "FY2025-26 (KAPL standalone turnover)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3550,
+     "target": "Substantial production lines are being added during FY 27, the expansion will be fully implemented in FY 28, and the Group is expected to reach a turnover of ₹7,000 crores once Sitarampur also achieves optimal capacity.",
+     "market": "The documents cite a global apparel market of USD 783.07 billion in 2026, rising to USD 1,020 billion by 2030."
+    },
+    "numbers_note": "KAPL turnover of ₹13,405.28 lakh and loss of ₹6,046.50 lakh are converted at lakh ÷ 100. Part of KAPL's turnover is sales to the parent (₹53.83 crore of purchases by Kitex from KAPL in FY26), so it is not all external. The ₹3,550 crore investment covers Warangal and Sitarampur together: ₹2,500 crore of term loans and ₹1,050 crore of equity in a 70:30 pattern. Kitex has also guaranteed ₹2,023 crore of KAPL's borrowings.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "KAPL's first-year turnover of ₹134 crore is already about 19% of FY26 consolidated revenue of ₹719 crore and about 19% of trailing sales of ₹709 crore. Lines are being added in FY27, full implementation is targeted for FY28, and management targets group turnover of ₹7,000 crore against today's roughly ₹709 crore.",
+    "earnings_effect": "Loss-making so far. KAPL lost ₹60.47 crore in FY26, and management attributes part of the fall in consolidated EBITDA and the consolidated loss of ₹13.21 crore to KAPL's minimal sales, high operating costs, depreciation and interest on ₹1,000 crore of term loans.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Warangal unit, of Kitex Apparel Parks Ltd, Subsidiary of Kitex garments Ltd with an installed capacity of 160.35 million pieces, was operationalised on 15 September 2025, ensuring access to costeffective labour and heightened availability of raw cotton."
+     },
+     {
+      "doc": "R1",
+      "quote": "losses from KAPL since 1st year of operations with minimal sales and major operational expenses along with high depreciation and term loan interest on ₹1,000 crores loan."
+     },
+     {
+      "doc": "R1",
+      "quote": "The future growth of the Group will be through expansion in Warangal, Telangana through the Subsidiary Company, Kitex Apparel Parks Ltd, where commercial production has started already and substantial production lines are being added during FY 27."
+     }
+    ],
+    "watch": "Utilisation is still low and the unit is loss-making on heavy debt, so filling 160 million pieces of capacity depends on export orders recovering, which is unproven."
+   },
+   {
+    "name": "Sitarampur Phase II plant",
+    "kind": "capacity",
+    "what": "Sitarampur is the second phase of the Telangana project, near Hyderabad. Its construction was deferred because of geopolitical unrest and to stabilise Warangal first. Construction is now expected to start in the second half of FY27, with commissioning in FY29. The ₹7,000 crore group turnover target depends on this plant reaching optimal capacity.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Part of the project initiated in 2021; construction deferred in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to start construction during FY 27 and expected to be commissioned in FY 29",
+     "market": null
+    },
+    "numbers_note": "No separate capex figure is given. It shares the combined ₹3,550 crore project cost with Warangal.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Commissioning is expected in FY29, roughly at the end of a three-year horizon, and no capacity or revenue figure is given for this phase alone.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "To mitigate demand hazard, the Group deferred the construction of the Sitarampur facility due to geopolitical unrest and to further stabilise operations at the Warangal unit."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Phase II at Sitarampur, Hyderabad is expected to start construction during FY 27 and expected to be commissioned in FY 29."
+     }
+    ],
+    "watch": "The project has already been deferred once and may depend on the proposed ₹3,000 crore QIP."
+   },
+   {
+    "name": "Little Star brand launched in India",
+    "kind": "product",
+    "what": "Kitex has started selling Little Star, its own mass-market brand already sold in the US and Canada, in the Indian domestic market. Sales are online, through e-commerce platforms. This moves a fully export-oriented contract manufacturer into domestic branded retail.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launch initiated in 2025 (FY26).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total domestic sales were 6.64% of FY26 revenue. No figure is given for Little Star itself.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or investment figure is given for the brand in India.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In addition, we have launched our international brand Little Star through on line in the domestic market."
+     },
+     {
+      "doc": "R1",
+      "quote": "We also began introducing our Little Star brand into the Indian market, extending a brand already trusted in the United States to a market we understand well."
+     }
+    ],
+    "watch": "The company has no stated domestic retail track record, and the scale of online sales is unknown."
+   },
+   {
+    "name": "Diversification to Europe, UK and Australia (H&M onboarded)",
+    "kind": "geography",
+    "what": "To reduce its reliance on the US, the group says it onboarded H&M for Europe and is adding significant new buyers from Europe and Australia during FY26 and FY27. Management expects the EU and UK trade agreements to help, and calls Europe an alternative to the USA.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "export orders back to the level of FY 25",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is stated for the European, UK or Australian customers.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "It onboarded Hennes and Mauritz (H&M) for the European region, with extended assimilation of new significant buyers from the European and Australian markets during FY26 and FY27, thereby, providing medium-term revenue visibility from non-US sectors."
+     },
+     {
+      "doc": "R1",
+      "quote": "We are also establishing Europe as an alternative to USA. With FTA now operative with Europe and UK we expect our business to flourish more internationally."
+     }
+    ],
+    "watch": "Order sizes from H&M and other new buyers are not disclosed, so the shift away from the US is unproven."
+   },
+   {
+    "name": "Demerger of Kitex Childrenswear's textile division into Kitex Garments",
+    "kind": "acquisition",
+    "what": "Under a scheme of arrangement, the textile division of promoter company Kitex Childrenswear Ltd (KCL) is being demerged into Kitex Garments. KCL owns 15.92% of Kitex and 30% of KAPL. Shareholders and unsecured creditors met on 24 July 2026 under NCLT directions to consider the scheme, and NCLT orders are awaited. The proposed QIP is conditional on completing this scheme.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Initiated in FY26. NCLT order dated 22 January 2026; meetings held on 24 July 2026.",
+    "numbers": {
+     "revenue_cr": 238.23,
+     "revenue_period": "FY2025-26 (whole of KCL, standalone turnover)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹23,822.81 lakh is the turnover of all of KCL, not of the textile division alone, and KCL lost ₹30.58 crore in FY26. Kitex already buys about ₹37 crore a year from KCL.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not give the textile division's revenue, and part of KCL's business is already transacted with Kitex.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Alongside this expansion, the year also saw the initiation of the merger of the textile division of Kitex Childrenswear Limited with the Company."
+     },
+     {
+      "doc": "R1",
+      "quote": "This step brings greater coherence to our yarn to garment model and consolidates capabilities that were earlier managed separately."
+     }
+    ],
+    "watch": "The NCLT sanction is pending, and the terms and value to minority shareholders of a promoter-to-company transfer are not disclosed in these documents."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Onboarded as a customer for the European region",
+    "customer": "Hennes and Mauritz (H&M)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "It onboarded Hennes and Mauritz (H&M) for the European region, with extended assimilation of new significant buyers from the European and Australian markets during FY26 and FY27, thereby, providing medium-term revenue visibility from non-US sectors."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-24",
+    "kind": "acquisition",
+    "with": "Kitex Childrenswear Limited (promoter company)",
+    "what": "A scheme of arrangement demerging KCL's textile division into Kitex Garments. Shareholder and creditor meetings were held on 24 July 2026 under NCLT direction.",
+    "opens": "Consolidates textile capabilities into the company's yarn-to-garment model.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Alongside this expansion, the year also saw the initiation of the merger of the textile division of Kitex Childrenswear Limited with the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Additional US tariffs cut export orders and revenue sharply in FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The dip in revenue was due to US Tariff related issues and geo political problems across the Globe."
+   },
+   {
+    "condition": "Management expects US tariffs to normalise and the EU and UK trade agreements to reverse the revenue decline in FY27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This situation is expected to be reversed in FY 27 due to normalising of US Tariff and signing of EU and UK Trade agreements."
+   },
+   {
+    "condition": "Competition from other low-cost apparel exporters.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Robust competition from apparel-exporting countries such as Bangladesh, Vietnam, Cambodia and Indonesia continues to pose threats to the Indian market share concerning key export destinations."
+   },
+   {
+    "condition": "The West Asia conflict may disrupt the availability of textile inputs.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The escalation of the West Asia conflict could adversely impact key input availability for downstream sectors, including plastics, textiles, chemicals and synthetic fibres"
+   },
+   {
+    "condition": "Buyers are diversifying sourcing away from China (China+1).",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Our manufacturing footprint in India positions us to serve customers seeking sourcing alternatives across global supply chains."
+   }
+  ],
+  "summary": "The main new thing at Kitex is scale. Its 70%-owned subsidiary Kitex Apparel Parks has started a 160.35-million-piece integrated plant at Warangal, Telangana, part of a ₹3,550 crore two-phase project. In its first year that plant had turnover of about ₹134 crore, roughly a fifth of consolidated FY26 revenue of ₹719 crore, but it lost about ₹60 crore. Management says it is adding substantial lines in FY27 and targets ₹7,000 crore of group turnover once the deferred Sitarampur phase is commissioned, expected in FY29; that is roughly ten times today's sales of about ₹709 crore. Smaller new steps are the Little Star brand sold online in India, new European and Australian buyers including H&M, and the pending demerger of the promoter's Kitex Childrenswear textile division into the company. FY26 was hit hard by US tariffs: standalone revenue fell 40% and the group posted a loss as Warangal's depreciation and interest on ₹1,000 crore of loans came on. The latest quarter, with sales up 66.4% and a 22% operating margin, suggests a recovery is starting, but the documents do not attribute it to Warangal. Still unproven are whether Warangal can be filled profitably, whether Europe can replace lost US volume, and how the ₹3,000 crore QIP needed to fund the expansion and cut debt will dilute shareholders.",
+  "nothing_new_because": null
+ }
+}

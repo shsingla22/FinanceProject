@@ -1,0 +1,800 @@
+{
+ "symbol": "GKENERGY",
+ "stamp": "2141c9e334912d1dc7d7e115fd314c61",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:44:03",
+ "usage": {
+  "input": 119595,
+  "output": 15035,
+  "seconds": 119
+ },
+ "cost_usd": 0.77908,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1787.0,
+   "sales_prev_ttm_cr": 1326.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 403.0,
+   "sales_growth_latest_quarter": 0.12569832402234637,
+   "opm_pct": 18.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 1092
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842714",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742190",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629078",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106452675",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834267",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730534",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — GK Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445897",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106445965",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'GK Energy Limited has informed the Exchange regarding 'Change in CIN of Company''.",
+    "doc_id": "106454224",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Press release- general updates'.",
+    "doc_id": "106462840",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Resignation — Resignation of Mr. Prashant Jadhav as Senior Management Personnel of the company w.e.f. December 25, 2025.",
+    "doc_id": "106465320",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106466027",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106476182",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"GK Energy Expands into Retail Solar RooftopSystem (RTS) EPC Reinforcing Position as an Integrated Solar Infrastructure Leader\".",
+    "doc_id": "106517416",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — GK Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534937",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — the Board meeting held on February 13, 2026 for the Unaudited Standalone and Consolidated Financial Results for the Quarter and nine Months ended December 31, 2025.",
+    "doc_id": "106534965",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106534985",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — the Re-constitution of the Committees of the Company.",
+    "doc_id": "106535026",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Corrigendum Typographical Error in Segment Assets of Consolidated Financial Results.",
+    "doc_id": "106535212",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Resignation — Resignation of Mrs. Chandra Iyengar as Non- Executive Independent Director of the company w.e.f. February 26, 2026.",
+    "doc_id": "106546973",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) initiated or orders passed — GK Energy Limited has informed Exchange that Maharashtra State Goods and Services Tax Department has initiated search proceedings at the Registered Office of GK Energy Limited on February 27, 2026.",
+    "doc_id": "106547005",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Action(s) taken or orders passed — conclusion of GST Inspection or Search.",
+    "doc_id": "106550684",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Resignation — Resignation of Mr Jeevan Santoshkumar Innani as Company Secretary & Compliance Officer of the company w.e.f. March 14, 2026.",
+    "doc_id": "106554148",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 14, 2026.",
+    "doc_id": "106557653",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Appointment — Appointment of Mr. Ramawatar Suresh Laddad as SMP of the company w.e.f. April 01, 2026.",
+    "doc_id": "106557668",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — Reconstitution of the Committees of the Board of Directors.",
+    "doc_id": "106557670",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — Intimation under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015.",
+    "doc_id": "106572111",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Outcome of Board Meeting — GK Energy Limited has informed the exchange that Outcome of Board Meeting dated 07th April, 2026.",
+    "doc_id": "106581342",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Awarding of order(s)/contract(s) — GK Energy Limited has informed the Exchange that Company has received a Letter of Empanelment from Maharashtra State Electricity Distribution Company Limited for 15,000 Off-Grid Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Magel Tyala Saur Krushi Pump Yojana. The total value of order is Rs. 353.89 Crores (inclusive of GST)",
+    "doc_id": "106610563",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — GK Energy Limited has submitted to the Exchange, the Audited Standalone and Consolidated financial results for the period ended March 31, 2026.",
+    "doc_id": "106620046",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"GK Energy Delivers 40% Revenue & 51% PAT Growth in FY26 Through Asset-Light Renewable Energy Model\".",
+    "doc_id": "106620547",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Awarding of order(s)/contract(s) — GK Energy Limited has informed the Exchange that Company has received an allotment of 10 MW of Rooftop Solar Projects.",
+    "doc_id": "106684053",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Awarding of order(s)/contract(s) — GK Energy Limited has informed the exchange that the Company has received a letter of empanelment from Maharashtra State Electricity Distribution Company Limited for 10,000 Off-Grid Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Magel Tyala Saur Krushi Pump Yojana. The total value of order is Rs. 235.92 Crores (inclusive of GST).",
+    "doc_id": "106686984",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"GK Energy Secures Rs. 235.92 Crore Order to Deploy 10,000 Solar-Powered Water Pumping Systems Across Maharashtra\".",
+    "doc_id": "106687381",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — GK Energy Limited has submitted to the Exchange, the Un-Audited Standalone and Consolidated financial results for the Quarter ended June 30, 2026.",
+    "doc_id": "106730500",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"GK Energy Limited Delivers Strong Q1 Performance with Revenue at Rs. 505 Crore and PAT up 62%\".",
+    "doc_id": "106730713",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — the Reconstitution of Committees of the Company.",
+    "doc_id": "106730918",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Awarding of order(s)/contract(s) — GK Energy Limited has informed the exchange that the Company has received a Letter of Empanelment for 1,00,000 Grid Connected Rooftop Solar Photovoltaic Project aggregating to 100 MW. The total value of order is Rs. 454.50 Crore (inclusive of GST)",
+    "doc_id": "106757339",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"GK Energy Receives Rooftop Solar Installation Empanelment for 1,00,000 Households\".",
+    "doc_id": "106759032",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Bagging/Receiving of orders/contracts — GK Energy Limited has informed the exchange that the Company has received a Letter of Award from Maharashtra State Electricity Distribution Company Limited for setting up 150 MW / 300 MWh Battery Energy Storage Systems (BESS) in Maharashtra.",
+    "doc_id": "106785992",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"GK Energy Receives Letter of Award for 150 MW / 300 MWh Battery Energy Storage Systems in Maharashtra\"",
+    "doc_id": "106786520",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Bagging/Receiving of orders/contracts — GK Energy Limited has informed the exchange that the Company has received a letter of Award from Maharashtra State Electricity Distribution Company Limited for 14,000 Off-Grid Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Magel Tyala Saur Krushi Pump Yojana. The total value of order is Rs. 330.29 Crores (inclusive of GST).",
+    "doc_id": "106826120",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — GK Energy Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106833840",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Q2 FY27 Revenue from Operations at Rs. 4,026.54 Million, Q2 FY27 EBITDA at Rs. 744.15 Million, with margin of 18.5%, 19,391 systems installed\".",
+    "doc_id": "106834127",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — proposed incorporation of wholly owned subsidiaries.",
+    "doc_id": "106834278",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Corrigendum for Arithmetical Rounding-off Error in Segment Report of Consolidated Financial Results for the quarter and half-year ended September 30, 2026.",
+    "doc_id": "106835166",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — the alteration of the Main Object Clause of the Memorandum of Association of its Material Wholly-Owned Subsidiary, GK Energy Solar Private Limited.",
+    "doc_id": "106863737",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — Violation of SEBI (PIT) Regulations, 2015 by Designated Person/ Promoter Group",
+    "doc_id": "106869901",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Acquisition — incorporation of its wholly owned subsidiary i.e. \"GK Energy BESS Private Limited\"",
+    "doc_id": "106871356",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Acquisition — incorporation of its Wholly Owned Subsidiaries i.e. \"GK Energy BESS One Private Limited\" and \"GK Energy BESS Two Private Limited\"",
+    "doc_id": "106876917",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Bagging/Receiving of orders/contracts — GK Energy Limited has informed the exchange that the Company has received a Letter of Award from Maharashtra State Electricity Distribution Company Limited for 5,000 Off-Grid Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Magel Tyala Saur Krushi Pump Yojana. The total value of order is Rs. 117.96 Crores (inclusive of GST).",
+    "doc_id": "106878332",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Bagging/Receiving of orders/contracts — GK Energy Limited has informed the exchange that the Company has received a Letter of Intent from Jaipur Vidyut Vitran Nigam Limited for Procurement of Standalone Decentralized Battery Energy Storage Systems (BESS). The total value of order is Rs. 38.84 Crores (inclusive of GST).",
+    "doc_id": "106881095",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GK Energy is an engineering, procurement and commissioning (EPC) company. It sells and installs GK-branded off-grid solar water pumps for farmers under government schemes, mainly Maharashtra's Magel Tyala Saur Krushi Pump Yojana and PM-KUSUM, and it now also installs rooftop solar systems. It does not make the products itself: partner manufacturers in 8 states build them to its specifications, and it installs them through its own field network in 6 states and more than 7,500 villages. In Q1 FY27 management put rooftop at about 5% of revenue and pumps at 95%. Payments come mostly from state utilities such as MSEDCL rather than from farmers, so receivables are long: 204 debtor days at September 2026. H1 FY27 revenue was ₹907.8 crore, up 38.9%.",
+  "new": [
+   {
+    "name": "Rooftop solar (retail and institutional)",
+    "kind": "business_line",
+    "what": "The company formally entered retail rooftop solar EPC in February 2026, including installations under PM Surya Ghar. It has since won a 10 MW rooftop allotment worth ₹48.02 crore and an empanelment to install 1 kW systems at 1,00,000 households, worth ₹454.50 crore including GST. It uses the same rural network, warehouses and supply chain as the pump business. This matters because it reduces dependence on government pump schemes and collects cash much faster.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Rooftop revenue of ₹17 crore in H1 FY26; retail rooftop expansion announced February 2026; 1 lakh-household order August 2026",
+    "numbers": {
+     "revenue_cr": 17,
+     "revenue_period": "H1 FY26",
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 454.5,
+     "capex_cr": null,
+     "target": "from the roof-top we are eyeing around INR 600 crores to INR 1,000 crores in range between (FY27, said in May 2026)",
+     "market": "Surya Ghar has 1 crore installations to be done, about 70 lakh systems of potential nationally and 15 lakh+ in Maharashtra, with a total scheme outlay of ₹75,000 crore (T3)"
+    },
+    "numbers_note": "The 5% share is management's figure for Q1 FY27 revenue. Order values include GST. In Q1 FY27 management said rooftop was 20% of the order book.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The single ₹454.50 crore order alone equals about 25% of trailing sales of ₹1,787 crore, though it includes GST and five years of O&M. Management's FY27 rooftop goal of ₹600–1,000 crore was set within a roughly ₹3,000 crore total, which is about 20–33%. Execution so far is only about 5% of revenue, so 10–25% is the more grounded band.",
+    "earnings_effect": "Margins are expected to be slightly lower than pumps, particularly on the 1 kW Smart Scheme order. Working capital is much lighter, at about 45–60 days against 120–140 days in pumps.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Rooftop has just started for us. So, it is around 5% is rooftop and the 95% pump. But when I'm comparing my order book, so I have a 20% order book from the rooftop and 80% from the pump."
+     },
+     {
+      "doc": "T3",
+      "quote": "And from the roof-top we are eyeing around INR 600 crores to INR 1,000 crores in range between."
+     },
+     {
+      "doc": "T1",
+      "quote": "Total fund flow, cash-in cash-out require around 45 to 60 days in the rooftop segment."
+     }
+    ],
+    "watch": "Rooftop is still about 5% of revenue, and the ₹600–1,000 crore FY27 aim depends on executing 1 kW systems across 1 lakh homes at lower margins."
+   },
+   {
+    "name": "Battery energy storage (BESS), own-and-operate",
+    "kind": "business_line",
+    "what": "In September 2026 MSEDCL awarded the company 150 MW / 300 MWh of utility-scale BESS. The company will build and own these plants and earn a fixed tariff of ₹2,38,000 per MW per month for 15 years. In December 2026 it added a ₹38.84 crore Letter of Intent from JVVNL in Rajasthan for decentralized BESS on a build-own-operate basis. It has incorporated dedicated BESS subsidiaries. This is a new technology for the company and also a new capital-heavy business model.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Letter of Award dated 21 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we intend to expand to 2 gigawatts in midterm",
+     "market": "India's battery storage requirement rising from about 35 GWh in FY27 to around 236 GWh by FY32 (CEA projection cited by MNRE)"
+    },
+    "numbers_note": "The MSEDCL award yields ₹42.84 crore of yearly revenue excluding GST for 15 years. The JVVNL LoI is ₹38.84 crore including GST. Management gave capex of roughly ₹90 lakh to ₹1 crore per MWh, which at 300 MWh implies about ₹270–300 crore. That is arithmetic on stated figures, not a company figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹42.84 crore a year is about 2.4% of trailing sales of ₹1,787 crore. The JVVNL order adds a little more. Only the stated 2 GW mid-term ambition would take it materially higher, and no step towards that has been taken.",
+    "earnings_effect": "Management describes stable, fixed revenue for 15 years and an assured bottom line. It is, however, a capex model that goes against the company's asset-light approach, and the funding is not stated.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "GK Energy has been declared one of the successful bidders for a total capacity of 150 MW / 300 MWh, at a tariff of ₹2,38,000 per MW per month, resulting in yearly revenue of ₹42.84 Crore excluding GST, for a period of 15 years"
+     },
+     {
+      "doc": "T1",
+      "quote": "But broadly it’s around 90 lakhs to one crore is what megawatt-hour of the capex is required."
+     },
+     {
+      "doc": "T1",
+      "quote": "and we intend to expand to 2 gigawatts in midterm."
+     }
+    ],
+    "watch": "The company has never built or run a storage plant, and the capex comes while receivables are at 204 days and it has moved to net debt."
+   },
+   {
+    "name": "DCR solar cell supply via subsidiary",
+    "kind": "business_line",
+    "what": "In FY26 a wholly-owned subsidiary bought DCR solar cells and supplied them to module makers, which then sent modules back to GK. This secured module supply during a shortage. The arrangement added about ₹199 crore to FY26 consolidated revenue, against ₹1,532.54 crore standalone. Management called it temporary. In Q1 FY27, consolidated revenue equalled standalone revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26 (subsidiary incorporated after FY25)",
+    "numbers": {
+     "revenue_cr": 199,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "H1 FY26 revenue from DCR cell supply was ₹92.01 crore. Q1 FY27 consolidated and standalone revenue were both ₹5,051.92 million.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management describes it as a temporary sourcing arrangement for its own consumption, and it appears to have produced no revenue in Q1 FY27.",
+    "earnings_effect": "It dilutes margins. FY26 consolidated EBITDA margin was 18.56%, against 20.44% standalone.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, we have done the INR 199 crores business including into our wholly-owned subsidiary for the DCR cells securing, because we secured our raw material, and for that, we have this our subsidiary to do this work."
+     },
+     {
+      "doc": "T4",
+      "quote": "Here I would like to highlight that currently supplying of DCR solar cell is on a temporary arrangement under which we are procuring the cell from the domestic manufacturer through binding agreement"
+     }
+    ],
+    "watch": "Revenue from this arrangement swells and shrinks consolidated sales without adding much profit, so consolidated growth comparisons can mislead."
+   },
+   {
+    "name": "1 GW solar module line (dropped)",
+    "kind": "capacity",
+    "what": "In November 2025 management said it was setting up a 1 GW module line for its own consumption on land acquired at MIDC Solapur, to be operational by September 2026. By May 2026 management said it had dropped solar module manufacturing because ample outside capacity exists.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced November 2025; dropped by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The line was meant for captive use and has been dropped, so it adds no sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "and so we are setting up for the own consumption for 1 gigawatt of the solar model line facility, for that, land has been already acquired in the State of Maharashtra, MIDC, district Solapur."
+     },
+     {
+      "doc": "T3",
+      "quote": "And you know, when I understand there is a ample manufacturing things are available, that's why we have dropped the solar module manufacturing."
+     }
+    ],
+    "watch": "Management's stance has reversed within six months, and the use of the acquired Solapur land is not stated."
+   },
+   {
+    "name": "Pump business outside Maharashtra (Madhya Pradesh and others)",
+    "kind": "geography",
+    "what": "The company expanded into Madhya Pradesh in 2025 and also works in UP, Rajasthan, Haryana and Chhattisgarh. In MP it has a 2,000+ pump order received in pieces and has executed a few thousand pumps. Management said it will not expand aggressively into new states.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "2025 (MP); Rajasthan and UP from 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In November 2025 management put pump revenue from outside Maharashtra at 10–15%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing given is 10–15% of pump revenue from outside Maharashtra in November 2025, with no target for growing it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Expansion to Madhya Pradesh"
+     },
+     {
+      "doc": "T3",
+      "quote": "See, the orders come in the pieces, but it is 2,000 plus pump order we have."
+     },
+     {
+      "doc": "T1",
+      "quote": "MP, yes, definitely few thousand pumps we have already executed."
+     }
+    ],
+    "watch": "Every large order of the past year came from MSEDCL in Maharashtra, so concentration risk remains."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-26",
+    "what": "Empanelment for 1,00,000 grid-connected 1 kW rooftop solar systems (100 MW), including 5 years of O&M",
+    "customer": "a leading State Government-owned power distribution utility",
+    "value_cr": 454.5,
+    "new_segment": true,
+    "doc": "F032",
+    "quote": "the Company has been allocated 1,00,000 Grid Connected Rooftop Solar photovoltaic project of 1 kW each, aggregating to 100 MW to be installed at 1,00,000 households"
+   },
+   {
+    "date": "2026-09-21",
+    "what": "Letter of Award for 150 MW / 300 MWh BESS with VGF support. Yearly revenue is ₹42.84 crore excluding GST for 15 years; no total order value is stated.",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F034",
+    "quote": "for setting up of 150 MW / 300 MWh of Battery Energy Storage Systems"
+   },
+   {
+    "date": "2025-12-11",
+    "what": "13,239 off-grid solar pumps under Magel Tyala / PM Kusum B",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 366.63,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "The total value of the 13,239 pumps is around Rs. 366.63 Crores (inclusive of GST) which is to be executed within 60 days from the issuance of work order/NTP."
+   },
+   {
+    "date": "2026-05-06",
+    "what": "15,000 off-grid solar pumps under Magel Tyala",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 353.89,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "The total value of the 15,000 pumps is Rs. 353.89 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2026-10-23",
+    "what": "14,000 off-grid 5 HP solar pumps under Magel Tyala",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 330.29,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "The total value of the 14,000 pumps is Rs. 330.29 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2025-12-24",
+    "what": "Amendment LoE for an additional 10,000 pumps. The balance quantity is cancelled once tender progress reaches 1,00,000.",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 276.93,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "The total value of the 10,000 pumps is around Rs.254.30 Crores and with GST Value Rs. 276.93 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2026-07-05",
+    "what": "10,000 off-grid solar pumps under Magel Tyala",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 235.92,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "The total value of the 10,000 pumps is Rs. 235.92 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2026-12-04",
+    "what": "5,000 off-grid 5 HP solar pumps under Magel Tyala",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 117.96,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "The total value of the 5,000 pumps is Rs. 117.96 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2026-07-02",
+    "what": "10 MW of rooftop solar projects at 1,150 locations, to be executed within 90 days",
+    "customer": null,
+    "value_cr": 48.02,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "The total value of the order is Rs. 48.02 Crores (inclusive of GST) which is to be executed within 90 days."
+   },
+   {
+    "date": "2026-12-08",
+    "what": "Letter of Intent for standalone decentralized BESS on a build-own-operate model in Rajasthan",
+    "customer": "Jaipur Vidyut Vitran Nigam Limited",
+    "value_cr": 38.84,
+    "new_segment": true,
+    "doc": "F046",
+    "quote": "The total value of order is Rs. 38.84 Crores (inclusive of GST)."
+   }
+  ],
+  "order_book": {
+   "value_cr": 788,
+   "as_of": "30 September 2026, including orders received up to 29 October 2026 (excludes the BESS order and the later 5,000-pump and JVVNL awards)",
+   "doc": "P1",
+   "quote": "Order Book as on 30 September 2026 and including orders received post September 2026: ₹7,880 Mn"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A domestic DCR solar cell / module cell manufacturer (not named)",
+    "what": "Agreement to procure 875 MW of DCR cells for the current financial year",
+    "opens": "Secured supply of domestic-content cells needed for subsidised pump and rooftop schemes during an industry shortage",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have entered in the confirmative agreement with the certain module cell manufacturer for the 875 megawatt in current year."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "OEM/ODM manufacturing partners in 8 states (not named)",
+    "what": "Partners manufacture products to GK's designs and specifications, with long-term agreements and advance bookings",
+    "opens": "Lets the company add products such as rooftop and storage without building factories",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We control critical sourcing, and we grow with multiple partners across 8 states to manufacture."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "PM-KUSUM 2.0 has not yet launched. Management expects it in Q3 FY27 with benefits from Q4, and its ₹3,000 crore FY27 target depends on it; without it management guides about 40% growth.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Q3 only we are expecting, and we will be getting the fruits of this scheme in Q4 onwards only."
+   },
+   {
+    "condition": "Per-pump realizations have fallen under competitive bidding; volumes are making up the difference.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Yes, realization has been low per pump, but the overall volume is growing up."
+   },
+   {
+    "condition": "Rooftop solar demand is surging under PM Surya Ghar.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Rooftop additions grew 69% in FY26 to 8.7 gigawatts."
+   },
+   {
+    "condition": "Battery storage requirements are projected to grow several-fold.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "CEA projection cited by MNRE shows India’s battery storage requirement rising from about 35 gigawatt-hour in FY27 to around 236 gigawatt-hour by FY32."
+   },
+   {
+    "condition": "DCR solar cells and modules are in short supply; the company has managed this through advance contracts.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "This arrangement enable us to overcome ongoing supply chain constraint for the DCR SPV module"
+   }
+  ],
+  "summary": "GK Energy is still essentially a Maharashtra solar-pump installer. Two things are genuinely new. The first is rooftop solar: about 5% of revenue in Q1 FY27, but backed by a ₹454.50 crore order for 1 lakh households and a stated FY27 aim of ₹600–1,000 crore. That could make rooftop 10–25% of sales, at slightly lower margins but with much faster cash collection. The second is battery storage, which is new both as a technology and as a business model. The 150 MW / 300 MWh MSEDCL award brings ₹42.84 crore a year for 15 years, about 2–3% of today's ₹1,787 crore sales, plus a ₹38.84 crore JVVNL order. It requires roughly ₹90 lakh to ₹1 crore of capex per MWh, which breaks with the asset-light model while receivables stand at 204 days and the company has moved to net debt of about ₹154 crore. The DCR cell-trading arrangement and the planned 1 GW module line were temporary or have been dropped. Guidance has softened: the May 2026 call targeted doubling to about ₹3,000 crore, while the October call guides about 40% growth (about ₹2,200 crore) if PM-KUSUM 2.0, still not launched, slips. Unproven so far are BESS execution and returns, rooftop margins at scale, and whether the pump scheme pipeline arrives on time.",
+  "nothing_new_because": null
+ }
+}

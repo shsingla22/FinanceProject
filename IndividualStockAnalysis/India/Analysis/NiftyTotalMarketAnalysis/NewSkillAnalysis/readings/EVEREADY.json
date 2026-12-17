@@ -1,0 +1,662 @@
+{
+ "symbol": "EVEREADY",
+ "stamp": "349e94776c1f78adb67cf65ea0f7437e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:36:36",
+ "usage": {
+  "input": 102006,
+  "output": 13930,
+  "seconds": 109
+ },
+ "cost_usd": 0.686624,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1530.0,
+   "sales_prev_ttm_cr": 1394.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 428.0,
+   "sales_growth_latest_quarter": 0.10594315245478025,
+   "opm_pct": 12.0,
+   "industry": "Household Products",
+   "broad_industry": "Household Products",
+   "market_value_rank": 1119
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106848363",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744201",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610044",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532239",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437624",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838083",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-04-30",
+    "title": "Investor presentation",
+    "doc_id": "106605802",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Eveready Industries India Limited has made an intimation under Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106484116",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Eveready Industries India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521880",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 05, 2026.",
+    "doc_id": "106521881",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release\".",
+    "doc_id": "106521956",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530437",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Change in website domain of the Company'.",
+    "doc_id": "106595758",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Eveready Commissions India s Only Operating Alkaline Battery Facility in Jammu\".",
+    "doc_id": "106597194",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Eveready Industries India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605730",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Press Release\".",
+    "doc_id": "106605797",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Communication To Shareholders - Intimation On Tax Deduction OnDividend'.",
+    "doc_id": "106619197",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106628409",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106637875",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106640107",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production of alkaline battery manufacturing facility at Jammu",
+    "doc_id": "106647144",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Letter To Shareholders - Annual Report FY 2025-26'.",
+    "doc_id": "106701777",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Eveready Industries India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732987",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"Press Release\".",
+    "doc_id": "106732998",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — Investor Presentation Q1 FY27.",
+    "doc_id": "106732999",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'ESG Rating Assigned By Crisil ESG Ratings & Analytics Limited'.",
+    "doc_id": "106751050",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Eveready Industries India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838046",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Appointment — Appointment of Mr. Indranath Roy, Senior Vice President - B2C Sales as Senior Management Personnel of the company w.e.f. October 31, 2026.",
+    "doc_id": "106838050",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Press Release\".",
+    "doc_id": "106838074",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — Intimation of receipt of request for reclassification from ''Promoter and Promoter Group'' category to ''Public'' category in accordance with Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106863707",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Eveready Industries India sells dry-cell batteries, flashlights and lighting products to Indian consumers. It reaches them through about 5 million retail outlets, and it also sells to OEMs and institutions, which bring roughly 10% of revenue. In Q2 FY27, revenue was ₹428.2 crore. Batteries were ₹281.5 crore (64% of revenue), lighting was ₹102.0 crore (23%) and flashlights were ₹55.6 crore (13%). The company says it holds about 53% of the dry-cell market and about 57% of the carbon-zinc segment. Carbon-zinc batteries still make up 89% of battery revenue.",
+  "new": [
+   {
+    "name": "Jammu alkaline battery plant (India's only operating alkaline facility)",
+    "kind": "capacity",
+    "what": "This is a greenfield plant of about ₹200 crore at Bari Brahmana, Jammu. It lets Eveready make alkaline batteries in India instead of importing them as finished goods. The plant was inaugurated on 22 April 2026 and started commercial production on 29 May 2026. Billing from the plant began in September 2026 because the batteries need ageing and the imported stock had to be used up first. Management says that from Q3 FY27 most alkaline sales will come from Jammu. The plant can also make carbon-zinc batteries, flashlights and lighting products, and it is the base for a planned white-label and export push.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial production from 29 May 2026; billing from September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "Peak capacity of up to 360 million alkaline batteries a year, with more than 100 million units expected in the first year of operations (T3). Management expects the plant to be operationally break-even from year 1, with a payback of 5 to 6 years (T3).",
+     "market": "Indian battery market of about ₹4,100 crore at MRP, of which about ₹550 crore is alkaline, growing at about 20% CAGR (T2)"
+    },
+    "numbers_note": "Capacity is stated differently across documents. T3 and P2 give 360 million alkaline batteries a year. P1 gives 'annual capacity of 450 mn+ batteries', which may include other battery types. Management said not more than 10% of September-quarter alkaline sales came from Jammu.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant's sales are the company's alkaline sales; the size of that business is assessed under the alkaline item. The plant's own effect is on cost and margin rather than on revenue.",
+    "earnings_effect": "Local manufacturing should earn more than importing. T1 says the gain would be 12-13% over imported prices if conditions were stable, and is at least 6-7% better today. Earlier calls (T2, T4) promised a 10% gross-margin uplift; T1 is more cautious. Depreciation rose from ₹7.3 crore to ₹8.8 crore a quarter after the plant was capitalised. A GST-linked state incentive of ₹20-25 crore a year for 10 years is possible, but the registration has not been granted and the scheme is short of funds, so nothing has been accrued.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "the Company has successfully commenced the commercial production at its alkaline battery manufacturing facility at Jammu, with effect from 29th May 2026."
+     },
+     {
+      "doc": "T3",
+      "quote": "With an investment of approximately INR200 crores, the facility has a peak capacity of up to 360 million alkaline batteries annually with a phased ramp-up planned over the coming years."
+     },
+     {
+      "doc": "T1",
+      "quote": "If all the variables were stable, which means the forex was stable, the commodity was at the same price, etcetera., the MRP were the same, the local manufacturing would at least have ensured 12 to 13% accrual over imported prices any day."
+     }
+    ],
+    "watch": "Several things are unproven: the margin gain needs vendors to be localised and utilisation to rise, the GST incentive registration is still pending, and management says alkaline is still too small a share of the battery mix to move company EBITDA materially yet."
+   },
+   {
+    "name": "Alkaline batteries (Ultima / Ultima Pro)",
+    "kind": "product",
+    "what": "This is the premium battery chemistry that Eveready is pushing against its legacy carbon-zinc range. Alkaline revenue in Q2 FY27 was ₹29.5 crore, up from ₹21.6 crore a year earlier. Alkaline is now 11% of battery revenue. Volumes grew about 30% in Q2 and about 48% in Q1. The company's share of the alkaline market has risen from about 3% to about 18% in roughly 30 months. Management links this to consumers adopting high-drain devices.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ultima alkaline push over roughly the last 24-30 months (T2, T4)",
+    "numbers": {
+     "revenue_cr": 29.5,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 6.9,
+     "growth_pct": 36.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exit alkaline market share of 25% to 30% at the end of 2 years from August 2026 (T2). An earlier target in T3 was 20%.",
+     "market": "About ₹550 crore at MRP, growing about 20% CAGR, within a ₹4,100 crore battery market (T2)"
+    },
+    "numbers_note": "The 6.9% share of sales is ₹29.5 crore divided by Q2 FY27 revenue of ₹428.2 crore. The 36.5% growth is value growth as stated in P1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Alkaline is already about 6.9% of quarterly sales (₹29.5 crore of ₹428.2 crore) and grew 36.5% in value, against 10.7% for the company. If that gap in growth rates persists for three years, alkaline would rise to roughly 12-13% of sales.",
+    "earnings_effect": "Imported alkaline earned lower margins than carbon-zinc (T5). Price increases and local manufacturing are meant to close that gap, and management says portfolio dilution of gross margin looks unlikely (T4).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Alkaline batteries continued to be a key contributor, registering a year-on-year volume growth of 30% in Q2 FY27, reflecting the increasing consumer preference for high-performance batteries and the continued progress of our premiumization strategy."
+     },
+     {
+      "doc": "P1",
+      "quote": "Growth across all business segments led by batteries; Alkaline value growth at 36.5%"
+     },
+     {
+      "doc": "T2",
+      "quote": "my sense would be that we should be looking at anywhere between an exit share of 25% to 30% at the end of 2 years from now."
+     }
+    ],
+    "watch": "Volume growth slowed from about 48% in Q1 to about 30% in Q2, and Duracell still leads the alkaline segment."
+   },
+   {
+    "name": "Alkaline white-label and export supply",
+    "kind": "customer_class",
+    "what": "Management wants to use the Jammu plant to make alkaline batteries under other companies' brands. Targets include buyers in the Middle East, Europe, the US and Africa, and brands launching alkaline in India. The company says it has started scouting for customers. The factory still needs the compliance certifications that such buyers would audit. No customer or order has been announced.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Scouting started by November 2026 (T1); first discussed in February 2026 (T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "That is what the journey is over the next 1 or 2 years (T1)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No customer, volume or value is stated.",
+    "earnings_effect": "Not stated for alkaline. For existing zinc white-label work, the CEO said margins would be in the 'middle double-digit numbers' with no advertising spend.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, we've started scouting. While we do that, I think our factory is also gearing up given that there are rich compliances and there are various kinds of certifications that are needed for it to be compliant"
+     }
+    ],
+    "watch": "Certification and qualification with global buyers is still to be done, and no order exists."
+   },
+   {
+    "name": "Anti-mosquito products: portable liquid vaporiser and mosquito racquets",
+    "kind": "business_line",
+    "what": "Eveready entered mosquito protection with racquets about three years ago and says it is one of the leading players in the organised racquet segment. In Q1 FY27 it launched what it calls India's first portable, rechargeable liquid mosquito vaporiser, and it has applied for a patent. The vaporiser is in select markets, and the company is now widening distribution and building awareness. This takes Eveready into the roughly ₹2,800 crore liquid vaporiser market, which is held by 3 or 4 large players.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Racquets launched about 3 years ago; liquid vaporiser launched in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the mosquito side between rackets and liquid vaporizers could reach and cross more than INR100 crores by the end of FY29 (T1); 3% to 4% share of the liquid vaporiser market expected",
+     "market": "Liquid vaporiser market of about ₹2,800 crore (T1)"
+    },
+    "numbers_note": "3-4% of ₹2,800 crore is about ₹84-112 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The FY29 target of more than ₹100 crore equals about 6.5% of trailing sales of ₹1,530 crore. It would be a smaller share of a larger future sales base.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But at the moment to your question, the mosquito side between rackets and liquid vaporizers could reach and cross more than INR100 crores by the end of FY29."
+     },
+     {
+      "doc": "T1",
+      "quote": "And while we have adequate distribution and muscle, we are expecting somewhere, between 3% to 4% to be coming through will be a reality for us as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our Mosquito Racquet portfolio has also performed well, with Eveready emerging as one of the leading players in its organized segment within just 3 years of launch."
+     }
+    ],
+    "watch": "Liquid vaporisers are a market tightly held by large incumbents, and no revenue is disclosed today."
+   },
+   {
+    "name": "Rechargeable flashlights",
+    "kind": "product",
+    "what": "Eveready, long the leader in battery-operated torches, has pushed rechargeable flashlights seriously for 3-4 years. Recent launches include the hybrid flashlight and the SHOR torch with an animal alarm for farmers. Rechargeables were ₹35.8 crore in Q2 FY27, up from ₹26.8 crore, and are now 65% of flashlight revenue. They are more than offsetting the decline in battery-operated torches.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Seriously pursued over the last 3-4 years (T1)",
+    "numbers": {
+     "revenue_cr": 35.8,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 8.4,
+     "growth_pct": 33.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About two-thirds of the Indian flashlight market, branded and unbranded, is now rechargeable (T1); about 70% of the flashlight market is unbranded (T3)"
+    },
+    "numbers_note": "The 8.4% share of sales is ₹35.8 crore divided by ₹428.2 crore. Q2 is a seasonally strong quarter for flashlights.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Rechargeables are about 8.4% of quarterly sales and grew 33.2%, against 10.7% for the company. If that gap persists, they would pass 10% of sales within three years. However, Q1 growth was only about 20%, and Q2 is seasonal.",
+    "earnings_effect": "In November 2025 (T5), rechargeables were described as a shade lower in margin than battery-operated torches. The April 2026 presentation (P2) says premiumisation is driving margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In our flashlights business, rechargeable flashlights continued to gain traction amongst consumers, registering 33.2% growth year-on-year during the quarter, supported by increasing adoption of rechargeable solutions and our expanding product offerings."
+     },
+     {
+      "doc": "T5",
+      "quote": "Now that being said, the rechargeables today are, yes, a shade lower in their margin structures than the battery operators."
+     }
+    ],
+    "watch": "The segment competes with cheap Chinese imports, and the expected benefit from BIS enforcement against unbranded players is not yet visible."
+   },
+   {
+    "name": "Electrical accessories, insulation tapes, wires and MCBs",
+    "kind": "product",
+    "what": "Eveready has added electrical accessories, insulation tapes, sourced wires and MCBs, sold through its electrical and general-trade channels. Wires and MCBs started about six months before August 2026. The company does not manufacture wires; it sources them.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Accessories launched around mid-2025; wires and MCBs around early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double wires and MCBs from the FY26 close in the current year, with an ambition of 1% or 2% market share (T2)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. The category sits inside the 'Other LED & Accessories' line, which is 51% of lighting revenue.",
+    "earnings_effect": "Management says these lines have resisted price erosion. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our adjacent electrical category, including electrical accessories, insulated tapes, wires, and MCBs, continued to gain momentum during the quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "The wires are sourced. We don't manufacture them."
+     }
+    ],
+    "watch": "This is a crowded category where Eveready has no manufacturing and only a tiny share."
+   },
+   {
+    "name": "Emergency LED bulbs (including Xtrabright)",
+    "kind": "product",
+    "what": "Emergency LED bulbs have batteries inside them. They are the fastest-growing part of a lighting business that is about break-even. Revenue was ₹22.8 crore in Q2 FY27, up from ₹18.0 crore, and the line is now 22% of lighting revenue. Xtrabright, a brighter version, was launched in 2026.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Existing product; growth visible through FY26-FY27",
+    "numbers": {
+     "revenue_cr": 22.8,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 5.3,
+     "growth_pct": 26,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 5.3% share of sales is ₹22.8 crore divided by ₹428.2 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The line is already about 5.3% of quarterly sales and is growing 26%, against 10.7% for the company.",
+    "earnings_effect": "Described as a higher-margin category within lighting (T2). The lighting segment overall is close to break-even, with professional lighting losing money.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Strengthened our position in the Emergency LED Bulbs segment, achieving 26% YoY growth."
+     }
+    ],
+    "watch": "Demand depends on power outages, and the LED market is structurally competitive."
+   },
+   {
+    "name": "Lithium primary batteries (Ultima lithium AA/AAA)",
+    "kind": "product",
+    "what": "Eveready launched lithium AA and AAA batteries in Q3 FY26. They sit at the top of its premium battery range, at about ₹500 a pair, aimed at high-drain devices such as blood pressure machines.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Rechargeable and coin batteries together are about 1% of battery revenue (P1).",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "During the quarter, the company launched its mightiest battery ever. Lithium AA and AAA home batteries under the Ultima brand offered up to 15 times longer life within high intense devices."
+     }
+    ],
+    "watch": "This is a niche, high-priced product with no disclosed traction."
+   },
+   {
+    "name": "Mobile accessories, power banks and chargers",
+    "kind": "product",
+    "what": "Eveready launched mobile accessories, power banks and chargers, mainly through e-commerce. These products extend its portable-energy range.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. The products sit within the 'Accessories & others' line, which is 6% of battery revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During the year, we also expanded our adjacencies through new product launches such as power banks and chargers, which are seeing encouraging initial traction and help strengthen our portable energy solutions portfolio."
+     }
+    ],
+    "watch": "This is a crowded, low-barrier category and was not mentioned on the latest call."
+   },
+   {
+    "name": "E-commerce and quick-commerce channels",
+    "kind": "customer_class",
+    "what": "Sales through online and quick-commerce platforms are growing much faster than the rest of the business. In February 2026, e-commerce was 4-5% of revenue, and about 55% of that came through quick commerce.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Quick commerce has grown strongly over the year to February 2026 (T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4.5,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is the midpoint of the stated 4-5% (T4, February 2026). Growth is stated as 'over 50%' in Q2 FY27 (T1). P1 separately cites 17% emerging-channel growth for batteries.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "From 4-5% of sales, growing at over 50% while the company grows at about 10%, the channel would plausibly pass 5% of sales within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "E-commerce and quick commerce channels penetration remained a key highlight, registering over 50% growth year on year in Q2, reflecting changing consumer purchasing preferences and our presence across digital platforms."
+     }
+    ],
+    "watch": "This is a channel shift for existing products rather than new demand, and P1's 17% figure suggests growth rates differ by segment."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Zinc prices, the key carbon-zinc input, averaged 36% higher year on year in Q2 FY27. Management says commodities are hardening and that H2 will be harder than H1.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Zinc prices remained elevated, registering a 36% increase on an average compared to prices per ton in the corresponding period last year."
+   },
+   {
+    "condition": "Consumers are moving from zinc to alkaline batteries because of high-drain devices. This lifts market value even though battery volumes are flat.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As a result, the alkaline batteries are coming in and substituting some of your zinc batteries because they last longer in some of these high-drain devices."
+   },
+   {
+    "condition": "Mandatory BIS certification for flashlights should raise costs for unbranded importers. Eveready is compliant, but ground-level enforcement is still awaited.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "As far as the BIS is concerned, the BIS on flashlight took the entire of last year to be implemented."
+   },
+   {
+    "condition": "Extended producer responsibility (EPR) rules for dry-cell batteries have an unclear pricing mechanism. The company has not quantified the cost and expects clarity in Q3 FY27.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There are some ambiguity in terms of the pricing mechanism and compliance things, and we expect by the Q3 this is going to be sorted out because our department has issued a notification for FY25 - FY26 compliance which was June to 30th November."
+   },
+   {
+    "condition": "A fire at competitor Panasonic's facility could tighten its supply. Any share gain for Eveready would only show from Q3 FY27.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "If at all there are any gains because of either short supply of Panasonic or anyone else in the market, it will only emerge in the next quarter because deals and market shares come in with a lag."
+   }
+  ],
+  "summary": "The genuinely new things at Eveready are the Jammu alkaline battery plant, a move into mosquito repellents, and the shift of its battery and flashlight mix toward premium products. The ₹200 crore Jammu plant is India's only operating alkaline facility, with 360 million batteries of capacity. It started commercial production on 29 May 2026 and billing in September 2026, and should carry most alkaline sales from Q3 FY27. Alkaline batteries are already about ₹29.5 crore a quarter (about 7% of sales) and growing 36.5% in value; management targets a 25-30% share of the roughly ₹550 crore alkaline market in two years, which could take alkaline to over 10% of sales. Rechargeable flashlights (₹35.8 crore a quarter, +33%) and emergency LED bulbs (₹22.8 crore, +26%) are existing lines that are growing fast. The mosquito business (racquets plus a new portable liquid vaporiser) has a stated target of more than ₹100 crore by FY29, about 6.5% of current sales. On earnings, local alkaline manufacturing is said to be at least 6-7% better than importing, but the promised 10% uplift has been scaled back, depreciation has risen and the ₹20-25 crore a year GST incentive is not approved. Still unproven: white-label exports, which have no customer yet; the size of electrical accessories and lithium batteries, which have no figures; the EPR cost; and whether margins hold as zinc prices rise, with Q2 EBITDA margin down 20 bps to 12.6% and management calling H2 harder.",
+  "nothing_new_because": null
+ }
+}

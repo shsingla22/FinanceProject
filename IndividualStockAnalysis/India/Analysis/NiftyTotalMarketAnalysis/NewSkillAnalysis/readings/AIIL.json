@@ -1,0 +1,755 @@
+{
+ "symbol": "AIIL",
+ "stamp": "c03c851cd96f209b9df02d48007a65d6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:54",
+ "usage": {
+  "input": 99424,
+  "output": 12049,
+  "seconds": 94
+ },
+ "cost_usd": 0.638676,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2940.0,
+   "sales_prev_ttm_cr": 3889.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 681.0,
+   "sales_growth_latest_quarter": 0.12561983471074378,
+   "opm_pct": 73.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 212
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435843",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Authum Investment & Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435849",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — ESOP Scheme approved by the Board subject to shareholders approval.",
+    "doc_id": "106435859",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Appointment — Appointment of Mr. Rajeev RA as Independent Director of the company w.e.f. October 07, 2025 on account of shareholders approval received through postal ballot on November 17, 2025",
+    "doc_id": "106449117",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Others — Others",
+    "doc_id": "106449118",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451887",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106452462",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455732",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Bonus — Authum Investment & Infrastructure Limited has informed the Exchange that the Board of Directors at its meeting held on November 28, 2025, have, subject to approval of members considered and approved bonus at the ratio of 4 : 1, i.e 4 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106456996",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Issuance of Bonus Shares approved by the Board of Directors on November 28, 2025, subject to Shareholders approval",
+    "doc_id": "106456998",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Incorporation of Authum Foundation, Wholly Owned Subsidiary",
+    "doc_id": "106462094",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462114",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Allotment of Non-Convertible Redeemable Preference Shares",
+    "doc_id": "106462614",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463448",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Allotment of Non-Convertible Redeemable Preference Shares",
+    "doc_id": "106464182",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106468481",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Resignation — Resignation of Mr. Hitesh Vora as Company Secretary & Compliance Officer of the company w.e.f. January 16, 2025.",
+    "doc_id": "106469377",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106470622",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bonus — issuance of Bonus Shares approved by shareholder",
+    "doc_id": "106484406",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Others — Others",
+    "doc_id": "106511195",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Authum Investment & Infrastructure Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528619",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Corporate Presentation for December 2025",
+    "doc_id": "106534563",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Others — Others",
+    "doc_id": "106540824",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Others — announcement under Reg. 30 for invocation of pledge of shares of Spicejet",
+    "doc_id": "106546154",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Grant of ESOPs",
+    "doc_id": "106592756",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Authum Investment & Infrastructure Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642310",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Corporate Presentation for March 2026",
+    "doc_id": "106650731",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106651437",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Cessation — Cessation of Mr. Amit Kumar Jha as Chief Financial Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106651447",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Disclosure of material issue — Authum Investment & Infrastructure Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106678573",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-12",
+    "title": "General Updates — Updates on NCLT order in relation to Acquisition of Vaz Investment & Infrastructure Limited",
+    "doc_id": "106694997",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Agreements — Agreements",
+    "doc_id": "106702031",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Authum Investment & Infrastructure Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704048",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106706314",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — Authum Investment & Infrastructure Limited has informed the Exchange on conclusion on announcement dated 22nd July, 2026 with regards to Income Tax Search and Seizure Operations.",
+    "doc_id": "106711203",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — the receipt of NCLT approval in the matter of Wind World (India) Limited",
+    "doc_id": "106713597",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Subscribing to Shares of its Subsidiary Company ISARC through Rights Issue",
+    "doc_id": "106748901",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 25, 2026.",
+    "doc_id": "106756250",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Change in Management — re-appointment of Independent Directors and Appointment of CFO",
+    "doc_id": "106756254",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR) For FY 2025-26",
+    "doc_id": "106771130",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Weblink Letter to Shareholders dispatched with Annual Report and Notice",
+    "doc_id": "106771133",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Appointment — Re-Appointment of Mr. Rahul Bagaria and Mr. Haridas Bhat as Non- Executive Independent Director of the company w.e.f. August 01, 2027 for 2nd Term.",
+    "doc_id": "106799056",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Agreements — Agreements",
+    "doc_id": "106813691",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Others — successful discharged of its obligations required for the implementation of the Resolution Plan.",
+    "doc_id": "106815797",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106832981",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Authum Investment & Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842954",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-08",
+    "title": "Updates — 'Corporate Presentation for November 2026'.",
+    "doc_id": "106852867",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Cessation — Cessation of Mr. Bittu Upadhyaya as Chief Information Officer of the company w.e.f. November 30, 2026.",
+    "doc_id": "106875740",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Appointment — Appointment of Mr. Soyeb Halai as Other of the company w.e.f. December 02, 2026.",
+    "doc_id": "106876962",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 02, 2026.",
+    "doc_id": "106876978",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Authum Investment & Infrastructure is an RBI-registered NBFC with two main businesses. The first, and the larger, invests its own money in listed and unlisted equities: an equity portfolio of ₹13,117 crore at March 31, 2026, of which ₹10,694 crore was liquid 'flow' investments and ₹2,423 crore 'strategic' stakes, with listed equity about 78% of the portfolio. The second is a credit business built on the FY23 acquisition of Reliance Commercial Finance and the assets of Reliance Home Finance. It now includes a fresh structured and special-situations loan book, an asset reconstruction company (ISARC) and a third-party loan-servicing platform, with a total loan book of ₹4,364 crore. In FY26 the revenue mix table shows total revenue of ₹2,589.9 crore: investment income ₹164.1 crore, interest income ₹551.9 crore, provision changes, recoveries and redemption upside ₹1,778.5 crore, and fees and commission ₹35.3 crore. Trailing four-quarter sales of ₹2,940 crore are down from ₹3,889 crore, which the company attributes to weak equity markets.",
+  "new": [
+   {
+    "name": "Fresh structured / special-situations credit book",
+    "kind": "business_line",
+    "what": "After entering credit through the FY23 acquisition of Reliance Commercial Finance, Authum built a new lending book of its own in asset-backed lending, structured credit and special situations. The fresh credit portfolio grew from ₹91.5 crore in FY23 to ₹600.1 crore in FY24, ₹1,553.8 crore in FY25 and ₹3,928.1 crore in FY26. Disbursements exceeded ₹3,500 crore in FY26. This makes interest income a growing, steadier source of revenue next to the volatile investment gains.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY 2022-23, following the RCFL / RHFL acquisition",
+    "numbers": {
+     "revenue_cr": 551.9,
+     "revenue_period": "FY 2025-26 (total interest income, all lending)",
+     "share_of_sales_pct": 21.3,
+     "growth_pct": 39.4,
+     "order_book_cr": 3928.1,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Growth focus on higher yield products / segments",
+     "market": null
+    },
+    "numbers_note": "Revenue is the company's total interest income, which also includes the acquired legacy portfolio. The 'order_book_cr' field carries the fresh credit portfolio of ₹3,928.1 crore at March 31, 2026, which per the company's note includes the NBFC and ARC books. The share and growth figures are computed from the revenue mix table: ₹551.9 crore against total revenue of ₹2,589.9 crore, and against ₹396.0 crore in FY25.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Interest income was ₹551.9 crore in FY26, about 19% of trailing sales of ₹2,940 crore. The fresh book more than doubled to ₹3,928.1 crore in FY26, so this stream is already in the 10–25% band. It could exceed it if investment gains stay weak, but the documents give no target.",
+    "earnings_effect": "Not stated as a margin comparison. Funding the book is raising leverage: finance cost rose from ₹52 crore in FY25 to ₹199 crore in FY26, and members are asked to approve borrowing of up to ₹5,000 crore 'considering the future business growth in the loan book'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY 2025-26, the Company deployed fresh credit exceeding H3,500 Crore."
+     },
+     {
+      "doc": "R1",
+      "quote": "Despite the challenging macro factors affecting equity business returns, the Credit Business scaled and delivered significantly higher revenues on a y-o-y basis and increased its share of contribution to the overall revenue of the Company."
+     }
+    ],
+    "watch": "The book has grown very fast in special-situations and structured credit, so credit losses over a full cycle and rising funding costs are not yet proven."
+   },
+   {
+    "name": "Asset reconstruction platform (India SME ARC)",
+    "kind": "acquisition",
+    "what": "In June 2025 Authum bought a controlling stake in India SME Asset Reconstruction Company for a total investment of ₹313 crore, and now holds 88.37%. By March 31, 2026, ISARC had deployed about ₹350 crore and built assets under management of about ₹700 crore. In August 2026 Authum agreed to subscribe to ISARC's rights issue of 40.65 crore shares at ₹10 each, roughly ₹406.5 crore, of which 25% (₹101.6 crore) has been paid. Shareholders are asked to approve up to ₹2,010 crore of transactions with ISARC and ₹3,200 crore of security receipt subscriptions in its trusts. The ARC gives Authum a regulated vehicle to buy stressed loans from banks.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "June 17, 2025",
+    "numbers": {
+     "revenue_cr": 4.55,
+     "revenue_period": "FY 2025-26 (ISARC standalone turnover)",
+     "share_of_sales_pct": 0.2,
+     "growth_pct": null,
+     "order_book_cr": 700,
+     "order_value_cr": null,
+     "capex_cr": 313,
+     "target": null,
+     "market": "India’s asset reconstruction industry is undergoing a structural transformation."
+    },
+    "numbers_note": "The 'order_book_cr' field carries ISARC's AUM of about ₹700 crore. The ₹313 crore is the acquisition investment. The August 2026 rights issue adds about ₹406.5 crore of committed equity, with ₹101.6 crore paid so far. ISARC reported a profit after tax of ₹12.15 crore on turnover of ₹4.55 crore in FY26. The 0.2% share is ₹4.55 crore against ₹2,940 crore of trailing sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "ISARC's own turnover was only ₹4.55 crore in FY26, against company sales of ₹2,940 crore. The approved ceilings (₹2,010 crore with ISARC and ₹3,200 crore into its trusts) show intended scale, but no revenue yield or target is stated.",
+    "earnings_effect": "Not stated beyond ISARC's FY26 profit after tax of ₹12.15 crore. Recovery gains on stressed assets would be lumpy.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Authum acquired controlling stake in India SME Asset Reconstruction Company (ISARC) in FY 2025-26 with a total investment amount of H313 Crore."
+     },
+     {
+      "doc": "R1",
+      "quote": "Since acquisition, ISARC deployed ~H350 Crore and built an AUM of ~H700 Crore as of March 31, 2026,"
+     },
+     {
+      "doc": "F037",
+      "quote": "Pursuant to the Rights Issue offered by ISARC, AIIL has agreed to subscribe 40,65,00,000 equity shares offered to the Company by the Subsidiary Company i.e. India SME Asset Reconstruction Company Limited (ISARC)"
+     }
+    ],
+    "watch": "Recoveries on stressed pools are uncertain in timing and amount, and much of the capital flows between Authum, ISARC and ISARC's trusts as related-party transactions."
+   },
+   {
+    "name": "Third-party retail loan servicing",
+    "kind": "business_line",
+    "what": "Authum uses the collections infrastructure inherited from the Reliance acquisition to service retail loans for other ARCs, NBFCs and financial institutions. Serviced AUM exceeded ₹2,000 crore within about a year. Fee income was about ₹6 crore in FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Activated during FY 2025-26 ('within a year')",
+    "numbers": {
+     "revenue_cr": 6,
+     "revenue_period": "FY 2025-26",
+     "share_of_sales_pct": 0.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected increase with scale; Diversify to Corporates / Advisory subsequently",
+     "market": null
+    },
+    "numbers_note": "Fee income is stated as approximately ₹6 crore on serviced AUM above ₹2,000 crore. The share is ₹6 crore against ₹2,940 crore of trailing sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹6 crore of fees on ₹2,000 crore of serviced AUM is roughly 0.2% of ₹2,940 crore of sales. Even several times this scale stays below 2%.",
+    "earnings_effect": "The company describes it as a potential fee-based revenue stream. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "AUM of H2,000 Crore+ with fee income of ~H6 Crore in FY 2025-26 (expected increase with scale)"
+     }
+    ],
+    "watch": "Fees are tiny next to the investment and lending income, so this matters mainly as support for ISARC's retail collections."
+   },
+   {
+    "name": "Asset management / private credit AIF",
+    "kind": "business_line",
+    "what": "Authum has set up an asset management company and is evaluating a Category II AIF for credit funds (domestic and GIFT City), as well as mutual funds and PMS. This would let it manage outside investors' money alongside its own balance sheet. Beyond creating the company, nothing has been launched.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Focus to launch in the near-term horizon",
+     "market": "As of March 31, 2026, the industry comprised 1,849 registered AIFs with cumulative commitments of ₹16.94 lakh crore."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No fund size, fee rate or revenue target is given.",
+    "earnings_effect": "Not stated. The company describes it as a 'scalable, capital-efficient platform over the medium-term horizon'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Asset Management Company has been set up; blueprint / strategy being worked on"
+     },
+     {
+      "doc": "R1",
+      "quote": "Authum is evaluating the establishment of a Category II Alternative Investment Fund (AIF) focused on Credit Funds (both domestic / Gift City), as well as Mutual Funds / PMS."
+     }
+    ],
+    "watch": "No fund has been launched, and regulatory registrations and investor raising have not yet happened."
+   },
+   {
+    "name": "Real-estate assets bought through insolvency resolutions",
+    "kind": "acquisition",
+    "what": "Authum has won NCLT approval for several resolution plans that bring it real estate to monetise. These are Creatoz Builders (approved July 2026), identified real estate and assets of Wind World (India) bought for ₹350 crore in a consortium with Inox Neo Energies (paid by October 2026), and A A Estates in a consortium with Cosmos Prime Projects (approved October 2026). It also set up a new wholly owned subsidiary, WindCrest Realty, in June 2026. One plan, for Vas Infrastructure, was rejected by the NCLT.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "July 2026 (first NCLT approvals)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹350 crore is the Wind World commitment only. No values are stated for Creatoz or A A Estates.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no monetisation value or timeline for any of these assets.",
+    "earnings_effect": "Not stated. Revenue would come 'through monetization' of the underlying assets.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "This acquisition serves as an investment in the real estate sector, allowing the Company to capitalize on the value of the underlying assets and generate revenue through monetization."
+     },
+     {
+      "doc": "F043",
+      "quote": "The financial commitment of the Company under the Resolution Plan as consideration for the purchase of certain identified assets of WWIL was INR 350,00,00,000 (Indian Rupees Three Hundred and Fifty Crore)."
+     }
+    ],
+    "watch": "The timing and value of real-estate monetisation are unknown, and one resolution plan (Vas Infrastructure) has already been rejected by the NCLT."
+   },
+   {
+    "name": "Controlling and strategic stakes in operating companies (Onida, BIC Cello)",
+    "kind": "acquisition",
+    "what": "Authum is moving from passive equity holdings towards control. It took a 21.25% stake in Onida Electronics in October 2025, infused capital and installed a new CEO. It bought 100% of BIC Cello (India) in November 2025. It also holds a large position (~90%) in the consortium debt of Wind World India. Strategic investments stood at ₹2,423 crore, about 14% of the investment portfolio, at March 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "October–November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Onida: the Company has set an ambitious target of growing revenues fivefold over five years",
+     "market": null
+    },
+    "numbers_note": "Strategic investments of ₹2,423 crore at March 31, 2026. No price is stated for BIC Cello or for the Onida stake. Onida's market value was ₹1,013.24 crore at March 31, 2026, against ₹335.90 crore a year earlier.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue contribution to Authum from these stakes. Returns depend on valuation gains or on consolidation of a wholly owned company like BIC Cello, and neither is quantified.",
+    "earnings_effect": "Not stated. Gains would arrive as investment income or fair-value changes.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "When Authum Investment and Infrastructure Limited acquired a 21.25% stake in t in October 2025,"
+     },
+     {
+      "doc": "F007",
+      "quote": "Following this acquisition, the Company now holds 100% of the voting rights in BIC Cello."
+     }
+    ],
+    "watch": "Turnarounds such as Onida's are early, and the price paid for BIC Cello and its business are not described."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-18",
+    "kind": "acquisition",
+    "with": "India SME Asset Reconstruction Company (subsidiary, 88.37%)",
+    "what": "Agreed to subscribe to 40.65 crore rights shares at ₹10 each, paying 25% (about ₹101.6 crore) upfront.",
+    "opens": "More capital for the ARC platform to buy stressed loans.",
+    "value_cr": 406.5,
+    "doc": "F037",
+    "quote": "Pursuant to the Rights Issue offered by ISARC, AIIL has agreed to subscribe 40,65,00,000 equity shares offered to the Company by the Subsidiary Company i.e. India SME Asset Reconstruction Company Limited (ISARC)"
+   },
+   {
+    "date": "2026-10-10",
+    "kind": "partnership",
+    "with": "Inox Neo Energies Limited (consortium for Wind World (India) Limited)",
+    "what": "An NCLT-approved resolution plan in which Inox takes the power and O&M businesses while Authum buys identified real estate and assets for ₹350 crore, now paid.",
+    "opens": "Real-estate and asset holdings to monetise.",
+    "value_cr": 350,
+    "doc": "F043",
+    "quote": "The financial commitment of the Company under the Resolution Plan as consideration for the purchase of certain identified assets of WWIL was INR 350,00,00,000 (Indian Rupees Three Hundred and Fifty Crore)."
+   },
+   {
+    "date": "2026-07-17",
+    "kind": "acquisition",
+    "with": "Creatoz Builders Private Limited",
+    "what": "The NCLT approved Authum's resolution plan to acquire this real-estate company.",
+    "opens": "A real-estate investment to monetise.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "This acquisition serves as an investment in the real estate sector, allowing the Company to capitalize on the value of the underlying assets and generate revenue through monetization."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "partnership",
+    "with": "Cosmos Prime Projects Limited (consortium for A A Estates Private Limited)",
+    "what": "The NCLT approved the consortium's resolution plan for A A Estates.",
+    "opens": "A further real-estate asset through insolvency.",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "has granted approval to the resolution plan submitted under the Insolvency and Bankruptcy Code, 2016 (“Resolution Plan”) by the consortium comprising of Cosmos Prime Projects Limited (“Cosmos”) and Authum Investment & Infrastructure Limited (“Company”) for A A Estates Private Limited"
+   },
+   {
+    "date": "2025-11-22",
+    "kind": "acquisition",
+    "with": "BIC Cello (India) Private Limited",
+    "what": "Completed the purchase of 4,14,87,608 shares, taking 100% of the voting rights.",
+    "opens": "Full ownership of an operating company.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "Following this acquisition, the Company now holds 100% of the voting rights in BIC Cello."
+   },
+   {
+    "date": "2025-10-01",
+    "kind": "acquisition",
+    "with": "Onida Electronics Limited",
+    "what": "Took a 21.25% stake, infused capital, appointed a new CEO, and exited the OEM business.",
+    "opens": "An active turnaround stake in a consumer-electronics brand.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "When Authum Investment and Infrastructure Limited acquired a 21.25% stake in t in October 2025,"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Weak Indian equity markets in FY26, driven by global and geopolitical uncertainty, cut investment income.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Despite adverse macroeconomic environment fuelled by global uncertainties, which has resulted in muted performance in the Indian equity markets, Authum reported a total revenue of H2,654 Crore in FY 2025-26"
+   },
+   {
+    "condition": "The market correction has made valuations more reasonable, creating opportunities to invest new money.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Following the market correction during FY 2025-26, valuations across several sectors have become more reasonable, creating opportunities"
+   },
+   {
+    "condition": "Fast growth of private credit as an asset class supports the credit and planned fund businesses.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "private credit has emerged as one of the fastest-growing segments of the global alternatives industry"
+   },
+   {
+    "condition": "Asset reconstruction is changing from pure recovery to business revival, which supports the ISARC platform.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "India’s asset reconstruction industry is undergoing a structural transformation."
+   }
+  ],
+  "summary": "The documents contain no earnings-call transcripts, so this reading rests on the FY26 annual report and the year's exchange filings. What is new at Authum is a shift from a proprietary equity investor towards a multi-platform credit house. The biggest new piece is the fresh structured and special-situations lending book, which grew to ₹3,928 crore at March 2026 after more than ₹3,500 crore of disbursements in FY26. Total interest income rose about 39% to ₹551.9 crore, already roughly a fifth of revenue. Newer additions are still small: the ISARC asset reconstruction company (₹700 crore AUM but only ₹4.55 crore of turnover in FY26, now getting about ₹406 crore more equity), a loan-servicing business earning about ₹6 crore in fees, an asset management company that exists only on paper, and real-estate assets won through insolvency (₹350 crore paid for Wind World assets). It is also taking control-style stakes in Onida and BIC Cello. Lending makes earnings less dependent on equity markets, which drove FY26 profit after tax down to ₹1,929 crore from ₹4,241 crore. However, it is raising leverage: finance cost was ₹199 crore against ₹52 crore, funded largely by the promoter's ₹2,050 crore of preference shares and loans. Still unproven are credit quality through a cycle, recoveries at the ARC, monetisation of the real estate, the AMC launch, and any fallout from the July 2026 income tax search, which the company says had no adverse impact.",
+  "nothing_new_because": null
+ }
+}

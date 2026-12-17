@@ -1,0 +1,773 @@
+{
+ "symbol": "PIRAMALFIN",
+ "stamp": "c278f7e002ab8a9075bfeecbe9d7260c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:44:20",
+ "usage": {
+  "input": 129624,
+  "output": 10227,
+  "seconds": 85
+ },
+ "cost_usd": 0.723036,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13357.0,
+   "sales_prev_ttm_cr": 11190.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3659.0,
+   "sales_growth_latest_quarter": 0.274025069637883,
+   "opm_pct": 15.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 206
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106826283",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706569",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106605824",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515963",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-10",
+    "title": "Investor presentation",
+    "doc_id": "106883884",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-19",
+    "title": "Investor presentation",
+    "doc_id": "106865719",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — Intimation of Committee meeting to be held for considering modifications in the clause(s) mentioned in the Information Memorandum and/or other relevant document(s) in relation to Non-Convertible Debentures issued by the Company.",
+    "doc_id": "106437309",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — ' Piramal Finance Limited has informed the Exchange regarding 'outcome of its Committee of Directors (Administration, Authorisation & Finance) meeting held today approving the modification in the Interest/Coupon Rate clause as mentioned in the Information Memorandum and/or any other relevant document(s) for the NCDs issued by the Company with ISINs INE516Y07014 and INE516Y07063'.'.",
+    "doc_id": "106444090",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Issue of Securities — Outcome of Committee of Directors (Administration, Authorisation & Finance) meeting for reissuance of NCDs on Private Placement basis under existing ISIN INE202B07JP8.",
+    "doc_id": "106447774",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Piramal Finance Limited (Formerly known as Piramal Capital & Housing Finance Limited) has informed the Exchange under Regulations 30 and 51 of the SEBI Listing Regulations, 2015.'.",
+    "doc_id": "106448784",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "News Verification — The Exchange has sought clarification from Piramal Finance Limited with respect to recent news item captioned Piramal Finance eyes Keertana for foray into gold loan segment. The response from the Company is awaited.",
+    "doc_id": "106463928",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Response to the clarification sought from the Exchange",
+    "doc_id": "106464962",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "News Verification — The Exchange has sought clarification from Piramal Finance Limited with respect to recent news item captioned Piramal Finance eyes Keertana for foray into gold loan segment. The response from the Company is attached.",
+    "doc_id": "106465060",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Piramal Finance Limited (Formerly known as Piramal Capital & Housing Finance Limited) has informed regarding receipt of In-principle approval from Stock Exchanges for modification in the coupon rate mentioned in the Information Memorandum relating to NCDs issued under ISINs INE516Y07014 and INE516Y07063.",
+    "doc_id": "106466242",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Sale of stake in Shriram Life Insurance Company Ltd.",
+    "doc_id": "106472216",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Submission under Regulation 3(3) of the Securities and Exchange Board of India (Share Based Employee Benefits and Sweat Equity) Regulations, 2021'.",
+    "doc_id": "106482816",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"CRISIL Ratings Assigns Long-Term Rating of AA+/Stable to Piramal Finance Limited\".",
+    "doc_id": "106487073",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Piramal Finance Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106506305",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated 23 January, 2026, titled \"Piramal Finance reports PAT of Rs. 1,004 Cr in 9M FY2026\"",
+    "doc_id": "106506325",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Press Release — a press release dated February 17, 2026, titled \"S&P Global Ratings Upgrades Piramal Finance Limited to BB with Stable Outlook\".",
+    "doc_id": "106537460",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — Update on modification - Receipt of listing and trading approval from Stock Exchanges",
+    "doc_id": "106538302",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled - CARE Ratings Upgrades Piramal Finance to CARE AA+ Stable",
+    "doc_id": "106545118",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "News Verification — The Exchange has sought clarification from Piramal Finance Limited with respect to recent news item captioned Piramal Finance and IIFL in exploratory talks for an MFI deal: Sources. The response from the Company is awaited.",
+    "doc_id": "106549391",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "News Verification — The Exchange has sought clarification from Piramal Finance Limited with respect to recent news item captioned Piramal Finance and IIFL in exploratory talks for an MFI deal: Sources. The response from the Company is attached.",
+    "doc_id": "106549457",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — update on the divestment of Piramal Imaging SA",
+    "doc_id": "106554160",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — receipt of Income Tax assessment order",
+    "doc_id": "106569373",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026.",
+    "doc_id": "106571430",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Amalgamation/Merger — Approval of scheme of amalgamation amongst the Company and Piramal Corporate Tower Private Limited, Piramal Agastya Offices Private Limited and DHFL Investments Limited (wholly-owned subsidiaries) and their respective shareholders and creditors, subject to receipt of necessary regulatory approvals",
+    "doc_id": "106571440",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Resignation — resignation of Mr. Gautam Doshi as Non-Executive Independent Director of the Company.",
+    "doc_id": "106571451",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — fund raising through issuance of redeemable, Non-Convertible Debenture on private placement basis",
+    "doc_id": "106571457",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — Intimation of meeting(s) of Committee of Directors (Administration, Authorisation and Finance) to be held during the period 1st April 2026 to 31st March 2027, for consideration of fund raising through issuance of NCDs on Private Placement basis'.",
+    "doc_id": "106571826",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Resignation — Intimation under Regulations 30 along with the details as required under sub-para 7B of Para A of Part A of Schedule III of the SEBI Listing Regulations with respect to resignation of Mr. Gautam Doshi as Independent Director.",
+    "doc_id": "106572944",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — update on sale of stake in Shriram Life Insurance Company Limited - Receipt of consideration of Rs. 600 crore on 30th March, 2026 and completion of transaction",
+    "doc_id": "106574075",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Amalgamation/Merger — filing of Company Scheme Application with the Honorable NCLT, Mumbai Bench on 18th April, 2026.",
+    "doc_id": "106593394",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Piramal Finance Limited has submitted to the Exchange, Audited Financial Results Standalone and Consolidated for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106601156",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106601171",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Piramal Finance reports PAT of Rs 1506 crore in FY2026\".",
+    "doc_id": "106601183",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Amalgamation/Merger — Receipt of Order from Hon'ble NCLT, Mumbai Bench",
+    "doc_id": "106619095",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Amalgamation/Merger — receipt of Order from Honourable NCLAT, Delhi Bench, allowing dispensation from convening equity shareholders meeting in relation to the Scheme of Amalgamation amongst the Company, Piramal Corporate Tower Private Limited, Piramal Agastya Offices Private Limited and DHFL Investments Limited.",
+    "doc_id": "106642063",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — Intimation of date of Annual General Meeting of the Company for FY 2025-26",
+    "doc_id": "106646792",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — Communication to Shareholders - Intimation on Tax Deduction on Dividend",
+    "doc_id": "106646840",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — Business Responsibility & Sustainability Report for the financial year 2025-26.",
+    "doc_id": "106660232",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Letter to Members and Debenture holders pursuant to Regulations 36 and 58 of SEBI Listing Regulations",
+    "doc_id": "106660274",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — Corrigendum to the Integrated Annual Report for FY 2025-26 along with the Notice of the Annual General Meeting",
+    "doc_id": "106676708",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Amalgamation/Merger — Filing of Company Petition in Company Scheme Application No. C.A. CAA84MB2026 with the Honorable NCLT seeking sanction of the Scheme.",
+    "doc_id": "106686950",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 16th July, 2026 - Approval of Unaudited Financial Results for the quarter ended 30th June, 2026 and Fund raise",
+    "doc_id": "106700129",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"''Piramal Finance reports PAT of Rs. 461 Crore in Q1 FY2027, up 67% YoY\".",
+    "doc_id": "106700163",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Ratings by Crisil ESG Ratings & Analytics Ltd.",
+    "doc_id": "106709811",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 24, 2026.",
+    "doc_id": "106753856",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Preferential issue — Outcome of Board Meeting held on August 24, 2026 for approving preferential issue of warrants to promoter group entity amounting to Rs. 1750.03 crore",
+    "doc_id": "106753859",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Approval of Unaudited Condensed Standalone and Consolidated Interim Financial Statements for the quarter ended 30 June, 2026 along with comparative information of the Company",
+    "doc_id": "106753907",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Qualified Institutional Placement — the Committee Meeting held on 24th August, 2026 for approving Qualified Institutional Placement",
+    "doc_id": "106754729",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Qualified Institutional Placement — QIP Issue closure and approval of Placement Document.",
+    "doc_id": "106760742",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Piramal Finance announces Rs. 3,850 crore Capital Raise, Backed by Strong QIP Participation and Promoter Warrants.\".",
+    "doc_id": "106761820",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — intimation of meeting of Committee of Directors (Administration, Authorization and Finance) to be held on Friday, 4th September 2026 inter alia, to consider and approve a proposal for partial redemption at the option of the debenture holders of secured, rated, listed, redeemable non-convertible debentures issued by the Company in accordance with the terms of the private placement memorandum",
+    "doc_id": "106764383",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Outcome of meeting of Committee of Directors (Administration, Authorization and Finance) held today i.e. Friday, 4th September 2026'.",
+    "doc_id": "106769844",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Issue of Securities — Outcome of meeting of Committee of Directors (Administration, Authorisation & Finance) for issuance of NCDs on private placement basis",
+    "doc_id": "106775271",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — Press Release titled - Moody's Ratings upgrades Piramal Finance s rating to Ba2 from Ba3 ; Outlook - Stable",
+    "doc_id": "106779104",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — intimation under Regulation 30 of SEBI Listing Regulations 2015 - Update on Insurance Commission Income of the Company",
+    "doc_id": "106792354",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Issue of Securities — outcome of meeting of Committee of Directors (Administration, Authorisation & Finance) for issuance of NCDs on private placement basis",
+    "doc_id": "106798479",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106801867",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 19th October, 2026 - Approval of Unaudited Financial Results for the quarter and half year ended 30th September, 2026",
+    "doc_id": "106821933",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Appointment — Appointment of Mr Dinesh Khara as Non- Executive Independent Director of the company w.e.f. October 19, 2026, subject to shareholders approval.",
+    "doc_id": "106821944",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Piramal Finance reports PAT of Rs. 545 crore in Q2 FY2027, up 67% yoy\".",
+    "doc_id": "106821987",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — Amendment to Trust Deed of PFL Employee ESOP Trust",
+    "doc_id": "106822296",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Ratings by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106875459",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Piramal Finance is a retail-led, upper-layer NBFC (non-bank lender). The data source labels it a housing finance company. It lends mainly to semi-urban, budget and self-employed customers across 838 branches and serves about 6.5 million customers. Its AUM was ₹1,13,112 crore at September 2026, split 86:14 between retail and wholesale lending. Mortgages (home loans plus loan against property) are 57% of AUM, unsecured loans (personal, business, digital and rural micro loans) are 21%, wholesale real-estate and mid-market corporate lending is ₹13,978 crore, and the run-off legacy book from the DHFL merger is now only 1.5%. The documents give mix by AUM, not by share of sales.",
+  "new": [
+   {
+    "name": "Gold loans",
+    "kind": "business_line",
+    "what": "Gold loans are a new secured, high-yield product. The company launched it in Q4 FY26 with 22 branches in Maharashtra and Telangana. The gold branch network had grown to 100 branches by September 2026, and the company aims for 200 by March 2027. The book is still tiny, with AUM of ₹65 crore. Management cites gold as one of the mix levers to lift margins, and says a gold branch costs about one-third as much to run as an urban branch.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Phase 1 launched in Q4 FY26 (January to March 2026) with 22 branches.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we aim to have 200 gold loan branches by the end of March 2027",
+     "market": null
+    },
+    "numbers_note": "AUM is ₹65 crore as of Q2 FY27, about 0.06% of total AUM. The presentation says gold AUM is 'up 10x QoQ'. Disbursement yield is 16.6%, against a retail average of 13.6%. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only stated targets are a branch count (200 branches by March 2027) and a monthly net disbursement per branch of ₹25 lakh. No AUM or revenue target is given. Today the ₹65 crore book is negligible against total AUM of ₹1,13,112 crore and trailing sales of ₹13,357 crore.",
+    "earnings_effect": "The CFO calls gold 'a high-yield product' that will displace low-yield mortgage share. Disbursement yield is 16.6%, and gold branches cost about one-third of an urban branch. Management lists it as one of the margin levers toward a return on AUM above 3%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Starting with Slide 25, we launched phase 1 of our gold loans business with 22 branches in Maharashtra and Telangana."
+     },
+     {
+      "doc": "T1",
+      "quote": "The gold loans network expanded to 100 branches from 67 in the previous quarter, and we aim to have 200 gold loan branches by the end of March 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "We mentioned we are increasing gold, which is a high-yield product."
+     }
+    ],
+    "watch": "Management itself flags rising gold-loan presence on customer files and industry lending to deeply delinquent borrowers as an emerging risk, and calls the company 'a very, very, very small player in gold loans'."
+   },
+   {
+    "name": "Rural micro loans and rural branch network",
+    "kind": "business_line",
+    "what": "Rural lending is a separate strategy. Its first product is small micro loans with an average ticket of ₹57,000, sold mostly to small business owners. The company rebranded its microfinance branches as rural branches. The network grew from 136 branches at March 2026 to 203 branches at September 2026, plus 192 business-correspondent branches. Micro-loan AUM is ₹1,762 crore, up 50% year on year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The micro-loan book existed before FY26. The 'emerging rural strategy' and rural branch format were set out in Q4 FY26, when 60 rural branches were added.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "AUM is ₹1,762 crore and Q2 FY27 disbursements were ₹610 crore. AUM is up 50% year on year and disbursements are up 97%. This is about 1.6% of total AUM (1.8% of retail AUM per the product table). AUM yield is 20.2% and disbursement yield is 21.4%. No revenue figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The book is about 1.6% of AUM, but its 20.2% AUM yield is well above the 13.6% retail average. That makes its share of income somewhat larger than its share of AUM. If the stated 50% growth and branch build-out continue, it can plausibly reach low single digits of total income within three years. No target is stated.",
+    "earnings_effect": "This is the highest-yield product on the platform, at a 20.2% AUM yield. A rural branch needs about one-tenth of an urban branch's investment. Management says micro-loan risk is back at 'all-time best levels'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are spearheading our emerging rural strategy with micro loans as the first product through our 136 rural branches, which you see on Slide 27."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the rural side, we expanded from 178 branches last quarter to 203 branches by the end of this quarter."
+     }
+    ],
+    "watch": "Microfinance-type lending has a history of sharp credit cycles, and the book is young: 99% of rural loans are first-round loans."
+   },
+   {
+    "name": "Prime-like segments: mass-affluent home loans and LAP Plus",
+    "kind": "customer_class",
+    "what": "After its domestic rating was upgraded to AA+ in January to March 2026, the company is pivoting from a purely below-prime lender toward prime-like, larger-ticket customers. Mass-affluent home loans (tickets above ₹35 lakh) have AUM of about ₹12,176 crore, up 26% year on year. LAP Plus (loan against property tickets above ₹1.5 crore) has AUM of about ₹5,098 crore, up 74% year on year. Both are growing faster than the rest of the mortgage book.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built 'over the years'. Separate disclosure began in Q4 FY26, and growth accelerated after the AA+ upgrades of January to March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "AUM figures are read from the mortgage sub-segment chart in P1: mass-affluent HL ₹12,176 crore (up 26% from ₹9,654 crore) and LAP Plus ₹5,098 crore (up 74%). Together they are about ₹17,274 crore, roughly 15% of total AUM. Disbursement yields are 11.0% and 11.1%. No revenue figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "These segments are already about 15% of AUM and growing faster than the 24% total. Their yields of about 11% are below the 13.6% retail average, so their share of income is somewhat below their AUM share. On current growth rates they would stay in the 10–25% band.",
+    "earnings_effect": "These loans carry lower yields but lower risk. Management says they allow higher leverage and earn a 'positive marginal ROA' with no incremental cost. It also says they could support a higher leverage goal and better ROE over time.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you look at Slide 25, which has product level details, you will note that there are substantially higher growth rates that are visible for mass affluent housing loans and larger ticket LAP plus business within our HL and LAP books."
+     },
+     {
+      "doc": "T3",
+      "quote": "So we were a purely below-prime player in the past. Now you could see us pivot and have a little bit of our portfolio which is a bit more prime-like."
+     },
+     {
+      "doc": "T1",
+      "quote": "With our rating upgrade, our ability to serve these segments is significantly higher."
+     }
+    ],
+    "watch": "These segments dilute yields and margins, and prime borrowers are contested by banks, so the benefit depends on the cost-of-borrowing advantage from AA+ actually materialising."
+   },
+   {
+    "name": "Piramal.ai: generative-AI for sales, collections and service",
+    "kind": "technology",
+    "what": "The company runs an enterprise AI programme across sales, underwriting, collections, compliance and customer service. Generative-AI token usage was 320 billion tokens in Q1 FY27, against 63 billion a year earlier. In Q2 FY27 conversational AI generated ₹102 crore of cross-sell disbursals and ₹172 crore of human-free collections. Hands-free collections reached ₹754 crore a month. The company presents AI as the driver behind its steadily falling opex ratio.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Disclosed in successive AI 'spotlight' updates through FY26 and FY27. Conversational-AI cross-sell disbursals were nil in Q2 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹102 crore figure is loans disbursed via AI in Q2 FY27, not revenue. This is not a revenue line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and productivity tool rather than a source of sales. Its sales contribution is only the ₹102 crore per quarter of AI-sourced disbursals, against retail disbursals of ₹14,646 crore.",
+    "earnings_effect": "It supports lower opex. Retail opex to AUM fell to 3.48%, and company cost-to-income fell to 52% from 61% a year earlier. Management sees another 30–35 bps of opex reduction over 6 quarters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our conversational AI powered bots resulted in INR102 crores of PIA's cross-sell in the second quarter and INR172 crores of end-to-end collection of overdue EMIs and fees in a human-free manner."
+     },
+     {
+      "doc": "T1",
+      "quote": "Tech and AI have been key enablers of both our growth and our productivity enhancements."
+     }
+    ],
+    "watch": "The opex savings are attributed, not separately measured, and management says the opex-reduction narrative has only about one more year to run."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-23",
+    "kind": "partnership",
+    "with": "IFC and ADB",
+    "what": "The company's inaugural long-term funding of US$350 million from the development finance institutions IFC and ADB. The total multilateral pipeline is up to US$500 million for FY26.",
+    "opens": "A new, lower-cost long-term funding source.",
+    "value_cr": 2975,
+    "doc": "T4",
+    "quote": "We recently announced our inaugural $350 million long-term DFI funding from IFC and ADB."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "IRDAI's consultation paper of 23 September 2026 would cut insurance distribution commissions from 1 April 2027. The company estimates an 18–24 bps gross hit to FY28 return on assets. It notes partial offsets through its 50% stake in Pramerica Life and through sales-incentive changes.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If the consultation paper is implemented as it is with an effective date of 1st April 2027, we estimate a gross reduction in insurance commissions, potentially having 18 to 24 basis points of impact on FY28 return on assets."
+   },
+   {
+    "condition": "The RBI has shifted to rate tightening, which raises market borrowing costs. Management argues it is hedged: it has more variable-rate assets than variable-rate liabilities, a run-off legacy book, and maturing debt at about 9.1% being replaced at about 8.4%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "H2 FY27 is likely to see a broadbased increase in borrowing costs in line with the RBI shift from a neutral stance to calibrated tightening."
+   },
+   {
+    "condition": "After the AA+ upgrades, the company's credit spreads have narrowed versus peers. Incremental long-term borrowing cost fell from 9.36% in H1 FY26 to 8.46% in H1 FY27.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The spreads are around 40 to 45 basis points lower over the last few months against any benchmark that you look at."
+   },
+   {
+    "condition": "Organic demand for small-ticket housing loans is weak across the industry. This pushes lenders toward LAP and larger tickets.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "What is true, though, is that organically the demand levels are low in small ticket housing."
+   },
+   {
+    "condition": "Gold loans are rising rapidly on borrowers' credit files across the industry. Management sees this as an emerging credit risk.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "This is an important area of emerging risk in our mind, which is the rapidly increasing presence of gold loans on customer files."
+   }
+  ],
+  "summary": "Most of Piramal Finance's growth is more of the same: retail mortgages and unsecured loans growing at about 30% a year after the DHFL legacy book was run down. What is new is smaller. The most genuinely new item is gold loans, launched in Q4 FY26 and now at 100 branches with a 200-branch target for March 2027, but its AUM is only ₹65 crore and no revenue or AUM target is given. Rural micro loans are an adjacent, high-yield line at ₹1,762 crore of AUM (about 1.6% of AUM, 20.2% yield, up 50% a year) and could reach low single digits of income. The largest change is a shift toward prime-like customers after the AA+ rating upgrade: mass-affluent home loans and LAP Plus are about ₹17,274 crore, roughly 15% of AUM, growing 26% and 74% a year. These loans dilute yield but lower risk and funding costs. AI is used to cut costs, not to generate sales. Against this, the proposed IRDAI insurance-commission cut is a stated 18–24 bps gross headwind to FY28 return on assets. Still unproven are gold-loan scale and credit quality, rural credit through a cycle, and whether the AA+ funding advantage holds as rates rise.",
+  "nothing_new_because": null
+ }
+}

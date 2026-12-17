@@ -648,6 +648,7 @@ def test_ask_keeps_the_answer_and_does_not_ask_twice(tmp_path, monkeypatch):
     assert RD.ask("X", "the pack, changed", runner=runner)["status"] == "read" and len(calls) == 2      # other documents: asked again
     assert RD.ask("X", "the pack, changed", runner=runner, use_cache=False)["status"] == "read" and len(calls) == 3
     assert RD.stamp_of("a") != RD.stamp_of("b") and RD.cached("NOBODY", "x") is None
+    assert RD.stamp_of("a", "model-one") != RD.stamp_of("a", "model-two") and RD.stamp_of("a") == RD.stamp_of("a", RD.MODEL)
 
 
 def test_ask_once_more_on_a_malformed_answer_then_gives_up(tmp_path, monkeypatch):
@@ -1012,3 +1013,27 @@ def test_a_limit_is_not_waited_on_even_when_it_reads_like_a_busy_model(tmp_path,
         RD.ask("X", "p", runner=lambda prompt: {"ok": False, "text": "", "error": "429: you've hit your weekly limit; rate limit applies"})
     assert no_waiting == []
     assert RD.ask("Y", "p", runner=lambda prompt: {"ok": False, "text": "", "error": "529 overloaded"})["status"].startswith("failed") and no_waiting == [30, 90, 240] * 2
+
+
+def test_a_reading_by_another_model_is_kept_when_the_model_changes(tmp_path, monkeypatch):
+    monkeypatch.setattr(RD, "READINGS", tmp_path)
+    monkeypatch.setattr(RD, "MODEL", "model-one")
+    calls = []
+    runner = lambda prompt: calls.append(1) or {"ok": True, "text": GOOD, "usage": {}, "model": "model-one"}       # noqa: E731
+    assert RD.ask("X", "the pack", runner=runner)["status"] == "read" and len(calls) == 1
+    monkeypatch.setattr(RD, "MODEL", "model-two")
+    hit = RD.ask("X", "the pack", runner=runner)
+    assert hit["status"] == "cached" and hit["model"] == "model-one" and len(calls) == 1                         # not asked again
+    assert RD.cached("X", "the pack") is not None and RD.cached("X", "another pack") is None
+    assert RD.ask("X", "another pack", runner=runner)["status"] == "read" and len(calls) == 2                      # new documents: asked, by the new model
+    assert json.loads((tmp_path / "X.json").read_text())["asked_model"] == "model-two"
+    stored = json.loads((tmp_path / "X.json").read_text())
+    del stored["asked_model"]
+    stored["model"] = "model-two"                                                                                   # an older reading: the model it names
+    (tmp_path / "X.json").write_text(json.dumps(stored))
+    assert RD.cached("X", "another pack") is not None
+
+
+def test_the_report_names_each_model_and_how_many_it_read():
+    assert SC.models_words({"models": {"claude-fable-5-2": 289, "claude-opus-5-5": 961}}) == "claude-opus-5-5 (961) and claude-fable-5-2 (289)"
+    assert SC.models_words({"models": {"m": 3, "": 0}}) == "m (3)" and SC.models_words({"model": "x"}) == "x" and SC.models_words({}) == "the reading model"

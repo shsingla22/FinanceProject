@@ -1,0 +1,647 @@
+{
+ "symbol": "SHANTIGOLD",
+ "stamp": "ab7a6b6163c0e187ce1b0f610f191110",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:42:30",
+ "usage": {
+  "input": 128354,
+  "output": 8894,
+  "seconds": 73
+ },
+ "cost_usd": 0.691296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2758.0,
+   "sales_prev_ttm_cr": 1323.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 746.0,
+   "sales_growth_latest_quarter": 0.7348837209302326,
+   "opm_pct": 6.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1094
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852096",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751272",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643786",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538117",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440128",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842992",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742606",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Business Update - Q3 FY26'.",
+    "doc_id": "106504551",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Board meeting held on January 22, 2026 wrt Proposed Capacity Addition",
+    "doc_id": "106504578",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Shanti Gold International Limited Announces Capacity Expansion to carter future increase in demand\".",
+    "doc_id": "106504584",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Clarification - Credit Rating'.",
+    "doc_id": "106521050",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Shanti Gold International Limited has submitted to the Exchange, the unaudited financial results for the period ended December 31, 2025 alongwith Limited Review Report",
+    "doc_id": "106527748",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026 - Unaudited Financial Results for the quarter ended December 31, 2025 alongwith Limited Review Report",
+    "doc_id": "106527754",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Shanti Gold posts strong Q3 FY26 performance driven by volume growth and higher profitability\".",
+    "doc_id": "106527883",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Disclosure under Regulation 30 read with Schedule III of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106534160",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026.",
+    "doc_id": "106561496",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106561498",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576154",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — 'Business Update - Q4 FY26'.",
+    "doc_id": "106589407",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 11, 2026 regarding change in the accounting policy",
+    "doc_id": "106617279",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Change in Accounting Policy - Disclosure under Regulation 30 read with Schedule III of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106617305",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Shanti Gold International Limited has submitted to the Exchange, the financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106634565",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — Restated Financial Results For Q1, Q2 And Q3 Of FY 2025-26, Along With Limited Review Report Thereon, Pursuant To Change In Accounting Policy For Inventory Valuation.",
+    "doc_id": "106634579",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Delivers strong Q4 FY26 performance driven by volume growth and higher profitability\".",
+    "doc_id": "106635529",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the Financial Year 2025-26'.",
+    "doc_id": "106636518",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Commencement of commercial production/operations — Commencement of Commercial Production - Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106657539",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Press Release — a press release dated Jun 08, 2026, titled \"Shanti Gold International Limited announces Commencement of Production at its new expanded manufacturing facility\".",
+    "doc_id": "106657541",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 30, 2026 - Approval of fund raising by way of Rights Issue",
+    "doc_id": "106681175",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Rights Issue — Approval of Funds Raising by way of Rights Issue",
+    "doc_id": "106681190",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Draft Letter of Offer - Rights Issue'.",
+    "doc_id": "106681666",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Rights Issue — Shanti Gold International Limited has informed the Exchange that Board of Directors at its meeting held on July 31, 2026, has decided to issue equity shares on rights basis in the ratio of 19 : 295, i.e 19 Equity Shares for every 295 Equity Shares held. Issue Price is Rs. 215 per share.",
+    "doc_id": "106718912",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026 - Re-appointment of M/s. Ankit Mundra & Associates (Firm Registration No. 025271C) as the Internal Auditors of the Company for the FY 2026-27",
+    "doc_id": "106718921",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Rights Issue — The Board at its meeting held on July 31, 2026 has approved various matters in connection with the Rights Issue, including but not limited to terms and conditions of the Rights Issue, determination of the issue price, rights entitlement ratio, record date, timing of the Rights Issue",
+    "doc_id": "106718931",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Letter of Offer - Rights Issue'.",
+    "doc_id": "106719369",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Shanti Gold International Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106742444",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Shanti Gold International Posts Strong Q1 FY27 Growth on Higher Volumes, and Stronger Profitability\".",
+    "doc_id": "106742518",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"ShantiGold International Posts Strong Q1 FY27 Growth on Higher Volumes, and StrongerProfitabilityShanti Gold International Posts Strong Q1 FY27 Growth on Higher Volumes, and Stronger Profitability\".",
+    "doc_id": "106742548",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 24, 2026 - Allotment of 46,43,471 fully paid-up equity shares of face value of &#8377; 10/- each at an issue price of &#8377; 215/- per Rights Equity Share on rights basis",
+    "doc_id": "106754629",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Acquisition — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106762410",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106764899",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Letter to Shareholders under Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106768666",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106795766",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting dated November 03, 2026 for Unaudited Standalone and Consolidated Financial Results for the quarter and half-year ended September 30, 2026",
+    "doc_id": "106842938",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release for Unaudited Standalone and Consolidated Financial Results for the quarter ended September 30, 2026\".",
+    "doc_id": "106842990",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shanti Gold International is a Mumbai-based B2B manufacturer of 22-carat gold jewellery, mainly cubic-zirconia (CZ) studded cast pieces such as bangles, rings, necklaces and bridal sets. It sells to organised retail chains and wholesalers, naming Joyalukkas, Lalithaa, Alukkas and Kalyan as customers, and says the top chains make up about 45% of sales. Management puts studded jewellery at about 70-75% of revenue and the newer plain-gold line at about 25-30%. Domestic sales were 93% and exports 7% of revenue in Q2 FY27. Sales for the four quarters to September 2026 were ₹2,758 crore, against ₹1,323 crore in the four quarters before, and management guides to ₹3,200-3,500 crore for FY27.",
+  "new": [
+   {
+    "name": "Machine-made / plain gold jewellery line",
+    "kind": "product",
+    "what": "In Q3 FY26 the company started a high-volume, lower-margin plain gold jewellery line aimed at the mass market. It was previously almost entirely in CZ-studded casting jewellery. Management says this line already makes up about 25-30% of revenue. It is the main reason management gives for the drop in margins.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Q3 FY26 (October-December 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is management's spoken split: 70/30 on the May 2026 call (T3) and 75/25 studded to plain on the August 2026 call (T2). No rupee revenue figure is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management already puts plain gold at about 25-30% of revenue. The dedicated 1,200 kg per annum Jaipur plant for machine-made plain gold is still to come.",
+    "earnings_effect": "Lower margin than the bridal and studded business. Management cut its EBITDA guidance from 7.5-8% (August 2026) to 5-7% (November 2026), citing the evolving product mix. Q2 FY27 EBITDA margin was 5.7% against 9.97% in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "During Q3 FY26, we also started a new line of product aimed at catering to the mass market segment."
+     },
+     {
+      "doc": "T3",
+      "quote": "Yes, 70% from the existing line what we are doing it and 30% what we started with the new line, plain."
+     },
+     {
+      "doc": "T3",
+      "quote": "Margin, so bridal jewellery has a higher margin and plain gold has a lesser margin."
+     }
+    ],
+    "watch": "A growing share of low-margin plain gold could keep blended margins at the bottom of the 5-7% EBITDA range, even as revenue rises."
+   },
+   {
+    "name": "Marol plant and new Turkish, Mangalsutra and Cuban bracelet lines",
+    "kind": "capacity",
+    "what": "A new 14,590 sq ft plant at Marol, Mumbai, began commercial production on 8 June 2026. It adds about 4,000 kg per annum to the existing 2,700 kg Andheri plant. The plant makes new lines: Turkish jewellery made with artisans brought from Turkey, Mangalsutras and Cuban bracelets. Management says these new lines run at only 10-15% so far, and their ramp-up costs weighed on Q2 margins.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 8 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "800 to 1,000 kilo in the coming year",
+     "market": null
+    },
+    "numbers_note": "The capex figure in the February 2026 transcript is garbled, so it is left as null. Volume figures are in kg of gold, not rupees.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated first-year target is 800-1,000 kg. Total company volume was 1,057.6 kg in H1 FY27, roughly 2,100+ kg a year, so that target would be a large share of volume. However, total volume rose only from 522 kg in Q1 to 536 kg in Q2, and the new lines run at 10-15%, so a share in the low tens is a safer reading.",
+    "earnings_effect": "Investment phase. Management calls the Q2 margin fall transitional, driven by upfront costs and new product lines, and expects operating leverage once utilisation reaches about 75-80%.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "has commenced the commercial production at its new manufacturing facility situated at Ground to 3rd Floor, Plot No. 1, Compartment No. 5, Marol Co-operative Industrial Estate, Vasanji Road, Andheri (East), Mumbai – 400069, with effect from June 08, 2026, which shall increase the annual capacity by 4,000 kg per annum (approx.)."
+     },
+     {
+      "doc": "T4",
+      "quote": "800 to 1,000 kilo in the coming year."
+     },
+     {
+      "doc": "T1",
+      "quote": "They're just on the operational of 10% to 15% right now."
+     }
+    ],
+    "watch": "Q2 volume barely rose quarter on quarter, so it is unproven that the new Marol lines can fill capacity profitably."
+   },
+   {
+    "name": "Jaipur plant for machine-made plain gold and North India",
+    "kind": "capacity",
+    "what": "The company is building a 1,200 kg per annum plant on 3 acres at Mahindra World City, Jaipur. It will make machine-made plain gold jewellery and serve as a base for North India. The building is up and interior work is under way. Start-up has slipped repeatedly: May-June 2026, then July, then September-October, then November-December, and now January-February 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land acquired in 2022; construction ongoing",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 47,
+     "target": "maybe Jan or Feb or something",
+     "market": null
+    },
+    "numbers_note": "The ₹47 crore capex is from the August 2026 call; earlier calls gave ₹46-46.8 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Full capacity of 1,200 kg is large against roughly 2,100+ kg of annual company volume. However, the November 2025 call said it would start at about 300 kg, which is around 10-15% of volume, and it has not yet started.",
+    "earnings_effect": "Plain gold carries lower margins than bridal and studded jewellery. Management says it will be funded from internal money and will not increase debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our upcoming Jaipur facility is intended to introduce machine-made plain gold jewelry, and strengthen the presence in North India."
+     },
+     {
+      "doc": "T1",
+      "quote": "Very soon we should be starting once it's finished, maybe Jan or Feb or something."
+     },
+     {
+      "doc": "T2",
+      "quote": "So capex is around INR47 crores what we have allotted for Jaipur facility"
+     }
+    ],
+    "watch": "The start date has slipped about four times, and the claimed LOIs from buyers are not quantified."
+   },
+   {
+    "name": "Exports via Dubai subsidiary",
+    "kind": "geography",
+    "what": "The company has set up a wholly owned trading subsidiary in Dubai to expand exports to markets such as the UAE, Singapore, Malaysia, the USA and the UK. The export share has risen from about 4% to 6-7%, but the Dubai office is not yet operating because of regional conflict. Management's export targets have moved from 10% (February 2026) to 10-20% (May 2026) to 6-7% for this year (November 2026).",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Subsidiary established in 2026; exports existed before at about 2-4%",
+    "numbers": {
+     "revenue_cr": 82,
+     "revenue_period": "H1 FY27 (apparently)",
+     "share_of_sales_pct": 6,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it should settle down between 6% to 7% this year",
+     "market": null
+    },
+    "numbers_note": "The CFO says exports have 'already doubled' to ₹82 crore but does not state the period. Set against H1 FY27 revenue of ₹1,462 crore, this matches the stated 6% share.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports are 6-7% of sales today. Management guides to 6-7% for FY27, with more expected from the next year once Dubai is running.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Already there is an increase in the share from 4%, we have reached to 6%, so it should settle down between 6% to 7% this year."
+     },
+     {
+      "doc": "F011",
+      "quote": "The delay in the incorporation of the wholly owned subsidiary of the Company in Dubai, United Arab Emirates (UAE) is attributable to the ongoing geopolitical tensions and conflict in the region"
+     }
+    ],
+    "watch": "The Dubai office is still not operational, and management has lowered its export targets twice."
+   },
+   {
+    "name": "North and East India customers",
+    "kind": "geography",
+    "what": "The company was historically strong in South India and then the West. It has recently added many clients in North India and is expanding into East India. No revenue split by region is given.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Recently, around FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management promised a regional breakdown at year-end but has given none so far.",
+    "earnings_effect": "Management says margins in the North and South are more or less similar.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Now we have increased our presence in North India and also in East India."
+     },
+     {
+      "doc": "T2",
+      "quote": "See, North we just recently entered in and we recently have lot of new clients from North."
+     }
+    ],
+    "watch": "There is no figure to judge whether the new regions are material."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-26",
+    "kind": "acquisition",
+    "with": "Ratnaveer Precision Engineering Limited",
+    "what": "Bought 2,65,000 shares on the secondary market at about ₹333 per share.",
+    "opens": "Nothing strategic. Management calls it a one-off treasury deployment unrelated to the core business.",
+    "value_cr": 8.83,
+    "doc": "F035",
+    "quote": "has approved to make an investment in Ratnaveer Precision Engineering Limited to acquire 2,65,000 (Two lakhs sixty-five thousand) equity shares"
+   },
+   {
+    "date": "2026-08-31",
+    "kind": "acquisition",
+    "with": "Lalithaa Jewellery Mart Limited",
+    "what": "Bought shares of a customer on the secondary market in two tranches: ₹3.88 crore on 31 August 2026 (F032) and ₹1.11 crore on 1 September 2026 (F033).",
+    "opens": "A minority stake in an existing retail customer. Management describes it as a treasury investment.",
+    "value_cr": 4.99,
+    "doc": "F032",
+    "quote": "has approved to make an investment in Lalithaa Jewellery Mart Limited to acquire 1,44,817 (One lakh fortyfour thousand eight hundred and seventeen) equity shares"
+   },
+   {
+    "date": "2026-02-13",
+    "kind": "acquisition",
+    "with": "Golkunda Diamonds & Jewellery Limited",
+    "what": "Subscribed to 2,00,000 convertible warrants at ₹214 each in a preferential issue.",
+    "opens": "A small financial stake in another listed jewellery company. No strategic purpose is stated.",
+    "value_cr": 4.28,
+    "doc": "F008",
+    "quote": "The Company has agreed to acquire 2,00,000 Convertible Warrants having face value of Rs. 10/- each, at a price of Rs. 214/- per Warrant."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Retail jewellery is shifting to organised chains, which outsource manufacturing to scaled B2B makers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Large retailers prefer a big B2B manufacturer with a large inventory, with the rolling out of new designs"
+   },
+   {
+    "condition": "Mandatory hallmarking and other compliance requirements are accelerating formalisation of the industry.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Factors such as mandatory hallmarking, regulatory compliance, transparent pricing and growing consumer preference for trusted brands have accelerated formalization across the industry."
+   },
+   {
+    "condition": "Gold prices are falling from their peak. This removes the inventory gains that inflated FY26 and Q1 FY27 margins, and it lowers value growth.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So the gold price is already falling down. So when we had given this thing, gold was trading at INR1,50,000 per 10 grams."
+   },
+   {
+    "condition": "Gold import duty has been raised back to 15%. Management says it will not hurt jewellery demand.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So government had reduced it from 15% to 6% last year only, and again they have come up to 15%."
+   }
+  ],
+  "summary": "What is new at Shanti Gold is a broader product range and more capacity. A lower-margin plain/machine-made gold line started in Q3 FY26 and is already about 25-30% of revenue by management's account. A 4,000 kg Marol plant began production in June 2026 and makes new Turkish, Mangalsutra and Cuban bracelet lines. A 1,200 kg Jaipur plain-gold plant (about ₹47 crore capex) is delayed to around January-February 2027, and the export push through a new Dubai subsidiary has lifted exports from 4% to 6-7% of sales (about ₹82 crore). Revenue has roughly doubled to ₹2,758 crore over the last four quarters, but much of FY26's profit came from inventory gains on gold bought with IPO money. Under the new mix, Q2 FY27 EBITDA margin fell to 5.7%, and guidance was cut from 7.5-8% to 5-7%. Management calls this a transitional ramp-up phase, with the new Marol lines running at only 10-15%. Still unproven: whether the added capacity can fill (Q2 volume rose only 25% year on year and was barely up on Q1), whether margins recover, and whether the repeatedly delayed Jaipur plant and Dubai office arrive. Plans for 'advanced gold' and for supplying Titan are only intentions so far. The ₹18 crore of stakes in listed companies are treasury investments, not strategic moves.",
+  "nothing_new_because": null
+ }
+}

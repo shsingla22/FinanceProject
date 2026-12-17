@@ -1,0 +1,1022 @@
+{
+ "symbol": "ASTERDM",
+ "stamp": "18731e0da05b7df04a23d517a4441f07",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:36:54",
+ "usage": {
+  "input": 178036,
+  "output": 15814,
+  "seconds": 127
+ },
+ "cost_usd": 1.028424,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6508.0,
+   "sales_prev_ttm_cr": 4325.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2829.0,
+   "sales_growth_latest_quarter": 1.363408521303258,
+   "opm_pct": 23.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 168
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859429",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106817726",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738863",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614650",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526280",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106851154",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726826",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Monthly Report on Special Window Re-Lodgement of Shares '.",
+    "doc_id": "106434890",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — 'Receipt of RD Order for change in the Registered Office and consequent alteration of Memorandum of Association of the Company'.",
+    "doc_id": "106448867",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Monthly Report On Special Window For Re-Lodgement Of Shares'.",
+    "doc_id": "106463431",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Updates — 'Clarification regarding media release'.",
+    "doc_id": "106473241",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106483884",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Monthly Report on Special Window Re-Lodgement of Shares '.",
+    "doc_id": "106490108",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — receipt of NCLT Order dated January 21, 2026",
+    "doc_id": "106504681",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Receipt of NCLT Order dated January 21, 2026\".",
+    "doc_id": "106506113",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — outcome of Investment and Finance Committee",
+    "doc_id": "106510780",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106513666",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513698",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Aster DM Healthcare Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513739",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Aster DM Healthcare Q3 FY26 Results\".",
+    "doc_id": "106513865",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106513959",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Meeting of Unsecured Creditors of the Company as directed by Hon'ble Hyderabad to be held on March 10, 2026 at 02:00 PM IST through VC/OAVM",
+    "doc_id": "106520420",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106545827",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548181",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — proceedings of the unsecured creditors meeting",
+    "doc_id": "106554075",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026.",
+    "doc_id": "106554082",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106554989",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release — a press release dated March 11, 2026, titled \"Outcome of Hon ble NCLT convened shareholders and unsecured creditors meeting held on March 10, 2026\".",
+    "doc_id": "106555218",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106557567",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106568262",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Intimation to Shareholders - Deduction of tax at source on interim dividend for FY 2025 26'.",
+    "doc_id": "106572219",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"Expansion of Women & Children Facility at Aster Whitefield Hospital, Bengaluru\".",
+    "doc_id": "106587821",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106590012",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106598156",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Aster DM Healthcare Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605749",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Aster DM Healthcare Q4 FY26 Results\".",
+    "doc_id": "106605771",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Update on the allotment of Compulsorily Convertible Preference Shares by a subsidiary company'.",
+    "doc_id": "106664670",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106666561",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — order passed by the Hon ble National Company Law Tribunal, Hyderabad Bench, approving the Scheme of Amalgamation",
+    "doc_id": "106668156",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Update on the allotment of Compulsorily Convertible Preference Shares ( CCPS ) by a subsidiary company'.",
+    "doc_id": "106671490",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — receipt of certified true copy of the order of NCLT sanctioning Scheme of Amalgamation",
+    "doc_id": "106672742",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on June 25, 2026: noting of NCLT Order and Fixation of Record Date pursuant to the Scheme of Amalgamation",
+    "doc_id": "106674642",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Acquisition — acquisition of Optionally Convertible Redeemable Preference Shares in an Associate Company",
+    "doc_id": "106680218",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Effective Date of the Scheme, Change in Promoter category and Amended MoA & AOA of the Company pursuant to the Scheme of Amalgamation.",
+    "doc_id": "106683545",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Outcome of Board Meeting — Change in Board of Directors, KMP, SMP, revised ESOP Scheme and other related matters",
+    "doc_id": "106683664",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Contact details of KMP for determining materiality of an event or information'.",
+    "doc_id": "106683735",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106683738",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106683739",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Successful completion of the merger between Aster DM Healthcare and Quality Care India Limited\".",
+    "doc_id": "106684404",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106684807",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106684824",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — updated outcome of the Board Meeting held on Wednesday, 1 July 2026 with additional details in reference to E-mail received from BSE on 02 July 2026",
+    "doc_id": "106684889",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Name Change — Aster DM Healthcare Limited has informed the Exchange that the name has been changed from Aster DM Healthcare Limited to Aster DM Quality Care Limited",
+    "doc_id": "106686542",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — allotment of equity shares to the shareholders of transferor Company (QCIL) pursuant to the scheme of Amalgamation",
+    "doc_id": "106695681",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Name Change — ASTERDM: Members of the Exchange are hereby informed that the name of Aster DM Healthcare Limited will be changed to Aster DM Quality Care Limited w.e.f. July 28, 2026.",
+    "doc_id": "106706954",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Aster DM Quality Care Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726792",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press release on the unaudited financial results for the quarter ended 30 June 2026\".",
+    "doc_id": "106726851",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — the outcome of Board Meeting held on 5 August, 2026-Others- Approval of Notice of 18th AGM and Postal Ballot and other required disclosures.",
+    "doc_id": "106727348",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Acquisition — Acquisition of equity shares of United CIIGMA Institute of Medical Sciences, a subsidiary company of the Company.",
+    "doc_id": "106727359",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — regarding receipt of trading approval for Equity shares allotted in terms of Scheme of Amalgamation",
+    "doc_id": "106745119",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Acquisition — Acquisition of Equity Shares of STS Holdings Limited by a Subsidiary of the Company",
+    "doc_id": "106760730",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Amalgamation/Merger — Scheme of Amalgamation of KIMSHEALTH Executive Leisure Private Limited with Spiceretreat Hospitality Services Private Limited, step-down subsidiaries of the Company",
+    "doc_id": "106761575",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Capacity addition — capacity expansion at the facility of a material subsidiary of the Company",
+    "doc_id": "106763290",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Press Release — a press release dated September 04, 2026, titled \"Dr. Moopen family picks up additional stake in the Company\".",
+    "doc_id": "106769483",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for Financial Year 2025-26'.",
+    "doc_id": "106770877",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — issue of an Addendum to the Notice of 18th Annual General Meeting of the Company.",
+    "doc_id": "106785393",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106798578",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Appointment — Appointment of Mrs Neela Bhattacherjee as Non- Executive Independent Director of the company w.e.f. September 28, 2026.",
+    "doc_id": "106798614",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Retirement — Retirement of Ms. Purana Housdurgam Vijayadeepti (DIN: 08125456) as Non-Executive Independent Director of the Company with effect from the conclusion of the 18th Annual General Meeting held on 28 September 2026",
+    "doc_id": "106798627",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Aster DM Quality Care Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850809",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press release on the unaudited financial results for the quarter and half year ended 30 September 2026\"\".",
+    "doc_id": "106850939",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Acquisition — Board's approval for conversion of a pre-existing loan extended by the Company to Sri Sainatha Multispeciality Hospitals Private Limited ( Sri Saintha ), a wholly owned subsidiary Company, into equity shares",
+    "doc_id": "106851563",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Sale or disposal — termination of the Agreements and consequent cessation of operations undertaken by the Company pursuant to the said agreements",
+    "doc_id": "106851566",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026.",
+    "doc_id": "106851572",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Updates — 'Reports of Audit Committee and Independent Directors of the Company certifying that the Company has compensated the eligible shareholders of Quality Care India Limited who were eligible for fractional shares of the Company pursuant to the Scheme'.",
+    "doc_id": "106853148",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106869924",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Acquisition — subscription to Optionally Convertible Redeemable Preference Shares by way of rights issue of Alfaone Medicals Private Limited, an associate company",
+    "doc_id": "106873187",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \"Aster Hospital, Trivandrum to open in February 2027\".",
+    "doc_id": "106881363",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aster DM Quality Care runs hospitals in India and Bangladesh, along with diagnostic labs and patient experience centres; the Aster-branded pharmacies are run by a partly owned affiliate under a brand licence. It operates under four brands (Aster, CARE, KIMSHEALTH and Evercare), with 10,840 capacity beds across 27 cities, 76% of them outside metros, and it treated about 2.2 million patients in Q2 FY27. By region, Kerala and Tamil Nadu gave 45% of Q2 FY27 hospital revenue, the South-East (Andhra Pradesh, Telangana, Odisha and Bangladesh) 30%, and the South-West and Central region 25%. By payor, walk-in patients gave 54%, insurance and corporate (TPA) 33%, government schemes 9% and international patients 4%. Mature hospitals give 73% of hospital revenue and 83% of operating EBITDA, and cardiac, oncology, neuro, gastro and ortho (CONGO) give 53% of revenue.",
+  "new": [
+   {
+    "name": "Merger with Quality Care India (CARE, KIMSHEALTH, Evercare)",
+    "kind": "acquisition",
+    "what": "Quality Care India Limited was amalgamated into Aster DM Healthcare with effect from 1 July 2026, and the company was renamed Aster DM Quality Care. The merger roughly doubled the business: Quality Care brought 19 hospitals, about 5,174 operational beds and new regions, including Hyderabad, Odisha, Chhattisgarh, Madhya Pradesh, Maharashtra (Nagpur, Aurangabad), Trivandrum, Nagercoil and Bangladesh. This is why reported sales rose 136% year on year, while like-for-like combined growth was 19%. Management says it has realised ₹16.6 crore of cost and revenue synergies so far, against a full potential of about ₹200 crore.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Announced November 2024; effective 1 July 2026",
+    "numbers": {
+     "revenue_cr": 1287,
+     "revenue_period": "Q1 FY27 (Quality Care stand-alone, pre-merger)",
+     "share_of_sales_pct": 50,
+     "growth_pct": 19,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Synergies of about INR 200 crore, with the full run-rate within about four quarters and full realisation in six to seven quarters; group operating EBITDA margin of 24%-25% two to three years after the merger",
+     "market": null
+    },
+    "numbers_note": "The share of about 50% is Quality Care's ₹1,287 crore within the combined ₹2,597 crore of Q1 FY27. Quality Care's FY26 revenue was ₹4,630 crore against a combined pro-forma ₹9,273 crore. Reported results include Quality Care only from 1 July 2026, and prior periods are not restated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Quality Care was ₹1,287 crore of the combined ₹2,597 crore in Q1 FY27, about half of sales. It is now fully consolidated in the ₹2,829 crore Q2 FY27 revenue.",
+    "earnings_effect": "Quality Care had higher margins than Aster before the merger: 23.2% against 21.1% in Q1 FY27. Synergies of ₹16.6 crore in Q2 and a run-rate of ₹65 crore are lifting margin, with combined operating margin at 24.0% in Q2 FY27. Q1 FY27 carried ₹114 crore of one-time merger costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, our reported limited review results for the quarter and half year ended 30 September 2026 include Quality Care from 1 July 2026 onwards."
+     },
+     {
+      "doc": "T3",
+      "quote": "Quality Care delivered a standout quarter, with revenue growing 19% YoY to INR 1,287 Cr and Operating EBITDA surging 32% YoY to 299 Cr, and margin expansion of 216 bps reaching 23.2% in Q1FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "we realised INR 16.6 crore of synergies, taking our annualised run-rate to about INR 65 crore"
+     }
+    ],
+    "watch": "The company no longer reports Aster and Quality Care separately, so integration and synergy delivery cannot be checked against the stand-alone parts."
+   },
+   {
+    "name": "4,230-bed expansion pipeline, including new greenfield hospitals (Trivandrum, Hyderabad, Sarjapur)",
+    "kind": "capacity",
+    "what": "The company plans to add 4,230 beds to its current 10,840, taking capacity above 15,000. The 454-bed Aster Trivandrum greenfield hospital is now due to open in February 2027. A Hyderabad women and children hospital is due around April 2027, and the first block of Sarjapur, Bengaluru (450+ beds) is due in H2 FY28. Brownfield additions include the 159-bed women and children block at Aster Whitefield (₹96 crore, opened April 2026) and 184 beds at KIMSHEALTH Trivandrum (₹134.4 crore).",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Pipeline set out through FY26 and FY27; first new blocks opened April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a pipeline of 4,230 additional beds, taking total capacity from 10,840 to over 15,000",
+     "market": "India will still need 1.5 million beds over the next 10 years (management view)"
+    },
+    "numbers_note": "No combined capex figure was given after the merger. Before the merger, Aster planned about 2,500 beds for ₹2,700 crore and Quality Care about 1,700 beds for about ₹2,000 crore. More than ₹1,200 crore has been invested over the last 18 months. The phasing is read from the bed chart in P1: FY27 454, FY28 1,330, FY29 1,676, FY30 and beyond 770 beds.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 3,460 of the 4,230 beds are due by FY29, around 32% more capacity than 10,840 beds. New beds ramp up gradually, so their revenue three years out would plausibly be a 10-25% share of total sales.",
+    "earnings_effect": "Brownfield beds are described as margin-accretive. Greenfield hospitals carry early losses: management said ₹2.5-4 crore a month in the first six months at the Q3 FY26 call. It cites fast breakevens at Whitefield, Nagercoil and Kasaragod and does not expect a drag on margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our expansion will build upon this reach with a pipeline of 4,230 additional beds, taking total capacity from 10,840 to over 15,000."
+     },
+     {
+      "doc": "F071",
+      "quote": "Aster Hospital, Trivandrum to open in February 2027"
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, Whitefield broke even in three months, Nagercoil in four months and Kasaragod in nine months."
+     }
+    ],
+    "watch": "The Trivandrum opening date has slipped twice: October 2026 at the Q4 FY26 call, then January 2027 at Q1, now February 2027. Greenfield ramp-ups in competitive Bengaluru may take longer."
+   },
+   {
+    "name": "Oncology build-out (LINACs, PET-CT, CARE Cancer Institute Raipur)",
+    "kind": "business_line",
+    "what": "The company is investing heavily to take cancer care into Tier 2 and Tier 3 cities. Ten linear accelerators have been ordered, and five LINACs are being deployed with Elekta along with a central AI-enabled planning system. It commissioned the 32-bed CARE Cancer Institute in Raipur in August 2026. Oncology grew 27% year on year at Aster in Q3 FY26, but its share of combined revenue was flat at 9% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Investment stepped up in FY26; Raipur institute opened August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At Aster, oncology was expected to reach the high teens as a share of revenue in about 4-5 years (Q3 FY26 call)",
+     "market": null
+    },
+    "numbers_note": "The 9% share is the combined Q2 FY27 specialty mix, the same as a year earlier. The 11% share and 27% growth were for Aster alone in Q3 FY26.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Oncology is 9% of combined revenue today. Management targets a high-teens share at Aster in 4-5 years and is adding LINACs and oncology blocks at several hospitals, which would put it in the lower part of the 10-25% band.",
+    "earnings_effect": "Oncology carries higher material cost and has pushed up material cost ratios, but management says it brings good EBITDA per bed.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Through our partnership with Elekta, we are deploying five linear accelerators (LINACs) across our network"
+     },
+     {
+      "doc": "P1",
+      "quote": "Commissioned 32-bed CARE Cancer Institute in Raipur, expanding access to advanced cancer care in Chhattisgarh"
+     },
+     {
+      "doc": "T5",
+      "quote": "Both these specialties carry a high material cost, unlike other broad specialties."
+     }
+    ],
+    "watch": "Oncology's share of combined revenue did not rise in Q2 FY27, and price caps on oncology drugs could affect pharmacy-linked billing."
+   },
+   {
+    "name": "Robotic surgery programme at scale, including Tier 2 cities",
+    "kind": "technology",
+    "what": "The company is scaling robotic surgery through a newly established partnership with Intuitive Surgical and the planned acquisition of five robotic systems. It now has 33 robots and has performed more than 5,130 robotic surgeries over the trailing twelve months. It also opened the ARISE Robotic Spine Institute at Aster CMI in July 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Scaled through FY26; Intuitive partnership announced around Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 39,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 39% is year-on-year growth in robotic surgery volumes in Q2 FY27, down from about 80% in Q1 FY27. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give procedure counts and growth but no revenue for robotic surgery, so its share of sales cannot be sized.",
+    "earnings_effect": "It lifts case complexity and revenue per patient, but robotic procedures add to material cost (about 20% of the 50 bps material-cost rise in Q3 FY26 at Aster). Over ₹600 crore was invested in medical technology over 18 months.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "With the planned acquisition of five robotic systems, we are the first organization to implement robotic surgery at scale across Tier 2 markets."
+     },
+     {
+      "doc": "T1",
+      "quote": "Complex care is growing across the network, with robotic surgeries growing 39%, kidney transplants growing 31% and joint replacements growing 29%."
+     }
+    ],
+    "watch": "Robotic volume growth slowed from about 80% in Q1 to 39% in Q2 FY27, and the revenue contribution is not disclosed."
+   },
+   {
+    "name": "Medical value travel (international patients)",
+    "kind": "customer_class",
+    "what": "International patients from the Maldives, GCC, West Africa and other MENA countries are a small but fast-growing source of revenue. Management says it is under-indexed compared with peers and is building sales teams, CRM systems and new geographies to catch up.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Push stepped up in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "trying to get it to double digit is sort of a goal that we will have over the next couple of years",
+     "market": null
+    },
+    "numbers_note": "The 4% share and 36% growth are for Q2 FY27. Growth was 62% in Q1 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "International patients are 4% of revenue, growing more than 35% a year. Management aims first for a mid-single-digit share and then double digits, so a 5-10% share is plausible in three years.",
+    "earnings_effect": "Not stated in numbers; management describes it as improving the quality of the revenue mix.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "MVT revenue grew 36% YoY, led by Maldives and GCC markets, with rising contribution from West Africa, other MENA countries"
+     },
+     {
+      "doc": "T3",
+      "quote": "I think trying to get it to double digit is sort of a goal that we will have over the next couple of years"
+     }
+    ],
+    "watch": "Inflows from the Middle East have already been hit by macro disruption once and depend on geopolitics."
+   },
+   {
+    "name": "Newly opened hospitals ramping up (Kasaragod, Nagercoil)",
+    "kind": "geography",
+    "what": "The 'emerging' hospitals opened in the last three years, led by Aster MIMS Kasaragod (opened October 2025) and KIMSHEALTH Nagercoil, are growing fast in previously unserved towns. Kasaragod reached EBITDA breakeven within nine months, and Nagercoil was at about 28-29% EBITDA margin in FY26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Nagercoil about October 2024; Kasaragod October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 6,
+     "growth_pct": 62,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 6% share of hospital revenue and 62% growth are for H1 FY27 across all emerging units.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Emerging hospitals hold 10% of operational beds but give only 6% of revenue today. As they ramp up their revenue share could approach their bed share, keeping them in the 5-10% band.",
+    "earnings_effect": "Emerging units' operating EBITDA margin rose 624 bps to 16.3% in H1 FY27, still below mature units at 30.2%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our emerging hospitals, and these are the new hospitals that we launch, represent 10% of our operational beds and contribute 6% of revenue."
+     },
+     {
+      "doc": "T3",
+      "quote": "our newly commissioned Kasargod facility, which achieved EBITDA breakeven in June 2026, within just 9 months of operation."
+     }
+    ],
+    "watch": "Kasaragod's revenue per bed is low (about ₹31,000 ARPOB, the average revenue per occupied bed), which limits how much these towns can add."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-01",
+    "kind": "acquisition",
+    "with": "Quality Care India Limited (CARE Hospitals, KIMSHEALTH, Evercare)",
+    "what": "Amalgamation of Quality Care into the company, with 35,35,51,410 new shares issued to Quality Care shareholders",
+    "opens": "About 19 hospitals and new regions, including Telangana, Odisha, Chhattisgarh, Madhya Pradesh, Maharashtra and Bangladesh, plus scale for procurement synergies",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "the Scheme has become effective from today i.e., Wednesday, 1 July 2026"
+   },
+   {
+    "date": "2026-08-28",
+    "kind": "acquisition",
+    "with": "STS Holdings Limited (Bangladesh)",
+    "what": "A subsidiary of the company acquired equity shares of STS Holdings, as set out in the merger framework",
+    "opens": "Consolidates holdings tied to the Bangladesh business under the merger framework",
+    "value_cr": null,
+    "doc": "F054",
+    "quote": "has acquired equity shares of STS Holdings Limited, a company incorporated in Bangladesh."
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "acquisition",
+    "with": "Existing minority shareholders of Malabar Institute of Medical Sciences (MIMS)",
+    "what": "Purchase of 20.25% of MIMS to take ownership to 100%",
+    "opens": "Full ownership of a material Kerala subsidiary, reducing minority interest",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "The Company has been evaluating opportunities to consolidate its shareholding in MIMS from 79.75% to 100%."
+   },
+   {
+    "date": "2025-12-30",
+    "kind": "acquisition",
+    "with": "Prerana Hospitals Limited",
+    "what": "Additional 11.94% stake bought, with the remaining 1.08% due by 31 December 2026",
+    "opens": "Near-full ownership of the subsidiary",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "thereby increasing the Company’s shareholding from 87% to 98.92%"
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "acquisition",
+    "with": "United CIIGMA Institute of Medical Sciences",
+    "what": "Board approved buying further equity shares in an existing subsidiary",
+    "opens": "Higher ownership of an existing hospital subsidiary",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "Acquisition of equity shares of United CIIGMA Institute of Medical Sciences, an existing subsidiary company of the Company"
+   },
+   {
+    "date": "2026-04-22",
+    "kind": "acquisition",
+    "with": "Oyster Green Hybrid Two Private Limited",
+    "what": "The group completed a 26% stake for a total of ₹5.80 crore, reduced from ₹7 crore",
+    "opens": "Not stated in the filing; management elsewhere cites renewable energy as a synergy lever",
+    "value_cr": 5.8,
+    "doc": "F027",
+    "quote": "Consequently, the Group has completed the acquisition of 26%"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "acquisition",
+    "with": "Alfaone Medicals Private Limited (associate)",
+    "what": "Subscription to 2,00,000 OCRPS (optionally convertible redeemable preference shares) in a rights issue, after 3,57,143 OCRPS in June 2026",
+    "opens": "Further funding of an associate company",
+    "value_cr": 14,
+    "doc": "F070",
+    "quote": "aggregating to Rs. 14,00,00,000/- (Rupees Fourteen Crore only), offered by way of a rights issue by Alfaone Medicals Private Limited"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Elekta",
+    "what": "Deployment of five LINACs and the network's first central oncology planning system",
+    "opens": "Radiation oncology capacity in Tier 2 and Tier 3 hospitals",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Through our partnership with Elekta, we are deploying five linear accelerators (LINACs) across our network"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Intuitive Surgical",
+    "what": "Partnership to scale the robotics programme, with five robotic systems planned",
+    "opens": "Robotic surgery at scale in Tier 2 markets",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "In parallel, we are strategically scaling our Robotics Program through a newly established partnership with Intuitive Surgical."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A Kerala assembly committee has recommended comprehensive price control on hospitals. Kerala and Tamil Nadu are about 45% of hospital revenue.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "especially in Kerala, where an assembly committee has recommended comprehensive price control on hospitals."
+   },
+   {
+    "condition": "Price caps on oncology drugs. Management says there is no impact so far and that the caps may help volumes.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The impact of the current regulation is limited to specific drugs in oncology, and we do not have an impact at this point in time."
+   },
+   {
+    "condition": "Large shortage of hospital beds in India, especially in Tier 2 to Tier 4 cities",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "India will still need 1.5 million beds over the next 10 years."
+   },
+   {
+    "condition": "Stronger competition and doctor poaching in Bengaluru micro-markets",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "Volume softness was largely due to the discontinuation of the state scheme at Aster Aadhar, and a few clinician movements due to heightened competitive intensity in select Bengaluru micro market."
+   },
+   {
+    "condition": "Nurse wage increases in Kerala after a strike settled in April 2026",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Our total impact in Kerala will be INR 5–6 crores."
+   }
+  ],
+  "summary": "The big new thing is the 1 July 2026 merger with Quality Care India. It roughly doubled the company to about ₹2,829 crore of quarterly revenue, with Quality Care about half of combined sales, and explains the reported 136% sales jump; like-for-like growth was 19%. The merger brings synergies of ₹16.6 crore so far and a ₹65 crore run-rate, against about ₹200 crore targeted within six to seven quarters, and management targets a 24%-25% operating margin within two to three years (24.0% in Q2 FY27, 23.1% in H1). Organic growth comes from a 4,230-bed pipeline, about 32% more capacity by FY29, including the 454-bed Trivandrum greenfield hospital now due in February 2027. It also comes from a push into oncology (9% of revenue), robotic surgery (39% volume growth), international patients (4% of revenue, targeted at double digits) and recently opened hospitals (6% of revenue, growing 62%). Most of these are extensions of the existing hospital business rather than new businesses. Unproven are the full synergy delivery, which can no longer be checked because the two businesses are not reported separately; the pace of greenfield ramp-ups after repeated slippage at Trivandrum; and possible hospital price controls in Kerala, the company's largest region.",
+  "nothing_new_because": null
+ }
+}

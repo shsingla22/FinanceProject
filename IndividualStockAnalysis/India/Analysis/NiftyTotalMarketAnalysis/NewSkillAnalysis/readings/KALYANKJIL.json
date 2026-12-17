@@ -1,0 +1,545 @@
+{
+ "symbol": "KALYANKJIL",
+ "stamp": "5230d8f8b7945dc03a088b1eb73f7916",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:39:58",
+ "usage": {
+  "input": 104335,
+  "output": 9452,
+  "seconds": 77
+ },
+ "cost_usd": 0.60638,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 41530.0,
+   "sales_prev_ttm_cr": 28584.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 10323.0,
+   "sales_growth_latest_quarter": 0.31402749490835036,
+   "opm_pct": 6.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 186
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106861800",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106732810",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616533",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527701",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435112",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-10",
+    "title": "Investor presentation",
+    "doc_id": "106854528",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724365",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Q3 Update FY 2026'.",
+    "doc_id": "106489652",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Appointment — Appointment of Mr CR Rajagopal & Ms. Radhika Ramani as Non- Executive Independent Director of the company w.e.f. January 14, 2026.",
+    "doc_id": "106496962",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Press Release - Appointment of Director'.",
+    "doc_id": "106496990",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106497111",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Cessation — Cessation of Ms. KISHORI J. UDESHI as Non- Executive Independent Director of the company w.e.f. January 16, 2026.",
+    "doc_id": "106499319",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Kalyan Jewellers India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523669",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106523713",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "News Verification — The Exchange has sought clarification from Kalyan Jewellers India Limited with respect to recent news item captioned Kalyan Jewellers flags alleged market manipulation to SEBI, seeks suspension from F&O segment. The response from the Company is awaited.",
+    "doc_id": "106525918",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "News Verification — The Exchange has sought clarification from Kalyan Jewellers India Limited with respect to recent news item captioned Kalyan Jewellers flags alleged market manipulation to SEBI, seeks suspension from F&O segment. The response from the Company is attached.",
+    "doc_id": "106526112",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Cessation — Cessation of Mr. ADM Chavali as Non- Executive Independent Director of the company w.e.f. March 27, 2026.",
+    "doc_id": "106571916",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106581340",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Kalyan Jewellers India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614499",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press Release\".",
+    "doc_id": "106614534",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106677958",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106688343",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Kalyan Jewellers India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724262",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Intimation of 18th Annual General Meeting'.",
+    "doc_id": "106746547",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106752084",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106785331",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106802319",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106809136",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Kalyan Jewellers India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854290",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Press Release — a press release dated November 10, 2026, titled \"Press Release\".",
+    "doc_id": "106854325",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Appointment — Appointment of Mr. Srikrishnan Harihara Sarma as Independent Director of the company w.e.f. December 01, 2026.",
+    "doc_id": "106875493",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Cessation — Cessation of T.S ANANTHARAMAN as Non- Executive Independent Director of the company w.e.f. December 14, 2026.",
+    "doc_id": "106886410",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kalyan Jewellers is a jewellery retailer selling gold, studded (diamond, polki, uncut and precious-stone) and other jewellery, mainly for weddings. It runs Kalyan showrooms across India, many of them franchise-owned but company-operated (FOCO), plus showrooms in the Middle East, the USA and the UK, the Candere lightweight-jewellery brand and, since August 2026, the Tamil Nadu regional brand Akshaya Thanga Maligai (ATM). In Q2 FY27 consolidated revenue was ₹10,323 crore (₹9,943 crore excluding bullion). India contributed ₹9,007 crore and the Middle East ₹960 crore. In Q1 FY27 non-South markets were about 57% of India revenue, studded jewellery 29.7%, and franchised showrooms about 57%. Management says about 60% of the business is wedding and wedding-related.",
+  "new": [
+   {
+    "name": "Akshaya Thanga Maligai (ATM) regional brand in Tamil Nadu",
+    "kind": "product",
+    "what": "ATM is the company's first regional brand, built only for Tamil Nadu tastes, prices and price points. It is meant to compete with regional chains and unorganised jewellers rather than with Kalyan's own showrooms. The first showroom opened in T. Nagar, Chennai in August 2026. Four more are planned in FY27, two in Q3 and two in Q4. Management says early sales exceeded expectations but gives no figures and has no immediate plans to take the brand to another state.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First showroom launched 21 August 2026 in Chennai",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "four more showrooms in the financial year, two in this quarter and two more in the next quarter; ROCE of 16% to 18% targeted in the initial year",
+     "market": "Tamil Nadu regional and local jewellery market, described as 'very huge and huge opportunity'"
+    },
+    "numbers_note": "Two cost figures are given and they are not added up here. In February 2026 management gave capex of ₹4–5 crore per store. In November 2025 it gave total investment of ₹300–350 crore for the first five showrooms, presumably including inventory.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only five ATM showrooms are planned in FY27, against a network of more than 500 showrooms. The brand will stay in one state for 'at least a couple of years'. No revenue figure is disclosed.",
+    "earnings_effect": "Lower margin than Kalyan, offset by faster stock turn. ROCE of 16–18% is targeted in the first year, below the group's roughly 30%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As you are aware, we launched our regional brand, ATM in T. Nagar, Chennai during the month of August."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have drawn up plans for the launch of the next 4 showrooms over the course of the current financial year, 2 will be in the ongoing quarter and 2 more during the fourth quarter."
+     },
+     {
+      "doc": "T5",
+      "quote": "Regional brand comes with a lesser margin."
+     }
+    ],
+    "watch": "No revenue or profit is disclosed for ATM, and it must win against entrenched Tamil Nadu chains at a lower margin before any scale-up."
+   },
+   {
+    "name": "Candere omnichannel lightweight-jewellery brand",
+    "kind": "business_line",
+    "what": "Candere began as an online jewellery platform. It has been turned into an omnichannel brand with 129 showrooms, 73 of them franchised, as of June 2026. Revenue more than doubled year on year in Q1 FY27, and the business has been profitable at the net level since the second half of FY26. In September 2026 the parent invested ₹350 crore of equity in Candere, entirely to repay loans from the parent.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired in 2017; first FOCO showroom in FY24; PAT positive from H2 FY26",
+    "numbers": {
+     "revenue_cr": 558.1,
+     "revenue_period": "Last twelve months to 30 June 2026",
+     "share_of_sales_pct": 1.3,
+     "growth_pct": 114,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 50 showrooms in the financial year",
+     "market": null
+    },
+    "numbers_note": "Revenue is ₹5,581 Mn converted to ₹558.1 crore. The share is that figure set against the ₹41,530 crore four-quarter sales to September 2026, so the periods differ slightly. Growth is Q1 FY27 (₹141 crore) against Q1 FY26 (₹66 crore). FY26 revenue growth was 160%. The ₹350 crore investment was for loan repayment, not capex.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Candere is about 1.3% of sales today (₹558 crore against ₹41,530 crore). It grew 160% in FY26 and 114% in Q1 FY27, and about 50 showrooms a year are planned. Roughly 2.5–3x growth over three years would put it in the 2–5% band if group sales keep growing near 25%.",
+    "earnings_effect": "Store-level gross margin is in the mid-30s because more than 70% of sales are studded jewellery, well above the group's roughly 12–13%. The brand is now PAT positive, with ₹2.1 crore profit in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Reported a revenue of ₹5,581 Mn in the last twelve months"
+     },
+     {
+      "doc": "T2",
+      "quote": "Lastly, talking about Candere, our e-commerce business, it posted a revenue of INR141 crores versus INR66 crores in the corresponding quarter of the previous year."
+     },
+     {
+      "doc": "T3",
+      "quote": "The gross margin store level Candere is in mid-30s because the studded ratio are more than 70%."
+     }
+    ],
+    "watch": "Profit is still thin (about ₹2–3 crore a quarter), and growth depends on filling existing showrooms with more inventory."
+   },
+   {
+    "name": "Cash-for-gold buying and the 'Shine with India' gold recirculation campaign",
+    "kind": "product",
+    "what": "In Q1 FY27 the company started buying customers' old gold for cash, which it had not done before; previously it only took old gold in exchange for new jewellery. This sits within a campaign to raise the share of recycled gold. Recycled gold was over 46% of revenue in Q1 FY27 and above 55% in June. By Q2 cash-for-gold was 7–8% and the overall recycled share was 42%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27 (quarter to June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maintain the share in the range of 55% to 60% going forward (recycled gold)",
+     "market": null
+    },
+    "numbers_note": "Gold bought for cash is not revenue, so it does not add to sales. The percentages describe how gold is sourced, not sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a way of sourcing gold, not a revenue line. Its effect shows up in margin, not sales.",
+    "earnings_effect": "Gold bought for cash is purchased at a discount to spot, so it adds to margin. Management uses it to offset the 0.2–0.3% margin cost of old-gold exchange and says PBT margins are stable in Q2 and will be at least flat for FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "If a consumer wants to sell his or her gold for cash at the Kalyan store, now it is open. It was not open earlier."
+     },
+     {
+      "doc": "T1",
+      "quote": "So 7% to 8% is gold for cash and now the overall is 42% and that is why you see that the margins are stable in Q2."
+     }
+    ],
+    "watch": "Management says almost all organised peers have also started cash-for-gold, so the margin benefit may be competed away."
+   },
+   {
+    "name": "Larger franchise partnership with Arab investors in the Middle East",
+    "kind": "partnership",
+    "what": "The company is negotiating with Arab investors to open new franchised Kalyan showrooms in the Middle East and to convert existing company-owned stores to franchises. To prepare, it temporarily converted four franchised showrooms back to company-owned. Management says nothing has materialised yet and that investors should not budget for it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussions mentioned from February 2026; still underway in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management put the inventory in the four converted showrooms at roughly ₹200–250 crore. No value is given for the potential deal.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The Middle East is about ₹960 crore a quarter today, and management gives no target for the franchise deal. Its main effect would be to release capital rather than add sales.",
+    "earnings_effect": "Not stated for margins. Management says that if conversions happen 'big time' cash flows should come.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Discussions underway with potential investors in the region for a larger FOCO partnership"
+     },
+     {
+      "doc": "T3",
+      "quote": "But we are focusing on a major franchisee expansion in the Middle East through Arab Investors."
+     }
+    ],
+    "watch": "Nothing is signed, and the latest call (T1) does not mention it."
+   },
+   {
+    "name": "Pilot showrooms in the USA and UK",
+    "kind": "geography",
+    "what": "The company opened its first Kalyan showroom in the UK, a franchised store, during FY26 and has two showrooms in the USA. The US subsidiary was recapitalised by converting inter-company loans into equity in June 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26 (UK); USA pilot stores referred to in February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "6 in international markets (mix of COCO & FOCO) in FY27, across all overseas markets",
+     "market": null
+    },
+    "numbers_note": "The ₹300 crore cited in February 2026 covered Candere expansion and the US/UK pilots together, with no split given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "There are three showrooms in total, against a group of more than 500, and no revenue is disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During the last financial year, we launched 129 showrooms across Kalyan and Candere formats, including the first Kalyan showroom in the U.K."
+     },
+     {
+      "doc": "F014",
+      "quote": "has approved the conversion of pre-existing inter-company loans into equity shares of its wholly owned subsidiary company, Kalyan Jewelers Inc."
+     }
+    ],
+    "watch": "These are still pilots with no disclosed results, and the loan-to-equity conversion suggests the US subsidiary needed funding."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Contract with the Tamil Nadu government to supply 1-gram gold coins given on childbirth. Management calls it small, low-margin B2B business meant mainly to build the brand.",
+    "customer": "Tamil Nadu government",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We entered into a contract with Tamil Nadu government, right, related to this 1-gram gold coin on childbirth."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Potential Arab investors in the Middle East",
+    "what": "Talks for a larger franchise (FOCO) partnership covering new showrooms and conversion of existing company-owned showrooms",
+    "opens": "A capital-light franchise model in the Middle East, similar to the one used in India",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Discussions underway with potential investors in the region for a larger FOCO partnership"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Shift of jewellery buying from unorganised to organised jewellers, which the company says is driving its market-share gains",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I think market has a tailwind because of the shift from unorganized to organized, because the gold price softness which came just before festive."
+   },
+   {
+    "condition": "Gold price inflation has eased to single digits while customers keep fixed rupee budgets, so they buy more grams and volumes are rising",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So if you look at Q2, you are able to see that the volume growth now because Q2, the SSGs are more than 20%."
+   },
+   {
+    "condition": "A gold import duty hike gave one-off inventory gains of about ₹41 crore in Q1 FY27 and about ₹60 crore in Q2; much of it was passed to customers through exchange offers",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "~₹41 Cr one-off gain from import duty hike during the quarter"
+   },
+   {
+    "condition": "High oil prices and pressure on the rupee pushed the company to raise the share of old-gold exchange, which costs about 0.2–0.3% of margin",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Sharp rise in international oil prices and the resultant pressure on forex led us to launch our \"Shine with India\" gold recirculation campaign."
+   },
+   {
+    "condition": "A structural shift in taste from plain gold to studded jewellery among younger buyers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So there is an organic shift from plain gold jewelry to studded jewelry, which is also there over the last 4, 5 years."
+   }
+  ],
+  "summary": "Kalyan's growth still comes overwhelmingly from its core business: same-store sales growth above 20% and about 84 new franchised Kalyan showrooms a year. Sales were ₹41,530 crore over four quarters, up 45% on the prior four quarters. The most visible new piece is Candere. It now has 129 showrooms, ₹558 crore of trailing revenue (about 1.3% of sales), revenue growth above 100%, net profit since H2 FY26, and gross margins in the mid-30s against the group's roughly 12–13%. Candere could plausibly reach 2–5% of sales in three years. The ATM regional brand for Tamil Nadu opened its first showroom in August 2026 with four more planned this year. Management reports a strong start but discloses no figures and expects lower margins, so it is unlikely to pass 2% of sales soon. Cash-for-gold buying, introduced in Q1 FY27, is a margin tool rather than a revenue line; management says it offsets the cost of heavy old-gold exchange and keeps PBT margins flat. A Middle East franchise deal with Arab investors and the US/UK pilot showrooms remain unproven, with nothing signed or disclosed.",
+  "nothing_new_because": null
+ }
+}

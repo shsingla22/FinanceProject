@@ -1,0 +1,1037 @@
+{
+ "symbol": "GLENMARK",
+ "stamp": "e6f4c41804279cdaa9fdbddb96946a7b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:37:08",
+ "usage": {
+  "input": 49011,
+  "output": 18434,
+  "seconds": 145
+ },
+ "cost_usd": 0.564724,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 15937.0,
+   "sales_prev_ttm_cr": 15955.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4247.0,
+   "sales_growth_latest_quarter": -0.2976682652554986,
+   "opm_pct": 20.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 167
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853477",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726435",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519502",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450007",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-06-09",
+    "title": "Investor presentation",
+    "doc_id": "106658753",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-29",
+    "title": "Investor presentation",
+    "doc_id": "106648467",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Glenmark Secures China Approval For RYALTRIS®, Reinforcing Respiratory Innovation Leadership\".",
+    "doc_id": "106434862",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015",
+    "doc_id": "106444218",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Glenmark Pharmaceuticals Limited has submitted to the Exchange, Unaudited Financial Results (Standalone and Consolidated) for the Second Quarter and Half Yearended 30th September, 2025.",
+    "doc_id": "106444910",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — Press Release and Management Discussion & Analysis - Q2FY26 Results",
+    "doc_id": "106444959",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Press Release — a press release dated November 18, 2025, titled \"Cosmo and Glenmark Announce Market Authorization of Winlevi® (clascoterone) 10 mg/g cream for Treatment of Acne in 15 countries in Europe \".",
+    "doc_id": "106448640",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — a press release dated November 25, 2025, titled \"Glenmark Pharmaceuticals Announces Launch of Nebzmart® GFB Smartules® and GlenmarkAirz® FB Smartules®, World s First Nebulized Triple Therapy for COPD\".",
+    "doc_id": "106453642",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Glenmark Pharmaceuticals receives Establishment Inspection Report (EIR) from U.S. FDA for its Monroe facility\".",
+    "doc_id": "106455571",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Update on the Company's Chhatrapati Sambhajinagar (Aurangabad) Facility",
+    "doc_id": "106457804",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"Glenmark Pharmaceuticals Inc., USA to launch Leucovorin Calcium for Injection USP, 350 mg/vial Single-Dose Vial\".",
+    "doc_id": "106465686",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Glenmark Secures Exclusive Multi-Regional Rights to Aumolertinib, an MHRA and NMPA approved Third-Generation EGFR-TKI, from Hansoh Pharma\".",
+    "doc_id": "106469356",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Glenmark Pharmaceuticals Inc., USA launches Epinephrine Injection USP,30 mg/30 mL (1 mg/mL) Multiple-Dose Vial\".",
+    "doc_id": "106474527",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106487695",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Glenmark Pharmaceuticals Limited has submitted to the Exchange, Unaudited Financial Results (Standalone and Consolidated) for the Third Quarter and Nine Monthsended 31st December, 2025.",
+    "doc_id": "106513878",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Press Release and Management Discussion & Analysis\"\".",
+    "doc_id": "106513886",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Regulatory action/ inspection",
+    "doc_id": "106514893",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106541233",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Glenmark Pharmaceuticals Inc., USA to launch Sodium Phosphates Injection USP, 15 mM P/5 mL, 45 mM P/15 mL and 150 mM P/50 mL (3 mM P/mL) Single-Dose Vials\".",
+    "doc_id": "106546234",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"Glenmark Specialty SA Receives U.S. FDA Approval for Fluticasone Propionate Inhalation Aerosol USP, 44 mcg per actuation, with 180-Day Competitive Generic Therapy Exclusivity\".",
+    "doc_id": "106549167",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Glenmark Pharmaceuticals Inc., USA to launchPotassium Phosphates Injection USP, 15 mmol P / 22 mEq K per 5 mL and 45 mmol P / 66 mEq K per 15 mL Single-Dose Vials and 150 mmol P / 220 mEq K per 50 mL Pharmacy Bulk Package Vials\".",
+    "doc_id": "106557881",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Glenmark Therapeutics Inc., USA launches Fluticasone Propionate Nasal Spray USP, 50 mcg per spray (OTC)\".",
+    "doc_id": "106560981",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Glenmark Pharmaceuticals Inc., USA launches Authorized Generic to Milnacipran Hydrochloride Tablets, 12.5 mg, 25 mg, 50 mg, and 100 mg\".",
+    "doc_id": "106560982",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Press Release — Glenmark Pharmaceuticals Launches GLIPIQ&#9415; (Semaglutide) In India. Setting a new benchmark in affordability for GLP-1 therapy, with weekly treatment starting at &#8377;325.",
+    "doc_id": "106562890",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Press Release — a press release dated March 21, 2026, titled \"Glenmark Pharmaceuticals Launches GLIPIQ (Semaglutide) In India. Setting a new benchmark in affordability for GLP-1 therapy, with weekly treatment starting at Rs. 325\".",
+    "doc_id": "106562948",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Glenmark Pharmaceuticals Announces Strategic Shift to Direct Commercialization and Distribution of RYALTRIS in the U.S., Significantly Expanding its Innovative Portfolio. RYALTRIS is Glenmark s first innovative product introduced into the U.S. market\".",
+    "doc_id": "106577391",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Regulatory action/ inspection",
+    "doc_id": "106577571",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"Glenmark Pharmaceuticals Receives U.S. FDA Approval for Progesterone Vaginal Inserts, 100 mg\".",
+    "doc_id": "106584410",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Glenmark Pharmaceuticals Inc., USA Launches Vancomycin Hydrochloride for Injection USP, 500mg/vial and 1 g/vial\".",
+    "doc_id": "106626934",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Ichnos Glenmark Innovation (IGI) Announces New Development Candidate, ISB 2301, a First-in-Class Multispecific Immune Cells Activator Targeting Solid Tumors\".",
+    "doc_id": "106631579",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — Settlement Agreement: Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015,",
+    "doc_id": "106637514",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Glenmark Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648089",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — The Board at its meeting held today i.e. May 29, 2026 have approved Early Retirement of Company Secretary & Compliance Officer, Appointment of Company Secretary & Compliance Officer and Appointment of Senior Management Personne",
+    "doc_id": "106648204",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — The Board of Directors, at its meeting held today, has approved the transfer of the Company's Nebulizer brands/IP portfolio to Glenmark Healthcare Limited ( GHL ), a wholly owned subsidiary of the Company.",
+    "doc_id": "106648234",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106648301",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — Pursuant to regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), 2015, we are enclosing herewith the Press Release and Management Discussion & Analysis of the Company for the Fourth Quarter ended March 31, 2026.",
+    "doc_id": "106648419",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"Glenmark Pharmaceuticals Inc., USA launches Lacosamide Injection USP, 200 mg/20 mL (10 mg/mL), Single-Dose Vials\".",
+    "doc_id": "106655516",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled \"Glenmark Launches Winlevi® (clascoterone) 10 mg/g cream in Key European Markets for the Treatment of Acne Vulgaris\".",
+    "doc_id": "106660656",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"Glenmark Pharmaceuticals Inc., USA launches Methylene Blue Injection USP, 50 mg/10 mL (5 mg/mL) Single-Dose Vial\".",
+    "doc_id": "106665149",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — U.S. FDA inspection",
+    "doc_id": "106682382",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Glenmark Advances Multi-Country Phase 3 Clinical Trial of Trastuzumab rezetecan in Platinum-Resistant Ovarian Cancer\".",
+    "doc_id": "106684024",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"Glenmark Pharmaceuticals Inc., USA launches Olanzapine for Injection, 10 mg/vial, Single-Dose Vial\".",
+    "doc_id": "106687003",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Glenmark Receives U.S. FDA Approval to Expand the Use of RYALTRIS® Nasal Spray for Children Aged 6 to Less Than 12 Years\".",
+    "doc_id": "106704389",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Glenmark Pharmaceuticals Inc., USA launches Sugammadex Injection, 200 mg/2 mL (100 mg/mL) and 500 mg/5 mL (100 mg/mL) Single-Dose Vials\".",
+    "doc_id": "106714447",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Glenmark Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719818",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 List of Officials'.",
+    "doc_id": "106719907",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release and Management Discussion & Analysis\".",
+    "doc_id": "106719937",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106719963",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Settlement Agreement - Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015",
+    "doc_id": "106738001",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Letter to shareholders whose email address are not registered providing the Web Link of Integrated Annual Report",
+    "doc_id": "106743116",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"Glenmark Pharmaceuticals receives U.S. FDA approval for Fluticasone Propionate Nasal Spray, 0.05 mg (50 mcg)/spray\".",
+    "doc_id": "106750455",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Press Release — a press release dated August 21, 2026, titled \"Glenmark Pharmaceuticals Inc., USA launches Calcium Gluconate Injection USP, 1,000 mg/10 mL (100 mg/mL), 5,000 mg/50 mL (100 mg/mL) Single-Dose Vials and 10,000 mg/100 mL (100 mg/mL) Pharmacy Bulk Package\".",
+    "doc_id": "106751869",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Glenmark Expands Global Respiratory Innovation Footprint with RYALTRIS® Launch in Brazil \".",
+    "doc_id": "106778396",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"Glenmark Pharmaceuticals receives Establishment Inspection Report (EIR) from U.S. FDA for its Goa facility with VAI classification\".",
+    "doc_id": "106788578",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Glenmark Therapeutics Inc., USA launches Pump Packs for Adapalene Gel USP, 0.1% (OTC)\".",
+    "doc_id": "106807753",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Ichnos Glenmark Innovation (IGI) to Present Updated Clinical Data for ISB 2001 (ABBV 2001) in Relapsed/Refractory Multiple Myeloma at 68th ASH Annual Meeting\".",
+    "doc_id": "106845594",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Glenmark Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847618",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release for Q2 FY'27\".",
+    "doc_id": "106847705",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Investors Presentation'.",
+    "doc_id": "106847765",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Glenmark Pharmaceuticals Inc., USA Launches Authorized Generic of INLYTA® (axitinib) Tablets, 1 mg and 5 mg\".",
+    "doc_id": "106861659",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — a press release dated November 17, 2026, titled \"Ichnos Glenmark Innovation (IGI) Announces IND Submission to U.S. FDA for ISB 2301, a First-in-Class Multispecific Immune Cell Activator Targeting Solid Tumors\".",
+    "doc_id": "106864116",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosuresRequirements) Regulations, 2015, ( SEBI LODR ) - Settlement Agreement'.",
+    "doc_id": "106879672",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10 mL\".",
+    "doc_id": "106879817",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "Press Release — a press release dated December 13, 2026, titled \"Ichnos Glenmark Innovation (IGI) Announces Updated Clinical Data of ISB 2001 (ABBV-2001) Trispecific T-Cell Engager in Heavily Pretreated Patients with Relapsed/Refractory Multiple Myeloma at the 68th ASH Annual Meeting\".",
+    "doc_id": "106885764",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Glenmark Pharmaceuticals makes and sells medicines in four regions. It sells branded generics in India and in Emerging Markets (Russia/CIS, Latin America, Middle East & Africa, Asia-Pacific). It sells generics and some branded products in Europe, and generics in North America, including oral solids, respiratory, injectables and over-the-counter products. Its three focus therapy areas worldwide are Respiratory, Dermatology and Oncology, and its subsidiary Ichnos Glenmark Innovation (IGI) develops new antibody drugs. Of FY26 consolidated revenue of ₹16,983 crore, the regional figures work out to roughly: India 22% (₹3,724 crore), North America 42% (₹7,139 crore), Europe 18% (₹3,101 crore) and Emerging Markets 17% (₹2,941 crore). The North America figure includes deferred out-licensing income from the ISB 2001 deal with AbbVie. The company says branded markets give more than 60% of revenue on its FY27 estimate.",
+  "new": [
+   {
+    "name": "ISB 2001 licence to AbbVie (IGI trispecific antibody for multiple myeloma)",
+    "kind": "partnership",
+    "what": "IGI out-licensed ISB 2001 to AbbVie. ISB 2001 is a trispecific T-cell engager drug candidate for multiple myeloma, a blood cancer. The deal brought a US$700 million upfront payment, with a potential total value of US$1.925 billion plus tiered double-digit royalties on sales. Glenmark keeps the rights to commercialise the drug in Emerging Markets. Updated Phase 1 data presented at ASH in December 2026 support picking the Phase 3 dose and starting Phase 3 in the near term.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Licensing deal signed during FY26 (presented in the Q4 FY26 investor presentation); Phase 1 data updated in December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "USD 700 million upfront payment with potential total deal value of USD 1.925 billion, tiered double-digit royalties on net sales",
+     "market": null
+    },
+    "numbers_note": "At the company's FY26 average rate of ₹88.33 per US$, the upfront payment is about ₹6,183 crore and the potential total deal value is about ₹17,004 crore. The documents do not state how much of this income has been recognised so far. They only say that FY26 North America revenue (₹7,139 crore, up 136.6%) includes deferred out-licensing income from ISB 2001.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The remaining milestones (up to about ₹10,800 crore beyond the upfront payment) depend on development and regulatory events with no stated timing, and royalties only start once the drug is sold. Neither can be sized against annual sales of ₹15,937 crore.",
+    "earnings_effect": "The upfront payment flows into revenue as deferred licence income at little cost. The company says it makes IGI self-funded, which was its 2022 goal ('ISB 2001 licensing deal with AbbVie'). Future milestones and royalties would be high-margin but lumpy.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "USD 700 million upfront payment with potential total deal value of USD 1.925 billion, tiered doubledigit royalties on net sales; Glenmark to commercialize in Emerging Markets"
+     },
+     {
+      "doc": "P2",
+      "quote": "# North America revenue for Q4 FY26 and 12M FY26 includes deferred out-licensing income recognition for ISB 2001"
+     },
+     {
+      "doc": "F062",
+      "quote": "Robust efficacy and safety data at 1800 µg/kg Q4W with single step-up dosing support recommended Phase 3 dose selection and near-term Phase 3 initiation in second-line and later (2L+) relapsed/refractory multiple myeloma (RRMM), with intent to expand into newly diagnosed multiple myeloma (NDMM)."
+     }
+    ],
+    "watch": "Milestones and royalties depend on AbbVie's Phase 3 success, and year-on-year comparisons will be distorted when licence income recognition fades."
+   },
+   {
+    "name": "Innovative oncology portfolio in India and Emerging Markets (in-licensed)",
+    "kind": "business_line",
+    "what": "Glenmark is building an innovative cancer-drug business in India and Emerging Markets using medicines licensed from Chinese and other partners. It has launched TEVIMBRA and BRUKINSA in India. It has in-licensed Trastuzumab Rezetecan from Hengrui and Aumolertinib from Hansoh, and has filed for approval of QiNHAYO (Envafolimab) in 24 countries. It is also building an oncology sales front-end and running a Phase 3 trial of Trastuzumab rezetecan in ovarian cancer.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "TEVIMBRA and BRUKINSA launched in India by FY26; Aumolertinib licensed in December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Estimated total annual global sales of US$700-800 million over the next 7-8 years (stated for the whole innovative brand set: Respiratory, Dermatology and Oncology); Aumolertinib first commercial launch anticipated during the second half of FY27",
+     "market": null
+    },
+    "numbers_note": "US$700-800 million is about ₹6,183-7,066 crore at ₹88.33 per US$. This target covers all innovative brands, including RYALTRIS and WINLEVI, not oncology alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No oncology-only revenue or target is given. The combined innovative-brands aim of ₹6,183-7,066 crore (about 39-44% of current annual sales of ₹15,937 crore) is set 7-8 years out, not three.",
+    "earnings_effect": "The company says a higher branded and innovative mix gives structurally better gross margins. It is also spending to build the oncology commercial front-end.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "In-licensing of Trastuzumab Rezetecan from Hengrui Pharma and Aumolertinib from Hansoh Pharma"
+     },
+     {
+      "doc": "P1",
+      "quote": "Successful launch of TEVIMBRA® & BRUKINSA® in India"
+     },
+     {
+      "doc": "P2",
+      "quote": "First commercial launch anticipated during the second half of FY27"
+     }
+    ],
+    "watch": "These are licensed products with sales and timelines still unproven in price-sensitive markets, and launches beyond India depend on approvals."
+   },
+   {
+    "name": "RYALTRIS global scale-up and direct US commercialisation",
+    "kind": "product",
+    "what": "RYALTRIS is Glenmark's own nasal spray for allergic rhinitis. It is older but is now scaling fast. Secondary sales grew more than 50% in FY26, and the product launched in China, Thailand and Brazil. From April 1, 2026, Glenmark took over US commercialisation and distribution itself, and the US FDA has approved use in children aged 6 to under 12.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "US direct commercialisation from April 1, 2026; China and Thailand launches in Q4 FY26; Brazil launch in September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Est. peak sales of US$250-300 million (FY32/33e)",
+     "market": null
+    },
+    "numbers_note": "Peak sales of US$250-300 million is about ₹2,208-2,650 crore at ₹88.33 per US$. Cumulative global sales of US$300 million since launch (about ₹2,650 crore) cover Glenmark and its partners together and are not an annual figure. The secondary sales growth was stated as '>50' and '>50%'.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Peak sales of ₹2,208-2,650 crore would be about 14-17% of current annual sales of ₹15,937 crore. That peak is targeted for FY32/33, so three years out a level partway toward it, in the 5-10% range, is the reasonable reading.",
+    "earnings_effect": "Not stated specifically for RYALTRIS. The company says a higher branded and innovative mix improves gross margins. Taking on US commercialisation directly implies its own selling costs.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Est. peak sales of US$250-300 million"
+     },
+     {
+      "doc": "P2",
+      "quote": ">50% growth in secondary sales in FY26, launch in China and Thailand, end-to-end commercialization in the USA"
+     },
+     {
+      "doc": "F024",
+      "quote": "Glenmark Pharmaceuticals Inc., USA (Glenmark) today announced that it will manage end-to-end commercialization and distribution for RYALTRIS® (Olopatadine Hydrochloride and Mometasone Furoate) Nasal Spray, 665 mcg/25 mcg* per spray in the United States, effective April 1, 2026."
+     }
+    ],
+    "watch": "Direct US selling is Glenmark's first innovative-brand launch there, and its cost and uptake are untested."
+   },
+   {
+    "name": "WINLEVI specialty dermatology brand in Europe",
+    "kind": "product",
+    "what": "WINLEVI is an acne cream licensed from Cosmo/Cassiopea. Glenmark launched it in the UK in Q1 FY26 and in key European markets in June 2026, with authorisation covering 15 EU countries. It is part of Glenmark's plan to build a branded specialty dermatology business in Europe.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "UK launch in Q1 FY26; EU launch in June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for WINLEVI on its own. It is only part of the combined innovative-brand aim of US$700-800 million over 7-8 years.",
+    "earnings_effect": "Not stated. The company says branded specialty products carry better gross margins.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "Glenmark Specialty S.A (GSSA), a wholly-owned subsidiary of Glenmark Pharmaceuticals Ltd., today announced the launch of Winlevi® (clascoterone 10 mg/g cream) across key markets in Europe."
+     },
+     {
+      "doc": "P2",
+      "quote": "WINLEVI® gained traction since its launch in the UK in Q1 FY26"
+     }
+    ],
+    "watch": "Uptake in the EU is not quantified, and the brand is licensed rather than owned."
+   },
+   {
+    "name": "GLIPIQ (semaglutide) GLP-1 launch in India",
+    "kind": "product",
+    "what": "In March 2026 Glenmark launched GLIPIQ, a semaglutide (GLP-1) therapy for type 2 diabetes in India, in vial and pre-filled pen forms. Weekly treatment starts at ₹325. The company is using it to try to turn around its diabetes franchise, where its India ranking slipped from 16th in FY22 to 21st in FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "March 21, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Drive turnaround momentum in the Diabetes franchise through GLIPIQ® launch",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or market-size figure is given for GLIPIQ.",
+    "earnings_effect": "Not stated. The company positions it on low price ('new benchmark in affordability').",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "today announced the launch of GLIPIQ® (semaglutide) in India for the management of Type 2 Diabetes Mellitus (T2DM), setting a new benchmark in affordability for GLP-1 therapy and expanding access to advanced diabetes treatment for patients."
+     },
+     {
+      "doc": "P1",
+      "quote": "Drive turnaround momentum in the Diabetes franchise through GLIPIQ® launch"
+     }
+    ],
+    "watch": "A low-price launch into what is likely a crowded generic semaglutide field may bring volume without much profit; the documents give no sales data."
+   },
+   {
+    "name": "US injectables: Monroe plant restart and partnered launches",
+    "kind": "capacity",
+    "what": "Glenmark's Monroe, North Carolina injectables plant had been under a US FDA warning letter since June 2023. It received a 'Voluntary Action Indicated' (VAI) clearance in November 2025, so commercial manufacturing could restart. More than 20 injectables have been launched through partners, including sugammadex in July 2026. The company plans to keep investing in Monroe capacity over the next 3-5 years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Monroe restart from November 2025; a series of injectable launches from December 2025 to August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Scale Monroe injectables through increased filing & launch momentum; Continued investment for capacity expansion over the next 3-5 years",
+     "market": "Reference-brand US market for sugammadex (BRIDION) approximately $1.6 billion per IQVIA, 12 months to May 2026"
+    },
+    "numbers_note": "The $1.6 billion is the reference brand's market, not Glenmark's sales. No capex figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No injectable revenue, share or capacity figure is given.",
+    "earnings_effect": "Not stated, apart from planned continued capacity investment.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "The commercial manufacturing at the Monroe site will now restart."
+     },
+     {
+      "doc": "P1",
+      "quote": "Scale Monroe injectables through increased filing & launch momentum; Continued investment for capacity expansion over the next 3-5 years"
+     },
+     {
+      "doc": "F042",
+      "quote": "According to IQVIA® sales data for the 12-month period ending May 2026, the BRIDION® Injection, 100 mg/mL market3 achieved annual sales of approximately $1.6 billion*."
+     }
+    ],
+    "watch": "Generic injectable prices erode fast with competition, and Monroe's compliance record has only just been cleared."
+   },
+   {
+    "name": "US generic respiratory products",
+    "kind": "product",
+    "what": "Glenmark won the first generic approval for FloVent HFA 44 mcg, with 180-day Competitive Generic Therapy exclusivity, in March 2026. It also gained approvals for fluticasone nasal sprays and has filed three more respiratory ANDAs (US generic approval applications). Management plans 2-3 US respiratory launches in FY27 and 2-3 new filings each year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FloVent 44 mcg generic approved March 4, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Continue launch momentum in Respiratory (2-3 launches in FY27e) and file additional 2-3 products every year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or market size is stated for these products.",
+    "earnings_effect": "Not stated, though the company lists differentiated respiratory and injectable launches as a driver of its margin path.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "Glenmark Specialty SA (Glenmark) has received final approval by the United States Food & Drug Administration (U.S. FDA) for Fluticasone Propionate Inhalation Aerosol USP, 44 mcg per actuation."
+     },
+     {
+      "doc": "P1",
+      "quote": "Continue launch momentum in Respiratory (2-3 launches in FY27e) and file additional 2-3 products every year"
+     }
+    ],
+    "watch": "The 180-day exclusivity is temporary and later respiratory approvals are not assured."
+   },
+   {
+    "name": "US over-the-counter channel (Glenmark Therapeutics)",
+    "kind": "customer_class",
+    "what": "Through Glenmark Therapeutics Inc., Glenmark is selling over-the-counter (OTC) products directly to US consumers. These include fluticasone nasal spray (OTC), launched in March 2026, and adapalene gel in pump packs, launched in October 2026. The company lists expansion in institutional and OTC channels as a US goal.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expand presence in Institutional and OTC verticals over time",
+     "market": "Differin Gel 0.1% (OTC) market approximately $45.8 million per Nielsen, 52 weeks to September 5, 2026"
+    },
+    "numbers_note": "The market figure is for the reference product, not Glenmark's sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No OTC revenue or target is given. The one market stated (about ₹390 crore at ₹85 per US$) is small against ₹15,937 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expand presence in Institutional and OTC verticals over time"
+     },
+     {
+      "doc": "F053",
+      "quote": "According to Nielsen® syndicated data for the latest 52-week period ending September 5, 2026, the Differin® Gel, 0.1% (OTC) market3 achieved annual sales of approximately $45.8 million*."
+     }
+    ],
+    "watch": "OTC retail needs consumer marketing, and its scale is undocumented."
+   },
+   {
+    "name": "Authorized generic of INLYTA (axitinib) in the US",
+    "kind": "product",
+    "what": "In November 2026 Glenmark launched an authorized generic of the cancer drug INLYTA (axitinib) in the US, a market the company says is large. It is a generic launch, not a new business, but it is notable for its size.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "November 16, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "US annual sales of INLYTA approximately $538.4 million per IQVIA, 12 months to September 2026"
+    },
+    "numbers_note": "$538.4 million is the brand's US sales (about ₹4,576 crore at ₹85 per US$), not Glenmark's expected revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Glenmark's expected share of the brand's sales is not stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F058",
+      "quote": "According to IQVIA® sales data for the 12-month period ending September 2026, U.S. annual sales of INLYTA® Tablets were approximately $538.4 million*."
+     }
+    ],
+    "watch": "Authorized-generic economics and competing generic entry are not disclosed."
+   },
+   {
+    "name": "IGI multispecific antibody pipeline (ISB 2301 and beyond)",
+    "kind": "technology",
+    "what": "IGI uses its BEAT protein-engineering platform to design multispecific antibodies for cancer. It filed an IND (application to start human trials) with the US FDA for ISB 2301, a solid-tumour candidate, in November 2026 and plans a Phase 1 trial in 2027. The company targets one IND filing a year and 3-4 multispecific antibodies entering clinical trials between 2026 and 2030.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "ISB 2301 named as a development candidate in May 2026; IND submitted November 17, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Target 1 IND filing every year starting FY27; close additional new partnerships of a similar magnitude to ISB 2001",
+     "market": null
+    },
+    "numbers_note": "The stated average annual investment of about US$70 million is about ₹618 crore at ₹88.33 per US$.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Any income would come from future licensing deals, whose timing and value are not stated.",
+    "earnings_effect": "An investment phase costing about US$70 million (about ₹618 crore) a year. The company says IGI will remain self-sustaining through milestones and licensing.",
+    "evidence": [
+     {
+      "doc": "F059",
+      "quote": "IGI plans to initiate a Phase 1 trial evaluating ISB 2301 in patients with solid tumors in 2027."
+     },
+     {
+      "doc": "P1",
+      "quote": "Average annual investment to remain ~US$70 million"
+     }
+    ],
+    "watch": "Early-stage antibodies often fail, and self-funding depends on landing further deals."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "AbbVie",
+    "what": "Out-licence of IGI's ISB 2001 trispecific antibody for multiple myeloma",
+    "opens": "Large licence income, milestones and royalties, plus Glenmark's rights to commercialise in Emerging Markets",
+    "value_cr": 6183,
+    "doc": "P2",
+    "quote": "USD 700 million upfront payment with potential total deal value of USD 1.925 billion, tiered doubledigit royalties on net sales; Glenmark to commercialize in Emerging Markets"
+   },
+   {
+    "date": "2025-12-16",
+    "kind": "licence",
+    "with": "Jiangsu Hansoh Pharmaceutical Group (Hansoh Pharma)",
+    "what": "Exclusive multi-regional licence for Aumolertinib, a third-generation EGFR-TKI for non-small cell lung cancer",
+    "opens": "Innovative lung-cancer therapy for its oncology franchise; first launch expected in H2 FY27",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "today announced that it has entered into an exclusive license, collaboration and distribution agreement with Jiangsu Hansoh Pharmaceutical Group Co., Ltd. (Hansoh Pharma) for Aumolertinib"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Hengrui Pharma",
+    "what": "In-licence of Trastuzumab Rezetecan, a HER2-targeted antibody-drug conjugate",
+    "opens": "A next-generation oncology product for India and Emerging Markets; Phase 3 trial in ovarian cancer started in India",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "In-licensing of Trastuzumab Rezetecan from Hengrui Pharma and Aumolertinib from Hansoh Pharma"
+   },
+   {
+    "date": "2025-11-18",
+    "kind": "licence",
+    "with": "Cosmo Pharmaceuticals / Cassiopea",
+    "what": "Commercialisation of the WINLEVI acne cream in 15 EU countries",
+    "opens": "A branded specialty dermatology presence in Europe",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "With receipt of this approval, Glenmark will initiate commercializing Winlevi® across 15 countries in EU"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "BeOne Medicines",
+    "what": "Rights to sell TEVIMBRA and BRUKINSA, launched in India",
+    "opens": "Entry into innovative immuno-oncology and targeted cancer therapy in India",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "TEVIMBRA®, BRUKINSA®: BeOne Medicines"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Management expects Emerging Markets to be its fastest-growing region over the next five years.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Emerging Markets: Fastest Growing Market in the Next Five Years"
+   },
+   {
+    "condition": "Macro and geopolitical risks (supply chain disruption, higher distribution costs, inflation, currency volatility) that the company says can hurt margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Negative impact on operating margins"
+   },
+   {
+    "condition": "Long-running US antitrust litigation over generic drug pricing, which Glenmark USA keeps settling in parts; no settlement amounts are given here.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F060",
+    "quote": "Since 2016, Glenmark USA has been named in more than 35 complaints alleging that it, along with other manufacturers/ suppliers of generic pharmaceutical products violated federal antitrust laws relating to their pricing of pharmaceutical products."
+   },
+   {
+    "condition": "Improved US FDA standing: Monroe and Goa plants received VAI clearance, allowing supply and new approvals.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F052",
+    "quote": "Glenmark Pharmaceuticals Ltd (Glenmark), a research-led, global pharmaceutical company today announced that it has received the Establishment Inspection Report (EIR) from the U.S. Food and Drug Administration (U.S. FDA) for its formulations manufacturing facility in Goa, India with a Voluntary Action Indicated (VAI) status."
+   },
+   {
+    "condition": "Indian GST authorities issued a demand order for FY2019-20 and FY2020-21, after a GST search earlier in 2026.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F025",
+    "quote": "passed under relevant provisions of the Central Goods and Services Tax Act, 2017 for the period FY 2019-20 and 2020-21 demanding GST amount along with interest and penalty."
+   }
+  ],
+  "summary": "The biggest new element at Glenmark is its turn toward innovation. The AbbVie licence for ISB 2001 brought a US$700 million upfront payment (about ₹6,183 crore) and a potential total of about ₹17,004 crore, and the deferred income from it more than doubled FY26 North America revenue. Alongside this, Glenmark is building an innovative oncology business in India and Emerging Markets with licensed drugs (TEVIMBRA, BRUKINSA, Aumolertinib, Trastuzumab Rezetecan, Envafolimab). It is scaling RYALTRIS worldwide, now including direct US selling, with stated peak sales of US$250-300 million (about ₹2,208-2,650 crore, or 14-17% of current sales by FY32/33). Smaller adjacent moves include WINLEVI in Europe, GLIPIQ semaglutide in India, restarted US injectables at Monroe, US generic respiratory launches, OTC products, and an INLYTA authorized generic. Management targets 13-15% revenue CAGR, a 21-22% EBITDA margin in FY27 rising to about 23% in FY28, and more than 23% ROCE, and argues that a richer branded and innovative mix lifts gross margins, while IGI absorbs about US$70 million a year in R&D. Sales for the last four quarters (₹15,937 crore) are flat on the prior four, and the latest quarter fell 29.8% year on year. The earnings-call transcripts supplied are only cover letters, so the documents do not explain the fall, and the lumpy licence income makes comparisons hard. Apart from RYALTRIS, the documents give no product-level revenue, so the commercial size of the oncology, dermatology, GLP-1 and injectables efforts, and the timing of AbbVie milestones, remain unproven.",
+  "nothing_new_because": null
+ }
+}

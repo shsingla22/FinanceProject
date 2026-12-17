@@ -51,7 +51,7 @@ def run(only=None, first=None, workers=8, limit=None, dry=False, reverse=False) 
             empty.append(sym)
             continue
         text = P.render(pk)
-        if RD.cached(sym, RD.stamp_of(text)):
+        if RD.cached(sym, text):
             have += 1
             continue
         todo.append((sym, text, P.index(pk)))

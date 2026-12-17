@@ -1,0 +1,1517 @@
+{
+ "symbol": "BIOCON",
+ "stamp": "2e61e222c062e6ad8ca8478774a7cf79",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:39:32",
+ "usage": {
+  "input": 140496,
+  "output": 18581,
+  "seconds": 144
+ },
+ "cost_usd": 0.9336040000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17415.0,
+   "sales_prev_ttm_cr": 16476.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4389.0,
+   "sales_growth_latest_quarter": 0.0216480446927374,
+   "opm_pct": 19.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 180
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855862",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737730",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622585",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538140",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448825",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844225",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106727815",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Biocon Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438078",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 11, 2025.",
+    "doc_id": "106438086",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Redemption — outcome of the Board Meeting-Early full redemption of Non-Convertible Debentures",
+    "doc_id": "106438092",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Agreements — Agreements",
+    "doc_id": "106438100",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Issue of Securities — issue of Securities through of Issuance of Commercial Papers",
+    "doc_id": "106438109",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Biocon Q2FY26 Operating Revenue at Rs 4,296 Cr, Up 20% EBITDA at Rs 928 crore; Up 29%; PBT (before exceptional items) at Rs 183 Cr, Up 153%\".",
+    "doc_id": "106438124",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106443385",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Notification to Stock Exchanges",
+    "doc_id": "106449470",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106455494",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"Biocon Biologics Secures Market Entry Date for Denosumab Biosimilars in Europe and Rest of the World®\".",
+    "doc_id": "106458788",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Notification to Stock Exchanges'.",
+    "doc_id": "106462054",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 06, 2025.",
+    "doc_id": "106462376",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Press Release — a press release dated December 06, 2025, titled \"Biocon Limited to Integrate Biocon Biologics Limited to Create a Unified Global Biopharmaceutical Leader\".",
+    "doc_id": "106462377",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — outcome of Board Meeting",
+    "doc_id": "106462382",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106462383",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Issue of Securities — issue of Securities on preferential basis",
+    "doc_id": "106462396",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Issue of Securities — raising of funds by way of issuance of any instrument or security",
+    "doc_id": "106462401",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Issue of Securities — fund raising through issuance of Commercial Papers",
+    "doc_id": "106462403",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"S&P Global Places Biocon Biologics on Positive CreditWatchOn Account of Accelerated Debt Reduction\".",
+    "doc_id": "106466018",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Press Release — a press release dated December 13, 2025, titled \"Biocon Biologics Signs Settlement and License Agreement to Commercialize Biosimilar Aflibercept Worldwide\".",
+    "doc_id": "106467706",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Press Release — a press release dated December 15, 2025, titled \"Biocon Limited launches its Glucagon-like Peptide-1 (GLP -1), Liraglutide, in the Netherlands\".",
+    "doc_id": "106467961",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"Biocon Biologics Recognized as Asia IP Elite for 2025 by IAM.\".",
+    "doc_id": "106469940",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Notification to Stock Exchanges'.",
+    "doc_id": "106471533",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Issue of Commercial Papers",
+    "doc_id": "106474215",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Biocon Biologics Secures Full Global Rights to Biosimilar Adalimumab through Expanded FKB In-Licensing Agreement\".",
+    "doc_id": "106474530",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Biocon Limited signs out-licensing agreement with Ajanta to market Semaglutide in 26 countries\".",
+    "doc_id": "106475371",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Intimation of Record Date for Commercial Paper",
+    "doc_id": "106476969",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Issue of Commercial Papers of Rs. 200 Crores",
+    "doc_id": "106486216",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Redemption — early full redemption of NCDs by the Company",
+    "doc_id": "106487419",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Acquisition — Acquisition of equity shares of Biocon Biologics Limited",
+    "doc_id": "106488059",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Press Release — a press release dated January 06, 2026, titled \"Biocon Biologics to Expand Biosimilar Oncology Portfolio, Outline Strategic Vision at the 2026 J.P. Morgan Healthcare Conference.\".",
+    "doc_id": "106489151",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Record Date for Commercial Paper",
+    "doc_id": "106491518",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Notification to Stock Exchanges '.",
+    "doc_id": "106494091",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — approval of Unaudited Condensed Consolidated Interim Financial Statements",
+    "doc_id": "106494717",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Qualified Institutions Placement - Issue Opening",
+    "doc_id": "106494773",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Qualified Institutions Placement - Issue Closure",
+    "doc_id": "106497752",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Qualified Institutions Placement - Approval and adoption of Placement Document",
+    "doc_id": "106497757",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — allotment under Qualified Institutions Placement",
+    "doc_id": "106497972",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Biocon Limited Concludes Rs 4,150 Crore (app USD 460 million) Equity Fundraise through a Qualified Institutions Placement (QIP)\".",
+    "doc_id": "106498000",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106503973",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Certificate pursuant to SEBI Master Circular no. SEBI/HO/DDHS/DDHSPoD/P/CIR/2025/0000000137 dated October 15, 2025'.",
+    "doc_id": "106503980",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"S&P Global Upgrades Biocon Biologics Credit Rating To BB+ Revises Outlook to Stable \".",
+    "doc_id": "106509027",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Notification to Stock Exchanges'.",
+    "doc_id": "106510010",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Intimation of record date for buy back of listed Commercial Paper issued by the Company",
+    "doc_id": "106510121",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Intimation of Record Date for Buy Back of Listed Commercial Paper Issued by the Company",
+    "doc_id": "106510159",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"Fitch Ratings Upgrades Biocon Biologics Outlook from Stable to Positive \".",
+    "doc_id": "106524880",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Biocon Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532524",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026.",
+    "doc_id": "106532533",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Outcome of Board Meeting - In-principle approval of Acquisition",
+    "doc_id": "106532571",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Biocon Q3FY26 Operating Revenue at Rs 4,173 Cr Q3FY26 EBITDA at Rs 951 Cr Q3FY26 Net Profit at Rs 144 Cr \".",
+    "doc_id": "106532608",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Biocon obtains approval for weight management drug,Liraglutide, in the United States\".",
+    "doc_id": "106543835",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106549157",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Notification to Stock Exchanges'.",
+    "doc_id": "106556200",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026 - Appointment of CEO and MD, and resignation of CEO and MD.",
+    "doc_id": "106570883",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026 - Appointment of CFO and Resignation of Interim FO",
+    "doc_id": "106570892",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026 - Change in KMP and SMP",
+    "doc_id": "106570901",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026 - Key Managerial Personnels who are authorized to determine materiality of an event or information and make necessary disclosures to the Stock Exchange(s) pursuant to Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106570904",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Shreehas Tambe Appointed CEO & Managing Director of Biocon Limited, Effective April 1, 2026\".",
+    "doc_id": "106570909",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Amendment in Trust Deed'.",
+    "doc_id": "106570930",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Intimation of change in name of step-down subsidiary of the Company'.",
+    "doc_id": "106573940",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Biocon Announces U.S. Commercial Launch of Bosaya and Aukelso , Denosumab Biosimilars\".",
+    "doc_id": "106582142",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106582882",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — \"Reminder Letter to shareholders holding shares in physical form for furnishing of KYC details\"",
+    "doc_id": "106594707",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Biocon Receives Health Canada Approval of Bosaya (Denosumab) and Vevzuo (Denosumab), Biosimilars to Prolia® and Xgeva®\".",
+    "doc_id": "106595004",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106604943",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "News Verification — The Exchange has sought clarification from Biocon Limited with respect to recent news item captioned Biocon s Kiran Mazumdar-Shaw chooses niece Claire Mazumdar as successor: Report. The response from the Company is awaited.",
+    "doc_id": "106610927",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106611900",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "News Verification — The Exchange has sought clarification from Biocon Limited with respect to recent news item captioned Biocon s Kiran Mazumdar-Shaw chooses niece Claire Mazumdar as successor: Report. The response from the Company is attached.",
+    "doc_id": "106611903",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Biocon Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613839",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026.",
+    "doc_id": "106613844",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026-Acquisition",
+    "doc_id": "106613875",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026.",
+    "doc_id": "106613876",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Biocon Q4FY26 Total Income at Rs 4,569 Cr EBITDA at Rs 1,073 Cr; Net Profit (before exceptional items) at Rs 179 Cr FY26 Total Income at Rs 17,270 Cr; EBITDA at Rs 3,798 Cr; Net Profit (before exceptional items) at Rs 436 Cr\".",
+    "doc_id": "106613906",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106616232",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Reminder Letter to shareholders to claim unclaimed dividends",
+    "doc_id": "106634461",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106660212",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Communication to the shareholders w.r.t. TDS on Final Dividend",
+    "doc_id": "106669956",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release dated Jun 24, 2026, titled \"Biocon Reinforces Commitment to Diabetes Care in Malaysia as Partner Duopharma Biotech Secures Insulin Tenders\".",
+    "doc_id": "106671802",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106680329",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \" Biocon Announces Publication of Pivotal Clinical Data Supporting Effectiveness of Yesafili , a Biosimilar to Eylea® (Aflibercept) \".",
+    "doc_id": "106691363",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106699587",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106707103",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106714636",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Commercial Launch of Product",
+    "doc_id": "106721305",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Biocon Announces U.S. Commercial Launch of Yesafili , a Biosimilar to Regeneron s Eylea® 2 mg\".",
+    "doc_id": "106721306",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Biocon Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726611",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Biocon Q1FY27 Total Income at Rs 4,391 Cr, Up 9%; EBITDA at Rs 902 Cr; Net Profit at Rs 141 Cr; Biopharma Revenue Up 17%\".",
+    "doc_id": "106726665",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Appointment — Re-appointment of Mr Erick Mazumdar as Non- Executive Director of the company w.e.f. August 06, 2026.",
+    "doc_id": "106729864",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106729881",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Resignation — resignation of Ms BSR Co & LLP Statutory Auditors of the material subsidiary of the Company w.e.f. August 06, 2026.",
+    "doc_id": "106730103",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106747757",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106755125",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — \"Communication regarding remittance of final dividend for the FY 2025-26\"",
+    "doc_id": "106760845",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 08, 2026, titled \"Biocon Secures 10-Year Supply Contract for Pertuzumab in Brazil\".",
+    "doc_id": "106774001",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Communication regarding remittance of final dividend for the FY 2025-26",
+    "doc_id": "106776279",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"Biocon s Pertuzumab Becomes First Biosimilar to Secure EMA CHMP Approval Recommendation Under New Tailored Clinical Approach\".",
+    "doc_id": "106785637",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106792585",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI Listing Regulations",
+    "doc_id": "106813530",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106816663",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106827879",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Biocon Named Among Science Magazine s Best Employers in Global Biotech and Pharma for 2026\".",
+    "doc_id": "106833535",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Biocon Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843883",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release on financial results for the quarter and half-year ended September 30, 2026\".",
+    "doc_id": "106843897",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106843901",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Communication regarding withholding of final dividend for the FY 2025-26",
+    "doc_id": "106844551",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106844577",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Biocon Gets U.S. FDA Approval for Pebrilzo (pertuzumab-qcay) Injection, a Biosimilar to Perjeta®, Expanding Its Oncology Portfolio\".",
+    "doc_id": "106861658",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Biocon s Pertuzumab Gets Marketing Authorization in EU, First Biosimilar Approved Under New Tailored Clinical Approach\".",
+    "doc_id": "106864384",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Shifting of Corporate Office of Registrar & Share Transfer Agent'.",
+    "doc_id": "106872065",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Press Release — a press release dated November 27, 2026, titled \"Biocon Announces Approval for Biosimilar Pertuzumab in Brazil Through Local Partner Bionovis\".",
+    "doc_id": "106872293",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Biocon is a Bengaluru-based biopharmaceutical company with three segments. Biosimilars are copies of biologic drugs such as insulins and cancer and immunology antibodies, sold mainly in North America, Europe and emerging markets. Generics covers APIs and complex formulations, including GLP-1 peptides. Services is the contract research, development and manufacturing business run through Syngene. In Q2 FY27, operating revenue of ₹4,389 crore split into Biosimilars ₹2,809 crore (about 64%), Generics ₹774 crore (about 18%) and Services ₹833 crore (about 19%); management describes the business as roughly 83% biopharma and 17% research services. Biosimilar sales have been split roughly 40% North America, 35% Europe and 25% emerging markets.",
+  "new": [
+   {
+    "name": "Biosimilar pertuzumab (Pebrilzo) and the Brazil PDP contract",
+    "kind": "product",
+    "what": "Pebrilzo is a biosimilar of Perjeta, used for HER2-positive breast cancer. It received US FDA approval and EU marketing authorisation in November 2026, and Brazilian approval through its partner Bionovis. A global settlement with Genentech fixes launch dates: EU and UK from early calendar 2027, US from Q3 calendar 2028. In Brazil, a consortium including Biocon won 100% allocation of a 10-year public-sector supply programme, with supplies due to start in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Brazil contract September 2026; Genentech settlement October 2026; US and EU approvals November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 3400,
+     "capex_cr": null,
+     "target": "Commercial supplies will begin in Q4FY27, and the full annual run rate will begin to show in the numbers for the full financial year, fiscal '28.",
+     "market": "Brazil's public healthcare market, which accounts for approximately 70% of the country's demand for Pertuzumab"
+    },
+    "numbers_note": "The US$400 million total contract value is converted at ₹85 per US$, since the document states no rate. The press release says Biocon receives milestone payments and a share of revenues, so Biocon's own revenue from the contract may be below the full contract value.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "US$400 million over 10 years is about ₹340 crore a year, roughly 2% of trailing sales of ₹17,415 crore, from Brazil alone. EU launches from 2027 and the US from late 2028 add to this, but no figures are given for them.",
+    "earnings_effect": "Not stated specifically. Management says new products carry higher profitability than the existing portfolio.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The $400 million total contract value provides a stable, high-visibility revenue stream over the next 10 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "this agreement secures the earliest licensed launch dates for our product across key global markets, including the EU and U.K. from early calendar 2027, and the U.S. from Q3 calendar 2028."
+     },
+     {
+      "doc": "F094",
+      "quote": "Biocon will receive milestone payments and a share of revenues generated from the Brazil PDP opportunity over a 10-year period."
+     }
+    ],
+    "watch": "Biocon's actual share of the Brazil contract value is not disclosed, and the US launch is almost two years away."
+   },
+   {
+    "name": "Yesafili (biosimilar aflibercept) US launch",
+    "kind": "product",
+    "what": "Yesafili is a biosimilar of Eylea 2 mg for retinal eye disease. It was launched in the US in August 2026 after settlements with Regeneron and Bayer, following earlier launches in Canada, the UK, Europe, Turkey and Malaysia. Biocon is the second biosimilar in the US market and reports more than 50% market access plus a partnership with the largest buying group in the category.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "US commercial launch August 2026; other markets from 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Aflibercept just entered the market this month. And I think that is going to be a big contributor to growth this fiscal.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, market size or target figure is given for Yesafili.",
+    "earnings_effect": "Management describes new launches as higher-margin and biosimilars as carrying durable margins. No product-level margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are the second biosimilar to have launched, and we have a relatively uncrowded space today because there hasn't been another launch since we've launched it."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've already established greater than 50% market access."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's launched now and available to patients in the United States."
+     }
+    ],
+    "watch": "More competitors are expected, and the originator is shifting patients to its high-dose product."
+   },
+   {
+    "name": "Yesintek (biosimilar ustekinumab)",
+    "kind": "product",
+    "what": "Yesintek is a biosimilar of Stelara for immunology. It was launched in the US and Europe in FY26 and has since added an autoinjector, approved in the US and Canada. Management says it now holds 34% of the US market and has surpassed the originator, and it is named as a driver of more than US$100 million in new US contracts.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in FY26 (US and 7 European markets by Q2 FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A 34% US market share is stated, but no revenue figure for Yesintek is given.",
+    "earnings_effect": "Not stated for the product. New products are described as higher-margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Market share for that is now at 34% in the U.S. alone. It has actually surpassed the originators."
+     },
+     {
+      "doc": "T3",
+      "quote": "And you've just seen Yesintek, which is our biosimilar Stelara starting to show numbers in the P&L."
+     }
+    ],
+    "watch": "Management itself warns that US market share and average selling price move inversely, so share may not translate into revenue."
+   },
+   {
+    "name": "Denosumab biosimilars (Bosaya, Aukelso, Evfraxy, Vevzuo)",
+    "kind": "product",
+    "what": "These are biosimilars of Prolia and Xgeva, used for bone health and in oncology. They were launched in Europe from December 2025 and in the US in April 2026 with interchangeable designation, and approved in Canada in April 2026. Management reports month-over-month growth in a market it describes as crowded.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Europe December 2025; US April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, share or target figure is given.",
+    "earnings_effect": "Management says it will pursue value over market share to avoid eroding margins.",
+    "evidence": [
+     {
+      "doc": "F061",
+      "quote": "Bosaya™ (biosimilar to Prolia®) and Aukelso™ (biosimilar to Xgeva®) are now available by prescription nationwide through specialty pharmacies and healthcare providers."
+     },
+     {
+      "doc": "T5",
+      "quote": "There are 5 players in the market today and five more in the pipeline."
+     }
+    ],
+    "watch": "With many competitors, price erosion could limit both revenue and margin."
+   },
+   {
+    "name": "Insulin capacity doubling in Malaysia and insulin aspart (Kirsty)",
+    "kind": "capacity",
+    "what": "A second insulin fill-finish line in Malaysia received EMA approval in July 2026 and UK MHRA approval in September 2026, doubling drug-product capacity. Drug-substance capacity is due to double around the end of FY27. Management says demand exceeds supply even for insulin glargine. The extra capacity is meant to grow the insulin franchise, including the interchangeable insulin aspart (Kirsty), which so far is sold mainly to closed-door hospital networks in the US.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Second drug-product line approved July 2026; supplies started Q2 FY27",
+    "numbers": {
+     "revenue_cr": 2550,
+     "revenue_period": "insulin franchise annual run rate as stated in FY26 and FY27 calls",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it is exceeding 300 million, which continues to grow as more capacity comes online.",
+     "market": "around at $7 billion, $8 billion overall insulin"
+    },
+    "numbers_note": "The franchise figure of 'exceeding US$300 million' is converted at ₹85 per US$, giving about ₹2,550 crore, which is roughly 15% of trailing sales. This is the whole insulin franchise, not the increment from new capacity.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The insulin franchise is already above US$300 million, about ₹2,550 crore or roughly 15% of ₹17,415 crore. Doubled capacity lets it grow, but no target for the increment is given.",
+    "earnings_effect": "Management says insulin margins and pricing are stable because the only competitors are the originators. The new line adds depreciation, which management says is in line with plan.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is a very limited competition space. It is just the innovators and us."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are seeing that we are actually not able to meet the full demand for Glargine."
+     },
+     {
+      "doc": "T3",
+      "quote": "DS, the drug substance doubling will happen towards the end of this financial year."
+     }
+    ],
+    "watch": "Aspart's move into commercial US payer channels is being held back while capacity is allocated to glargine, so its ramp remains unproven."
+   },
+   {
+    "name": "Generic liraglutide (GLP-1 peptide)",
+    "kind": "product",
+    "what": "Biocon makes generic liraglutide (copies of Victoza and Saxenda for diabetes and weight loss) in-house, from the active ingredient through to the injection device. It launched in Europe from late 2025, including under its own brand in the Netherlands, won US FDA approvals in February and March 2026, and is now selling in the US. It is the main driver of the turnaround in the Generics segment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "EU launches 2025; US approvals February–March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "that will scale up",
+     "market": null
+    },
+    "numbers_note": "Management said GLP-1 revenue was 'less than 10%' of the generics business in FY26; no rupee figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "GLP-1 revenue was under 10% of a Generics segment that is about 18% of group sales, so it is under 2% of group sales today. No target is given.",
+    "earnings_effect": "Higher volumes and operating leverage lifted the Generics EBITDA margin from 1% to 8% year on year in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our GLP-1 portfolio remains an important growth driver, with liraglutide contributing across multiple markets and growing as per plan in the United States, as one of the few integrated players who continue to succeed."
+     },
+     {
+      "doc": "T3",
+      "quote": "the GLP-1 revenues, which was about less than 10% of the overall business last year in FY '26, that will scale up and multiple launches that we alluded that will scale up."
+     }
+    ],
+    "watch": "Management itself calls liraglutide a de-growing market as patients move to newer GLP-1 drugs."
+   },
+   {
+    "name": "Generic semaglutide",
+    "kind": "product",
+    "what": "Biocon has filed generic semaglutide (Ozempic) in Canada, Brazil, Saudi Arabia, Turkey and other markets. It has out-licensed marketing to Ajanta Pharma for 26 countries across Africa, the Middle East and Central Asia, and is working with Biomm in Brazil on local manufacturing. Management argues its fermentation route will lower ingredient cost as demand moves to oral versions, which need far more active ingredient.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Filings began Q2 FY26; Ajanta deal December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Ozempic opportunity is near term in the emerging markets, and the opportunity in the U.S. and Europe in various other markets start in '31."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract value or approval timeline with a figure is given.",
+    "earnings_effect": "Management says the fermentation route significantly reduces active-ingredient cost. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "Under the terms of this agreement, Biocon will be responsible for supplying Semaglutide to Ajanta for exclusive marketing in 23 countries and semi-exclusive marketing in 3 countries across Africa, Middle East and Central Asia."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are also working with Biomm in Brazil on semaglutide, further extending our partnership-led approach into the growing GLP-1 opportunity."
+     }
+    ],
+    "watch": "Regulatory approvals, especially in Canada, have been slow, and many competitors are entering."
+   },
+   {
+    "name": "Full global rights to Hulio (biosimilar adalimumab)",
+    "kind": "partnership",
+    "what": "Biocon took full global rights to Hulio, its biosimilar adalimumab, from its Japanese partner FKB. It moves from marketing only to end-to-end manufacturing and development, with technology transfer under way. Adalimumab is already a franchise of more than US$250 million.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Agreement December 2025",
+    "numbers": {
+     "revenue_cr": 2125,
+     "revenue_period": "FY26 annual, as stated in May 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "'Beyond US$250 million' is converted at ₹85 per US$. This is existing revenue, not new revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹2,125 crore is roughly 12% of ₹17,415 crore today. The deal changes control of the product, not the size of the market.",
+    "earnings_effect": "Biocon pays a technology licence fee and royalties, while FKB offsets certain development costs. No net effect is stated.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Under this new agreement, Biocon Biologics will assume end-to-end responsibility for manufacturing and commercialization along with rights for any additional development activities."
+     },
+     {
+      "doc": "T3",
+      "quote": "Adalimumab is now beyond $250 million"
+     }
+    ],
+    "watch": "Technology transfer of the cell line, drug substance and device needs regulatory approvals."
+   },
+   {
+    "name": "New oncology biosimilar pipeline (trastuzumab subQ, nivolumab, pembrolizumab)",
+    "kind": "product",
+    "what": "In January 2026 Biocon disclosed three new oncology biosimilar candidates aimed at some of the largest cancer biologics losing exclusivity in the next five years. Management targets a new product launch in the US or Europe every year to the end of the decade.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the focus has always been to see that we have a new product launch either in the US or in Europe every year from here on till the end of the decade.",
+     "market": "Our oncology portfolio, including undisclosed products, represents an almost US$ 75 billion opportunity or approximately 35% of the global oncology pharma market."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are pipeline products with no stated launch dates or revenue.",
+    "earnings_effect": "Management says FDA guidance removing Phase III trials halves development cost.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We recently disclosed 3 new biosimilar oncology assets, Trastuzumab subQ, Nivolumab and Pembrolizumab."
+     }
+    ],
+    "watch": "None of these products has stated approval or launch timing within three years."
+   },
+   {
+    "name": "Insulin glargine supply to the State of California via Civica (CalRx)",
+    "kind": "customer_class",
+    "what": "Biocon entered a multi-year arrangement to supply affordable insulin glargine to the government of California through the not-for-profit Civica. This is a new customer type for the company: a US state government. Management hopes to repeat the model with other states.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced Q2 FY26 (November 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we do hope to enter other similar agreements with other state governments as well.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract value is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Our multiyear arrangement with the government of California to supply affordable insulin glargine under the CalRx initiative is the first of its kind in the U.S."
+     }
+    ],
+    "watch": "No other state has signed so far, and the value is undisclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-08",
+    "what": "10-year supply partnership for biosimilar pertuzumab under Brazil's Productive Development Partnership programme, with 100% allocation",
+    "customer": "Brazilian government (consortium with Bahiafarma and Bionovis)",
+    "value_cr": 3400,
+    "new_segment": false,
+    "doc": "F094",
+    "quote": "The consortium of Biocon, Bahiafarma and Bionovis received 100% allocation under Brazil's 10-year PDP program for Pertuzumab."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "More than US$100 million of new US contracts and payor wins, mainly from new launches such as Yesintek (converted at ₹85 per US$)",
+    "customer": "US payors",
+    "value_cr": 850,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In parallel, we added over $100 million in new contracts and major payor wins covering a majority of the U.S. population."
+   },
+   {
+    "date": "2026-06-24",
+    "what": "Malaysian Ministry of Health insulin contracts won by partner Duopharma, with Biocon supplying human insulin, glargine and aspart; the MYR value is not converted because no rate is given",
+    "customer": "Ministry of Health Malaysia via Duopharma Biotech",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F078",
+    "quote": "has secured multiple insulin contracts from the Ministry of Health (MoH), Malaysia, valued at over MYR 225 million this year."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "About 20 European tender awards in Q2 FY27",
+    "customer": "Public tenders in Italy, Spain, France, Denmark",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also secured approximately 20 tender awards across key markets that included Italy, Spain, France, and Denmark."
+   },
+   {
+    "date": "2025-11-12",
+    "what": "Multi-year insulin glargine supply under California's CalRx initiative",
+    "customer": "Government of California via Civica Inc.",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "Our multiyear arrangement with the government of California to supply affordable insulin glargine under the CalRx initiative is the first of its kind in the U.S."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-14",
+    "kind": "licence",
+    "with": "Genentech",
+    "what": "Global patent settlement and licence for biosimilar pertuzumab",
+    "opens": "Earliest licensed launch dates: EU and UK from early 2027, US from Q3 2028",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "A significant milestone during the quarter was the global settlement and license agreement with Genentech for Pebrilzo, our biosimilar Pertuzumab"
+   },
+   {
+    "date": "2026-09-08",
+    "kind": "partnership",
+    "with": "Bahiafarma and Bionovis",
+    "what": "10-year Brazil PDP consortium for pertuzumab with phased local manufacturing",
+    "opens": "Exclusive access to Brazil's public market for pertuzumab",
+    "value_cr": 3400,
+    "doc": "F094",
+    "quote": "Biocon will receive milestone payments and a share of revenues generated from the Brazil PDP opportunity over a 10-year period."
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "partnership",
+    "with": "Biomm",
+    "what": "Semaglutide partnership in Brazil",
+    "opens": "Local manufacturing and GLP-1 entry in Brazil",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are also working with Biomm in Brazil on semaglutide, further extending our partnership-led approach into the growing GLP-1 opportunity."
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "licence",
+    "with": "Ajanta Pharma",
+    "what": "Out-licence to market Biocon's semaglutide",
+    "opens": "26 countries across Africa, the Middle East and Central Asia",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "Under the terms of this agreement, Biocon will be responsible for supplying Semaglutide to Ajanta for exclusive marketing in 23 countries and semi-exclusive marketing in 3 countries across Africa, Middle East and Central Asia."
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "licence",
+    "with": "Fujifilm Kyowa Kirin Biologics (FKB)",
+    "what": "Full global rights to Hulio adalimumab",
+    "opens": "End-to-end manufacturing and development control",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "Under this new agreement, Biocon Biologics will assume end-to-end responsibility for manufacturing and commercialization along with rights for any additional development activities."
+   },
+   {
+    "date": "2025-12-13",
+    "kind": "licence",
+    "with": "Regeneron and Bayer",
+    "what": "Settlement and licence for biosimilar aflibercept worldwide",
+    "opens": "Yesafili launches in the UK, Europe and the rest of the world, following the earlier US and Canada settlement",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "This agreement clears the way for Biocon Biologics to commercialize Yesafili®, a biosimilar Aflibercept"
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "licence",
+    "with": "Amgen",
+    "what": "Licence for denosumab biosimilars",
+    "opens": "US commercialisation of Bosaya and Aukelso",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "We achieved a key milestone with U.S. FDA approval of bDenosumab and entered into a license agreement with Amgen, enabling commercialization of the product in the U.S."
+   },
+   {
+    "date": "2026-01-21",
+    "kind": "acquisition",
+    "with": "Minority shareholders of Biocon Biologics, including Mylan (Viatris)",
+    "what": "Buyout of minorities, making Biocon Biologics wholly owned; cash consideration of US$400 million to Mylan plus share swaps",
+    "opens": "Full economic ownership of the biosimilars business and lower interest cost",
+    "value_cr": 3400,
+    "doc": "T3",
+    "quote": "With the buyout of minority shareholders in Biocon Biologics and the repayment and refinancing actions already taken, we now have full economic ownership of our largest growth engine."
+   },
+   {
+    "date": "2026-02-13",
+    "kind": "partnership",
+    "with": "Civica Inc. / Government of California",
+    "what": "Expanded collaboration to supply insulin glargine under CalRx",
+    "opens": "US state-government channel for insulin",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We expanded our strategic collaboration with the government of California through Civica Inc. during the quarter."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "BRIC-THSTI (Department of Biotechnology, India)",
+    "what": "Syngene collaboration in translational and clinical research",
+    "opens": "Early-phase clinical research capabilities for Syngene",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "During the quarter, Syngene entered into a strategic collaboration with BRIC-THSTI, a premier institute under the Department of Biotechnology, Government of India to strengthen capabilities across translational research, clinical development and bioanalytical sciences."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US FDA no longer requires Phase III comparative efficacy trials for biosimilars, cutting development cost and time, though management notes it may also attract new entrants",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "One is it has reduced the development cost by 50%. It's half the development cost."
+   },
+   {
+    "condition": "EMA's new tailored clinical approach to biosimilar approval, under which pertuzumab was the first antibody recommended",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Our Pertuzumab biosimilar received positive CHMP opinion, becoming the first monoclonal antibody biosimilar recommended under the EMA's tailored clinical development approach."
+   },
+   {
+    "condition": "Insulin supply is limited to the originators and Biocon, and demand exceeds Biocon's capacity",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "It is a very limited competition space. It is just the innovators and us."
+   },
+   {
+    "condition": "Steeper price erosion in US pharmacy-benefit (Part D) biosimilars and rising competition in medical-benefit (Part B) products",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have seen price erosion over the years happen on the Part D space more steeply than before."
+   },
+   {
+    "condition": "Geopolitics-related higher freight and crude-linked solvent costs in H1 FY27, plus a logistics-driven revenue deferral of about US$20 million in Q2",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "One is the higher freight costs, about $5 million for the first half, and higher solvents cost, another $5 million."
+   }
+  ],
+  "summary": "What is new at Biocon is mostly a wave of new biosimilar products sold through its existing global network, plus a step into GLP-1 peptides in generics; it has not entered a new line of business. Yesintek (ustekinumab, 34% US share), Yesafili (aflibercept, US launch August 2026) and denosumab are launched or scaling. The largest quantified new item is pertuzumab: a US$400 million, 10-year Brazil contract (about ₹3,400 crore, or roughly ₹340 crore a year, about 2% of trailing sales of ₹17,415 crore), with EU sales from early 2027 and the US from late 2028. Doubled insulin fill-finish capacity in Malaysia supports an insulin franchise already above US$300 million (about 15% of sales) in a market with little competition. Generic liraglutide has lifted Generics EBITDA margin from 1% to 8%, but GLP-1 revenue is still small, and semaglutide is at the filing and licensing stage. The company gives no revenue figures for most new products, so their combined contribution cannot be sized. Recent results remain modest: Q2 FY27 sales grew only 2%, helped down by a deferral of about ₹135 crore into October. Management promises a much stronger second half and double-digit dollar growth in biosimilars, which is still unproven.",
+  "nothing_new_because": null
+ }
+}

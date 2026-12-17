@@ -1,0 +1,675 @@
+{
+ "symbol": "AEGISLOG",
+ "stamp": "007048aca306eeaebb1fabab84aeb9e3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:21",
+ "usage": {
+  "input": 111622,
+  "output": 15937,
+  "seconds": 124
+ },
+ "cost_usd": 0.765228,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8889.0,
+   "sales_prev_ttm_cr": 7425.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2213.0,
+   "sales_growth_latest_quarter": -0.03530950305143854,
+   "opm_pct": 20.0,
+   "industry": "Trading - Gas",
+   "broad_industry": "Gas",
+   "market_value_rank": 209
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854533",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749628",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106663360",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521537",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441639",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106819541",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729581",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Agreements — execution of Share Purchase Agreement by AGPL and Vopak with AVTL in relation to Sale of Equity Shares of HALPG to AVTL.",
+    "doc_id": "106486395",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106487950",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Aegis Logistics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512768",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Agreements — Agreements",
+    "doc_id": "106513802",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Agreements — Aegis Logistics Limited has informed the Exchange that the Company , AGPL, Itochu, HALPG, Vopak and AVTL have entered into Deed of Adherence ( Second DoA ) which amends the SHA to the extent set out therein",
+    "doc_id": "106534632",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 26, 2026.",
+    "doc_id": "106570159",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Second 100 Days Campaign - Saksham Niveshak for KYC and other related Updations and shareholders engagement to prevent transfer of unpaid/unclaimed dividends to Investor Education and Protection Fund ( IEPF ).",
+    "doc_id": "106604313",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended March 31, 2026'.",
+    "doc_id": "106629568",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Aegis Logistics Limited has submitted to the Exchange, the audited financial results for the period ended March 31, 2026.",
+    "doc_id": "106646642",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — the Re-appointment ofM/s. Natwarlal Vyapari & Co. LLP as Internal Auditors for the financial year 2026-27.",
+    "doc_id": "106646676",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — intimation to Shareholders holding shares in physical form &#8208; Furnishing of PAN, KYC details and Nomination (optional)",
+    "doc_id": "106664691",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Date of payment of Final Dividend'.",
+    "doc_id": "106687359",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Business Responsibility and Sustainability Report for Financial Year 2025-26.",
+    "doc_id": "106697155",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Communication to Shareholders - Intimation on Tax Deduction on Dividend",
+    "doc_id": "106697161",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Aegis Logistics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728195",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Agreements — Agreement",
+    "doc_id": "106729081",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Agreements — Agreement",
+    "doc_id": "106729101",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Commissioning of specialised storage terminal for Ammonia at Pipavav by the Company",
+    "doc_id": "106734627",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "News Verification — The Exchange has sought clarification from Aegis Logistics Limited with respect to recent news item captioned Aegis Logistics in talks to acquire UAE?s Tristar for $1.5 billion. The response from the Company is awaited.",
+    "doc_id": "106748280",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "News Verification — The Exchange has sought clarification from Aegis Logistics Limited with respect to recent news item captioned Aegis Logistics in talks to acquire UAE?s Tristar for $1.5 billion. The response from the Company is attached.",
+    "doc_id": "106748465",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106752679",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Agreements — Execution of BTA Between the Company and Aegis Terminal (Pipavav) Limited ('ATPL').",
+    "doc_id": "106754669",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Incorporation of a step-down subsidiary in Singapore.",
+    "doc_id": "106795055",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Incorporation of a step-down subsidiary",
+    "doc_id": "106795114",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 28, 2026.",
+    "doc_id": "106796698",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — raising of funds",
+    "doc_id": "106796782",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — change of name of its wholly owned subsidiary.",
+    "doc_id": "106807032",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 13, 2026.",
+    "doc_id": "106816571",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — Acquisition of 89.8% stake of Tristar Holdings Limited by the Company via its 100% step-down subsidiary Aegis Logistics International Pte Ltd. (collectively Aegis)",
+    "doc_id": "106816592",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \" Aegis signs definitive agreement for its proposed acquisition of a majority stake in Tristar \".",
+    "doc_id": "106816618",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Commissioning of specialised LPG Bottling Plant at Jawaharlal Nehru Port ( JNPA ) by the Company",
+    "doc_id": "106819206",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Aegis Logistics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106829112",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Qualified Institutional Placement — the outcome of fund raising committee meeting in relation to QIP opening.",
+    "doc_id": "106855780",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026.",
+    "doc_id": "106875225",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Acquisition — Investment in Aegis Logistics International Pte. Ltd ( ALIPL ), Step-down Subsidiary of the Company, incorporated in Singapore.",
+    "doc_id": "106875231",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aegis Logistics runs port terminals that store and handle bulk liquids (petroleum products, chemicals, lubricants and vegetable oils) and liquefied gas (LPG, and since August 2026 ammonia) at seven Indian ports: Kandla, Pipavav, Mumbai, JNPT, Mangalore, Kochi and Haldia. It also sources LPG and distributes it to industrial, commercial, auto-gas and household customers. In FY26 the Gas (LPG) segment brought in ₹7,689 crore of the ₹8,333 crore group revenue, about 92%, with EBITDA of ₹1,131 crore. The Liquid segment brought in ₹644 crore, about 8%, with EBITDA of ₹472 crore. Most terminal assets sit in the listed subsidiary Aegis Vopak Terminals (AVTL), which is consolidated into Aegis.",
+  "new": [
+   {
+    "name": "Proposed acquisition of 89.8% of Tristar Holdings (Dubai)",
+    "kind": "acquisition",
+    "what": "On 13 October 2026 Aegis signed a definitive agreement to buy 89.8% of Tristar Holdings for US$809 million, through a new Singapore step-down subsidiary. Tristar is an integrated energy logistics company headquartered in Dubai with global operations. Management says it has liquid storage terminals around the world, about 28 ships, trucks, aircraft refuelling and inert-gas capability, plus relationships with Shell, Glencore, BP, Total and Saudi Aramco. Management calls the deal a move from an India-focused business to a global platform, and expects to complete it in Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Press reports of talks in August 2026; definitive agreement signed 13 October 2026; completion expected in Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6876.5,
+     "target": "we expect to complete this transaction in Q4 of FY27",
+     "market": null
+    },
+    "numbers_note": "Consideration is US$809 million, converted at the default ₹85 per US$ because no document states a rate for it. Elsewhere in T1 management equates US$50 million with ₹525 crore, which implies about ₹105 per US$ and would put the price near ₹8,500 crore. The Board also approved a US$600 million preference-share investment into the acquiring subsidiary (F035), and a fund raise of up to ₹6,000 crore was approved with a QIP opened (F026, F033).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or profit figure for Tristar, so its size cannot be set against Aegis's ₹8,889 crore of trailing sales. Management declined to give numbers before completion.",
+    "earnings_effect": "Not stated. Management speaks only of synergies and says it will fund the deal from about ₹6,400 crore of cash without taking on heavy debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So on the 13th of October 2026, we signed a definitive agreement to acquire 89.8% stake in Tristar Holdings Limited for a consideration of US$809 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Subject to regulatory approvals and the customary closing conditions, we expect to complete this transaction in Q4 of FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have no debt. And as I said, INR6,400 crores of free cash, and this acquisition is exactly matching with what cash we have in our pocket."
+     }
+    ],
+    "watch": "Tristar's revenue, margins and price multiple are undisclosed, the deal still needs competition approvals, and integrating an overseas business of this size is untested for Aegis."
+   },
+   {
+    "name": "Ammonia terminal at Pipavav and ammonia distribution",
+    "kind": "business_line",
+    "what": "Aegis commissioned what it calls India's first independent ammonia storage terminal, 36,000 MT at Pipavav, on 10 August 2026, at a cost of about ₹525 crore. One third of the capacity is under a 15-year take-or-pay contract with Hindustan Zinc. The other two thirds is meant for Aegis's own sourcing and industrial distribution of ammonia, copying its LPG model. ITOCHU has taken 10% of the terminal company and intends to go to 25%.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Construction during FY26; terminal commissioned 10 August 2026; management said in November 2026 that take-or-pay revenue starts later in the year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 525,
+     "target": "Distribution similarly, we expect somewhere around 200,000 tons to begin with and then growing 20%, 30% year-on-year.",
+     "market": "CRISIL (cited by management) points to an ammonia supply-demand gap of around 3 million tons by 2029"
+    },
+    "numbers_note": "Margin guidance changed between calls. In June 2026 (T3) management said distribution margin would be up to ₹5,000 per ton and throughput margin ₹2,500-3,000 per ton. In November 2026 (T1) it said distribution margin would be similar to LPG at ₹7,000 per ton, with storage at about ₹2,750 per ton.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No ammonia revenue or selling price is stated, so the share of sales cannot be sized. On earnings, management's 200,000-ton starting volume at ₹5,000-7,000 per ton implies roughly ₹100-140 crore of distribution EBITDA, set against FY26 group normalized EBITDA of ₹1,599 crore.",
+    "earnings_effect": "Management expects high per-ton margins, close to ₹10,000 per ton when storage and distribution are combined, on a low-cost terminal, and describes a quick payback even at 25% utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The distribution margin would be similar to LPG at INR7,000 because it is coming out of my procurement efficiency, not by the price that one can command."
+     },
+     {
+      "doc": "T1",
+      "quote": "Third is that we have built it at such a low cost of USD 50 million. That's around INR525 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "Distribution similarly, we expect somewhere around 200,000 tons to begin with and then growing 20%, 30% year-on-year."
+     }
+    ],
+    "watch": "No ammonia revenue has been reported yet, two thirds of the capacity depends on uncontracted merchant distribution, and the margin guidance has already moved between calls."
+   },
+   {
+    "name": "Rapid scale-up of LPG distribution at higher margins",
+    "kind": "business_line",
+    "what": "Aegis has distributed LPG for years. After it commissioned two large cryogenic terminals at Pipavav and Mangalore in June 2025, distribution volumes and margins jumped and spread beyond Gujarat and Mumbai to the south and east. Volume grew 45% to 754,000 tons in FY26 and 54% to 518,000 tons in H1 FY27. EBITDA per ton rose from about ₹4,000 to about ₹7,000. Management targets 1 million tons in FY27 and 2 million tons, including ammonia, by FY28.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Step-up from FY26, after the Pipavav and Mangalore cryogenic terminals were commissioned in June 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 54,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We always had a target of 2 million tons. So, we expect that to reach by '28.",
+     "market": "India LPG consumption of 33.2 MMT in FY26 (CRISIL, P1)"
+    },
+    "numbers_note": "Growth of 54% is H1 FY27 volume against H1 FY26. Distribution revenue is not disclosed separately from the LPG segment.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The LPG segment is already about 92% of sales (₹7,689 crore of ₹8,333 crore in FY26), and distribution is its fastest-growing piece. Management cites LPG prices of ₹80,000-90,000 per MT, so even 1 million tons of distribution would be worth several thousand crore against trailing sales of ₹8,889 crore.",
+    "earnings_effect": "Higher margin than before: about ₹7,000 per ton against the ₹4,000 standard up to FY25. This lifted Gas division EBITDA to ₹900 crore in H1 FY27, up 137%. Management says the business needs hardly any capex, because it is franchise-financed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For half year, volumes were 5.18 lakh metric tons, up 54%."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, EBITDA per ton in distribution is a shade about INR7,000 in the current quarter Q2, which is you can regard as a normal quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "We always had a target of 2 million tons. So, we expect that to reach by '28."
+     }
+    ],
+    "watch": "Part of the FY26 and Q1 FY27 margin came from the Middle East war's 'difficulty margin', so holding ₹7,000 per ton once supply normalises rests on procurement efficiencies that are still unproven."
+   },
+   {
+    "name": "JNPA greenfield terminal (J2) and new LPG bottling",
+    "kind": "capacity",
+    "what": "Aegis is building a ₹1,675 crore complex at JNPA. It adds 318,000 cbm of liquid storage, about 77,286 MT of LPG storage, a 35,000 MT per year LPG bottling plant, and a newly approved 52,000 MT refrigerated LPG tank. The bottling plant was commissioned on 15 October 2026. The first 100,000 cbm of liquids is now due in Q3 FY27, later than the Q1 FY27 guided in January 2026. Management says LPG throughput capacity rises from 20 to 29 million tons when JNPA is ready next year.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Framework agreement with AVTL in November 2025; bottling plant commissioned 15 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1675,
+     "target": "29 million tons is when JNPA next year is going to be ready. Currently, we are at 20 million tons.",
+     "market": null
+    },
+    "numbers_note": "The ₹1,675 crore excludes the 52,000 MT tank approved in August 2026, whose cost is not stated. The first-phase timing slipped from Q1 FY27 (T4) to H1 FY27 (T3) to Q3 FY27 (T1).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "318,000 cbm at the stated liquid realisation of over ₹3,600 per cbm is about ₹115 crore a year. Nine million tons of added LPG throughput capacity at the stated starting utilisation of 25% and about ₹1,100 revenue per ton is about ₹250 crore. Together this is roughly 4% of ₹8,889 crore.",
+    "earnings_effect": "Management says JNPA is a high-realisation location that lifts liquid EBITDA per cbm toward ₹3,000. Aegis also earns a 20-25% development margin on the build, which it transfers to AVTL.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our larger greenfield expansion in that represents a significant investment of about INR1,675 crores, comprising an additional 318,000 cubic meters of liquids and approximately 77,286 metric tons of LPG storage."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have reached an important milestone with the commissioning of our LPG bottling plant with an annual capacity of 35,000 metric tons, which we did on October 15 of this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "29 million tons is when JNPA next year is going to be ready. Currently, we are at 20 million tons."
+     }
+    ],
+    "watch": "Commissioning dates have already slipped twice, and gas utilisation of new terminals typically starts at only 25-30%."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "15-year take-or-pay contract for petroleum products at Pipavav, with committed volumes above 0.5 million metric tons a year, served through a new liquid rail gantry",
+    "customer": "A leading Indian conglomerate (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In that context, we have entered into a 15-year long-term take-or-pay contract with a large conglomerate for handling their petroleum products at Pipavav."
+   },
+   {
+    "date": null,
+    "what": "15-year take-or-pay agreement for part (one third) of the 36,000 MT Pipavav ammonia terminal, serving the customer's upcoming DAP plant",
+    "customer": "Hindustan Zinc",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "In this context, we have signed a 15-year take-or-pay agreement with Hindustan Zinc to service its upcoming DAP, that's Di-Ammonium phosphate, plant for part of capacity"
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Intra-group framework agreement for Aegis to build a 51,998 MT refrigerated propane tank at JNPA for AVTL",
+    "customer": "Aegis Vopak Terminals Limited (subsidiary)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "a Framework Agreement wherein the Company will construct"
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Intra-group framework agreement to build 49,577 cbm of liquid storage at Kochi",
+    "customer": "Konkan Storage Systems (Kochi) Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "a Framework Agreement wherein KCPL will engage SCL for the construction of storage tanks"
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Intra-group framework agreement to build an LPG rail loading gantry and bottling plant at New Mangalore Port, an investment stated at ₹52.5 crore in T2",
+    "customer": "Aegis Vopak Terminals Limited (subsidiary)",
+    "value_cr": 52.5,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "wherein the AVTL intends to engage SCL for setting up and development of infrastructure inter alia,"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-13",
+    "kind": "acquisition",
+    "with": "Agility Tristar Holdings, Gulf Investment Corporation and Diamond Holdings (sellers of Tristar Holdings)",
+    "what": "Definitive agreement to buy about 89.8% of Tristar Holdings through Aegis Logistics International Pte Ltd, Singapore",
+    "opens": "International terminals, shipping, fuel distribution, aviation refuelling and global oil-major customer relationships",
+    "value_cr": 6876.5,
+    "doc": "P1",
+    "quote": "Aegis proposes to acquire c.89.8% of Tristar Holdings Limited (“Tristar”) from Agility Tristar Holdings Limited, Gulf Investment Corporation and Diamond Holdings Limited for an equity consideration of US$ 809mn"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "ITOCHU Corporation",
+    "what": "ITOCHU took a 10% stake in Aegis Terminal (Pipavav) Ltd, the ammonia terminal company, and intends to raise it to 25% over three years",
+    "opens": "Global ammonia sourcing and trading support for the new ammonia business",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "they have acquired a 10% stake in Aegis Terminal Pipavav Limited, which is the ammonia facility and intend to increase its holding to 25% over the next 3 years."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Larsen & Toubro",
+    "what": "Non-binding MoU for potential joint development of ammonia terminals at Kandla, linked to L&T's green ammonia project",
+    "opens": "A possible second ammonia terminal and entry into green ammonia",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have signed a nonbinding memorandum of understanding with Larsen & Toubro for potential joint development of ammonia terminals"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Vadhavan Port project",
+    "what": "Non-binding MoU to take part in developing Vadhavan Port, subject to approvals and land allotment",
+    "opens": "A new port location for liquid and gas terminals on the west coast",
+    "value_cr": 20000,
+    "doc": "T2",
+    "quote": "we have signed a nonbinding memorandum of understanding to participate in the development of Vadhavan Port with a potential investment of approximately INR20,000 crores"
+   },
+   {
+    "date": "2026-01-02",
+    "kind": "acquisition",
+    "with": "Vopak India B.V. and Aegis Gas (LPG) Pvt Ltd (sellers to AVTL)",
+    "what": "AVTL bought 75% of Hindustan Aegis LPG Limited, owner of the 25,000 MT Haldia LPG terminal, which has an exclusive HPCL contract to 2038",
+    "opens": "Consolidates the east-coast LPG terminal under AVTL",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we completed the acquisition of a 75% stake in Hindustan Aegis LPG Limited during the year, adding approximately 25,000 metric tons of LPG storage"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East war disrupted LPG supply and pushed energy prices up, which widened distribution margins. Management now says global supply has largely normalised.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The margins are higher when there are times of uncertainty because energy prices are higher."
+   },
+   {
+    "condition": "New cross-country LPG pipelines are being connected to Kandla and Pipavav, improving evacuation from the terminals.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the Jamnagar-Loni pipeline is now complete and operational and performing very well."
+   },
+   {
+    "condition": "LPG sourcing is shifting toward cheaper US cargoes on very large gas carriers, which favours Aegis's large VLGC-capable terminals.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "It's $10, $15 or more cheaper at the end if you look at the net price."
+   },
+   {
+    "condition": "Competitors plan new LPG storage, including Petronet LNG's propane storage at Dahej and expansions by state oil companies and JSW Infra.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "given recently, we have seen comments from Petronet LNG that they plan to build a 3 million ton propane storage at Dahej."
+   },
+   {
+    "condition": "An analyst cited a government cut in subsidised LPG cylinders and a push toward piped natural gas. Management replied that India's energy demand leaves room for all fuels.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "now government has said today the subsidized the LPG cylinders will be reduced from 9 to 4"
+   }
+  ],
+  "summary": "The biggest new thing is the proposed US$809 million purchase of 89.8% of Dubai-based Tristar. It would turn Aegis from an India-only terminal and LPG company into a global energy logistics platform, but the documents give no Tristar revenue, so its size against Aegis's ₹8,889 crore of trailing sales cannot be judged. The second is ammonia: a 36,000 MT terminal at Pipavav commissioned in August 2026, partly contracted to Hindustan Zinc, with management targeting about 200,000 tons of distribution at margins guided between ₹5,000 and ₹7,000 per ton. No ammonia revenue has been reported yet. The third, and already the largest in the numbers, is the step-up of LPG distribution: volumes grew 54% in H1 FY27 and per-ton EBITDA rose from about ₹4,000 to ₹7,000, which more than doubled H1 profit. Management targets 2 million tons by FY28. New JNPA capacity of ₹1,675 crore, with its bottling plant already commissioned, could add roughly 4% to sales once ramped, but it has slipped twice. The main unproven points are whether ₹7,000 per ton distribution margins hold as war-driven supply tightness fades, how merchant ammonia sales develop, and what Tristar actually earns and costs to integrate.",
+  "nothing_new_because": null
+ }
+}

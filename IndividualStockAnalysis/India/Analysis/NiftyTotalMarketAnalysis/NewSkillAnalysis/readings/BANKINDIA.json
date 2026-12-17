@@ -1,0 +1,1171 @@
+{
+ "symbol": "BANKINDIA",
+ "stamp": "1616f1db77a114dadbcd94414f2a31f0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:38:34",
+ "usage": {
+  "input": 166200,
+  "output": 12304,
+  "seconds": 100
+ },
+ "cost_usd": 0.9108799999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 80092.0,
+   "sales_prev_ttm_cr": 73784.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 21370.0,
+   "sales_growth_latest_quarter": 0.1538253873980886,
+   "opm_pct": 7.0,
+   "industry": "Public Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 177
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836497",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717685",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624844",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509795",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826619",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-08",
+    "title": "Investor presentation",
+    "doc_id": "106774873",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'EGM meeting conclusion time update'.",
+    "doc_id": "106435938",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (LODR) Regulations 2015'.",
+    "doc_id": "106437478",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Press Release By CARE Ratings Ltd. For Credit Rating Of Basel III Compliant Tier II Bonds & Long Term Infra Bonds'.",
+    "doc_id": "106444216",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450891",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450994",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — 'Press Release By ICRA Ltd. For Credit Rating Of Basel III Compliant Tier II Bonds'",
+    "doc_id": "106451100",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106454010",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106454303",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Cessation — Cessation of as Non- Executive Independent Director of the company w.e.f. November 28, 2025.",
+    "doc_id": "106457026",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Updates — 'Shri Prabodh Parikh -Shareholder's Director assumed office today, 29.11.2025'.",
+    "doc_id": "106457479",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Redemption of Basel III compliant Tier II Bonds - Intimation of Record Date.",
+    "doc_id": "106458186",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106460847",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Change in Repo Based Lending Rate (RBLR)'.",
+    "doc_id": "106461992",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Issue of BASEL III Compliant Tier II Bonds of Rs.2500 Crs.'.",
+    "doc_id": "106465200",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Appointment — Appointment of Continuation of SCAs as Other of the company w.e.f. December 11, 2025.",
+    "doc_id": "106466344",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Issue of BASEL III Compliant Tier II Bonds of Rs.2,500 Crores'.",
+    "doc_id": "106467299",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Change in Management — change in Assignment of Senior Management w.e.f. 20.12.2025.",
+    "doc_id": "106473164",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — ' Bank Of India has informed the Exchange regarding 'Notice for Excercise of Call Option in respect of 9.04% Additional Tier I Bonds Series VI (ISIN NO.INE084A08136) Fixation of Record Date'.'.",
+    "doc_id": "106473851",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Bank Of India has informed the Exchange regarding Fund raising through issue of Long Term Infra Bonds of Rs.10,000 Crores.'.",
+    "doc_id": "106475101",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — allotment of Long Term Infra Bonds of Rs. 10,000 Crore.",
+    "doc_id": "106478823",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Redemption of 8.52% BOI Tier II Bonds Series XII (ISIN NoINE084A08060) of Rs. 3,000 Crores.'.",
+    "doc_id": "106483902",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Change in Marginal Cost of Fund Based Lending Rate (MCLR) w.e.f. 01.01.2026",
+    "doc_id": "106484301",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106485347",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Q3 FY26 Financial Results (Provisional)",
+    "doc_id": "106486212",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Change in Senior Management of the Bank - Assignment of CGMs'.",
+    "doc_id": "106490693",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Reconciliation of Share Capital Audit Report for Quarter Ended 31st Dec 2025'.",
+    "doc_id": "106496440",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Bank Of India has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503616",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Press Release - Unaudited (Reviewed) Financial Results (Standalone and Consolidated) for the 3rd Quarter ended 31.12.2025\".",
+    "doc_id": "106503627",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Unaudited(Reviewed) Financial Result for the Quarter ended December, 2025'.",
+    "doc_id": "106503636",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Bank Of India has informed the Exchange regarding Redemption of Debentures/ bonds 9.04% BOI INE084A08136 Addl Tier I Bonds Series VI'.",
+    "doc_id": "106510030",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — ''. Notice of Exercise of Call Option in respect of INE084A08144 - Intimation of Record Date",
+    "doc_id": "106537936",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Intimation of Interest payment due date/Record Date of various Bonds issued by Bank of India on private placement basis'.",
+    "doc_id": "106545491",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI(LODR) Regulations, 2015'.",
+    "doc_id": "106556141",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Disclosure under Regulation 30 under SEBI LODR , Regulation 2015.'.",
+    "doc_id": "106572260",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Redemption of Additional Tier I Bond Series VII ISIN No.INE084A08144'.",
+    "doc_id": "106574111",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574836",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Disclosure under Compliance of Regulation 31(4) and 31(5) of of SEBI SAST Regulations -2011'.",
+    "doc_id": "106577224",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Intimation of Payment of Annual Interest for BOI TierI/Tier II & Infra Bonds'.",
+    "doc_id": "106578344",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Q4 Quarter/Year ended 31st March, 2026 Financial Result (Provisional)'.",
+    "doc_id": "106578574",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Chapter VIII -Specifications related to ISIN for debt securities'.",
+    "doc_id": "106580486",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Chapter XIV - Centralized Database for Corporate Bonds/Debentures'.",
+    "doc_id": "106580503",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — change of assignment of Senior Management.",
+    "doc_id": "106582045",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Reconciliation of Share Capital Audit Report for the Quarter ended March, 2026'.",
+    "doc_id": "106583798",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106598224",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Change in Fixed Rate Spread (FRS) w.e.f.01-05-2026'.",
+    "doc_id": "106604480",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106606050",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 30, 2026.",
+    "doc_id": "106606078",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Appointment of Shri Nabin Kumar Dash as Chief Vigilance Officer of the Bank w.e.f. May 01, 2026.",
+    "doc_id": "106610051",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Bank Of India has submitted to the Exchange, the financial results for the 4th Quarter and Year Ended March 31, 2026.",
+    "doc_id": "106614905",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"press release for the 4th qtr and year ended 31st, March, 2026\".",
+    "doc_id": "106614965",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — update on Capital Infusion in our Associate ASREC (India ) Ltd",
+    "doc_id": "106619207",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Business Responsibility & Sustainability Report for the FY 2025-26'.",
+    "doc_id": "106635650",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Secretarial Compliance Report for FY 2025-26'.",
+    "doc_id": "106635676",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — Change in Interest Rates",
+    "doc_id": "106649518",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106651244",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106653898",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Q1FY27 Financial Results (Provisional Business Figures)",
+    "doc_id": "106684302",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106693510",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — Reconciliation of Share Capital Audit Report for Q1FY27.",
+    "doc_id": "106701856",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Bank Of India has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709895",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Bank of India has informed the Exchange regarding a press Release dated July 24,2026 Unaudited (Reviewed) Finacial Result (Standalone & Consolidated) for FY2026-27\".",
+    "doc_id": "106709919",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Financial Result for Q1FY27",
+    "doc_id": "106709996",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — change in MCLR & FRS w.e.f 01-08-2026",
+    "doc_id": "106717391",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719541",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106720631",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Functional assignment of Senior Management of the Bank'.",
+    "doc_id": "106723850",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Shri Raj Kumar Sharma as Part-time Non-Official Director of the company w.e.f. August 12, 2026.",
+    "doc_id": "106741739",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Shri Raj Kumar Sharma as Other of the company w.e.f. August 12, 2026.",
+    "doc_id": "106742237",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026.",
+    "doc_id": "106744311",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Shri Vineet Srivastava as Chief Financial Officer of the company w.e.f. August 14, 2026.",
+    "doc_id": "106744990",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — change in FRS w.e.f 01-09-2026",
+    "doc_id": "106762430",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Redemption of Basel III compliant Tier II Bonds - Intimation of Record Date.",
+    "doc_id": "106767658",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Notice of Strike",
+    "doc_id": "106769693",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Establishment of Euro Medium Term Note Programme.",
+    "doc_id": "106798926",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — change in FRS w.e.f 01-10-2026",
+    "doc_id": "106799884",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Intimation of Bond Redemption'.",
+    "doc_id": "106802138",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Redemption of Bond'.",
+    "doc_id": "106802265",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Provisional Business Figures for Q2 FY27'.",
+    "doc_id": "106806257",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Half Yearly Statement of Outstanding Bonds as on 30.09.2026'.",
+    "doc_id": "106806303",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Change in Repo Based Lending Rate (RBLR)'.",
+    "doc_id": "106809808",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI(LODR) Regulations, 2015''.",
+    "doc_id": "106814749",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Fraud/Default/Arrest — Fraud/Default/Arrest",
+    "doc_id": "106814888",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Reconciliation of Share Capital Audit Report for the Quarter ended September, 2026'.",
+    "doc_id": "106823407",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Bank Of India has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826585",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"press release for the 2nd Quarter / Half Year Ended September 2026\".",
+    "doc_id": "106826612",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Financial result for September 2026.",
+    "doc_id": "106826631",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Related party Transactions for September 2026",
+    "doc_id": "106826675",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'change in MCLR w.e.f.01.11.2026'.",
+    "doc_id": "106835188",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Notice of Strike.",
+    "doc_id": "106870770",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — change in MCLR.",
+    "doc_id": "106872939",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — Change in RBLR w.e.f. 04.12.2026.",
+    "doc_id": "106879080",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 11, 2026.",
+    "doc_id": "106884813",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bank of India is a government-owned commercial bank. The Government of India holds 73.38%. It takes deposits and lends to retail, agriculture, MSME and corporate borrowers in India and through 20 overseas branches, 4 overseas subsidiaries and an IFSC unit at GIFT City. On 30 September 2026 global deposits were ₹10,37,530 crore and gross advances ₹8,55,071 crore, of which ₹1,51,160 crore were overseas. Domestic advances of ₹7,03,911 crore split into retail ₹1,73,862 crore, agriculture ₹1,21,140 crore, MSME ₹1,17,668 crore and corporate and others ₹2,91,241 crore. The retail, agriculture and MSME ('RAM') loans together make up 58.63% of domestic advances. In H1 FY27 interest income was ₹41,178 crore and non-interest income ₹5,349 crore, so most revenue is interest on loans.",
+  "new": [
+   {
+    "name": "Foreign currency funding and leveraged overseas lending (special FCNR scheme, plus MTN/OFCB/ECB)",
+    "kind": "business_line",
+    "what": "The bank used an RBI special window to raise $2.2 billion of FCNR(B) deposits from NRIs (non-resident Indians) and lent the same amount on as leveraged loans in its international book. The leverage goes up to nine times. This lifted overseas advances from ₹1,23,942 crore in June 2026 to ₹1,51,160 crore in September 2026. In July management also said it would raise about $2 billion through overseas foreign currency bonds and medium-term notes and about $1 billion of ECBs. In September 2026 it set up a USD 1 billion Euro Medium Term Note Programme.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Q2 FY27 (July–September 2026); the FCNR window ran to 30 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 35.21,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Q1 call: FCNR target of $1.2 billion by 30 September and 'somewhere around 4.2 billion by the end of the 31st of December with FCNR, OFCB, MTN and the ECB'; the actual FCNR raise was $2.2 billion",
+     "market": null
+    },
+    "numbers_note": "Management put $2.2 billion at 'more than Rs. 20,000 crores'. The 35.21% is the year-on-year growth of overseas advances cited on the Q2 call, not growth of the FCNR book alone.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹20,000 crore of FCNR-linked loans is roughly 2.3% of ₹8,55,071 crore of gross advances. Overseas margins are lower than domestic ones, so the income share is likely at or below the asset share.",
+    "earnings_effect": "Dilutive to margin. Management said the FCNR raise cut global NIM by about 5 basis points, from 2.52% to 2.47%. In Q1 it cited a spread of about 50 basis points against bulk deposits, with no CRR/SLR requirement on these deposits.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have raised FCNR of $2.2 billion. So, $2.2 billion on the liability side and $2.2 billion on the asset side in the international book where the leverage has been given."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, this 5 basis point impact is because of the FCNR which is there."
+     },
+     {
+      "doc": "F074",
+      "quote": "we wish to inform that Bank of India has, today established its USD 1 Billion Euro Medium Term Note Programme."
+     }
+    ],
+    "watch": "The FCNR window was a one-time RBI scheme. The spreads are thin, and it is unproven whether the leveraged loans stay on the book or keep earning once the scheme ends."
+   },
+   {
+    "name": "Gold loans",
+    "kind": "product",
+    "what": "Gold loans are an older product that has become one of the fastest-growing parts of lending. The book went from about ₹47,000 crore in December 2025 to about ₹61,000 crore in September 2026. Management calls gold loans a clear growth strategy for RAM advances. It is setting up a dedicated Gold Loan Cell and has tightened loan-to-value to 75%.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Existing product; fast growth highlighted from the Q3 FY26 call (January 2026) onward",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 52,
+     "order_book_cr": 61000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The book size (about ₹61,000 crore at 30.09.2026) is reported in order_book_cr because no better field exists; it is a loan book, not an order book. The 52% year-on-year growth was stated on the Q1 FY27 call for the June 2026 book.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Interest at the stated yield of about 9.10% on a ₹61,000 crore book is roughly ₹5,500 crore a year, about 7% of the ₹80,092 crore trailing sales. Continued growth would keep it in the 5–10% band.",
+    "earnings_effect": "Yield is above 9% and the gross NPA (bad loan) ratio is about 0.13%. Management describes it as a high-yield, low-loss book that supports margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are having a gold loan book of around Rs. 61,000 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have a book of somewhere around Rs. 57,000 crores as on the 30th of June and the yield in that is more than 9% somewhere around 9.10%."
+     },
+     {
+      "doc": "T2",
+      "quote": "And the growth in the gold loan is somewhere around 52% on a YoY basis."
+     }
+    ],
+    "watch": "Gold-price volatility could hurt collateral values, and stress already reported at gold-loan NBFCs could spread to bank books."
+   },
+   {
+    "name": "Strategic Business Branch for supply-chain finance, TReDS, pool buyouts and co-lending",
+    "kind": "business_line",
+    "what": "The bank opened one centralised branch in Mumbai to run supply-chain finance, TReDS invoice discounting, pool buyouts and co-lending. It has a dedicated IT platform and 20–25 officers. Each of its 69 zones must onboard one new supply-chain vendor a month. The supply-chain book has passed about ₹1,000 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY27 (announced on the Q1 FY27 call, July 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about Rs. 1,500 crore of supply-chain business by the end of the first year",
+     "market": null
+    },
+    "numbers_note": "₹1,000 crore is the loan book, not an order book. Management separately cited a pool, co-lending and supply-chain pipeline of about ₹4,000 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A ₹1,500 crore target against ₹8.55 lakh crore of advances is under 0.2% of the loan book.",
+    "earnings_effect": "Management says the TReDS and supply-chain assets are good-yielding, mostly to medium and small enterprises. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "establishment of the Strategic Business Branch, the SVB at Mumbai,dedicated to capturing high value pool buyouts, co-lending, TReDS business and also supply chain financing."
+     },
+     {
+      "doc": "T1",
+      "quote": "Presently, the book has already touched more than somewhere around Rs. 1,000 crores, and we are confident for more business because this has just started in this financial year only."
+     },
+     {
+      "doc": "T1",
+      "quote": "we should be having business of somewhere around Rs. 1,500 crore in the first year itself."
+     }
+    ],
+    "watch": "The business is very small against the balance sheet and the scale-up beyond year one is not quantified."
+   },
+   {
+    "name": "Lending to data centres and AI/GPU capex",
+    "kind": "customer_class",
+    "what": "The bank has sanctioned loans and given in-principle approvals to data-centre projects. Management said it will fund both the infrastructure and GPUs. This sits within a corporate pipeline of about ₹65,000 crore that also includes renewables, EV batteries and power.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Data centres cited in the pipeline from the May 2026 call; sanctions confirmed on the October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No amount is given for data-centre or GPU sanctions.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So already we have given some sanctions for Data Center, some in-principle approvals are already there."
+     },
+     {
+      "doc": "T1",
+      "quote": "Are we looking at just the infra side within this or GPUs as well?"
+     },
+     {
+      "doc": "T1",
+      "quote": "Both."
+     }
+    ],
+    "watch": "GPU-backed lending is a new collateral class with fast obsolescence, and the bank gives no exposure figure."
+   },
+   {
+    "name": "Field sales through BOI Services Ltd and a new centralised sales vertical",
+    "kind": "business_line",
+    "what": "The wholly owned subsidiary BOI Services Ltd now runs a 'feet on the street' sales force and onboards outside sales agents (DSAs) to sell the bank's loans. It is extending to deposits and wealth products. A centralised sales vertical headed by a General Manager was set up in FY27. The subsidiary had sourced a RAM loan book of nearly ₹7,500 crore by May 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Before May 2026; sales vertical set up in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹7,500 crore is loans sourced through the subsidiary, not its revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a sourcing channel for existing products. Its share of income is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have already started selling our loan products through that subsidiary and we have sold a loan book or the RAM book of nearly 7,500 crores through that subsidiary."
+     }
+    ],
+    "watch": "Loans sourced through agents can carry weaker underwriting, and the channel's cost is not disclosed."
+   },
+   {
+    "name": "Analytics-driven lending leads (Data Lake / predictive AI)",
+    "kind": "technology",
+    "what": "The bank's Data Lake project uses machine-learning models to generate loan leads, which go to branches through the CRM. Sanctions from these leads grew from ₹18,034 crore in June 2026 to ₹21,567 crore in September 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Q3 FY 2024-25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹21,567 crore is the cumulative sanctioned limit, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These leads feed existing loan products. The incremental income is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "now the book is more than Rs. 21,000 crores on the analytics-led leads which are coming through the CRM platform."
+     }
+    ],
+    "watch": "It is unclear how much of this lending would have come anyway without the models."
+   },
+   {
+    "name": "Strategic partner for the mutual fund subsidiary",
+    "kind": "partnership",
+    "what": "The bank has hired a process advisor to find a domestic or international partner for its mutual fund arm. AUM was about ₹16,000–17,000 crore in July 2026. A listing is not planned until AUM grows.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated on the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The mutual fund subsidiary's net worth attributable to the bank is ₹80 crore (P1), tiny against ₹80,092 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we have already taken one of the consultants as for a process advisor and we want to have a partner over there,"
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, our mutual fund present AUM is somewhere around 16,000 – 17,000 crores."
+     }
+    ],
+    "watch": "No partner has been named and no deal has been signed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-08",
+    "kind": "partnership",
+    "with": "Two unnamed broking partners",
+    "what": "A 3-in-1 account combining a trading account, a savings account and a demat account",
+    "opens": "Broking-linked fee income without the bank running its own broking business",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We already have two tie-ups with our partners, where we are offering three service in one accounts, which is a trading account, a saving account and also the DMAT account."
+   },
+   {
+    "date": "2026-05-08",
+    "kind": "partnership",
+    "with": "National e-Governance Division (UMANG)",
+    "what": "UMANG government services integrated into the BOI Omni Neo app",
+    "opens": "Government services inside the bank's app, which may increase app usage",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The Bank integrated the UMANG App with its BOI OMNI NEO platform, creating one stop digital solution for a wide range of Central and State Government services."
+   },
+   {
+    "date": "2026-05-12",
+    "kind": "acquisition",
+    "with": "ASREC (India) Ltd",
+    "what": "Capital infusion raising the stake in the associate asset reconstruction company from 26.02% to 27.30%",
+    "opens": "A slightly larger share of an existing asset reconstruction associate",
+    "value_cr": 22.64,
+    "doc": "F051",
+    "quote": "Bank has infused capital of Rs.22.64 Crores in ASREC (India) Ltd (Associate of Bank of India), today."
+   },
+   {
+    "date": "2026-01-21",
+    "kind": "partnership",
+    "with": "Social Foundation Trust",
+    "what": "Implements the bank's CSR initiatives",
+    "opens": "Nothing commercial",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "The Bank has partnered with the Social Foundation Trust to oversee and implement the Bank’s CSR-related initiatives, both internal and external activities."
+   },
+   {
+    "date": "2026-10-23",
+    "kind": "partnership",
+    "with": "Partnership for Carbon Accounting Financials (PCAF)",
+    "what": "Signatory commitment to disclose financed emissions",
+    "opens": "ESG disclosure; nothing commercial",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "In FY 2026-27, Bank has become a signatory to Partnership for Carbon Accounting Financials (PCAF), committing to disclose its financed emissions according to PCAF standards."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RBI expected credit loss (ECL) provisioning starts on 1 April 2027. The bank has made no ECL provision yet and plans front-loading in Q3–Q4 FY27. The estimated capital impact has moved: 0.40% a year over five years (2% in total) on the January 2026 call, 0.5% a year over five years on the May 2026 call, and 0.5% a year over four years on the October 2026 call.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But the ballpark number on the impact on the CRAR side, somewhere around 0.5%, on an annual basis in the next 4 years."
+   },
+   {
+    "condition": "RBI raised the repo rate by 25 basis points in October 2026 and by a further 50 basis points in December 2026 (F091). About 66% of domestic loans are linked to the repo rate and reprice at once, while term deposits reprice with a lag.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, this increase in the repo rate will also, help the bank in improvement in the NIM by around 6 to 7 basis points."
+   },
+   {
+    "condition": "Savers are moving money out of current and savings (CASA) accounts into markets, so the bank is relying more on bulk deposits. The CASA ratio fell from 39.39% to 34.16% year on year.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "To meet that credit growth, we are taking some bulk deposits, because of which this CASA percentage is looking lower, which is at present 34%."
+   },
+   {
+    "condition": "The government's ECLGS 5.0 guarantee scheme lets the bank extend extra working capital to borrowers hit by the West Asia supply disruption.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So as far as that scheme is concerned, we have already sanctioned somewhere around 6,000 crores under the ECLGS scheme out of which 4,600 crores has already been disbursed"
+   },
+   {
+    "condition": "The West Asia crisis and higher crude prices are pushing up inflation, and El Niño has brought drought in some districts. Management says asset quality has not been hit so far.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Only thing is that the price has increased because of which inflation has increased."
+   }
+  ],
+  "summary": "Bank of India is a large public sector bank, and little about it is genuinely new. Most of its growth comes from the same retail, agriculture, MSME and corporate lending. The biggest change in the latest quarter is a one-time foreign currency funding push: $2.2 billion (more than ₹20,000 crore) of special-scheme FCNR deposits, lent on in the international book, plus a USD 1 billion EMTN programme. This added roughly 2–3% to advances but cut NIM by about 5 basis points. Gold loans are the fastest-growing existing product, at about ₹61,000 crore with roughly 52% annual growth and a yield of about 9%. At the stated yield they already earn roughly 7% of the ₹80,092 crore trailing sales, with very low losses. Smaller new efforts are too small or unquantified to move earnings in the next three years: a centralised supply-chain and TReDS branch (₹1,000 crore book, ₹1,500 crore target), first sanctions to data centres and GPUs, an agent-based sales subsidiary, analytics-sourced loans and a mutual fund partner search. The main industry forces are rising repo rates, which management says help NIM by 6–7 basis points; ECL provisioning, which costs about 0.5% of capital a year from FY28 with front-loading starting in Q3 FY27; and the continued shift away from low-cost CASA deposits. There is no order book; the nearest equivalent is a stated credit pipeline of about ₹86,000–87,000 crore. Still unproven: whether the FCNR-funded assets stay profitable once the window ends, and whether gold-loan growth holds if gold prices swing.",
+  "nothing_new_because": null
+ }
+}

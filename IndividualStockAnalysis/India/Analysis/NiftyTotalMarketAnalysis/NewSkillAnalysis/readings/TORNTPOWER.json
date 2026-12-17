@@ -1,0 +1,704 @@
+{
+ "symbol": "TORNTPOWER",
+ "stamp": "8336ca0ca56c167782ee7c77ef3d63c1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:37:23",
+ "usage": {
+  "input": 40793,
+  "output": 11104,
+  "seconds": 89
+ },
+ "cost_usd": 0.38525200000000004,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 31110.0,
+   "sales_prev_ttm_cr": 28737.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 9802.0,
+   "sales_growth_latest_quarter": 0.24454037582529198,
+   "opm_pct": 18.0,
+   "industry": "Integrated Power Utilities",
+   "broad_industry": "Power",
+   "market_value_rank": 174
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853898",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729386",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625000",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534406",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442357",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844704",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722279",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Torrent Power Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106437297",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting dated November 11, 2025.",
+    "doc_id": "106437329",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Media Release on Consolidated Financial Results for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106437398",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \"\"Torrent Power Ltd set to procure LNG from JERA Co., Inc.\" \".",
+    "doc_id": "106463117",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Torrent Power Limited with respect to recent news item captioned Torrent Power bets &#8377;1 lakh crore on energy, builds new B2C platforms: Jinal Mehta, vice-chairman and MD. The response from the Company is awaited.",
+    "doc_id": "106492911",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Torrent Power Limited with respect to recent news item captioned Torrent Power bets &#8377;1 lakh crore on energy, builds new B2C platforms: Jinal Mehta, vice-chairman and MD. The response from the Company is attached.",
+    "doc_id": "106493418",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Torrent Power Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528338",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Torrent Power Limited today announced financial results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106528384",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Acquisition — Acquisition of 100% of equity stake and convertible instruments of Nabha Power Limited",
+    "doc_id": "106536524",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"Torrent Power to Acquire Nabha Power Limited, Expanding Thermal Generation Footprint\".",
+    "doc_id": "106536556",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'regarding Machine Readable Form of Financial Results'.",
+    "doc_id": "106550671",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Acquisition — Acquisition of 100% Equity Shares of Onix-One Enersol Private Limited.",
+    "doc_id": "106562344",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Acquisition — Acquisition of 100% Equity Shares of Torrent Urja 47 Private Limited.",
+    "doc_id": "106572268",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Action(s) taken or orders passed — Demand order from the Office of the Additional Commissioner, Agra, Lucknow",
+    "doc_id": "106572785",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Sale or disposal — Sale of Equity Shares of Subsidiaries of the Company",
+    "doc_id": "106574729",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Sale or disposal — Sale of Equity Shares of UNM Foundation (Section 8 Company), Associate Company",
+    "doc_id": "106574876",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI Listing Regulations",
+    "doc_id": "106583449",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Torrent Power Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618858",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Torrent Power announces Q4 FY26 results\".",
+    "doc_id": "106618896",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Raising of funds by way of issuance of Non-Convertible Debentures upto &#8377; 10,000 Crore in one or more tranches by way of Private Placement.",
+    "doc_id": "106618957",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Re-appointment of Radhika Haribhakti and Ketan Dalal as Non-Executive Independent Directors for a second and final term of 5 consecutive years.",
+    "doc_id": "106618976",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Updates on acquisition.",
+    "doc_id": "106674796",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106695264",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Torrent Power Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722214",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Media Release on Unaudited Consolidated Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106722275",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Acquisition — Intimation for incorporation of a New Step-Down Subsidiaries",
+    "doc_id": "106750026",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 20, 2026.",
+    "doc_id": "106751297",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation — Resignation of Saurabh Mashruwala as Chief Financial Officer and Whole Time Key Managerial Personnel of the Company w.e.f. August 20, 2026.",
+    "doc_id": "106751314",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Vikas Poddar as Chief Financial Officer and Whole Time Key Managerial Personnel and Senior Management Personnel of the company w.e.f. August 21, 2026.",
+    "doc_id": "106751315",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106751444",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106751447",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 08, 2026, titled \"Torrent Green Energy commissions landmark 322 MWp decentralized solar projects in Maharashtra under MSKVY PM-KUSUM scheme\".",
+    "doc_id": "106774199",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Update on Letter of Award Long Term Power Purchase Arrangement for 300 MW Wind Power Project received on July 14, 2022",
+    "doc_id": "106810203",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Torrent Power Limited has submitted to the Exchange, the Statement of Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106844597",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Torrent Power announces Q2 FY27 results\".",
+    "doc_id": "106844666",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of SEBI LODR",
+    "doc_id": "106851176",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Acquisition — Intimation for incorporation of a New Step-Down Subsidiary.",
+    "doc_id": "106869797",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Acquisition — Acquisition of 100% Equity Shares of Torrent Urja 42 Private Limited",
+    "doc_id": "106870849",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Acquisition — incorporation of a New Step-Down Subsidiary.",
+    "doc_id": "106871676",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Agreements — execution of Joint Venture Agreement between the Company, Panipat Green Hydrogen Private Limited and L&T Energy Green Tech Limited",
+    "doc_id": "106881346",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \"L&T Energy GreenTech and Torrent Power Partner to Develop Green Hydrogen Projects\".",
+    "doc_id": "106881351",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Torrent Power is an integrated power utility. It generates electricity from gas, coal, wind, solar and hybrid plants, transmits it, and distributes it to customers as a licensee in Ahmedabad/Gandhinagar, Surat, Dahej SEZ, Dholera SIR and Dadra & Nagar Haveli and Daman & Diu, and as a franchisee in Agra, Bhiwandi and Shil-Mumbra-Kalwa. In FY26, segmental revenue of ₹33,591 crore (including ₹4,625 crore of inter-segment revenue) split into Transmission & Distribution ₹24,764 crore (74%), Generation ₹7,585 crore (22%) and Renewables ₹1,241 crore (4%). Segmental EBITDA of ₹6,125 crore split 62% / 22% / 16% across the same segments. Operational capacity at 30 September 2026 was about 6.8 GWp: 2,730 MW gas, 1,762 MW coal, 1,137 MWp solar, 921 MW wind and 254 MWp hybrid.",
+  "new": [
+   {
+    "name": "Nabha Power acquisition (1,400 MW coal plant, Punjab)",
+    "kind": "acquisition",
+    "what": "Torrent bought 100% of Nabha Power Limited from L&T Power Development for ₹3,632.35 crore after closing adjustments, at a stated enterprise value of ₹6,889 crore. The deal completed on 25 June 2026. Nabha runs a 2x700 MW supercritical coal plant with a 25-year PPA with PSPCL. The purchase more than quadrupled Torrent's coal capacity, from the 362 MW Amgen plant to 1,762 MW. Its FY25 turnover of ₹4,421.54 crore is about 14% of Torrent's last-four-quarter sales.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Agreement signed 16 February 2026; CCI approval 7 April 2026; completed and consolidated from 25 June 2026",
+    "numbers": {
+     "revenue_cr": 4421.54,
+     "revenue_period": "FY25 (Nabha standalone turnover)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3632.35,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The capex figure is the equity consideration paid. The stated enterprise value is ₹6,889 crore. The documents do not split Torrent's Q2 FY27 revenue growth of 24% between Nabha and the existing business.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Nabha's FY25 turnover of ₹4,421.54 crore against Torrent's last-four-quarter sales of ₹31,110 crore is about 14%. Consolidated quarterly revenue growth jumped from 3% in Q1 FY27 to 24% in Q2 FY27, the first full quarter after the acquisition.",
+    "earnings_effect": "Not stated directly. In Q2 FY27, finance cost rose to ₹439 crore from ₹216 crore and PAT rose 13% to ₹838 crore. The documents do not attribute either change to Nabha.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "Punjab. The turnover of NPL for FY 25 was INR 4421.54"
+     },
+     {
+      "doc": "F022",
+      "quote": "NPL from L&T Power Development Limited (“L&T”) at a total consideration of ₹ 3632.35 Crore"
+     },
+     {
+      "doc": "F022",
+      "quote": "Consequently, NPL became a wholly owned subsidiary of the Company effective today."
+     }
+    ],
+    "watch": "The deal was debt-funded growth in coal, and interest costs have doubled while H1 FY27 PAT is flat at ₹1,500 crore against ₹1,483 crore."
+   },
+   {
+    "name": "3 GW pumped storage hydro project, Raigad, Maharashtra",
+    "kind": "business_line",
+    "what": "Torrent is building a 3,000 MW pumped storage hydro project at an estimated cost of about ₹14,000 crore. It has signed an Energy Storage Facility Agreement with MSEDCL for 2,000 MW / 16,000 MWh for 40 years, with stated annual revenue of ₹1,680 crore. It has also received a SECI Letter of Award for 300 MW / 2,400 MWh, with stated annual revenue of ₹329 crore. Civil, hydro-mechanical and electrical contracts are signed and environment and forest clearance is received. The company targets about 8.4 GW of pumped storage in Maharashtra and Uttar Pradesh in total.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under development; the MSEDCL agreement is shown in the Q1 FY27 presentation and the SECI award is new in the Q2 FY27 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2009,
+     "capex_cr": 14000,
+     "target": "Total Planned Capacity: 8.4 GW (including 3 GW under construction)",
+     "market": null
+    },
+    "numbers_note": "The order value is the sum of the stated annual revenues (₹1,680 crore MSEDCL plus ₹329 crore SECI). It is not a total contract value. The SCOD for the MSEDCL tie-up moved from Oct'28 in the Q1 presentation to Mar'30 in the Q2 presentation.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At full run-rate, ₹2,009 crore of stated annual revenue is about 6.5% of ₹31,110 crore sales. However, with SCOD now March 2030, little of it falls within about three years.",
+    "earnings_effect": "Not stated. This is an investment phase with about ₹14,000 crore of project cost to be spent before any revenue.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "2,000 MW / 16,000 MWh for 40 years with MSEDCL"
+     },
+     {
+      "doc": "P1",
+      "quote": "Project Cost: ~14,000 Crore"
+     },
+     {
+      "doc": "P2",
+      "quote": "SCOD: Oct’28"
+     }
+    ],
+    "watch": "The MSEDCL commissioning date has already slipped by about 17 months, from Oct'28 to Mar'30, and the SECI portion has an award but no PPA yet."
+   },
+   {
+    "name": "Anuppur 1,600 MW ultra-supercritical coal plant (Madhya Pradesh)",
+    "kind": "capacity",
+    "what": "Torrent is building a 2x800 MW ultra-supercritical coal plant on a DBFOO basis at a project cost of ₹23,000 crore. It has a 25-year PPA with MPPMCL at ₹5.829/kWh, discovered through competitive bidding, and coal arranged by MPPMCL under the SHAKTI policy. Boiler-turbine-generator and balance-of-plant contracts are signed, most of the land is in place, and environment clearance is received.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under development; SCOD is 66 months (Unit 1) and 72 months (Unit 2) from PPA execution, a date the documents do not give",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 23000,
+     "target": "Unit 1: 66 months & Unit 2: 72 Months from PPA Execution",
+     "market": null
+    },
+    "numbers_note": "The documents give a tariff and project cost but no revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state the tariff (₹5.829/kWh) and capacity (1,600 MW) but give no revenue figure or PPA execution date. A 66-month build likely puts it beyond three years, but the documents do not confirm this.",
+    "earnings_effect": "Not stated. It is a heavy investment of ₹23,000 crore during construction.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "MPPMCL5-25 years at ₹5.829/kWh"
+     },
+     {
+      "doc": "P1",
+      "quote": "₹23,000 Crore"
+     },
+     {
+      "doc": "P2",
+      "quote": "Boiler, Turbine, Generator: Awarded"
+     }
+    ],
+    "watch": "This is a large coal build on borrowed money with a long construction period and a fixed bid tariff."
+   },
+   {
+    "name": "Renewable expansion to ~6.59 GWp, including hybrid, merchant and C&I solar",
+    "kind": "capacity",
+    "what": "Torrent targets a renewable portfolio of about 6.59 GWp, with about 4.5 GWp under installation at an expected project cost of about ₹30,638 crore. The pipeline covers wind, hybrid (including FDRE for its own discom), merchant and commercial & industrial (C&I) projects. In September 2026 it commissioned 322 MWp of decentralised solar under Maharashtra's MSKVY scheme, and C&I solar commissioned rose to about 188 MWp from about 74 MWp a quarter earlier. A 300 MW SECI wind PPA was terminated and moved to merchant.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing; the pipeline grew between the Q1 and Q2 FY27 presentations (target raised from ~6.25 GWp to ~6.59 GWp)",
+    "numbers": {
+     "revenue_cr": 1241,
+     "revenue_period": "FY26 (Renewables segment)",
+     "share_of_sales_pct": 4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30638,
+     "target": "Target to Increase Renewable Portfolio to ~6.59 GWp",
+     "market": null
+    },
+    "numbers_note": "Segment revenue and share are from FY26 segmental data, which includes inter-segment revenue. The capex figure is the total expected project cost of the pipeline.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Renewables earned ₹1,241 crore (4%) from roughly 2.3 GWp operational. The roughly 4.5 GWp pipeline would about triple capacity, implying perhaps ₹3,500-4,000 crore. That is about 10-12% of today's sales, but less against a larger future sales base. This is a capacity-based inference; the documents give no revenue target.",
+    "earnings_effect": "Higher margin than the group: FY26 Renewables EBITDA of ₹1,012 crore on ₹1,241 crore revenue, against group EBITDA of ₹6,125 crore on ₹33,591 crore.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "#5: Target to Increase Renewable Portfolio to ~6.59 GWp"
+     },
+     {
+      "doc": "F032",
+      "quote": "Torrent Green Energy commissions landmark 322 MWp decentralized solar projects in Maharashtra under MSKVY PM-KUSUM scheme"
+     },
+     {
+      "doc": "P1",
+      "quote": "300 MW Wind project tied up with SECI converted and included in Merchant since PPA terminated on 05.10.2026."
+     }
+    ],
+    "watch": "Transmission and connectivity delays have already killed one SECI PPA, and merchant capacity carries price risk."
+   },
+   {
+    "name": "Green hydrogen / green ammonia JV with L&T Energy GreenTech",
+    "kind": "partnership",
+    "what": "On 8 December 2026 Torrent signed a collaboration agreement and a joint venture agreement with L&T Energy Green Tech. The JV, Panipat Green Hydrogen Private Limited (Torrent 49%, L&T 51%), will develop green hydrogen and green ammonia projects and associated hybrid renewable plants, starting with a 10 KTPA green hydrogen project. Torrent previously had only a 72 TPA pilot for blending hydrogen into city gas.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "8 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment or revenue figure is stated. At 49%, the JV would likely be equity-accounted rather than consolidated into sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Torrent holds a minority 49% stake and no revenue, capex or offtake figures are given. The visible project is 10 KTPA.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "hold 49% of the Equity shares of PGHPL and the remaining 51% Equity Shares of PGHPL"
+     },
+     {
+      "doc": "F040",
+      "quote": "(“PGHPL”) to develop Green Hydrogen and Green Ammonia projects and associated hybrid"
+     }
+    ],
+    "watch": "Green hydrogen economics and offtake are unproven, and no capital commitment is disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Energy Storage Facility Agreement for 2,000 MW / 16,000 MWh pumped storage for 40 years. The ₹1,680 crore is stated annual revenue, not a total contract value.",
+    "customer": "MSEDCL",
+    "value_cr": 1680,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "2,000 MW / 16,000 MWh for 40 years with MSEDCL"
+   },
+   {
+    "date": null,
+    "what": "Letter of Award for 300 MW / 2,400 MWh pumped storage for 40 years, PPA pending. The ₹329 crore is stated annual revenue.",
+    "customer": "SECI",
+    "value_cr": 329,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "300 MW/ 2400 MWh for 40 years with SECI"
+   },
+   {
+    "date": null,
+    "what": "25-year PPA for the 1,600 MW Anuppur coal plant at ₹5.829/kWh. Total contract value not stated.",
+    "customer": "MPPMCL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "MPPMCL5-25 years at ₹5.829/kWh"
+   },
+   {
+    "date": null,
+    "what": "New wind Letters of Award shown in the Q2 FY27 presentation: SECI XX 150 MW (project cost ₹1,250 crore), MPPMCL 250 MW (₹2,400 crore) and SJVN 100 MW (₹850 crore). Order values are not stated.",
+    "customer": "SECI, MPPMCL, Satluj Jal Vidyut Nigam",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Received LOA"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-16",
+    "kind": "acquisition",
+    "with": "L&T Power Development Limited",
+    "what": "Acquisition of 100% of Nabha Power Limited (2x700 MW coal plant), completed 25 June 2026",
+    "opens": "Adds 1,400 MW of contracted coal generation in Punjab, with FY25 turnover of ₹4,421.54 crore",
+    "value_cr": 3632.35,
+    "doc": "F022",
+    "quote": "NPL from L&T Power Development Limited (“L&T”) at a total consideration of ₹ 3632.35 Crore"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "joint_venture",
+    "with": "L&T Energy Green Tech Limited",
+    "what": "49:51 joint venture in Panipat Green Hydrogen Private Limited",
+    "opens": "Green hydrogen and green ammonia projects with associated hybrid renewable plants",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "hold 49% of the Equity shares of PGHPL and the remaining 51% Equity Shares of PGHPL"
+   },
+   {
+    "date": "2025-12-08",
+    "kind": "partnership",
+    "with": "JERA Co., Inc.",
+    "what": "Long-term LNG sale and purchase agreement for up to 0.27 MMTPA over 10 years from 2027",
+    "opens": "Long-term LNG supply for its gas-based plants",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "across the LNG value chain for supply of up to 0.27 MMTPA of LNG for a period of 10 years"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Delays in transmission connectivity and GNA operationalisation led Torrent to terminate a 300 MW SECI wind PPA and move the project to merchant sale",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F033",
+    "quote": "The Project was materially impacted by Force Majeure events and delays in the readiness of"
+   },
+   {
+    "condition": "Coal for the new Anuppur plant is arranged by the state buyer under the government's SHAKTI coal-allocation policy",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Arranged by MPPMCL5 under the SHAKTI Policy"
+   }
+  ],
+  "summary": "The four call transcript filings are only cover letters with web links, so this picture rests on the Q1 and Q2 FY27 presentations and the year's exchange filings. The largest new item is already in the numbers: the Nabha Power acquisition (1,400 MW coal, FY25 turnover ₹4,421.54 crore), consolidated from 25 June 2026. It is worth roughly 14% of last-four-quarter sales of ₹31,110 crore, and Q2 FY27 revenue growth jumped to 24% from 3% in Q1. Beyond that, Torrent is building a 3 GW pumped storage project (about ₹14,000 crore) with ₹2,009 crore of stated annual revenue at full run-rate, about 6.5% of sales. Its MSEDCL commissioning date has slipped from Oct'28 to Mar'30, so little of that lands within three years. It is also building the ₹23,000 crore Anuppur 1,600 MW coal plant, and a roughly 4.5 GWp renewable pipeline (about ₹30,638 crore) that could take renewables from 4% toward 5-10% of sales at higher-than-group margins. Most recently it entered green hydrogen through a 49% JV with L&T, which is too early and too small to size. Earnings have not yet kept pace: H1 FY27 PAT was flat at ₹1,500 crore while finance cost roughly doubled. Execution, project delays and a capex programme of over ₹65,000 crore across these projects are the main unproven elements.",
+  "nothing_new_because": null
+ }
+}

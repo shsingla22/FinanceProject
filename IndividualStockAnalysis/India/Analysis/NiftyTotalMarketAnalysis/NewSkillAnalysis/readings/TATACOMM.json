@@ -1,0 +1,1012 @@
+{
+ "symbol": "TATACOMM",
+ "stamp": "92a5b19b50546318c528db15fe2f8b81",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:46",
+ "usage": {
+  "input": 33321,
+  "output": 10222,
+  "seconds": 78
+ },
+ "cost_usd": 0.337724,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 26014.0,
+   "sales_prev_ttm_cr": 23848.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6688.0,
+   "sales_growth_latest_quarter": 0.09639344262295091,
+   "opm_pct": 21.0,
+   "industry": "Telecom - Cellular & Fixed line services",
+   "broad_industry": "Telecom - Services",
+   "market_value_rank": 213
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825058",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713592",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106602665",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509340",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818529",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706481",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — Intimation regarding issuance, allotment and listing of Commercial Paper amountingto &#8377;200 crore",
+    "doc_id": "106453326",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Acquisition — Acquisition of majority stake in Commotion, Inc.",
+    "doc_id": "106458780",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — ESG rating.",
+    "doc_id": "106465062",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Intimation regarding issuance, allotment and listing of Commercial Paper amounting to Rs. 600 crore",
+    "doc_id": "106479084",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — Dissolution of a wholly owned indirect subsidiary",
+    "doc_id": "106498154",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106499171",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — selection of Managing Director & Chief Executive Officer (Designate)",
+    "doc_id": "106503380",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Tata Communications Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503392",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Scheme of Arrangement — Composite scheme of arrangement among wholly-owned subsidiaries of the Company.",
+    "doc_id": "106505312",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Tata Communications Launches AI-Ready Suite to Empower Enterprises\".",
+    "doc_id": "106513106",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Management — change in Key Managerial Personnel - Resignation of Chief Financial Officer",
+    "doc_id": "106517674",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — change in key managerial personnel - Appointment of Chief Financial Officer.",
+    "doc_id": "106528926",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"Tata Communications Unveils Bold, New Corporate Brand Identity: Together, limitless \".",
+    "doc_id": "106536355",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Tata Communications, RailTel collaborate to Strengthen India s Digital Infrastructure Backbone for AI\".",
+    "doc_id": "106542148",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Change in Management — change in senior management",
+    "doc_id": "106542230",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106542549",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Other Restructuring — Dissolution of a wholly owned indirect subsidiary.",
+    "doc_id": "106545723",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Other Restructuring — update on dissolution of a wholly owned indirect subsidiary.",
+    "doc_id": "106546538",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Grant of stock options under Tata Communications Limited - Stock Unit Plan 2023",
+    "doc_id": "106546807",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Incorporation of a Joint Venture Company.",
+    "doc_id": "106560602",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled - Tata Communications Unveils Self-Healing Network, Marks New Frontier in Global Data Centre Connectivity.",
+    "doc_id": "106564991",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Intimation regarding issuance, allotment and listing of Commercial Paper amounting to Rs 750 crore",
+    "doc_id": "106571579",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Tata Communications Maintains a Leader Position for 13th Straight Year in Gartner® Magic Quadrant \".",
+    "doc_id": "106575346",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Retirement — Retirement of Mr. A. S. Lakshminarayanan, Managing Director and Chief Executive Officer",
+    "doc_id": "106588553",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106590292",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Tata Communications Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106596942",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Change in Management — change in Senior Management Personnel - 1. Appointment of Mr. Vivek Manglik as Executive Vice President (Interaction Fabric) wef May 4, 2026. 2. Retirement of Mr. Mukul Kumar as Head ESG wef April 30, 2026.",
+    "doc_id": "106596986",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Intimation regarding issuance, allotment and listing of Commercial Paper amounting to Rs. 750 crore",
+    "doc_id": "106601249",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — Signing of Share Purchase Agreement with Clean Max Enviro Energy Solutions Limited",
+    "doc_id": "106615682",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr Ganapathi S. Lakshminarayanan as Managing Director & CEO of the company w.e.f. May 20, 2026.",
+    "doc_id": "106630962",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — the Incorporation of a Wholly Owned Step - down subsidiary of the Company",
+    "doc_id": "106637543",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106639268",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — the date of 40th Annual General Meeting.",
+    "doc_id": "106641897",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — date of payment for final dividend on equity shares for the financial year 2025-26.",
+    "doc_id": "106641939",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Global Enterprises Face AI Scaling Crisis: 77% View AI as Board-Level Priority, Yet Two-Thirds Rely on Legacy Infrastructure\".",
+    "doc_id": "106654596",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — fire incident at a company which has leased our premises",
+    "doc_id": "106655940",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'BRSR Report for FY 2025-26'.",
+    "doc_id": "106664469",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — and listing of Commercial Paper amounting to Rs. 400 crore",
+    "doc_id": "106664832",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — the update regarding Fire Incident",
+    "doc_id": "106675567",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"Tata Communications Strengthens India Singapore Digital Corridor with AI-Ready Connectivity Investments.\"",
+    "doc_id": "106680738",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106680908",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106682026",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106682102",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106698257",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Tata Communications Limited has submitted to the Exchange, the unaudited standalone and consolidated financial results for the period ended June 30, 2026.",
+    "doc_id": "106706313",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Management — the change in Senior Management Personnel",
+    "doc_id": "106707948",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Intimation regarding issuance, allotment and listing of Commercial Paper amounting to Rs. 750 crore",
+    "doc_id": "106709808",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Tata Communications, Tata Tele Business Services Join Forces to Bring Unified AI Infrastructure to India s SMB Economy\".",
+    "doc_id": "106713186",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Grant of stock options under Tata Communications Limited - Stock Unit Plan 2023 .",
+    "doc_id": "106713773",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Intimation regarding issuance, allotment and listing of Commercial Paper amounting to Rs. 250 crore",
+    "doc_id": "106749617",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Intimation regarding issuance, allotment and listing of Commercial Paper amounting to Rs. 300 crore",
+    "doc_id": "106754225",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \"Tata Communications, Tata Motors Passenger Vehicles join forces to accelerate Software-Defined Vehicle Deployment in India Introduces in-built 5G cellular connectivity in the Sierra.ev\".",
+    "doc_id": "106755305",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — dissolution of a wholly owned indirect subsidiary.",
+    "doc_id": "106774756",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — intimation regarding issuance, allotment and listing of Commercial Paper amounting to Rs. 400 crore",
+    "doc_id": "106780922",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Intimation Under Regulation 30 Of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on Material Litigation",
+    "doc_id": "106780956",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106794364",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — the update on material litigation",
+    "doc_id": "106795797",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — intimation regarding issuance, allotment and listing of Commercial Paper amounting to Rs. 550 crore",
+    "doc_id": "106799858",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"Air India Elevates International Travel Experience with Tata Communications-Powered EasyRoam Travel SIM\".",
+    "doc_id": "106810759",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106811026",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Tata Communications Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106818507",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Other Restructuring — other internal restructuring",
+    "doc_id": "106818522",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — update on material litigation",
+    "doc_id": "106823506",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Intimation regarding issuance, allotment and listing of Commercial Paper amounting to Rs.300 crore",
+    "doc_id": "106826103",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — grant of stock options under Tata Communications Limited - Stock Unit Plan 2023",
+    "doc_id": "106826409",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Press Release - Tata Communications to Build India s AI Super Highway\".",
+    "doc_id": "106828337",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Other Restructuring — update on intra-group restructuring",
+    "doc_id": "106838427",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "News Verification — The Exchange has sought clarification from Tata Communications Limited with respect to recent news item captioned KKR, Singtel and Tata Communications put data centre company STT GDC India up for sale at over $5.5 billion. The response from the Company is awaited.",
+    "doc_id": "106840077",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "News Verification — The Exchange has sought clarification from Tata Communications Limited with respect to recent news item captioned KKR, Singtel and Tata Communications put data centre company STT GDC India up for sale at over $5.5 billion. The response from the Company is attached.",
+    "doc_id": "106840528",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Tata Communications Receives Frost & Sullivan s 2026 Indian Communications Services Provider for Large Enterprises Company of the Year Recognition.\".",
+    "doc_id": "106859806",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — dissolution of a wholly owned indirect subsidiary.",
+    "doc_id": "106878754",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Communications sells network, cloud, cybersecurity, communications-platform (interaction) and related digital services to large enterprises worldwide. It is organised into Network, Infra, Interaction and Services 'towers' plus a digital portfolio. The Q2FY27 presentation says it serves 300 of the Fortune 500 and 380 of the ET 500, and carries 70% of India's live financial-services data traffic. None of the documents gives each segment's share of sales. Consolidated sales were ₹26,014 crore over the four quarters to September 2026, against ₹23,848 crore a year earlier. The latest quarter was ₹6,688 crore, up 9.6% year on year, at a 21% operating margin.",
+  "new": [
+   {
+    "name": "Commotion acquisition: enterprise AI agents and voice AI",
+    "kind": "acquisition",
+    "what": "In December 2025 a Netherlands subsidiary agreed to buy 51% of Commotion, Inc., a US company with an Indian subsidiary whose software orchestrates real-time customer interactions. Management now presents Commotion as the 'enterprise brain' of its AI stack: it builds a context graph so that AI agents act on a company's own data. The Q2FY27 deck cites two live customers. One is an FMCG field force with 700+ agents live. The other is an insurer running its contact centre on AI workers, at 600K+ voice AI minutes a month. This moves the company from carrying traffic into selling AI-driven business outcomes.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Stock Purchase Agreement disclosed 2025-12-02",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The acquisition price and Commotion's revenue are not in the excerpts provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target is stated for Commotion or the AI agent offering. Only usage metrics are given (700+ agents; 600K+ voice AI minutes a month), and these cannot be set against ₹26,014 crore of sales.",
+    "earnings_effect": "Not stated for Commotion itself. It sits inside the digital portfolio, which management describes as loss-making but 'on the path to breakeven'.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "Tata Communications (Netherlands) B.V. (‘TCNL’), a wholly-owned subsidiary of Tata Communications Limited, has entered into a Stock Purchase Agreement and ancillary Transaction Documents with Commotion, Inc."
+     },
+     {
+      "doc": "P1",
+      "quote": "Through Commotion, we build an enterprise-wide context graph that connects data, workflows and business knowledge, so AI agents deliver real business outcomes rather than generic answers."
+     },
+     {
+      "doc": "P1",
+      "quote": "A leading insurer serving 37 million customers runs its contact centre on AI workers across sales, claims, and service— with a single contract and a unified SLA."
+     }
+    ],
+    "watch": "Only two unnamed customer showcases are disclosed, with no revenue, so it is unproven whether AI agents become a material, profitable line."
+   },
+   {
+    "name": "Sovereign AI / GPU infrastructure in India",
+    "kind": "business_line",
+    "what": "Management says it has invested in GPU infrastructure in India. The aim is to let enterprises run AI on hardware that keeps their data in-country and compliant with local data residency rules. This forms the hardware layer of the 'Unified AI Stack' shown in the Q2FY27 presentation. Renting AI compute is a business the documents had not previously described.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Presented in the Q2FY27 deck (October 2026); start date not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment amount or GPU capacity is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capex, capacity, revenue or customer count for the GPU business.",
+    "earnings_effect": "Not stated. GPU infrastructure is an investment-phase activity whose returns are not disclosed.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "We've invested in GPU infrastructure in India, so enterprises get secure, sovereign AI."
+     },
+     {
+      "doc": "P1",
+      "quote": "Enterprise data resides inside the organization: protected, auditable and compliant with local data residency rules."
+     }
+    ],
+    "watch": "The scale and utilisation of the GPU investment are undisclosed, so it could tie up capital without matching revenue."
+   },
+   {
+    "name": "AI-ready network suite (IZO+ Multi Cloud Network, Edge Distribution Platform, ThreadSpan)",
+    "kind": "product",
+    "what": "In January 2026 the company launched three offerings built on its existing network, cloud and security fabric. They are meant to help enterprises connect, protect and control AI workloads across multiple clouds and the edge. These products extend the core network business towards AI traffic rather than opening a new market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2026-01-30 press release",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for the suite.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "The suite comprises three independent, complementary offerings — Tata Communications IZO+TM Multi Cloud Network, Tata Communications Edge Distribution Platform, and ThreadSpan TM — built on the company’s digital fabric of solutions, that brings together network, cloud, cybersecurity and other offerings."
+     }
+    ],
+    "watch": "It may simply repackage existing network services, and so add little incremental sales."
+   },
+   {
+    "name": "India–Singapore subsea capacity and 'AI Super Highway'",
+    "kind": "capacity",
+    "what": "In June 2026 the company announced investments in subsea fibre capacity linking Mumbai and Chennai to Singapore. These include integrating a new Mumbai–Singapore cable system and joining a consortium for another cable. In October 2026 it announced it will build 'India's AI Super Highway'; the excerpt gives the title only. Both expand the global network to carry AI-driven data traffic.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "2026-06-30 (subsea); 2026-10-26 (AI Super Highway)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Investment amounts are referred to annexures that are not included in the excerpts.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex, capacity or revenue figure is given in the excerpts.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "today announced strategic investments in subsea cable infrastructure via acquisition of significant fiber capacity, to strengthen its connectivity solutions between the emerging AI hubs of Mumbai and Chennai in India and Singapore, Asia’s leading cloud and AI ecosystem."
+     },
+     {
+      "doc": "F066",
+      "quote": "Press Release - Tata Communications to Build India’s AI Super Highway"
+     }
+    ],
+    "watch": "The cost and the timing of the capacity coming into use are not disclosed, so the return on this capex is unknown."
+   },
+   {
+    "name": "Connected-vehicle 5G platform (MOVE) for Tata Motors' Sierra.ev",
+    "kind": "customer_class",
+    "what": "The MOVE Connected Vehicle Platform is being integrated into Tata Motors Passenger Vehicles' new software-defined-vehicle platform. It provides in-built 5G connectivity in the Sierra.ev. This brings the company's IoT connectivity into factory-fitted passenger cars in India.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "2026-08-25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract value or vehicle volume is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F052",
+      "quote": "Tata Communications MOVE™ Connected Vehicle Platform will be integrated with the car’s new SDV platform – N.IO – to provide seamless connectivity and digital first in-vehicle experiences to its customers."
+     }
+    ],
+    "watch": "Revenue depends on sales of a single new EV model and is likely small against group sales."
+   },
+   {
+    "name": "SMB AI infrastructure with Tata Tele Business Services",
+    "kind": "customer_class",
+    "what": "In July 2026 the company announced a tie-up with Tata Tele Business Services to bring unified AI infrastructure to Indian small and medium businesses. This is a customer class beyond its large-enterprise base. Only the title of the release is available.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "2026-07-28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "Press Release - Tata Communications, Tata Tele Business Services Join Forces to Bring Unified AI Infrastructure to India’s SMB Economy"
+     }
+    ],
+    "watch": "Nothing beyond the announcement is disclosed."
+   },
+   {
+    "name": "Turkey digital solutions subsidiary",
+    "kind": "geography",
+    "what": "In May 2026 the company incorporated a wholly owned step-down subsidiary in Istanbul named TComm Turkey Digital Solutions LLC. The filing does not state its planned business or scale.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "2026-05-22",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "has incorporated a wholly owned step - down subsidiary viz., “TComm Turkey Dijital Çözümler Limited Şirketi” (“TComm Turkey Digital Solutions LLC”)."
+     }
+    ],
+    "watch": "The purpose and scale of the Turkey entity are undisclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-25",
+    "what": "In-built 5G connectivity via the MOVE platform in Tata Motors' Sierra.ev",
+    "customer": "Tata Motors Passenger Vehicles",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "Tata Communications MOVE™ Connected Vehicle Platform will be integrated with the car’s new SDV platform – N.IO – to provide seamless connectivity and digital first in-vehicle experiences to its customers."
+   },
+   {
+    "date": "2026-10-08",
+    "what": "EasyRoam travel SIM offered to Air India's international travellers",
+    "customer": "Air India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F059",
+    "quote": "Press Release - Air India Elevates International Travel Experience with Tata Communications-Powered EasyRoam Travel SIM."
+   },
+   {
+    "date": null,
+    "what": "AI contact centre run on AI workers across sales, claims and service",
+    "customer": "An unnamed leading insurer",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "A leading insurer serving 37 million customers runs its contact centre on AI workers across sales, claims, and service— with a single contract and a unified SLA."
+   },
+   {
+    "date": null,
+    "what": "AI-generated daily voice briefs for a field sales force",
+    "customer": "An unnamed large FMCG company",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "A large FMCG‘s field force covering 4M+ outlets, start each day with a personalized, AI-generated brief — delivered as a voice call in local language."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-02",
+    "kind": "acquisition",
+    "with": "Commotion, Inc. (USA)",
+    "what": "Acquisition of a 51% stake on a fully diluted basis",
+    "opens": "Enterprise AI agent and interaction-orchestration software",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "These offerings enable organizations to orchestrate intelligent, real-time interactions and streamline engagement across digital touchpoints."
+   },
+   {
+    "date": "2026-02-23",
+    "kind": "partnership",
+    "with": "RailTel Corporation of India",
+    "what": "Strategic association to advance next-generation digital infrastructure",
+    "opens": "Access to RailTel's 63,000 route-km domestic fibre network and its government and public-sector clients",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "Through this association, RailTel’s deep national reach will combine with Tata Communications’ digital fabric - of global networks, cloud, and omnichannel communication platforms and cybersecurity to address today’s growing challenges."
+   },
+   {
+    "date": "2026-07-28",
+    "kind": "partnership",
+    "with": "Tata Tele Business Services",
+    "what": "Joint offering of unified AI infrastructure",
+    "opens": "India's SMB customer segment",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "Press Release - Tata Communications, Tata Tele Business Services Join Forces to Bring Unified AI Infrastructure to India’s SMB Economy"
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "technology_tie_up",
+    "with": "Tata Motors Passenger Vehicles",
+    "what": "MOVE connected-vehicle platform integrated into the N.IO software-defined-vehicle platform",
+    "opens": "Factory-fitted 5G connectivity in passenger cars",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "Tata Communications MOVE™ Connected Vehicle Platform will be integrated with the car’s new SDV platform – N.IO – to provide seamless connectivity and digital first in-vehicle experiences to its customers."
+   },
+   {
+    "date": "2026-05-09",
+    "kind": "acquisition",
+    "with": "Clean Max Enviro Energy Solutions Limited (SPV Clean Max Yuhdul Private Limited)",
+    "what": "Purchase of a 26% stake in the SPV",
+    "opens": "The excerpt does not state the purpose",
+    "value_cr": 0.0026,
+    "doc": "F029",
+    "quote": "to acquire 2,600 equity shares representing 26% stake in the SPV for an aggregate consideration of ₹26,000/-."
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "partnership",
+    "with": "Subsea cable consortium (members not named in the excerpt)",
+    "what": "Investment as a consortium member in a new subsea cable, alongside integrating a Mumbai–Singapore system",
+    "opens": "More India–Singapore capacity for AI and cloud traffic",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "today announced strategic investments in subsea cable infrastructure via acquisition of significant fiber capacity, to strengthen its connectivity solutions between the emerging AI hubs of Mumbai and Chennai in India and Singapore, Asia’s leading cloud and AI ecosystem."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Enterprises are moving AI from pilots into core operations and need new infrastructure for it.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F010",
+    "quote": "As AI moves from pilot projects to the core of business decision-making, enterprises are discovering a hard truth: yesterday’s infrastructure was never built for today’s AI ambitions."
+   },
+   {
+    "condition": "The company's own survey finds AI is a board-level priority while most enterprises still run on legacy infrastructure.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F035",
+    "quote": "Global Enterprises Face AI Scaling Crisis: 77% View AI as Board-Level Priority, Yet Two-Thirds Rely on Legacy Infrastructure"
+   },
+   {
+    "condition": "Data residency rules push enterprises towards in-country, sovereign AI infrastructure.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Enterprise data resides inside the organization: protected, auditable and compliant with local data residency rules."
+   }
+  ],
+  "summary": "What is new is a push into enterprise AI. It has three main parts: the 51% acquisition of Commotion, which gives the company AI-agent and voice-AI software; GPU infrastructure in India sold as sovereign AI; and AI-oriented network products and subsea capacity. Smaller additions are a connected-car 5G deal with Tata Motors, an SMB AI tie-up with Tata Tele Business Services, a RailTel fibre partnership and a new Turkey subsidiary. None of these has a disclosed revenue, order value or capex figure. The only traction shown is two unnamed AI customer showcases (700+ agents live; 600K+ voice AI minutes a month), so none can yet be sized against ₹26,014 crore of annual sales. On earnings, the Q2FY27 deck says the loss-making digital portfolio is 'on the path to breakeven'. Its margin figures (−9.7%, −6.9% and −3.6%, with losses of ₹886 crore and ₹107 crore) are garbled in the extracted text, so they cannot be reliably matched to periods; read loosely, they suggest losses are narrowing. The three earnings-call filings (T1–T3) are cover letters only and T4 is encrypted, so no management commentary or guidance was available to confirm scale. Separately, the exchange sought clarification on a news report about the sale of STT GDC India, but the company's response is not in the documents. What remains unproven is whether the AI stack turns into material, profitable revenue rather than showcase deployments.",
+  "nothing_new_because": null
+ }
+}

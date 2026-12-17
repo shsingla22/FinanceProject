@@ -1,0 +1,798 @@
+{
+ "symbol": "ASIANENE",
+ "stamp": "7bb8d1f7d54bc0d24396bc1f55890c20",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:39:12",
+ "usage": {
+  "input": 67087,
+  "output": 17848,
+  "seconds": 139
+ },
+ "cost_usd": 0.625308,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1111.0,
+   "sales_prev_ttm_cr": 524.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 267.0,
+   "sales_growth_latest_quarter": 1.6176470588235294,
+   "opm_pct": 11.0,
+   "industry": "Oil Equipment & Services",
+   "broad_industry": "Oil",
+   "market_value_rank": 1112
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106843711",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640813",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450692",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836609",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742470",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Asian Energy Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445419",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Newspaper Advertisement for Postal Ballot Notice and E-voting information.",
+    "doc_id": "106460884",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Letter of Award (LoA) from Sun Petrochemicals Private Limited",
+    "doc_id": "106460889",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Resignation — Resignation of Brij Mohan Bansal as Non- Executive Independent Director of the company w.e.f. January 03, 2026.",
+    "doc_id": "106483037",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — reconstitution of the Committees of the Board of Directors.",
+    "doc_id": "106486243",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Clarification on spurt in volume of the Company's scrip.",
+    "doc_id": "106494499",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — change in Investor Relations (IR) Agency of the Company.",
+    "doc_id": "106512662",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Oil Discovery in Mevad Field, Gujarat.",
+    "doc_id": "106513519",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \" New Oil Discovery at Mevad field ; Potential Production rate upto 130 bopd.\".",
+    "doc_id": "106514416",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Asian Energy Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534423",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Asian Energy s Q3 FY26 Net Profit Surges On Robust Operating Momentum\".",
+    "doc_id": "106534488",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Allotment of Equity Shares pursuant to exercise of Employee Stock Options under Asian Energy Services Limited Employee Stock Option Plan 2024 ( AESL ESOP 2024 )'.",
+    "doc_id": "106534549",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Asian Energy Services Limited has informed the Exchange for receipt of Observation Letter conveying no adverse observations from BSE Limited in relation to the Scheme of Merger by Absorption of Oilmax Energy Private Limited (OEPL or Transferor Company) with Asian Energy Services Limited (AESL or Transferee Company).",
+    "doc_id": "106548180",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Asian Energy Services Limited has informed the Exchange for receipt of Observation Letter conveying \"No Objection\" from National Stock Exchange of India Limited in relation to the Scheme of Merger by Absorption of Oilmax Energy Private Limited (OEPL or Transferor Company) with Asian Energy Services Limited (AESL or Transferee Company).",
+    "doc_id": "106550696",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Extension of Operation & maintenance ( O&M ) Contract by Vedanta Limited'.",
+    "doc_id": "106558294",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106599482",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Asian Energy Completes Warrant Conversion, raises Rs 92.03 crore By Issuing 36.63 Lakh Shares\".",
+    "doc_id": "106609818",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Asian Energy Services Limited has submitted to the Exchange, the audited financial results on standalone and consolidated basis for the period ended March 31, 2026.",
+    "doc_id": "106630187",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Asian Energy s Q4 & FY26 Profit Surges on Strong Execution Momentum\".",
+    "doc_id": "106630285",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Empanelment by Oil India Limited for Seismic Data Acquisition Services'.",
+    "doc_id": "106655771",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Press Release — a press release dated Jun 22, 2026, titled \"Asian Energy Bags Rs 187.6 Crore Gujarat Power EPC Contract, Expands Beyond Coal India.\".",
+    "doc_id": "106669443",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Asian Energy Services Limited has submitted to the Exchange, the financial results on standalone and consolidated basis for the period ended June 30, 2026.",
+    "doc_id": "106742428",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Asian Energy Delivers a Strong Start to FY27; Q1 Profit Surges by 129% To Rs 12.8 Crore; Business Growth Momentum Continues \".",
+    "doc_id": "106742502",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for Sale of 26% Equity Shareholding in AOSL Energy Services Limited ( AOSL ).",
+    "doc_id": "106752878",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Management pursuant to Resignation of Senior Management Personnel.",
+    "doc_id": "106762900",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106762906",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Award of Hydrocarbon Contract Area to Oilmax Energy Private Limited ( OEPL - Holding/Amalgamating Company) under DSF Bid Round-IV.",
+    "doc_id": "106765125",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Receipt of Letter of Intent by Oilmax Energy Private Limited (\"OEPL\"- Holding/Amalgamating Company) for the Pakro Vanadium and Graphite Block.",
+    "doc_id": "106773227",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Scheme of Arrangement — the Pronouncement of order by the Hon'ble National Company Law Tribunal, Mumbai Bench ('NCLT' or 'Hon'ble Tribunal') in the matter of Scheme of Merger by Absorption of Oilmax Energy Private Limited ('OEPL' or Transferor Company') with Asian Energy Services Limited ('AESL' or Transferee Company' or 'the Company') and their respective shareholders ('Scheme').",
+    "doc_id": "106801727",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Scheme of Arrangement — Receipt of certified true copy of the final order by the Hon'ble National Company Law Tribunal, Mumbai Bench ('Hon'ble Tribunal') in the matter of Scheme of Merger by Absorption of Oilmax Energy Private Limited ('OEPL' or 'Transferor Company') with Asian Energy Services Limited ('AESL' or 'Transferee Company' or 'the Company') and their respective shareholders ('Scheme').",
+    "doc_id": "106819104",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — execution of Revenue Sharing Contract for Contract Area GK/OSDSF/GKOSN/2025 under DSF Bid Round-IV",
+    "doc_id": "106825836",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — the outcome of the Board meeting for approval of Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026 and other matters.",
+    "doc_id": "106836566",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release in respect of Financial Results for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106836585",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "Scheme of Arrangement — Receipt of Approval/ No objection of Ministry of Petroleum and Natural Gas, Exploration Division ('MoPNG') in the matter of Scheme of Merger by Absorption of Oilmax Energy Private Limited ('OEPL' or 'Transferor Company') with Asian Energy Services Limited ('AESL' or 'Transferee Company' or 'the Company') and their respective shareholders ('Scheme').",
+    "doc_id": "106885796",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Bagging/Receiving of orders/contracts — the Execution of Integrated Field Services Agreement with LNG Bharat Private Limited.",
+    "doc_id": "106886527",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Asian Energy Services sells oilfield services to oil and gas producers such as Vedanta, mainly in India. These cover seismic surveys, operation and maintenance of fields, and integrated field development. Since September 2025 it also supplies offshore technical manpower internationally through Kuiper Group, and it builds coal handling plants for Coal India subsidiaries and, now, state power utilities. It reports two segments. In H1 FY27, Oil & Gas (which includes Kuiper) brought in ₹484.5 crore of ₹537.9 crore consolidated revenue, about 90%, and Mineral & Other Energy Services ₹53.3 crore, about 10%. For FY26 the split was ₹633 crore and ₹158 crore of ₹791 crore. The company also owns a share of a small producing oilfield at Mevad/Indrora in Gujarat. It is absorbing its promoter company Oilmax, which owns producing oil and gas fields in Assam; the merger received its last regulatory approval in December 2026.",
+  "new": [
+   {
+    "name": "Kuiper Group: international offshore manpower and technical services",
+    "kind": "acquisition",
+    "what": "AESL bought Kuiper Group, which supplies specialised personnel mainly to offshore drilling rigs in the Middle East and Southeast Asia, and has consolidated it from 1 September 2025. Kuiper took the company outside India and turned it into a manpower-services business. On its own it is now roughly as large as the Indian standalone business. Management is diversifying Kuiper from drilling rigs into marine services, offshore construction and cable work, and is looking at Nigeria.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition completed in Q2 FY26; consolidated from 1 September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Run rate of roughly ₹40–45 crore per month (November 2025 call)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 top line of roughly $60 million to $65 million; potential to scale to ~US$100 Mn by FY29/FY30, with EBITDA margin targeted at 11% to 12%",
+     "market": null
+    },
+    "numbers_note": "US$60–65 million is about ₹510–553 crore at 85 per US$, a rate the documents do not use. The October 2026 presentation (P1) describes Kuiper as ~US$50–60 Mn of yearly revenue at ~8% EBITDA margin. The August 2026 presentation (P2) said US$60–70 Mn, so the stated level was lowered. Kuiper's revenue is not reported separately; it sits inside the Oil & Gas segment.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A run rate of ₹40–45 crore a month is about ₹480–540 crore a year, roughly 45–50% of trailing sales of ₹1,111 crore. The target of about US$100 million (about ₹850 crore at 85) would still be over 25% of the company's FY29/30 target of ~₹3,000 crore.",
+    "earnings_effect": "It lowers group margins. EBITDA margin was about 7% (about 8% per P1) against about 16% for the standalone Indian business, and net margin is about 6% because Kuiper operates where tax is low. Management hopes to add 100–200 bps in FY27 and reach 11–12% by FY29.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Kuiper Financials have been consolidated from 1st of September 2025 and accordingly, this quarter reflects one month of their performance."
+     },
+     {
+      "doc": "T2",
+      "quote": "And the Kuiper for the full year basis, we are looking at the top line of roughly around $60 million to $65 million."
+     },
+     {
+      "doc": "T2",
+      "quote": "On the Kuiper front, our EBITDA margins was 7% last year, we are hoping to increase our EBITDA margins by 100 to 200 bps."
+     }
+    ],
+    "watch": "The revenue range the company states for Kuiper fell between the August and October 2026 presentations. Kuiper's work is concentrated in the Middle East, and West Asia disruption already hit Qatar in March 2026."
+   },
+   {
+    "name": "Oilmax merger: owned oil and gas production as a new segment",
+    "kind": "acquisition",
+    "what": "The promoter company Oilmax Energy is being merged into AESL. Oilmax owns the producing Amguri field and stakes in Tiphuk, Duarmara, a CBM block in Chhattisgarh and the newly awarded GK Offshore block. AESL will report this 'oilfield ownership' business as a separate segment. The NCLT sanctioned the scheme on 29 September 2026, and the Petroleum Ministry approval on 13 December 2026 was the last regulatory approval needed. Owned production is priced against Brent crude and carries far higher margins than services.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approved the merger in September 2025; last regulatory approval received 13 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Oilmax revenue of INR800 crores to INR900 crores in FY29/FY30; production from ~2,000 BOE now to ~10,000 BOE by FY29/30",
+     "market": null
+    },
+    "numbers_note": "Management said only that Oilmax's FY26 revenue was similar to FY25. An analyst suggested about ₹128–130 crore, and management did not confirm that figure. Stated current production fell from ~2,500 boepd (P2) to ~2,000 BOE (P1).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Oilmax revenue of ₹800–900 crore against the group's FY29/30 target of ~₹3,000 crore would be about 27–30%. It is also well over 25% of trailing sales of ₹1,111 crore.",
+    "earnings_effect": "It raises margins. Management cites an EBITDA margin above 50% and a production cost of ~US$5/bbl, and has said oilfield EBITDA margins run about 70–75%.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "The approval of the MoPNG was the last regulatory approval required to be received by the Company"
+     },
+     {
+      "doc": "T2",
+      "quote": "we are looking for reaching an Oilmax revenue of between INR800 crores to INR900 crores,"
+     },
+     {
+      "doc": "T3",
+      "quote": "And in oilfields, the EBITDA margins are quite high, about 70%, 75%."
+     }
+    ],
+    "watch": "Most of the growth rests on Duarmara, which is operated by a partner and has slipped from expected FY26 production to FY28 after tight test results. Tiphuk start-up is still pending and is now expected in Q4 FY27."
+   },
+   {
+    "name": "Mevad/Indrora field: AESL's own oil discovery and production ramp-up",
+    "kind": "capacity",
+    "what": "In January 2026 AESL, which holds a 50% interest in the block, discovered oil with its new NM-01 well at Mevad in Gujarat. It is now drilling more wells to lift block production toward ~1,000 barrels of oil equivalent per day. The crude is sold to Indian Oil on a Brent-linked formula. Management calls it AESL's first producing E&P asset.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Discovery announced 30 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "Block-level production targeted to scale up to ~1,000 BOE; Indrora further to 1,500 BOPD in the next 2, 3 years",
+     "market": null
+    },
+    "numbers_note": "The ₹50 crore capex is AESL's share of about ₹100 crore of block-level spend over one year. P1 shows Indrora producing 250 BOE/day at block level.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give production targets but no revenue figure for the field, so its share of sales cannot be sized.",
+    "earnings_effect": "Management says higher production will contribute significantly to EBITDA and benefits from stronger crude prices. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "The well is currently producing 100 barrels of oil per day (bopd) during the testing phase, with data indicating a potential production rate of approximately 125–130 bopd, subject to further evaluation."
+     },
+     {
+      "doc": "T2",
+      "quote": "And out of that, our portion will be roughly around INR50 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Three new wells drilled and producing; drilling of a horizontal well is underway."
+     }
+    ],
+    "watch": "Reaching 1,000 BOE/day from about 250 depends on further drilling success, and revenue moves with Brent."
+   },
+   {
+    "name": "Integrated field development contracts (Vedanta model, LNG Bharat, ONGC tenders)",
+    "kind": "business_line",
+    "what": "AESL now takes on whole oilfields under one contract: drilling, facilities and operations, paid partly on capex reimbursement and partly per barrel. The template is an ₹865 crore, 57-month Vedanta contract. In December 2026 it signed an integrated field services agreement with LNG Bharat in the KG Basin. Management says ONGC has issued similar tenders that it is evaluating.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Vedanta integrated services contract secured in 2025; execution began before November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 960,
+     "order_value_cr": 865,
+     "capex_cr": null,
+     "target": "Standalone business guided to grow 30% to 40% in FY27 and 25% to 30% CAGR beyond",
+     "market": null
+    },
+    "numbers_note": "₹865 crore includes GST. ₹960 crore is the whole Integrated Oil & Gas Services order book (P1), not only integrated field contracts. The LNG Bharat contract value is not given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Vedanta contract alone is ₹865 crore over 57 months, with a large portion upfront, against trailing sales of ₹1,111 crore. The O&G services order book of ~₹960 crore supports a 10–25% share if new tenders such as ONGC's are won.",
+    "earnings_effect": "Management says output risk is minimal because capex is reimbursed and operating cost is paid per barrel. It gives no margin figure specific to these contracts.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We also secured an integrated services contract from Vedanta Limited valued at around INR865 crores, including GST to be executed over 57 months."
+     },
+     {
+      "doc": "F035",
+      "quote": "it has executed an Integrated Field Services Agreement dated December 14, 2026 with LNG Bharat Private Limited (“LNGB”) for well intervention and integrated field services in respect of selected wells in onshore KG Basin, Andhra Pradesh."
+     },
+     {
+      "doc": "T2",
+      "quote": "ONGC has recently come out with some tenders, which we are evaluating for decent sized field to provide end-to-end solutions."
+     }
+    ],
+    "watch": "Wins beyond Vedanta and LNG Bharat are not yet confirmed, and client delays already deferred revenue in Q4 FY26."
+   },
+   {
+    "name": "Coal handling plants and bulk material handling beyond Coal India",
+    "kind": "customer_class",
+    "what": "The minerals segment builds turnkey coal handling plants. Its largest order is a ₹459 crore Mahanadi Coalfields plant. In June 2026 it won its first major order outside the Coal India group, ₹187.6 crore from Gujarat's state power utility for Ukai. Management wants to carry the same bulk-handling capability into critical-mineral mines and private customers.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "MCL order in 2025; GSECL order 22 June 2026",
+    "numbers": {
+     "revenue_cr": 158,
+     "revenue_period": "FY26 Mineral segment revenue",
+     "share_of_sales_pct": 20,
+     "growth_pct": null,
+     "order_book_cr": 673,
+     "order_value_cr": 187.6,
+     "capex_cr": null,
+     "target": null,
+     "market": "92 FMC projects planned under CIL, with ~Rs. 27,800 cr investment through FY30; ~INR20,000 crores of work expected from Coal India over next 5 years"
+    },
+    "numbers_note": "The 20% share is ₹158 crore of FY26 revenue of ₹791 crore. Order values include GST. H1 FY27 segment revenue was ₹53.3 crore against ₹50.2 crore a year earlier.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment was ₹158 crore, about 20% of FY26 sales, and has a ₹673 crore order book (41% of the total). That supports a 10–25% share as Kuiper and Oilmax enlarge the total.",
+    "earnings_effect": "Segment profit was ₹32 crore on ₹158 crore of revenue in FY26, a higher margin than the group's 12.5% EBITDA margin. These are fixed-price construction contracts.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "The project marks a strategic milestone for the company as its first major order outside Coal India and its subsidiaries and associates."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is the largest CHP order ever awarded to AESL and significantly reinforces our growing leadership in the segment."
+     },
+     {
+      "doc": "P1",
+      "quote": "92 FMC projects planned under CIL, with ~Rs. 27,800 cr investment, creating a sizeable CHP, conveyor & silo pipeline through FY30 for AESL"
+     }
+    ],
+    "watch": "Execution is seasonal and monsoon-sensitive (Q2 FY26 was largely washed out), and H1 FY27 segment revenue barely grew."
+   },
+   {
+    "name": "GK Offshore block (first offshore field, operator role)",
+    "kind": "business_line",
+    "what": "Oilmax won Kutch offshore contract area GK/OSDSF/GKOSN/2025 under Discovered Small Field Round IV. It holds a 50% interest as operator and signed the revenue sharing contract on 22 October 2026. This is the group's first offshore block and will come into AESL with the merger.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Letter of award 31 August 2026; contract signed 22 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No reserves, capex or production figures are given. P1 excludes this block from its ~70 million barrel reserve figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no production, capex or revenue figures for the block.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "OEPL will hold a 50% Participating Interest in the Block and will act as the Operator of the Block."
+     },
+     {
+      "doc": "P1",
+      "quote": "First offshore block under DSF with major reserves"
+     }
+    ],
+    "watch": "Offshore development needs capex and a timeline, and the documents state neither."
+   },
+   {
+    "name": "Mining blocks: Pakro vanadium-graphite and Uttarakhand quartzite",
+    "kind": "business_line",
+    "what": "Through Oilmax, the group received a letter of intent for a composite licence over the Pakro vanadium and graphite block in Arunachal Pradesh. It is also developing a quartzite mine in Uttarakhand with 7.6 million tonnes of reserves. This would make the group a mineral owner, not only a mining-services contractor.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Pakro letter of intent received September 2026; quartzite mine under development, production now expected FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Quartzite production expected FY28",
+     "market": null
+    },
+    "numbers_note": "P2 expected quartzite production from FY27; P1 moved that to FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capex or volume targets are given for either mine.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "The LOI has been issued to OEPL for grant of a Composite Licence for the Pakro Vanadium and Graphite Block"
+     }
+    ],
+    "watch": "Both are early stage, and quartzite production has already slipped by a year."
+   },
+   {
+    "name": "AOSL marine services joint venture with Sadhav Shipping",
+    "kind": "partnership",
+    "what": "In August 2026 the board approved selling 26% of its subsidiary AOSL to Sadhav Shipping to form a joint venture. The joint venture is meant to pursue marine and allied services for the offshore oil and gas industry.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 21 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, orders or targets are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "particularly in the marine and allied sectors serving the offshore oil and gas industry"
+     }
+    ],
+    "watch": "No orders or business plan figures are disclosed yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Integrated services contract for Vedanta oil fields, 57 months",
+    "customer": "Vedanta Limited",
+    "value_cr": 865,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We also secured an integrated services contract from Vedanta Limited valued at around INR865 crores, including GST to be executed over 57 months."
+   },
+   {
+    "date": null,
+    "what": "Turnkey coal handling plant in Odisha, executed over 7 years",
+    "customer": "Mahanadi Coalfields Limited",
+    "value_cr": 459,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "This pre-engineered turnkey project covers design, supply, erection, commissioning, trial run, testing and O&M during the defect liability period, valued at approximately INR459 crores,"
+   },
+   {
+    "date": "2026-06-22",
+    "what": "EPC contract to enhance the coal handling plant at Ukai Thermal Power Station, the first major order outside Coal India",
+    "customer": "Gujarat State Electricity Corporation Limited",
+    "value_cr": 187.62,
+    "new_segment": true,
+    "doc": "F021",
+    "quote": "Asian Energy Services Limited has secured a Rs 187.62 Crores EPC contract (including GST) from Gujarat State Electricity Corporation Limited (GSECL) for enhancement of a coal handling plant in Ukai Gujarat."
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Award of GK offshore contract area under DSF Round IV to Oilmax, which is merging into AESL",
+    "customer": "Government of India (DGH)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F027",
+    "quote": "the Government of India has approved the award of Contract Area GK/OSDSF/GKOSN/2025 under the Discovered Small Field (DSF) Bid Round-IV to OEPL."
+   },
+   {
+    "date": "2026-12-14",
+    "what": "Integrated field services agreement for well intervention in the onshore KG Basin",
+    "customer": "LNG Bharat Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "it has executed an Integrated Field Services Agreement dated December 14, 2026 with LNG Bharat Private Limited (“LNGB”) for well intervention and integrated field services in respect of selected wells in onshore KG Basin, Andhra Pradesh."
+   },
+   {
+    "date": "2026-03-16",
+    "what": "One-year extension of the Cambay operation and maintenance contract on the same terms",
+    "customer": "Vedanta Limited (Cairn Oil & Gas)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "has extended the validity of the O&M Contract for Vedanta’s Oil and Gas Processing Facility and Offshore Platforms in Cambay, Gujarat, by 1 year i.e., from 31-Mar-2026 to 31-Mar-2027"
+   },
+   {
+    "date": "2025-12-04",
+    "what": "4D seismic data acquisition and processing for the Bhaskar field",
+    "customer": "Sun Petrochemicals Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "the Company has received a Letter of Award (LoA) dated December 03, 2025 through mail from Sun Petrochemicals Private Limited for Acquisition & Processing of 4D Seismic Data for SunPetro’s Bhaskar Field in Gujarat."
+   },
+   {
+    "date": "2026-09-07",
+    "what": "Letter of intent to Oilmax for a composite licence over the Pakro vanadium and graphite block",
+    "customer": "Government of Arunachal Pradesh",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F028",
+    "quote": "The LOI has been issued to OEPL for grant of a Composite Licence for the Pakro Vanadium and Graphite Block"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1633,
+   "as_of": "October 2026 (Q2 FY27 presentation); AESL standalone, excluding GST, Kuiper and Oilmax",
+   "doc": "P1",
+   "quote": "INR 1,633 Crore Order Book*: Strong Revenue Visibility"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Kuiper Group",
+    "what": "Acquisition of an international offshore manpower and technical services group, consolidated from 1 September 2025",
+    "opens": "Presence in the Middle East and Southeast Asia, and offshore staffing for drilling and EPC clients",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We are pleased to inform you that during the quarter, AESL successfully completed the acquisition of Kuiper Group, thereby marking a significant milestone in strengthening our global presence."
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "acquisition",
+    "with": "Oilmax Energy Private Limited (promoter holding company)",
+    "what": "Merger by absorption of Oilmax into AESL, sanctioned by the NCLT and later approved by the Petroleum Ministry",
+    "opens": "Owned producing oil and gas fields, the offshore block, the CBM block and mining blocks",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "the Hon’ble Tribunal has pronounced the order sanctioning the aforesaid Scheme on Tuesday, September 29, 2026."
+   },
+   {
+    "date": "2026-08-21",
+    "kind": "joint_venture",
+    "with": "Sadhav Shipping Limited",
+    "what": "Sale of 26% of subsidiary AOSL Energy Services to form a joint venture",
+    "opens": "Marine and allied services for the offshore oil and gas industry",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "particularly in the marine and allied sectors serving the offshore oil and gas industry"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Upstream capex is recovering after a decade of underinvestment, and crude prices are elevated after the West Asia conflict. This lifts demand for services and the value of Brent-linked production.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "After nearly a decade of constrained upstream capital expenditure globally from 2016, the industry is witnessing a sharp reversal in investment trends and elevated crude prices."
+   },
+   {
+    "condition": "The West Asia conflict disrupted supply chains, delayed client execution and briefly hit Kuiper's work in Qatar.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "During the fourth quarter, we witnessed certain challenges and disruptions related to the supply chain owing to the West Asia conflict and some delays from the client side, which has delayed execution and consequent revenue recognition in Q4."
+   },
+   {
+    "condition": "Indian upstream policy is opening acreage to private players, through HELP, OALP and DSF rounds and royalty rationalisation.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Policy tailwinds in India, evident in the form of HELP, OALP, DSF bid rounds, as well as the recently announced royalty rationalisations are unlocking acreage at a pace unseen before."
+   },
+   {
+    "condition": "Mechanised coal handling is now mandatory for larger mines, which drives Coal India's first-mile connectivity project pipeline.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Mechanization mandatory for >1 MTPA mines, making CHPs a structural requirement"
+   },
+   {
+    "condition": "GST on E&P services has risen from 12% to 18%, adding cost to field development.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So, the incremental cost of 6% on the E&P business will have some cost implication"
+   }
+  ],
+  "summary": "The company has changed shape in about 15 months.\n\n- **Kuiper:** the Kuiper acquisition (consolidated from September 2025) took it overseas. At a run rate of about ₹40–45 crore a month, Kuiper is already close to half of trailing sales of ₹1,111 crore. It carries a much lower margin, about 7–8% EBITDA against about 16% for the standalone business.\n- **Oilmax:** the merger, which received its last regulatory approval on 13 December 2026, brings owned oil and gas production at EBITDA margins above 50%. Management targets ₹800–900 crore of Oilmax revenue by FY29/30, against a group goal of ~₹3,000 crore revenue and ~₹700 crore EBITDA.\n- **Smaller additions:**\n  - its own Mevad/Indrora oil discovery;\n  - integrated field development contracts led by Vedanta's ₹865 crore deal and a new LNG Bharat agreement;\n  - the first coal handling order outside Coal India (₹187.6 crore from GSECL);\n  - a first offshore block;\n  - early-stage mining blocks;\n  - a marine services joint venture.\n\nSeveral numbers have weakened:\n\n- **Kuiper revenue:** the stated range moved from US$60–70 million in August 2026 to US$50–60 million in October 2026.\n- **Order book:** fell from ₹1,754 crore to ₹1,633 crore.\n- **Oilmax production:** the stated current level fell from ~2,500 to ~2,000 BOE a day.\n- **Duarmara:** the largest field has slipped to FY28.\n\nThe latest call (T1) is only a cover letter in the documents, so the May 2026 call is the newest management commentary available. The biggest unproven pieces are the Oilmax production ramp-up and Kuiper's margin expansion.",
+  "nothing_new_because": null
+ }
+}

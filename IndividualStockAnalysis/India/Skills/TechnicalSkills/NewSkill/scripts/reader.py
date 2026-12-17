@@ -147,8 +147,8 @@ def prompt_for(pack_text: str) -> str:
     return pack_text + "\n\n" + QUESTION.strip() + "\n"
 
 
-def stamp_of(pack_text: str) -> str:
-    return hashlib.sha256(("\x1f".join((PROMPT_VERSION, MODEL, pack_text))).encode("utf-8", "replace")).hexdigest()[:32]
+def stamp_of(pack_text: str, model: str | None = None) -> str:
+    return hashlib.sha256(("\x1f".join((PROMPT_VERSION, model or MODEL, pack_text))).encode("utf-8", "replace")).hexdigest()[:32]
 
 
 def parse_json(out: str) -> dict | None:
@@ -198,7 +198,9 @@ def path_of(symbol: str) -> Path:
     return READINGS / f"{symbol}.json"
 
 
-def cached(symbol: str, stamp: str) -> dict | None:
+def cached(symbol: str, pack_text: str) -> dict | None:
+    """The stored reading of a company, when it was made from this very pack with this prompt — by whichever model
+    made it (a reading by another model is kept, not asked again: changing the model reads only what is new)."""
     p = path_of(symbol)
     if not p.exists():
         return None
@@ -206,7 +208,8 @@ def cached(symbol: str, stamp: str) -> dict | None:
         d = json.loads(p.read_text(encoding="utf-8"))
     except json.JSONDecodeError:
         return None
-    return d if d.get("stamp") == stamp and all(k in d.get("answer", {}) for k in REQUIRED) else None
+    made_by = d.get("asked_model") or d.get("model") or MODEL
+    return d if d.get("stamp") == stamp_of(pack_text, made_by) and all(k in d.get("answer", {}) for k in REQUIRED) else None
 
 
 def ask(symbol: str, pack_text: str, runner=call, use_cache: bool = True, given: dict | None = None, sleep=None) -> dict:
@@ -214,7 +217,7 @@ def ask(symbol: str, pack_text: str, runner=call, use_cache: bool = True, given:
     for; raises LimitReached when the model refuses for a usage limit. `given` (what the pack held: its sections
     and the company's figures) is stored beside the answer, so that its quotes can be checked again later."""
     stamp = stamp_of(pack_text)
-    hit = cached(symbol, stamp) if use_cache else None
+    hit = cached(symbol, pack_text) if use_cache else None
     if hit:
         return dict(hit, status="cached")
     prompt, failure = prompt_for(pack_text), "no answer"
@@ -232,7 +235,7 @@ def ask(symbol: str, pack_text: str, runner=call, use_cache: bool = True, given:
             raise LimitReached(said[:200])
         answer = parse_json(res.get("text", "")) if res.get("ok") else None
         if answer is not None:
-            out = {"symbol": symbol, "stamp": stamp, "model": res.get("model", MODEL), "prompt_version": PROMPT_VERSION,
+            out = {"symbol": symbol, "stamp": stamp, "model": res.get("model", MODEL), "asked_model": MODEL, "prompt_version": PROMPT_VERSION,
                    "read_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "usage": res.get("usage", {}), "cost_usd": res.get("cost"),
                    "given": given or {}, "answer": answer}
             READINGS.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,751 @@
+{
+ "symbol": "ATHERENERG",
+ "stamp": "27c249e313ee1d3e938cf71f30f99dfa",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:41:24",
+ "usage": {
+  "input": 123626,
+  "output": 13117,
+  "seconds": 104
+ },
+ "cost_usd": 0.7568440000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4809.46,
+   "sales_prev_ttm_cr": 2854.44,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1464.24,
+   "sales_growth_latest_quarter": 0.6289604841580634,
+   "opm_pct": 0.79,
+   "industry": "2/3 Wheelers",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 189
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836389",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731945",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614556",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524344",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444680",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828440",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106721956",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Ather Energy Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106435391",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Ather Energy Reports Strong Q2 FY26; Expands Market Share to 17.4% with Improved Margins\".",
+    "doc_id": "106435483",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106435604",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Postponement of commercial production/operations — Ather Energy Limited has given an update on Commencement of Commercial Operations at Factory 3.0 at Chhatrapati Sambhajinagar (formerly Aurangabad), Maharashtra",
+    "doc_id": "106435708",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'press release titled Ather Energy expands its electric scooter portfolio in Sri Lanka with the launch of Rizta. '.",
+    "doc_id": "106451755",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Incorporation — proposed incorporation of a Wholly Owned Subsidiary (WOS) for Insurance Corporate Agent business.",
+    "doc_id": "106472317",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"Ather Energy to Venture into Auto Insurance distribution.\"",
+    "doc_id": "106472324",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Appointment — Appointment of Ms Surabhi Loshali as Chief Human Resources Officer (CHRO), Senior Management Personnel (SMP)of the company w.e.f. January 05, 2026.",
+    "doc_id": "106487800",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'press release titled Ather Energy Riders Now Have Access to 5000+ Two-wheeler Fast Chargers Across India.'.",
+    "doc_id": "106491487",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Ather Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516036",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Ather Energy posts highest ever revenue of &#8377;995.7 crore in Q3 FY26; EBITDA improves by 1,600 bps YoY to (-3%)\".",
+    "doc_id": "106516066",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Incorporation — proposed incorporation of a Wholly Owned Subsidiary (WOS) in Hong Kong",
+    "doc_id": "106516114",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Submission of Machine-Readable /Legible copy of the Unaudited Financial Results of the Companyfor the quarter and nine months ended December 31, 2025'.",
+    "doc_id": "106519474",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — press release titled Ather Energy Doubles its Service Network in a Year, Expands to 500 Centres Across India'.",
+    "doc_id": "106559123",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — re-appointment of M/s. Protiviti India Member Private Limited, as the Internal Auditors of the Company for the financial year 2026-27 at their meeting held today i.e April 23, 2026.",
+    "doc_id": "106598228",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Ather Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607843",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — Ather Energy Limited has informed the Exchange on a press release regarding Audited financial results for the quarter and financial year ended March 31, 2026 dated May 04, 2026",
+    "doc_id": "106607941",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating'.",
+    "doc_id": "106614541",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'press release titled Rizta crosses 3 Lakh unit milestone driving accelerated growth for Ather\".",
+    "doc_id": "106616801",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Incorporation of a Wholly Owned Subsidiary (WOS) for Insurance Corporate Agent business",
+    "doc_id": "106644496",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 12, 2026.",
+    "doc_id": "106662534",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Others — the proposed raising of funds by way of issuance of securities of up to INR 2,500 Crores",
+    "doc_id": "106662556",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "News Verification — The Exchange has sought clarification from Ather Energy Limited with respect to recent news item captioned Ather Energy picks army of 12 investment banks ahead of capital raise. The response from the Company is awaited.",
+    "doc_id": "106690386",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "News Verification — The Exchange has sought clarification from Ather Energy Limited with respect to recent news item captioned Ather Energy picks army of 12 investment banks ahead of capital raise. The response from the Company is attached.",
+    "doc_id": "106690532",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Press release titled Ather Energy Announces Fourth Edition of Community Day, Scheduled for 29 August 2026. '.",
+    "doc_id": "106697399",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Submission of Audited Financial Statements for the Financial Year ended March 31, 2026'.",
+    "doc_id": "106698429",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 15, 2026.",
+    "doc_id": "106698482",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106698497",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Additional disclosure in relation to the preferential issue.",
+    "doc_id": "106699220",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 15, 2026 with regard to the Qualified Instituions Placement.",
+    "doc_id": "106699267",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Intimation of Annual General Meeting to be held on August 19, 2026",
+    "doc_id": "106707132",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Ather Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721906",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Ather Energy consolidated total income climbs 87.2% YoY to &#8377;1,260 crore, as demand accelerates with a strong EBITDA improvement of 1,650 bps YoY\".",
+    "doc_id": "106721962",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — the dispatch of physical letters to all members of the Company whose e-mail addresses were not registered in the records of the Company/ Depositories/Registrar and Share Transfer Agent as on the cut-off date i.e. Friday, July 24, 2026, interalia, providing the web-link and exact path of Company s website to access the Notice of the 13th Annual General Meeting and the Annual Report of the FY 2025-2",
+    "doc_id": "106722070",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Press release titled Ather Energy introduces Konarc, its new electric scooter to make EVs mainstream. '.",
+    "doc_id": "106761212",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'press release titled Ather Energy marks 4th Ather Community Day by launching Konarc and innovations across vehicle health, batteries and charging. '.",
+    "doc_id": "106761215",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — incorporation of a Wholly Owned Subsidiary (WOS) in Hong Kong",
+    "doc_id": "106786450",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Ather Energy Limited has informed the Exchange that Insurance Regulatory and Development Authority of India (IRDAI) has approved and granted a Certificate of Registration dated October 15, 2026 to Ather Insurance Limited, a wholly owned subsidiary (WOS) of Ather Energy Limited (the Company), to act as a Corporate Agent (Composite) for distribution and servicing of life, general and health insuranc",
+    "doc_id": "106819386",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Ather Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828346",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Capacity addition — Ather Energy Limited has informed the Exchange that the Board at the meeting held today has considered and approved proposals for the enhancement of manufacturing capacity at the Companys factories located at Hosur, Tamil Nadu and Chhatrapati Sambhajinagar, Maharashtra (Factory 3.0- under construction).",
+    "doc_id": "106828357",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Ather Energy s total income up 62% YoY, EBITDA margin improves 1,450 bps YoY to 4.9% confirms plans to further enhance production capacity at Hosur and AURIC facilities\".",
+    "doc_id": "106828378",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ather Energy makes and sells electric scooters in India: the premium 450, the family scooter Rizta, and, since August 2026, the Konarc built on its new EL platform. It sells them through dealer-run experience centres in South, Middle and Rest of India, with small exports to Nepal and Sri Lanka. In Q2 FY27, 85% of revenue came from vehicle sales and 15% from non-vehicle items. Non-vehicle revenue is mostly the AtherStack Pro software pack, then accessories, servicing and charging. Rizta made up 76% of FY26 volumes. Last-four-quarter sales were ₹4,809 crore, up from ₹2,854 crore, and the company turned EBITDA-positive in FY27.",
+  "new": [
+   {
+    "name": "Konarc scooter on the new EL platform",
+    "kind": "product",
+    "what": "Konarc is the first scooter on EL, Ather's first all-new vehicle platform since the 450. It uses steel frames instead of aluminium, onboard charging and in-house AeBS braking, and is priced from ₹99,999. It was launched on 29 August 2026 and had only about one month of sales in Q2 FY27, fewer than 10,000 units. It matters because the EL platform targets the ₹1–1.25 lakh mass segment, which the May 2026 call said Ather has no product in, and it carries a lower cost structure. The October call changed the rollout: mid variants SR2/SR3 launched first in northern markets, the entry SR1 follows by Q4 once AURIC capacity exists, and the high-end Z comes later, so that Konarc does not cannibalise higher-margin Rizta while supply is short.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Unveiled as the EL platform at Community Day 2025; Konarc launched 29 August 2026, first sales September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are looking at scaling up our manufacturing capacity for the EL scooter to about 60,000 units per month between Aurangabad and Hosur together.",
+     "market": "Management's rough estimate is that the ₹1–1.25 lakh mass segment 'could be as high as 45 to 50 percentage of our industry'. The industry had about 6 lakh registrations in Q2 FY27."
+    },
+    "numbers_note": "No revenue figure is given. The CEO said 'not even 10,000 units have been sold by the end of Q2'.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Planned EL capacity of about 60,000 units a month is about 7.2 lakh a year. That is well above the company's whole Q2 FY27 wholesale volume of 93,211 units, and management expects Rizta to 'make some more space for Konarc'. So EL products could become a large share of sales within three years if demand holds.",
+    "earnings_effect": "Management says Konarc is already 'a few thousand rupees cheaper' to make than a comparable Rizta. It could be 6–7 percentage points better in gross margin long term. Entry variants will lower average selling price, but management says without hurting absolute gross margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It literally only saw 1 month of sales in Q2, month of September."
+     },
+     {
+      "doc": "T1",
+      "quote": "but I would not be surprised if a like-to-like version of Konarc is 6%, 7% better in gross margins to Rizta in the long-term."
+     },
+     {
+      "doc": "F035",
+      "quote": "Konarc priced from ₹99,999 (effective ex showroom Bengaluru), with deliveries beginning in a phased manner across select variants and select cities before ramping up across India"
+     }
+    ],
+    "watch": "Demand is so far only qualitative, from a few northern states. The volume-driving entry variant and AURIC capacity both arrive only by Q4 FY27, and the margin gain over Rizta is an estimate."
+   },
+   {
+    "name": "Factory 3.0 at AURIC (Chhatrapati Sambhajinagar) and capacity enhancement",
+    "kind": "capacity",
+    "what": "Ather is building a new plant in AURIC dedicated to the EL platform. Phase 1 adds 5 lakh units a year, with trial production expected in Q3 FY27 and capex installation complete by Q4 FY27. On 26 October 2026 the board approved ₹122 crore to raise Phase 1 to 6.5 lakh units a year by Q2 FY28 and Hosur from 4.2 to 4.95 lakh units a year. Total installed capacity would reach about 11.4 lakh units a year. This matters because Hosur is near full utilisation and management estimates 18–20k units a month of unmet retail demand.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Phase 1 under construction through FY26, after a 2–3 month environmental-clearance delay noted in November 2025. The enhancement was approved on 26 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 122,
+     "target": "Total installed capacity 'up from 9.2 lakh units ... to 11.4 lakh units by Q2 FY28'. Phase 1 base capacity of 42,000 units a month 'will certainly take 2 quarters to ramp up'.",
+     "market": null
+    },
+    "numbers_note": "The ₹122 crore covers only the enhancements: ₹58 crore at Hosur and ₹64 crore at AURIC Phase 1, per P1. The original Phase 1 capex is not stated in these documents.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "AURIC's 6.5 lakh a year of planned capacity exceeds Hosur's 4.95 lakh. It is about 1.7 times Q2 FY27 annualised wholesale of roughly 3.7 lakh units (93,211 × 4). Once ramped, most incremental sales would come from this plant.",
+    "earnings_effect": "Plant costs are expected to hit the P&L from Q4 FY27 together with volume output; management expects 'no meaningful shift' net. Higher vertical integration (battery packs, transmission, painting, electronics) and lower logistics costs to Middle and North India are expected to help unit economics.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "The proposed expansion will increase the annual production capacity of electric two-wheelers at the Hosur factory from 420,000 units to 495,000 units, and the planned annual production capacity of Factory 3.0 from 500,000 units to 650,000 units."
+     },
+     {
+      "doc": "T1",
+      "quote": "Trial production is expected to start in the next few weeks. So very much on track for Q3 FY27."
+     }
+    ],
+    "watch": "A greenfield ramp-up of 42k units a month in about two quarters, plus another 12k, is unproven. Earlier timelines already slipped by a few months."
+   },
+   {
+    "name": "Non-vehicle revenue led by AtherStack Pro software",
+    "kind": "business_line",
+    "what": "Ather sells a paid software pack (AtherStack Pro) with each scooter, plus accessories, servicing and charging. The pack predates these documents but has become a meaningful, rising share of revenue. Attach rate rose to 94% even as volumes grew more than fivefold. Non-vehicle revenue went from 12% of revenue a year earlier to 15% in Q2 FY27, and more than half of it is the software pack.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The Pro-Pack model arose in FY23, per T3. The non-vehicle share has risen from 12% (Q2 FY26) to 15% (Q2 FY27).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 15,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says service revenues, 2–3% of revenue now, can grow toward the 10%–12% seen at established two-wheeler makers 'over the next decade'.",
+     "market": null
+    },
+    "numbers_note": "The share is from P1's KPI table (sale of non-vehicles 15%, +270 bps YoY). A rupee figure is not stated. Accessories were described in May 2026 as still a sub-₹100 crore P&L.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already 15% of revenue. Management expects servicing and accessories to compound with fleet size, while early Konarc attach rates are 'as strong as Rizta'.",
+    "earnings_effect": "Higher margin than vehicles: AtherStack Pro has almost 80–90% gross margin, spares 40–45%, accessories 30–40%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AtherStack Pro attach rate, which came in at 94% for Q2 FY27 and non-vehicle revenue, which came in at 15% overall."
+     },
+     {
+      "doc": "T1",
+      "quote": "And something like AtherStack Pro is almost 80%, 90% gross margin for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "The bulk of this continues to be adding more than 50% continues to be AtherStack Pro with probably a reasonably equal split between accessories and servicing."
+     }
+    ],
+    "watch": "Attach rates could fall as cheaper Konarc variants and new northern stores grow. In August management cautiously guided at least 75% for EL."
+   },
+   {
+    "name": "Ather Insurance Limited (insurance corporate agent)",
+    "kind": "business_line",
+    "what": "Ather set up a wholly owned subsidiary, incorporated on 27 May 2026, to distribute auto insurance to its customers as a corporate agent. It works with multiple insurers. On 15 October 2026, IRDAI granted it a composite corporate agent registration for life, general and health insurance. The company describes it as a recurring revenue stream built on its existing user base.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 19 December 2025; incorporated 27 May 2026; IRDAI registration 15 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, commission or target figure is given. Its scale depends on the number of vehicles sold and renewed.",
+    "earnings_effect": "Management expects it 'to be margin accretive for the company'.",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "to act as a Corporate Agent (Composite) for distribution and servicing of life, general and health insurance business under the IRDAI"
+     },
+     {
+      "doc": "F007",
+      "quote": "The move will enable Ather to streamline its insurance offerings, enhance customer experience, and generate a recurring revenue stream by leveraging its existing user base."
+     },
+     {
+      "doc": "T4",
+      "quote": "But we also expect the entire play to be margin accretive for the company."
+     }
+    ],
+    "watch": "It had only just received its licence and has no revenue disclosed; commissions are likely small against vehicle sales."
+   },
+   {
+    "name": "Ather Node apartment charging system",
+    "kind": "product",
+    "what": "Ather Node is a charging-infrastructure product for apartment complexes, announced at Community Day 2026. It offers automatic queuing, smart load management, power from the common supply and custom billing, for up to 1,000 chargers per complex. It extends Ather's public fast-charging business (6,000+ points) into residential complexes and is being industrialised with first partners.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced 29 August 2026; deployment expected 'in the next few months' from October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, pricing or deployment targets are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Ather Node is getting industrialized right now and will commence operations -- commence deployment in the next few months as we are onboarding our first few set of partners."
+     },
+     {
+      "doc": "F036",
+      "quote": "AtherNodeTM brings intelligent load management to apartment charging, enabling up to 1,000 chargers within a single residential complex"
+     }
+    ],
+    "watch": "It is not yet deployed, and the business model and partner uptake are unproven."
+   },
+   {
+    "name": "International markets (Nepal, Sri Lanka)",
+    "kind": "geography",
+    "what": "Ather sells through a distributor in Sri Lanka. It entered there in December 2024 with the 450X and launched Rizta in November 2025, with 40 experience centres. It also sells in Nepal. Management calls these limited experiments and expects international markets to matter only over several years, helped by EL.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Sri Lanka December 2024; Rizta added in Sri Lanka November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management describes international expansion as 'a more mid to long term growth lever', not one for the next 12 months.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No export revenue or volume is stated separately; it is included in registrations as 'international dispatch'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "Ather entered Sri Lanka in December 2024 with the Ather 450X and has since established a growing footprint with 40 Experience Centers, as on date, operated by Evolution Auto Pvt. Ltd."
+     },
+     {
+      "doc": "T4",
+      "quote": "But if you take a few years' outlook, international expansion will likely be a considerable growth driver for us, but not in the short term"
+     }
+    ],
+    "watch": "Domestic demand already exceeds supply, so exports may get little capacity in the near term."
+   },
+   {
+    "name": "Electric motorcycles (Zenith platform)",
+    "kind": "product",
+    "what": "Ather is developing technology for electric motorcycles on a separate platform it calls Zenith, because EL cannot carry motorcycles. Management gave no timeline in October 2026. In August it said a launch is probably more than two years away and that Ather 'may not be the pioneer this time'.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Platform named in May 2026; timeline withheld in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no launch date, capacity or target, so it cannot be sized within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I have no guidance right now for electric motorcycles. We continue to work. We continue to develop the tech, but we will refrain from sharing any time lines for motorcycles today."
+     }
+    ],
+    "watch": "This is likely beyond the three-year horizon and unproven as a market, by management's own account."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-04",
+    "kind": "partnership",
+    "with": "LEAF consortium of 20+ OEMs, charge-point operators and suppliers",
+    "what": "A consortium promoting Ather's LECCS charging connector as a shared standard",
+    "opens": "Wider adoption of Ather's charging standard, and access for Ather riders to partner chargers (1,400+ partner chargers per F009)",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "There are more than 20 plus stakeholders of OEMs, CPOs, and suppliers and providers who've joined the newly created consortium called LEAF, which is now pushing this as not just a national but also soon an international charging standard."
+   },
+   {
+    "date": "2025-11-21",
+    "kind": "partnership",
+    "with": "Evolution Auto Pvt. Ltd (Sri Lanka distributor)",
+    "what": "Distribution of Ather scooters in Sri Lanka, with Rizta added in November 2025",
+    "opens": "An export market with 40 experience centres",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "The launch, in partnership with Evolution Auto Pvt. Ltd, Ather’s authorized distributor in Sri Lanka, marks the next step in Ather’s international growth strategy"
+   },
+   {
+    "date": "2025-12-19",
+    "kind": "partnership",
+    "with": "Multiple insurers (not named)",
+    "what": "Insurance products to be distributed through the new Ather Insurance subsidiary",
+    "opens": "An insurance distribution revenue stream",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "Through this platform, Ather intends to work with multiple insurance partners."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Electric two-wheeler adoption is surging. Industry registrations rose 82% YoY in Q2 FY27 to about 6 lakh, and penetration crossed 10% for the first time.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Q2 was the first quarter when pan-India E2W penetration crossed 10%, netting out at about 11.2% for the full quarter."
+   },
+   {
+    "condition": "Concern about the availability of petrol and diesel after the West Asia/Hormuz crisis is pushing buyers to electric.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "People are moving towards electric because, for the first time probably ever, people genuinely fear how accessible and available fossil fuels would be."
+   },
+   {
+    "condition": "Commodity inflation in aluminium, copper and plastics cut gross margin by 9.4 points versus Q4 FY26, offset by price hikes and mix.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Commodity inflation has come much worse than we would have liked, at a 9.4% hit to gross margins overall."
+   },
+   {
+    "condition": "Memory chips are scarce and expensive as makers prioritise AI memory.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Unfortunately, memories continue to be really, really complicated and expensive, and we don't see any near-term solution to that."
+   },
+   {
+    "condition": "Supportive policy: the proposed Delhi EV Policy, the PM E-DRIVE subsidy (still in place as of Q2 FY27) and national electrification messaging.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Delhi EV Policy is obviously the strongest move yet."
+   }
+  ],
+  "summary": "The main new thing at Ather is the Konarc scooter on its new, lower-cost EL platform. Konarc takes the company into the mass ₹1–1.25 lakh segment, which management estimates at up to 45–50% of the electric two-wheeler market, but it had sold fewer than 10,000 units by the end of Q2 FY27. Its scale depends on the new AURIC plant. Trial production there was due in Q3 FY27, and with the ₹122 crore enhancement approved in October 2026, total capacity should reach about 11.4 lakh units a year by Q2 FY28, against about 3.7 lakh units of current annualised sales. On those stated capacities, EL products could become well over a quarter of sales. Management expects Konarc to carry 6–7 points better gross margin than Rizta in the long run, while AURIC costs start hitting the P&L from Q4 FY27. Alongside this, high-margin non-vehicle revenue, mostly the 80–90% gross-margin software pack, has grown to 15% of sales. A newly licensed insurance agency, the Ather Node apartment charging product, exports and future e-motorcycles are early or unsized. Demand is a strong tailwind; commodity and memory costs are the main headwind. Still unproven: the speed of the AURIC ramp-up, the success of the entry Konarc variants, and whether attach rates and margins hold as cheaper products grow.",
+  "nothing_new_because": null
+ }
+}

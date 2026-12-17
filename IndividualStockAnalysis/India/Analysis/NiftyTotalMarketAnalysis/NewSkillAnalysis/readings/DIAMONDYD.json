@@ -1,0 +1,477 @@
+{
+ "symbol": "DIAMONDYD",
+ "stamp": "c8ef7e44f20f14bba7f13ba5e982bc5f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:15",
+ "usage": {
+  "input": 54048,
+  "output": 8686,
+  "seconds": 71
+ },
+ "cost_usd": 0.389912,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1854.9499999999998,
+   "sales_prev_ttm_cr": 1627.77,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 543.93,
+   "sales_growth_latest_quarter": 0.25941790733751646,
+   "opm_pct": 2.37,
+   "industry": "Packaged Foods",
+   "broad_industry": "Food Products",
+   "market_value_rank": 1084
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851686",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838845",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-02",
+    "title": "Investor presentation",
+    "doc_id": "106721276",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Closure of Bengaluru Manufacturing Unit and Transition of Operations to other Facility in the Same Region",
+    "doc_id": "106485366",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Prataap Snacks Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524558",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106524569",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press Release on Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106524578",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — General Updates - Resignation of Senior Management Personnel",
+    "doc_id": "106541906",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106579626",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Prataap Snacks Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601758",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Press Release on Audited Financial Results for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106601847",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Resignation — Resignation of Mr. Arvind Mehta as Chairman and Executive Director of the company w.e.f. July 31, 2026.",
+    "doc_id": "106720610",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Intimation of the receipt of request(s) for the reclassification from the Promoter to the Public Category in accordance with Regulation 31A of the SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106720997",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Prataap Snacks Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721166",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — General Updates- Acquisition",
+    "doc_id": "106721174",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — General Updates- Re-appointment of Statutory Auditors",
+    "doc_id": "106721185",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Updates — 'CONSIDER AND APPROVE THE REQUESTS RECEIVED FOR RECLASSIFICATION FROM THE PROMOTER TO THE PUBLIC CATEGORY UNDER REGULATION 31A OF THE SEBI (LODR) REGULATION 2015'.",
+    "doc_id": "106721189",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Press Release on Unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106721192",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Reconstitution of Committees of the Board'.",
+    "doc_id": "106722892",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — ''Disclosure regarding submission of application with Stock Exchanges for re-classification certain members of the promoter under Regulation 31A read with Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015\".",
+    "doc_id": "106725114",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106731675",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Acquisition — update on Acquisition.",
+    "doc_id": "106751438",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Acquisition — update on Acquisition.",
+    "doc_id": "106756365",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Acquisition — Completion of Acquisition",
+    "doc_id": "106761322",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\"), we wish to inform you that, in compliance with Regulation 36(1)(b) of the SEBI Listing Regulations, Prataap Snacks Limited (\"the Company\") has dispatched communication letters to those shareholders whose e-mail addresses are not r",
+    "doc_id": "106766896",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — the Receipt of No-Objection Letters from Stock Exchanges for Re-classification of Promoters under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106825341",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Prataap Snacks Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated financial results for the period ended September 30, 2026.",
+    "doc_id": "106837428",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Mr. Jitendra Nayyar (DIN: 06492720) as Non- Executive Independent Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106837468",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Mr. Sumit Sharma (DIN: 11451359) as Executive Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106837472",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release on Unaudited Standalone and Consolidated Financial Results Financial Results of the Company for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106837544",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Prataap Snacks makes and sells packaged snacks under the Yellow Diamond brand. It targets the value-for-money segment and sells mainly through general trade, reaching about 2.5 million retail outlets via about 2,200 distributors. Its products are extruded snacks (rings, Chulbule, pellets), potato chips, namkeen and sweet snacks (cakes), made at 13 plants, of which 6 are owned and 7 are third-party. On the Q2 FY27 call (T1), management gave the sales mix as extruded about 39% (pellets 19-20%, rings about 10%), namkeen about 25% and chips about 25%. ₹5 packs make up 82% of sales. By region in FY26, West was 39% of revenue, North 31%, East 24% and South 6%. Sales are growing fast (₹1,855 crore over the last four quarters against ₹1,628 crore the year before), but input-cost inflation cut the Q2 FY27 EBITDA margin to 2.4% and produced a net loss of ₹2.5 crore.",
+  "new": [
+   {
+    "name": "Namkeen scale-up as the lead growth category",
+    "kind": "product",
+    "what": "Namkeen was a small part of the business: 15-16% of revenue two years ago and 20% last year. It is now about 25% and is leading the company's growth. The company is adding region-specific SKUs and sub-categories such as mixtures and nuts, and is pushing namkeen into outlets it already serves, where namkeen is currently present at only about 7 lakh of about 25 lakh touchpoints. It also plans to make namkeen at more plants, because today namkeen is made only at Indore and Rajkot and is shipped across the country.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The company launched namkeen before 2020. It describes namkeen as its 'next growth opportunity' from 2021 onwards and says the business has doubled in the last five years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 25,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "potato chips and Namkeens should be around 75% of the outlets where we are already there (in 3 to 4 years' time)",
+     "market": "For industry Namkeen is about 45% to 50% (of an INR 508 Bn snack market, per P1)"
+    },
+    "numbers_note": "The about 25% share is the CFO's spoken figure on T1. Namkeen revenue in rupees is not stated. On reach, T1 says namkeen is at about 25% of the company's outlets, while P1 says about 7 lakh of about 25 lakh touchpoints, which is about 28%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Namkeen is already about 25% of sales, up from 15-16% two years ago. It is present in only about 28% of the company's own outlets, against a stated target of about 75% in 3-4 years. Its share therefore looks set to rise above 25%.",
+    "earnings_effect": "Management says extra sales through the existing outlet network come at 'very minimal incremental cost' and should lift margins. Today, however, making namkeen only at Indore and Rajkot raises freight costs; moving production to other plants is named as a cost-reduction lever.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And as we speak, the contribution is roughly about 25% to the total revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "Namkeen is a big category. For industry Namkeen is about 45% to 50%."
+     },
+     {
+      "doc": "P1",
+      "quote": "Current presence at ~7 lakh of PSL’s ~25 lakh touchpoints"
+     }
+    ],
+    "watch": "Namkeen is a crowded category where the company has historically been under-indexed, and its freight-heavy, centralised manufacturing could keep its profitability below the growth story."
+   },
+   {
+    "name": "Potato chips reach expansion",
+    "kind": "product",
+    "what": "Potato chips are an old anchor category; the company started with chips. Chips are now growing fast again, rising from 20% of sales to about 25% according to the CEO. The company is using sales-force automation data to push chips into outlets that already stock its extruded snacks. Chips are available at only 30-35% of its reach today.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "The documents describe the push as part of initiatives over recent quarters, with momentum noted from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 25,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "potato chips and Namkeens should be around 75% of the outlets where we are already there (in 3 to 4 years' time)",
+     "market": null
+    },
+    "numbers_note": "FY26 data in P1 shows chips at 20% of company sales. The 25% figure is the CEO's spoken figure on T1.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Chips are already about 25% of sales and are available in only 30-35% of the company's outlets, against a 75% reach target in 3-4 years.",
+    "earnings_effect": "Management says incremental revenue through the existing network comes at very minimal incremental cost and will improve gross margin. Potato is also named as one of the inputs whose price has risen.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Chips from 20% contribution last quarter has increased to 25%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Similarly, the Chips would be available at about 30%, 35% of the overall reach what we have across the country."
+     }
+    ],
+    "watch": "This is an extension of an existing category rather than something new. The gains depend on sustaining reach expansion against larger branded rivals while potato and oil costs stay high."
+   },
+   {
+    "name": "Quick commerce, modern trade and exports (emerging channels)",
+    "kind": "customer_class",
+    "what": "The company is building sales through quick-commerce platforms, a modern-trade chain listing and exports to 7 countries. It uses these channels to sell larger packs and channel-specific products. It has a dedicated quick-commerce team and invested in these channels in H2 FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The company invested in H2 FY26 and calls quick commerce 'refined' after initial trial and error.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the target is to take it to almost 5% of revenue in the next 3 years",
+     "market": null
+    },
+    "numbers_note": "On T1, quick commerce is put at 1.2% to 1.5% of sales; the 1.5% above is the top of that range. Earlier in the same call, a pack-mix answer said 'quick commerce, which is now around 3.5%, modern trade and other areas for larger packs', which appears to cover all larger-pack channels together. The presentation says emerging channels were 'less than 1%' of revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Quick commerce is 1.2-1.5% of sales today, and management's target is almost 5% in three years. On sales of ₹1,855 crore, 5% would be roughly ₹90 crore.",
+    "earnings_effect": "The presentation says investments are front-loaded, with outcomes expected over coming quarters. The channel supports larger packs, but its margin relative to the core business is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So quick commerce is currently around 1.2% to 1.5% of our overall sales, and the target is to take it to almost 5% of revenue in the next 3 years."
+     },
+     {
+      "doc": "P1",
+      "quote": "Target to grow emerging channels from less than 1% of revenue to more than 5% of revenue in three years"
+     }
+    ],
+    "watch": "These channels are still small and subscale, and the cost of serving quick-commerce platforms could dilute margins before scale arrives."
+   },
+   {
+    "name": "Greenfield integrated plant near Indore (via RLOP Foods land)",
+    "kind": "capacity",
+    "what": "The company bought RLOP Food Processing, which holds a 50-acre government industrial land lease near Indore, to build an automated plant. The new plant will replace seven small units on the current 14-acre Indore campus. Indore is the mother plant and contributes 40-45% of revenue. The new plant will replicate the existing lines at 65,000-70,000 MT capacity, with room to double capacity, because the current site has no space for new lines. Site work has begun and long-lead machinery is being ordered.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "The Board approved a new plant near Indore on 6 Feb 2026. The land company was acquired on 28 Aug 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 421,
+     "target": "start with commercial production somewhere around 15 months' time. We are keeping a timeline of 15-18 months (internal target 1st January 2028)",
+     "market": null
+    },
+    "numbers_note": "The project cost is given as 'roughly about Rs. 421-422 crore'. Funding is a term loan of about ₹250 crore at under 8% plus internal accruals. The existing land is valued by the company at ₹250-300 crore and is to be sold to prepay the loan. A state incentive covers over 25% of eligible investment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant mainly replaces existing Indore capacity rather than adding a new product. No incremental revenue figure is given, although it offers headroom to double capacity later.",
+    "earnings_effect": "Management expects the plant to improve operating (EBITDA) margin by about 1.5-2 percentage points within about 1.5 years of the plan. It does not expect a direct effect on gross margin. The plant is one part of a stated 5-6% margin-improvement programme aimed at a 9-10% EBITDA margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So the project cost is roughly about Rs. 421-422 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "The second thing, the overall capacity of the new plant would be roughly about 65,000 to 70,000 metric tons."
+     },
+     {
+      "doc": "P1",
+      "quote": "Qualifies for incentive from State Government which covers over 25% of eligible investment"
+     }
+    ],
+    "watch": "The project's net cost and payback depend on on-time completion within 15-18 months and on actually selling the old Indore land for ₹250-300 crore. Neither has been proven yet."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-28",
+    "kind": "acquisition",
+    "with": "RLOP Food Processing Private Limited",
+    "what": "Acquisition of 100% of the equity of a company holding long-term leasehold rights to about 50 acres of government industrial land near Indore.",
+    "opens": "It secures the land for the greenfield integrated Indore plant. RLOP is to be merged into the company.",
+    "value_cr": 15.45,
+    "doc": "F021",
+    "quote": "has completed the acquisition of 100% of the issued, subscribed and paid-up share capital of Target Company from its existing shareholder(s) on August 28, 2026, for an aggregate consideration of Rs.15,44,60,000"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp inflation in palm oil and packaging laminate since the US-Iran war, with further rises in laminate and corrugated boxes after Q2.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "The ongoing Iran-USA War has caused significant inflationary pressures across key inputs, particularly palm oil and packaging laminate which have risen by around 20% YoY."
+   },
+   {
+    "condition": "Input costs, energy (gas) and logistics costs together have hit margins by about 9.5-10 points against pre-war levels, partly offset through price and grammage actions.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "there is a significant spike, 8 percentage point kind of negative impact on the margin, coupled with the increase in the energy cost because the gas prices have also shot up and the logistic cost."
+   },
+   {
+    "condition": "Consumers are shifting from local/loose snacks to packaged brands because local players cannot secure oil and laminate supplies.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, during these times of high inflationary costs, we are seeing a reverse shift. So, people are shifting towards packaged because local players are unable to manage their palm oil and laminate supplies."
+   },
+   {
+    "condition": "The Rings category, once about 40% of sales, has shrunk since COVID and is now about 10%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "As a category, Rings witnessed de-growth due to COVID induced restrictions including discontinuation of students attending schools for nearly 2 years"
+   }
+  ],
+  "summary": "Prataap Snacks has no truly new business. What has changed is the mix of its existing snack business: namkeen (now about 25% of sales, up from 15-16% two years ago) and potato chips (about 25%, up from 20%) are being pushed into the 2.5 million outlets that already carry its extruded snacks. This has lifted sales growth to 26% in Q2 FY27. Quick commerce and other emerging channels are small at 1.2-1.5% of sales, with a target of about 5% in three years. The biggest new step is a planned ₹421-422 crore integrated plant near Indore on land secured by buying RLOP Foods for ₹15.45 crore. The plant replaces seven small units, adds 65,000-70,000 MT of capacity with room to double, and is meant to add about 1.5-2 points to EBITDA margin from around January 2028. Earnings are currently under heavy pressure from war-driven palm oil, laminate and energy inflation: Q2 EBITDA margin was 2.4% and the company posted a small loss. Management guides for a similar roughly 3% margin in H2 and a 9-10% margin in 2-3 years through plant, channel-margin and supply-chain levers. Those margin gains, the plant timeline and the planned sale of the old Indore land are all still unproven.",
+  "nothing_new_because": null
+ }
+}

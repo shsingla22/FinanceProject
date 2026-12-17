@@ -1,0 +1,638 @@
+{
+ "symbol": "SPAL",
+ "stamp": "e16395e4e4af49c90c62ee8d845b0078",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:40:52",
+ "usage": {
+  "input": 131544,
+  "output": 13238,
+  "seconds": 107
+ },
+ "cost_usd": 0.790936,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1601.0,
+   "sales_prev_ttm_cr": 1588.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 452.0,
+   "sales_growth_latest_quarter": 0.058548009367681564,
+   "opm_pct": 14.0,
+   "industry": "Garments & Apparels",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1105
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867328",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747257",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641924",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539104",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450954",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106861877",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739418",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439463",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of Mr. Srinivas Chidambaram as Non- Executive Independent Director of the company w.e.f. November 12, 2025.",
+    "doc_id": "106439480",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Financial Results Q2",
+    "doc_id": "106444113",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates - Postal Ballot",
+    "doc_id": "106444143",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Retirement — Retirement of Mr. Anand Kumar as a Independent Director",
+    "doc_id": "106446400",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Appointment — Appointment of Mr Srinivas Chidambaram as Non- Executive Independent Director of the company w.e.f. November 12, 2025.",
+    "doc_id": "106446404",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — S. P. Apparels Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529936",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106529995",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates - Postal Ballot",
+    "doc_id": "106529998",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — the Investment of Rs. 6,01,63,090/- as equity in S.P Apparels International Private Limited (SPAIPL), a Wholly owned subsidiary of the Company.",
+    "doc_id": "106585436",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106595933",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — S. P. Apparels Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631806",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — ' Announcement under Regulation 7(2) of SEBI (PIT) Regulations, 2015.",
+    "doc_id": "106658986",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Agreements — Agreements",
+    "doc_id": "106661226",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Agreements — Agreements",
+    "doc_id": "106661271",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — ' Announcement under Regulation 7(2) of SEBI (PIT) Regulations, 2015.'.",
+    "doc_id": "106667785",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Agreements — Agreements",
+    "doc_id": "106715895",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Agreements — Agreements",
+    "doc_id": "106717850",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — S. P. Apparels Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736918",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737257",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106737799",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Intimation For A Letter Sent To Members'.",
+    "doc_id": "106760760",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'We hereby disclose the disclosure received from Mr. Sundararajan under SEBI((Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106761556",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 06, 2026.",
+    "doc_id": "106808225",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — S. P. Apparels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857064",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106857080",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Updates — 'Updating the new ISIN number from NSDL and CDSL for the split of face value of equity shares of the company from Rs.10 to Rs.2'.",
+    "doc_id": "106879464",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881327",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'the credit confirmation of shares from Depositories with regard to sub division/ split ofequity shares of the Company.'.",
+    "doc_id": "106886421",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "S.P. Apparels is an integrated maker and exporter of knitted garments, mainly infant and children's wear, which it sells to large UK, European and US retailers. It runs its own spinning, knitting, dyeing, printing and sewing operations around Tirupur. In FY26 consolidated revenue was about ₹1,579 crore. The Garment division, which includes the Indian export business, Young Brand Apparels (intimate wear) and the Sri Lanka factories, made ₹1,422 crore, about 90% of the total. The UK sourcing and design arm SPUK made ₹87 crore (about 5.5%), and the domestic Retail division (Crocodile, Angel & Rocket) made ₹72 crore (about 4.5%). Sales for the four quarters to September 2026 were ₹1,601 crore.",
+  "new": [
+   {
+    "name": "Sri Lanka manufacturing base",
+    "kind": "geography",
+    "what": "The company has bought four running, customer-approved garment factories in Sri Lanka, with about 1,700 machines, to get duty-free access to the UK and EU. Three factories are approved and making the company's own export orders. The fourth does job work while it waits for customer approval, which management expects by March, with shipments from April 2027. Management describes Sri Lanka as the group's second manufacturing base and plans 1 to 2 more factories, about 1,000 machines, for FY28.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Subsidiary entered Sri Lanka in January 2025. Factories were added through FY26, and the fourth factory was integrated by Q3 FY26.",
+    "numbers": {
+     "revenue_cr": 45,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 5.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 now ₹150–170 crore, cut from ₹190 crore (₹200–250 crore was stated in May 2026). FY28 'close to INR 400 crores'.",
+     "market": null
+    },
+    "numbers_note": "Management gave two figures for H1 FY27 Sri Lanka revenue on the same call: the CFO said ₹45 crore and the CEO said ₹70 crore. The ₹45 crore figure is used here because it fits Q1's stated ₹25 crore. The share is ₹45 crore against H1 consolidated revenue of ₹853 crore. Sri Lanka sales are booked in S.P. Apparels' own accounts.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY28 target is about ₹400 crore. Against the current ₹1,601 crore of trailing sales that is about 25%, and against the roughly ₹1,900–2,000 crore FY27 run-rate guided it is about 20%. Today's H1 FY27 share is about 5%.",
+    "earnings_effect": "Sri Lanka earns a lower margin than the Indian business: about 10% EBITDA, with no 6.5% duty drawback and with start-up costs. It is pulling the Garment division margin down towards the 15% guidance. Management expects margins to improve as volumes absorb fixed overheads.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sri Lanka is developing into an important second manufacturing base for the group."
+     },
+     {
+      "doc": "T1",
+      "quote": "FY27, we expected INR 190 crores from Sri Lanka. And next year, FY28, we expected INR 400 crores. That is what we have already planned. Now because of this U.S. issue, we may end up anywhere between INR 150 crores to INR 170 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, on the overall revenue, there is Sri Lanka business to an extent of INR 60 crores, which is bringing down the margin where there is only 10% margin there."
+     }
+    ],
+    "watch": "The targets have been cut repeatedly (₹200–250 crore became ₹150–170 crore for FY27), and FY28 depends on the fourth factory being approved on time."
+   },
+   {
+    "name": "Young Brand Apparels (intimate wear) and Salem expansion",
+    "kind": "acquisition",
+    "what": "In 2024 the company acquired Young Brand Apparels, a Chennai-area maker of intimate wear. This took it into a product category it was not in, with customers such as Marks & Spencer, PINK (Victoria's Secret), Jockey and American Eagle. Q2 FY27 was its best quarter ever. New capacity at Salem (40 machines now, planned to reach 300) and Tirupur is being added, and Sri Lanka is being evaluated. The unit was almost entirely US-facing and is now adding UK customers.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired in 2024. The Salem expansion was paused over US tariffs and restarted, with production starting in August 2026.",
+    "numbers": {
+     "revenue_cr": 180.5,
+     "revenue_period": "H1 FY27 (adjusted operational revenue)",
+     "share_of_sales_pct": 21.2,
+     "growth_pct": 29.4,
+     "order_book_cr": 175,
+     "order_value_cr": null,
+     "capex_cr": 5,
+     "target": "'guidance-wise, we would definitely be growing at least at 20%' in FY28. FY27 revenue of ₹340–350 crore was guided in August 2026.",
+     "market": null
+    },
+    "numbers_note": "₹180.5 crore is ₹1,805.3 million from the H1 FY27 presentation. The share is against H1 consolidated revenue of ₹853 crore. Growth is Q2 FY27 year on year. The ₹5 crore capex is the Salem restart figure given in February 2026. FY26 revenue was ₹321 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY26 revenue of ₹321 crore is about 20% of the ₹1,601 crore trailing sales. Guided growth of at least 20% keeps it at roughly 20–25% of sales.",
+    "earnings_effect": "The adjusted EBITDA margin was 17.0% in H1 FY27, up from 13.5%. Adjusted EBITDA rose 34.7% to ₹30.7 crore and PAT rose 29% to ₹19.1 crore. That is at or above the 15% Garment division guidance.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Young Brand Apparels delivered its strongest ever quarter with adjusted operational revenue of INR 109.1 crores, representing growth of 29.4% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, guidance-wise, we would definitely be growing at least at 20%. And the growth will come from Salem."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in Salem we've just started production. We just have 40 machines installed."
+     }
+    ],
+    "watch": "The business is still heavily exposed to US customers and US tariff policy, and management gave inconsistent machine targets for year-end (1,500, 1,250 and 1,300)."
+   },
+   {
+    "name": "Molded bras: new product line at Young Brand",
+    "kind": "product",
+    "what": "Young Brand is buying machinery, and partly a team, from an established maker so it can produce molded, value-added bras. Customers have pushed for this product. Management said orders exist to fill about 200 machines, but full revenue is expected only in the next financial year. The November call referred only to 'other categories in the intimate wear' being effective next year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in August 2026, with investment to start in September–October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10,
+     "target": "'we have orders which can fulfill 200 machines capacity at the moment'",
+     "market": null
+    },
+    "numbers_note": "₹10 crore is the stated maximum investment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. The only sizing is about 200 machines of orders and capex of up to ₹10 crore.",
+    "earnings_effect": "Management describes it as a higher-value luxury product. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So currently, we are in the process of partly acquiring and investing into machinery to be able to manufacture those products. So it's purely molded value-added bras."
+     },
+     {
+      "doc": "T2",
+      "quote": "Investment, I think it shouldn't be more than INR 10 crores kind of investment. That's the maximum."
+     }
+    ],
+    "watch": "There was no update on the November call, so progress on the machinery acquisition and on revenue start is unconfirmed."
+   },
+   {
+    "name": "SPUK scaling: UK design-led sourcing with new large retailers",
+    "kind": "business_line",
+    "what": "SPUK is the company's London-based design and sourcing (trading) arm, set up in 2014. After years of losses and restructuring, it is now growing fast: Q2 FY27 revenue doubled to ₹38.1 crore. It has added three new customers including Marks & Spencer, and it benefits from the India–UK FTA and from sourcing in both India and Sri Lanka.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Incorporated in 2014. The turnaround started with the move to London, and growth accelerated through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": 71,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 8.3,
+     "growth_pct": 111.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Our plan is to reach INR 500 crores in the next 3 to 5 years' time.' Also 'in the next 2-3 years' time, we should be able to grow double, if not double 50% to 100% growth.' FY27 was guided at ₹150 crore in May 2026.",
+     "market": null
+    },
+    "numbers_note": "The order book is GBP 4.5 million. It is not converted because the documents give no GBP rate. The share is against H1 consolidated revenue of ₹853 crore. FY26 revenue was ₹87 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "On management's 2-to-3-year doubling on a run-rate of about ₹140–150 crore, SPUK reaches about ₹300 crore, roughly 15–19% of ₹1,601–2,000 crore of sales. The ₹500 crore target in 3–5 years would be over 25%.",
+    "earnings_effect": "It is a low-margin trading model, with a 4–5% EBITDA target. It was loss-making in Q1 FY27 (EBITDA of minus ₹1.04 crore). Management expects breakeven in Q3 and a positive result in Q4 as fixed costs are spread over more revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our plan is to reach INR 500 crores in the next 3 to 5 years' time."
+     },
+     {
+      "doc": "T1",
+      "quote": "Based on the current business outlook, we expect SPUK to reach EBITDA breakeven in Q3 and turn EBITDA positive in Q4."
+     }
+    ],
+    "watch": "SPUK has a history of losses and repeatedly shifting targets (GBP 13 million, then GBP 50 million, then ₹500 crore), and even at scale its margin stays thin."
+   },
+   {
+    "name": "Shift to adult wear in the core export business",
+    "kind": "product",
+    "what": "The parent company, historically focused on babies' wear, is moving into older children's wear and has started men's and ladies' wear. It is doing this to fill capacity and raise realisations. Export realisation per piece rose about 14.5% year on year in Q2 FY27, which management attributes to a better product mix.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Adult products started coming into production from FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 14.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'there's going to be a mix of about 10% to 20% over a period of time' (November 2025)",
+     "market": null
+    },
+    "numbers_note": "The growth figure is the rise in export realisation per piece, from ₹142.3 to ₹162.9. It is not adult-wear revenue growth.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No adult-wear revenue is given. Management said only that the mix could reach 10–20% over time.",
+    "earnings_effect": "Management expects higher realisations. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With the Garment division, export net sales realization improved to INR 162.9 per piece from INR 142.3 per piece corresponding to the last year, an increase of approximately 14.5%."
+     },
+     {
+      "doc": "T1",
+      "quote": "And already we have started with men's and ladies wear."
+     }
+    ],
+    "watch": "Management says realisation moves with product mix, so the gain may not hold quarter to quarter."
+   },
+   {
+    "name": "Angel & Rocket kidswear brand and D2C retail",
+    "kind": "product",
+    "what": "Angel & Rocket is a licensed premium UK kidswear brand that the company runs in India through its own stores and online. Online/D2C sales have tripled. The Retail division has been EBITDA-positive for 5 quarters. In December 2026 the parent approved a ₹25 crore CCPS investment into the retail subsidiary to cut its debt.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Licence acquired in 2022. Profitability turned positive in Q2 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "'it should be around INR 40 crores in the next 2 years' and '20 to 25 standalone stores' by end of 2028",
+     "market": null
+    },
+    "numbers_note": "The 7 stores sell about ₹70 lakh a month, about ₹0.7 crore. The brand is 12–15% of Retail revenue. The ₹25 crore is the CCPS investment into S.P. Retail Ventures as a whole.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹40 crore in 2 years is about 2.5% of the ₹1,601 crore trailing sales.",
+    "earnings_effect": "The Retail division made EBITDA of ₹0.5 crore in H1 FY27, against a loss of ₹1.5 crore a year earlier. High finance costs keep it below PAT breakeven, which the equity infusion is meant to address.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So typically, it should be around INR 40 crores in the next 2 years."
+     },
+     {
+      "doc": "F028",
+      "quote": "approved to Invest an amount of Rs. 25,00,00,000/- (Rupees Twenty-Five Crores Only) as Compulsorily Convertible Preference Shares (CCPS) in S.P. Retail Ventures Limited (SPRVL)"
+     }
+    ],
+    "watch": "The business is still very small, depends on parent funding, and has yet to show consistent profit after interest."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-16",
+    "what": "Three new UK customers added at SPUK, including Marks & Spencer",
+    "customer": "Marks & Spencer and 2 others",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So, we have another new 3 customers who have been very fully satisfied with our way of working, which includes Marks and Spencer also"
+   },
+   {
+    "date": "2026-11-16",
+    "what": "A new UK customer has started production and shipments",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "A new U.K. customer has commenced production and shipments have already begun."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "A new US customer is due to start production and shipments from February",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Production and shipments for a new U.S. customer are expected to commence from February."
+   },
+   {
+    "date": "2026-08-13",
+    "what": "Three new UK brands added to the garment customer base",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have added three more new U.K. brands into our customer base."
+   }
+  ],
+  "order_book": {
+   "value_cr": 450,
+   "as_of": "2026-11-16 (SPAL only; Young Brand ₹175 crore and SPUK GBP 4.5 million are stated separately)",
+   "doc": "T1",
+   "quote": "Our current order book stands at INR 450 crores from SPAL."
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-13",
+    "kind": "acquisition",
+    "with": "An unnamed existing bra manufacturer",
+    "what": "Young Brand is buying machinery, and partly a team, from an established maker of molded bras",
+    "opens": "A molded value-added bra product line for Young Brand",
+    "value_cr": 10,
+    "doc": "T2",
+    "quote": "So it will only be acquiring machineries from an existing setup from an existing factory who are leaders, pioneers in these products."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The India–UK free trade agreement is now effective, removing the duty disadvantage against Bangladesh",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And the import landed cost is at par with Bangladesh now for India due to FTA thing."
+   },
+   {
+    "condition": "Buyers are shifting sourcing away from Bangladesh towards India and Sri Lanka",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And the customers, they themselves say that they want to reduce the risk of Bangladesh, and they are moving some quantity to India."
+   },
+   {
+    "condition": "Uncertainty over US tariffs deferred orders in Q1 FY27 and is now easing",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The first quarter was impacted by uncertainty around U.S. tariffs, which led some of our American customers to defer order placements."
+   },
+   {
+    "condition": "An India–EU free trade agreement is expected",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We are also awaiting for the EU India free trade agreement to be signed off by end of financial year, which will bring more business into India by Euro Union in the future."
+   },
+   {
+    "condition": "Higher raw material (cotton) costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "On profitability, raw material costs have moved up during the year."
+   }
+  ],
+  "summary": "The largest new elements are the Sri Lanka factories and the Young Brand intimate-wear acquisition. Young Brand is already about a fifth of sales (₹321 crore in FY26, ₹180 crore in H1 FY27) with a margin of about 17%. Sri Lanka made roughly ₹45 crore in H1 FY27; management now expects ₹150–170 crore for FY27, cut from ₹190 crore, and about ₹400 crore in FY28, which would be about 20–25% of today's ₹1,601 crore sales. Sri Lanka earns only about 10% EBITDA and is diluting group margins. SPUK, the UK design-and-trading arm, doubled revenue in Q2 FY27 and targets ₹500 crore in 3–5 years. It is thin-margin and has not yet reached EBITDA breakeven. Smaller items are a molded-bra line at Young Brand (up to ₹10 crore capex, revenue from next year), a shift to adult wear that lifted realisation per piece by 14.5%, and the Angel & Rocket D2C kidswear brand, targeting about ₹40 crore in 2 years. Industry conditions, mainly the UK FTA and buyers moving away from Bangladesh, are supportive. Still unproven: the fourth Sri Lanka factory's approval, the repeatedly reset Sri Lanka and SPUK targets, management's FY27 revenue guidance (now 95% of ₹2,000 crore), and US tariff risk for Young Brand.",
+  "nothing_new_because": null
+ }
+}

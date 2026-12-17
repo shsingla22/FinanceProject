@@ -50,6 +50,11 @@ tokens; reading all 1,254 companies takes several hours and a large share of a p
 kept as it arrives (`readings/{SYMBOL}.json`), so a run stopped by a usage limit loses nothing: `read.py` again
 continues from where it stopped, and later runs ask only about companies whose documents have changed.
 
+A reading made by one model is kept when the model is changed: `NEW_READER_MODEL=claude-opus-5-5 python3 read.py`
+reads only the companies not yet read. **The run of 16–17 December 2026 was read by two models**: claude-fable-5-2
+read the first 289 companies (the largest by market value, and twelve named first) until the plan's Fable limit was
+reached; claude-opus-5-5 read the rest. Every page says which model read it, and the report gives the count of each.
+
 **The data**: `ExchangeFilings/fetch_filings.py` — every filing with NSE for two years, the call transcripts,
 presentations and annual reports filed, and the opening of every letter on orders, agreements, joint ventures,
 acquisitions, launches, press releases and updates of the last year.

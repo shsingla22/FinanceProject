@@ -1,0 +1,653 @@
+{
+ "symbol": "SOMANYCERA",
+ "stamp": "c2e9fd8c70e42546b469968a0e683ae9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:01",
+ "usage": {
+  "input": 94553,
+  "output": 11748,
+  "seconds": 95
+ },
+ "cost_usd": 0.613172,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3111.0,
+   "sales_prev_ttm_cr": 2703.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 861.0,
+   "sales_growth_latest_quarter": 0.256934306569343,
+   "opm_pct": 12.0,
+   "industry": "Ceramics",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1086
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854879",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746765",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631785",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514668",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435315",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845995",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-18",
+    "title": "Investor presentation",
+    "doc_id": "106627665",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Somany Ceramics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509768",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106509794",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106509891",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106516342",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106550372",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106555795",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106587555",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106607435",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — meeting of the unsecured creditors of the Company scheduled to be held on Saturday, 13th June, 2026 pursuant to Order dated 9th April, 2026 of the Honble National Company Law Tribunal, Kolkata Bench (NCLT), in the matter of Scheme of Amalgamation of Somany Bathware Limited, Somany Excel Vitrified Private Limited and SR Continental Limited (hereinafter collectively referred to as the Transferor Com",
+    "doc_id": "106617558",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Somany Ceramics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624990",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Acquisition — Investment of upto Rs. 8 Crores by way of subscription/acquisition of equity shares in M/s. Vintage Tiles Private Limited, an Associate of the Company, in one or more tranches from time to time.",
+    "doc_id": "106625048",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Amalgamation/Merger — Receipt of Corrigendum Order in relation to the First Motion order passed by Hon'ble NCLT, Kolkata Bench on 09th April, 2026 in the matter of Scheme of Amalgamation",
+    "doc_id": "106633106",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Corrigendum to the Notice of Court Convened Meeting of the Equity Shareholders to be held on 13th June, 2026",
+    "doc_id": "106651599",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Corrigendum to the Notice of Court Convened Meeting of the Unsecured Creditors to be held on 13th June, 2026",
+    "doc_id": "106651600",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — Reminder Letter sent to Shareholders regarding Transfer of Equity Shares to the Demat Account of the IEPF Authority.",
+    "doc_id": "106655130",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Intimation to the holders of physical securities to furnish PAN, Shareholders KYC details, Nomination and Bank Account details as per SEBI Circular",
+    "doc_id": "106656067",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — Reminder to claim your unclaimed dividend on the Equity Shares",
+    "doc_id": "106657799",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Acquisition — Intimation of Investment in Sudha Somany Ceramics Private Limited, a Subsidiary of the Company, by way of rights issue on 10th June 2026.",
+    "doc_id": "106660206",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668475",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'Submission of Chairperson's Reports of the National Company Law Tribunal, Kolkata Bench(\"NCLT\") Convened Meetings of Equity Shareholders and Unsecured Creditors of SomanyCeramics Limited'.",
+    "doc_id": "106694941",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Outcome of the Board Meeting held on 13th July, 2026",
+    "doc_id": "106695545",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Acquisition — Board of Directors of Somany Ceramics Limited at their meeting held today i.e. 13th July, 2026, has, inter-alia, considered and accorded in-principle approval for an investment of up to Rs. 58.80 crore in M/s. Siravit Ceramics Private Limited, by way of acquisition and/or subscription of equity shares and/or preference shares, in one or more tranches, resulting in the Company acquiring up to 49% o",
+    "doc_id": "106695552",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Acquisition — The Board of Directors of Somany Ceramics Limited at their meeting held today i.e. 13th July, 2026, has, inter-alia, considered and accorded in-principle approval for an investment of up to Rs. 2.00 crore in M/s. V.S. Industries Private Limited, a company incorporated in Nepal, by way of acquisition and/or subscription of equity shares, in one or more tranches, resulting in the Company acquiring u",
+    "doc_id": "106695555",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Scheme of Arrangement — The Board of Directors of Somany Ceramics Limited at their meeting held today i.e. 13th July, 2026, has, inter-alia, considered and approved an additional investment of up to Rs. 15.00 crore in M/s. Sudha Somany Ceramics Private Limited, a subsidiary of the Company, by way of subscription to equity shares and/or preference shares, in one or more tranches.",
+    "doc_id": "106695556",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — Submission of Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106702581",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Amalgamation/Merger — Order dated 21st July, 2026 passed by National Company Law Tribunal, Kolkata Bench in the Second Motion Petition relating to Scheme of Amalgamation and received on 27th July, 2026",
+    "doc_id": "106712557",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Somany Ceramics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738894",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Update on proposed investment in M/s. Siravit Ceramics Private Limited.",
+    "doc_id": "106812936",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Somany Ceramics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844778",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106844808",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106848006",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Acquisition — Intimation regarding additional acquisition of equity shares in Vintage Tiles Private Limited",
+    "doc_id": "106863966",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Acquisition — Intimation regarding additional acquisition of equity shares in Vintage Tiles Private Limited.",
+    "doc_id": "106877910",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Somany Ceramics makes and sells ceramic, polished vitrified and glazed vitrified (GVT) tiles in India. It sells mainly through a retail dealer network of about 3,100 dealers, with a smaller but growing share of project sales and only about 1.5-2% exports. Tiles come from its own plants, its joint ventures and outsourced vendors. In Q2 FY27 consolidated sales were INR 854 crore, split as tiles INR 723 crore (about 85%), bathware (sanitaryware and faucets) INR 88 crore (about 10%) and building solutions (tile adhesives and construction chemicals) about INR 45 crore (about 5%). Management says bathware and building solutions together make up about 16-17% of revenue.",
+  "new": [
+   {
+    "name": "Building solutions (tile adhesives and construction chemicals)",
+    "kind": "business_line",
+    "what": "This is a tile adhesive and construction chemicals business sold through the same tile dealers. In the last two quarters the company started a large new plant in the North and a plant in the South. The business is growing 40-50% a year and was about INR 45 crore of sales in Q2 FY27. It matters because it is the fastest-growing part of the company and management expects it to carry a slightly better margin than tiles.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The business existed before FY26. The new South plant started around Q1 FY27 and the large North plant around July 2026 and again October 2026 (the dates are stated differently across calls).",
+    "numbers": {
+     "revenue_cr": 45,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 5.3,
+     "growth_pct": 28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are growing at between 40% and 50%, and we would continue to do that. Not adhesive, building solutions. We would continue to do that even next year.",
+     "market": null
+    },
+    "numbers_note": "The INR 45 crore is described as 'approximately' in T1. Share of sales is computed against the INR 854 crore Q2 FY27 sales. The quarter's stated growth was 28%, while the stated run-rate is 40-50%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The business is about INR 45 crore a quarter, or about 5% of the INR 854 crore quarterly sales. Management targets bathware plus building solutions to move from about 16-17% of revenue to 20-25% in two to three years. With bathware near 10-12%, that leaves building solutions at roughly 8-12%.",
+    "earnings_effect": "Management says the non-tile businesses will come 'at a slightly better EBITDA margin' than tiles.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Building Solutions, we did approximately 45 crores at about 28% growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "Building solutions, again, we started a very large plant in the north last month, and our south plant also started last quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Adhesive is doing very well. We are growing at between 40% and 50%, and we would continue to do that."
+     }
+    ],
+    "watch": "Management declined to give an absolute revenue figure for FY27-28, so the 40-50% growth claim has not been tied to stated plant capacity or utilisation."
+   },
+   {
+    "name": "Bathware (sanitaryware and faucets) acceleration and higher JV ownership",
+    "kind": "business_line",
+    "what": "This is an existing sanitaryware and faucet business that is now growing about 15-20% a year and makes up about 10% of sales. The company plans to raise its stake in the sanitaryware joint venture from 51% to 76%, funded from internal accruals. Only about 25% of tile dealers currently stock its bathware, which management presents as the room to grow.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "This is an older business. Guidance was raised to about 20% growth for FY27.",
+    "numbers": {
+     "revenue_cr": 88,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 10.3,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Sanitaryware, we have grown at 20%, and we will grow at 20% for the entire year, and we are looking at a 20% again for the next year.",
+     "market": null
+    },
+    "numbers_note": "T1 gives Q2 FY27 bathware growth as both approximately 18% and 15%. FY26 bathware sales were INR 318.90 crore per P2. Share is computed against INR 854 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Bathware is already about 10% of sales (INR 88 crore of INR 854 crore) and is guided to grow about 20% a year. Combined with building solutions, management targets 20-25% of sales in two to three years.",
+    "earnings_effect": "Management says margins are 'a couple of bits above tiles'. Brass inflation has not been fully passed on in faucets, which dragged Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "INR88 crores for Bathware last quarter at 15%."
+     },
+     {
+      "doc": "T1",
+      "quote": "One capex is the buying extra shares, making our sanitaryware JV, we will go up to 76% from current 51%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our margins are high. Our margins are couple of bits above tiles at any given point of time."
+     }
+    ],
+    "watch": "The market leader holds about half of the faucet market and sets prices, so brass cost increases may continue to squeeze faucet margins."
+   },
+   {
+    "name": "Siravit South tile plant expansion (greenfield GVT capacity)",
+    "kind": "capacity",
+    "what": "The South tile joint venture is doubling its plant at Tirupati. The expansion was first announced at 9 million square metres and is now expected at about 11-12 million square metres, all of it GVT. The board approved an investment of up to INR 58.80 crore for up to 49% of Siravit Ceramics, and the completion timeline has been extended to 8 January 2027. Production is targeted for about September 2027, and management says the expansion lifts both capacity and the GVT mix.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in August 2026 (Q1 FY27 call). Board approval was given on 13 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "This would give us a potential revenue of about INR350 crores.",
+     "market": null
+    },
+    "numbers_note": "INR 250 crore is the total plant capex, funded about 50% debt and 50% equity, with about INR 60 crore coming from Somany. The INR 350 crore potential revenue was stated for the original 9 msm plan. T2 gave the capex as about INR 220 crore and operation at end Q3/early Q4 FY28; T1 revises this to about INR 250 crore and production around September 2027.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated potential revenue of about INR 350 crore equals about 11% of trailing sales of INR 3,111 crore. Against the larger sales base expected about three years out, it falls into the high single digits.",
+    "earnings_effect": "Management says the plant is all GVT, which has 'a slightly better margin'. It is funded partly with debt at the JV level.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are doubling that plant. Currently, we had announced a 9 million square meter expansion, but we believe we will be able to add approximately 11- 12 million square meters in the South."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Siravit total capex would be close to around INR250 crores now with this increase in capex we are talking."
+     },
+     {
+      "doc": "F022",
+      "quote": "accorded in-principle approval for an investment of up to Rs. 58.80 crore in M/s. Siravit Ceramics Private Limited"
+     }
+    ],
+    "watch": "The share acquisition timeline has already been extended once (F028), and the plant is a greenfield build that could slip past September 2027."
+   },
+   {
+    "name": "Debottlenecking and balancing equipment in existing plants",
+    "kind": "capacity",
+    "what": "Balancing equipment and line upgrades in its own plants and joint ventures (Bahadurgarh, Gujarat, Morbi, South, Vintage, Sudha) add about 4 million square metres of annual capacity without new lines. The upgrades also shift the mix toward more value-added products. Management says the extra output is margin-accretive because it comes from the same plants.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Work began in FY27; most of it was to be completed by the end of Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 23,
+     "target": "But overall, we would be, in the entire year, annualized capacity will go up by about 4 million.",
+     "market": null
+    },
+    "numbers_note": "INR 23 crore is the sum of the stated Sudha (INR 15 crore) and Vintage (INR 8 crore) modernisation. It excludes INR 70-80 crore of routine annual capex. In T2, management agreed only 'partly' to an investor's suggestion that debottlenecking could add about INR 300 crore of revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About 4 msm is added on roughly 80 msm of tile capacity (about 5% more volume). The documents give no firm revenue figure for it.",
+    "earnings_effect": "Management says the added capacity 'will only be margin-accretive'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But overall, we would be, in the entire year, annualized capacity will go up by about 4 million."
+     },
+     {
+      "doc": "T2",
+      "quote": "Approximately INR3,700 crores, yes, more or less, give or take, INR50 crores at today's price."
+     }
+    ],
+    "watch": "The upgrades caused plant downtime in Q2 and October 2026, and the payback depends on selling the extra output at value-added prices."
+   },
+   {
+    "name": "Nepal tile venture (V.S. Industries)",
+    "kind": "geography",
+    "what": "The board gave in-principle approval to invest up to INR 2 crore for up to 50% of V.S. Industries, a company incorporated in Nepal. This would give the company a presence in a new country. The completion timeline has been extended by 120 days, and management did not discuss it on the Q2 FY27 call when asked whether the stalled Nepal plan would be revived.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval was given on 13 July 2026 and the timeline was extended on 5 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "INR 2 crore is the approved equity investment, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue or plan figures beyond the INR 2 crore equity limit.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "accorded in-principle approval for an investment of up to Rs. 2.00 crore in M/s. V.S. Industries Private Limited, a company incorporated in Nepal"
+     },
+     {
+      "doc": "F031",
+      "quote": "approved an extension of the indicative timeline for completion of the Proposed Investment by a further period of 120 (one hundred twenty) days beyond the originally envisaged timeline."
+     }
+    ],
+    "watch": "The deal depends on regulatory approvals in India and Nepal and has already been delayed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-13",
+    "kind": "joint_venture",
+    "with": "Siravit Ceramics Private Limited",
+    "what": "In-principle approval to invest up to INR 58.80 crore for up to 49% of the South tile JV, which is doubling its plant",
+    "opens": "About 11-12 msm of new GVT capacity in the South from around September 2027",
+    "value_cr": 58.8,
+    "doc": "F022",
+    "quote": "accorded in-principle approval for an investment of up to Rs. 58.80 crore in M/s. Siravit Ceramics Private Limited"
+   },
+   {
+    "date": "2026-07-13",
+    "kind": "joint_venture",
+    "with": "V.S. Industries Private Limited (Nepal)",
+    "what": "In-principle approval to invest up to INR 2 crore for up to 50% equity",
+    "opens": "A presence in Nepal",
+    "value_cr": 2,
+    "doc": "F023",
+    "quote": "accorded in-principle approval for an investment of up to Rs. 2.00 crore in M/s. V.S. Industries Private Limited, a company incorporated in Nepal"
+   },
+   {
+    "date": "2026-11-05",
+    "kind": "acquisition",
+    "with": "Sanitaryware JV (partner not named)",
+    "what": "Planned increase in the company's stake in the sanitaryware JV from 51% to 76%",
+    "opens": "A larger share of the profits of the faster-growing, higher-margin sanitaryware business",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "One capex is the buying extra shares, making our sanitaryware JV, we will go up to 76% from current 51%."
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "acquisition",
+    "with": "Somany Bathware Limited, Somany Excel Vitrified Private Limited and SR Continental Limited",
+    "what": "Scheme of amalgamation of these wholly owned group companies into the listed company; the NCLT admitted the second motion petition",
+    "opens": "A simpler group structure; this is not a new business",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "has admitted the Second Motion Petition in connection with the Scheme of Amalgamation of Somany Bathware Limited"
+   },
+   {
+    "date": "2026-07-13",
+    "kind": "acquisition",
+    "with": "Sudha Somany Ceramics Private Limited (subsidiary)",
+    "what": "Approved additional investment of up to INR 15 crore, tied to plant modernisation",
+    "opens": "Upgraded capacity at an existing subsidiary",
+    "value_cr": 15,
+    "doc": "F024",
+    "quote": "approved an additional investment of up to Rs. 15.00 crore in M/s. Sudha Somany Ceramics Private Limited"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "acquisition",
+    "with": "Vintage Tiles Private Limited (associate)",
+    "what": "Rights-issue shares worth about INR 4 crore taken in each of two tranches, against an INR 8 crore approval; the stake stays at 50%",
+    "opens": "Modernisation and value addition at an existing JV plant",
+    "value_cr": 8,
+    "doc": "F033",
+    "quote": "has acquired an additional 5,50,000 equity shares of M/s. Vintage Tiles Private Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gas costs rose sharply after the Middle East conflict, from about INR 45 to about INR 70 per standard cubic metre, and tile prices were raised about 16-17% as a full pass-through.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Significant increase in gas pricing, but however, we have been able to pass that on to the consumer."
+   },
+   {
+    "condition": "Export-oriented units in the Morbi cluster are shutting because of high gas costs and collapsing exports, which reduces unorganised competition.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Approximately 35% of Morbi is shut as we speak, and I think another 10% will be shut over Diwali."
+   },
+   {
+    "condition": "Management expects no meaningful new Morbi capacity for 18-24 months, citing gas costs, land costs, currency and freight.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We believe that there is going to be no substantial improvement in increase in capacity in the next 18- 24 months."
+   },
+   {
+    "condition": "Industry tile exports fell about 31% in value in the first five months of FY27, pushing some excess supply into the domestic market. The company says it has held its prices regardless.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Exports, however, declined for the industry very significantly in last quarter."
+   },
+   {
+    "condition": "Brass prices have roughly doubled, and faucet makers have not been able to pass all of it on.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Faucets, on the other hand, considering brass has practically doubled in the last one and a half years, as an industry, we have not been able to pass on all of it."
+   }
+  ],
+  "summary": "Somany remains mainly a tile company (about 85% of sales), and little about it is entirely new. The most important change is an industry shift: the gas price shock has allowed full price pass-through, narrowed the price gap with the Morbi cluster and shut a large part of Morbi's capacity. Of the company's own initiatives, building solutions (adhesives and construction chemicals) is the fastest-growing at 40-50% a year from about INR 45 crore a quarter (about 5% of sales), helped by new North and South plants. Bathware is about 10% of sales and is guided to grow about 20% a year, and the company is raising its sanitaryware JV stake from 51% to 76%. Management targets these two businesses at 20-25% of revenue in two to three years, up from 16-17%, at slightly better margins than tiles. The largest capacity addition is the Siravit South expansion: about 11-12 msm of GVT capacity, about INR 250 crore of total capex, potential revenue stated at about INR 350 crore (about 11% of trailing sales) and production targeted for around September 2027. Debottlenecking adds about 4 msm, and a small Nepal venture is only announced. Still unproven are the Siravit timeline (already extended once), whether price discipline holds if gas prices fall, and absolute revenue figures for the non-tile businesses, which management declined to give.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,854 @@
+{
+ "symbol": "UTKARSHBNK",
+ "stamp": "ac95d0f6b23df74cc472521e7022529b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:41:38",
+ "usage": {
+  "input": 153634,
+  "output": 11251,
+  "seconds": 93
+ },
+ "cost_usd": 0.839556,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3451.0,
+   "sales_prev_ttm_cr": 3533.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 909.0,
+   "sales_growth_latest_quarter": 0.08214285714285707,
+   "opm_pct": -19.0,
+   "industry": "Other Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 1099
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855120",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731727",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624931",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523763",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449995",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842930",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106721123",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Clarification to intimation dated November 11, 2025'.",
+    "doc_id": "106442478",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Utkarsh Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444663",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Press Release on the Unaudited Financial Results for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106444897",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106444917",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 13, 2025.",
+    "doc_id": "106467866",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106467867",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106467868",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Amalgamation/Merger — Update on Scheme of Amalgamation - Intimation of NCLT filing",
+    "doc_id": "106479309",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Appointment — Appointment of Mr. Ritesh Kumar as Chief Compliance Officer of the Bank w.e.f. December 31, 2025.",
+    "doc_id": "106483831",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Resignation — Resignation of Mr. Pramod Kumar Dubey as Executive Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484443",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 03, 2026.",
+    "doc_id": "106486833",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Appointment — Appointment of Dr. Ram Jass Yadav as Non- Executive Non-Independent Director of the Bank w.e.f. January 03, 2026.",
+    "doc_id": "106486845",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Business Updates for quarter and nine months ended December 31, 2025'.",
+    "doc_id": "106487863",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Utkarsh Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516109",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release on the un-audited financial results for quarter and nine months ended December 31, 2025 \".",
+    "doc_id": "106516139",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Scheme of Arrangement — Update on Scheme of Arrangement - Receipt of order from the Hon'ble National Company Law Tribunal.",
+    "doc_id": "106534396",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Resignation — Resignation of Hitain Sharma as Other of the company w.e.f. February 27, 2026.",
+    "doc_id": "106546865",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Cessation — Cessation of Mr. Muralidharan Rajamani as Non- Executive Non-Independent Director of the Bank w.e.f. March 02, 2026.",
+    "doc_id": "106547956",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Utkarsh Small Finance Bank Limited has update Intimation under Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106560554",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Utkarsh Small Finance Bank Limited has informed the sale of NPA and written-off loans to ARC",
+    "doc_id": "106570485",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — the Proceedings of NCLT Convened Meeting of the Unsecured Creditors held on March 28, 2026.",
+    "doc_id": "106573279",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates, as per the attachment",
+    "doc_id": "106575376",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — the Voting Results and Scrutinizer Report of NCLT Convened Meeting of Unsecured Creditors held on March 28, 2026.",
+    "doc_id": "106577541",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — un-audited/ Provisional business update for quarter and year ended March 31, 2026",
+    "doc_id": "106579775",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-05",
+    "title": "General Updates — Provisional Business Updates for the quarter and year ended March 31, 2026 (Un-audited)",
+    "doc_id": "106579786",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-05",
+    "title": "General Updates — Update on the Scheme of Amalgamation- Filing of Joint 2nd Motion petition with NCLT",
+    "doc_id": "106579787",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "General Updates — the ESG Rating.",
+    "doc_id": "106600486",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Utkarsh Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616080",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Press Release — a press release dated May 09, 2026, titled \"the Audited Financial Results for the quarter and Financial Year ended March 31, 2026.\".",
+    "doc_id": "106616094",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106616096",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106616097",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Update on Scheme of Arrangement.",
+    "doc_id": "106632230",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106638991",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 20, 2026.",
+    "doc_id": "106668956",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Appointment — appointment of Mr. Sarjukumar Pravin Simaria as Whole-time Director (Executive Director) of the Bank w.e.f. Jun 22, 2026.",
+    "doc_id": "106668959",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Change in Management — Utkarsh Small Finance Bank Limited has informed the Exchange that in compliance with the approval granted by RBI for his appointment as Whole Time Director, Mr. Sarjukumar Pravin Simaria is relinquishing his position as Chief Financial Officer of the Bank with effect from the close of business hours on June 20, 2026",
+    "doc_id": "106668961",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Outcome of Board Meeting - Raising of Funds",
+    "doc_id": "106668964",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106668966",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — of NPA and written-off loans to ARC",
+    "doc_id": "106678056",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — General Updates with respect to newspaper advertisement of the proposal for the sale of NPA andwritten-off loans to ARC",
+    "doc_id": "106678466",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI listing regulations)",
+    "doc_id": "106681301",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Certificate of Compliance with Cybersecurity guidelines issued by RBI and SEBI Cybersecurity and Cyber Resilience Framework''.",
+    "doc_id": "106682400",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Newspaper Publication regarding hearing of Petition in connection with the Scheme of Amalgamation of Utkarsh CoreInvest Limited with Utkarsh Small Finance Bank Limited",
+    "doc_id": "106683832",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "General Updates — Business Updates for the quarter ended June 30, 2026.",
+    "doc_id": "106686983",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 21, 2026.",
+    "doc_id": "106704671",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Call option Notice for ISIN: INE735W08038",
+    "doc_id": "106706657",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Utkarsh Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106721086",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106721120",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106746693",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Migration of Core Banking System.",
+    "doc_id": "106749493",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates on ESG Rating",
+    "doc_id": "106752454",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778619",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 19, 2026.",
+    "doc_id": "106785558",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Appointment — Appointment of Mr. Manmohan Shetty as Chief Financial Officer of the Bank w.e.f. September 19, 2026.",
+    "doc_id": "106785559",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106794203",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106802213",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — the Business Updates for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106808621",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Utkarsh Small Finance Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842850",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Unaudited Financial Results for the quarter and half year ended September 30, 2026.\"",
+    "doc_id": "106842922",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Regulation 52(7) and Regulation 52 (7A) of Securities and Exchange Board ofIndia (Listing Obligations and Disclosure Requirements) Regulation 2015.",
+    "doc_id": "106842965",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Updates — Intimation under Regulations 30 and 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106873531",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'change in address of the Corporate Office of the Registrar and Share Transfer Agent of the Bank '.",
+    "doc_id": "106875348",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Utkarsh Small Finance Bank is a lender that grew out of microfinance. It has 1,110 banking outlets in 27 states and union territories, about 5.21 million customers, and is concentrated in Bihar and Uttar Pradesh. Its ₹20,062 crore gross loan book at September 2026 was split as follows: joint-liability group (JLG) microfinance 24%, micro-banking business loans (MBBL) 13%, retail MSME loans 22%, wholesale lending including business banking 18%, housing 5%, commercial and construction vehicles 5%, and others such as gold, personal loans and overdrafts against fixed deposits 14%. Secured loans have risen to 52% of the book. The loans are funded by ₹23,869 crore of deposits. Its 'sales' are interest income, which was ₹3,451 crore over the last four quarters. The bank is still loss-making after the microfinance stress of FY26: net loss was ₹70 crore in Q2 FY27 and ₹104 crore in H1 FY27, against pre-provision operating profit of ₹85 crore in Q2.",
+  "new": [
+   {
+    "name": "Micro-Banking Business Loans (MBBL)",
+    "kind": "product",
+    "what": "These are individual, separately underwritten business loans to microfinance customers who have repaid well in group loans, and they have recently been extended to new-to-bank customers. The book has grown from a small base to ₹2,574 crore, about 13% of the total loan book and 35% of the micro-banking portfolio. It is covered by the government CGFMU credit guarantee. The product is replacing group lending as the main growth engine of the microfinance franchise.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over about four years; disbursements accelerated in the last year (T2: 'We have built up this business over a period of last 4 years').",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 146,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our range will be 15% to 20% growth as far as the JLG and the Micro Banking is concerned.",
+     "market": "With penetration currently at around 20% of our customer base, there remains considerable opportunity to scale this business further."
+    },
+    "numbers_note": "The portfolio is ₹2,574 crore at Sep-26 per the P1 micro-banking slide (₹2,586 crore in the loan build-up chart, which includes ₹12 crore of government-scheme loans). Growth of 146% is year-on-year. The 13% share is of the loan book, not of interest income. MBBL yield is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "MBBL is already ₹2,574 crore of a ₹20,062 crore book, about 13%. Even if it grows only at the stated 15–20% micro-banking range while the bank grows 25–30%, it would stay roughly in the 10–25% range of loans and of interest income.",
+    "earnings_effect": "Management says it has better asset quality than group loans: post-April-2025 MBBL NPA is about 0.3%. It is also covered by CGFMU, which reimburses about 72–73% of losses but costs a premium of about 1% of disbursements. Its margin relative to the rest of the book is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The micro banking business loan portfolio registered growth of 146% yearon-year and 15% sequentially during quarter 2 FY27"
+     },
+     {
+      "doc": "T1",
+      "quote": "With penetration currently at around 20% of our customer base, there remains considerable opportunity to scale this business further."
+     },
+     {
+      "doc": "T2",
+      "quote": "And out of that particular pool, we have only 0.3% as NPA."
+     }
+    ],
+    "watch": "The book is young and growing fast in the same Bihar/UP geography that produced the JLG losses, and the CGFMU window that protects it is currently closed to fresh guarantees."
+   },
+   {
+    "name": "Micro LAP (small-ticket loans against property)",
+    "kind": "product",
+    "what": "These are small loans against property, under ₹25 lakh each, sold within the MSME business. Management describes the segment as newly started and says it earns disbursement yields of about 18%, well above the roughly 12.7% average MSME disbursement yield. It is lent at a loan-to-value of only 50%. It is one of the main forms of property-backed lending the bank says will be its largest segment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as 'newly started' in the FY26 calls (T3, T4); first mentioned in the Q2 FY26 call (T5).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no separate Micro LAP portfolio figure. It sits inside the ₹4,489 crore MSME book, which grew about 8% year-on-year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No portfolio size, disbursement figure or target is given for Micro LAP on its own. Only the combined MSME book of ₹4,489 crore (22% of loans) is stated.",
+    "earnings_effect": "Higher yield than the rest of the MSME book: about 18% against about 12.7% average MSME disbursement yield. Credit cost is not stated separately.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "MSME loan book expanded by 15% year-on-year to INR4,456 crores, supported by the newly started Micro LAP segment which is delivering disbursement yield of ~18%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The MSME portfolio expanded by around 8% year-on-year to INR4,489 crores, with Micro-LAP continuing to deliver disbursement yields of ~18%."
+     }
+    ],
+    "watch": "MSME growth slowed to about 8% year-on-year, MSME slipped ₹64 crore into NPA in Q2, and property recoveries through SARFAESI take 6–8 months."
+   },
+   {
+    "name": "Gold loans",
+    "kind": "product",
+    "what": "Gold loans are a newer secured product the bank is now pushing through a digital loan origination system. The book was about ₹300 crore at the Q1 FY27 call and 'INR400 crores plus' at the Q2 call. Management names gold as one of its two preferred forms of collateral, alongside property.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started roughly 1–2 years ago per management; being expanded through the digital LOS in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 400,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Gold Loan, which we think that we'll be able to grow bigger this year.",
+     "market": null
+    },
+    "numbers_note": "The order_book_cr field holds the stated gold loan portfolio of about ₹400 crore (T1), up from about ₹300 crore (T2). The stated disbursement yield is about 12%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹400 crore at a stated yield of about 12% is roughly ₹48 crore a year of interest, about 1.4% of the ₹3,451 crore of trailing interest income. No numeric target is given that would push it much higher.",
+    "earnings_effect": "Lower yield (about 12%) than the bank's average yield on advances of 15.9%, but secured by gold. No margin or profit effect is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our gold portfolio is around INR400 crores plus right now."
+     },
+     {
+      "doc": "T2",
+      "quote": "In Gold loan, we are around INR300 crores right now."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are also expanding gold loan penetration through our digital loan origination system, which is expected to improve turnaround time, process controls and operational efficiency."
+     }
+    ],
+    "watch": "It is still a very small part of the book, and there is no stated target beyond 'grow bigger'."
+   },
+   {
+    "name": "Business Banking Group (SME working-capital lending)",
+    "kind": "business_line",
+    "what": "These are overdraft and term loans to small and medium-sized companies, fully secured by property with cover above 100%. The business was started in FY21 and is only now becoming a meaningful part of the book. It makes up 41% of the ₹3,085 crore wholesale portfolio and grew 38% year-on-year in Q2 FY27, with more than 290 customers and an average ticket of about ₹4 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started Business Banking in FY21 (P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 38,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "the business banking group, which has huge potential."
+    },
+    "numbers_note": "No rupee figure for BBG alone is stated. 41% of the ₹3,085 crore wholesale book (excluding TReDS) implies about ₹1,265 crore, but this is arithmetic from stated figures, not a disclosed number.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At about 41% of ₹3,085 crore (roughly 6% of the loan book) and growing 38% a year, BBG could plausibly reach 5–10% of interest income within three years. Its yield is not stated; the wholesale disbursement yield is 10.9%, below the bank average.",
+    "earnings_effect": "It is lower-yield than the bank average but fully collateralised. No margin or profit effect is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "while the BBG, the Business Banking Group portfolio recorded strong growth of 38% year-on-year."
+     },
+     {
+      "doc": "P1",
+      "quote": "Started Business Banking in FY21"
+     }
+    ],
+    "watch": "Wholesale lending had ₹33 crore of fresh slippages in Q2 FY27 after years at nil NPA, so asset quality in this segment is not yet proven."
+   },
+   {
+    "name": "New core banking system (Finacle) and digital underwriting",
+    "kind": "technology",
+    "what": "As part of its 'Utkarsh 2.0' project, the bank migrated to a new core banking system in August 2026 and moved retail lending onto a loan origination system with a rules engine. Management says this lets it grow the loan book 25–30% a year on its existing branches and staff, without adding cost. The migration slowed disbursements in August 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Core banking migration downtime was 21–24 August 2026 (F050); launched during Q2 FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 70% or 75% in this year and maybe going back to ~65% because then we will have to catch up for the growth as we speak as we go along in the next year.",
+     "market": null
+    },
+    "numbers_note": "The cost of the project is not stated. The 'target' field quotes the cost-to-income guidance, which management links to productivity gains; cost-to-income was 84% in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal system and does not generate revenue directly. Its effect would come through the growth and cost ratios management targets.",
+    "earnings_effect": "Management expects cost-to-income to fall from 84% to about 70–75% by the end of FY27 and 60–65% in FY28 on flat costs, with the system supporting productivity. In the near term it slowed disbursements.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Bank also launched its new core banking system during the quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "The disbursements for quarter 2 got a little impacted because we launched our new CBS."
+     },
+     {
+      "doc": "F050",
+      "quote": "the Bank is undertaking migration to a new Core Banking System"
+     }
+    ],
+    "watch": "The promised productivity gains, and the 25–30% growth without extra cost, are not yet visible: loan growth was 7.5% year-on-year in H1 FY27."
+   },
+   {
+    "name": "NRI deposit services",
+    "kind": "customer_class",
+    "what": "The bank launched services for non-resident Indians in Q3 FY26 to widen its retail deposit base. It is a liability-side product meant to support cheaper, more granular funding rather than loan income. No figures are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q3 FY26 (October–December 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a deposit product, and no deposit or fee figures are disclosed for it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The quarter also marked the launch of NRI services, which has delivered encouraging traction within its first month."
+     }
+    ],
+    "watch": "It has not been mentioned again in later calls, so its contribution is unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The MFIN Guardrail 2.0 rules, effective April 2025, cap microfinance borrowers at three lenders. This made many customers ineligible for loans and caused the bank's stress and its shrinking JLG book. Management says new lending under these rules is behaving well.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "One of the more significant developments this year has been the rollout of the revised regulatory framework under MFIN Guardrail 2.0, effective April 1, 2025, which limits borrower-level leverage to a maximum of 3 lenders"
+   },
+   {
+    "condition": "The government CGFMU credit guarantee covers about ₹6,500 crore of the bank's microfinance loans. It reimburses about 72–73% of losses and gave a ₹75 crore provision benefit in Q1 FY27. However, the scheme is closed to fresh guarantees while its next phase awaits approval.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The CGFMU window is currently not open for fresh loan guarantees, as the scheme is undergoing the government approval process for its next phase."
+   },
+   {
+    "condition": "Policy interest rates are rising. Management says about 80% of deposits are fixed-term, so funding costs will rise only with a lag, and it expects to pass some of the increase on through floating-rate loans.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, the hit because of the increasing rate of interest, will not come immediately."
+   },
+   {
+    "condition": "The microfinance industry shrank about 30% and lenders stopped adding new customers. Management sees this as unserved demand it can now capture in its core geographies.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Actually, if you really ask me, in JLG, the way it has happened during last 4 to 5 years, people have not gone for new customers at all."
+   },
+   {
+    "condition": "Local weather events (floods in Bihar, drought) and a dip in Maharashtra collections show the core microfinance geographies remain exposed to shocks.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Percentage was close to 98.83%, which was for the month of October, whereas prior to that, we were averaging around 99.5% for full year."
+   }
+  ],
+  "summary": "Little at Utkarsh is truly new. The story is a microfinance lender moving into products next to its core: individual business loans to its own microfinance customers (MBBL), small and larger loans against property, gold loans and secured SME lending, plus a new core banking system. The largest of these is MBBL, at ₹2,574 crore or about 13% of the loan book, growing 146% a year; it could stay at 10–25% of interest income. Business Banking (about 41% of the ₹3,085 crore wholesale book, up 38%) could reach 5–10%. Gold loans (about ₹400 crore) and Micro LAP (yield about 18%, size undisclosed) are still small or unsized. Management's targets for FY28 are 25–30% loan growth, about 55% secured loans, a margin of about 8% and an ROE of about 15%, and it says the new products and flat costs will lower cost-to-income from 84% toward 60–65%. Against that, the bank is still loss-making (H1 FY27 loss of ₹104 crore), loan growth was only 7.5% year-on-year, and secured-book slippages in vehicles, MSME and wholesale continue. The CGFMU guarantee protecting the new microfinance lending is currently closed to fresh cover. No orders, order book or partnerships apply to this bank. The main corporate event, the reverse merger of the promoter holding company into the bank, is structural and does not open any new business.",
+  "nothing_new_because": null
+ }
+}

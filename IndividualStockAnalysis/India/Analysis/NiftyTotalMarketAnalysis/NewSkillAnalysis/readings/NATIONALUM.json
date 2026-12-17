@@ -1,0 +1,891 @@
+{
+ "symbol": "NATIONALUM",
+ "stamp": "98c4cddba37b7b619f1c89603da27651",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:36:55",
+ "usage": {
+  "input": 154481,
+  "output": 13525,
+  "seconds": 108
+ },
+ "cost_usd": 0.8884240000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20465.0,
+   "sales_prev_ttm_cr": 18029.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5419.0,
+   "sales_growth_latest_quarter": 0.2625815470643056,
+   "opm_pct": 44.0,
+   "industry": "Aluminium",
+   "broad_industry": "Non - Ferrous Metals",
+   "market_value_rank": 169
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853226",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726547",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608535",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521634",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434479",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841021",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-14",
+    "title": "Investor presentation",
+    "doc_id": "106780054",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"NALCO Pays Rs. 988.88 crore as dividend to Government of India for FY 2024-25.\".",
+    "doc_id": "106440361",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Imposition of fines by NSE and BSE",
+    "doc_id": "106457098",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s) for Development and Operation of Pottangi Bauxite Mines.",
+    "doc_id": "106464326",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Awarding of order(s)/contract(s) — additional information on awarding of MDO Contract for Development and Operation of Pottangi Bauxite Mines.",
+    "doc_id": "106465222",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Newspaper publication regarding transfer of shares to IEPF",
+    "doc_id": "106468200",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Comments of Board on the fine levied by the Stock Exchanges.'.",
+    "doc_id": "106482586",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106487915",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Appointment — Appointment of Shri Anil Kumar Singh as Director (Commercial) of the company w.e.f. January 07, 2026.",
+    "doc_id": "106490275",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — ' Report on special window for re-lodgement of transfer requests of physical securities of NALCO'.",
+    "doc_id": "106491685",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Newspaper Advertisement about intimation ofElectronic Payment of Dividend.'.",
+    "doc_id": "106503482",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "News Verification — The Exchange has sought clarification from National Aluminium Company Limited with respect to recent news item captioned Nalco eyes 200-300 MW green power capacity backed by battery storage for low-carbon aluminium.. The response from the Company is awaited.",
+    "doc_id": "106508095",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "News Verification — The Exchange has sought clarification from National Aluminium Company Limited with respect to recent news item captioned Nalco eyes 200-300 MW green power capacity backed by battery storage for low-carbon aluminium.. The response from the Company is attached.",
+    "doc_id": "106509173",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — National Aluminium Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513028",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"NALCO Delivers Best-Ever Q3 FY26 and Nine-Month Performance: NALCO achieves Record Q3 FY26 Results; Net Profit at &#8377;1,601 Crore, Nine-Month Profit at &#8377;4,098 Crore\".",
+    "doc_id": "106513586",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106514987",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled \"NALCO Launches IA91 Grade Aluminium Alloy Ingot\".",
+    "doc_id": "106544783",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Imposition Of Fines By BSE And NSE",
+    "doc_id": "106548327",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106552066",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Change in Management — Intimation regarding change in senior management (Revised with minor corrections in Brief profile)",
+    "doc_id": "106552087",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Comments of Board on the fine levied by the Stock Exchanges.'.",
+    "doc_id": "106559538",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — cessation of tenure of Independent Directors.",
+    "doc_id": "106576326",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Cessation — Cessation of Mr Sanjay Lohiya IAS as Non- Executive Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106578456",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"NALCO delivers historic FY26 performance, setting new benchmarks in production and sales.\".",
+    "doc_id": "106578728",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — National Aluminium Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605596",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Historic Annual Profit with Steller Results: NALCO Clocks Record Net Profit of Rs.5,816 crore with Revenue from Operations at Rs. 17,843 crore in FY26.\".",
+    "doc_id": "106606011",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106606263",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — Appointment of Dr. Veena Kumari Dermal, IPoS (DIN: 08890469) as Part-time Official Director of the company w.e.f. 04.05.2026.",
+    "doc_id": "106608381",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Imposition Of Fines By BSE And NSE",
+    "doc_id": "106644893",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Cessation — Cessation of Shri Sachidananda Jena as ED (S&P) w.e.f. May 31, 2026.",
+    "doc_id": "106650377",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Agreements — signing of JV agreement to set up 1,080 MW Thermal Captive Power Plant at Angul.",
+    "doc_id": "106690811",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"NALCO and NLC India Limited sign Joint Venture agreement for 1,080 MW Captive Power Plant at Anugola.\".",
+    "doc_id": "106691000",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Comments of Board on the fine levied by the Exchanges.'.",
+    "doc_id": "106715717",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — National Aluminium Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106720155",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"NALCO Q1 FY27 results: Net Profit soars 88% to Rs.2002.38 crore\".",
+    "doc_id": "106720224",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year 2025-26.",
+    "doc_id": "106731780",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Annual Report for FY 2025-26 to shareholders whose email IDs are not registered'.",
+    "doc_id": "106734588",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Newspaper Publication for dispatach of Notice for 45th Annual general Meeting'.",
+    "doc_id": "106734609",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106738876",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Mr Neeraj as Non- Executive Independent Director of the company w.e.f. August 14, 2026.",
+    "doc_id": "106745481",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Appointment — Brief Profile of Shri Neeraj as Non- Executive Independent Director of the company w.e.f. August 14, 2026.",
+    "doc_id": "106747887",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Imposition of fine by BSE",
+    "doc_id": "106756370",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Imposition of fine by NSE.",
+    "doc_id": "106756944",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Chairman's speech for the 45th Annual General Meeting of the Company scheduled today i.e. Monday, the 31st August, 2026 at 11:00 a.m.",
+    "doc_id": "106761824",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106763125",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"45th AGM OF NALCO: NALCO s Record FY 2025-26 Performance Fuels Ambitious Expansion and Future-Ready Growth\".",
+    "doc_id": "106763189",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — a press release dated September 07, 2026, titled \"NALCO Signs Technology Partnership Agreement with Emirates Global Aluminium.\".",
+    "doc_id": "106772691",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Appointment — Appointment of M/s. B M Chatrath & Co. and M/s. SRB & Associates as Joint Statutory Auditors of the company.",
+    "doc_id": "106780072",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106795018",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \" NALCO showcases investment Opportunities at Angul Aluminium Park at Investor Roadshow in Kolkata and NALCO Pays &#8377;1,083.06 Crore Dividend to Government of India for FY 2025 26\".",
+    "doc_id": "106798748",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Comments Of Board On The Fine Levied By The Exchanges.'.",
+    "doc_id": "106815936",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — National Aluminium Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840719",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"NALCO Scripts History with Best-Ever Half Yearly Financial Results Since Inception. \".",
+    "doc_id": "106841010",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Newspaper publications regarding Unaudited Financial Results (Standalone & consolidated) for the quarter and half- year ended 30.09.2026",
+    "doc_id": "106844782",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"NALCO s proposed Smelter Expansion at Anugola gains momentum with key approvals and partnerships in place\".",
+    "doc_id": "106845804",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"NALCO Signs MoU with RUSAL for Collaboration in Scandium Recovery from Red Mud\".",
+    "doc_id": "106865085",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Incorporation of NLC NALCO Power Private Limited",
+    "doc_id": "106869252",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Imposition of fine by BSE and NSE.",
+    "doc_id": "106874007",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Newspaper publication regarding transfer of shares to IEPF.",
+    "doc_id": "106877814",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "Press Release — a press release dated December 13, 2026, titled \"NALCO signs MoU for Development of Radiation Shielding Tiles, Bricks and Concrete using Red Mud .\".",
+    "doc_id": "106885809",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "National Aluminium Co. (NALCO) is a government-controlled company that runs an integrated chain from bauxite mining to alumina refining, aluminium smelting, captive coal and captive power. The documents give its capacities as 6.825 mtpa of bauxite, 2.1 mtpa of alumina refining, a 0.46 mtpa smelter, 1,200 MW of captive power and 4.0 mtpa of captive coal. It reports two segments. Aluminium metal is sold mostly to domestic customers at LME-linked prices. Alumina (the chemical segment) is sold mainly through export spot tenders, with a growing share sold in India. Management said FY26 revenue came 73% from aluminium and 27% from alumina. Sales for the last four quarters were ₹20,465 crore, and the latest quarter's operating margin was 44%.",
+  "new": [
+   {
+    "name": "5th stream alumina refinery (1 mtpa)",
+    "kind": "capacity",
+    "what": "This is a 1 million tonne a year addition to the 2.1 mtpa alumina refinery at Damanjodi, built with internal cash. Pre-commissioning started in June 2026. In the latest call, management said integrated trials and the start of production are planned for the last week of December 2026 or early January 2027. Ramp-up is expected to take three to five months. Because the smelter needs only about 0.9–0.95 Mt of alumina, almost all of the new output will be sold on the open market. Start-up has slipped repeatedly: commissioning was due in June 2026, and first-year output guidance fell from 5 lakh t (Nov 2025) to 3 lakh t (Jan 2026), then 2 lakh t (Apr/Aug 2026), and is now well under that.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Pre-commissioning started June 2026; production targeted from late December 2026 or early January 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5600,
+     "target": "maybe 0.8 million tonne or 0.75 million ton, 0.8 million ton we'll be able to do next year (FY28); full-year FY27 alumina production guidance 2.45 million tonnes",
+     "market": "Export spot market plus domestic buyers; management expects realisations of about $370–380/t near term and not above $350/t in FY28"
+    },
+    "numbers_note": "Capex of about ₹5,600 crore is from the Aug 2026 call. No revenue has been stated for the new stream.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects an H2 FY27 alumina realisation of about ₹35,000/t. At that price, the guided 0.75–0.8 Mt in FY28 would be worth about ₹2,600–2,800 crore, and the full 1 Mt about ₹3,500 crore. That is roughly 13–17% of the last-four-quarter sales of ₹20,465 crore. It would be lower if alumina falls to the $350/t management expects for FY28.",
+    "earnings_effect": "Management expects the new stream's cost per tonne to be about the same as the existing refinery: lower caustic consumption and manpower cost offset the added depreciation, and there is no interest cost. For H2 FY27 it guided that the first 0.2 lakh t would add about ₹150 crore to PBT.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So integrated trial of the 5th Stream and start of the production, we have planned in last quarter -- last month, last week of the December."
+     },
+     {
+      "doc": "T1",
+      "quote": "Maybe, not 1 million ton, maybe 0.8 million tonne or 0.75 million ton, 0.8 million ton we'll be able to do next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And if we convert to the financial store, it will give INR150 crores extra margin to our PBT."
+     }
+    ],
+    "watch": "Start-up has slipped several times, and the extra tonnes reach a market that management itself expects to stay in surplus, with prices capped near $350/t."
+   },
+   {
+    "name": "0.5 mtpa brownfield smelter expansion at Angul with EGA technology",
+    "kind": "capacity",
+    "what": "NALCO plans to add a 0.5 mtpa smelter at Angul, which would roughly double its current 0.46 mtpa metal capacity. The technology licence with Emirates Global Aluminium is signed and the detailed project report is being prepared. Board approval is expected around February 2027, all packages are to be ordered by December 2027, and groundwork is to start in early 2028. Mechanical completion is targeted for December 2030, with commissioning in the first quarter of 2031. A 1,080 MW captive power plant will be built for it through a 50:50 joint venture with NLC India.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Technology agreement with EGA signed September 2026; DPR under preparation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 17000,
+     "target": "The target we have given to the Ministry is December 30. We will complete the mechanical completion and maybe '31 first quarter, we'll start the commissioning.",
+     "market": null
+    },
+    "numbers_note": "Smelter capex is stated as ₹17,000–18,000 crore; the lower figure is shown. Smelter plus power plant together total about ₹25,000 crore. Management expects about ₹200–300 crore of spending in FY27 and the large outlays from FY29 to FY31.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Commissioning is planned for Q1 2031, which is beyond a three-year horizon, so the smelter adds no sales before then. Its long-run size would be comparable to the existing 0.46 mtpa smelter.",
+    "earnings_effect": "Over the next three years this is a heavy investment phase funded from internal cash, with no revenue. Management says it will hold margins steady until commissioning and that the NLC power joint venture should lower power cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The technology license agreement with EGA is already signed, EGA in Dubai, they will be giving the technology that was signed two months back."
+     },
+     {
+      "doc": "T1",
+      "quote": "There will be around INR17,000 crores or INR18,000 crores of investment."
+     },
+     {
+      "doc": "T1",
+      "quote": "The target we have given to the Ministry is December 30. We will complete the mechanical completion and maybe '31 first quarter, we'll start the commissioning."
+     }
+    ],
+    "watch": "The DPR and board approval are not yet done, land is still being acquired, and the timeline has already slipped by a few months."
+   },
+   {
+    "name": "Pottangi bauxite mine (3.5 mtpa) with overland conveyor",
+    "kind": "capacity",
+    "what": "This is a new bauxite mine with 111 million tonnes of reserves, meant to supply the expanded refinery. In December 2025 a 25-year contract to develop and operate the mine was awarded to Dilip Buildcon at ₹423 per tonne. Mining has not started because local resistance is blocking tree-felling for the approach road and a public hearing on land. The roughly 18 km conveyor will take 2–2.5 years to build, and ore will move by road until then.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Mine developer contract awarded 9 December 2025; start originally targeted for June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 5032,
+     "capex_cr": 1000,
+     "target": "we are hoping that within two, three months, we'll be able to solve this issue and start the mines",
+     "market": null
+    },
+    "numbers_note": "₹5,032 crore is the 25-year contract NALCO awarded, so it is a cost to NALCO, not revenue. ₹1,000 crore is the stated conveyor investment.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The mine supplies NALCO's own refinery and produces no external sales.",
+    "earnings_effect": "Cost is about ₹400–500 per tonne higher until the conveyor is built, because ore will come by road. After that, management expects cost at par with existing mines, plus possible savings from better-quality ore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But our one of the main constraints which we are facing is starting the mines is the clearing of the trees for the road making going from NH to mines."
+     },
+     {
+      "doc": "T1",
+      "quote": "So initially, the cost will be higher in the Pottangi mines."
+     }
+    ],
+    "watch": "Local opposition has already delayed the mine by about six months, and further delay would raise the cost of feeding the new refinery."
+   },
+   {
+    "name": "Domestic alumina sales as a new customer class",
+    "kind": "customer_class",
+    "what": "NALCO has historically exported almost all of its surplus alumina. It now sells a growing amount to Indian buyers: domestic sales rose from 40,000 t in FY25 to about 1.38 lakh t in FY26, and the FY27 target is 2.5–3 lakh t. Management has finalised a domestic bulk pricing mechanism set at import parity to its export tender prices. This reduces reliance on Middle East buyers, whose shipments were disrupted.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Scaled from FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "go to around 2.5 lakh tons to 3 lakhs tons",
+     "market": null
+    },
+    "numbers_note": "Volumes are in tonnes as stated. Q1 and Q2 FY27 domestic alumina sales were 43,000 t and 35,000 t.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At about ₹35,000/t, 2.5–3 lakh t would be worth roughly ₹875–1,050 crore, or 4–5% of ₹20,465 crore. H1 FY27 volumes of 78,000 t are tracking below that target, and these sales largely replace exports rather than add to them.",
+    "earnings_effect": "Management says domestic prices will match export realisations.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This year, '25-'26, we have done around 140,000 tons. We have increased the volumes in domestic sales by around 1 lakh tons."
+     },
+     {
+      "doc": "T1",
+      "quote": "that we have already finalized a pricing mechanism, and that will be in import quality basis"
+     }
+    ],
+    "watch": "H1 FY27 volumes are running well below the 2.5–3 lakh t target."
+   },
+   {
+    "name": "Value-added aluminium products (new wire rod mill, foil, alloy ingot)",
+    "kind": "product",
+    "what": "Management plans a new 60,000 t wire rod mill making more alloy-grade wire rod. Investment of ₹220 crore is approved and a tender has been floated. A 20,000 t foil plant is at the DPR stage, and an annealing furnace will lift rolled-product output from about 2,000 t a month to 2,500 t. An IA91-grade alloy ingot was launched in February 2026. A planned defence and aerospace alloy joint venture with MIDHANI was dropped because its IRR came out negative.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Ingot launched February 2026; wire rod mill investment approved by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 220,
+     "target": "Around 60,000 tons of wire rod mill we are going in. It will take around two years.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "These lines convert existing metal into higher-priced forms rather than adding volume. The extra sales come only from the value-added premium on 60,000 t, which the documents do not quantify.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Around 60,000 tons of wire rod mill we are going in. It will take around two years."
+     },
+     {
+      "doc": "F016",
+      "quote": "NALCO Launches IA91 Grade Aluminium Alloy Ingot"
+     }
+    ],
+    "watch": "The projects are small, still at tender or DPR stage, and their premium has not been disclosed."
+   },
+   {
+    "name": "Critical minerals and red mud by-products (gallium, scandium, lithium, rare earths)",
+    "kind": "technology",
+    "what": "NALCO is running several pilot-scale efforts to recover value from red mud and from the refinery's process liquor:\n- a gallium pilot plant with BARC;\n- rare earths work with NML Jamshedpur;\n- a scandium recovery MoU with RUSAL, signed November 2026;\n- an MoU to use red mud in radiation-shielding tiles and bricks, signed December 2026;\n- a 40% stake in KABIL, which is exploring lithium deposits in Argentina.\nManagement says all of these are at pilot scale and will take two to three years to show commercial results.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Pilots under way from 2025–26; RUSAL MoU 18 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹40 crore is NALCO's equity contribution to KABIL to date. No other values are stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue or target figures, only that these are pilot-scale projects.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "But presently, these all are at pilot scale level."
+     },
+     {
+      "doc": "F055",
+      "quote": "NALCO Signs MoU with RUSAL for Collaboration in Scandium Recovery from Red Mud"
+     }
+    ],
+    "watch": "No commercial process or volumes have been proven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-09",
+    "what": "25-year contract for a mine developer and operator to develop and run the Pottangi bauxite mine, overland conveyor corridor and allied facilities. This contract was awarded by NALCO; it is not a sale won by NALCO.",
+    "customer": "Dilip Buildcon Limited (contractor)",
+    "value_cr": 5032,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "with Base Mining Charges @ Rs.423.00 per ton for a period of 25 years."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-07",
+    "kind": "licence",
+    "with": "Emirates Global Aluminium (EGA)",
+    "what": "Technology licence for smelter technology",
+    "opens": "The technology for the 0.5 mtpa Angul smelter expansion",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "NALCO Signs Technology Partnership Agreement with Emirates Global Aluminium"
+   },
+   {
+    "date": "2026-07-08",
+    "kind": "joint_venture",
+    "with": "NLC India Limited",
+    "what": "50:50 joint venture for a 1,080 MW thermal captive power plant at Angul; the company NLC NALCO Power Private Limited was incorporated in November 2026",
+    "opens": "Power for the new smelter, coal security from NLC's nearby mine at production cost, and lower capex for NALCO. The plant is costed at about ₹12,000 crore; the Aug 2026 call put NALCO's share at about ₹6,000 crore, with NALCO's equity at about ₹1,750 crore at 70:30 debt to equity.",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Agreement was signed on 08.07.2026 with NLC India Limited (NLCIL) to incorporate a Joint Venture Company (JVC) for development of a 4×270 MW (1,080 MW) Thermal Captive Power Plant at Angul, Odisha."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "mou",
+    "with": "RUSAL",
+    "what": "Collaboration on recovering scandium from red mud",
+    "opens": "A possible critical-mineral by-product stream",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "NALCO Signs MoU with RUSAL for Collaboration in Scandium Recovery from Red Mud"
+   },
+   {
+    "date": "2026-12-13",
+    "kind": "mou",
+    "with": "Not named in the filing excerpt",
+    "what": "Development of radiation-shielding tiles, bricks and concrete using red mud",
+    "opens": "A possible use for red mud waste",
+    "value_cr": null,
+    "doc": "F059",
+    "quote": "NALCO signs MoU for Development of Radiation Shielding Tiles, Bricks and Concrete using Red Mud"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Numaligarh Refinery Ltd. (NRL)",
+    "what": "Long-term supply of CP coke",
+    "opens": "Security of supply for a key smelter raw material whose price has risen sharply",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Long term MoU signed with M/s. Numaligarh Refinery Ltd. (NRL) for supply of CP Coke (a critical raw material)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Alumina prices rose on refinery outages in China, Russia and Australia. Management expects H2 FY27 alumina realisation of about ₹35,000/t against ₹33,200/t in H1.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, there is an increase in alumina spot prices realization because some of the refineries issues in China, in Rusal, in Australia also, which has led to increase on these prices of alumina."
+   },
+   {
+    "condition": "Input costs have risen: caustic soda, CP coke and fuel oil all went up, with CP coke rising from about ₹44,600 to ₹63,700 per tonne and further increases expected in Q3.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Increase has been in caustic soda, in CP coke, and in fuel oil."
+   },
+   {
+    "condition": "Shipping restrictions through the Strait of Hormuz disrupted alumina exports to the Middle East, which took 60–70% of exports. Export volume fell 16% year on year in Q2, and only one vessel was dispatched in October.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We could only dispatch one vessel in October."
+   },
+   {
+    "condition": "Management expects a global alumina surplus, with about 1.6 Mt of excess this year and new refineries in Indonesia, India and elsewhere, to cap prices in FY28.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, of course, the pressure will be there, and we are not expecting anywhere more than USD350 of alumina prices which we will be getting in the export market."
+   },
+   {
+    "condition": "Aluminium prices are high, supported by a supply deficit and low global inventories. The company's outlook puts the Q4 2026 LME average at about $2,950–3,150/t.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The LME Aluminium price outlook for Q4 2026 is expected to average between US$ ~$2,950 – $3,150/t."
+   }
+  ],
+  "summary": "Almost everything new at NALCO is capacity in businesses it already runs.\n\nThe nearest change is the 1 mtpa fifth alumina stream. It cost about ₹5,600 crore and is due to start production in late December 2026 or early January 2027, after repeated slippage from June 2026. Management guides 0.75–0.8 Mt in FY28. At the roughly ₹35,000/t realisation it expects for H2 FY27, that is about 13–17% of current sales. Management says the new stream will cost about the same per tonne as the old refinery, but expects alumina to stay in surplus, with export prices not above $350/t.\n\nThe 0.5 mtpa Angul smelter is much larger in the long run, since it would roughly double metal capacity. Its EGA technology licence and the NLC power joint venture are signed, but it needs about ₹17,000–18,000 crore of capex, plus a share of the power plant, and will not run before 2031. It is an investment phase with no revenue inside three years.\n\nThe Pottangi bauxite mine is held up by local resistance and will raise ore cost until its conveyor is built.\n\nSmaller new threads are:\n- growing domestic alumina sales, aiming at 2.5–3 lakh t;\n- a ₹220 crore wire rod mill and other value-added products;\n- pilot-scale critical-mineral projects from red mud, including the RUSAL scandium MoU and gallium with BARC.\nNone of these is yet meaningful against ₹20,465 crore of sales.\n\nIn the near term, earnings depend more on alumina and LME prices and on rising caustic, coke and fuel costs than on anything new.",
+  "nothing_new_because": null
+ }
+}

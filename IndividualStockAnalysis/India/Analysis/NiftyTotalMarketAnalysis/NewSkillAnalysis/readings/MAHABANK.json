@@ -1,0 +1,737 @@
+{
+ "symbol": "MAHABANK",
+ "stamp": "6bc8f349e835e91ac90e422117ba28d7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:36:59",
+ "usage": {
+  "input": 132659,
+  "output": 12093,
+  "seconds": 98
+ },
+ "cost_usd": 0.772496,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 31740.0,
+   "sales_prev_ttm_cr": 27238.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 8606.0,
+   "sales_growth_latest_quarter": 0.207351290684624,
+   "opm_pct": 18.0,
+   "industry": "Public Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 170
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106833744",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106699974",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106601549",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106499167",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828467",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-07",
+    "title": "Investor presentation",
+    "doc_id": "106773789",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Appointment — Appointment of Mr Prabhat Kiran as Executive Director of the company w.e.f. November 24, 2025.",
+    "doc_id": "106454141",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 38,45,77,748 Equity shares of face value of INR 10/- each of Bank of Maharashtra. Date and time of the opening of the offer for Non-Retail Investors: December 02, 2025 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: December 02, 2025 at 3:30 p.m.; Date and time of the ope",
+    "doc_id": "106458446",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 7,69,15,549 equity shares",
+    "doc_id": "106459267",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Disclosure under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106462110",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Disclosure of Provisional Business Figures as on 31.12.2025",
+    "doc_id": "106487116",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Outcome of Board Meeting — Bank of Maharashtra has submitted to the Exchange, the financial results for the period ended December 31, 2025 and Declared Interim Dividend",
+    "doc_id": "106495900",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Press release on the financial results of the Bank for the Quarter ended 31.12.2025\".",
+    "doc_id": "106495928",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106496800",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Notice of Proposed Bank Strike on 27.01.2026",
+    "doc_id": "106506724",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Revision in MCLR Rates",
+    "doc_id": "106514777",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106518447",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — notice of strike proposed on 12.02.2026",
+    "doc_id": "106528779",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106534983",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Update on Election of One Shareholder Director",
+    "doc_id": "106553753",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Appointment — Appointment of Mr Prasenjeet Shrikrishna Fadnavis as Shareholder Director of the company w.e.f. March 24, 2026.",
+    "doc_id": "106565525",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Revision in MCLR rate'.",
+    "doc_id": "106574755",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Communication sent to shareholders",
+    "doc_id": "106576280",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576778",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Updates — 'Compliance of Regulation 31 (4) and 31 (5) of SEBI SAST Regulations, 2011'.",
+    "doc_id": "106579532",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Disclosure of Provisional Business Figures as on 31.03.2026",
+    "doc_id": "106579847",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Appointment — Appointment of Mr Sushanta Kumar Mohanty as Executive Director of the company w.e.f. April 15, 2026.",
+    "doc_id": "106591748",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Outcome of Board Meeting — Bank of Maharashtra has submitted to the Exchange, the Audited financial results for the period ended March 31, 2026.",
+    "doc_id": "106594177",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"Press release on the financial results of the Bank\".",
+    "doc_id": "106594183",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Board recommends dividend of Rs. 1.20 per equity share",
+    "doc_id": "106594214",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Revision in MCLR Rates",
+    "doc_id": "106605533",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Revision in MCLR Rate",
+    "doc_id": "106646726",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106664914",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Disclosure of Provisional Business Figures as on 30.06.2026",
+    "doc_id": "106687007",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Outcome of Board Meeting — Bank of Maharashtra has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106693439",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Press Release — a press release dated July 10, 2026, titled \"Press release on the financial results of the Bank for the Quarter ended 30.06.2026\".",
+    "doc_id": "106693465",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106709897",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Resignation — change in management.",
+    "doc_id": "106709922",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Revision in MCLR Rates",
+    "doc_id": "106710511",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr Naresh Kumar Vashisht as Part-time Non-Official Director on the Board of the Bank w.e.f. August 12, 2026.",
+    "doc_id": "106741964",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Revision in MCLR rates",
+    "doc_id": "106763953",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Establishment of Euro Medium term Note Programme of USD 500 million",
+    "doc_id": "106771879",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — proposed Bank Strike",
+    "doc_id": "106776854",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Appointment — Appointment of Mr Saurabh Kumar as GOI Nominee Director on the Board of the Bank w.e.f. September 10, 2026.",
+    "doc_id": "106779216",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Intimation of Pricing of the Notes under the MTN Programme",
+    "doc_id": "106783744",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Proposed Bank Strike",
+    "doc_id": "106788806",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Outcome of Analyst/Investor Meet",
+    "doc_id": "106792098",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Review of MCLR Rate",
+    "doc_id": "106801262",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Cessation — Superannuation of Mr Amit Srivastava as Chief Vigilance Officer of the Bank w.e.f. September 30, 2026.",
+    "doc_id": "106803432",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — Change in Senior Management",
+    "doc_id": "106804378",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Intimation of ESG Ratings under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106822052",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Bank of Maharashtra has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828430",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Press release on the financial results for the quarter and half year ended 30.09.2026\".",
+    "doc_id": "106828452",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Review of MCLR rates",
+    "doc_id": "106837445",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Retirement — Retirement",
+    "doc_id": "106838509",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Review of MCLR rates",
+    "doc_id": "106865365",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Notice of Strike",
+    "doc_id": "106875698",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Review of MCLR rates",
+    "doc_id": "106883500",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bank of Maharashtra is a government-controlled public sector bank based in Pune (Government of India holds 73.60%). It takes deposits of ₹3,76,407 crore and lends ₹3,29,359 crore (September 2026). The loan book is split corporate and others 35%, retail 29% (housing is the largest part), MSME 18%, agriculture 13% and overseas (GIFT City IBU) 5%. Most of its revenue is interest income, ₹8,607 crore in the September 2026 quarter, of which ₹6,823 crore came from advances and ₹1,704 crore from investments. Non-interest income was ₹1,129 crore, and ₹737 crore of that was recovery from written-off accounts.",
+  "new": [
+   {
+    "name": "GIFT City IFSC Banking Unit (overseas lending)",
+    "kind": "geography",
+    "what": "The bank opened an IFSC Banking Unit at GIFT City and booked its first transactions in September 2025. It lends mainly to corporates through ECBs and global syndications, and plans retail products later. Overseas advances grew from ₹888 crore in September 2025 to ₹18,095 crore in September 2026. That makes the IBU the main reason global loan growth (about 30%) ran ahead of domestic growth (23%). The book was funded partly by FCNR(B) deposits raised through a special RBI window, which has now closed.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "RBI approval on 13 February 2025; first four transactions booked on 13 September 2025 (T3)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We have kept an aspiration of making GIFT City in 12 months minimum 1 billion book.",
+     "market": null
+    },
+    "numbers_note": "Overseas advances were ₹888 crore (Sep'25), ₹6,142 crore (Mar'26), ₹8,106 crore (Jun'26) and ₹18,095 crore (Sep'26), which is 5% of global advances per P1. Management said IBU yields would be given offline. Global yield on advances was 8.86% against a domestic 9.02%. The IBU's interest income is not disclosed.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The IBU book of ₹18,095 crore is about 5% of ₹3,29,359 crore of global advances. It earns a lower yield than the domestic book (global yield 8.86% against domestic 9.02%), so its share of interest income is likely below its share of loans. The FCNR window that funded much of the jump has closed.",
+    "earnings_effect": "Lower margin than domestic lending, as management stated. Management also said the unit turned profitable after all overheads by March 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A large contribution -- significant contribution has come from the IBU and minus the IBU, also, the credit growth in the bank Y-o-Y has been healthy 23%."
+     },
+     {
+      "doc": "T2",
+      "quote": "But yes I'm mindful of the fact that what you are going to get in domestic in terms of profitability, domestic NIM, you will not get that kind of a NIM in overseas business."
+     },
+     {
+      "doc": "T3",
+      "quote": "And what we have done in March in GIFT City, we have achieved after covering the entire overheads, staff cost, premises, everything, including the IT, we have been able to see bottom line positive in the GIFT IBU also."
+     }
+    ],
+    "watch": "The FCNR(B) funding window is closed and IBU yields are undisclosed, so the pace and profitability of further IBU growth are unproven."
+   },
+   {
+    "name": "Gold loans, especially agriculture and MSME gold loans",
+    "kind": "product",
+    "what": "Gold loans are not new, but they have recently become a large and fast-growing part of the book. One driver is RBI rule changes that let some gold loans count as agriculture or MSME priority-sector lending. The bank launched a new MSME gold product and prices the three variants differently. Agriculture gold loans rose from ₹6,500 crore to ₹18,600 crore in a year. Total gold loans are ₹33,000 crore, including roughly ₹5,000 crore through co-lending with gold NBFCs.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Marked as a focus product in FY26; agri and MSME classification followed the RBI guideline tweak 'last year' (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 75,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 75% year-on-year growth is total gold loans as of June 2026 (T2). Agri gold grew from ₹6,500 crore (Sep'25) to ₹18,600 crore (Sep'26). Total gold of ₹33,000 crore is about 10% of global advances. Part of the agri and MSME growth is customers moving over from the retail gold book.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹33,000 crore of gold loans is about 10% of ₹3,29,359 crore of advances. A stated yield of about 9% is close to the bank's average yield of 8.86%, so gold's share of interest income is roughly 10% already.",
+    "earnings_effect": "Management states a yield of about 9%. Co-lending avoids gold safekeeping and insurance costs. Management also says gold loans attract zero risk weight, which eases capital use.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "agri gold loan, INR6,500 crores was the number in September '25, has grown to INR18,600 crores in September '26."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the total gold loan outstanding is INR33,000 crores and MSME gold loan outstanding is around INR2,000 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "But we are getting a yield of almost 9% around in our gold portfolio."
+     }
+    ],
+    "watch": "Part of the growth is reclassification between retail, agri and MSME buckets. Concentration in agri gold during a drought year has not yet been tested."
+   },
+   {
+    "name": "Renewable energy, data centre and infrastructure lending",
+    "kind": "customer_class",
+    "what": "The bank has named renewable energy, data centres, HAM road projects and power transmission as 'bullish' sectors. It has raised its ticket sizes and co-finances with NaBFID, including funding a large data centre in Navi Mumbai. Its current ₹23,000 crore corporate pipeline is about 18% power, 12% road, 10% renewable and 10% metals. Renewable energy loans outstanding were ₹6,170.86 crore at September 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as a focus over FY26 and FY27 (T3, T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR23,000 crores of proposals in pipeline. And up to March '27, we have estimated INR10,000 crores out of this will be getting disbursed.",
+     "market": null
+    },
+    "numbers_note": "Renewable outstanding was ₹5,659 crore at Jun'26 (P2) and ₹6,170.86 crore at Sep'26 (P1). T1 separately says ₹14,000–15,000 crore was 'funded' in renewables over three quarters. That figure does not reconcile with the outstanding balance and may refer to sanctions.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Renewable loans of ₹6,171 crore are about 1.9% of advances. Infrastructure is already 20.61% of funded exposure, so the genuinely new part (renewables and data centres) is modest even with the ₹23,000 crore pipeline.",
+    "earnings_effect": "Not stated. Management says sole-banker roles bring escrow and liability business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So infra, within infra road, power transmission, renewable energy, I think almost INR14,000 crores, INR15,000 crores has been funded in the last 3 quarters in the renewable energy."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, I would not name the account, but the first of the biggest data center in Navi Mumbai is also funded by us along with NaBFID."
+     },
+     {
+      "doc": "P1",
+      "quote": "Renewable energy– Rs. 6170.86 Cr outstanding as on 30.09.26"
+     }
+    ],
+    "watch": "These are large, long-tenor project exposures in sectors new to the bank at this scale. Their credit performance is unproven."
+   },
+   {
+    "name": "Foreign-currency funding: FCNR(B), OFCB and first overseas bond (MTN)",
+    "kind": "capacity",
+    "what": "For the first time in its 92-year history, the bank raised dollar funding at scale. It raised $1.65 billion through FCNR(B) deposits and OFCBs, and issued its first foreign bond: USD 500 million of 5-year notes at 6.112% through the IBU. This gives the IBU and domestic book fixed-cost funding below one-year CD rates of around 7.75%. It does not add revenue directly.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "FCNR(B) mobilisation from July–September 2026; USD 500 million MTN programme established 4–5 September 2026 and priced 17 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "T1 puts FCNR(B) at about ₹7,800–8,000 crore. The USD 500 million MTN is about ₹4,250 crore at 85 per US$; the documents give no rupee figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a funding source, not a revenue line, so it has no direct share of sales.",
+    "earnings_effect": "Management says it lowers funding cost and is fixed for 5 years (FCNR 6.51%, OFCB 6.11%, against 1-year CDs at about 7.75%). It also avoids CRR, SLR and PSL requirements.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we decided to do around $1.5 billion. I can tell you that we did $1.65 billion, putting FCNR (B) and OFCB together."
+     },
+     {
+      "doc": "F039",
+      "quote": "has today concluded the issuance of Senior Unsecured Fixed Rate Notes amounting to USD 500 Million having maturity of 5 years at coupon of 6.112 % p.a."
+     },
+     {
+      "doc": "T1",
+      "quote": "So FCNR (B) is actually fixed 6.51%."
+     }
+    ],
+    "watch": "The cost advantage depends on rates rising, and dollar liabilities bring currency and refinancing risk."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Nine gold-loan and other NBFCs (co-lending)",
+    "what": "Co-lending arrangements, mainly in gold loans, moved to the CLM1 model in March 2026. Exposure is about ₹5,000 crore.",
+    "opens": "Gold-loan volume sourced by NBFC branches without the bank's own safekeeping or insurance costs.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we have signed up co-lending arrangements now with 9 leading NBFCs, all A rated and above."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "NaBFID",
+    "what": "Co-financing of large infrastructure and data-centre projects.",
+    "opens": "Large project lending, plus sole-banker escrow and working-capital business.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So we have been joining hands with these entities, like NaBFID, where we have participated in large transactions also."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Vidarbha Konkan Gramin Bank (from Bank of India), merged into Maharashtra Gramin Bank",
+    "what": "Under the 'one state, one RRB' policy, the bank became sponsor of a single statewide RRB with ₹44,000 crore of business. It took a one-time ₹290 crore MTM hit.",
+    "opens": "Sponsorship of the whole Maharashtra rural regional bank.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So now the entire state of Maharashtra today, we are a single RRB and that RRB, I'm the sponsor bank."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Policy rates have turned up after the 125 bps cut cycle: P1 says RBI raised repo by 25 bps to 5.50%. The bank has also raised MCLR several times through December 2026. T2 says 53% of loans are repo-linked; T1 gives 47% EBLR.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "tomorrow, if there is a rate cut, I can -- I'm sorry, a rate hike in the repo, I will immediately see a big benefit coming because my 53% of loan book now is Repo-linked."
+   },
+   {
+    "condition": "The Maharashtra farm-loan debt waiver is paying government money into agri accounts, including written-off and NPA accounts. Remaining receipts are due by 31 March 2027.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So up to 30th September, out of eligible INR3,500 crores and INR2,700 crores government receivable, we have received around INR1,200 crores, wherein the write-off recovery is INR422 crores."
+   },
+   {
+    "condition": "Expected credit loss (ECL) provisioning rules require extra provisions, which the bank assesses at ₹2,500 crore over four years. It has made ₹750 crore so far.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Our total assessment was that INR2,500 crores is our ECL provisioning to be done in 4 years."
+   },
+   {
+    "condition": "Household savings are moving from bank deposits to mutual funds and SIPs, pushing banks toward refinance, CDs, bonds and equity.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "People are going to other asset classes, SIP, mutual funds and all those things."
+   },
+   {
+    "condition": "El Niño and drought in Maharashtra and Karnataka. Restructuring was approved at SLBC, but management sees no visible stress in agri yet.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But yes, with the El Nino talk around, we are mindful."
+   }
+  ],
+  "summary": "Bank of Maharashtra is a fast-growing public sector bank whose core business is unchanged. Three things are genuinely new or newly large. First, its GIFT City IFSC Banking Unit has grown from ₹888 crore to ₹18,095 crore of loans in a year, about 5% of advances. It earns a lower margin than domestic lending, and the FCNR funding window behind much of that jump has closed. Second, gold loans, especially agriculture gold after RBI reclassification, have reached ₹33,000 crore, about 10% of loans, at a yield of roughly 9%. Third, the bank has built foreign-currency funding for the first time ($1.65 billion of FCNR(B) and OFCB plus a USD 500 million 5-year note at 6.112%), which management says lowers funding cost. It is also expanding into renewables and data-centre finance (₹6,171 crore outstanding, a ₹23,000 crore corporate pipeline). Each of these is an extension of lending rather than a new revenue engine. Together they are unlikely to change revenue mix by more than a few percentage points beyond where gold already stands. In the near term, earnings are helped by rising rates and debt-waiver write-off recoveries, and held back by ECL provisioning. The quality of the rapidly built IBU, gold and project books is still unproven through a downturn.",
+  "nothing_new_because": null
+ }
+}

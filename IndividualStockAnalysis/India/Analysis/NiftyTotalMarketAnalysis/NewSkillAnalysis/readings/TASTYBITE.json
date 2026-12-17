@@ -1,0 +1,426 @@
+{
+ "symbol": "TASTYBITE",
+ "stamp": "1f2fde0df4acc265da712edde0013efc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:44:14",
+ "usage": {
+  "input": 26199,
+  "output": 7486,
+  "seconds": 60
+ },
+ "cost_usd": 0.25451599999999996,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 626.76,
+   "sales_prev_ttm_cr": 566.4,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 176.32,
+   "sales_growth_latest_quarter": 0.32701136449160817,
+   "opm_pct": 7.48,
+   "industry": "Packaged Foods",
+   "broad_industry": "Food Products",
+   "market_value_rank": 1087
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848452",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739738",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435698",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Tasty Bite Eatables Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435745",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106435834",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Clarification letter'.",
+    "doc_id": "106435884",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Management Letter for financial result for quarter and half year ended 30 September 2025\".",
+    "doc_id": "106438702",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of hans Bakker as Non- Executive Director of the company w.e.f. November 14, 2025.",
+    "doc_id": "106444581",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Resignation — Resignation of Mr Sukhdev David Dusangh as Non- Executive Director of the company w.e.f. November 25, 2025.",
+    "doc_id": "106454679",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Newspaper advertisement of Postal Ballot Notice\".",
+    "doc_id": "106456652",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — TASTYBITE Financial result for quarter ended 30 September 2025 in machine readable format.",
+    "doc_id": "106465918",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106484428",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Resignation — Resignation of Mr Pradeep Poddar as Chairman and Non- Executive Independent Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106532203",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Tasty Bite Eatables Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535141",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Management letter for quarter ended 31 December 2025\".",
+    "doc_id": "106535324",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Appointment — Appointment of Mr Tushar Srivastava as senior director of TFS (Tasty Bite Food Service) of the company w.e.f. March 09, 2026.",
+    "doc_id": "106552801",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Resignation — Resignation of Mr Pradeep Poddar as Chairman of the company w.e.f. March 31, 2026.",
+    "doc_id": "106577419",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Appointment — Appointment of Mr Rahul Bhatnagar as Chairman of the company w.e.f. April 01, 2026.",
+    "doc_id": "106577424",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Financial result for quarter and year ended 31 march 2026",
+    "doc_id": "106648552",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Management letter \".",
+    "doc_id": "106648566",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106656198",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Resignation — Resignation of as Associate director of corporate affairs of the company w.e.f. Jun 05, 2026.",
+    "doc_id": "106656206",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 17, 2026. The Board of Directors approved Notice of AGM and Board Report and their annexures and fixed AGM to be held on 13 August 2026",
+    "doc_id": "106701819",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106707284",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation — Resignation of Pradeep Poddar as Non- Executive Independent Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106721676",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Tasty Bite Eatables Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739642",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106744322",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of board meeting held on 05 November 2026 in which board approved financial result for quarter and half year ended on 30 September 2026",
+    "doc_id": "106848383",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates under regulation 30 ( LODR)",
+    "doc_id": "106886529",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tasty Bite Eatables makes prepared foods at its Pune plant: ready-to-eat and ready-to-cook meals, sauces, gravies, curries, paneer and frozen snacks. It sells to retail and foodservice customers in more than 20 countries. It has two main businesses. The Affiliate business supplies sister companies in the Mars group (PBI and other Mars affiliates) and was ₹84.9 crore, or 46% of total revenue, in Q2 FY27. The Third-Party business was ₹99.3 crore, or 54%. Within it, Food Service (QSRs, HoReCa and cloud kitchens, including the new Cheffin brand) was ₹60.0 crore, Premier Foods was ₹30.9 crore and other income was ₹8.3 crore. Total revenue for Q2 FY27 was ₹184.2 crore, up 33% year on year.",
+  "new": [
+   {
+    "name": "Non-PBI Mars affiliate business driven by new launches",
+    "kind": "customer_class",
+    "what": "Besides its long-standing PBI (US) affiliate, the company now supplies other Mars affiliates with newly developed products. Management attributes the growth to innovation and new product launches. This business went from ₹3.8 crore in Q4 FY25 to ₹38.9 crore in Q2 FY27, so it is now one of the largest revenue lines. It also made up for a 40% fall in the PBI business during FY26.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Growth from new launches is first reported in H1 FY26. Revenue grew from ₹36.1 crore in FY25 to ₹89.7 crore in FY26.",
+    "numbers": {
+     "revenue_cr": 38.9,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026); ₹69.5 crore in H1 FY27; ₹89.7 crore in FY26",
+     "share_of_sales_pct": 22.1,
+     "growth_pct": 107,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Innovation is emerging as a likely source for future growth.",
+     "market": null
+    },
+    "numbers_note": "Figures are converted from ₹ million in the presentations (389 million = ₹38.9 crore). The share is ₹38.9 crore against ₹176 crore of Q2 sales (total revenue excluding other income). Across the last four quarters the line adds up to about ₹128 crore (34.5 + 24.2 + 30.6 + 38.9), roughly 20% of the ₹627 crore of trailing sales. The Q3 FY26 figure of ₹34.5 crore is FY26 total minus the other quarters, not a separately reported number.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "On the documents' numbers it is already about 20% of trailing sales (₹128 crore of ₹627 crore) and 22% of the latest quarter. YTD FY27 growth is 124%. No target is given, so a figure above 25% is possible but not stated.",
+    "earnings_effect": "The documents give no separate margin for this business. They credit it, together with the wider Affiliate recovery, for the topline growth.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "Non-PBI Affiliate business grew 145% due to new launches."
+     },
+     {
+      "doc": "F018",
+      "quote": "compensated by 148% growth in Mars Affiliate Business"
+     },
+     {
+      "doc": "P1",
+      "quote": "Our Affiliates Business delivered an exceptional performance, registering year-on-year growth of 65% in Q2 and 55% in H1."
+     }
+    ],
+    "watch": "The business depends on a single related group (Mars) and on new launches continuing to sell. The documents give no visibility on volumes beyond the reported quarters."
+   },
+   {
+    "name": "Cheffin, the company's first Indian consumer (B2C) brand",
+    "kind": "product",
+    "what": "Cheffin is a branded line of 3-pouch, restaurant-style cooking kits for Indian homes, sold online. The company calls it its strategic entry into India's convenience-food market. It launched on Amazon in August 2025, joined Zepto in March 2026, and is now also on Blinkit and Swiggy Instamart. Four Asian Noodles variants were added in Q2 FY27. The company is spending on brand building, distribution and digital marketing.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "August 2025 (Amazon launch)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our objective is not merely to pursue near-term growth but to establish a differentiated consumer brand with a sustainable and scalable business model.",
+     "market": "The presentation shows the Indian ready-to-eat market at USD 6.2 billion in 2025 rising to USD 12.3 billion in 2034 (IMARC source)."
+    },
+    "numbers_note": "Cheffin revenue is not disclosed separately. It is included in Food Service, which was ₹60.0 crore in Q2 FY27, up 21%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or capacity for Cheffin, so it cannot be sized against the ₹627 crore of sales.",
+    "earnings_effect": "It is in an investment phase and is reducing margins. Management says H1 EBITDA grew 22% against 31% revenue growth, mainly because of investment in Cheffin and HoReCa together with input-cost inflation.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Having commenced its journey on Amazon in August 2025, the brand expanded into quick commerce through Zepto in March 2026 and is now also available on Blinkit and Swiggy Instamart."
+     },
+     {
+      "doc": "P1",
+      "quote": "As Tasty Bite’s B2C brand, it marks the Company’s strategic entry into India’s rapidly expanding convenience food market."
+     },
+     {
+      "doc": "P1",
+      "quote": "During H1, EBITDA grew by 22% against revenue growth of 31%."
+     }
+    ],
+    "watch": "Consumer brands in India need sustained marketing spend. No revenue has been disclosed, so it is unproven whether Cheffin can reach a scale that pays back the investment."
+   },
+   {
+    "name": "HoReCa push and Tasty Bite Xclusive own-label B2B brand",
+    "kind": "business_line",
+    "what": "The company is extending its foodservice business, which has historically served QSRs, into hotels, restaurants and cafés (HoReCa). It is doing this through Tasty Bite Xclusive, an own-label B2B brand, and a range of Formed Frozen Products. Management calls this a strategic pillar intended to become a differentiated B2B platform. Food Service as a whole grew 21% in Q2 FY27 and has grown for 12 consecutive quarters.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated in the documents. It is described as an ongoing investment through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The presentation shows the Indian foodservice industry at USD 90 billion in 2025 rising to USD 150 billion in 2034 (Redseer source)."
+    },
+    "numbers_note": "HoReCa and Xclusive revenue are not disclosed separately. Total Food Service, including Cheffin, was ₹60.0 crore in Q2 FY27 and ₹196.3 crore in FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no separate revenue, target or capacity for HoReCa or Xclusive. Only the total Food Service line (about a third of sales) is reported, so the new part cannot be sized.",
+    "earnings_effect": "It is in an investment phase. Management cites investment in HoReCa, with Cheffin, as a main reason EBITDA growth lagged revenue growth.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Similarly, our HoReCa business continues to gain traction, supported by the expansion of our Food Service portfolio and our capabilities in Formed Frozen Products."
+     },
+     {
+      "doc": "P1",
+      "quote": "Tasty Bite Xclusive is the Company’s B2B food service brand serving QSRs, cafés and emerging foodservice formats through an own-label portfolio tailored to their specific requirements."
+     },
+     {
+      "doc": "P1",
+      "quote": "A particularly encouraging aspect of this performance has been the continued momentum in our Food Service business, which has now achieved its 12th consecutive quarter of growth."
+     }
+    ],
+    "watch": "There is no separate disclosure, so investors cannot tell how much of Food Service growth comes from the new HoReCa push or whether it is profitable."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The Middle East crisis has raised the cost of raw materials, packaging and logistics, squeezing operating margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "These developments have contributed to inflationary pressures across raw materials, packaging materials and logistics, impacting operating margins."
+   },
+   {
+    "condition": "Weak US consumer conditions and US tariffs cut the PBI affiliate business by 40% in FY26. PBI was growing again in FY27, up 40% in Q2.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "our PBI business declined significantly due to adverse macroeconomic conditions and US tariff-related challenges."
+   },
+   {
+    "condition": "Demand for convenience and ready-to-eat foods is growing, including in India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Growing Demand for Convenience Food Solutions"
+   },
+   {
+    "condition": "The Central Ground Water Authority ordered environmental compensation of ₹2.01 crore. The National Green Tribunal dismissed the company's appeal on 11 December 2026, and the company is evaluating further legal remedies. The amount is small against sales.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F027",
+    "quote": "Dismissed the appeal of TBEL for the environment Compensation of Rs. 2.01"
+   }
+  ],
+  "summary": "The clearest new driver is the non-PBI Mars affiliate business. It is built on new product launches and has grown from about ₹4 crore a quarter in early 2025 to ₹38.9 crore in Q2 FY27, roughly a fifth of sales. It is the main reason revenue grew 33% in the latest quarter. The company is also building two India-focused platforms. Cheffin is its first consumer brand, sold on Amazon, Zepto, Blinkit and Swiggy Instamart since August 2025. The second is a HoReCa and own-label foodservice push under Tasty Bite Xclusive. Neither discloses revenue, so their size cannot be judged. Management says both are in an investment phase that, together with input-cost inflation from the Middle East crisis, held H1 EBITDA growth to 22% against 31% revenue growth, though PAT rose 51% on lower finance costs. The open questions are whether the Mars-affiliate launches keep growing, given they depend on one related group, and whether Cheffin and HoReCa can reach a profitable scale. No order book, large contracts or partnerships are disclosed.",
+  "nothing_new_because": null
+ }
+}

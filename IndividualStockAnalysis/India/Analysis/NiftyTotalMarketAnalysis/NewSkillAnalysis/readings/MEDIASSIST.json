@@ -1,0 +1,960 @@
+{
+ "symbol": "MEDIASSIST",
+ "stamp": "4d6fdefecc9ba64da51d738a83ea9fee",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:39:18",
+ "usage": {
+  "input": 122152,
+  "output": 15347,
+  "seconds": 121
+ },
+ "cost_usd": 0.7955479999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 961.0,
+   "sales_prev_ttm_cr": 799.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 242.0,
+   "sales_growth_latest_quarter": 0.03862660944205998,
+   "opm_pct": 20.0,
+   "industry": "Insurance Distributors",
+   "broad_industry": "Insurance",
+   "market_value_rank": 1110
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849782",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743817",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624065",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532194",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106436540",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838890",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-09",
+    "title": "Investor presentation",
+    "doc_id": "106733701",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Insights - Q2 & H1FY26 Results'.",
+    "doc_id": "106435981",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Intimation on impacted services of a material step-down wholly owned subsidiary of theCompany'.",
+    "doc_id": "106450239",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — -Intimation on impacted services of a material step-down wholly owned subsidiary of theCompany",
+    "doc_id": "106450241",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — Press Release - Medi Assist Unveils Industry first AI Stack to Power a Borderless, Effortless, and Sustainable Health Benefits Ecosystem",
+    "doc_id": "106451811",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Amalgamation/Merger — Amalgamation/Merger - Merger between wholly owned subsidiary(s) of the Company.",
+    "doc_id": "106480614",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Outcome of Board Meeting — Board meeting held on December 29, 2025.",
+    "doc_id": "106480649",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Intimation under Regulation 31A of SEBI Listing Regulations in relation to requests received for re-classification from promoter and promoter group category to public category of the Company'.",
+    "doc_id": "106492854",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Intimation on conversion of Statutory Auditor''s Firm into an LLP'.",
+    "doc_id": "106511197",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Medi Assist Healthcare Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524088",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 06, 2026.",
+    "doc_id": "106524101",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106524114",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106524126",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524133",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106524160",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Ms Sunita Rebecca Cherian as Non- Executive Director of the company w.e.f. February 06, 2026.",
+    "doc_id": "106524205",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Cessation — Cessation of Ms Himani Atul Kapadia as Non- Executive Independent Director of the company w.e.f. March 14, 2026.",
+    "doc_id": "106524206",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Resignation — Resignation of Mr Himanshu Rastogi as Senior Management Personnel of the company w.e.f. February 06, 2026.",
+    "doc_id": "106524207",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — nomination of a Director on the Board of material wholly owned subsidiary of the Company",
+    "doc_id": "106524225",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Approval of Re-classification request received by the Board under SEBI Listing Regulations.'.",
+    "doc_id": "106524250",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Disclosure of Key Performance Indicators under SEBI ICDR Regulations'.",
+    "doc_id": "106524330",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \" Medi Assist Achieves 24% Revenue Growth, Boosts Margins 154 bps QOQ and Goes Debt-Free\".",
+    "doc_id": "106525413",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Intimation on submission of application to Stock Exchanges for reclassification of certain promoters from promoter and promoter group category to public category'.",
+    "doc_id": "106529770",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — search/ inspection by Department of Goods and Services Tax, Maharashtra",
+    "doc_id": "106537854",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Press release- Medi Assist Expands Global Footprint with Partnership with LawtonAsia, Bringing AI-Powered Health-Tech solutions to Southeast Asia '.",
+    "doc_id": "106546596",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Disclosure of material issue — Update on our earlier intimation dated February 17, 2026 in relation to search/ inspection by Department of Goods and Services Tax, Maharashtra",
+    "doc_id": "106548952",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Intimation on receipt of No-Objection letter(s) from the Stock Exchanges in relation to reclassification of certain promoters from promoter and promoter group category to public category '.",
+    "doc_id": "106578689",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Medi Assist Healthcare Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616002",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106616014",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Change in Management — identification of additional Senior Managerial Personnel of the Company",
+    "doc_id": "106616024",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Appointment — Appointment of Ms PricewaterhouseCoopers Services LLP as Internal Auditors of the company.",
+    "doc_id": "106616025",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "Press Release — a press release dated May 10, 2026, titled \"Medi Assist Delivers Strong FY26 Growth with 25.1% Annual Revenue Growth, Becomes Debt-Free, and Scales AI-Led Healthcare Claims Platform\".",
+    "doc_id": "106616209",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — update on merger of wholly-owned subsidiaries of the Company",
+    "doc_id": "106631345",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Acquisition — acquisition of additional shares of Mayfair We Care Limited, UK, subsidiary of the Company.",
+    "doc_id": "106672501",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — General Updates- Completion of acquisition of additional stake in Mayfair We Care Limited, UK",
+    "doc_id": "106683885",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106699922",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106723957",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106729768",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 08, 2026.",
+    "doc_id": "106733063",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Medi Assist Healthcare Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733069",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Change in Management — change in Management- Change in designation of Dr. Vikram Jit Singh Chhatwal from Whole-time Director to Non-Executive, Non-Independent Director of the Company",
+    "doc_id": "106733091",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Appointment — Appointment of Mr Gaurav Bhatnagar as SMP of the company w.e.f. August 08, 2026.",
+    "doc_id": "106733105",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Press Release — a press release dated August 09, 2026, titled \"Medi Assist Q1 FY27: Revenue Up 24.1% Paramount Integration is at its logical closure; AI Platform Contracts Signed; International Platform Established\".",
+    "doc_id": "106733703",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Communication to shareholders regarding 26th Annual General Meeting, Record Date andDeduction of tax at source on dividend pay-out'.",
+    "doc_id": "106737379",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates- Dispatch of letter to shareholders whose e-mail addresses are not registered withCompany/ Registrar & Transfer Agent/ Depository Participants",
+    "doc_id": "106765089",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates- Business Responsibility & Sustainability Reporting",
+    "doc_id": "106765102",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106804835",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Medi Assist Healthcare Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837087",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026.",
+    "doc_id": "106837111",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Buyback — MEDIASSIST: Medi Assist Healthcare Services Limited has informed the Exchange that the Board of Directors of the Company in their meeting held on October 30, 2026 have approved the Buyback of fully-paid up equity shares of the Company through the tender offer route",
+    "doc_id": "106837158",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"Medi Assist H1 FY27: EBITDA Rises 19.0%; Margins Expand to 20.3% asTechnology Growth and Paramount Integration Drive OperatingLeverage\".",
+    "doc_id": "106838907",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Public Announcement - Buyback of Shares — public Announcement and board resolution for Buyback of Shares",
+    "doc_id": "106842285",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates regarding Public announcement and board resolution for buyback",
+    "doc_id": "106842293",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Ms. Aruna Vaidyanathan as Senior Management Personnel of the Company w.e.f. November 04, 2026.",
+    "doc_id": "106845075",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Press Release ' titled as Medi Assist appoints Aruna Vaidyanathan as Chief Growth & Culture Officer as it consolidates its TPA leadership and expands its platform andinternational businesses",
+    "doc_id": "106861866",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Buyback — the Letter of Offer in relation to the buyback of fully paid-up equity shares of the Company through tender offer route",
+    "doc_id": "106869072",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106884826",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Appointment — Appointment of Mr. Narasimha Prasad Bulusu, Chief People Officer as Senior Management Personnel of the Company",
+    "doc_id": "106884867",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Closure of Buy Back — Closure of Buy Back with effect from December 11, 2026",
+    "doc_id": "106885425",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Medi Assist is India's largest administrator of health insurance benefits (a third-party administrator, or TPA). It processes claims, runs hospital networks, services members and fights fraud for insurers, employers and government health schemes, and is paid mainly as a percentage of the premiums it manages. In H1 FY27 the India TPA business made up 91.5% of operating revenue (₹437.5 Cr): group/corporate business is about 70% of revenue, retail TPA 9.5% and government schemes 12.0%. The platform and health-benefit-administrator business, which licenses its MAtrix software and AI tools to insurers, was 4.2% (₹19.8 Cr), and the international business (Mayfair) was 4.3% (₹20.7 Cr).",
+  "new": [
+   {
+    "name": "Platform & HBA: licensing the MAtrix claims platform to insurers",
+    "kind": "business_line",
+    "what": "Insurers that keep claims in-house now license Medi Assist's MAtrix claims engine and run it with their own staff, instead of handing members to a TPA. Star Health and SBI General are live. Seven insurers are contracted: three are live and four go live in H2 FY27. Premiums running on the platform reached ₹9,648 Cr in H1 FY27, and platform claims grew 917.9%. This gives the company a way into the retail health market, where its TPA share is only 3.7%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "One customer was in its fourth year on the platform by early 2026. The large-scale push began with the Star Health partnership in H1 FY26, and revenue was first reported separately in Q1 FY26.",
+    "numbers": {
+     "revenue_cr": 19.8,
+     "revenue_period": "H1 FY27 (Q2 FY27: ₹11.2 Cr, +94.8% YoY)",
+     "share_of_sales_pct": 4.2,
+     "growth_pct": 69.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I think we're comfortable seeing similar growth rates we should continue to see in these businesses (said in May 2026, after FY26 technology revenue grew 91.9%)",
+     "market": "₹9,648 Cr of premiums on the platform in H1 FY27. With the TPA book, ₹24,752 Cr, described as about a third of India's health premium."
+    },
+    "numbers_note": "The technology slide in P1 uses a narrower SaaS/licence definition and gives H1 FY27 revenue of ₹18.1 Cr (3.79%, +83.8%). The figures here use the 'Platform & HBA' line from T1. FY26 technology revenue was ₹21.7 Cr (2.5% of revenue).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The share rose from 2.5% of revenue in FY26 to 4.2% in H1 FY27 and 4.6% in Q2 FY27, on growth of 70-95%. Management says it is comfortable with similar growth rates, and four more contracted insurers go live in H2 FY27. That would take it beyond 5% of sales, measured against roughly ₹961 Cr of annual sales.",
+    "earnings_effect": "Higher margin than the TPA business. Management says pure technology contracts are possibly on track to earn about double the usual margins (earlier stated as 1.5-2 times). Upfront implementation costs weighed on margins in FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Coming to platform and the HBA revenue was INR11.2 crores during Q2, up 94.8% year-on-year, and INR19.8 crores in H1, up 69.8% year-on-year."
+     },
+     {
+      "doc": "P1",
+      "quote": "7 insurers contracted for our technology"
+     },
+     {
+      "doc": "T2",
+      "quote": "Second is the technology itself is a revenue and a growth contributor and possibly on track to deliver margins that are probably double the usual margins, right, in pure technology contracts."
+     }
+    ],
+    "watch": "Revenue today is a low per-claim SaaS fee, and some contracts are with new-age insurers still building their books, so revenue depends on migrations being completed on time."
+   },
+   {
+    "name": "AI add-on bundles sold separately, including outcome-based fraud contracts",
+    "kind": "product",
+    "what": "Medi Assist has split its AI tools out of MAtrix so insurers can use them on their own claim systems without migrating. The tools are MAven Guard (fraud, waste and abuse), MAven IDP (document reading), NaaS (hospital network and tariffs) and Raksha Prime/MAgnum (instant discharge). It has signed its first gain-share contract, where its pay depends on fraud savings delivered, and one insurer is using the intelligence bundle on its own core system. Management says these bundles could earn 5 to 10 times the current platform revenue per claim.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The AI stack was unveiled in November 2025. The bundles were unbundled from MAtrix by May 2026, and the first outcome-based contract was reported in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 24.5,
+     "target": "these contracts from a per-claim revenue perspective could be anywhere from potentially 5 to 10 times the current revenue per claim construct",
+     "market": "Insurers' claims on the platform: about 7 million claims in H1 FY27, at a base platform fee described as about ₹100-120 per claim."
+    },
+    "numbers_note": "The ₹24.5 Cr is AI spending over the last six quarters under a Board-approved AI roadmap (T2). It is not capex for this product alone. Fraud savings (₹304 Cr in H1 FY27) are savings for insurers, not Medi Assist revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says most add-on revenue is not yet in the numbers. It gives a 5-10 times per-claim uplift but no revenue figure or target.",
+    "earnings_effect": "Management expects AI to move to outcome-based pricing, with higher-margin, non-headcount revenue. It gives no stated margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have, first of our outcomes-based contracts signed, which is our compensation tied to the outcomes that we deliver in fraud, waste and abuse."
+     },
+     {
+      "doc": "T1",
+      "quote": "While there are contracts that are kicking in and slowly sort of inching up, these contracts from a per-claim revenue perspective could be anywhere from potentially 5 to 10 times the current revenue per claim construct, which is the pure SaaS platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have one such signup now where they continue to use their core system, but they are saying, okay, I will use your intelligence bundle on top of my core system."
+     }
+    ],
+    "watch": "Outcome-based pricing is unproven at scale, and insurers may negotiate the share of savings down."
+   },
+   {
+    "name": "Technology deployments outside India (Southeast Asia)",
+    "kind": "geography",
+    "what": "Through Mayfair, now majority-owned, Medi Assist is selling its platform overseas rather than only administering claims. Its first international technology contract went live in Thailand on 1 July 2026, following a partnership with the Thai broker LawtonAsia. The platform is now live in Thailand, Laos and Cambodia, and there are fraud-tool pilots in Southeast Asian markets.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LawtonAsia partnership February 2026; first deployment live 1 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "LawtonAsia partnership gives access to over US$50 million (about ₹425 Cr) of group premiums in the region"
+    },
+    "numbers_note": "US$50 million converted at ₹85 per US$, since the document gives no rate. Technology made up 2.2% of Mayfair's H1 FY27 revenue mix (Mayfair management information). International revenue in total was ₹20.7 Cr.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole international business is 4.3% of revenue and grew 1.1% in H1 FY27. Technology is 2.2% of international revenue, so this is a tiny share of sales today, and no target is given.",
+    "earnings_effect": "Management says overseas yields, margins and willingness to pay for outcomes are far superior to India. Leadership and onboarding costs currently overlap.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our first technology deployment contract went live in Thailand from 1st July 2026 and with multiple corporates onboarded to digital health benefits experience for the first time."
+     },
+     {
+      "doc": "P1",
+      "quote": "Platform live in Thailand, Laos and Cambodia"
+     },
+     {
+      "doc": "T2",
+      "quote": "And those yields and the margins and especially their ability to pay for outcomes is far superior compared to how this market operates."
+     }
+    ],
+    "watch": "International revenue grew only 1.1% in H1 FY27, so the pipeline has yet to show in sales."
+   },
+   {
+    "name": "India outbound travel insurance administration",
+    "kind": "customer_class",
+    "what": "Mayfair has signed contracts with Indian retail insurers that give it access to over half of the travel insurance premiums placed in India. This opens a retail travel line alongside its traditional international corporate and marine work. Retail rose from 2.2% to 4.9% of Mayfair's revenue in H1 FY27, and retail lives grew 19% to 1.59 lakh.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Three travel insurer relationships were reported in February 2026; access to over 50% of travel premiums was reported by May-August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": ">50% of India's travel premiums under contract"
+    },
+    "numbers_note": "Shares of Mayfair revenue come from Mayfair management information in P1.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Retail is 4.9% of an international business that is itself 4.3% of company revenue, and no target is stated.",
+    "earnings_effect": "Management says international yields are often multiple times Indian yields. No margin is stated for this line.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have contracts with Indian traditional in-house retail insurers in place, giving us access to over 50% of the travel premiums that are placed in India."
+     },
+     {
+      "doc": "T2",
+      "quote": "especially considering that the yields in the international business are often multiple times the yields in the Indian business."
+     }
+    ],
+    "watch": "Leisure travel fell over 20% and student travel abroad over 35% in Q1 FY27, so volumes depend on travel demand."
+   },
+   {
+    "name": "Health Benefit Administrator for NPS Swasthya (PFRDA)",
+    "kind": "customer_class",
+    "what": "Medi Assist is the first health benefit administrator for NPS Swasthya, a PFRDA scheme that lets pension subscribers use part of their pension savings for health expenses. Medi Assist's platform connects subscribers, pension funds, the central recordkeeping agency, insurers and hospitals. The scheme launched on 1 October 2026, with two pension fund managers (Tata and Axis) integrated.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Shown as live in August 2026; formally launched 1 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "NPS subscribers, described only as 'millions of subscribers'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, fee or subscriber figure is given. Management says it is in the initial stages.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "Medi Assist has become the first Health Benefit Administrator (HBA) for the initiative, providing the digital infrastructure for claims administration and service coordination."
+     },
+     {
+      "doc": "T2",
+      "quote": "And today, it's in the initial stages, but we hope that the scheme will extend to a substantial part of the NPS membership, and it's been formally notified as a product and offering."
+     }
+    ],
+    "watch": "Revenue depends on how many subscribers opt in, which is unknown."
+   },
+   {
+    "name": "Paramount TPA acquisition, now fully integrated",
+    "kind": "acquisition",
+    "what": "Medi Assist acquired Paramount Health Services, another TPA, consolidating it from 1 July 2025. The acquisition raised its group market share to 34.1% (H1 FY27) and quarterly revenue from about ₹190 Cr to ₹241.5 Cr. Integration is complete: Paramount's business was transferred to Medi Assist TPA in February 2026, all claims run on MAtrix, and headcount is 800+ lower. The EBITDA margin has recovered from 17.1% to 20.4%.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Consolidated 1 July 2025; integration completed in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our steady-state margins are 22%, 23% in the core business",
+     "market": null
+    },
+    "numbers_note": "Paramount's standalone revenue after integration is not disclosed. At September 2025, Paramount contributed ₹488 Cr of group premiums and ₹104 Cr of retail premiums.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is already merged into the base and the company no longer reports it separately.",
+    "earnings_effect": "It diluted margins at first (22.1% in Q1 FY26 to 17.1% in Q2 FY26), and they have since recovered to 20.4%. Management targets a return to 22-23% in the core business. Amortisation of acquired customer relationships (about ₹3.5 Cr a quarter) continues.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Q2 is our first like-to-like quarter since the Paramount acquisition, with integration now complete and all Paramount claims running on MAtrix."
+     },
+     {
+      "doc": "T1",
+      "quote": "It moved to 17.1% in Q2 immediately after the acquisition, and since then recovered to 20.4% in Q2 this year on a much larger revenue base."
+     }
+    ],
+    "watch": "Group retention has fallen to 90.5% (historically 93-94%), and India TPA revenue grew only 1.2% in Q2 FY27, so recovery over 3-4 quarters is still unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-05",
+    "what": "Deployment of the MAtrix claims platform at Star Health; full-scale deployment in under six months",
+    "customer": "Star Health and Allied Insurance",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "We executed an industry-first strategic partnership with Star Health and Allied Insurance Company for deploying our MAtrix claims platform."
+   },
+   {
+    "date": "2026-11-02",
+    "what": "About ₹758 Cr of incremental retail premiums contracted onto the platform, with four insurers going live",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "And we also have contracted from an H1 basis of the insurers that we contracted about INR758 crores of incremental premiums, with four of those insurers going live in this quarter."
+   },
+   {
+    "date": "2026-10-01",
+    "what": "Appointed first Health Benefit Administrator for NPS Swasthya",
+    "customer": "PFRDA",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F046",
+    "quote": "Medi Assist has become the first Health Benefit Administrator (HBA) for the initiative, providing the digital infrastructure for claims administration and service coordination."
+   },
+   {
+    "date": "2026-07-01",
+    "what": "First international technology deployment contract live in Thailand",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Our first technology deployment contract went live in Thailand from 1st July 2026 and with multiple corporates onboarded to digital health benefits experience for the first time."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "First outcome-based (gain-share) fraud, waste and abuse contract",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "we have, first of our outcomes-based contracts signed, which is our compensation tied to the outcomes that we deliver in fraud, waste and abuse."
+   },
+   {
+    "date": null,
+    "what": "MAtrix live at SBI General",
+    "customer": "SBI General",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "End-to-end claims platform; live at Star Health and SBI General"
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Contracts with Indian insurers covering over half of India's travel premiums",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We have contracts with Indian traditional in-house retail insurers in place, giving us access to over 50% of the travel premiums that are placed in India."
+   },
+   {
+    "date": "2026-11-02",
+    "what": "An insurer adopts the AI intelligence bundle on its own core system without MAtrix",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have one such signup now where they continue to use their core system, but they are saying, okay, I will use your intelligence bundle on top of my core system."
+   }
+  ],
+  "order_book": {
+   "value_cr": 321.7,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "The contract liability was INR321.7 crores versus INR280.2 crores at the end of FY26."
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-01",
+    "kind": "acquisition",
+    "with": "Existing shareholders of Mayfair We Care Limited, UK",
+    "what": "Raised its stake in Mayfair from 60% to 91.75%",
+    "opens": "A majority-owned vehicle for international growth and overseas technology deployment",
+    "value_cr": 7.57,
+    "doc": "F034",
+    "quote": "The total consideration for the acquisition is Rs. 7,56,79,379.98 (equivalent to GBP 589,270 as of the remittance date)."
+   },
+   {
+    "date": "2026-02-27",
+    "kind": "partnership",
+    "with": "LawtonAsia (Thailand insurance broker)",
+    "what": "Deploys Medi Assist's AI-enabled technology for policyholders in Southeast Asia",
+    "opens": "Southeast Asian market; management cites access to over US$50 million of group premiums",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "today announced a strategic partnership with LawtonAsia to enhance the member experience for policyholders across Southeast Asia."
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "partnership",
+    "with": "PFRDA (NPS Swasthya)",
+    "what": "Health benefit administrator and technology platform for the NPS Swasthya scheme",
+    "opens": "Pension-funded healthcare, a new customer class",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "Medi Assist has become the first Health Benefit Administrator (HBA) for the initiative, providing the digital infrastructure for claims administration and service coordination."
+   },
+   {
+    "date": "2025-11-05",
+    "kind": "licence",
+    "with": "Star Health and Allied Insurance",
+    "what": "Licensing and deployment of the MAtrix claims platform",
+    "opens": "Platform revenue from India's large in-house retail insurers",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "We executed an industry-first strategic partnership with Star Health and Allied Insurance Company for deploying our MAtrix claims platform."
+   },
+   {
+    "date": "2026-05-11",
+    "kind": "partnership",
+    "with": "Freedom Health, Himalayan Everest Insurance, Royal Insurance Corporation of Bhutan",
+    "what": "Cross-border administration partnerships",
+    "opens": "Inbound and outbound healthcare administration with neighbouring markets",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We also built some key global partnerships with Freedom Health, Himalayan Everest Insurance, and Royal Insurance Corporation of Bhutan, expanding our ability to deliver outcomes for both inbound and outbound healthcare administration."
+   },
+   {
+    "date": "2026-07-16",
+    "kind": "technology_tie_up",
+    "with": "UIDAI",
+    "what": "Integrated Aadhaar Offline Verification into its platforms as a registered verification entity",
+    "opens": "Identity verification to cut fraud and paperwork",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "today announced the integration of UIDAI’s Aadhaar Offline Verification Framework into its health benefits platforms after becoming a registered Offline Verification Seeking Entity (OVSE)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Under GST changes, corporates get input tax credit on group health premiums, which management expects to lead to richer benefits and 9-10% same-store growth",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And we also expect that there could be further expansion of benefits in the group business on account of the recent GST-related announcements where the corporates will get the input tax credit benefit even on the group business while the GST is not going away."
+   },
+   {
+    "condition": "IRDAI consultation paper on insurers' expenses of management, with possible pressure on TPA fees; management also sees an outsourcing opportunity",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I think in some ways the TPA industry has already gone through changes like this over the years. You've seen our yields decline, you've seen insurers and the regulator, especially through the previous master circular, hold us accountable for service delivery outcomes and reducing customer grievances."
+   },
+   {
+    "condition": "Flat IT-ITeS hiring has slowed same-store growth in group premiums to about 8-9%, from a historical 13-14%",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Clearly, the IT-ITES industry is not a net contributor to employee headcount growth in the country today."
+   },
+   {
+    "condition": "Retail insurers are moving to a hybrid model, keeping the customer relationship while using outside technology",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The retail, like I said earlier, is significantly moving to a hybrid model."
+   },
+   {
+    "condition": "Fall in leisure and student travel abroad weighed on international revenue",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": ">35% decline in students going abroad"
+   }
+  ],
+  "summary": "Medi Assist is still essentially an Indian health-insurance TPA: the India TPA business is over 91% of revenue. Its main new business is licensing its MAtrix claims platform and AI tools to insurers that keep claims in-house. That line earned ₹19.8 Cr in H1 FY27 (4.2% of revenue, up from 2.5% in FY26) and grew about 70% (95% in Q2), with seven insurers contracted and four more going live in H2 FY27. If management's 'similar growth rates' hold, it could reach 5-10% of the company's roughly ₹961 Cr of annual sales. Management says it earns about 1.5-2 times the TPA margin, and outcome-based AI bundles could lift revenue per claim 5-10 times, though that revenue is mostly not yet booked. Smaller new fronts are technology deployments in Southeast Asia (Thailand live since July 2026), Indian outbound travel administration, and the NPS Swasthya pension-health scheme. Each is tiny or unquantified today, and international revenue grew only 1.1% in H1. The Paramount acquisition is now fully integrated and margins are back to 20.4%, against a 22-23% target. Still unproven: whether group retention recovers from 90.5% and India TPA growth (1.2% in Q2) picks up, how quickly platform migrations convert to revenue, and how IRDAI's expense rules affect fees. The ₹321.7 Cr contract liability, which management describes as revenue already won but not yet booked, is the nearest thing to a backlog.",
+  "nothing_new_because": null
+ }
+}

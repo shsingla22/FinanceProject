@@ -1,0 +1,549 @@
+{
+ "symbol": "SHUKRAMED",
+ "stamp": "78465af90cb2beeb8a0a53da1afa4327",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:42:03",
+ "usage": {
+  "input": 97572,
+  "output": 9292,
+  "seconds": 70
+ },
+ "cost_usd": 0.576128,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 113.0,
+   "sales_prev_ttm_cr": 35.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 44.0,
+   "sales_growth_latest_quarter": 6.333333333333333,
+   "opm_pct": 50.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1098
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106743768",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106743777",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106744192",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106744224",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747403",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 22, 2026.",
+    "doc_id": "106753399",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106766663",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106767587",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106768817",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 28, 2026.",
+    "doc_id": "106799004",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106808746",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 06, 2026.",
+    "doc_id": "106808760",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814958",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106821958",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Shukra Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845774",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Media Release\".",
+    "doc_id": "106847011",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Newspaper Publication of Quarterly Results\".",
+    "doc_id": "106849824",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Name Change — Shukra Pharmaceuticals Limited has informed the Exchange that the name has been changed from",
+    "doc_id": "106862792",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Name and Symbol Change — : Members of the Exchange are hereby informed that the name of Shukra Pharmaceuticals Limited will be changed to Shukra Medtech Limited and symbol will be changed from SHUKRAPHAR to SHUKRAMED w.e.f. November 20, 2026.",
+    "doc_id": "106862516",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Media Release\".",
+    "doc_id": "106870397",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 02, 2026.",
+    "doc_id": "106876520",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"media release\".",
+    "doc_id": "106878097",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Newspaper publication of Notice of EGM\".",
+    "doc_id": "106880403",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"Execution of Joint Venture Agreement with EOFlow Co. Ltd, Republic of Korea\".",
+    "doc_id": "106882375",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Change of its Website",
+    "doc_id": "106883837",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shukra Medtech Limited, renamed from Shukra Pharmaceuticals in October 2026, makes pharmaceutical formulations at its plant in Rakanpur, Gandhinagar. It sells them to domestic customers, export markets, state-government tenders and other drug companies, and it also runs a small laboratory-testing business. Standalone revenue for FY26 was ₹56.71 crore (₹5,670.61 lakh), and the FY26 report described the Medical Technology segment as having 'minimal operations'. By Q2 FY27 (the quarter to September 2026), revenue was ₹44.20 crore. Of this, MedTech segment income was ₹12.51 crore, about 28%, and the pharmaceutical business accounted for the rest; its figure is printed as '232.27 crore', most likely ₹32.27 crore.",
+  "new": [
+   {
+    "name": "Medical Technology (MedTech) business",
+    "kind": "business_line",
+    "what": "The company has added a Medical Technology segment beside its pharmaceutical formulations business. It changed its name to Shukra Medtech Limited and widened its main objects clause to cover MedTech. In FY26 the segment 'maintained minimal operations' while management assembled resources and supply chains. In Q2 FY27 it reported segment income of ₹12.51 crore, which is the main reason quarterly revenue rose about 650% from a year earlier.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Built up during FY2025-26; first reported as a material segment in Q2 FY27 (quarter to September 30, 2026).",
+    "numbers": {
+     "revenue_cr": 12.51,
+     "revenue_period": "Q2 FY27 (quarter to Sep 30, 2026), standalone segment income",
+     "share_of_sales_pct": 28.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The FY26 annual report says the company 'plans to significantly deepen its presence in the medical technology (MedTech) sector' and to invest in product development, clinical validation and regulatory approvals; no numeric target is given.",
+     "market": null
+    },
+    "numbers_note": "The 28.3% share is 12.51 ÷ 44.20 (Q2 FY27 standalone revenue). The press release prints the pharmaceutical figure as '232.27 crore', which is likely an OCR error for ₹32.27 crore. The documents do not say which products make up the MedTech revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "MedTech already made up ₹12.51 crore of the ₹44.20 crore Q2 FY27 standalone revenue, about 28%. Management says it intends to expand the segment through its subsidiaries and joint ventures.",
+    "earnings_effect": "Segment margins are not stated. Company-wide Q2 FY27 EBITDA was ₹22.01 crore, a 49.8% margin, against negative EBITDA of ₹0.42 crore a year earlier, so the quarter in which MedTech appeared was very high-margin overall.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "MedTech reported segment income of X12.51 crore, while the pharmaceutical business reported 232.27 crore."
+     },
+     {
+      "doc": "R1",
+      "quote": "the Medical Technology segment maintained minimal operations this year."
+     },
+     {
+      "doc": "F004",
+      "quote": "Change in the name of the Company from “Shukra Pharmaceuticals Limited” to “Shukra Medtech Limited”"
+     }
+    ],
+    "watch": "This rests on one quarter of segment revenue, with no disclosure of products, customers or segment margin, so it is not yet known whether it will recur."
+   },
+   {
+    "name": "EOFlow joint venture for the EOPatch2 wearable insulin pump",
+    "kind": "partnership",
+    "what": "On December 9, 2026 the company signed a joint venture agreement with EOFlow Co., Ltd. of Korea. The two will form 'ShukraFlow Private Limited', owned 60% by Shukra and 40% by EOFlow. The JV will manufacture the EOPatch2 wearable insulin patch pump in India and sell it across India, Bangladesh, Nepal, Sri Lanka and the Maldives. This gives the company a branded diabetes-device product, matching the stated purpose of its Shukra Diabetes Technologies subsidiary.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Joint venture agreement executed December 9, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no investment amount, capacity, revenue target or market size for the JV.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "under the proposed name “ShukraFlow Private Limited” (with shareholding held 60% by the Company and 40% by EOFlow)"
+     },
+     {
+      "doc": "F024",
+      "quote": "to undertake the local manufacturing in India of the EOPatch2 wearable insulin patch pump system, and its marketing, distribution, sale, and commercialization across India, Bangladesh, Nepal, Sri Lanka, and the Maldives."
+     }
+    ],
+    "watch": "The JV company is not yet incorporated, and local manufacturing, regulatory approval and customer uptake all remain to be shown."
+   },
+   {
+    "name": "AI-enabled surgical robotics (Borns Medical Robotics term sheet and Shukra Robotics subsidiary)",
+    "kind": "partnership",
+    "what": "In November 2025 the company formed Shukra Robotics Private Limited for surgical robots and related systems. On August 14, 2026 it signed a term sheet with Borns Medical Robotics Pte Ltd of Singapore for a joint venture to design, make, distribute and service AI-enabled surgical robotic systems in India and Asia-Pacific. Sales to the rest of the world would follow USFDA/CE certification.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Subsidiary formed 07/11/2025; term sheet signed August 14, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a term sheet exists, and no investment, revenue or capacity figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "has entered into a Term Sheet with Borns Medical Robotics Pte Ltd, Singapore(\"Borns\"), for establishing a strategic joint venture for the design, manufacture, distribution and servicing of Al-enabled surgical robotic systems in lndia and the Asia-Pacific region."
+     }
+    ],
+    "watch": "A term sheet is not a binding JV, and surgical robots need heavy investment and regulatory approval."
+   },
+   {
+    "name": "Defence, combat medical support and AI subsidiaries",
+    "kind": "business_line",
+    "what": "Between May and June 2026 the company formed three subsidiaries: Shukra Combat Medical Support, Shukra Defence and Shukra AI. They target medical, defence, unmanned-systems and AI products for the armed forces, the Ministries of Defence and Home Affairs, and friendly foreign governments. Management calls this a significant diversification into defence and homeland security. Only incorporation and stated objects are disclosed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Shukra Combat Medical Support 20/05/2026; Shukra Defence 09/06/2026; Shukra AI 21/06/2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The AOC-1 shows the subsidiaries reported (Healthtech, Robotics, Woundcare, Diabetes) with ₹100,000 share capital each; no operating figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No orders, revenue, capacity or targets are stated for these entities.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "This entity represents a significant strategic diversification into the defence and homeland security sector."
+     },
+     {
+      "doc": "R1",
+      "quote": "This entity strategically positions the Group in the specialised defence and combat healthcare segment."
+     }
+    ],
+    "watch": "These are newly formed shells with broad object clauses, and nothing shows that a product, approval or order exists yet."
+   },
+   {
+    "name": "Aesthetics, wound care, healthtech consumables and emergency/virtual-autopsy subsidiaries",
+    "kind": "business_line",
+    "what": "In FY26 and early FY27 the company formed several more subsidiaries: Shukra Healthtech (medical consumables and equipment servicing), Shukra Woundcare, Shukra Emergicare and Virtual Autopsy Technologies, and Radiance Aesthetics (dermatology and aesthetic devices and consumables). These extend the group from formulations into adjacent healthcare products and services. Only incorporation and stated objects are disclosed.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Healthtech 21/10/2025; Woundcare 10/12/2025; Emergicare 23/04/2026; Radiance Aesthetics 18/05/2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, orders or targets for these entities.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "extending the Group's footprint into the fast-growing aesthetics and wellness medicine segment."
+     },
+     {
+      "doc": "R1",
+      "quote": "This entity strengthens the Group's downstream presence in the medical consumables and healthcare infrastructure services value chain."
+     }
+    ],
+    "watch": "It is not known which of these subsidiaries, if any, contributes to the reported MedTech revenue."
+   },
+   {
+    "name": "Laboratory testing segment",
+    "kind": "business_line",
+    "what": "The company has started laboratory and analytical testing services alongside manufacturing. The FY26 report says this segment began only very minor commercial operations, so segment reporting was not applied. The Q2 FY27 release lists analytical testing among the company's businesses.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commenced minor commercial operations during FY2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given; it is described only as 'very minor'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the Laboratory segment commenced only very minor commercial operations, and therefore segment reporting and performance standards are not applicable to the Company."
+     }
+    ],
+    "watch": "The segment is too small to be disclosed, and it is unclear whether it will grow."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Supply of pharmaceutical products destined for Afghanistan (FY2025-26)",
+    "customer": "HSCC (India) Limited",
+    "value_cr": 24,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The Company has received an order worth approximately Rs. 24 crores from HSCC (India) Limited, a Government of India enterprise, for the supply of pharmaceutical products destined for Afghanistan."
+   },
+   {
+    "date": null,
+    "what": "Supply of essential medicines (FY2025-26)",
+    "customer": "Government of Rajasthan",
+    "value_cr": 12,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The Company has secured an order worth approximately Rs. 12 crore from the Government of Rajasthan for the supply of essential medicines."
+   },
+   {
+    "date": null,
+    "what": "Fresh order for pharmaceutical formulations under a strategic tie-up (FY2025-26)",
+    "customer": "Wockhardt Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The Company has entered into a strategic tie-up with Wockhardt Limited, resulting in a fresh order for pharmaceutical formulations."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-09",
+    "kind": "joint_venture",
+    "with": "EOFlow Co., Ltd. (Republic of Korea)",
+    "what": "A 60:40 Indian JV, ShukraFlow Private Limited, to manufacture and sell the EOPatch2 wearable insulin patch pump.",
+    "opens": "Diabetes medical devices in India, Bangladesh, Nepal, Sri Lanka and the Maldives.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "under the proposed name “ShukraFlow Private Limited” (with shareholding held 60% by the Company and 40% by EOFlow)"
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "joint_venture",
+    "with": "Borns Medical Robotics Pte Ltd (Singapore)",
+    "what": "A term sheet for a strategic JV in AI-enabled surgical robotic systems.",
+    "opens": "Surgical robotics in India and Asia-Pacific, and the rest of the world after USFDA/CE certification.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "has entered into a Term Sheet with Borns Medical Robotics Pte Ltd, Singapore(\"Borns\"), for establishing a strategic joint venture for the design, manufacture, distribution and servicing of Al-enabled surgical robotic systems in lndia and the Asia-Pacific region."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Wockhardt Limited",
+    "what": "A strategic tie-up that produced a fresh formulations order.",
+    "opens": "Contract manufacturing and institutional business with established drug makers.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company has entered into a strategic tie-up with Wockhardt Limited, resulting in a fresh order for pharmaceutical formulations."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government health coverage under AB-PMJAY is widening access to drugs and supporting volume demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This national health protection scheme is expected to benefit more than 10 crore low-income families, accounting for nearly 50 crore beneficiaries, or approximately 40% of India's population."
+   },
+   {
+    "condition": "India's disease burden is shifting toward chronic illness, raising demand for chronic-care drugs and diabetes products.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This shift is expected to create substantial demand for specialty and chronic care medications, which are typically more expensive."
+   },
+   {
+    "condition": "Drug price controls under NLEM and DPCO keep changing unpredictably.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Frequent and ad hoc changes to drug pricing regulations, such as those governed by the National List of Essential Medicines (NLEM) and the Drug Price Control Order (DPCO), create uncertainty and risk in long-term investment planning, R&D efforts, and product launches."
+   },
+   {
+    "condition": "Price competition in generic formulations is rising as more players move into semi-urban and rural markets.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "market saturation and price competition in generic formulations are expected to rise."
+   }
+  ],
+  "summary": "The company is moving from a small pharmaceutical formulations maker into medical technology. It changed its name to Shukra Medtech in October 2026 and formed nine subsidiaries covering consumables, robotics, wound care, diabetes technology, emergency and virtual autopsy, aesthetics, combat medical, defence and AI. The new business already shows in the numbers: MedTech segment income was ₹12.51 crore in Q2 FY27, about 28% of ₹44.20 crore standalone revenue. A year earlier the segment had only 'minimal operations', and the quarter's sales rose about 650% with a 49.8% EBITDA margin. If that run-rate holds, MedTech alone could exceed a quarter of sales, but the documents do not say what products or customers lie behind it, or its margin. Beyond that, most of the new items are still at an early stage. The EOFlow insulin-pump JV is signed but the JV company is not yet incorporated. The Borns surgical-robotics deal is only a term sheet. The defence and AI subsidiaries are newly incorporated with no stated revenue. To fund the plan, the Board approved up to ₹526.50 crore of convertible warrants for promoter entity Parshva Texchem, but no money has been received yet. Much remains unproven, including whether the Q2 MedTech revenue recurs and whether any subsidiary or JV produces real sales.",
+  "nothing_new_because": null
+ }
+}

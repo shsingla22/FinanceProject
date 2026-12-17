@@ -1,0 +1,815 @@
+{
+ "symbol": "MOTILALOFS",
+ "stamp": "a17fba972876fa4fddb71f98ec6dce69",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:38:24",
+ "usage": {
+  "input": 112654,
+  "output": 10776,
+  "seconds": 84
+ },
+ "cost_usd": 0.6661360000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11256.0,
+   "sales_prev_ttm_cr": 7770.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3042.0,
+   "sales_growth_latest_quarter": 0.6443243243243244,
+   "opm_pct": 60.0,
+   "industry": "Stockbroking & Allied",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 179
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850218",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719239",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613387",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518263",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834827",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106708164",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Issue of Securities — issue of Non-Convertible Debentures.",
+    "doc_id": "106459436",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Reminder Letter to the eligible Shareholders and Newspaper Advertisement for transfer ofUnclaimed Dividend and eligible Equity Shares to the Investor Education and ProtectionFund Authority ( IEPF Authority )'.",
+    "doc_id": "106490783",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Financial Performance for Q3/9M FY 2025-26\".",
+    "doc_id": "106508272",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Motilal Oswal Financial Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508292",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Please find enclosed herewith the Financial Results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106508311",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Intimation of ESG Rating received from ICRA ESG Ratings Limited - [ICRA ESG] Impact Rating 76, Good",
+    "doc_id": "106519529",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Motilal Oswal Alternates Achieves First Close of Maiden Private Credit Fund at INR 1,700 Crore\".",
+    "doc_id": "106545521",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"Press Release - Motilal Oswal Home Finance Limited Signs $100 Million debt finance deal with Asian Development Bank to Expand Women-Centric Affordable and Green Housing\".",
+    "doc_id": "106549473",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106561598",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Receipt of Request for Reclassification of certain members from Promoter Group Category to Public Category",
+    "doc_id": "106603629",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Motilal Oswal Financial Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604357",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Press Release and Investor Analyst Presentation Financial Performance for Q4 and FY 2025-26 \".",
+    "doc_id": "106604377",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 29, 2026.",
+    "doc_id": "106604450",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 29, 2026.",
+    "doc_id": "106604451",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — The Board of Directors of the Company has approved the request received from the certain members of the Promoter Group for reclassification from Promoter Group Category to the Public category, in accordance with Regulation 31A of the Listing Regulations, subject to approval of the Stock Exchanges where the Equity Shares of the Company are listed, the Shareholders of the Company and such other regu",
+    "doc_id": "106604485",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — approval of the amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information",
+    "doc_id": "106604551",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Intimation of submission of Application for Reclassification of certain members from Promoter Group Category to Public Category",
+    "doc_id": "106606535",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Intimation regarding Letter of Appointment issued to Motilal Oswal Asset Management Company Limited, a Material Wholly-Owned Subsidiary Company, to act as Sponsor of Pension Fund",
+    "doc_id": "106611274",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Reminder Letter to the eligible Shareholders and Newspaper Advertisement for transfer ofUnclaimed Dividend and eligible Equity Shares to the Investor Education and ProtectionFund Authority ( IEPF Authority )",
+    "doc_id": "106648161",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — Motilal Oswal Financial Services Limited has informed the Exchange that the Company has changed the domain name of its website from www.motilaloswalgroup.com to www.motilaloswal.com.",
+    "doc_id": "106656373",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates- Incorporation of Wholly-Owned Step-down Subsidiary i.e. Motilal Oswal Pension Fund Management Limited.",
+    "doc_id": "106657840",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Intimation of receipt of No-objection letter from Stock Exchanges for Reclassification of certain members from Promoter Group Category to Public Category",
+    "doc_id": "106662381",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — approval of Members for Reclassification of certain members of the Promoter Group from Promoter Group Category to Public Category",
+    "doc_id": "106699317",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Motilal Oswal Financial Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708114",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Motilal Oswal Financial Services reports 14% Operating Profit After Tax (PAT) Year-On-Year Growth in Q1FY27 led by 73% Asset Management\".",
+    "doc_id": "106708159",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Revision in ESG Rating received from ICRA ESG Ratings Limited: Upgrade in Impact Rating to 80 (Outstanding) from 76 (Good)",
+    "doc_id": "106727043",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Press Release - Motilal Oswal Asset Management Company crosses &#8377;2 Lakh Crores in Assets Under Management ( AUM ) '.",
+    "doc_id": "106735439",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Fund raising by way of Issuance of Non-Convertible Debentures'.",
+    "doc_id": "106766641",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106773508",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Press Release - India Ratings upgrades Motilal Oswal Financial Services\".",
+    "doc_id": "106782296",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Fund raising by way of Issuance of Non-Convertible Debentures'",
+    "doc_id": "106786553",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Receipt of Approval from the SEBI to act as a Custodian of Securities - Motilal Oswal Custodial Services Private Limited, Wholly-Owned Subsidiary of the Company",
+    "doc_id": "106789873",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — We wish to inform the Exchange that Motilal Oswal Custodial Services Private Limited (\"MOCSPL\"), Wholly-Owned Subsidiary of Motilal Oswal Financial Services Limited (\"the Company\"), has received approval from the SEBI on September 23, 2026 to act as a Custodian of Securities under the SEBI (Custodian) Regulations, 1996.",
+    "doc_id": "106789895",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106790594",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Motilal Oswal Financial Services Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106834686",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Please find enclosed herewith the Outcome of the Meeting of Board of Directors of the Company held on October 29, 2026.",
+    "doc_id": "106834735",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — Please find enclosed herewith the Press Release on the Financial Performance of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106834803",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mr. Janak Dalal as Senior Management Personnel of the Company w.e.f. October 29, 2026.",
+    "doc_id": "106834850",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — The Board at its Meeting held on Thursday, October 29, 2026 has, inter-alia, considered and approved the Issuance of Non-Convertible Debentures ( NCDs\") not exceeding Rs. 3000,00,00,000/- (Rupees Three Thousand Crore Only) by way of Public Issue/Private Placement in one or more series/tranches",
+    "doc_id": "106834907",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 03, 2026 - Leadership Strengthening and Transitions",
+    "doc_id": "106842123",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Management — change in Management of the Company for Leadership Strengthening and Transitions",
+    "doc_id": "106842134",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a Press Release dated November 03, 2026, titled \"Motilal Oswal Financial Services Announces Leadership Strengthening & Transitions\".",
+    "doc_id": "106842151",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106843885",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106869112",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Action(s) taken or orders passed — We wish to inform the Exchanges that the Securities and Exchange Board of India haspassed an Adjudication Order dated November 25, 2026",
+    "doc_id": "106871736",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — We wish to inform the Exchanges that Motilal Oswal Foundation, Mr. Motilal Oswal and Mr. Raamdeo Agarawal have collectively sold an aggregate of 12,29,600 Equity Shares of the Company during the period from November 26, 2026 to November 30, 2026, pursuant to their aforesaid commitment made by them towards philanthropic goal and creating positive impact on society and also aligning with the Company",
+    "doc_id": "106874640",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Settlement of matter with M/s. Dhanera Diamonds'.",
+    "doc_id": "106881129",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Motilal Oswal Financial Services is an integrated capital-markets group. It manages money through mutual funds, PMS, AIFs and private equity, real estate and credit funds. It also runs private wealth management for HNI, UHNI and family-office clients, and retail broking, distribution and margin lending. Its other businesses are institutional equities and investment banking, and affordable housing finance. It also holds a treasury book of about ₹11,346 crore. In H1FY27 net revenue of ₹3,294 crore split roughly 48% Asset & Private Wealth (₹1,572 crore), 35% Wealth Management (₹1,161 crore), 11% Capital Markets (₹369 crore) and 8% Housing Finance (₹262 crore). Asset & Private Wealth earned 57% of operating PAT, and recurring (ARR) revenue was 66% of revenue.",
+  "new": [
+   {
+    "name": "Custody business (SEBI custodian licence)",
+    "kind": "business_line",
+    "what": "A wholly-owned subsidiary, Motilal Oswal Custodial Services, received SEBI approval on 23 September 2026 to act as a custodian of securities. The service covers safekeeping, trade settlement, corporate actions and regulatory reporting for AIFs, PMS, mutual funds, insurers and pension funds. A former Deutsche Bank custody head has been appointed MD & CEO. Operations are due to start in Q4FY27. The company says this completes its institutional services value chain.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "SEBI approval 23 September 2026; operations from Q4FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The company will commence operations in Q4FY27, subject to the completion of operational readiness requirements.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, investment or asset target for the custody business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, assets-under-custody target or capex is stated, so it cannot be sized against trailing sales of ₹11,256 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "During Q2, Motilal Oswal group secures custodian licence from SEBI, completes institutional services value chain."
+     },
+     {
+      "doc": "P1",
+      "quote": "The company will commence operations in Q4FY27, subject to the completion of operational readiness requirements."
+     },
+     {
+      "doc": "P1",
+      "quote": "MOFSL became the first non bank player to receive Custody license after more than a decade."
+     }
+    ],
+    "watch": "The business has no operating history or revenue yet, and it enters a field held by established bank custodians."
+   },
+   {
+    "name": "Accrued carry income (variable additional returns) from private alternates",
+    "kind": "product",
+    "what": "As private equity and real estate funds matured, the company began accruing carry on funds whose IRRs are above hurdle. Accrual covers the last three years of each fund's life and uses only about 70% of fair value. Accruals started in Q3FY26 at ₹58 crore and were ₹66 crore in Q1FY27. Management counts this as recurring (ARR) revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Q3FY26",
+    "numbers": {
+     "revenue_cr": 66,
+     "revenue_period": "Q1FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "will continue to recur around a similar level for the next 3 quarters as well as for the next year",
+     "market": "India's Alternates AUM of $400bn (current) to grow 5x to $2Tn by 2034"
+    },
+    "numbers_note": "Q3FY26 accrual was ₹58 crore. The Q2FY27 figure is not stated in the documents provided.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹66 crore a quarter gives roughly ₹264 crore a year, about 2.3% of trailing sales of ₹11,256 crore. Management says next year's number will be higher.",
+    "earnings_effect": "High-margin fee income that flows largely to profit; it helped Asset Management PAT grow 69% YoY in Q2FY27. Management called the growth 'abnormally high'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On unlisted equities - the number is ₹66 crores accrued as variable additional return for this quarter and will continue to recur around a similar level for the next 3 quarters as well as for the next year"
+     },
+     {
+      "doc": "T2",
+      "quote": "Also, only around 70% of the fair value has been recognized. Thus, we are more conservative as remaining is recognized only on realization."
+     },
+     {
+      "doc": "T4",
+      "quote": "if the fund returns are above the defined threshold over hurdle, we accrue the carry in the last 3 years of the maturity of that fund."
+     }
+    ],
+    "watch": "The income is booked on unrealised fund valuations, so weaker exits or markdowns could reverse it."
+   },
+   {
+    "name": "Private credit fund (India Credit Excellence Fund)",
+    "kind": "product",
+    "what": "MO Alternates launched its first private credit fund in January 2026. This is a new strategy beside its private equity and real estate funds. It had a first close of ₹1,700 crore and a second close of ₹2,435 crore, against a ₹3,000 crore target. The fund is distributed only through the group's own wealth businesses. Management says more credit products will follow over one to two years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "targets a total corpus of INR 3,000 Crore including a green shoe option of INR 1,500 Crore",
+     "market": "Private Credit Current Assets $25Bn (India, per Avendus data cited in P2)"
+    },
+    "numbers_note": "The ₹2,435 crore second close is fund AUM raised, not company revenue. The fee rate is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The fund targets ₹3,000 crore, about 1.3% of the ₹2.23 lakh crore asset-management AUM. Fees on that base would be a small fraction of trailing sales of ₹11,256 crore.",
+    "earnings_effect": "Adds recurring management fees, and later carry, to the alternates business. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "The Fund, launched in January’2026, targets a total corpus of INR 3,000 Crore including a green shoe option of INR 1,500 Crore."
+     },
+     {
+      "doc": "P1",
+      "quote": "Second close of maiden Private Credit Fund at ₹ 2,435 Crs."
+     }
+    ],
+    "watch": "This is the company's first credit fund, so its underwriting and loss record is untested."
+   },
+   {
+    "name": "Commercial real estate fund",
+    "kind": "product",
+    "what": "MO Alternates has regulatory approval for its first commercial real estate fund. Until now its real estate funds have been residential. Launch was guided for the second half of FY27, alongside Series VII of the residential fund and real assets funds.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Regulatory approval stated in the July 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We will launch commercial real estate in second half of this financial year",
+     "market": null
+    },
+    "numbers_note": "No fund size is stated for this fund.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No target corpus or fee figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We already got the regulatory approval for our commercial real estate fund launch, and that should happen in the second half, as I guided."
+     }
+    ],
+    "watch": "The fund has not yet raised money, and its fundraising depends on market conditions."
+   },
+   {
+    "name": "Pension fund management (NPS)",
+    "kind": "business_line",
+    "what": "PFRDA appointed the AMC subsidiary as a sponsor of a pension fund to manage National Pension System assets. A step-down subsidiary, Motilal Oswal Pension Fund Management Limited, was incorporated on 4 June 2026. Registration and operational approvals are still required.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "PFRDA letter dated 5 May 2026; subsidiary incorporated 4 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No AUM target, revenue or capital commitment is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "appointing MOAMC as Sponsor of Pension Fund for managing the pension assets under the National Pension System (“NPS”), subject to the terms and conditions specified therein."
+     },
+     {
+      "doc": "F021",
+      "quote": "has incorporated its Wholly-Owned Subsidiary i.e. Motilal Oswal Pension Fund Management Limited."
+     }
+    ],
+    "watch": "The business still needs registrations to start operating, and the documents give no indication of its scale."
+   },
+   {
+    "name": "GIFT City fund route (inbound and outbound)",
+    "kind": "geography",
+    "what": "The AMC is setting up funds through GIFT City to take in offshore money and offer outbound investing. Management lists this as one of six AUM growth drivers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mentioned in the April and July 2026 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No AUM or revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Entry into multiple funds to the GIFT City route targeting both inbound as well as outbound growth."
+     }
+    ],
+    "watch": "There is no evidence yet of any flows through this route."
+   },
+   {
+    "name": "Capital-market lending scale-up (MTF and loans against securities)",
+    "kind": "business_line",
+    "what": "The group is growing margin-trade funding and loans against securities in Wealth Management and Private Wealth. It uses its AA+ rating, now from all three agencies, to borrow cheaply. Group MTF book rose 56% YoY to over ₹9,600 crore and the Wealth Management loan book to ₹10,197 crore. The Private Wealth lending book rose 90% to ₹7,333 crore. Net interest income is 32% of net revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing; highlighted as a FY27 growth driver in the January 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 32,
+     "growth_pct": 56,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We believe that NII will be a very important growth driver in FY27 compared to FY26.",
+     "market": null
+    },
+    "numbers_note": "The 32% is total NII as a share of H1FY27 net operating revenue and includes housing finance; it is not lending revenue alone. The 56% is growth in the group MTF book.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Net interest income was already 32% of net operating revenue in H1FY27, with the MTF book growing 56% and Private Wealth lending 90% YoY.",
+    "earnings_effect": "The CFO says MTF earns 'very healthy yields and spreads' because of low borrowing cost and low leverage. Rating upgrades are expected to cut borrowing cost by a further 15-20 basis points.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Loan book up 42% YoY to ₹10,197 Cr; Group Margin Trade Funding (MTF) book up 56% YoY to ₹9,600+ Cr."
+     },
+     {
+      "doc": "P1",
+      "quote": "Lending book up 90% YoY to ₹7,333 Cr."
+     },
+     {
+      "doc": "T2",
+      "quote": "Also, on the MTF side, we have very healthy yields and spreads because our cost of fund trajectory and our overall low leverage, gives us more delta in the P&L."
+     }
+    ],
+    "watch": "Fast growth in securities-backed lending carries credit and margin-call risk in a sharp market fall."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Investment banking mandate on an offer for sale of ₹31,000 crore issue size executed in H1FY27. The company's fee is not stated.",
+    "customer": "LIC",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "LIC ₹ 31,000 cr (OFS)"
+   },
+   {
+    "date": null,
+    "what": "Investment banking mandate on an IPO of about ₹22,500 crore issue size executed in H1FY27. The fee is not stated.",
+    "customer": "NSE",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "NSE ₹ ~22,500 cr (IPO)"
+   },
+   {
+    "date": null,
+    "what": "Investment banking mandate on an IPO of ₹11,675 crore issue size executed in H1FY27. The fee is not stated.",
+    "customer": "SBI Funds Management",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "SBI Funds Management ₹ 11,675cr (IPO)"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-23",
+    "kind": "licence",
+    "with": "Securities and Exchange Board of India",
+    "what": "Custodian of securities licence for wholly-owned subsidiary Motilal Oswal Custodial Services.",
+    "opens": "Custody and fund-servicing business for institutional clients.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "has received approval from the SEBI on September 23, 2026 to act as a Custodian of Securities under the SEBI (Custodian) Regulations, 1996"
+   },
+   {
+    "date": "2026-05-05",
+    "kind": "licence",
+    "with": "Pension Fund Regulatory and Development Authority",
+    "what": "Appointment of the AMC as sponsor of a pension fund under NPS.",
+    "opens": "Management of National Pension System assets.",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "appointing MOAMC as Sponsor of Pension Fund for managing the pension assets under the National Pension System (“NPS”), subject to the terms and conditions specified therein."
+   },
+   {
+    "date": "2026-03-04",
+    "kind": "partnership",
+    "with": "Asian Development Bank",
+    "what": "USD 100 million debt financing through NCDs for the housing finance subsidiary.",
+    "opens": "Overseas development-finance funding for loans to women borrowers and green housing.",
+    "value_cr": 850,
+    "doc": "F008",
+    "quote": "has entered into an agreement with Asian Development Bank (“ADB”) to raise USD 100 Million in INR equivalent in the form of debt through issuance of Non-Convertible Debentures (“NCDs”)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Financialisation of household savings and rising wealth are expanding demand for capital-market products.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Rising wealth, to over USD 100 Tn, and the financialisation of savings are powerful tailwinds"
+   },
+   {
+    "condition": "F&O and other regulatory changes, plus flat markets, have held back broking growth for eight quarters. The company says these are now in the base.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Headwinds due to several regulatory changes and flat markets over last 8 quarters are in the base and we expect growth to improve, going forward"
+   },
+   {
+    "condition": "Volatility from the West Asia situation is narrowing windows for investment banking execution.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "However, this whole West Asia scenario keeps changing and is quite volatile."
+   },
+   {
+    "condition": "Rich clients' alternate allocations are shifting from listed-equity alternates to structured debt, private credit and real assets. This hurts listed AIF flows but helps the new private credit fund.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "there's a whole plethora of structured debt, private credit, real assets, special opportunity type of funds has taken up a lot of the alternate allocation by private banks, by family offices, by HNI clients."
+   },
+   {
+    "condition": "The July 2026 regulatory change on prop trading has little direct effect on the company.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "There is no much impact because that is mainly impacting the brokers who are heavy on prop trading."
+   }
+  ],
+  "summary": "Most of what is new at Motilal Oswal extends its existing businesses rather than taking it into new ones. The fastest-moving item is accrued carry income on maturing private equity and real estate funds. It began in Q3FY26 and runs at about ₹66 crore a quarter, roughly ₹264 crore a year or about 2.3% of trailing sales of ₹11,256 crore. Management expects it to hold for the next three quarters and rise next year, and it is a main reason Asset Management PAT grew 69% in Q2FY27. Capital-market lending is scaling quickly: the group MTF book is up 56% to over ₹9,600 crore and NII is already 32% of net revenue, helped by AA+ ratings from all three agencies. Genuinely new lines are still pre-revenue: a SEBI custody licence (operations from Q4FY27), a PFRDA pension-fund sponsorship, a GIFT City fund route and a commercial real estate fund. None of these has any revenue or target stated, so they cannot be sized. The private credit fund has raised ₹2,435 crore against a ₹3,000 crore target and is small against group sales. The main unproven points are that carry income rests on unrealised fund valuations and that the custody and pension businesses have not yet started. The latest call (T1) is only a cover letter in this set, so the most recent management commentary comes from the July 2026 call and the October 2026 presentation.",
+  "nothing_new_because": null
+ }
+}

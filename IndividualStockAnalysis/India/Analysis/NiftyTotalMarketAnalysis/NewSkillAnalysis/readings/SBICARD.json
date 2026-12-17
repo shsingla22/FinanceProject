@@ -1,0 +1,677 @@
+{
+ "symbol": "SBICARD",
+ "stamp": "07a2ae1ba19267956f37eb672bf8b739",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:40:32",
+ "usage": {
+  "input": 109385,
+  "output": 9136,
+  "seconds": 71
+ },
+ "cost_usd": 0.62026,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20243.0,
+   "sales_prev_ttm_cr": 19131.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5141.0,
+   "sales_growth_latest_quarter": 0.0362830074581737,
+   "opm_pct": 18.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 187
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834585",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717859",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106607521",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520386",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826286",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709834",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106441333",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106442486",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106464205",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106491533",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — SBI Cards and Payment Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510108",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Financial Results for the Quarter and the nine months ended December 31, 2025\".",
+    "doc_id": "106510141",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Shareholder's Approval - Appointment of Independent Director(s)'.",
+    "doc_id": "106524570",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Outcome of Board Meeting — the extension of term of Mr. Ved Prakash as Executive Vice President & Head- Internal Audit for a period of 4 months from March 01, 2026 to June 30, 2026.",
+    "doc_id": "106550707",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Change in Management — the extension of term of Mr. Ved Prakash as Executive Vice President & Head- Internal Audit for a period of 4 months from March 01, 2026 to June 30, 2026.",
+    "doc_id": "106550708",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Information on Interim Dividend - FY 2025-26'.",
+    "doc_id": "106551729",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106577574",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106581486",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — SBI Cards and Payment Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601053",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Financial Results of the Company for the quarter and the year ended March 31, 2026\".",
+    "doc_id": "106601075",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Annual Secretarial Compliance Report'.",
+    "doc_id": "106620949",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 30, 2026, with respect to Change in Senior Management(s).",
+    "doc_id": "106649848",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Management — change in Senior Management(s)",
+    "doc_id": "106649861",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 22, 2026.",
+    "doc_id": "106669381",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Management — change(s) in Management",
+    "doc_id": "106669387",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — SBI Cards and Payment Services Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106709803",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Financial Results of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106709840",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"SBI Card and Google Pay Launch Co-Branded Google Pay Flex SBI Card\".",
+    "doc_id": "106715342",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Product launch — Product launch",
+    "doc_id": "106715367",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Letter Dispatched to the Shareholders/Debenture holders of the Company.",
+    "doc_id": "106722954",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106768304",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106771721",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106776501",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106784204",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Code of Conduct under SEBI(PIT) Reg., 2015'.",
+    "doc_id": "106786679",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Appointment of M/s. V.K. Dhingra & Co. and M/s. S.P. Chopra & Co. as Joint Statutory Auditors of the Company w.e.f. September 22, 2026.",
+    "doc_id": "106787973",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"SBI Card Launches Fixed Deposit Backed Secured Advantage SBI Card on SBI YONO\".",
+    "doc_id": "106789320",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"SBI Card and Eternal Launch Co-Branded Eternal SBI Card\".",
+    "doc_id": "106818586",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Product launch — Product launch",
+    "doc_id": "106818596",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "General Updates — General Updates 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Vesting of Options Under SBI Card Employee Stock Option Plan 2023 (ESOP Plan 2023)",
+    "doc_id": "106821404",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — SBI Cards and Payment Services Limited has submitted to the Exchange, the Financial Results for the period ended September 30, 2026.",
+    "doc_id": "106826254",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Financial Results of the Company for the quarter ended September 30, 2026\".",
+    "doc_id": "106826303",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Air India and SBI Card to launch co-branded credit card soon\".",
+    "doc_id": "106831961",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106875545",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106878611",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SBI Cards and Payment Services is India's largest pure-play credit card issuer and its second-largest by cards in force, with about 2.32 crore cards and an 18.5% share of cards in force. It earns interest on revolving and EMI (instalment) balances, interchange and other spend-based fees on card spending, instance-based fees and annual subscription fees. Revenue from operations was ₹5,141 crore in Q2 FY27. That revenue split as interest income 49%, spend-based income 29%, instance-based and other fees 16%, and subscription fees 6%. Retail customers drive the business, with ₹95,299 crore of retail spends in the quarter. Corporate cards added ₹15,390 crore of spends, are kept near 20% or less of total spends, and run at thin margins. New accounts come about 49% through the State Bank of India customer channel (Banca) and 51% from the open market.",
+  "new": [
+   {
+    "name": "UPI payments on RuPay credit cards",
+    "kind": "technology",
+    "what": "Customers can link RuPay credit cards to UPI and pay at QR-code merchants, which widens where the card can be used, especially in Tier 2 and smaller cities. RuPay cards are now more than a third of the company's card base. UPI spends grew 17% quarter-on-quarter in Q2 FY27. Management says this is where spend growth is coming from, because these cards were not in the ecosystem one or two years ago.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management says it identified the trend about 1.5 to 2 years back; RuPay cards on UPI were not in the ecosystem 1 or 2 years ago.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 17,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "UPI transaction volumes grew 27% year-on-year to about 145 billion transactions in H1 FY27; industry cards in force exceeded 124 million as of August 2026"
+    },
+    "numbers_note": "The 17% is quarter-on-quarter growth in UPI spends. UPI spends were ₹21,300 crore in Q2 FY27, about 19% of total spends of ₹1,10,689 crore. That is card spending, not company revenue, and the documents do not state the revenue earned on it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "UPI spends are ₹21,300 crore a quarter, about 19% of total spends, and spend-based income is 29% of revenue. The documents give no revenue figure for UPI spends, so their contribution to sales cannot be sized.",
+    "earnings_effect": "Not stated in margin terms. In the Q3 FY26 call management explained that UPI credit-card payments add a payment service provider and a technical service provider who take a share of the merchant fee, with the issuer bearing part of it. This suggests lower interchange per rupee of spend than ordinary card transactions.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This quarter itself, INR21,300 crores of spends have occurred through UPI."
+     },
+     {
+      "doc": "T1",
+      "quote": "what we see typically at this point of time is that people who are taking RuPay UPI cards is where the spend is increasing"
+     },
+     {
+      "doc": "T4",
+      "quote": "As per NPCI guidelines, they also get some share of the overall MDR."
+     }
+    ],
+    "watch": "UPI spends are small-ticket, everyday spends that may carry thinner fees and may not build interest-earning balances."
+   },
+   {
+    "name": "Digital-platform co-brand cards (Google Pay Flex, Eternal, PhonePe, Flipkart, Tata Neu)",
+    "kind": "partnership",
+    "what": "Management says that 4 to 5 years ago it stayed out of large e-commerce co-brand cards for profitability reasons, and has now reversed that stance. It launched Flipkart, PhonePe, Tata Neu and IndiGo co-brand cards during FY26. It added Google Pay Flex SBI Card in July 2026 and Eternal SBI Card, offering discounts on Zomato and Blinkit, in October 2026. These partners are lifting the open-market share of new sourcing and are meant to bring in digital, high-spending customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26 for Flipkart, PhonePe, Tata Neu and IndiGo; July 29, 2026 for Google Pay Flex; October 15, 2026 for Eternal.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Strategy is to keep new sourcing at about 50% to 55% from Banca and 45% to 50% from the open market.",
+     "market": "Management says Flipkart alone has more than 500 million transacting customers."
+    },
+    "numbers_note": "No revenue, card count or spend figure is given for any co-brand.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no card volumes or revenue for these co-brands. The only scale indicators are that open-market sourcing is 51% of new accounts and that the company acquires more than 1 million new accounts a quarter.",
+    "earnings_effect": "Not quantified. Management says it signs co-brands only where it can create customer value and profitability, but co-brand cards carry partner rewards and acquisition costs, and operating cost rose 7% year-on-year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "when Amazon and Flipkart went with co-brand partners, we did not participate for profitability reasons"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have co-brand with PhonePe, we have co-brand with Google Pay and Flipkart. So these are the 4 prominent ones. And the latest in that line is Eternal."
+     },
+     {
+      "doc": "F032",
+      "quote": "Offers 10% instant discount for spends on Zomato, Bistro, District, and eligible spends on Blinkit"
+     }
+    ],
+    "watch": "E-commerce co-brand cards often attract transactors who pay in full, so they may add spends without interest-earning balances, while their reward costs push cost-to-income up."
+   },
+   {
+    "name": "Air India co-brand travel card",
+    "kind": "partnership",
+    "what": "Air India and SBI Card have agreed to develop a new Visa-powered co-brand credit card program focused on travel and lifestyle rewards. The card has been announced but not yet launched.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "October 28, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no card, spend or revenue figures for the program.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "Air India, India’s leading global airline, and SBI Card, India’s largest pure-play credit card issuer, today announced having entered a partnership to develop a new co-brand Visa-powered credit card program"
+     }
+    ],
+    "watch": "The launch date, economics and customer uptake are all undisclosed."
+   },
+   {
+    "name": "Fixed-deposit-backed secured Advantage SBI Card on YONO",
+    "kind": "customer_class",
+    "what": "The company launched a fully digital journey on SBI's YONO app for a secured credit card backed by a fixed deposit, which can be obtained in about 10 minutes. This lets it serve SBI customers who may not qualify for an unsecured card, alongside its existing new-to-credit sourcing through the Banca channel.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "September 23, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says SBI has 53 crore plus customers, of whom at least 1.5 to 2 crore are cardable."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue figures are given for secured cards.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also launched the Advantage SBI Card on SBI YONO to offer a seamless digital journey that enables SBI customers to avail a secured credit card backed by a fixed deposit."
+     }
+    ],
+    "watch": "Secured cards usually carry small limits, so it is unproven whether they will add meaningful spends or balances."
+   },
+   {
+    "name": "Travel bookings on the SBI Card mobile app",
+    "kind": "product",
+    "what": "The company added flight, hotel and bus bookings to its mobile app's E-Store through partners such as Ixigo, Yatra and AbhiBus. The aim is to encourage customers to use the app beyond servicing their cards.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given for the feature.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Customers can now book flights, hotels and bus tickets through the Mobile App, with exclusive offers from leading partners such as Ixigo, Yatra and AbhiBus."
+     }
+    ],
+    "watch": "This is an engagement feature, and it is not shown to earn any separate revenue."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-29",
+    "kind": "partnership",
+    "with": "Google (Google Pay)",
+    "what": "Co-branded Google Pay Flex SBI Card",
+    "opens": "Customer acquisition and spends through India's second-largest UPI app",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Rewards customers on big or small spends, while simplifying everyday transactions by offering a unified digital payments experience"
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "partnership",
+    "with": "Eternal Limited (formerly Zomato)",
+    "what": "Co-branded Eternal SBI Card, a cashback card",
+    "opens": "Food delivery and quick-commerce customers on Zomato and Blinkit",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "Offers 10% instant discount for spends on Zomato, Bistro, District, and eligible spends on Blinkit"
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "partnership",
+    "with": "Air India (with Visa)",
+    "what": "Agreement to develop a new co-brand travel credit card program",
+    "opens": "Airline and travel co-brand customers",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "Air India, India’s leading global airline, and SBI Card, India’s largest pure-play credit card issuer, today announced having entered a partnership to develop a new co-brand Visa-powered credit card program"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Tata Neu, Flipkart, IndiGo, PhonePe",
+    "what": "Co-branded credit cards launched during FY26",
+    "opens": "Digital open-market acquisition of spending customers",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we launched several co-branded credit cards such as Tata Neu SBI Card, Flipkart SBI Card, Indigo SBI Card and PhonePe SBI Card SELECT"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Apple",
+    "what": "Continuing instant-discount offer on Apple products, including the iPhone 18 Pro",
+    "opens": "Premium customer spends and EMI conversions",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Continued the long-term strategic partnership with Apple where cardholders could avail up to Rs. 15,000 instant discount across different Apple products, including the newly launched iPhone 18 Pro."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Ixigo, Yatra, AbhiBus",
+    "what": "Travel bookings inside the SBI Card mobile app E-Store",
+    "opens": "Travel spends and app engagement",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Customers can now book flights, hotels and bus tickets through the Mobile App, with exclusive offers from leading partners such as Ixigo, Yatra and AbhiBus."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Card networks raised interchange rates in some categories, lifting spend-based income to about 1.35% of spends in Q2 FY27",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, interchange income has increased in this quarter. On certain categories, networks have increased the interchange rates, which is showing up in the benefits that we have got through this quarter."
+   },
+   {
+    "condition": "Policy rates are rising: the repo rate has been raised and a further 50 basis point increase is expected, lifting the cost of funds (daily average up 18 basis points quarter-on-quarter)",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now the thing is that the repo rate has already increased. There's definitely very high expectation of another at least around 50 basis point increase going forward."
+   },
+   {
+    "condition": "The prolonged West Asia conflict is raising energy prices, inflation and interest rates, which may strain household cash flows; the company has built a ₹100 crore management overlay against this",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The prolonged conflict in West Asia and the resulting higher energy prices, inflation and interest rates may impact household cash flows."
+   },
+   {
+    "condition": "New credit card users are increasingly younger and from semi-urban and smaller-city markets",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Nearly half of the first-time credit card users are now aged 30 or below, while approximately 46% of the new users are coming from semi-urban, Tier 2, Tier 3 and rural markets."
+   },
+   {
+    "condition": "Lower-priced personal loans compete with revolving and EMI card credit",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "if he has an option of lower-priced personal loan, he will take a personal loan for that purpose."
+   }
+  ],
+  "summary": "Nothing at SBI Card changes what the company is: it remains a credit card issuer, and what is new is a shift in how it acquires and engages customers. The fastest-moving piece is UPI payments on RuPay credit cards, which carried ₹21,300 crore of spends in Q2 FY27, about 19% of total spends, and grew 17% quarter-on-quarter. The documents do not say how much revenue these spends earn, and the extra intermediaries in UPI payments take a share of the merchant fee. The company has also reversed its earlier refusal to join large e-commerce co-brands, adding Google Pay Flex (July 2026), Eternal (October 2026) and an announced Air India card to the Flipkart, PhonePe and Tata Neu cards launched in FY26. It has also launched a fixed-deposit-backed secured card on YONO. None of these has a stated revenue figure, so their potential share of the roughly ₹20,243 crore annual sales cannot be sized from the documents. Since the earlier calls, management has raised its cost-to-income guidance (55–58% in April, 56–58% in July, 57–59% in the latest call) and turned more cautious on the cost of funds. Higher interchange is a modest support to income, while rising rates and the West Asia conflict are the main headwinds. It is unproven whether the digital co-brand and UPI customers will build interest-earning balances, which is where the company's profit comes from.",
+  "nothing_new_because": null
+ }
+}

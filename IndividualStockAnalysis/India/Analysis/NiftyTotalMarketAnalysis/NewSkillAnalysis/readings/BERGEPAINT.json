@@ -1,0 +1,581 @@
+{
+ "symbol": "BERGEPAINT",
+ "stamp": "f48bad1745bb0aa4e097328664ba2285",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:41:52",
+ "usage": {
+  "input": 80219,
+  "output": 11423,
+  "seconds": 90
+ },
+ "cost_usd": 0.549336,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12636.0,
+   "sales_prev_ttm_cr": 11707.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3200.0,
+   "sales_growth_latest_quarter": 0.1319419879731163,
+   "opm_pct": 12.0,
+   "industry": "Paints",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 193
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850748",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728976",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622297",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528046",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847083",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726342",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106484265",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106492797",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106520289",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Berger Paints (I) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521589",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106551477",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Berger Paints (I) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618534",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106618581",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106618980",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation regarding merger of CB Management Services Private Limited with MUFG Intime India Private Limited'.",
+    "doc_id": "106620489",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Deduction of Tax at source on Dividend'.",
+    "doc_id": "106658738",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'AGM, Book Closure, Record Date and Dividend'.",
+    "doc_id": "106672615",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Submission of BRSR Report for FY 2025-26'.",
+    "doc_id": "106705472",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Weblink of Notice & Integrated Report for the F.Y 2025-26'.",
+    "doc_id": "106705559",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Berger Paints (I) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726271",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Appointment of Mr Abhijit Roy as Managing Director & CEO of the company w.e.f. July 01, 2027.",
+    "doc_id": "106740224",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106754437",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106762381",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106762421",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106775297",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Board Meeting Intimation'.",
+    "doc_id": "106807192",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Berger Paints (I) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847008",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 20, 2026 in relation to acquisition of shares of Rocland Private Limited.",
+    "doc_id": "106867482",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106867492",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Berger Paints India makes and sells paints and coatings. Its decorative paints, including emulsions, enamels, wood coatings and the Home Shield construction-chemicals and waterproofing range, go to homes through dealers, tinting machines and stores. Its industrial coatings (automotive, protective, general industrial, powder) go to manufacturers. Management says industrial is 'almost 20%' of its business, so decorative is roughly 80%, and it puts its decorative market share at about 20.2% at the end of H1 FY27. Consolidated sales for the last four quarters were ₹12,636 crore. Subsidiaries include Bolix (Poland, also selling in France and the UK), BJN Nepal, STP and SBL (SBL Speciality Coatings). It also has two 49% joint ventures, Berger Becker and Berger Nippon Paint Automotive (BNPA); their sales are not added to the company's own sales.",
+  "new": [
+   {
+    "name": "Home Shield construction chemicals and waterproofing (incl. waterproof tile adhesive, DampShield, Roof Kool & Seal)",
+    "kind": "business_line",
+    "what": "This is a range of non-paint building products: waterproofing, damp-proofing primers, roof coatings and tile adhesives, sold through the decorative channel. In Q2 FY27 the company added a waterproof tile adhesive, which it calls a first in India, and the DampShield damp-blocking primer. Management says the category is already about 10-12% of decorative and is growing much faster than paint.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over recent years; DampShield was added in Q3 FY26 and the waterproof tile adhesive in Q2 FY27, per T4 and T1.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Growth 'much higher than paint in these categories, and it will continue in that way'",
+     "market": null
+    },
+    "numbers_note": "The 10-12% figure was given as a share of the decorative business, not of total sales. No rupee revenue figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is about 10-12% of decorative, and decorative is roughly 80% of the business (industrial is almost 20%). That makes it about 8-10% of total sales today. Because it is growing significantly faster than paint, it would likely cross 10% of sales within three years.",
+    "earnings_effect": "Mixed. Management calls tile adhesive and admixtures low-value, high-volume products that widen the gap between volume and value growth. Differentiated waterproofing products such as DampShield are presented as outperforming. Margins for the category are not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "as far as the, you know, percentage is concerned, it is in now, about 10-12% level."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think the growth rate that we see is much higher than paint in these categories, and it will continue in that way."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's a unique tile adhesive introduced by us for the first time in India, which is waterproof by nature."
+     }
+    ],
+    "watch": "Low-value products such as tile adhesive may add volume more than profit, and every major paint company is pushing into the same category."
+   },
+   {
+    "name": "Hindupur solvent-based paint plant",
+    "kind": "capacity",
+    "what": "This is a fully automated solvent-based paint plant at Hindupur, Andhra Pradesh, with capacity of 36,000 KL/MT a year. It began commercial production on 9 September 2026. It adds capacity mainly for industrial paint, where management said the company was stretched, and also some decorative capacity.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production from 9 September 2026 (F019).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 188,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The capex was stated as 'more than Rs 188 crores'. No revenue potential is given for the plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity in volume (36,000 KL/MT a year) but no revenue or utilisation figures, so the plant cannot be sized against sales.",
+    "earnings_effect": "Not stated. It adds depreciation and relieves an industrial capacity constraint.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "The Solvent based paint manufacturing facility of the Company at Hindupur has the capacity to produce 36,000 KL / MT per annum."
+     },
+     {
+      "doc": "T4",
+      "quote": "this was necessary because, you know, we were a bit stretched in the industrial side for capacity"
+     }
+    ],
+    "watch": "Utilisation depends on industrial demand, and industrial margins are currently squeezed by delayed price pass-through."
+   },
+   {
+    "name": "Hindupur resin plant and in-house raw materials (backward integration)",
+    "kind": "capacity",
+    "what": "A 12,000 MT-a-year resin plant at Hindupur started in February 2026, with an investment of more than ₹78 crore, and is expected to lower production cost. Management says it now makes all its emulsions and most of its resins in-house, and has started making thickeners. It also plans to make, at its Sandila (Lucknow) unit, a monomer it used to buy from Dow.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Resin plant commercial production from 4 February 2026 (F003).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 78,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The capex was stated as 'more than Rs 78 crores'. The plant serves internal use, so it is a cost item rather than a sales line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant supplies the company's own production and is not a source of external sales. No savings figure is given.",
+    "earnings_effect": "Expected to bring down production cost. Management said in Feb 2026 the gross-margin impact is 'not very significant' and the saving may be spent on brand building because competition is intense.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "The Company has made an investment of more than Rs 78 crores for setting up of the said manufacturing facility and the facility is expected to bring down the cost of production."
+     }
+    ],
+    "watch": "The saving is unquantified and may be reinvested in the market rather than reach profit, while a competitor's VAM backward integration could pressure prices."
+   },
+   {
+    "name": "New factories at Panagar (West Bengal) and Odisha",
+    "kind": "capacity",
+    "what": "The company plans two new factories, one at Panagar in West Bengal and one in Odisha, to meet demand. The two together are put at about ₹1,800-2,000 crore and are to be funded mainly from surplus cash. Consolidated net cash was ₹1,424 crore at June 2026. In the latest call, management said it will review a new West Bengal incentive policy before deciding the scale of the Panagar investment.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Planned since at least the Q3 FY26 call (Feb 2026). In Aug 2026 management said the Panagar project would start at the end of FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Both of which together is an investment of about 1,800 to 2,000 crore",
+     "market": null
+    },
+    "numbers_note": "The combined investment is a range of ₹1,800-2,000 crore, so capex_cr is left null. FY27 capex was described in T2 as roughly '600 to 800', with the transcript reading 'rupees', presumably meaning crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figures are given for the new plants.",
+    "earnings_effect": "Investment phase. It will absorb surplus cash, which will reduce treasury income, and add depreciation. No margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Both of which together is an investment of about 1,800 to 2,000 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, the West Bengal government has announced a new industrial incentive policy. We will take a look at it and then decide to the scale of investment that we want to make in Anagar."
+     }
+    ],
+    "watch": "The scale and timing of Panagar are still being decided, and returns depend on demand growth that has recently been uneven."
+   },
+   {
+    "name": "Bolix decorative wall panels launched in India",
+    "kind": "product",
+    "what": "The company has begun selling in India a flexible decorative panel with a wooden-slat look, made from cement-based material, using technology from its Polish subsidiary Bolix. Bolix sells these panels in Poland, France and the UK. Sales in India have just started, through architects and interior designers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (T1, P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given. Management also said interior panels are not a segment it is targeting in urban markets, which suggests a small niche.",
+    "earnings_effect": "Not stated for India.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The second is, you know, decorative panel, which we sell in good quantities in, Poland, France, UK."
+     },
+     {
+      "doc": "T1",
+      "quote": "And which we are now selling in India. We've just initiated this primarily through the architects and interior decorator community."
+     }
+    ],
+    "watch": "Management's own remark that interior panels are not a target segment leaves the product's scale in India in doubt."
+   },
+   {
+    "name": "Premium launches: Kolor Plus interior emulsion and metallic finishes",
+    "kind": "product",
+    "what": "Kolor Plus is a new premium interior emulsion, and Luxol Metallic and Silk Metallic are new metallic enamel and water-based finishes, launched around late 2025. Management says Kolor Plus is gaining strong traction in premium interiors and calls the metallics high-margin products. These are extensions of the existing paint range.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Kolor Plus and Silk Metallics launched around Q3 FY26 (late 2025), per T4.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figures are given for these products.",
+    "earnings_effect": "Management describes the metallics as high profit margin products.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "and now I think we expect that the metallics of Luxol metallic and silk metallics, these are high profit margin products, and doing quite well across the country."
+     },
+     {
+      "doc": "P2",
+      "quote": "Exterior Emulsions did well , while the newly launched Kolor Plus interior emulsion gained strong traction in the premium segment"
+     }
+    ],
+    "watch": "These are refreshes within an existing range and are unlikely to move total sales materially."
+   },
+   {
+    "name": "Acquisition of Rocland Private Limited",
+    "kind": "acquisition",
+    "what": "On 20 November 2026 the board approved buying 100% of Rocland Private Limited of Pune for up to ₹18.8 crore. The sellers are Mr. Ajay Mahadeo Singam and RCR Industrial Flooring S.L. The documents shown do not describe Rocland's business or revenue.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Share purchase agreement dated 20 November 2026 (F023).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 18.8,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The consideration is up to INR 18,80,00,000, which is ₹18.8 crore. The filing text is truncated and spells the name 'Roeland' in one place.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Rocland's revenue is not stated. The consideration of up to ₹18.8 crore is about 0.15% of trailing sales of ₹12,636 crore, which points to a small business, but that does not size its revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "Outcome of Board Meeting held on November 20, 2026 in relation to acquisition of shares of Rocland Private Limited."
+     },
+     {
+      "doc": "F023",
+      "quote": "for an aggregate consideration of up to INR 18,80,00,000 (Indian Rupees Eighteen Crore Eighty Lakh)"
+     }
+    ],
+    "watch": "What Rocland makes and what it adds are not set out in the documents provided."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-20",
+    "kind": "acquisition",
+    "with": "Rocland Private Limited (sellers: Mr. Ajay Mahadeo Singam and RCR Industrial Flooring S.L.)",
+    "what": "Acquisition of 100% of the equity share capital",
+    "opens": "Not stated in the documents provided.",
+    "value_cr": 18.8,
+    "doc": "F023",
+    "quote": "for an aggregate consideration of up to INR 18,80,00,000 (Indian Rupees Eighteen Crore Eighty Lakh)"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Dow",
+    "what": "Tie-up to manufacture in-house, at the Sandila (Lucknow) unit, a monomer previously bought from Dow",
+    "opens": "Backward integration into a raw material it previously bought in, aimed at lowering cost.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Recently, we had a tie-up with Dow, for one of the Monsens, which we were buying from them, and now we are going to manufacture the same in our unit in Sandhilla, in Lucknow."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Double-digit raw-material inflation squeezed gross margins, especially in industrial coatings where price increases lag.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Gross margins impacted by double-digit RM inflation, liquidation of high-cost inventory and delayed price increases in the Industrial segment, with pressure further intensifying during the quarter."
+   },
+   {
+    "condition": "Industry-wide price increases are lifting decorative value growth.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Near double digit value growth, driven by price growth ~8%"
+   },
+   {
+    "condition": "The new entrant has matched industry list prices but is giving most of the increase back to dealers as rebates, so competition stays intense.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Having raised this 5%, they are putting it back, you know, a large part of it, you know, to the dealers through increased rebating."
+   },
+   {
+    "condition": "Softer crude prices may ease the cost of crude-linked raw materials.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Thankfully, the crude prices have softened a bit, so that might also help in improving the profitability."
+   },
+   {
+    "condition": "Strong two-wheeler demand is lifting automotive coatings.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Automotive Coatings outperformed, supported by buoyant demand in the two-wheeler segment"
+   }
+  ],
+  "summary": "Berger remains mainly a decorative and industrial paint maker, and most of what is new is adjacent to that core rather than a new business. The largest new line is Home Shield construction chemicals and waterproofing. Management puts it at about 10-12% of decorative, roughly 8-10% of total sales, growing much faster than paint, so it could reach 10% or more of sales within three years. Several of its products, such as tile adhesive, are low-value and high-volume. On capacity, a ₹188+ crore solvent-based paint plant and a ₹78+ crore resin plant started at Hindupur in 2026, and two further factories at Panagar and Odisha (about ₹1,800-2,000 crore together) are planned from surplus cash. The latest call shows the Panagar scale is still being reconsidered. Smaller items are Bolix decorative panels just launched in India, premium launches such as Kolor Plus and the metallics, and a small acquisition of Rocland Private Limited for up to ₹18.8 crore, whose business the documents do not describe. Near-term earnings are dominated by industry conditions, not by these new items. Q2 FY27 consolidated operating margin fell to 11.6%, below the 15-17% guided range, because of raw-material inflation and a ₹22 crore brand campaign. This reverses the August call's expectation of year-on-year margin improvement in Q2. Management now says Q3 and Q4 should return close to 15-17% as price increases come through. None of the new items yet has a stated revenue figure.",
+  "nothing_new_because": null
+ }
+}

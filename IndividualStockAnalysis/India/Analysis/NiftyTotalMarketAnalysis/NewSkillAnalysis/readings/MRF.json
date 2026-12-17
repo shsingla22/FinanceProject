@@ -1,0 +1,495 @@
+{
+ "symbol": "MRF",
+ "stamp": "9f2bc714d14a59f5f086d43aa0e191db",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:41:31",
+ "usage": {
+  "input": 95070,
+  "output": 7395,
+  "seconds": 58
+ },
+ "cost_usd": 0.52818,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 33170.0,
+   "sales_prev_ttm_cr": 29131.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 8660.0,
+   "sales_growth_latest_quarter": 0.17360075891042137,
+   "opm_pct": 11.0,
+   "industry": "Tyres & Rubber Products",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 194
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — MRF Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443751",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — Press Release",
+    "doc_id": "106444172",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106461743",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — ''.Re-Lodgement Of Transfer Requests Of Physical Shares",
+    "doc_id": "106487688",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — MRF Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523284",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press Release - Board Meeting held on 06th February, 2026\".",
+    "doc_id": "106523592",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Re- Lodgement of Transfer Request of Physical Shares'.",
+    "doc_id": "106523613",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106534117",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (ListingObligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106534510",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — execution of Non-Binding facilitation Memorandum of Understanding with the Government of Tamil Nadu",
+    "doc_id": "106549330",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106559199",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106565189",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Copy of newspaper publication'.",
+    "doc_id": "106583740",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — MRF Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612528",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — the Re-appointment of Joint Statutory Auditors",
+    "doc_id": "106612574",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Press Release \".",
+    "doc_id": "106612793",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106616991",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (ListingObligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106650374",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Copy of newspaper Publication'.",
+    "doc_id": "106658779",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Annual General Meeting and Record Date",
+    "doc_id": "106679675",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (ListingObligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106698915",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — MRF Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736300",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr. Prasanth Puliakottu, Senior General Manager - ITS, Head of the Information Technology Services function as as Senior Management Personnel of the Company.",
+    "doc_id": "106736317",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr. Santhosh Mathew, Senior General Manager - HRS, Head of the Human Resources & Services function as Senior Management Personnel of the Company.",
+    "doc_id": "106736318",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press release on Unaudited Financial Results for the quarter ended 30th June, 2026\".",
+    "doc_id": "106736424",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106810168",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — MRF Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854041",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Press Release — a press release dated November 10, 2026, titled \"Press Release \".",
+    "doc_id": "106854117",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106858311",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MRF makes and sells tyres for almost every kind of vehicle: two-wheelers, passenger cars, trucks and buses, tractors and farm machines, construction equipment, e-rickshaws and motorsport. It sells to vehicle makers as original equipment (OE) and to vehicle owners through the replacement market, in India and abroad. It also runs a paints business through its subsidiary MRF Corp. Consolidated revenue from operations was ₹31,149 crore in FY2025-26, of which exports were ₹2,324 crore (about 7.6% of standalone revenue of ₹30,652 crore); the four subsidiaries together turned over ₹3,974 crore. The documents do not give a split of sales by tyre segment.",
+  "new": [
+   {
+    "name": "Proposed greenfield tyre plant at Sivaganga, Tamil Nadu",
+    "kind": "capacity",
+    "what": "On 4 March 2026 MRF signed a non-binding memorandum of understanding with the Government of Tamil Nadu to help it set up a greenfield plant for automotive tyres and allied products at SIPCOT Industrial Park, Sivaganga. The project envisages about ₹5,300 crore of investment over 12 years and about 1,000 jobs. The MoU is subject to a customised incentive package, land and statutory approvals, and the documents describe no construction yet.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "MoU signed 2026-03-04",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5300,
+     "target": "estimated investment of about Rs.5,300 Crores over a period of 12 years, employment for approximately 1000 persons",
+     "market": null
+    },
+    "numbers_note": "₹5,300 crore is planned investment spread over 12 years, not revenue. No capacity or sales figure is given for the plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the investment (₹5,300 crore over 12 years) and no capacity, product mix or revenue figure, so its eventual share of the ₹33,170 crore trailing sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "manufacturing facility for Automotive Tyres and Allied Products at SIPCOT Industrial"
+     },
+     {
+      "doc": "F010",
+      "quote": "about Rs.5,300 Crores over a period of 12 years and is expected"
+     },
+     {
+      "doc": "F010",
+      "quote": "The MoU is non-binding in nature and is subject"
+     }
+    ],
+    "watch": "The MoU is non-binding and depends on incentives, land and approvals, so it may be delayed, changed or not built."
+   },
+   {
+    "name": "Entry into superbike tyres",
+    "kind": "product",
+    "what": "MRF launched high-speed steel radial motorcycle tyres for superbikes, a segment that has traditionally been dominated by international tyre brands. The Steel Brace Sport Pro ('W' rated) tyre is approved for the Suzuki Hayabusa, and the Revz Steel Sport range ('H' rated) targets 150-250 cc sports bikes. It extends MRF's leading two-wheeler franchise into a premium niche.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for superbike tyres. It is a premium niche inside a company with ₹33,170 crore of trailing sales, so it is likely to be small, but the documents give no figure to size it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "MRF entered the high-performance, ultra-competitive superbike segment which has traditionally been dominated by"
+     },
+     {
+      "doc": "R1",
+      "quote": "Steel Brace Sport Pro Series ‘W’ rated Steel Radial tyre is the new performance"
+     }
+    ],
+    "watch": "Winning share from entrenched international brands in a small premium niche is unproven and unlikely to move total sales."
+   },
+   {
+    "name": "Tyres for electric vehicles and premium OE fitments",
+    "kind": "customer_class",
+    "what": "MRF says it has become the most preferred supplier of tyres to electric vehicles. It has introduced acoustic foam tyres for EVs and was the first in India to supply 20-inch rim tyres as original equipment on domestic cars. It also launched tubeless E-Savari tyres for e-rickshaws, which it calls a first in that segment. This positions it on the growing EV share of vehicle sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume for EV tyres, so their share of the ₹33,170 crore trailing sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Besides being one of the largest OE suppliers of Tyres to ICE vehicles, the Company has become the most preferred supplier of Tyres to Electric Vehicles."
+     },
+     {
+      "doc": "R1",
+      "quote": "introducing advanced technologies such as acoustic foam tyres for EVs leading to enhanced in-cabin comfort through noise reduction."
+     },
+     {
+      "doc": "R1",
+      "quote": "Tubeless construction improves safety and convenience, a first in this segment."
+     }
+    ],
+    "watch": "EV tyres largely replace MRF's existing ICE tyre sales rather than add to them, and no figure shows their size or margin."
+   },
+   {
+    "name": "Export push into Europe and the Americas, including OE-fitted export vehicles and new truck and farm radials",
+    "kind": "geography",
+    "what": "MRF tyres are increasingly fitted at the factory on vehicles that Indian OEMs export, including premium two-wheelers sent to Europe, Brazil and the US. The company launched truck radial and farm radial products for overseas markets and plans more additions to build its presence in Europe and the Americas. Total exports were flat at ₹2,324 crore in FY2025-26 against ₹2,307 crore, held back by Middle East disruption and other regional problems.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": 2324,
+     "revenue_period": "FY2025-26 (all exports, standalone)",
+     "share_of_sales_pct": 7.6,
+     "growth_pct": 0.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "resume a strong growth trajectory in the year ahead, driven primarily by targeted expansions in Africa, South East Asia and Europe",
+     "market": null
+    },
+    "numbers_note": "₹2,324 crore covers all exports, including old markets; the new Europe and Americas products are not reported separately. The 7.6% share is ₹2,324 crore divided by standalone revenue of ₹30,652 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports of ₹2,324 crore are about 7.6% of standalone revenue and grew under 1% last year. The new Europe and Americas business is only a part of this, so total exports are likely to stay in the 5-10% band.",
+    "earnings_effect": "not stated; the MD&A notes rising raw material prices and elevated freight rates in export markets",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "MRF tyres are increasingly being fitted on vehicles exported by OEMs to many countries across the globe."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our newly launched products in the truck radial and farm radial categories have shown promising results so far."
+     }
+    ],
+    "watch": "Exports were flat last year, and freight costs and Middle East disruption could keep holding them back."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-04",
+    "kind": "mou",
+    "with": "Government of Tamil Nadu (through its nodal agency Guidance)",
+    "what": "Non-binding MoU to help set up a greenfield plant for automotive tyres and allied products at SIPCOT Industrial Park, Sivaganga.",
+    "opens": "Additional tyre manufacturing capacity; no new product line is stated.",
+    "value_cr": 5300,
+    "doc": "F010",
+    "quote": "about Rs.5,300 Crores over a period of 12 years and is expected"
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "acquisition",
+    "with": "R.D Nature Powers Private Limited",
+    "what": "Captive power agreement to buy solar power, under which MRF will acquire up to 30% of the company's paid-up equity.",
+    "opens": "Captive solar power supply in Tamil Nadu, supporting MRF's renewable energy share, which rose from 24% to 30% in FY2025-26.",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "entered into a Captive Power Agreement on 13th November,2026 with R.D"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A steep rise in raw material prices and freight costs, linked to the Middle East conflict, is squeezing margins. Consolidated profit before tax fell to ₹521.81 crore in the September 2026 quarter from ₹700.45 crore a year earlier.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F028",
+    "quote": "The steep increase in prices of raw materials due to global uncertainties adversely affected profitability during the quarter."
+   },
+   {
+    "condition": "GST rate cuts from September 2025 revived vehicle demand across categories, and the demand has continued into FY2026-27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The GST 2.0 reforms announced on 22 September, 2025 provided a strong boost to the economy and helped revive demand across vehicle categories."
+   },
+   {
+    "condition": "Phase two of the AIS 142 noise norms, expected in the second half of FY2026-27, will limit OEM use of nylon truck tyres. MRF says it has developed compliant tyres.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "will have impact on the use of nylon tyres by the Original Equipment Manufacturers (OEM) as nylon tyres will not meet the noise levels."
+   },
+   {
+    "condition": "A forecast below-normal monsoon could weaken tractor sales and rural demand.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "below normal monsoon can moderate tractor sales and dampen rural demand, which will be a negative for tyre companies."
+   },
+   {
+    "condition": "Electric vehicles are taking a larger share of vehicle sales, a segment where MRF says it is the preferred tyre supplier.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Share of Electric Vehicles (EV) in total vehicle sales improved despite the increase in price difference with Internal Combustion Engine (ICE) vehicles, post GST rate reductions."
+   }
+  ],
+  "summary": "MRF is a mature, diversified tyre maker, and little about it is truly new. Its recent growth (latest-quarter sales up 17.4%) comes from strong demand after the GST cuts rather than from new businesses. The new items are extensions of its existing tyre business: entry into superbike tyres, a stronger position as a tyre supplier to electric vehicles (with acoustic foam and tubeless e-rickshaw tyres), and a push to export truck and farm radials and OE-fitted tyres to Europe and the Americas. The documents give no revenue for any of these except total exports, which are about ₹2,324 crore, roughly 7.6% of sales, and were flat last year. The largest forward item is a non-binding MoU for a ₹5,300 crore greenfield tyre plant at Sivaganga over 12 years, which is still only announced. On earnings, the dominant force today is a headwind: higher raw material and freight costs cut consolidated profit before tax in the September 2026 quarter to ₹521.81 crore from ₹700.45 crore, despite price increases. None of the new items is sized well enough to show it can move MRF's ₹33,170 crore of trailing sales.",
+  "nothing_new_because": null
+ }
+}

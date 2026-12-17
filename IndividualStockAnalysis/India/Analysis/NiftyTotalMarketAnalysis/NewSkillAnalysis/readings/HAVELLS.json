@@ -1,0 +1,615 @@
+{
+ "symbol": "HAVELLS",
+ "stamp": "1c5fcebd59a8723d619613a9e6d7d2dd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:34:46",
+ "usage": {
+  "input": 77681,
+  "output": 10791,
+  "seconds": 87
+ },
+ "cost_usd": 0.526544,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 25243.0,
+   "sales_prev_ttm_cr": 21667.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6432.0,
+   "sales_growth_latest_quarter": 0.3458882611424985,
+   "opm_pct": 9.0,
+   "industry": "Consumer Electronics",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 162
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106827398",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106704619",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106600634",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106505059",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106824696",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-17",
+    "title": "Investor presentation",
+    "doc_id": "106701396",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106455005",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106468298",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106470432",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106485210",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Havells India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106500926",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Introduction of new ESPS Scheme subject to approval of shareholders'.",
+    "doc_id": "106500928",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106562685",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Havells India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106596833",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 22, 2026.",
+    "doc_id": "106596835",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Resignation — Resignation of Shri Vivek Mehra as Non- Executive Independent Director of the company w.e.f. April 22, 2026.",
+    "doc_id": "106597268",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106597274",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Appointment of Shri Varun Berry as Non- Executive Independent Director of the company w.e.f. April 22, 2026.",
+    "doc_id": "106597374",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106636201",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Retirement — Retirement",
+    "doc_id": "106648376",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106652510",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106659732",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Cessation — Cessation of Mr Upendra Kumar Sinha as Non- Executive Independent Director of the company w.e.f. Jun 19, 2026.",
+    "doc_id": "106668182",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Cessation — Cessation of Mr Jalaj Ashwin Dani as Non- Executive Independent Director of the company w.e.f. Jun 19, 2026.",
+    "doc_id": "106668183",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Appointment — Appointment of Mr Ashish Dhawan as Non- Executive Independent Director of the company w.e.f. Jun 19, 2026.",
+    "doc_id": "106668184",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Appointment — Appointment of Ms Shanti Ekambaram as Non- Executive Independent Director of the company w.e.f. Jun 19, 2026.",
+    "doc_id": "106668185",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Havells Enters Battery Energy Storage Segment Through Strategic Collaboration with Pixii AS\".",
+    "doc_id": "106692233",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106700222",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Havells India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106701382",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106717688",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106723590",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106814675",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Havells India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824672",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106830687",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106831002",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106843704",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106845006",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106849671",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — a press release dated November 17, 2026, titled \"Havells Reinvents the Ceiling Fan Category with India's First Super Hi-Speed BLDC+ Fan, Silent Air Max with Dual Control, and Agentic AI Fan\".",
+    "doc_id": "106863360",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Havells India sells electrical goods to households, builders, industry and government buyers, mostly through dealers and distributors, with some project and tender business. Its segments are cables and wires, switchgears, electrical consumer durables (fans, appliances, water heaters), lighting, a new renewables segment, others (motors, pumps) and Lloyd consumer (air conditioners, refrigerators, washing machines, TVs). In the standalone presentation for Q2 FY27 (revenue ₹6,417 crore), cables were about 47% of sales, consumer durables 17%, switchgears 12%, Lloyd 10%, lighting 7%, renewables 5% and others 3%. For H1 FY27 (₹12,927 crore), cables were about 42%, consumer durables 17%, Lloyd 16%, switchgears 11%, lighting 6.5%, renewables 5% and others 2.6%. Lloyd's share swings with the season and is largest in the April–June quarter.",
+  "new": [
+   {
+    "name": "Renewables segment (solar modules, inverters, solar pumps, EV chargers, battery storage)",
+    "kind": "business_line",
+    "what": "Havells sells solar modules (largely made by Goldi Solar, in which it invested ₹600 crore), its own inverters, and solar pumps. It is adding EV chargers and battery energy storage. From Q1 FY27 it made renewables a separate business unit and reporting segment, aimed at homes and commercial and industrial sites rather than utility-scale projects. It is the fastest-growing part of the company and is already about 5% of sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Solar growth is visible in FY26 results. The segment has been reported separately since Q1 FY27 (quarter ended June 2026).",
+    "numbers": {
+     "revenue_cr": 644,
+     "revenue_period": "H1 FY27 (April–September 2026), standalone",
+     "share_of_sales_pct": 5.0,
+     "growth_pct": 184.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No revenue target given; 'it's too early to say what are the peak volumes'. Steady-state contribution margin expected in the range of 10-12%.",
+     "market": null
+    },
+    "numbers_note": "Standalone figures. Q2 FY27 revenue was ₹329 crore, up 147.8% and 5.1% of quarterly sales. Share of sales is 644 / 12,927.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The Q2 run rate of ₹329 crore a quarter is about ₹1,316 crore a year, or roughly 5% of trailing sales of ₹25,243 crore. Growth is above 140%, but management sets no target, so going beyond 10% would rest on unstated growth.",
+    "earnings_effect": "Lower margin than the company average. H1 contribution margin was 11.0% against 18.3% for the company, and steady state is guided at 10-12%. Q2 contribution margin improved to 13.5% with better product mix, and segment profit rose to ₹27 crore (8.3% of revenue).",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "‘Renewables’ has been established as a separate Strategic Business Unit (SBU) to drive focused execution of Havells’ energy transition agenda and would include Solar, Battery Energy Storage (BESS), Solar Pumps and EV Chargers (EVSE)."
+     },
+     {
+      "doc": "P2",
+      "quote": "Renewables business in scale up stage; steady state contribution expected to be in range of 10-12%"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, at this point of time, it's too early to say what are the peak volumes that we will be getting out of this business, but we'll continue to strive towards making it into a healthy margin business because of we want to make it into a brand and distribution-oriented business."
+     }
+    ],
+    "watch": "Much of the growth rides on sector tailwinds and government support, in a crowded module market where margins are thin and volatile (8.3% in Q1, 13.5% in Q2)."
+   },
+   {
+    "name": "Battery energy storage via Pixii AS collaboration",
+    "kind": "partnership",
+    "what": "In July 2026 Havells announced its entry into battery energy storage through a strategic collaboration with Pixii AS. The business sits inside the new renewables unit. Management called it too early to discuss revenue, margins or whether Havells will manufacture, assemble or distribute.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Press release dated 9 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for battery storage.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "Havells Enters Battery Energy Storage Segment Through Strategic Collaboration with Pixii AS"
+     },
+     {
+      "doc": "T2",
+      "quote": "I think these are early stages to discuss this on the call right now, one. And two, it is anyway part of the overall renewables strategy."
+     }
+    ],
+    "watch": "The business model and timing are undisclosed, and nothing has been sold yet."
+   },
+   {
+    "name": "Medium- and high-voltage underground cable capacity",
+    "kind": "capacity",
+    "what": "Havells is adding cable capacity mainly in medium and extra-high voltage underground cables. Before, it was largely a low-voltage and wires player constrained by capacity. About ₹800 crore of the ₹1,400 crore FY27 capex goes to cables and wires, and the full expansion should be running within about 18 months of October 2026. Cables revenue grew 47.9% in Q2, helped by price increases and a mix shift towards higher-sized cables.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Capacity build over the last couple of years; phases are still being commissioned through FY27–FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 800,
+     "target": "The full expansion will be on stream within the next 18 months (stated October 2026).",
+     "market": null
+    },
+    "numbers_note": "₹800 crore is FY27 capex for cables and wires as a whole. The cables segment (power cables plus wires) had Q2 FY27 revenue of ₹2,999 crore, but medium/high-voltage revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Cables as a whole are already about 42–47% of sales. The documents do not split out medium/high-voltage revenue or the output of the new capacity.",
+    "earnings_effect": "Cables earn lower margins than the company average, with a contribution margin of about 15% in H1 against 18.3% overall. Management says it is 'not the leading people in terms of margins in the cables business'. Q2 cable margins fell to 13.9% as aluminium prices declined.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The recent capacity expansions in Havells has been more towards medium voltage and high voltage."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think the expansion is pretty much on track, that's what we had pointed out. And I think by in next 18 months, the full expansion will be on stream."
+     },
+     {
+      "doc": "T2",
+      "quote": "Look, the bigger part of that is going into the cables and wires business, almost about INR800 crores."
+     }
+    ],
+    "watch": "This is commoditised, tender-driven business with aluminium-linked margin swings, and the US tariffs that hit cable exports are a further risk."
+   },
+   {
+    "name": "Lloyd's own refrigerator plant (Ghiloth) and push into non-AC appliances",
+    "kind": "capacity",
+    "what": "Lloyd commissioned its own refrigerator plant at Ghiloth in Q4 FY26 and launched a refreshed range, to become a full-stack home appliance brand. Management says refrigerator growth has been decent since it stopped relying on outside supply. It wants room air conditioners to fall from about 75% of Lloyd's sales to about 60%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Plant commissioned in the quarter ended March 2026; fully on stream only in the last couple of months before October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "RAC continues to be close to almost 75% of Lloyd; 'we want to bring it to around 60% with growth in the non-RAC products.'",
+     "market": null
+    },
+    "numbers_note": "Refrigerator revenue is not disclosed. Lloyd's H1 FY27 revenue was ₹2,074 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Non-AC products are about 25% of Lloyd, and Lloyd was 16% of H1 sales, so they are roughly 4% of company sales. Reaching the 40% non-AC aim would take that to about 6%, of which refrigerators are only one part.",
+    "earnings_effect": "Lloyd is loss-making, with an H1 FY27 segment loss of ₹155 crore (-7.5% of revenue). Management targets profitability only 'in the medium term'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "To position Lloyd as a full stack home appliances player and strengthen our presence in the refrigerator segment, we have invested in setting up of a new refrigerator plant at Ghiloth."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, ref growth has been pretty decent. I think that has contributed well to the volume growth, because, as you rightly said, before, we didn't have our own factory."
+     },
+     {
+      "doc": "T1",
+      "quote": "RAC continues to be the large part of the business, close to almost 75%. And hopefully, over a period of time, we want to bring it to around 60% with growth in the non-RAC products."
+     }
+    ],
+    "watch": "Lloyd still loses money, and the first full refrigerator season only comes in 2027."
+   },
+   {
+    "name": "New R&D Centre of Excellence in Noida",
+    "kind": "technology",
+    "what": "Havells is building a new R&D centre in Noida with a proposed investment of ₹879 crore over the next few years. About ₹200 crore is in FY27 capex. Invest UP issued a letter of comfort for incentives under the state's Global Capability Centres policy. Management says R&D aims at product design and value engineering, to support premium pricing and market share.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Planned since FY26; letter of comfort dated 5 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 879,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹879 crore is the total proposed investment over the next few years; about ₹200 crore falls in FY27. Incentive: 25% of eligible capital investment, capped at ₹25 crore a year, paid in 7 annual instalments after operations start.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It does not generate sales directly, and the documents give no revenue link.",
+    "earnings_effect": "Investment phase; partly offset by state incentives subject to policy conditions.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "has received a Letter of Comfort (LoC) dated 5th November 2026 from Invest UP, Government of Uttar Pradesh for fiscal incentives under Uttar Pradesh Global Capability Centres Policy 2024 (GCC-2024 policy) for the Company’s proposed Centre of Excellence (R&D centre)."
+     },
+     {
+      "doc": "T2",
+      "quote": "About INR200 crores is going into the new R&D center."
+     }
+    ],
+    "watch": "Its payoff in new products and margins is not quantified and will take years to show."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Goldi Solar",
+    "what": "A ₹600 crore strategic investment in solar module maker Goldi Solar, made during FY26, which manufactures modules for Havells. A fair-value gain of ₹283 crore was booked in Q4 FY26 other income.",
+    "opens": "An assured supply of solar modules for the renewables business without Havells building its own module plant.",
+    "value_cr": 600,
+    "doc": "T3",
+    "quote": "As you would be aware, during the year, we invested Rs 600 crores in Goldi Solar."
+   },
+   {
+    "date": "2026-07-09",
+    "kind": "technology_tie_up",
+    "with": "Pixii AS",
+    "what": "A strategic collaboration to enter battery energy storage.",
+    "opens": "A battery energy storage product line within renewables.",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "Havells Enters Battery Energy Storage Segment Through Strategic Collaboration with Pixii AS"
+   },
+   {
+    "date": "2025-11-26",
+    "kind": "acquisition",
+    "with": "Kundan Solar (Pali) Private Limited (Kundan Group)",
+    "what": "A 26% stake in a special purpose vehicle that develops and operates a solar power plant.",
+    "opens": "The documents do not state the purpose of the stake.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "has approved acquiring a stake of 26% in Kundan Solar (Pali) Private Limited, a Special Purpose Vehicle (SPV), established for the business of developing, installing, operating, managing and maintaining solar power plant."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp raw material inflation, passed on through price increases of 10–25% over 12 months (over 30% in cables and wires), with further 5–7% increases planned for Q3. Demand has held so far.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "During the quarter, we also undertook calibrated pricing actions in response to the sharp rise in raw material costs witnessed over the past several months."
+   },
+   {
+    "condition": "A fall in aluminium prices during Q2 cut cable contribution margin to 13.9% from 17.7% a year earlier.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Contribution margins were softer year-on-year, primarily due to cables, where a decline in aluminium prices during the quarter impacted margins, particularly against a strong base last year."
+   },
+   {
+    "condition": "New entrants in housing wires, which management says could take some share or compress margins for a while.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But yes, of course, certain irrational behaviours from new competition can affect certain market shares for some time."
+   },
+   {
+    "condition": "Strong sector and government tailwinds for renewables in India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Renewables business continued to scale rapidly with robust growth in revenues, leveraging sector tailwinds."
+   },
+   {
+    "condition": "The West Asia conflict disrupted switchgear exports (about 15% of switchgear sales) in Q1. Exports recovered in Q2.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "In Switchgears, exports were disrupted by West Asia situation, however domestic demand was stable"
+   }
+  ],
+  "summary": "The main new business at Havells is renewables: solar modules supplied by Goldi Solar (a ₹600 crore investment), its own inverters and solar pumps, with EV chargers and battery storage (via a July 2026 tie-up with Pixii AS) being added. Renewables became a separate segment in Q1 FY27 and earned ₹644 crore in H1 FY27, up 184% and about 5% of sales. On the current run rate it could reach 5–10% of company sales, but management gives no target. It earns lower margins than the group, guided at a 10–12% steady-state contribution against about 18% company-wide. The other new elements are extensions of existing businesses: medium- and high-voltage cable capacity (about ₹800 crore of FY27 capex, fully running within about 18 months), Lloyd's own refrigerator plant to cut its dependence on air conditioners (now about 75% of Lloyd), and an ₹879 crore R&D centre. Cables and Lloyd are both lower-margin or loss-making (Lloyd lost ₹155 crore in H1 FY27), so the new growth adds sales faster than profit. Still unproven: whether renewables margins hold in a crowded solar market, what battery storage will become, and whether Lloyd turns profitable.",
+  "nothing_new_because": null
+ }
+}

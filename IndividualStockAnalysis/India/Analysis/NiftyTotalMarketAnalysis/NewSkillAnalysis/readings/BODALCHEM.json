@@ -1,0 +1,308 @@
+{
+ "symbol": "BODALCHEM",
+ "stamp": "5ad294f83d0d456ff6300e7ec39a581c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:44:58",
+ "usage": {
+  "input": 53438,
+  "output": 7961,
+  "seconds": 65
+ },
+ "cost_usd": 0.37297199999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2650.0,
+   "sales_prev_ttm_cr": 1828.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 863.0,
+   "sales_growth_latest_quarter": 0.7979166666666666,
+   "opm_pct": 12.0,
+   "industry": "Dyes And Pigments",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1085
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849413",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841730",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727154",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Bodal Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439179",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439185",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Bodal Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535438",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Bodal Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633554",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Announcement - Declaration of Unmodified Opinion of Audited Financial Results for year ended 31st March 2026'.",
+    "doc_id": "106633730",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Bodal Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106727093",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106746852",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106779946",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Bodal Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841641",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875177",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Reply on Clarification for PDF Submission in Machine Readable / Legible Form'.",
+    "doc_id": "106881599",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bodal Chemicals is an integrated Indian chemical maker. It makes basic chemicals (sulphuric acid and its derivatives), dye intermediates (H acid and vinyl sulphone, where it calls itself the largest Indian maker), dyestuffs (reactive, acid, direct and liquid dyes, mainly for textiles), chlor-alkali (caustic soda and chlorine at a Punjab plant), benzene downstream products (made at a plant in Saykha, Gujarat) and TCCA, a water-treatment chemical. In H1 FY27 the company reported consolidated divisional revenue of ₹562 crore from dye intermediates, ₹361 crore from dyestuff, ₹183 crore from basic chemicals and ₹178 crore from chlor-alkali, against product sales of about ₹1,544 crore. On that base, dye intermediates are about 36% of sales, dyestuff about 23%, and basic chemicals and chlor-alkali about 12% each. About 22% of sales are exports, and roughly 40% of dye-intermediate output is used in-house to make dyestuff.",
+  "new": [
+   {
+    "name": "Benzene downstream products plant at Saykha ramping up",
+    "kind": "business_line",
+    "what": "This is a specialty benzene-derivatives plant at Saykha, Gujarat, with 63,000 MTPA of capacity. It makes MCB, DCB, PNCB, ONCB and MNCB for pharma, agro-chemical and home-care customers. The plant took years to stabilise because of foreign technology integration and slow pharma customer approvals, and it lost money. Utilisation averaged about 50% in H1 FY27, reached about 85% in October with export orders including to China, and management expects close to 100% by the end of Q3 FY27. This is the largest single source of new volume growth the company names for FY28.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Production started in the 2021-24 period. It began contributing to the top line in FY27 and is expected to contribute to net profit from Q3 FY27.",
+    "numbers": {
+     "revenue_cr": 108,
+     "revenue_period": "H1 FY27 (Q1 ₹65 crore; Q2 hit by a technical issue)",
+     "share_of_sales_pct": 6.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the current run rate is more than INR300 crores, what we did recently in October month ... next year onwards also, I think between INR350 crores and INR400 crores is the range for the moderate prices of the raw materials",
+     "market": null
+    },
+    "numbers_note": "The share of sales is our arithmetic: ₹108 crore against H1 FY27 consolidated revenue from operations of about ₹1,572 crore. Capacity is 63,000 MTPA per the presentation.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's stated annual range of ₹350-400 crore is about 13-15% of trailing sales of ₹2,650 crore. The share would be higher if overall sales fall by the 20-30% management says could happen if crude prices normalise.",
+    "earnings_effect": "The plant had an EBITDA loss of about ₹30 crore in each of the two previous years because of high overheads at low utilisation. It was near break-even in Q1 FY27. Management expects it to turn profitable from Q3 FY27 and to help lift group gross and EBITDA margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In each of the preceding 2 years, it recorded an EBITDA level loss of approximately INR30 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Total turnover, what we done for the H1 is INR108 crores from benzene downstream products."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we have done INR100-odd crores, but the current run rate is more than INR300 crores, what we did recently in October month."
+     }
+    ],
+    "watch": "Profitability is still only expected and not yet shown in reported numbers, and it depends on high utilisation and on export demand from China lasting beyond the next few months."
+   },
+   {
+    "name": "TCCA water-treatment chemical under anti-dumping protection",
+    "kind": "product",
+    "what": "TCCA is a water-treatment chemical. The company has a 12,000 MTPA plant and calls itself the only domestic producer. An anti-dumping duty on imports from China and Japan lifted prices from ₹110-120/kg to about ₹160/kg and helped raise output from about 100 to about 300 tonnes a month. Chinese equipment needed to expand the plant could not be imported, so the company will source it in India and plans to double production within a few months.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The business was acquired or built in past years (an analyst refers to a 'TCCA acquisition'). The anti-dumping duty and the volume increase came within the last year.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So that way we can probably at least make some margins, let's say 5% or 8% EBITDA. That's our first target, to convert that into some profits.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue figure for TCCA. Capacity is 12,000 MTPA; output is about 300 tonnes a month; the price is about ₹160/kg.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "This is our arithmetic on stated figures: 300 tonnes a month at ₹160/kg is about ₹58 crore a year, and doubling output gives about ₹115 crore. That is about 4% of trailing sales of ₹2,650 crore. Even full use of the 12,000 MTPA capacity at that price would be about ₹190 crore.",
+    "earnings_effect": "The business is at break-even today, with cost about equal to the ₹160/kg selling price. The first target is a 5-8% EBITDA margin, which is below the group's margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With time, we definitely gone from 100 tonnes per month to about 300 tonnes per month, so there is definitely an improvement there."
+     },
+     {
+      "doc": "T1",
+      "quote": "Let's say if I sold in October at 160, I think my overall cost would be around 160 only."
+     }
+    ],
+    "watch": "Imports routed through other countries are still limiting prices and volumes, and the expansion depends on equipment from Indian suppliers that has not yet been installed."
+   },
+   {
+    "name": "Exports into China",
+    "kind": "geography",
+    "what": "Management says China, historically the main competitor, has become a buyer. H acid has been exported to China for more than a year and vinyl sulphone frequently. Exports of dyestuff and benzene downstream products to China have recently begun, which management says is possibly a first. This is a new customer market for several product lines and supports both prices and plant utilisation.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "H acid exports to China began more than a year ago. Dyestuff and benzene-derivative exports to China began recently, around Q2-Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No China-specific figure is given. Total exports were about 22% of H1 FY27 consolidated product sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not size China sales. Management has visibility on China orders only up to January 2027.",
+    "earnings_effect": "Not stated separately. Management links China demand to higher H acid and benzene-derivative prices and to better utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "More recently, exports of dyestuff and benzene downstream products to China have begun, possibly for the first time."
+     },
+     {
+      "doc": "T1",
+      "quote": "Right now, we can see up to the month of January. I think there are a lot of commitments of material going to be supplied from here."
+     }
+    ],
+    "watch": "Management itself says it is too soon to call the China shift structural, so this demand could fade if Chinese production returns."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Chinese supply of dye intermediates is restricted by stricter environmental enforcement and no new capacity.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Stricter enforcement of environmental laws has restricted the production. No significant new capacity has been added in our industry in China over the past several years."
+   },
+   {
+    "condition": "H acid prices have jumped. The company's realisation was roughly ₹600/kg in Q1 and ₹900/kg in Q2, against a market price now around ₹1,600-1,650/kg. Vinyl sulphone rose from about 320 to 440-450.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Currently, the pricing of H acid had reached around INR1,800 levels, and then later on they corrected to around INR1,600 levels."
+   },
+   {
+    "condition": "An anti-dumping duty on TCCA imports from China and Japan has lifted prices, but imports via other routes limit the benefit.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Finally, because of the antidumping duty, we were able to increase our business, but still, we are around break-even levels in that business."
+   },
+   {
+    "condition": "Crude-linked raw materials such as aniline and sulphur are very expensive. This inflates inventory and working capital and squeezes sulphuric acid margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "our sulfuric acid business, has a little impact of lower margins."
+   },
+   {
+    "condition": "Western demand has been weak, with US tariffs and shipping disruptions, though the industry has adapted.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Although international challenges have not been fully resolved, the industry appears to have adopted to the disruptions."
+   }
+  ],
+  "summary": "Most of Bodal's current boom comes from a change in its industry, not from a new business. Chinese supply restrictions pushed H acid realisations from roughly ₹600/kg in Q1 to ₹900/kg in Q2, against market prices now around ₹1,600/kg. That lifted Q2 FY27 revenue 77% and EBITDA 197%. Management targets FY27 sales above ₹3,000 crore at about a 12% EBITDA margin, but warns the top line could fall 20-30% if crude prices normalise. The genuinely new earnings driver is the Saykha benzene downstream plant. It did ₹108 crore in H1 FY27 (about 7% of sales), is running at more than ₹300 crore annualised from October, and is guided at ₹350-400 crore a year, roughly 13-15% of current sales. It is also expected to swing from about ₹30 crore annual EBITDA losses to profit from Q3. TCCA, under a new anti-dumping duty, is at break-even and is likely to stay a small 2-5% line even after doubling output. Exports into China are a new market whose size the documents do not give. Still unproven: whether the China shift is structural (management says it is too early), whether benzene profits actually appear in reported results, and whether the TCCA expansion is completed. Compared with the August presentation, which only expected gradual benzene revenue growth, the November call is more confident, putting benzene profit from Q3 and near-full utilisation by the end of the quarter.",
+  "nothing_new_because": null
+ }
+}

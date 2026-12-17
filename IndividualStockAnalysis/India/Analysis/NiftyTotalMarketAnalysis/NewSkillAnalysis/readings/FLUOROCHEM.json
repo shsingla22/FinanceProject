@@ -1,0 +1,764 @@
+{
+ "symbol": "FLUOROCHEM",
+ "stamp": "1253ba6c99268e3c13107eb94b949a01",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:44:27",
+ "usage": {
+  "input": 115932,
+  "output": 15973,
+  "seconds": 126
+ },
+ "cost_usd": 0.783188,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5853.0,
+   "sales_prev_ttm_cr": 4864.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1760.0,
+   "sales_growth_latest_quarter": 0.4545454545454546,
+   "opm_pct": 27.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 204
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850609",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749609",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106650655",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539359",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444202",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841753",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738901",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Gujarat Fluorochemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437252",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106437261",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106438940",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461818",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466186",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106468406",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498988",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106502557",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Gujarat Fluorochemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531547",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026.",
+    "doc_id": "106531551",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Press Release\".",
+    "doc_id": "106531983",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — Announcement under Regulation 30 and 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106539165",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Press Release\".",
+    "doc_id": "106572055",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Gujarat Fluorochemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641375",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Intimation of resignation of Statutory Auditor of GFCL EV Products Limited, Material Subsidiary of the Company'.",
+    "doc_id": "106647649",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106653949",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106677608",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Press Release in respect of the Company s strategic intent to expand Refrigerant capacity\".",
+    "doc_id": "106679150",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Scheme of Arrangement — Intimation of receipt of No Objection Letters from BSE Limited (BSE) and National Stock Exchange of India Limited ( NSE ) in relation to the Composite Scheme of Arrangement between Inox Leasing and Finance Limited (Demerged Company/Transferor Company), Inox Holdings and Investments Limited (Resulting Company) and Gujarat Fluorochemicals Limited (Transferee Company) and their respective Shareholder",
+    "doc_id": "106693309",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Gujarat Fluorochemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738746",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 12, 2026.",
+    "doc_id": "106738756",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106743863",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Advertisement in newspapers for opening of another Special Window for Transferand Dematerialisation of Physical Securities",
+    "doc_id": "106755847",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Intimation for Appointment/Re-appointment of Directors at Eighth Annual General Meeting by Shareholders of the Company",
+    "doc_id": "106792239",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Gujarat Fluorochemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841637",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 03, 2026.",
+    "doc_id": "106841644",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106858215",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106869800",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gujarat Fluorochemicals makes fluoropolymers (PTFE, PFA, PVDF, FEP, FKM and others), fluorochemicals (mainly refrigerant gases such as R-22, R-32, R-125 and R-410, plus specialty intermediates) and bulk chemicals (caustic soda and chloromethanes). It sells these in India and abroad, with a strong focus on Europe and the US, and sets up a battery-materials business through its subsidiary GFCL EV. In Q2 FY27 consolidated revenue was ₹1,760 crore. Of that, fluoropolymers were ₹931 crore (about 53%), fluorochemicals ₹607 crore (about 34%), bulk chemicals ₹151 crore (about 9%) and battery materials ₹37 crore (about 2%). These shares are computed from the segment figures the company stated.",
+  "new": [
+   {
+    "name": "R-32 refrigerant",
+    "kind": "capacity",
+    "what": "Production and sales of R-32 began in March 2026, starting at about 10,000 tonnes a year. Capacity is being raised to 20,000 tonnes, and the long-term plan is to build up to the company's quota entitlement of about 30,000 tonnes by December 2027. R-32 drove fluorochemicals revenue up 135% year on year to ₹607 crore in Q2 FY27, and it also lets the company sell R-410 blends with its own R-125.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Production and sales commenced March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "The initial phase of R-32 capacity is to be fully utilized by the end of Q3 FY27. Capacity is to go to 20,000 tonnes and then up to the quota entitlement of about 30,000 tonnes, to be built by December 2027.",
+     "market": null
+    },
+    "numbers_note": "The documents give no R-32 revenue on its own. The fluorochemicals segment (₹607 crore in Q2 FY27 against ₹258 crore a year earlier) is described as largely driven by R-32. The ₹150 crore is the FY27 capex for refrigerant gas and related infrastructure, not R-32 alone.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Fluorochemicals revenue rose by ₹349 crore year on year to ₹607 crore in Q2 FY27, about 34% of that quarter's sales, and management says the gain was largely R-32. Capacity is still doubling from 10,000 to 20,000 tonnes. R-32 alone is not split out, so this band is a judgment.",
+    "earnings_effect": "Management says fluorochemicals is now a very strong contributor and expects it to add meaningfully to profitability. No R-32-specific margin is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In the Fluorochemicals segment, production and sales of R-32 commenced from March 2026, strengthening our refrigerant portfolio"
+     },
+     {
+      "doc": "T1",
+      "quote": "On a sequential basis, revenue increased by 33% from INR458 crores in quarter 1 FY '27, largely growth driven by growth in refrigerants, particularly R-32."
+     },
+     {
+      "doc": "T2",
+      "quote": "Fluorochemicals segment has emerged as a very strong contributor to our financials and is expected to contribute meaningfully to our profitability going forward."
+     }
+    ],
+    "watch": "Refrigerant pricing is only described as stable in the near term, and competitors are also adding R-32 capacity."
+   },
+   {
+    "name": "R-134a refrigerant",
+    "kind": "product",
+    "what": "The company is building an R-134a plant as a brownfield expansion at an existing refrigerant site. It will import the trichloroethylene raw material. Production is expected to start by Q4 FY27. Management says future supply of R-134a will be restricted, and that this plant helps it use its full refrigerant quota.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in a June 2026 press release on expanding refrigerant capacity",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to commence production by quarter 4 FY '27",
+     "market": null
+    },
+    "numbers_note": "Capacity has not been disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company has not announced the capacity or any revenue figure, so there is nothing to size it against ₹5,853 crore of sales.",
+    "earnings_effect": "The presentation says it will further drive revenue and profitability of the segment. No margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our R-134A project is progressing as a part of our strategy to expand and diversify our refrigerant portfolio and is expected to commence production by quarter 4 FY '27."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's a space where the supply in the future would be restricted."
+     }
+    ],
+    "watch": "Capacity is undisclosed, and the plant depends on imported trichloroethylene."
+   },
+   {
+    "name": "Battery materials platform (GFCL EV), led by LiPF6 salt",
+    "kind": "business_line",
+    "what": "GFCL EV is building an integrated battery-materials business at Jolva, Gujarat, covering LiPF6 salt, electrolytes, LFP cathode, PVDF/PTFE binders and natural graphite anode. Management says the portfolio addresses about 70% of the value of an LFP cell. LiPF6 commercial supplies began in December 2025 and the salt is now sold to five major global electrolyte makers. The plan is ₹6,000 crore of capex, targeting about 2x asset turns and 25%+ EBITDA margin.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LiPF6 commercial supplies commenced December 2025",
+    "numbers": {
+     "revenue_cr": 37,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 2.1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6000,
+     "target": "Total Capex of Rs.6000 Cr by FY28 with 2 times Asset turnover and 25% + EBITDA margin; three-digit quarterly revenue in Q4 FY27; full earnings potential by FY29",
+     "market": "Ex-China Li-ion cell demand of ~500 GWh in CY26 rising to ~1.8 TWh in CY30"
+    },
+    "numbers_note": "The 2.1% share is computed as ₹37 crore out of ₹1,760 crore of Q2 consolidated revenue. Q1 FY27 battery revenue was ₹14 crore. The FY27 battery capex plan was cut from ₹2,300 crore (T3) to about ₹2,100 crore (T1), and about 1.5 quarters of it now slip into FY28. Gross block is said to rise from about ₹2,000 crore (FY26) to about ₹4,000 crore by FY27 end and about ₹6,000 crore by FY28.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "At the stated 2x asset turn, ₹6,000 crore of capex implies about ₹12,000 crore of revenue at full utilization, which is about twice the company's last-four-quarter sales of ₹5,853 crore. Management puts full earnings potential at FY29, so even a partial ramp would make this a large share of sales.",
+    "earnings_effect": "The business is in an investment phase and loss-making: Q2 FY27 EBITDA was a loss of ₹32 crore and PAT a loss of ₹50 crore. The target is 25%+ EBITDA margin at scale.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "LiPF6 sales is ramping up well with sales to 5 major global electrolyte players."
+     },
+     {
+      "doc": "P1",
+      "quote": "Total Capex of Rs.6000 Cr by FY28 with 2 times Asset turnover and 25% + EBITDA margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "So Aditya, we are still holding on to our earlier guidance, which is 2x and 25%."
+     }
+    ],
+    "watch": "Revenue is still tiny against the capital deployed, qualification cycles keep pushing timelines out, and the funding relies on further equity and debt raises."
+   },
+   {
+    "name": "LFP cathode active material, large capacity moved from Oman to India",
+    "kind": "capacity",
+    "what": "A small LFP cathode plant is running at Jolva and is used to make samples for customer qualification. The large planned Oman project (about US$216 million) is on hold, and most of that capacity is being built in India instead, with equipment already on site. Earlier (T3), management expected final qualification in Q3 FY27 and said off-take agreements covered the entire capacity. In T1 the samples are still in qualification, the large capacity is due around Q3 FY28, and its revenue impact is expected at the end of FY28 or in FY29.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "LFP plant commissioned around November 2025; Oman project put on hold by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a significant capacity will come up by towards quarter 3 of next financial year",
+     "market": "Cathode is 42% of LFP cell cost (P1)"
+    },
+    "numbers_note": "The Oman investment was stated as ~US$216 million. LFP capex is included within the ₹2,100 crore FY27 battery plan, and no LFP-specific figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is given for LFP alone; it is part of the ₹6,000 crore platform.",
+    "earnings_effect": "Not stated separately; it falls under the battery segment's target of 25%+ EBITDA margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are planning to set up a large capacity in Oman, which at the moment, we have put in hold. So instead, we are shifting most of those capacities to India."
+     },
+     {
+      "doc": "T1",
+      "quote": "And a significant capacity will come up by towards quarter 3 of next financial year or towards the end of next year."
+     },
+     {
+      "doc": "T3",
+      "quote": "Thereafter, commercial supply will commence, for which we have already off-take agreements for the entire capacity."
+     }
+    ],
+    "watch": "Qualification has slipped from the Q3 FY27 expected in May, and the Oman-specific sovereign funding will not be available for the India plant."
+   },
+   {
+    "name": "PVDF/PTFE battery binders, including dry-electrode PTFE",
+    "kind": "product",
+    "what": "The company is supplying its own PVDF and PTFE grades as cathode binders for both wet and next-generation dry-electrode batteries, mainly to customers in the US and Europe. Commercial supplies under long-term agreements are now expected from Q4 FY27. In February the expected start had been the first half of FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Qualification ongoing since 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commercial supplies under long-term supply agreements are now expected to commence from quarter 4 FY '27",
+     "market": "~40 MT/GWh binder intensity (P1)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue figure is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With customer qualification programs progressing, commercial supplies under long-term supply agreements are now expected to commence from quarter 4 FY '27."
+     },
+     {
+      "doc": "T4",
+      "quote": "In fluoropolymer binders, the qualification process is progressing as planned, with commercial operations expected to begin in the first half of FY 2027."
+     }
+    ],
+    "watch": "The start date has slipped repeatedly, and dry-electrode adoption by battery makers is still at the commercialization stage."
+   },
+   {
+    "name": "Electrolyte formulations for Indian cell makers",
+    "kind": "customer_class",
+    "what": "The company has an electrolyte plant that makes samples for India's battery-cell manufacturers. It is engaged with the three cell makers now producing in India. No more capacity will be added for about six months, and revenue is expected in the second half of FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Electrolyte plant in operation by November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "revenue towards the H2 of next financial year",
+     "market": "Domestic market of 220 to 250 GWh by 2030, primarily BESS (T2)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is stated.",
+    "earnings_effect": "Not stated; management describes the business as capex-light with high asset turnover.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And if you look at the current battery manufacturing in India, it's quite behind."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think we'll probably see that towards the H2 of next financial year."
+     }
+    ],
+    "watch": "This depends on Indian cell plants localizing their electrolyte supply, which has already been delayed."
+   },
+   {
+    "name": "Natural graphite anode active material",
+    "kind": "product",
+    "what": "In May 2026 the company announced a natural graphite anode facility to complete its battery portfolio. In November it said the project is slow and effectively on hold behind LFP, electrolyte and salt.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Anode is 20% of LFP cell cost (P1)"
+    },
+    "numbers_note": "Product-specific capex is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex, capacity or timeline is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As part of our next phase of growth, we are also setting up natural graphite anode active material facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "So right now, it's behind the entire set of other products."
+     }
+    ],
+    "watch": "The project is deprioritized with no timeline."
+   },
+   {
+    "name": "High-value new fluoropolymers for semiconductors, data centers, EVs and hydrogen",
+    "kind": "product",
+    "what": "The company is shifting its fluoropolymer mix toward high-value grades: PFA and modified PTFE for semiconductors and data centers, and FKM for automotive. Customer approvals are now arriving each quarter. It is also gaining share left by exiting legacy players (3M, and AGC's UK plant). Earlier new-fluoropolymer capacity is nearly full, and ₹250 crore is planned for new capacity. Fluoropolymer revenue grew 22% to ₹931 crore in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Capacity built a few years back; approvals accelerating over the last 1-2 quarters",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "annual growth of 17% to 20% in our fluoropolymers business",
+     "market": null
+    },
+    "numbers_note": "Only total fluoropolymer revenue is given (₹931 crore in Q2 FY27, up 22% year on year). The high-value and new-grade portion is not split out.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for new or specialty grades on their own, although the whole fluoropolymer segment is already about 53% of sales.",
+    "earnings_effect": "Higher margin: management says the very high-end new polymers carry disproportionately higher margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Every subsequent quarter, we are seeing that the high value addition application where we got the approvals are contributing every quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "So some of the new polymers, which is very high end, the margins are disproportionately higher, obviously, yes."
+     },
+     {
+      "doc": "T2",
+      "quote": "So because they vacated the high-end market, so we are entering into that high-end market because they vacated that space."
+     }
+    ],
+    "watch": "Growth has missed past guidance before (25% in FY26), and qualification cycles for semiconductor grades are long."
+   },
+   {
+    "name": "Electronic specialty chemicals for semiconductors",
+    "kind": "business_line",
+    "what": "The company earmarked ₹222 crore of FY27 capex for new high-purity electronic specialty chemicals for the semiconductor sector. In June 2026 it incorporated a wholly-owned subsidiary, GFCL Semiconductor and Advanced Materials Limited. Management says products and capex will be shared later because the project is at a very early stage.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Capex earmarked May 2026; subsidiary incorporated 26 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 222,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹222 crore is from the FY27 capex breakdown in T3; in T1 management declined to give product or capex details.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No products, capacity or revenue are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "electronic specialty chemicals for the semiconductor sector"
+     },
+     {
+      "doc": "F017",
+      "quote": "we wish to inform that the Company has incorporated its Wholly-owned Subsidiary Company, viz., GFCL Semiconductor and Advanced Materials Limited, on 26th June, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "because it's a very early stage of discussion and conceptualization."
+     }
+    ],
+    "watch": "This is at concept stage with no disclosed products or customers."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-03",
+    "what": "Annual or longer volume-binding LiPF6 supply contracts with formula-based (lithium-linked) pricing",
+    "customer": "Five major global electrolyte players",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So our volume is therefore bound for the -- at least for the next financial year with our customer."
+   },
+   {
+    "date": "2026-05-26",
+    "what": "Off-take agreements covering the entire initial LFP cathode capacity",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "Thereafter, commercial supply will commence, for which we have already off-take agreements for the entire capacity."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Long-term supply agreements for PVDF/PTFE battery binders, with supplies from Q4 FY27",
+    "customer": "Customers mainly in the US and Europe",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "With customer qualification programs progressing, commercial supplies under long-term supply agreements are now expected to commence from Q4FY27."
+   },
+   {
+    "date": "2026-08-12",
+    "what": "Long-term contracts covering roughly 40-50% of R-32 sales",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "but if you ask me to, probably I can say probably 40%, 50% would be our long-term contract."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-05",
+    "kind": "partnership",
+    "with": "International Finance Corporation (IFC)",
+    "what": "Investment in GFCL EV through compulsorily convertible instruments, with no put or backstop from the parent",
+    "opens": "Equity funding for the battery-materials build-out",
+    "value_cr": 430,
+    "doc": "T4",
+    "quote": "On 5th of December, 2025, the International Finance Corporation, IFC, has approved investment of Rs. 430 crores in our subsidiary, GFCL EV Products Limited."
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "partnership",
+    "with": "A global marquee investor (unnamed)",
+    "what": "About US$80 million raised into GFCL EV, in addition to IFC",
+    "opens": "Further equity for battery-materials capex",
+    "value_cr": 680,
+    "doc": "F013",
+    "quote": "announced today further raise of approx USD 80 million from a global marquee investor."
+   },
+   {
+    "date": "2026-02-12",
+    "kind": "partnership",
+    "with": "Salalah Free Zone Company LLC (Oman)",
+    "what": "Investment agreements for a greenfield battery-materials plant in Oman of about US$216 million; the project has since been put on hold and moved to India",
+    "opens": "An Oman base with free-trade access to the US; now on hold",
+    "value_cr": 1836,
+    "doc": "F011",
+    "quote": "setting up a state-of-the-art greenfield project at Salalah Free Zone in Oman to manufacture advanced battery materials with applications in New Age industries"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Air-conditioning is shifting to lower-GWP refrigerants, which lifts R-32 demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "supported by the increasing adoption of R-32-based air conditioning systems across major markets, particularly as the industry transitions towards refrigerants with lower global warming potentials."
+   },
+   {
+    "condition": "R-22 production quota cuts under the HCFC phase-out",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "First, the production quota reduction constrained volumes; second, seasonally subdued demand affected offtake."
+   },
+   {
+    "condition": "Legacy fluoropolymer producers (3M, and AGC's UK plant) are exiting the high-end market",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So because they vacated the high-end market, so we are entering into that high-end market because they vacated that space."
+   },
+   {
+    "condition": "Battery makers are adopting dry-electrode technology, which uses PTFE binder",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "as more and more battery manufacturers move towards the dry electrode systems, the demand for PTFE will continue to pick up."
+   },
+   {
+    "condition": "Indian battery-cell manufacturing is ramping up slowly, which delays domestic electrolyte demand",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And if you look at the current battery manufacturing in India, it's quite behind."
+   }
+  ],
+  "summary": "Two things are new at Gujarat Fluorochemicals. The first is already in the numbers: R-32 refrigerant, started in March 2026, more than doubled fluorochemicals revenue to ₹607 crore in Q2 FY27, and capacity is doubling to 20,000 tonnes with R-134a due in Q4 FY27. The second is the GFCL EV battery-materials platform (LiPF6, LFP cathode, binders, electrolyte, anode). It is far larger in ambition but is only ₹37 crore of quarterly revenue (about 2% of sales) and loses money: a ₹50 crore PAT loss in Q2. Management targets ₹6,000 crore of capex by FY28 at about 2x asset turns and 25%+ EBITDA margin, which would mean revenue roughly twice today's ₹5,853 crore of annual sales once fully used. Full potential is only expected by FY29. Timelines have slipped: the Oman plant is on hold and moved to India, LFP qualification and binder supplies have been pushed out, the anode project is deprioritized, and Indian electrolyte demand is late. Meanwhile, high-value fluoropolymer grades for semiconductors, data centers and EVs are lifting the core business at 22% growth with higher margins. A semiconductor electronic-chemicals venture (₹222 crore capex earmarked) is still only a concept. The key unproven point is whether battery revenue ramps fast enough to justify the capital before losses and funding needs weigh on earnings.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,733 @@
+{
+ "symbol": "HUBTOWN",
+ "stamp": "36af3ccaf7a5ce657f5f08eac42f9232",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:41:13",
+ "usage": {
+  "input": 75016,
+  "output": 14346,
+  "seconds": 115
+ },
+ "cost_usd": 0.586984,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 877.0,
+   "sales_prev_ttm_cr": 585.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 473.0,
+   "sales_growth_latest_quarter": 1.263157894736842,
+   "opm_pct": 2.8,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 1102
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729497",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634789",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450939",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106849165",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722903",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Scheme of Arrangement — receipt of Observation Letter with no objection from the National Stock Exchange of India Limited and Bombay Stock Exchange in relation to the Scheme of Arrangement between Saicharan Consultancy Private Limited (Transferor Company) and Hubtown Limited (Transferee Company) and their respective Shareholders",
+    "doc_id": "106436744",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Hubtown Limited has submitted to the Exchange the outcome of the Board Meeting held on November 12, 2025 under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 for the adoption of the financial results for the Quarter and half year ended September 30, 2025.",
+    "doc_id": "106439827",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025",
+    "doc_id": "106439895",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Announcement in respect of Financial Performance of the Company for the quarter and half year ended 30th September, 2025.",
+    "doc_id": "106439996",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Scheme of Arrangement — Observation Letter Received from NSE and BSE regarding Scheme of Arrangement between Hubtown Limited and Twenty Five West Realty West Limited.",
+    "doc_id": "106444203",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — Intimation of receipt of Listing Approval from BSE and NSE for Listing of 250,000 equity shares allotted pursuant to conversion of Compulsorily and Mandatorily Convertible Debentures on a preferential basis",
+    "doc_id": "106453776",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — : Intimation of receipt of Listing Approval from Stock Exchanges for the listing of 21,31,936 equity shares of Rs. 10/- each allotted to promoters pursuant to conversion of warrants on a preferential basis.",
+    "doc_id": "106453830",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — General Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Confirmation regarding utilisation of funds",
+    "doc_id": "106460904",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates about in-principle approval received from BSE and NSE for issue of 1,46,80,249 equity shares of Rs. 10/- each at a price not less than Rs. 341/- to non- promoters on a preferential basis.",
+    "doc_id": "106462060",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"Press Release dated December 10, 2025.\".",
+    "doc_id": "106464970",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release (Revised) — General Updates",
+    "doc_id": "106465001",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Intimation of receipt of trading approval for trading of 250000 equity shares of Rs.10/- each",
+    "doc_id": "106465434",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations 2015 - Withdrawal of proposed preferential issue of up to 1,46,80,249 equity shares",
+    "doc_id": "106465440",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Intimation regarding the receipt of Trading approval for trading of 2131936 equity shares of Rs.10/- each",
+    "doc_id": "106465445",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 30, 2025.",
+    "doc_id": "106483151",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106483152",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 GST Inspection, Search & Seizure.",
+    "doc_id": "106528114",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — HUBTOWN: Hubtown Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025, Raising of funds through issuance of equity shares and / or convertible bonds (CBs), and / or non-convertible instruments and / or any other instruments and / or combination of instruments and the notice for extraordinary general meeting of the Shareholders to seek approval of the ",
+    "doc_id": "106533797",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — the Board meeting held on February 13, 2026, Financial Results, Raising of funds through issuance of equity shares and / or convertible bonds (CBs), and / or non-convertible instruments and / or any other instruments and / or combination of instruments and the notice for extraordinary general meeting of the Shareholders to seek approval of the Shareholders for the aforesaid issuance of Securities ",
+    "doc_id": "106533818",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — the revised financial results for the quarter ended December 31, 2025",
+    "doc_id": "106534360",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 GST Inspection, Search & Seizure",
+    "doc_id": "106535844",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — the Incorporation of Subsidiary Company",
+    "doc_id": "106573818",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Incorporation of wholly owned Subsidiary.",
+    "doc_id": "106573980",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106588641",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'Initial Disclosure of Large Entities'.",
+    "doc_id": "106591353",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Scheme of Arrangement — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR Regulations ) regarding convening the meeting of Equity Shareholders of the Company in connection with the proposed Scheme of Arrangement in the nature of merger / amalgamation of Saicharan Consultancy Private Limited ( Transferor Company ) with Hubtown Limited ( Transferee Co",
+    "doc_id": "106606570",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Scheme of Arrangement — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR Regulations ) regarding convening the meeting of Unsecured Creditors of the Company in connection with the proposed Scheme of Arrangement in the nature of merger / amalgamation of Saicharan Consultancy Private Limited ( Transferor Company ) with Hubtown Limited ( Transferee Co",
+    "doc_id": "106607481",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106608616",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Hubtown Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623684",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026.",
+    "doc_id": "106623707",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release on Q4 & FY26 performance\".",
+    "doc_id": "106623737",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Financial of Hubtown Limited for the financial year ending 31st March, 2026'.",
+    "doc_id": "106629168",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated Jun 23, 2026, titled \"Press Release related to the scheme of arrangement involving merger of Saicharan Consultancy Private Limited and 25 West Realty Private Limited with Hubtown Limited\".",
+    "doc_id": "106670838",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Hubtown Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722377",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 03, 2026.",
+    "doc_id": "106722417",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Acquisition — Acquisition: Additional investment in Subsidiary Company by way of subscription towards Right entitlement of Rights Issue - Disclosure under regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106812706",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Acquisition — Acquisition in subsidiary Company Rare Townships Pvt Ltd",
+    "doc_id": "106816204",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Hubtown Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106835175",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — In-Principle approval received from the NSE and BSE dated 9th December, 2026 for QIP",
+    "doc_id": "106883001",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Closure of QIP Issue",
+    "doc_id": "106885361",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — Receipt of Listing Approval",
+    "doc_id": "106886689",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Receipt of Trading Approval.",
+    "doc_id": "106887730",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hubtown is a Mumbai-centred real estate developer. It builds and sells mainly premium and luxury residential flats, and also commercial and office projects in Pune and Gujarat. Much of its land comes through slum rehabilitation, urban renewal and public-private partnership schemes. It recognises revenue only when a building receives its occupation certificate and is handed over. Reported sales were ₹877 crore over the four quarters to September 2026, including ₹473 crore in the September 2026 quarter, when the operating margin was 3%. The documents give no segment share of reported sales. In the pro forma ongoing portfolio including entities to be merged, residential projects carry ₹14,283.5 crore of total sale value against ₹552.1 crore for commercial projects.",
+  "new": [
+   {
+    "name": "Merger of 25 South and 25 Downtown (Scheme 3)",
+    "kind": "acquisition",
+    "what": "Hubtown plans to absorb three promoter-owned companies (Nitant, Amazia and Distinctive Realty) through a share swap. Together they hold 98.86% of Twenty Five South Realty, which owns 75% of 25 Downtown, so Hubtown would take control of the ultra-luxury 25 South (Prabhadevi) and 25 Downtown (Mahalaxmi) projects. 25 South is about 95% sold, with two towers delivered and the last tower due by March 2027. 25 Downtown has sold about 1.16 msf, and its premium Tower 5, with flats over 15,000 sq ft, is planned for launch. This would bring into the listed company an earnings stream larger than its current reported sales, along with about ₹3,956 crore of the group's high-cost debt.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval in 2025. The exchanges returned the application on 24 December 2025 and the Board re-approved it on 30 December 2025. As of November 2026 the scheme is still in the stock exchange approval stage, 1 of 5 stages complete.",
+    "numbers": {
+     "revenue_cr": 874.78,
+     "revenue_period": "H1 FY27 (Nitant Real Estate consolidated, management figures, unaudited)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "25 South: 'final tower expected in March '27'; 25 Downtown higher floors to see 'another INR15,000 to INR20,000 price rise' per sq ft",
+     "market": null
+    },
+    "numbers_note": "P1 gives ₹8,747.80 Mn revenue and ₹1,224.10 Mn profit before tax (₹122.41 crore) for H1 FY27, unaudited. P2, as of June 2026: 25 South has ₹3,627.9 crore of booked sales still to be recognised and debt of ₹2,101 crore; 25 Downtown has ₹5,316.6 crore of sales value with no revenue recognised and debt of ₹1,855.5 crore. Debt figures include accrued interest. T1 says all mergers take effect from 1 April 2025, but P1 gives Scheme 3's appointed date as 1 October 2025.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The merging group's H1 FY27 revenue of ₹874.78 crore alone roughly equals Hubtown's reported ₹877 crore of trailing four-quarter sales. 25 Downtown's ₹5,316.6 crore of booked sales is still unrecognised.",
+    "earnings_effect": "The merging group earned ₹122.41 crore before tax on ₹874.78 crore of revenue in H1 FY27, about 14%. Management has said 'our margins generally are in the range of 30%-35%' (T3). However, these projects carry debt costing 14% to 20%, which management is trying to refinance. Shares issued in the swap will lift promoter holding to about 69%, which dilutes the public shareholders' share.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Scheme 3 is under the Stock Exchange approval process."
+     },
+     {
+      "doc": "T1",
+      "quote": "25 South, which is at Prabhadevi, which is again an intended merging project, is now nearing completion with one tower already handed over, the second expected in the current year, and the final tower expected in March '27."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, in Tower 5, which is at Downtown, we will be launching 15,000 square feet plus carpet area one-floor plate launches."
+     }
+    ],
+    "watch": "Scheme 3 has cleared only Board approval and was already sent back once by the exchanges, so whether and when these profits reach Hubtown's accounts is unproven."
+   },
+   {
+    "name": "Merger of 25 West, Bandra (Scheme 2)",
+    "kind": "acquisition",
+    "what": "Hubtown plans to absorb 25 West Realty, the promoter-owned developer of a four-tower luxury project in Bandra West, through a share swap of 42 Hubtown shares per share. Shareholders have approved the scheme and only final NCLT sanction remains. One tower is launched, with about ₹903 crore of sales booked and RCC work up to the 20th floor. The company expects about ₹6,000 crore of revenue from the whole project.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approved the scheme on 30 June 2025. The exchanges gave no-objection in November 2025, and shareholders approved it under the NCLT order of 4 May 2026 (announced 23 June 2026).",
+    "numbers": {
+     "revenue_cr": 0.53,
+     "revenue_period": "H1 FY27 (25 West Realty, management figures, unaudited)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 903.2,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected total revenue of about ₹6,000 crore",
+     "market": null
+    },
+    "numbers_note": "P2 states ₹9,032 Mn of sales value, ₹3,510 Mn collected and nothing recognised as of June 2026. P1 states a ₹138.01 Mn loss before tax (₹13.80 crore) in H1 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Tower 1's ₹903.2 crore of booked sales is about equal to Hubtown's ₹877 crore trailing sales. T2 says the first tower is expected to be delivered 'next year', and the whole project targets about ₹6,000 crore of revenue.",
+    "earnings_effect": "The entity is loss-making until handover: a ₹13.80 crore pre-tax loss in H1 FY27. It has construction finance from ICICI at 12%, below the group's 14% to 20% legacy debt. Management cites per-sq-ft price rises of ₹30,000 to ₹40,000 at this project.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Tower 1: construction and sales commenced; RCC completed up to the 20th floor."
+     },
+     {
+      "doc": "P1",
+      "quote": "Expected total revenue of about ₹6,000 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "And in terms of 25 West, first tower is expected to be delivered next year."
+     }
+    ],
+    "watch": "NCLT sanction is still pending, Towers 3 and 4 have not started, and revenue arrives only at handover."
+   },
+   {
+    "name": "25 Estates weekend / second homes, Khalapur",
+    "kind": "product",
+    "what": "This is a new 'second homes' format: a luxury weekend-homes project on about 174 acres at Khalapur, roughly 90 minutes from Mumbai, with about 2.67 msf of carpet area. The company has bought an additional 100 acres next to the site and has raised project funding. Launch is expected in the last quarter of FY27, subject to pending statutory approvals.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "100-acre land addition announced in November 2025. Launch planned for Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "approximately INR500 crores worth of sales (pre-sales) expected in FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore figure is a pre-sales (bookings) target, not reported revenue. Revenue is recognised only on completion.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹500 crore FY27 pre-sales target is large against ₹877 crore of trailing sales. However, revenue is booked only at completion and no completion date is given, so the share three years out cannot be sized.",
+    "earnings_effect": "Not stated. Management says the extra land was bought 'to enhance the profitability of that project'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With regards to 25 Estates, we are still awaiting certain statutory approvals. However, we expect them within this financial year, and we expect to launch the project within the last quarter of this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "and another INR500 crores of sales from our 25 Estate, which is the second homes project that we're expecting to launch."
+     },
+     {
+      "doc": "T3",
+      "quote": "I am happy to announce that we have closed another 100 acres of acquisition in MMR region adjoining to our 25-state project of premium houses."
+     }
+    ],
+    "watch": "Statutory approvals are still awaited, and demand for an untested second-homes format outside Mumbai is unproven."
+   },
+   {
+    "name": "25 Chalets ultra-luxury project, Thane",
+    "kind": "product",
+    "what": "This extends the '25' luxury brand to Thane: a lake-facing and national-park-facing project of about 0.89 msf on 6.67 acres. The project was called '25 Vistas' in the May 2026 meet. A dedicated subsidiary was incorporated in March 2026, and launch is expected towards the end of FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Subsidiary 25 Chalets Private Limited incorporated 30 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "approximately INR500 crores worth of sales from our Thane project, which we expect to launch",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore figure is a pre-sales target for FY27, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is a ₹500 crore pre-sales target for FY27, but no completion timeline is given, so the revenue share three years out cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "has incorporated a wholly-owned subsidiary, namely, 25 Chalets Private Limited on March 30, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the Thane project, which is 25 Chalets, we are still in the advanced planning stages, and we do expect to launch again within this financial year, but towards the end of this financial year."
+     }
+    ],
+    "watch": "The project is still in planning, and ultra-luxury pricing in Thane is untested for the company."
+   },
+   {
+    "name": "Rental (annuity) commercial portfolio",
+    "kind": "business_line",
+    "what": "Management plans to build commercial premises to lease out rather than sell, which would give the company recurring rental income. Work is to begin in Q4 FY27, with completion over 2 to 3 years.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced on the August 2026 call. Work is to start in Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rentals, we don't expect anything for next two years.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No size, capex or rental figure is given, and management expects no rent for at least two to two and a half years.",
+    "earnings_effect": "Investment phase with no income for about 2.5 years. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Rentals, we don't expect anything for next two years."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, annuity portfolios will begin to flow in Hubtown's financials maybe after 2.5 years."
+     }
+    ],
+    "watch": "No project, size or funding has been named, and leasing would tie up capital in a company still carrying high-cost debt."
+   },
+   {
+    "name": "Strata-sale offices in Chembur and Ghatkopar",
+    "kind": "product",
+    "what": "The company plans small and mid-sized strata-sale office buildings on its existing central-suburb land. These are a commercial tower in Hubtown Seasons Phase 2 (Chembur) and Rising City Phase 2 (Ghatkopar), about 1.95 msf, which is in the planning stage.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Flagged in November 2025. Seasons Phase 2 launch planned for Q3 to Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "approximately INR300 crores to INR400 crores of sales from Chembur Phase 2 (residential plus commercial)",
+     "market": null
+    },
+    "numbers_note": "The Chembur pre-sales target covers residential and commercial towers together.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No separate figure is given for the office component.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We plan to launch two strata-sale office projects in the under-served central suburb market leveraging our land banks in Chembur and Ghatkopar."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of other new launches, we are planning to launch second phase of our Chembur project also, which includes a luxury tower, a mid-range tower of 3 BHKs, and a commercial tower as well, from which we expect to do approximately INR300 crores to INR400 crores of sales."
+     }
+    ],
+    "watch": "Rising City Phase 2 is still at the planning stage and needs premium payments for most of its approvals."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 11583,
+   "as_of": "2026-06-30 (stated on 2026-08-04 call; includes entities to be merged)",
+   "doc": "T1",
+   "quote": "This leaves a substantial contracted pipeline of approximately INR11,583 crores that is yet to flow through our profit and loss as projects are completed and handed over"
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-23",
+    "kind": "acquisition",
+    "with": "Saicharan Consultancy Pvt Ltd (promoter entity)",
+    "what": "Share-swap merger (648:1). Shareholders and creditors have approved it and NCLT sanction is pending.",
+    "opens": "Raises Hubtown's holding in Rare Townships (Rising City, Ghatkopar) to about 95.5%.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "The Equity Shareholders and Unsecured Creditors of Hubtown Limited, at their respective meetings convened pursuant to the NCLT Order dated April 9, 2026, have approved the Scheme of Arrangement providing for the amalgamation of Saicharan Consultancy Private Limited with Hubtown Limited and their respective shareholders and creditors."
+   },
+   {
+    "date": "2026-05-04",
+    "kind": "acquisition",
+    "with": "25 West Realty Pvt Ltd (promoter entity)",
+    "what": "Share-swap merger (42:1). NCLT directed the shareholder meeting, shareholders have approved, and final sanction is pending.",
+    "opens": "100% of the 25 West Bandra luxury project.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "has passed an order dated May 04, 2026 in relation to the captioned Scheme directing the Company, inter-alia, to convene a meeting of the Equity Shareholders of the Company"
+   },
+   {
+    "date": "2025-12-30",
+    "kind": "acquisition",
+    "with": "Distinctive Realty, Amazia Developers and Nitant Real Estate (promoter entities)",
+    "what": "Composite share-swap merger. It was refiled after the exchanges returned the first application.",
+    "opens": "98.86% of 25 South and the remaining 75% of 25 Downtown.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "was returned by the stock exchanges vide their letters each dated December 24, 2025 with advice to submit a fresh application with an updated valuation report based on the latest audited financials of the companies"
+   },
+   {
+    "date": "2026-10-09",
+    "kind": "acquisition",
+    "with": "Rare Townships Pvt Ltd (subsidiary)",
+    "what": "Rights issue subscription. A further ₹3.26 crore on 13 October 2026 lifted the stake to 75.24%.",
+    "opens": "Larger share of the Rising City project.",
+    "value_cr": 36.78,
+    "doc": "F036",
+    "quote": "Pursuant to this, the holding of the Company in RTPL has increased from 72.91% to 74.65% of Class A equity share capital of Rare Townships Private Limited."
+   },
+   {
+    "date": "2025-11-14",
+    "kind": "acquisition",
+    "with": "DLF (former partner in 25 Downtown)",
+    "what": "Settlement payout for the partner's share of 25 Downtown: ₹250 crore paid and ₹550 crore due after 24 months.",
+    "opens": "Full control of 25 Downtown once the merger completes.",
+    "value_cr": 800,
+    "doc": "T3",
+    "quote": "DLF payment is divided into two parts. INR 250 crores was to be paid before December 4, which we have already done by November. And INR 550 crores are to be paid after 24 months, we'll be well in time to pay that also."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Luxury housing demand in Mumbai remains firm.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In the luxury side, we haven't seen a demand slowdown."
+   },
+   {
+    "condition": "Sharp per-square-foot price increases at its luxury projects.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, 25 West, within the span of around a year and a half, the price rise was in the region of around INR30,000 to INR40,000 per square foot."
+   },
+   {
+    "condition": "Stock-market and global headwinds held back further price increases in 2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Unfortunately, this year because of the head winds on the stock market side, we were -- our price rise was we could not increase the price further"
+   },
+   {
+    "condition": "Footfalls are weaker in mid-segment projects.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On the mid-segment, especially in our Ghatkopar and our Andheri project, the walk-ins have been muted, relatively muted, but still the sales continue to be strong."
+   },
+   {
+    "condition": "Refinancing options for 14% to 20% debt improved in the June 2026 quarter. In May 2026 the company had said the Middle East conflict had stalled them.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the refinancing options have gone up drastically in last quarter"
+   }
+  ],
+  "summary": "What is genuinely new at Hubtown is the planned absorption of three promoter-owned companies holding its marquee Mumbai luxury projects: 25 South, 25 Downtown, 25 West, and a further 21% of Rising City. The merging group alone reported about ₹875 crore of revenue in H1 FY27, about equal to Hubtown's ₹877 crore of trailing sales. Together the projects carry most of the ₹11,583 crore of booked but unrecognised sales, so if the schemes become effective they would more than double reported sales. The merged entities also bring about ₹3,956 crore of debt costing 14% to 20%, and shares issued in the swap lift promoter holding to about 69%. Schemes 1 and 2 await only NCLT sanction, but Scheme 3, which covers the largest projects, is still at the stock exchange stage after one rejection. Further out, the company plans a second-homes project (25 Estates) and a Thane luxury project (25 Chalets), each targeting about ₹500 crore of FY27 pre-sales, plus strata offices and a first rental portfolio that management says will earn nothing for about 2.5 years. It raised about ₹600 crore through a QIP at ₹219.40 a share in December 2026. Latest-quarter operating margin was only 3%, and the auditor qualified its review over unprovided interest, so the margin uplift from completions and refinancing is still unproven.",
+  "nothing_new_because": null
+ }
+}

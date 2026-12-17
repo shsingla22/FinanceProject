@@ -1,0 +1,1325 @@
+{
+ "symbol": "FORTIS",
+ "stamp": "8f6fbb429ee3c107b5ca470639670522",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:38:01",
+ "usage": {
+  "input": 149954,
+  "output": 17338,
+  "seconds": 137
+ },
+ "cost_usd": 0.946576,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9910.0,
+   "sales_prev_ttm_cr": 8433.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2735.0,
+   "sales_growth_latest_quarter": 0.17331617331617322,
+   "opm_pct": 23.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 173
+  },
+  "left_out": [
+   "2 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106886173",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854296",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-09-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106777679",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737866",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647220",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-07",
+    "title": "Investor presentation",
+    "doc_id": "106880390",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848387",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — announcement made by IHH Healthcare Berhad ( IHH ) dated November 10, 2025, on the Malaysian Stock Exchange (i.e. Bursa Malaysia) and SGX Stock Exchange regarding the Open Offer",
+    "doc_id": "106435594",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — HSBC Securities and Capital Markets (India) Private Limited has submitted to the Exchange a copy of Post offer advertisement under Regulation 18(12) of the SEBI (SAST) Regulations, 2011, as amended (SEBI(SAST) Regulations\") to the equity shareholders of the company.",
+    "doc_id": "106437495",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — announcement made by IHH Healthcare Berhad ( IHH ) dated November 11, 2025, on the Malaysian Stock Exchange (i.e. Bursa Malaysia) and SGX Stock Exchange regarding the Completion of Open Offer",
+    "doc_id": "106437694",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Fortis Healthcare Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438062",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Fortis Healthcare announces Q2 FY26 Financial Results\".",
+    "doc_id": "106438269",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — ' Status Of Re-Lodgement Of Transfer Requests Of Physical Shares For The Months Ended On 30Th October 2025.'.",
+    "doc_id": "106449017",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — ''.",
+    "doc_id": "106459398",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106459997",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — ''.",
+    "doc_id": "106460946",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'status of re-lodgement of transfer requests of physical shares for the month ended on November 30, 2025'.",
+    "doc_id": "106471207",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Appointment — Appointment of Mr. Mohd Shahazwan Bin Mohd Harris as Other of the company w.e.f. December 19, 2025.",
+    "doc_id": "106472381",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Resignation — Resignation of Lim Tsin-Lin as Non- Executive Director of the company w.e.f. December 19, 2025 (close of Business Hours)",
+    "doc_id": "106472385",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106472387",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106472390",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'final approval received from BSE limited approving the modifications/alterations of the terms of Debentures.'.",
+    "doc_id": "106472540",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — final approval received from BSE limited approving the modifications/alterations of the terms of Debentures.",
+    "doc_id": "106472544",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — Signing of definitive agreements for acquisition of TMI Healthcare Private Limited",
+    "doc_id": "106472983",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"Attached \".",
+    "doc_id": "106472984",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Certificate of payment of interest to debenture holders'.",
+    "doc_id": "106474205",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Civil Suit filed by the Company against the third party and others inter alia challenging their locus and seeking permanent injunction against their action has been decided by the Hon ble High Court of Delhi vide its order dated 19.12.2025 in favour of the Company",
+    "doc_id": "106475564",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Notice of Postal Ballot",
+    "doc_id": "106475590",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Receipt of GST order as per attached disclosure.",
+    "doc_id": "106482839",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — receipt of GST orders as per attached disclosure",
+    "doc_id": "106482844",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — receipt of GST orders as per attached disclosure.",
+    "doc_id": "106482849",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — receipt of GST orders as per attached disclosure.",
+    "doc_id": "106482852",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — receipt of GST orders as per attached disclosure",
+    "doc_id": "106482856",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — receipt of GST orders as per attached disclosure.",
+    "doc_id": "106482859",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Action(s) taken or orders passed — Fortis Healthcare Limited has informed regarding GST Order received by Fortis Health Management Limited (Wholly owned subsidiary of Fortis Healthcare Limited)",
+    "doc_id": "106486344",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — the receipt of GST order by Fortis Health Management Limited (Wholly owned subsidiary of Fortis Healthcare Limited)",
+    "doc_id": "106486348",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the receipt of GST order by Fortis Health Management Limited (Wholly owned subsidiary of Fortis Healthcare Limited)",
+    "doc_id": "106486352",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'reaffirmation of Credit Rating'.",
+    "doc_id": "106488750",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — update on the acquisition of TMI Healthcare Limited",
+    "doc_id": "106493389",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Amalgamation/Merger — scheme of merger by absorption between wholly owned subsidiaries",
+    "doc_id": "106499410",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — scheme of merger by absorption between wholly owned subsidiaries",
+    "doc_id": "106499415",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106505328",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Fortis Healthcare Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534607",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534615",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Fortis Healthcare announces Q3 FY26 Financial Results\".",
+    "doc_id": "106534688",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Employee Stock Option Scheme and Amendment to Related Party Policy",
+    "doc_id": "106534817",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — Notice of Postal Ballot",
+    "doc_id": "106537220",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Regarding A Material Litigation Filed By Northern TK Venture Pte Ltd. ('NTK'), The Promoter Shareholder Of The Company, Against Daiichi Sankyo Company Limited Before The Tokyo District Court In Japan'.",
+    "doc_id": "106540239",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Effective Date Of Scheme Of Arrangement- Merger by absorption'.",
+    "doc_id": "106547745",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106558529",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — approval of ESOP scheme 2026 by the shareholders.",
+    "doc_id": "106560743",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations 2015 (SEBI Listing Regulations)'.",
+    "doc_id": "106572941",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements)Regulations 2015 (SEBI Listing Regulations)-Income Tax Order for Wholly Owned Subsidiary'.",
+    "doc_id": "106576850",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Reporting of Debt Securities issued through private placement'.",
+    "doc_id": "106583965",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Disclosure in terms of the SEBI Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper dated October 15, 2025, under Chapter XIV - Centralized Database for Corporate Bonds / Debentures - Annexure XIV-B.'.",
+    "doc_id": "106586321",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106598040",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI (Listing Obligations & Disclosure Requirements) Regulations 2015 ( SEBI Listing Regulations ) - a Material Litigation Filed By Northern TK Venture Pte Ltd. ( NTK ), The Promoter Shareholder Of The Company, Against Daiichi Sankyo Company Limited Before The Tokyo District Court In Japan.'.",
+    "doc_id": "106603961",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Fortis Healthcare Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106637016",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106637053",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Fortis Healthcare announces Q4 FY26 and FY26 Financial Results\".",
+    "doc_id": "106637067",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Fortis Healthcare Limited has informed the appointment of cost auditors",
+    "doc_id": "106637104",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Recommendation of final dividend",
+    "doc_id": "106637115",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Certificate under Regulation 56",
+    "doc_id": "106637118",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Updation of CSR Policy",
+    "doc_id": "106637133",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106655805",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements)Regulations 2015 (SEBI Listing Regulations)-Income Tax Order For Wholly Owned Subsidiary'.",
+    "doc_id": "106665430",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026 titled \"Fortis Healthcare Enters Odisha; Signs O&M Agreement with Dion Group for 300-Bed Multi-Specialty Hospital in Cuttack\".",
+    "doc_id": "106685983",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 08, 2026 regarding re-appointment of Dr. Ashutosh Raghuvanshi as Managing Director (designated as Managing Director and Chief Executive Officer)",
+    "doc_id": "106690453",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Appointment — Appointment of Dr. Ashutosh Raghuvanshi as Managing Director & CEO of the company w.e.f. March 19, 2027.",
+    "doc_id": "106690470",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Business Responsibility and Sustainability Report ( BRSR )'.",
+    "doc_id": "106701871",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106701886",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'closure ofRegister of Members'.",
+    "doc_id": "106701928",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Agilus Diagnostics Limited(Subsidiary of the Company) Appoints Vijender Singh as Managing Director & Chief Executive Officer\".",
+    "doc_id": "106703397",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Intimation on Tax Deduction at Source (TDS) / withholding tax on Dividend'.",
+    "doc_id": "106705701",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106726802",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Fortis Healthcare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729534",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Management — change in Management i.e. Appointment of Tax Auditor",
+    "doc_id": "106729646",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Fortis Healthcare announces Q1 FY27 Financial Results\".",
+    "doc_id": "106729680",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106754785",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Order Passed By The Hon Ble Delhi High Court In Relation To Certain Applications Filed By Daiichi Sankyo Company, Limited Inter Alia The Company. Detailed Disclosure Is Attached.",
+    "doc_id": "106763449",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778734",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — filing of Special Leave Petition ( SLP ) before the Hon ble Supreme Court of India",
+    "doc_id": "106781492",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Signing the Definitive Agreements by Fortis Hospotel Limited (wholly owned subsidiary of the Company) to provide Healthcare Services to a 400+ bedded Super Specialty Hospital in Ashok Vihar, New Delhi",
+    "doc_id": "106782313",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Fortis Signs Definitive Agreements to provide Healthcare Services to a 400+ bedded Super Specialty Hospital in Ashok Vihar, New Delhi\".",
+    "doc_id": "106782317",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Signing of Definitive Agreements by Fortis Hospotel Limited (wholly owned subsidiary of the Company) to provide Healthcare Services to a 400+ bedded Super Specialty Hospital in Ashok Vihar, New Delhi",
+    "doc_id": "106782334",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates on material Litigation filed by Northern TK Venture Pte Ltd. ('NTK'), the Promoter Shareholder of the Company, against Daiichi Sankyo Company, Limited before the Tokyo District Court in Japan",
+    "doc_id": "106793345",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-27",
+    "title": "General Updates — update on Special Leave Petition ('SLP') filed by the Company before The Hon'ble Supreme Court of India",
+    "doc_id": "106796234",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates on Announcement / Press release filed by IHH Healthcare Berhad ( IHH )",
+    "doc_id": "106800032",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — 'Reporting of Debt Securities issued through private placement'.'.",
+    "doc_id": "106814274",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates \"To Invest in Special Purpose Vehicle (SPV) under a captive solar power generation project in the State of Haryana\"",
+    "doc_id": "106814428",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Acquisition — Acquisition of entire business operations of Suguna Hospital, along with the underlying hospital land and building though its wholly- owned subsidiary - International Hospital Limited (\"IHL\")",
+    "doc_id": "106833007",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Fortis acquires 110-bedded Suguna Hospital, Rajajinagar, Bengaluru for approx. INR 277 Crs; facility provides further potential to scale up to 150 beds\".",
+    "doc_id": "106833019",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106833023",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Resignation — Resignation of Dr. Ritu Garg as Other of the company w.e.f. October 31, 2026.",
+    "doc_id": "106838030",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Resignation — Resignation of Dr. Ritu Garg as Senior Management Personnel of the company w.e.f. October 31, 2026.",
+    "doc_id": "106838094",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106838195",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Fortis Healthcare Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848220",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Fortis Healthcare announces Q2 FY27 Financial Results\".",
+    "doc_id": "106848364",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106848455",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Intimation of Record date for the payment of Coupon, scheduled partialredemption of the Debentures, and voluntary partial redemption of the Debentures'.",
+    "doc_id": "106872995",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — ' Notice For Voluntary Redemption Of Non-Convertible Debentures'.",
+    "doc_id": "106872999",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106876938",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Intervention Application filed ( Application ), before the Ld. National Company Law Tribunal, New Delhi Bench ( NCLT )",
+    "doc_id": "106878058",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 07, 2026.",
+    "doc_id": "106880309",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Fortis (FHL) to acquire Gleneagles Healthcare India Pvt. Ltd. (GHIPL) from Northern TK Venture Pte. Ltd. (NTK), an IHH Subsidiary\".",
+    "doc_id": "106880314",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106880323",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — Preferential Issue",
+    "doc_id": "106880327",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — Acquisition",
+    "doc_id": "106880329",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Fortis Healthcare runs a chain of multi-specialty hospitals in India and owns the diagnostics chain Agilus Diagnostics (89% owned as of Sep'26). In Q2 FY27 consolidated revenue was ₹2,735 crore. Hospitals contributed ₹2,340 crore, up 18.6%, and diagnostics had gross revenue of ₹448 crore, up 12.2%; management says hospitals make up about 85% of consolidated revenue and EBITDA. The network has 37 facilities and 6,300+ operational beds including about 1,200 O&M beds, concentrated in Delhi NCR, Punjab, Bengaluru, Mumbai and Kolkata. Patients pay mainly as domestic cash (34.2%) and through insurers/TPAs (36.3%), with government schemes and international patients (7.7%) making up the rest.",
+  "new": [
+   {
+    "name": "Acquisition of Gleneagles Healthcare India (GHIPL), with entry into Hyderabad and Chennai",
+    "kind": "acquisition",
+    "what": "Fortis will buy 99.20% of GHIPL from its own promoter NTK, an IHH subsidiary. GHIPL has six hospitals and about 900 beds in Mumbai, Bengaluru, Hyderabad and Chennai, with room for about 400 more beds through brownfield expansion. Payment is in Fortis shares, valuing GHIPL at an enterprise value of ₹2,333 crore. Fortis has run five of these hospitals under an O&M contract since July 2025, earning a 3% fee, and the deal gives it its first owned presence in Hyderabad and Chennai. The board approved the deal on 7 Dec 2026. It still needs shareholder approval as a related-party transaction, and management expects to close by about end-January 2027.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "O&M agreement July 2025; acquisition approved by the board on 7 December 2026",
+    "numbers": {
+     "revenue_cr": 576,
+     "revenue_period": "H1 FY27 (management financials); FY27 estimate ₹1,186 crore",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2333,
+     "capex_cr": null,
+     "target": "EBITDA margin should be around 22%-23% by that number... It may go up to 23% in three years time; also 10.5% going to about 14.5% (FY28, excluding the Mumbai minority); occupancy from 56% to 65% in 2-3 years",
+     "market": null
+    },
+    "numbers_note": "order_value_cr holds the deal enterprise value, which is paid in Fortis shares rather than cash. GHIPL's FY26 revenue was ₹1,058 crore. FY27E EBITDA is ₹133 crore (11.2%), about ₹106-107 crore after the 35% Mumbai minority, and FY28E EBITDA is ₹170 crore. FY27E net profit is about ₹11 crore and includes roughly ₹30 crore of O&M fees paid to Fortis that will stop after closing.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "GHIPL's FY27 estimated revenue of ₹1,186 crore equals about 12% of Fortis's ₹9,910 crore trailing sales, or roughly 11% of the combined company. Management expects about 11-12% growth at GHIPL against about 17% at Fortis, so it would sit near the bottom of this band three years out.",
+    "earnings_effect": "Dilutive at first. GHIPL runs at about 10.5-11% EBITDA margin against about 23% for Fortis hospitals. Management says the deal lowers consolidated EBITDA margin by almost 1 point initially, narrowing to 0.4-0.5 points in three years. The 25% margin target moves from FY29 to 2030. Fortis also loses its O&M fee income, and NTK's stake rises from 31.2% to 33.4%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Fortis acquires Gleneagles Healthcare India Pvt. Ltd. (GHIPL), a six-hospital network with ~900 beds and potential to expand to 1,300+ beds"
+     },
+     {
+      "doc": "T1",
+      "quote": "Because of the Gleneagles lower EBITDA margin, it will impact the overall EBITDA margin by almost 1% initially, which should come down, you know, to maybe 0.4%, 0.5% in the next three years' time."
+     },
+     {
+      "doc": "T1",
+      "quote": "It also provides Fortis with an established operating presence in Hyderabad and Chennai, two important healthcare markets where we see meaningful long-term growth opportunities."
+     }
+    ],
+    "watch": "Under Fortis's O&M management the network was described as 'almost flat' in November (T2). GHIPL revenue has barely grown in three years, it has a history of doctor attrition, and Hyderabad occupancy is near 50%, so the planned rise in margin from about 10.5% to 14.5% and then 22-23% is unproven."
+   },
+   {
+    "name": "400+ bed Ashok Vihar hospital under a 29-year healthcare services agreement",
+    "kind": "partnership",
+    "what": "A Fortis subsidiary signed agreements with the SLJ Society to provide inpatient services, medical equipment and clinical staff for a 400+ bed super-specialty hospital in Ashok Vihar, Delhi. The Society will own and build the hospital. This is a capital-light model in Fortis's core NCR cluster, and operations are expected to start in 3-4 years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to commence operations in 3–4 years, subject to necessary approvals",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or fee terms for the agreement. Operations start in 3-4 years, at or beyond the three-year horizon.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Under a 29-year Healthcare Services Agreement, Fortis will provide specified inpatient healthcare services, specialized medical equipment and clinical manpower, while the SLJ Society will own and develop the hospital infrastructure."
+     },
+     {
+      "doc": "P2",
+      "quote": "The ~3.1 acre facility is expected to commence operations in 3–4 years, subject to necessary approvals, with development planned in phases."
+     }
+    ],
+    "watch": "The hospital has not been built yet and depends on approvals and the Society's construction, so any contribution is several years away."
+   },
+   {
+    "name": "Entry into Odisha through a 300-bed O&M hospital in Cuttack",
+    "kind": "geography",
+    "what": "Fortis signed an operations-and-management agreement with Dion Group for a 300-bed greenfield multi-specialty hospital to be developed in Cuttack. This is the company's first presence in Odisha. Management calls it a learning step that commits no capital, with an option to take part in the region's growth later.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Fortis earns only a fee on O&M hospitals. The one fee disclosed, 3% of revenue on the Gleneagles O&M units, came to about ₹6 crore a quarter, which is tiny against ₹9,910 crore of sales.",
+    "earnings_effect": "Not stated; no capital is committed.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We also recently entered into an O&M agreement for a 300-bedded greenfield multi-specialty hospital to be developed in Cuttack."
+     },
+     {
+      "doc": "T4",
+      "quote": "This marks Fortis Healthcare's entry into Odisha, further expanding our presence in growth markets."
+     },
+     {
+      "doc": "T4",
+      "quote": "If you would have noticed, the hospital in Odisha is only an O&M project, so we are not committing any capital to that market at the moment."
+     }
+    ],
+    "watch": "The hospital is greenfield and has not been built, and no timeline or fee terms are given."
+   },
+   {
+    "name": "Proton therapy facility at FMRI Gurugram",
+    "kind": "technology",
+    "what": "The board approved installing a proton therapy facility at the flagship FMRI hospital in Gurugram. This is a new high-end cancer treatment modality for the network. Capex is being finalised at about ₹252 crore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval disclosed August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 252,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The capex figure is described as 'under finalization'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, timeline or utilisation figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Our Board has also approved installation of a proton facility at our flagship hospital in Gurgaon as well."
+     },
+     {
+      "doc": "T4",
+      "quote": "It is under finalization, it will be in the range of INR 252-odd crores."
+     }
+    ],
+    "watch": "Oncology drug price controls are already pressuring oncology revenue, and no return or timeline has been stated for this large single investment."
+   },
+   {
+    "name": "Adayu specialised mental-health facility",
+    "kind": "business_line",
+    "what": "In November 2025 Fortis launched Adayu, a 36-bed dedicated mental-health facility in Gurugram. Management describes it as a foray into an 'emerging care segment' that is distinct from multi-specialty hospitals.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It has 36 beds against roughly 5,100 owned operational beds, under 1% of capacity. The documents state no expansion plan.",
+    "earnings_effect": "Not stated. Management said new units including Adayu contributed very little revenue in Q4 FY26.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "In November 2025, the company launched Adayu, a 36-beded specialized mental health care facility in Gurugram."
+     },
+     {
+      "doc": "T5",
+      "quote": "We believe that mental health will increasingly demand more care and dedicated infrastructure distinct from the multi-specialty hospital space and hence, our foray through Adayu."
+     }
+    ],
+    "watch": "The facility is too small to matter unless it is replicated, and no replication plan is stated."
+   },
+   {
+    "name": "Agilus genomics and advanced molecular diagnostics",
+    "kind": "technology",
+    "what": "Agilus put the Illumina NovaSeq X sequencer into routine clinical use in Mumbai and completed over 1,000 whole exome sequencing tests on it. It is now deploying Genexus systems for next-generation sequencing and molecular diagnostics. Specialised tests made up 35% of Agilus revenue in Q1 FY27 and grew 13-14%, while wellness (15% of revenue) grew 27-28%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "NovaSeq X operationalised in FY26; Genexus being deployed in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY '27 growth expectation remains in the 12% to 13% range (Agilus overall)",
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed for genomics on its own. The specialised portfolio is wider than genomics.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Genomics revenue is not disclosed. Agilus as a whole, at ₹448 crore gross a quarter, is about 16% of consolidated revenue, but the genomics part cannot be sized.",
+    "earnings_effect": "Not stated for genomics. Management credits a 'richer test mix' for higher Agilus margins.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we achieved an important milestone by successfully completing over 1,000 whole exome sequencing tests on our NovaSeq X platform at our global reference laboratory in Mumbai."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are currently deploying Genexus systems to further enhance our capabilities in nextgeneration sequencing and molecular diagnostics."
+     }
+    ],
+    "watch": "Agilus volume growth of about 5-7% trails peers, and genomics is too small to be broken out."
+   },
+   {
+    "name": "Brownfield bed expansion (FMRI tower, Mohali, Shalimar Bagh, Amritsar and others)",
+    "kind": "capacity",
+    "what": "Fortis plans about 1,900 brownfield beds over the next few years on a base of about 5,100 operational beds. It expected about 600 beds in FY27, including the FMRI tower and Suguna, then about 200 beds a year, followed by large towers at Mohali and Shalimar Bagh by FY2030. Committed capex is about ₹3,500 crore over 3-3.5 years. This adds more of the existing business rather than anything new.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Ongoing; about 250 beds added in FY26 and about 100 in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3500,
+     "target": "add around 500 plus beds... adding around 600 beds in the current financial year itself; ~1,900 brownfield beds over the next few years",
+     "market": null
+    },
+    "numbers_note": "The ₹3,500 crore is committed capex for brownfield plus the 400-bed greenfield, spread over 3-3.5 years. Shalimar Bagh has been delayed by approvals.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 600 beds this year plus about 200 a year for two years comes to roughly 1,000 beds, about 20% of the ~5,100-bed base within three years. The larger towers arrive around FY2030.",
+    "earnings_effect": "Management says brownfield beds ramp up quickly and lift margins through scale. Ramp-up units such as Manesar dragged margin by about 0.4 points in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As regards your other question on committed CAPEX, it is roughly around INR 3,500 crore, and it is spread over next, say, 3-3.5 years' time."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are expecting to operationalize another 400 beds in the remaining 3 quarters of the year."
+     }
+    ],
+    "watch": "The FMRI tower slipped from late FY26 and was still awaiting approvals in November 2026, and Shalimar Bagh is delayed, so timing is uncertain."
+   },
+   {
+    "name": "Bengaluru hospital acquisitions: People Tree Yeshwanthpur and Suguna Rajajinagar",
+    "kind": "acquisition",
+    "what": "Fortis bought the 125-bed People Tree Hospital in January 2026 for ₹430 crore, with a further ~₹410 crore planned to expand it to over 300 beds. It bought the 110-bed Suguna Hospital in October 2026 for about ₹277 crore, expandable to about 150 beds. Together they take Bengaluru to about 1,000 beds including O&M. These deepen an existing cluster rather than open anything new.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "January 2026 (People Tree); October 2026 (Suguna)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 707,
+     "capex_cr": 550,
+     "target": "similar type of profitability of around 25%, not immediately but over time (Suguna)",
+     "market": null
+    },
+    "numbers_note": "order_value_cr is ₹430 crore plus ₹277 crore of purchase prices. capex_cr is about ₹410 crore planned at People Tree plus about ₹140 crore at Suguna. The November call (T2) gave Suguna's price as ₹270 crore plus stamp duty.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The two add 235 beds, about 4.6% of ~5,100 operational beds, rising to about 450 beds after expansion. Suguna is guided to an ARPOB of about ₹2 crore per bed.",
+    "earnings_effect": "Lower margin at first. Yeshwanthpur is in the under-10% EBITDA band, while Suguna is targeted at about 25% over time.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Fortis Healthcare, through its wholly owned subsidiary, acquired Suguna Hospital, a 110 bedded facility in Rajajinagar, North-West Bengaluru, in an all cash deal for ~INR 277 crores."
+     },
+     {
+      "doc": "T5",
+      "quote": "In January 2026, the company acquired a 125-bedded People Tree Hospital in Yeshwanthpur, Bengaluru, along with an adjacent land parcel, enabling future expansion to over 300 beds."
+     }
+    ],
+    "watch": "Bengaluru cluster occupancy is only 63% and BG Road about 58%, so new beds compete with under-used existing capacity."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-16",
+    "what": "29-year healthcare services agreement for a 400+ bed super-specialty hospital in Ashok Vihar, New Delhi",
+    "customer": "Seth Sunder Lal Jain Charitable Eye Hospital Society",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Under a 29-year Healthcare Services Agreement, Fortis will provide specified inpatient healthcare services, specialized medical equipment and clinical manpower, while the SLJ Society will own and develop the hospital infrastructure."
+   },
+   {
+    "date": "2026-07-03",
+    "what": "O&M agreement for a 300-bed greenfield multi-specialty hospital in Cuttack, Odisha",
+    "customer": "Dion Group",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We also recently entered into an O&M agreement for a 300-bedded greenfield multi-specialty hospital to be developed in Cuttack."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-07",
+    "kind": "acquisition",
+    "with": "Northern TK Venture (IHH subsidiary)",
+    "what": "Acquisition of 99.20% of Gleneagles Healthcare India through a share swap",
+    "opens": "Owned hospitals in Hyderabad and Chennai, more scale in Mumbai and Bengaluru, and about 400 beds of expansion room",
+    "value_cr": 2333,
+    "doc": "P1",
+    "quote": "The transaction values GHIPL at an Enterprise Value of INR 2,333 Cr (adjusted for ~35% minority interest in Mumbai facility), implying ~13.7x EV/EBITDA (FY28E)."
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "partnership",
+    "with": "IHH Healthcare through Northern TK Venture",
+    "what": "₹2,000 crore preferential allotment of Fortis shares to the promoter",
+    "opens": "Debt reduction of about ₹1,325 crore and balance-sheet capacity for future acquisitions",
+    "value_cr": 2000,
+    "doc": "P1",
+    "quote": "IHH will infuse INR 2,000 crore into FHL through NTK via a preferential allotment at INR 839 per share."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "acquisition",
+    "with": "Suguna Ramaiah Hospitals",
+    "what": "All-cash purchase of the 110-bed Suguna Hospital with its land and building",
+    "opens": "A community hospital deepening the Bengaluru cluster",
+    "value_cr": 277,
+    "doc": "P2",
+    "quote": "Fortis Healthcare, through its wholly owned subsidiary, acquired Suguna Hospital, a 110 bedded facility in Rajajinagar, North-West Bengaluru, in an all cash deal for ~INR 277 crores."
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "partnership",
+    "with": "Seth Sunder Lal Jain Charitable Eye Hospital Society",
+    "what": "Healthcare services agreement for a 400+ bed hospital the Society will build",
+    "opens": "Capital-light growth in Delhi NCR",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Under a 29-year Healthcare Services Agreement, Fortis will provide specified inpatient healthcare services, specialized medical equipment and clinical manpower, while the SLJ Society will own and develop the hospital infrastructure."
+   },
+   {
+    "date": "2026-10-12",
+    "kind": "acquisition",
+    "with": "Clean Max Sau Private Limited",
+    "what": "Purchase of a 26% stake in a captive solar power SPV in Haryana",
+    "opens": "Captive renewable power supply",
+    "value_cr": null,
+    "doc": "F083",
+    "quote": "To Invest in Special Purpose Vehicle (SPV) under a captive solar power generation project in the State of Haryana"
+   },
+   {
+    "date": "2026-07-03",
+    "kind": "partnership",
+    "with": "Dion Group",
+    "what": "O&M agreement for a 300-bed greenfield hospital in Cuttack",
+    "opens": "First presence in Odisha",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "This marks Fortis Healthcare's entry into Odisha, further expanding our presence in growth markets."
+   },
+   {
+    "date": "2025-12-20",
+    "kind": "acquisition",
+    "with": "TMI Healthcare (People Tree Hospital, Yeshwanthpur)",
+    "what": "Purchase of the 125-bed People Tree Hospital with adjacent land, completed January 2026",
+    "opens": "A new micro-market in Bengaluru, expandable to over 300 beds",
+    "value_cr": 430,
+    "doc": "T5",
+    "quote": "In January 2026, the company acquired a 125-bedded People Tree Hospital in Yeshwanthpur, Bengaluru, along with an adjacent land parcel, enabling future expansion to over 300 beds."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Price control on oncology drugs (137 drugs)",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Of course, it will be a negative impact on the profitability. The drugs generally contribute around one-third of the oncology revenue, and not all drugs are part of this, and there are certain packages also."
+   },
+   {
+    "condition": "CGHS/ECHS cap on chemotherapy drug pricing at a 30% discount to MRP, which slowed oncology growth",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "And in all these categories, the chemo drug pricing mechanism which they have come up with 30% discount on MRP is the one which is causing this dip."
+   },
+   {
+    "condition": "Higher CGHS/ECHS package rates across most specialties",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "However, CGHS and ECHS has gone ahead in increasing the prices for almost all the specialities."
+   },
+   {
+    "condition": "New competing hospital capacity in micro-markets such as Noida and Gurgaon, which unsettles doctors",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Like for example in Noida, as you are aware, that couple of new hospitals opened up. That did create little flutter across all the hospitals actually."
+   },
+   {
+    "condition": "A dip in international patient business, being offset by new source markets",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "We are concentrating more on Africa and other countries to mitigate this international business dip, which we have witnessed in the last quarter."
+   }
+  ],
+  "summary": "The one large new development is the planned acquisition of Gleneagles Healthcare India from the promoter's group. It adds about 900 beds and a first owned presence in Hyderabad and Chennai, with FY27 estimated revenue of ₹1,186 crore, roughly 11-12% of Fortis's ₹9,910 crore trailing sales. The deal comes with a separate ₹2,000 crore equity injection from IHH. GHIPL earns only about 10.5-11% EBITDA margin against about 23% for Fortis hospitals. On the 7 December call management therefore pushed its 25% consolidated margin target from FY29 to 2030 and expects about 1 point of margin dilution at first; this target had already slipped from FY28 in earlier calls. Smaller new items include a 400+ bed capital-light services agreement in Delhi due in 3-4 years, an O&M entry into Odisha, a ₹252 crore proton therapy unit, the 36-bed Adayu mental-health facility and Agilus's genomics push. None of these comes with revenue figures. Most other growth is more of the same: about 1,900 brownfield beds and Bengaluru acquisitions costing ₹707 crore. Unproven points are whether Fortis can lift GHIPL's margins, which barely moved in its first year under Fortis's O&M management, and how far oncology drug price controls will hurt margins. The deal also still needs shareholder approval.",
+  "nothing_new_because": null
+ }
+}

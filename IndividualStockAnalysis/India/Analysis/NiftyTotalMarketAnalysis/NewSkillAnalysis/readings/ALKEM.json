@@ -1,0 +1,1193 @@
+{
+ "symbol": "ALKEM",
+ "stamp": "de369fe3f53b7654386b383d288290e1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:38:40",
+ "usage": {
+  "input": 124982,
+  "output": 13773,
+  "seconds": 107
+ },
+ "cost_usd": 0.775388,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 15632.0,
+   "sales_prev_ttm_cr": 13890.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4552.0,
+   "sales_growth_latest_quarter": 0.1377155711072231,
+   "opm_pct": 23.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 176
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864738",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751283",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651195",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536926",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449725",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106856550",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106744008",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — EU GMP inspection by German Health Authority at the Company s manufacturing facility located at Baddi, India",
+    "doc_id": "106435567",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Alkem Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441482",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106441486",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106448846",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Press Release Alkem launches probiotic DSS , the original De Simone formulation, in India for gut health management\".",
+    "doc_id": "106450995",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — This is to inform you that GMP inspection by the Ministry of Health, Armenia had conducted an inspection at the Company s manufacturing facility located at Sikkim, India from 21st November, 2025 to 22nd November, 2025. The said inspection was concluded today with no critical or major observation. Kindly take note of the same.",
+    "doc_id": "106452676",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Sustainability Report for financial year 2024-2025",
+    "doc_id": "106459145",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106460926",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Appointment — Appointment of Mr Prakash Ramnani as Senior Management Personnel of the company w.e.f. December 05, 2025.",
+    "doc_id": "106461898",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Cessation — Cessation of Mr Rakesh Tripathi as Senior Management Position of the Company w.e.f. December 08, 2025.",
+    "doc_id": "106462985",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — GMP Inspection by Malta Medicines Authority at Company's manufacturing facility located at Daman, India.",
+    "doc_id": "106464864",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Cessation — Cessation of Mr. Vijay Shetty as Senior Management Position of the company w.e.f. December 12, 2025.",
+    "doc_id": "106466963",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Appointment — Appointment of Mr. Sunil Sawant as Senior Management Personnel of the company w.e.f. December 16, 2025.",
+    "doc_id": "106469176",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106479002",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR Regulations.",
+    "doc_id": "106479096",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106480831",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106482355",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106482431",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106482654",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI LODR Regulations )- Update on transfer of the trade generics business of the Company",
+    "doc_id": "106482799",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106485114",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Alkem launches Renocia cyclical therapy, a nutritional supplements kit, to support hair growth\".",
+    "doc_id": "106491582",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106496111",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106504793",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106523405",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Alkem Laboratories Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533619",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106533640",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Amendment(s) — Amendment(s)",
+    "doc_id": "106533647",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Attached please find update on incorporation of JV in Saudi",
+    "doc_id": "106533649",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — This is to inform you that M/s. Alkem Medtech Private Limited, a wholly owned subsidiary of the Company in India has offered to acquire at least 51% and upto 55% of the issued share capital of M/s. Occlutech Holding AG ( Occlutech ) from certain of the Occlutech s current shareholders for cash consideration.",
+    "doc_id": "106533653",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release\".",
+    "doc_id": "106533696",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — USFDA inspection at the manufacturing facility of Enzene Biosciences Limited, a subsidiary of the Company in India",
+    "doc_id": "106535306",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — USFDA inspection at the manufacturing facility of Enzene Biosciences Limited, a subsidiary of the Company in India located at Chakan, Pune",
+    "doc_id": "106536756",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — Updates on Acquisition.",
+    "doc_id": "106551434",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — receipt of EU GMP Certificate for the Company s manufacturing facility located at Baddi, India.",
+    "doc_id": "106557605",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — Intimation for allotment of land for setting up of a greenfield formulation manufacturing facility of the Company in Ujjain, MP.",
+    "doc_id": "106560688",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Intimation regarding receipt of EU GMP Certificate for the Company s manufacturing facility located at Daman, India\".",
+    "doc_id": "106562683",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Press Release — a press release dated March 21, 2026, titled \"Alkem Laboratories launches Semaglutide injection in India, with weekly therapy starting at INR 450/- \".",
+    "doc_id": "106562999",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Appointment — Appointment of Mr Samsher Kumar Deo as Senior Management Personnel of the company w.e.f. March 27, 2026.",
+    "doc_id": "106572088",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Intimation for incorporation of Wholly Owned Subsidiary of the Company as a Scientific Office",
+    "doc_id": "106574534",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Alkem Laboratories Limited has informed the Exchange change in Senior Management",
+    "doc_id": "106576293",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — increase in investment to be made for setting up of manufacturing facility of the Company in Ujjain, Madhya Pradesh.",
+    "doc_id": "106578186",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Alkem launches A to Z Daily, an everyday multivitamin supplement for body and mind\".",
+    "doc_id": "106582067",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — incorporation of Wholly Owned Subsidiary of the Company in Dubai, UAE.",
+    "doc_id": "106588226",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Change in Key Managerial Personnel Resignation of Chief Executive Officer",
+    "doc_id": "106599387",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106599449",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Action(s) initiated or orders passed — Alkem Laboratories Limited has informed the Exchange that the Company has received an order passed by statutory authority under the Income-tax Act, 1961",
+    "doc_id": "106599592",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — US FDA Inspection at Company s manufacturing facility located at Amaliya, Daman",
+    "doc_id": "106607269",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Action(s) initiated or orders passed — favourable Order-in-Appeal passed by statutory authority under the Goods and Services Tax Act, 2017",
+    "doc_id": "106610066",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"This is to Inform you regarding US FDA inspection conducted today at the Company'' s CRO facility located at Taloja.\".",
+    "doc_id": "106615085",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — appointment of Senior Management Personnel",
+    "doc_id": "106627297",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Alkem Laboratories Limited has submitted to the Exchange, Outcome of the Board Meeting held on 28th May, 2026",
+    "doc_id": "106644970",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106644978",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — Intimation for Cutoff date for the purpose of the Annual General Meeting.",
+    "doc_id": "106644992",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — a press release dated Jun 02, 2026, titled \"Alkem Laboratories Limited becomes first in India to launch semaglutide in single-shot pre-filled syringes at price starting INR350.\".",
+    "doc_id": "106652414",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI LODR Regulations )- Updates on Acquisition",
+    "doc_id": "106678818",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106683386",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI LODR Regulations ).",
+    "doc_id": "106700076",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI LODR Regulations )- Updates on Acquisition.",
+    "doc_id": "106701858",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Resignation — Resignation of Dr. Jitendra Singh Huda as Other of the company w.e.f. July 23, 2026.",
+    "doc_id": "106707883",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Business Responsibility and Sustainability Report for financial year ended 31st March, 2026.",
+    "doc_id": "106716171",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106717423",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — Appointment of Senior Management Personnel",
+    "doc_id": "106722316",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Update on US FDA Inspection at Company s manufacturing facility located at Amaliya, Daman",
+    "doc_id": "106728790",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Alkem Laboratories Limited has submitted to the Exchange, outcome of the Board Meeting held on 14th August, 2026",
+    "doc_id": "106743991",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI LODR Regulations ).",
+    "doc_id": "106744014",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 08, 2026, titled \"Press Release Alkem Laboratories Limited launches Renocia Exo , India s first patented Ginsenoside Exosome-based hair growth serum\".",
+    "doc_id": "106774602",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Appointment — Appointment of Dr. Shubhadeep Sinha as Senior Management Personnel of the company w.e.f. September 15, 2026.",
+    "doc_id": "106781091",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Press Release Alkem Laboratories Limited launches NeuCeno (cenobamate) for the treatment of partial-onset seizures in adult patients.\".",
+    "doc_id": "106781573",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Cessation — Change in Key Managerial Personnel Resignation of Chief Financial Officer",
+    "doc_id": "106790866",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106790975",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Appointment of Mr Laxmikant Tiwari as Senior Management Personnel of the company w.e.f. October 12, 2026.",
+    "doc_id": "106814456",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Appointment of Mr Nilesh Vartak as Senior Management Personnel of the company w.e.f. October 12, 2026.",
+    "doc_id": "106814457",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Initiation of Forensic Audit — Initiation of Forensic Audit",
+    "doc_id": "106823977",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — US FDA Inspection at Company s API manufacturing facility located at Mandva.",
+    "doc_id": "106836406",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Appointment of Dr. Amrut Naik as Chief Executive Officer (CEO) and Key Managerial Personnel of the company with effect from November 11, 2026.",
+    "doc_id": "106841549",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-08",
+    "title": "General Updates — Intimation of incorporation of subsidiary in the form of Joint Venture.",
+    "doc_id": "106852919",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Alkem Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856541",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Appointment — Appointment of Mr Gopal Kothari as Chief Financial Officer of the Company w.e.f. December 02, 2026.",
+    "doc_id": "106856547",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — Update on US FDA Inspection at Company s manufacturing facility located at Amaliya, Daman .",
+    "doc_id": "106866058",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Final forensic audit report — Alkem Laboratories Limited has informed the Exchange that the Company has received the forensic audit report dated 30th November, 2026 from Grant Thornton Bharat LLP and accordingly a summary of the key findings of the report is enclosed as Annexure.",
+    "doc_id": "106874669",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Sustainability Report for financial year 2025-2026'.",
+    "doc_id": "106882547",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI LODR Regulations )",
+    "doc_id": "106882794",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Appointment — Appointment of Mr Rishi Vyas as Senior Management Personnel of the company w.e.f. December 10, 2026.",
+    "doc_id": "106883670",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI LODR Regulations ).",
+    "doc_id": "106885348",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Alkem Wellness Limited, wholly owned subsidiary of the Company announces launch of Alkem Vet, expanding into India s Animal Health Market.\".",
+    "doc_id": "106887204",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Alkem Laboratories is an Indian drug maker that sells branded prescription medicines and trade generics in India, where it is strongest in acute therapies such as anti-infectives, gastro, pain and vitamins. It also sells generics in the US and in other international markets such as LATAM, Australia, Chile and Europe. In Q2 FY27 India made up 68% of sales (₹3,028 crore), the US 17% (₹783 crore) and other international markets 15% (₹671 crore). By business, pharmaceuticals were 95% of sales, MedTech (now including Occlutech) 3% and Biotech (Enzene) 2%. Chronic therapies are about 24-25% of its IQVIA-tracked India business, against an industry mix of about 65/35.",
+  "new": [
+   {
+    "name": "Occlutech acquisition: structural-heart MedTech",
+    "kind": "acquisition",
+    "what": "Alkem MedTech, a wholly owned subsidiary, bought about 55% of Occlutech Holding AG, a Swiss maker of minimally invasive cardiac occluder implants. The deal was completed in July 2026 and Occlutech has been consolidated from 16 July 2026. About 85% of Occlutech's revenue comes from Western Europe and the US. It has a PFO device awaiting US approval and a left atrial appendage device in its pipeline. This gives Alkem a cardiology devices platform in developed markets that it did not have before.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Binding offer in February 2026; acquisition completed in July 2026; consolidated from 16 July 2026",
+    "numbers": {
+     "revenue_cr": 133,
+     "revenue_period": "Q2 FY27, total MedTech including Occlutech for about 2.5 months",
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "About ₹400 crore of Occlutech sales over 8.5 months of FY27 at breakeven EBITDA (T2). Occlutech sales of about ₹600 crore in calendar 2026 and roughly 14% CAGR over five years from existing products alone (T4). MedTech to be 3x its current size in five to six years and to break even at EBITDA in about a year (T1).",
+     "market": "Left atrial appendage occluder global market of $1.4 billion (T4)"
+    },
+    "numbers_note": "The consideration was EUR 99.4 million (about ₹1,074 crore). Alkem put ₹1,100 crore (July 2026) and ₹80 crore (December 2026) into Alkem MedTech through rights issues. capex_cr is the roughly ₹400 crore of further MedTech capex management expects over three to four years. The acquisition added about ₹1,100 crore of intangibles and ₹700 crore of goodwill.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Q2 MedTech sales of ₹133 crore, already 3% of sales, rise to about ₹530 crore a year if multiplied by four. Management's ₹600 crore calendar-2026 Occlutech estimate growing at 14% a year is about 4-5% of today's ₹15,632 crore annual sales; a PFO approval in the US would be upside.",
+    "earnings_effect": "Lowers margins for now. Occlutech reduced group EBITDA margin by about 80 bps in Q2. Purchase-price amortisation adds about ₹28 crore of depreciation a quarter, and Occlutech's debt adds interest cost. On the positive side, Occlutech's gross margin is about 80%, and management targets EBITDA breakeven in about a year and 23-24% EBITDA margin in about three years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "MedTech sales were INR 133 crores. That includes Occlutech."
+     },
+     {
+      "doc": "T1",
+      "quote": "now you got Occlutech, which diluted our margin by 80 basis points this quarter"
+     },
+     {
+      "doc": "T2",
+      "quote": "So this year for around 8.5 months, our target for Occlutech is around INR400 crores of sales with breakeven EBITDA because of delays happened in case of integration."
+     }
+    ],
+    "watch": "The case for growth rests on US approval of the PFO device (expected around mid-2027) and on integrating a European devices company, and neither has happened yet."
+   },
+   {
+    "name": "Orthopaedic implants (knee) under Alkem MedTech",
+    "kind": "business_line",
+    "what": "Alkem MedTech sells orthopaedic implants, mainly knee replacements, in India. It entered through a licensing agreement and the Bombay Ortho acquisition, and has launched an Indian-made knee brand. The business is small but marks Alkem's entry into implants.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Entry in 2024-25; Indian-manufactured product launched in Q2 FY26 per T4",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "annual run-rate stated for FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 10% of the Indian knee market by volume in five years, about 250,000 implants cumulative (T4). MedTech revenue of around ₹1,000 crore in three to five years (T4, before Occlutech).",
+     "market": "Indian MedTech market of $10 billion (T4)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹50 crore a year is roughly 0.3% of ₹15,632 crore annual sales.",
+    "earnings_effect": "Small EBITDA loss of about ₹5-7 crore a quarter in Q1 FY27; management expects breakeven in about 12 months.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "but the scale is small like at yearly level, we'll do around INR50 crores of sales from the Ortho business other than Occlutech."
+     }
+    ],
+    "watch": "The business is too small to matter to group numbers unless implant volumes scale as targeted."
+   },
+   {
+    "name": "Enzene US biologics CDMO plant (New Jersey)",
+    "kind": "capacity",
+    "what": "Enzene, Alkem's biotech subsidiary, started a contract development and manufacturing plant for monoclonal antibodies in the US in September 2025. The plant serves clinical-trial and development batches for innovators. This is a new service model and a new geography for Alkem, and management now says Enzene will be more of a CDMO than a biosimilar business.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Plant operational September 2025",
+    "numbers": {
+     "revenue_cr": 70,
+     "revenue_period": "Q2 FY27, total Biotech/Enzene sales",
+     "share_of_sales_pct": 1.5,
+     "growth_pct": -35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "Enzene to double in revenue in about four years, with EBITDA breakeven in 1.5 to 2 years (T1). The US plant needs US$25-30 million of annualised revenue to break even (T2).",
+     "market": null
+    },
+    "numbers_note": "₹70 crore is all Biotech sales, not the US plant alone; US CDMO revenue was below ₹100 crore in FY26. capex_cr is the top of the stated ₹300-350 crore over three years. Converted at 85 per US$, the US$25-30 million breakeven revenue is about ₹212-255 crore (rate assumed, not stated). Alkem also put ₹300 crore of rights capital into Enzene in December 2025.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Biotech at about ₹70 crore a quarter is roughly 1.8% of sales a year; doubling over four years would put it near 3% of today's sales. This is at the low end of the band, and quarterly revenue is lumpy.",
+    "earnings_effect": "Loss-making investment phase. The US plant carries about ₹60 crore of operating cost a quarter, and the losses also raise the consolidated tax rate because no deferred tax asset is created. Management says gross margin is in line with the corporate margin and that H2 losses will be lower than H1.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "U.S. we incur around INR60 crores of operational expense."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, I think Enzene would become double in size in four years' time, roughly, in revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "Biotech sales was INR 70 crores with year-on-year degrowth of 35%, but that's due to the lumpy business nature of the CDMO."
+     }
+    ],
+    "watch": "US ramp-up is slower than planned, and the site lacks a confirmed US FDA approval until a BLA is approved."
+   },
+   {
+    "name": "Denosumab biosimilars (Prolia/Xgeva)",
+    "kind": "product",
+    "what": "Enzene has developed denosumab biosimilars. They are approved in the EU, where Prolia is marketed through partner Theramex, and in South Korea. The US BLA missed its goal date because of analytical queries and must be refiled. Management says the product is crowded and will not move the needle.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "US filing and inspection around February 2026; EU approvals by mid-2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue is given. Management says there are 11 US players and that the EU Xgeva biosimilar does not move the needle too much.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think the first miss, very honestly, is the denosumab BLA, for which hopefully we should have received approval if we could do a good job."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have 11 players, so that will certainly hurt, number one."
+     }
+    ],
+    "watch": "US approval timing is unknown after the refiling, and the market is crowded."
+   },
+   {
+    "name": "Semaglutide (GLP-1) in India",
+    "kind": "product",
+    "what": "Alkem launched generic semaglutide injection in India on day one of patent expiry in March 2026, using pens and later single-shot pre-filled syringes from ₹350. It is now number one by volume, though not by value. Its anti-diabetic sales grew 27.2% against a market growth of 17.7%. An oral tablet trial is ongoing, and a US filing is about 1.5 years away.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed. In August 2026 management called the benefit very small; unit market share was about 11% in the IQVIA data cited in May 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give volume leadership but no sales figure to size the product against ₹15,632 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Semaglutide injectable, we are number one in volumes, again, to be clear, not in value yet."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's very small right now, sir."
+     }
+    ],
+    "watch": "The product is sold at low prices in a crowded generic market, so volume leadership may not translate into material revenue or profit."
+   },
+   {
+    "name": "Tolvaptan launch in the US",
+    "kind": "product",
+    "what": "Alkem launched generic tolvaptan in the US in September 2026. It was expected to be a limited-competition launch, but it is subject to a REMS programme restricting sales to selected pharmacies, so management expects a slow ramp.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Management says it is not anywhere close to a meaningful contribution in the next two quarters.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, it is going to be slow. I know we look at Lupin's, and we all get excited, Lupin's numbers, but it is not going to be close to that."
+     }
+    ],
+    "watch": "The REMS restrictions may keep uptake small."
+   },
+   {
+    "name": "Alkem Vet: animal health",
+    "kind": "business_line",
+    "what": "Alkem Wellness, the trade-generics subsidiary, launched Alkem Vet on 15 December 2026 to sell veterinary products for livestock, poultry and companion animals in India. Management calls it early days.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or market size is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F086",
+      "quote": "Alkem Wellness Limited, a wholly owned subsidiary of Alkem Laboratories Ltd., today announced the launch of Alkem Vet, its dedicated animal health business."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are entering the animal generic side as well, which is early days, so we do not know how well it will go"
+     }
+    ],
+    "watch": "This is an untested market for the company, with no figures disclosed."
+   },
+   {
+    "name": "Ujjain greenfield formulations plant",
+    "kind": "capacity",
+    "what": "Alkem was allotted about 30 acres in Ujjain, Madhya Pradesh, for a new formulations plant. In April 2026 the board doubled the approved investment to up to ₹1,036 crore, to be spent in phases. A further ₹75 crore block at Baddi was also approved.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1036,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither the plant's capacity nor its revenue potential is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "has approved increase in investment from upto INR 533 crores to upto INR 1036 crores to be made in a phased manner"
+     }
+    ],
+    "watch": "Timing, products and output of the plant are not disclosed."
+   },
+   {
+    "name": "Saudi Arabia joint venture",
+    "kind": "geography",
+    "what": "Alkem incorporated 'Alkem Pharma Company' in Saudi Arabia in November 2026. Alkem holds 51% and Vitals Biotech Company holds 49%. Separate Dubai subsidiaries were set up in 2026 for trading and as a scientific office.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "wherein, pursuant to incorporation of the JV, the Company would hold 51% of the total share capital and the balance stake of 49% will be held by the JV Partner."
+     }
+    ],
+    "watch": "No business plan or revenue has been disclosed."
+   },
+   {
+    "name": "Cenobamate (NeuCeno) in India",
+    "kind": "product",
+    "what": "In September 2026 Alkem launched cenobamate, an anti-seizure drug introduced in India for the first time. The launch supports its push into neuro/CNS chronic therapy.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "An estimated 9.4 million people living with epilepsy in India (F069)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F069",
+      "quote": "Cenobamate, being launched for the first time in India, represents a significant advancement in the management of epilepsy."
+     }
+    ],
+    "watch": "This is a single product; its uptake is unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-17",
+    "kind": "acquisition",
+    "with": "Occlutech Holding AG (Switzerland)",
+    "what": "Purchase of up to 55% for cash by Alkem MedTech",
+    "opens": "Structural-heart devices sold in Western Europe and the US, with R&D and plants in Germany and Turkey",
+    "value_cr": 1074,
+    "doc": "F031",
+    "quote": "Alkem MedTech intends to buy up to 55% stake in Occlutech for a consideration of EUR 99.4"
+   },
+   {
+    "date": "2026-11-08",
+    "kind": "joint_venture",
+    "with": "Vitals Biotech Company (Saudi Arabia)",
+    "what": "51:49 joint venture 'Alkem Pharma Company'",
+    "opens": "A presence in Saudi Arabia",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "wherein, pursuant to incorporation of the JV, the Company would hold 51% of the total share capital and the balance stake of 49% will be held by the JV Partner."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Theramex",
+    "what": "Commercial partner for the denosumab (Prolia) biosimilar in Europe",
+    "opens": "European distribution of an Enzene biosimilar",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So we have a partnership with a company called Theramex. So they are our partners. We are not doing it directly."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The US FDA classified the Daman plant as OAI and then issued a warning letter. The plant supplies about 45% of US revenue, and new approvals from it, including about eight launches due in 6-12 months, are stalled.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F080",
+    "quote": "This is to inform you that US FDA has issued a warning letter dated November 18, 2026 for Company’s manufacturing facility located at Amaliya, Daman."
+   },
+   {
+    "condition": "A minimum import price on Penicillin G and amoxicillin-clavulanic inputs raises costs; the full impact reaches the numbers in H2 FY27, earlier estimated at ₹80-100 crore.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "it is amoxicillin plus clavulanic acid also, and there is an impact of minimum import price levied by the government."
+   },
+   {
+    "condition": "US generic price erosion of about 16% in Q2, mainly on sacubitril/valsartan, left the US business down 3% in constant currency.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, the price erosion was to an extent of about 16%, which was partially offset by new product launches to an extent of 3%."
+   },
+   {
+    "condition": "Semaglutide went off patent in India, expanding the chronic market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I think semaglutide has gone off patent and -- so those kind of things are driving Chronic, I think, by and large."
+   },
+   {
+    "condition": "The geopolitical situation has raised logistics, API and packaging costs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "the current geopolitical environment and evolving global supply chain dynamics have resulted in increased logistics costs along with some pressure on APIs and the packaging materials."
+   }
+  ],
+  "summary": "Alkem is still overwhelmingly an India-led generic drug maker. Its genuinely new businesses are MedTech, built around the July 2026 Occlutech cardiac-device acquisition plus a small knee-implant business, and the Enzene biologics CDMO, which now has a US plant. MedTech sold ₹133 crore in Q2 FY27, about 3% of sales; on management's Occlutech targets it could reach roughly 4-5% of today's sales in about three years. Biotech sold ₹70 crore, about 1.5% of sales and down 35%; management targets doubling in four years, which would still leave it at about 3%. Both businesses currently cut margins: Occlutech diluted EBITDA margin by about 80 bps, the US CDMO plant costs about ₹60 crore a quarter, and acquisition amortisation and interest weigh on profit. Management therefore expects FY27 EBITDA margin near FY26's 20.4%, with both businesses targeted to break even in 12-24 months. Newer products (generic semaglutide in India, US tolvaptan, cenobamate) and the new animal-health and Saudi ventures are not sized and are described as small or slow. The biggest unproven items are US approval of Occlutech's PFO device, the delayed denosumab BLA and the CDMO order ramp. Meanwhile the Daman warning letter, pricing pressure in the US and input-cost increases are clear headwinds; filings also show a forensic audit was initiated and its report received, but its findings are not set out in these documents.",
+  "nothing_new_because": null
+ }
+}

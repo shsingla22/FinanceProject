@@ -1,0 +1,521 @@
+{
+ "symbol": "ATGL",
+ "stamp": "5d1208a49c36aa673a8147cb6e01b10d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:35:23",
+ "usage": {
+  "input": 53206,
+  "output": 8679,
+  "seconds": 69
+ },
+ "cost_usd": 0.38640399999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6762.0,
+   "sales_prev_ttm_cr": 5465.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1944.0,
+   "sales_growth_latest_quarter": 0.3397656788421779,
+   "opm_pct": 17.0,
+   "industry": "LPG/CNG/PNG/LNG Supplier",
+   "broad_industry": "Gas",
+   "market_value_rank": 165
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835517",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714221",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609744",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106512709",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "News Verification — The Exchange has sought clarification from Adani Total Gas Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is awaited.",
+    "doc_id": "106439314",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "News Verification — The Exchange has sought clarification from Adani Total Gas Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is attached.",
+    "doc_id": "106440576",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — S&P Global Corporate Sustainability Assessment (CSA) Score - 2025",
+    "doc_id": "106451215",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — ESG Rating by NSE Sustainability Ratings & Analytics Limited.",
+    "doc_id": "106464461",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Change in Management — change in Management - Appointment of Preyash Jhaveri as Interim Chief Financial Officer and Key Managerial Personnel of the Company",
+    "doc_id": "106473708",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Adani Total Gas Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505098",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Media Release on the Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106505193",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "News Verification — The Exchange has sought clarification from Adani Total Gas Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is awaited.",
+    "doc_id": "106506148",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "News Verification — The Exchange has sought clarification from Adani Total Gas Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is attached.",
+    "doc_id": "106507059",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106525015",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Intimation about ongoing geopolitical developments in the middle east region and PNGRB order for gas supply etc.'.",
+    "doc_id": "106554762",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates for disclosure under Regulation 30 (5) - update of contact details of KMP for determining material events",
+    "doc_id": "106574905",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — General Updates - ESG Rating by CARE ESG Ratings Limited",
+    "doc_id": "106588705",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Intimation Regarding Second 100 Days Compaign - ' Saksham Niveshak''.",
+    "doc_id": "106596076",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Adani Total Gas Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601476",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Financial Results for the quarter and year ended 31st March 2026 alongwith presentation on performance highlights for the quarter and year ended 31st March 2026",
+    "doc_id": "106601586",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — change in Management - Redesignation of Mr. Suresh P Manglani from Executive Director and Chief Executive Officer to Executive Director w.e.f. closure of business hours on May 21. 2026 and Appointment of Mr. Sanjay Pandita as Chief Executive Officer w.e.f. May 22, 2026.",
+    "doc_id": "106634526",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year ended March 31, 2026'.",
+    "doc_id": "106648697",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — General Updates - ESG Rating",
+    "doc_id": "106673320",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — General Updates -ESG Rating by CARE ESG Ratings Limited",
+    "doc_id": "106678526",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates - ESG Rating by Crisil ESG Rating & Analytics Limited",
+    "doc_id": "106686297",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Adani Total Gas Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704946",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Adani Total Gas Q1FY27 Results\" alongwith presentation on performance highlights for the quarter ended June 30, 2026.",
+    "doc_id": "106705247",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — ESG Rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106737472",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Change in Management — change in Management - Appointment of Mr. Preyash Jhaveri as Chief Financial Officer and Key Managerial Personnel w.e.f. September 3, 2026",
+    "doc_id": "106767747",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Updates under Regulation 30 (LODR)",
+    "doc_id": "106788302",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Change in Senior Management Personnel of the Company",
+    "doc_id": "106789786",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Adani Total Gas Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824801",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106824808",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Cessation — Cessation of Mr. Suresh P Manglani as Executive Director of the company w.e.f. Closure of business hours on October 31, 2026.",
+    "doc_id": "106824812",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Adani Total Gas Q2 and H1 FY27 Results\".",
+    "doc_id": "106824840",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — General Updates - Change in Senior Management Personnel of the Company",
+    "doc_id": "106852110",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Adani Total Gas is a city gas distribution company. It sells compressed natural gas (CNG) to vehicles and piped natural gas (PNG) to homes, industries and commercial users across 34 geographical areas of its own, plus 19 more through its 50:50 joint venture IOAGPL with Indian Oil. In Q2 FY27 it sold 315 MMSCM of gas: 223 MMSCM was CNG (about 71%) and 92 MMSCM was PNG. For Q4 FY26 the company said CNG plus domestic PNG was about 78% of volume, industrial about 20% and commercial about 2.5%. FY26 revenue was ₹6,415 crore and EBITDA ₹1,225 crore. Smaller arms are EV charging, through the subsidiary ATEL, and compressed biogas (CBG).",
+  "new": [
+   {
+    "name": "New geographical areas becoming a large share of volume",
+    "kind": "geography",
+    "what": "The company holds licences for newer geographical areas and is connecting them to gas supply. It commissioned 9 city gas stations and 1 LCNG plant in FY26 to bring gas to new areas. These newer areas now supply 41% of volume, up from 35% a year earlier. The expansion is the same business in new places, but it is now the main driver of volume growth.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Licences taken in earlier bidding rounds (management mentions the 9th and 10th rounds); 9 CGS and 1 LCNG plant commissioned in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "This time, we are targeting close to 80 to 90 CNG stations.",
+     "market": null
+    },
+    "numbers_note": "The 41% is a share of gas volume in Q2 FY27, not of revenue. The documents give no revenue figure for the new areas.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "New areas were already 41% of volume in Q2 FY27, up from 35% a year earlier. On volume this is well above 25% of the business today.",
+    "earnings_effect": "Management says returns in some areas start at about 8-10% and can rise to 12% and later 15% as the same pipe carries more gas. This implies lower returns than mature areas at first, improving over time.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Volume mix of new geographical areas improved to 41% from 35% in Q2 FY '26 on Y-o-Y basis."
+     },
+     {
+      "doc": "F016",
+      "quote": "Commissioned additional 9 CGS and 1 LCNG plant in FY26, gasifying new"
+     },
+     {
+      "doc": "T3",
+      "quote": "Some GA you may be making today 10% to 8% to 10%, but you know the same pipe will yield you 12% tomorrow and 15% later with some small incremental investment."
+     }
+    ],
+    "watch": "Returns in the new areas depend on households and vehicles actually converting to gas, and early-stage stations sell as little as 500 kg a day."
+   },
+   {
+    "name": "EV charging network (Adani TotalEnergies E-mobility, ATEL)",
+    "kind": "business_line",
+    "what": "Through its subsidiary ATEL, the company runs an EV charging network. It now has 5,513 charging points with 63 MW of installed capacity in 225 cities, up from about 4,908 points in Q3 FY26. Electricity sold doubled year on year in Q1 FY27. The company is now focusing on business customers, including Adani group truck fleets, to raise charger utilisation.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Already operating before the period covered; the network grew from 4,908 points (Q3 FY26) to 5,513 (Q2 FY27).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "achieving our targets of 10,000 EV charging points",
+     "market": null
+    },
+    "numbers_note": "The 100% growth is in electricity sold (3.3 million 'electrons', most likely kWh) in Q1 FY27 against a year earlier. No revenue or capex figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for EV charging. The only target is a count of 10,000 charging points, which cannot be turned into a share of sales.",
+    "earnings_effect": "Not stated. Management calls utilisation an industry concern and is targeting B2B customers for higher utilisation and revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In e-mobility, we have installed 5,513 EV charging points across 26 states and union territories, covering 225 cities with installed capacity of 63 megawatts."
+     },
+     {
+      "doc": "T2",
+      "quote": "We sold 3.3 million electrons during the quarter and delivered robust growth of 100% year-on-year basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we have tied up multiple B2B customers, including our group captive like Adani Cement, like Adani Ports, Adani Logistics, where we will be building the infrastructure for charging for these trucks which will be playing on certain routes."
+     }
+    ],
+    "watch": "The business has no disclosed revenue or profit, and low charger utilisation could leave it a drag on returns."
+   },
+   {
+    "name": "Compressed biogas (CBG) production",
+    "kind": "business_line",
+    "what": "The company produces compressed biogas at its Barsana plant in Uttar Pradesh from cow dung and paddy straw, with Thermax as technology partner. It also has a Varanasi plant. Output is about 5-6 tons, and the company plans to double this within 5-6 months, with the investment already committed. Further projects are being evaluated cautiously because of feedstock and technology risks.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Barsana plant already producing; expansion committed as of the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Currently, we are producing around 5 to 6 tons, which we are taking it to double in next 5 to 6 months.",
+     "market": null
+    },
+    "numbers_note": "The time unit for the 5-6 tons (for example per day) is not stated. No revenue or capex amount is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only plant output of 5-6 tons, doubling, with no revenue figure. The share of sales cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Currently, we are producing around 5 to 6 tons, which we are taking it to double in next 5 to 6 months. Investment is already being committed."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's a mix of cow dung and paddy straw in Barsana. And our partner over there is Thermax."
+     },
+     {
+      "doc": "T4",
+      "quote": "we also produce CBG through our Barsana plant, and also to our Varanasi plant, which we purchased from our Varanasi Foundation"
+     }
+    ],
+    "watch": "Management itself names feedstock availability and technology as challenges and is holding back on further plants."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-23",
+    "kind": "partnership",
+    "with": "Unnamed gas supplier (long-term 'Term agreement')",
+    "what": "A long-term gas supply contract that cut the company's reliance on spot gas from about 15% of its portfolio to 7-8%.",
+    "opens": "Lower exposure to volatile spot LNG prices, so the company does not have to pass the full cost rise on to customers.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Now in terms of the gas supply, we did a long-term contract, which has helped us to manage and not pass on the entire cost to the consumers."
+   },
+   {
+    "date": "2026-10-23",
+    "kind": "technology_tie_up",
+    "with": "Thermax",
+    "what": "Technology partner for the Barsana compressed biogas plant and its expansion.",
+    "opens": "Biogas production technology for the CBG business.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "It's a mix of cow dung and paddy straw in Barsana. And our partner over there is Thermax."
+   },
+   {
+    "date": "2026-10-23",
+    "kind": "partnership",
+    "with": "Adani Cement, Adani Ports, Adani Logistics (group companies)",
+    "what": "Tie-ups to build charging infrastructure for these companies' electric trucks on set routes.",
+    "opens": "B2B fleet charging demand with higher utilisation than public (B2C) charging.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So we have tied up multiple B2B customers, including our group captive like Adani Cement, like Adani Ports, Adani Logistics, where we will be building the infrastructure for charging for these trucks which will be playing on certain routes."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia crisis, higher Brent and LNG prices, rupee depreciation and lower domestic gas availability raised the company's natural gas cost by 43% year on year in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Q2 FY '27 witnessed significant gas cost pressures with natural gas costs increasing 43% year-on-year amid higher Brent and LNG prices, currency depreciation and change in the domestic gas availability."
+   },
+   {
+    "condition": "The government withdrew the pooled gas mechanism that had supplied gas to city gas distributors during the crisis, forcing more market purchases. The company also says cheaper APM gas allocation is slowly declining.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "volumes were available from the allocation and which has been withdrawn after the peace deal, which was, I would say the sudden decision by the government."
+   },
+   {
+    "condition": "The Natural Gas (Supply Regulation) Order, 2026 gave priority in gas supply to domestic PNG and CNG for transport.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F011",
+    "quote": "the Ministry of Petroleum and Natural Gas, has, inter alia, allocated priority for domestic PNG and CNG for transport."
+   },
+   {
+    "condition": "The regulator PNGRB applied a single zone-1 transmission tariff of ₹54 to all domestic PNG and CNG volumes, lowering transport costs for most of the company's areas.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "they have applied zone 1 tariff of INR54 for entire PNG domestic and CNG volume, not alone APM volume."
+   },
+   {
+    "condition": "CNG vehicle sales are growing strongly across cars, taxis and light commercial vehicles, supporting CNG volume growth.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "CNG, which is growing at around 30% in terms of numbers."
+   }
+  ],
+  "summary": "Most of what is changing at Adani Total Gas is an extension of its core gas distribution business rather than something new. The newer geographical areas now supply 41% of gas volume, up from 35% a year earlier, and drive growth, though management says returns there start lower, around 8-10%, before rising. Two genuinely new businesses exist. One is EV charging: 5,513 points and 63 MW, with electricity sold doubling, a target of 10,000 points, and new B2B tie-ups with Adani group fleets. The other is compressed biogas at Barsana with Thermax, at about 5-6 tons and set to double. Neither business has any disclosed revenue, so its possible share of the roughly ₹6,762 crore of annual sales cannot be sized and appears small today. The bigger near-term driver is industry conditions. A 43% rise in gas costs and the withdrawal of pooled gas have pressed the operating margin to about 16-17%, against more than 23% a few years ago. A new long-term supply contract has cut spot purchases to 7-8% of the portfolio. Whether margins recover, and whether EV charging and biogas ever earn meaningful returns, is still unproven.",
+  "nothing_new_because": null
+ }
+}

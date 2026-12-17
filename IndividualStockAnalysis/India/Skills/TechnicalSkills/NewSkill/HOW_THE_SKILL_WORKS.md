@@ -115,6 +115,13 @@ The model is run through the `claude` command with **no tools** and its own shor
 is handed and answer, nothing else. The documents are told to it as data, not instructions. It is asked once more if
 its answer is not the JSON asked for. A refusal for a usage limit stops the run.
 
+**Two models in one run.** In the run of 16–17 December 2026 claude-fable-5-2 read 289 companies before the plan's
+Fable limit stopped it; claude-opus-5-5 read the other 961 with the same pack and the same question. Each reading is
+stored with the model that made it, and a reading is kept when the model is changed (its cache stamp is checked
+against the model that made it), so only the unread companies were asked again. The quote checks hold both models
+to the documents in the same way; the graded judgements of two models can differ at the margin, and each page names
+the model that read it.
+
 ## Holding the model to the documents
 
 `check.py` goes over every reading before anything is printed or scored.

@@ -1,0 +1,439 @@
+{
+ "symbol": "ORIENTCEM",
+ "stamp": "1f8d9356af95337230cc6d68fca79f6b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:43:25",
+ "usage": {
+  "input": 156716,
+  "output": 6626,
+  "seconds": 54
+ },
+ "cost_usd": 0.759384,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2452.0,
+   "sales_prev_ttm_cr": 2977.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 565.0,
+   "sales_growth_latest_quarter": -0.12130637636080865,
+   "opm_pct": 13.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 1091
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842339",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722873",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616191",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520394",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834175",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713550",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled Adani Cement and Coolbrook to deploy world's first commercial RotoDynamic Heater to advance cement decarbonization\"\".",
+    "doc_id": "106438571",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled Adani Cement is the First Indian Cement Company to become a Taskforce on Nature-related Financial Disclosures (TNFD) Adopter .",
+    "doc_id": "106443384",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106452231",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Amalgamation/Merger — Approval of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited.",
+    "doc_id": "106474237",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Amalgamation/Merger — Approval of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited.",
+    "doc_id": "106474255",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — change in Registered Office address of the Company",
+    "doc_id": "106493352",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Orient Cement Limited has submitted to the Exchange, the Unaudited financial results for the quarter and nine months ended on December 31, 2025.",
+    "doc_id": "106511927",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — Appointment of Ms Pranjali Dubey as Company Secretary & Compliance Officer of the company w.e.f. April 07, 2026.",
+    "doc_id": "106568499",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — change in Key Managerial Personnel for determining Material Events under Regulation 30 (5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106568511",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106577534",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Intimation Regarding Second 100 Days Campaign - \"Saksham Niveshak\"'.",
+    "doc_id": "106598711",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Orient Cement Limited has submitted to the Exchange, the audited financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106603248",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Business Responsibility and Sustainability Reporting for the financial year 2025-26",
+    "doc_id": "106648586",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — the specimen copy of the notice sent to the shareholders of the Company",
+    "doc_id": "106654009",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Amalgamation/Merger — Receipt of Observation Letters with \"no adverse objection\" from the BSE Limited and \"no objection\" from the National Stock Exchange of India Limited in relation to the Scheme of Amalgamation of Orient Cement Limited (\"Transferor Company\") with Ambuja Cements Limited (\"Transferee Company\").",
+    "doc_id": "106655224",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — the update in respect of Scheme of Amalgamation of Orient Cement Limited \"Transferor Company\" with Ambuja Cements Limited \"Transferee Company\".",
+    "doc_id": "106704204",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Orient Cement Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708723",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — The Board of Directors of the Company at its meeting held on today i.e. 23rd July 2026, inter alia considered and approved the acquisition of a 9.04% of stake of Vena Energy KN Wind Power Private Limited",
+    "doc_id": "106708727",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Resignation — Resignation of Ms. Kajal Saxena as Chief Financial Officer of the company w.e.f. September 18, 2026.",
+    "doc_id": "106785373",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-20",
+    "title": "Updates — 'Clarification With Respect To The Company Intimation Dated September 19, 2026 On Change In Key Managerial Personnel (\"KMP\")'.",
+    "doc_id": "106785613",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106786107",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Orient Cement Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106825309",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'change in Corporate office Address of Registrar and Share Transfer agent (RTA) of the Company i.e., Kfin Technologies Limited. '.",
+    "doc_id": "106847454",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Change in Management — Appointment of Mr. Natabar Sahu as CFO of the Company",
+    "doc_id": "106879221",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Orient Cement makes and sells cement. It is a 72.66% subsidiary of Ambuja Cements and part of the Adani Cement group, and its own call transcripts and presentations are in fact the Ambuja group's. In the September 2026 quarter Orient sold 1.5 million tonnes of cement, against 1.4 million tonnes a year earlier. Part of the group's cement moves between companies under a master supply agreement (MSA), and management says Orient's standalone numbers must be read with that arrangement in mind. Over the last four quarters Orient's sales were ₹2,452 crore, down from ₹2,977 crore. The documents give no segment split; cement is the whole business.",
+  "new": [
+   {
+    "name": "Amalgamation of Orient Cement into Ambuja Cements",
+    "kind": "acquisition",
+    "what": "On 22 December 2025 Orient's board approved a scheme under which Orient will merge into its parent, Ambuja Cements. Orient received stock exchange no-objection letters in June 2026. On 20 July 2026 the NCLT ordered a shareholder meeting, and shareholders approved the scheme on 28 September 2026. Only final NCLT sanction remains, with completion expected by January 2027. Once it completes, Orient stops existing as a separate listed company, and its shareholders' fortunes become tied to Ambuja's.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 22 December 2025; Orient shareholder approval 28 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected completion by Jan'27; completion expected in FY'27, subject to requisite regulatory, statutory and NCLT approvals",
+     "market": null
+    },
+    "numbers_note": "The documents do not state the swap ratio. On the Q1 FY27 call an analyst questioned an implied merger value of ₹3,000–4,000 crore against an acquisition price of about ₹8,000 crore; that was the analyst's question, not a company figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This changes the corporate structure, not sales. Orient's ₹2,452 crore of trailing sales would become part of Ambuja's consolidated revenue of roughly ₹18,697 crore for the half year (H1 FY27).",
+    "earnings_effect": "Management says the merger is expected to be EPS-accretive for Ambuja and to unlock operating synergies. It states no earnings effect specific to Orient's shareholders.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Following strong shareholder support, the proposed merger of ACC and Orient Cement with Ambuja Cement will now proceed to NCLT for the final approvals."
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition, to simplify the corporate structure, the proposed merger is expected to be earnings per share accretive."
+     },
+     {
+      "doc": "F016",
+      "quote": "we would like to inform you that the Company has received an Order today i.e. July 20, 2026, from the Hon’ble National Company Law Tribunal, Ahmedabad Bench, directing the Company to, inter alia,"
+     }
+    ],
+    "watch": "NCLT sanction is still pending, and an analyst on the call questioned the gap between the acquisition price and the merger valuation."
+   },
+   {
+    "name": "9.04% stake in Vena Energy KN Wind Power",
+    "kind": "partnership",
+    "what": "On 23 July 2026 Orient's board approved buying a 9.04% shareholding in both the equity shares and the cumulative convertible preference shares of Vena Energy KN Wind Power Private Limited. The filing excerpt gives no price and does not say what the stake is for. A minority holding of this kind in a wind power company is typically used to secure captive power supply, but the documents do not say so.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 23 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No consideration is stated in the excerpt.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a minority stake in a power company. It is not a source of sales; any effect would come through power costs, and none is quantified.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "Acquisition of 9.04% shareholding in the equity shares and cumulative convertible preference shares of Vena Energy KN Wind Power Private Limited."
+     }
+    ],
+    "watch": "The purpose, price and power-cost benefit are all undisclosed in the documents."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-22",
+    "kind": "acquisition",
+    "with": "Ambuja Cements Limited (parent)",
+    "what": "Scheme of amalgamation of Orient into Ambuja",
+    "opens": "Folds Orient into the group's single 'One Cement Platform'.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "has approved the Scheme of Amalgamation of Orient Cement Limited (“Transferor Company”) with Ambuja Cements Limited (“Transferee Company”)"
+   },
+   {
+    "date": "2026-07-23",
+    "kind": "acquisition",
+    "with": "Vena Energy KN Wind Power Private Limited",
+    "what": "9.04% equity and preference share stake",
+    "opens": "A holding in a wind power company; the documents do not state the purpose.",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "Acquisition of 9.04% shareholding in the equity shares and cumulative convertible preference shares of Vena Energy KN Wind Power Private Limited."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Ambuja Cements and ACC (group master supply agreement; also inter-corporate deposits to the parent at 8%)",
+    "what": "Group companies supply cement to one another under the MSA, and Orient has placed inter-corporate deposits with the parent",
+    "opens": "Access to group volumes, but it also makes Orient's standalone numbers hard to read on their own.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "No, Rajesh, I think you are looking at the stand-alone numbers of Orient and then giving this remarks, I think always there's an element of MSA between Orient and Ambuja."
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "technology_tie_up",
+    "with": "Coolbrook",
+    "what": "First commercial deployment of RotoDynamic Heater kiln-electrification technology",
+    "opens": "Group-level decarbonisation. The plant named is Boyareddypalli, which is not stated to be an Orient plant.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Adani Cement’s Boyareddypalli plant in Andhra Pradesh will be the first cement plant globally to commercially deploy Coolbrook’s RotoDynamic Heater™ (RDH™) technology in the industrial space."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has pushed up fuel, diesel and packing costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Commercial diesel prices increased by 25-30% in past 6 months (Impact of escalated geopolitical issues of ~Rs 228 PMT in Q2 FY’27)."
+   },
+   {
+    "condition": "A weak monsoon and drought declarations are softening near-term demand.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Looking ahead, the near-term conditions remains challenging amid the geopolitical conflicts, global uncertainties and the higher energy costs with weaker monsoon as well."
+   },
+   {
+    "condition": "Cement prices rose by ₹10 per bag in October 2026, with further increases expected.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Meanwhile, we have seen a good traction this month where we already have realized INR10 per bag."
+   },
+   {
+    "condition": "GST on cement was cut from 28% to 18%.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "GST: Reduced from 28% to 18% on cement, supporting affordability and demand"
+   },
+   {
+    "condition": "Policy is pushing towards more blended cement and fly-ash use.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Blended Cement: NITI Aayog’s roadmap promotes higher blending and fly-ash substitution, lowering clinker intensity, emissions and costs"
+   }
+  ],
+  "summary": "Very little at Orient Cement is new in a business sense. The defining change is that Orient is being merged into its 72.66% parent, Ambuja Cements: shareholders approved the scheme on 28 September 2026, and completion is expected by January 2027 after NCLT sanction. After that, Orient will no longer be a separate listed company. The only other new step is the board's July 2026 approval to buy a 9.04% stake in Vena Energy KN Wind Power, with no value or purpose stated. Management describes Orient as running at about 87% utilisation (near full capacity), with sound margins. Yet trailing sales fell from ₹2,977 crore to ₹2,452 crore, and the latest quarter was down 12.1% even though reported volumes edged up; the documents attribute standalone figures partly to the intra-group master supply agreement but do not explain the decline. The group's 29.7 MTPA expansion, renewable power build-out and Coolbrook kiln technology are Ambuja-level initiatives, and none is stated to be at an Orient plant. Still unproven are final NCLT approval and the fairness of the merger valuation, which an analyst questioned on the Q1 FY27 call.",
+  "nothing_new_because": null
+ }
+}

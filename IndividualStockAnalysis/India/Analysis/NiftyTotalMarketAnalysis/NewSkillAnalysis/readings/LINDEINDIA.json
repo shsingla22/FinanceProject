@@ -1,0 +1,599 @@
+{
+ "symbol": "LINDEINDIA",
+ "stamp": "1bf836aa4ca047a1f9094f0f02faa981",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:42:21",
+ "usage": {
+  "input": 93747,
+  "output": 10994,
+  "seconds": 82
+ },
+ "cost_usd": 0.594868,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2732.0,
+   "sales_prev_ttm_cr": 2413.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 723.0,
+   "sales_growth_latest_quarter": 0.12267080745341619,
+   "opm_pct": 32.0,
+   "industry": "Industrial Gases",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 195
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Resignation — Resignation of Mr Neeraj Kumar Jumrani as Chief Financial Officer of the company w.e.f. February 16, 2026.",
+    "doc_id": "106462078",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106463550",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106465213",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Resignation — Resignation of Mr Abhijit Banerjee as Managing Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106480647",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Appointment — Appointment of Mr Milan Sadhukhan as Managing Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106480653",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Updated contact details of KMP for determination and disclosure of material events/information'.",
+    "doc_id": "106494710",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526620",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Appointment — Appointment of Mr Ajay Kumar Sah as the Interim Chief Financial Officer of the Company w.e.f. February 16, 2026.",
+    "doc_id": "106526706",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Updated Contact Details of KMP for Determination and Disclosure of Material Events/Information'.",
+    "doc_id": "106526727",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Linde India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527221",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Please find enclosed our letter no. Sect/26 dated 27th March 2026 in connection with intimation sent to the shareholders of the Company regarding transfer of shares to the Demat Account of the IEPF Authority. You are requested to please take the above on record.",
+    "doc_id": "106571515",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Please find enclosed our letter no. Sect/40 dated 22 may 2026 in connection with update on investment by the Company in Zenataris Renewable Energy Private Limited. You are requested to please take the above on record.",
+    "doc_id": "106637205",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Commencement of commercial production/operations — Please find enclosed our letter no. Sect/42 dated 27 May 2026 in connection with commencement of commercial production at the Company''s new Air Separation Unit at Jindal Stainless Ltd. at Kalinganagar (JSL). You are requested to please take the above on record.",
+    "doc_id": "106643472",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Linde India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649707",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — '1. Audited Standalone and Consolidated Financial Results for the financial year ended 31 March 2026 2. Recommendation of Dividend 3. Date of Annual General Meeting (AGM) and Book Closure'.",
+    "doc_id": "106649784",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Please find enclosed our letter no. Sect/48 dated 12 June 2026 enclosing therewith communication sent to Members of the Company regarding intimation on tax deduction on dividend. You are requested to please take the above on record.",
+    "doc_id": "106662006",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Please find enclosed our letter no. Sect/60 dated 14 July 2026 in connection with update on investment by the Company in Zenataris Renewable Energy Private Limited. You are requested to please take the above on record.",
+    "doc_id": "106697428",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Linde India Business Responsibility and Sustainability Report 2025-26'.",
+    "doc_id": "106703532",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106705366",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Linde India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737402",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr Vikash Dokania as Chief Financial Officer of the company w.e.f. September 15, 2026.",
+    "doc_id": "106737535",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106737549",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Updated contact details of Key Managerial Personnel for determining materiality of events/information and makingdisclosures'.",
+    "doc_id": "106780691",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106802537",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Linde India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842095",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106859798",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106859820",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — ''.",
+    "doc_id": "106875675",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Linde India makes and sells industrial and medical gases: oxygen, nitrogen, argon and specialty gases. It supplies them through onsite plants and pipelines at customer sites, bulk liquid delivery and packaged cylinders, to steel, refining, chemicals, electronics, solar, food & beverage and healthcare customers. Its second segment, Project Engineering, designs and builds air separation units and nitrogen plants. In FY2025-26 standalone revenue was ₹2,530.6 crore: Gases ₹2,128.2 crore (84.1% of turnover per the BRSR, up 4.3%) and Project Engineering ₹402.5 crore (15.9%, down 9.5%). EBITDA was ₹976.4 crore and profit after tax ₹550.9 crore. Sales for the last four quarters to September 2026 were ₹2,732 crore, against ₹2,413 crore in the four quarters before.",
+  "new": [
+   {
+    "name": "Tata Steel Kalinganagar Phase II air separation units (2 × 1,800 TPD)",
+    "kind": "capacity",
+    "what": "On 30 September 2026 the company signed the conveyance deed with Tata Steel to acquire two 1,800 tonnes-per-day air separation units at Tata Steel's Kalinganagar Phase II expansion. It began supplying gases to Tata Steel from this facility the same day. This is a large addition of onsite capacity in the company's existing steel business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Supply commenced 30 September 2026; the filing refers back to letters of 13 February 2023 and 4 September 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no acquisition price, revenue or contract value for these units.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the capacity (2 × 1,800 TPD) is stated. With no revenue or contract value, the units cannot be sized against ₹2,732 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "the Company has today signed and executed the Conveyance Deed with Tata Steel Limited (TSL) for the acquisition of the 2 × 1800 TPD Air Separation Units (ASUs) situated at TSL's Kalinganagar Phase II Expansion Project."
+     },
+     {
+      "doc": "F024",
+      "quote": "Further, the Company has commenced the supply of industrial gases to Tata Steel Limited from this facility, effective today."
+     }
+    ],
+    "watch": "The revenue, pricing and margin these acquired units add, and their depreciation load, are not disclosed."
+   },
+   {
+    "name": "Jindal Stainless Kalinganagar air separation unit (1,450 TPD oxygen)",
+    "kind": "capacity",
+    "what": "Commercial production began on 27 May 2026 at a new air separation unit at Jindal Stainless's Kalinganagar works. It is designed to supply 1,450 TPD of oxygen, 1,800 TPD of nitrogen and 64 TPD of argon. It also has spare capacity for the merchant market.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production started 27 May 2026; the project was announced 1 August 2022.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capex or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only plant capacity is stated. There is no revenue or contract value to size it against trailing sales of ₹2,732 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "The facility is specifically designed to supply to JSL 1,450 tonnes per day of Oxygen, 1,800 tonnes per day of Nitrogen and 64 tonnes per day of Argon and shall have additional capacity to cater to demand in the merchant market."
+     }
+    ],
+    "watch": "How quickly the merchant surplus is sold, and at what price, is not stated."
+   },
+   {
+    "name": "Acquisition of Airtech Cryogenic Gases Private Limited",
+    "kind": "acquisition",
+    "what": "On 13 November 2026 the board approved buying 100% of Airtech Cryogenic Gases, and the share purchase agreement was signed the same day. On completion, Airtech will become the company's first wholly-owned subsidiary; the annual report said the company had none. The excerpt does not show the price or Airtech's business details.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "SPA executed 13 November 2026; completion is subject to conditions precedent.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Annexure-I details (size, turnover, consideration) are cut off in the filing text provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No turnover or deal value for Airtech appears in the available text.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "Upon fulfilment of the conditions precedent and completion of the transaction in accordance with the terms of the SPA, Airtech will become a wholly-owned subsidiary of the Company."
+     }
+    ],
+    "watch": "The deal is not yet complete, and its size, price and fit are not visible in the documents provided."
+   },
+   {
+    "name": "Semiconductor fab and packaging plant projects (Tata Dholera, Tata OSAT)",
+    "kind": "customer_class",
+    "what": "The Project Engineering division won, and is executing, gas-plant contracts for Tata's Dholera semiconductor fab, which the company calls India's first commercial semiconductor fabrication facility. It is also executing for Tata's OSAT semiconductor packaging and testing project in Assam. This takes the company into the semiconductor end-market. The managing director is also said to be driving initiatives in India's semiconductor and electronics ecosystem.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Secured during FY2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Contract values are not given. They sit within the total Project Engineering backlog of ₹2,465.3 crore (INR 24,653 million) at March 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The semiconductor contracts are not separately valued. The whole Project Engineering backlog (₹2,465.3 crore, including in-house work) is roughly six times the division's FY26 revenue of ₹402.5 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, the Division achieved a significant milestone by securing and progressing the execution of two prestigious flagship contracts—Tata Dholera and Tata OSAT."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Tata Dholera project marks a landmark development as India’s first commercial semiconductor fabrication facility, while the Tata OSAT project in Assam is focused on building advanced semiconductor packaging and testing capabilities."
+     }
+    ],
+    "watch": "These are one-off engineering projects. Whether they lead to recurring gas supply to semiconductor plants is not stated."
+   },
+   {
+    "name": "High-purity specialty gases for solar and electronics (N₂O purification, ammonia purification, silane logistics)",
+    "kind": "product",
+    "what": "In August 2025 the company commissioned a high-purity nitrous oxide purification unit in Hyderabad for solar and electronics customers. It has approved an ammonia purification project in Gujarat due in FY2026-27. It spent about ₹37.4 crore on specialty-gas distribution assets such as silane tube trailers. It also says it has secured new greenfield solar projects under five-year contracts.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "N₂O unit commissioned August 2025; ammonia purification expected FY2026-27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 37.4,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex converted from approximately Rs.374 million; it covers distribution assets only, not the purification units.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for specialty gases. The only figure is ₹37.4 crore of distribution capex, set against ₹2,732 crore of trailing sales.",
+    "earnings_effect": "Management says the shift toward higher-value, application-specific solutions is likely to improve margins; no figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company also continued to expand its specialty gases portfolio, with the commencement of high-purity nitrous oxide (N₂O) purification unit at Hyderabad, catering to the Solar and Electronics segments."
+     },
+     {
+      "doc": "R1",
+      "quote": "In addition, the Company has approved an ammonia purification project in Gujarat, expected to be commissioned in FY 2026–27, and has secured new greenfield projects in the solar segment under long-term contracts of five years."
+     },
+     {
+      "doc": "R1",
+      "quote": "Investments aggregating to approximately Rs.374 million were made towards assets such as silane tube trailers, an ammonia ISO tanker and an N₂O tube trailer."
+     }
+    ],
+    "watch": "The specialty volumes are unquantified, and the ammonia unit is not yet commissioned."
+   },
+   {
+    "name": "Third Dahej air separation unit for Asian Paints pipeline supply",
+    "kind": "capacity",
+    "what": "The company is building a third air separation unit at Dahej, with 245 TPD of liquid capacity plus 100 TPD of gaseous oxygen. It will supply Asian Paints (Polymers) by pipeline under a long-term project. The report separately describes a new 250 TPD Dahej unit scheduled for FY2026-27, which builds on the faster-than-expected ramp-up of the previous Dahej unit.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under implementation in FY2025-26; commissioning scheduled for FY2026-27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "scheduled for commissioning in FY 2026–27",
+     "market": null
+    },
+    "numbers_note": "The documents cite 245 TPD in one place and 250 TPD in another for Dahej; they appear to describe the same project but this is not confirmed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex, contract value or revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "As part of this initiative, the Company is in the process of setting up its third Air Separation Unit (ASU) at Dahej, with a liquid capacity of 245 TPD along with 100 TPD of gaseous oxygen (GOX)."
+     },
+     {
+      "doc": "R1",
+      "quote": "Capacity expansion initiatives also remain on track, with the new 250tpd ASU in Dahej, scheduled for commissioning in FY 2026–27."
+     }
+    ],
+    "watch": "Commissioning timing, and whether the Asian Paints facility ramps up as planned, are unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Gas plant contracts for Tata's Dholera semiconductor fab and Tata's OSAT semiconductor packaging plant in Assam",
+    "customer": "Tata (Dholera and OSAT projects)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "During the year, the Division achieved a significant milestone by securing and progressing the execution of two prestigious flagship contracts—Tata Dholera and Tata OSAT."
+   },
+   {
+    "date": null,
+    "what": "Long-term pipeline gas supply project, with a new air separation unit at Dahej",
+    "customer": "Asian Paints (Polymers) Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "To further strengthen its presence in the industrial cluster at Dahej, Gujarat, the Company is currently executing a long-term project with Asian Paints (Polymers) Private Limited, a wholly-owned subsidiary of Asian Paints Limited, for the supply of industrial gases through pipeline to its upcoming manufacturing facility."
+   },
+   {
+    "date": null,
+    "what": "Project Engineering builds: an ASU for Reliance's new PVC plant at Nagothane, a nitrogen plant for Adani's solar cell plant at Dahej, and nitrogen plants for IOCL, BPCL and Petronet LNG",
+    "customer": "Reliance, Adani, IOCL, BPCL, Petronet LNG",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The division is also constructing a few other major projects including an ASU for the new PVC manufacturing facility for Reliance at Nagothane, Nitrogen plant for Adani at their Solar cell manufacturing facility at Dahej and several nitrogen plants for public sector entities such as IOCL, BPCL and Petronet LNG."
+   },
+   {
+    "date": null,
+    "what": "Medical gas pipeline system order, described as the largest in India",
+    "customer": "DRFMS Hospital, Mumbai",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The Company also secured the largest Medical Gas Pipeline System (MGPS) order in India from DRFMS Hospital, Mumbai, further strengthening its presence in the healthcare segment."
+   },
+   {
+    "date": null,
+    "what": "Project Engineering order intake for FY2025-26: ₹1,332.1 crore from third parties and ₹576.8 crore in-house/inter-company",
+    "customer": null,
+    "value_cr": 1332.1,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Up to March 2026, the Division secured order intakes of INR 13,321 million from thirdparty projects and INR 5,768 million from in-house & inter-company projects."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2465.3,
+   "as_of": "2026-03-31",
+   "doc": "R1",
+   "quote": "On the back of this strong order inflow and a healthy pipeline of ongoing projects, PED’s total order backlog as at the end of March 2026 stood at INR 24,653 million."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-13",
+    "kind": "acquisition",
+    "with": "Shareholders of Airtech Cryogenic Gases Private Limited",
+    "what": "Share purchase agreement to buy 100% of Airtech",
+    "opens": "The company's first wholly-owned subsidiary; the scope of the business is not visible in the excerpt.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "Upon fulfilment of the conditions precedent and completion of the transaction in accordance with the terms of the SPA, Airtech will become a wholly-owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "acquisition",
+    "with": "Tata Steel Limited",
+    "what": "Acquisition of 2 × 1,800 TPD air separation units at Kalinganagar Phase II",
+    "opens": "Large onsite gas supply to Tata Steel's expanded Kalinganagar works.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "Further, the Company has commenced the supply of industrial gases to Tata Steel Limited from this facility, effective today."
+   },
+   {
+    "date": "2026-07-13",
+    "kind": "partnership",
+    "with": "Zenataris Renewable Energy Private Limited (an SPV of Fourth Partner Energy)",
+    "what": "Equity investment of ₹69.9 crore, the final tranche of a planned ₹105 crore, in a renewable power SPV",
+    "opens": "Captive renewable power for its plants; the annual report says such associate investments aim at a lower power tariff and cost savings.",
+    "value_cr": 69.9,
+    "doc": "F017",
+    "quote": "This investment is the final tranche in the overall planned investment of Rs. 105 Crores in the above mentioned SPV."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "SEBI has ruled that related-party materiality must be tested on aggregate transactions with Praxair India. The appeal tribunal upheld this, shareholders voted down approval of the Praxair transactions in March 2026, and the matter is pending before the Supreme Court. Auditors issued a modified opinion.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In view of aforesaid ongoing regulatory and legal proceedings, the probable consequences and related implications on the standalone financial statements are presently not determinable."
+   },
+   {
+    "condition": "Liquid nitrogen demand is growing faster than oxygen, driven by electronics and food & beverage",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Liquid Nitrogen continued to witness robust growth, outpacing Liquid Oxygen for the second consecutive year, driven by increasing demand from the electronics and food & beverage sectors."
+   },
+   {
+    "condition": "Rapid growth in solar and semiconductor manufacturing in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "While there is a steady growth in the traditional core industrial production (e.g. steel, refinery, automotive, construction), the sunrise sectors such as solar and semiconductor saw high double-digit growth."
+   },
+   {
+    "condition": "Rising energy costs for an energy-intensive product",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "On the domestic front, inflationary pressures, particularly in key commodities, and rising energy costs remain areas of concern, given the energy-intensive nature of industrial gas production."
+   },
+   {
+    "condition": "Capacity additions by competitors",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "In addition, competitive intensity, including capacity additions by industry participants, may exert pressure on pricing and margins."
+   }
+  ],
+  "summary": "Most of what is new at Linde India is more of its existing gases business: large new onsite capacity for steel. A 1,450 TPD unit at Jindal Stainless Kalinganagar started in May 2026, two 1,800 TPD units were taken over from Tata Steel at Kalinganagar in September 2026, and a third Dahej unit for Asian Paints is due in FY2026-27. The genuinely adjacent moves are into electronics and solar. These include high-purity N₂O and ammonia purification and about ₹37 crore of specialty-gas logistics, plus Project Engineering contracts for Tata's Dholera semiconductor fab and Assam OSAT plant. The Project Engineering backlog stood at ₹2,465 crore at March 2026, about six times that division's FY26 revenue of ₹402.5 crore, but the semiconductor contracts are not separately valued. The board also agreed on 13 November 2026 to buy 100% of Airtech Cryogenic Gases; its size and price are not visible in the excerpt. None of these items has a stated revenue, so none can be sized against trailing sales of ₹2,732 crore, though trailing sales grew about 13%. Margin effects are not quantified beyond management's view that higher-value specialty applications improve margins. A material open risk is the SEBI related-party dispute over Praxair India, whose financial consequences the auditors and management say cannot yet be determined.",
+  "nothing_new_because": null
+ }
+}

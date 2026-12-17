@@ -1,0 +1,941 @@
+{
+ "symbol": "COROMANDEL",
+ "stamp": "1bf7f6cffde6d4c2bd3f8d26b9f2ced9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:42:20",
+ "usage": {
+  "input": 92387,
+  "output": 21120,
+  "seconds": 167
+ },
+ "cost_usd": 0.791948,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 33242.0,
+   "sales_prev_ttm_cr": 28619.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 10294.0,
+   "sales_growth_latest_quarter": 0.06629376424280098,
+   "opm_pct": 9.0,
+   "industry": "Fertilizers",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 188
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865100",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719223",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625722",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526103",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-11",
+    "title": "Investor presentation",
+    "doc_id": "106855363",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709313",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106443376",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106445799",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Demise of Chairman Emeritus'.",
+    "doc_id": "106447965",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2025.",
+    "doc_id": "106458486",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106458499",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106461260",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462163",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Intimation Under Regulation 30 Read With Regulation 31(A)(8) Of SEBI (LODR), 2015 Following Receipt Of Request For Re-Classification from the Promoter group Category'.",
+    "doc_id": "106471558",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106473004",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484507",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507140",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Coromandel International Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511233",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Intimation Pursuant To Regulation 31A Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106511258",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Coromandel International Delivers Resilient Q3 FY26 Results\".",
+    "doc_id": "106511503",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Intimation under Regulation 31(A)(8) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( Listing Regulations )'.",
+    "doc_id": "106517415",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106551756",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Intimation Under Regulation 31(A)(8) Of SEBI (LODR), 2015'.",
+    "doc_id": "106561647",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 30, 2026.",
+    "doc_id": "106573956",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106573959",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Coromandel International Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612656",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Re-appointment of Statutory Auditors'.",
+    "doc_id": "106612670",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Coromandel International Limited Posts FY26 Results SustainsGrowth Momentum\".",
+    "doc_id": "106613058",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "News Verification — The Exchange has sought clarification from Coromandel International Limited with respect to recent news item captioned Coromandel International, Samunnati Agri Value Chain ink MoU to aid FPOs. The response from the Company is awaited.",
+    "doc_id": "106658661",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "News Verification — The Exchange has sought clarification from Coromandel International Limited with respect to recent news item captioned Coromandel International, Samunnati Agri Value Chain ink MoU to aid FPOs. The response from the Company is attached.",
+    "doc_id": "106659005",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106683914",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"Coromandel International Earns Responsible Care Certification Acrossits Manufacturing Plants\".",
+    "doc_id": "106696898",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Coromandel International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106707949",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Coromandel International Limited Posts Q1 FY27 Results\".",
+    "doc_id": "106708294",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106752979",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Press Release - Dhaksha Unmanned Systems inaugurates new manufacturing facility in Kancheepuram, strengthens indigenous drone capabilities'.",
+    "doc_id": "106754671",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Agreements — Agreements",
+    "doc_id": "106766737",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106788239",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106827785",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106833304",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Coromandel International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850333",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106850348",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106850356",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Coromandel International Limited Posts Q2 FY27 Results \".",
+    "doc_id": "106850948",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Intimation of change in Corporate Office Address of RTA of the Company.'.",
+    "doc_id": "106874452",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'Compliance under the Securities and Exchange Board of India (Share Based EmployeeBenefits and Sweat Equity) Regulations, 2021'.",
+    "doc_id": "106884718",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106886409",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Coromandel International makes and sells phosphatic fertilisers (DAP and complex NP/NPK grades, plus single superphosphate) to Indian farmers under the government's nutrient-based subsidy (NBS) scheme. Around this core it runs a crop protection business (technicals such as Mancozeb, exports and domestic formulations) and has a listed agrochemical subsidiary, NACL Industries. It also sells specialty nutrients, organic and biological products and Nano DAP, and runs a chain of about 1,300 farm retail stores. The subsidy business made up 81% of revenue in Q2 FY27 (79% in H1). For FY26 the company reported total income of ₹31,827 crore, including standalone crop protection revenue of ₹3,054 crore and NACL revenue of ₹1,585 crore. Q2 FY27 total income was ₹10,348 crore.",
+  "new": [
+   {
+    "name": "Kakinada phosphoric acid and sulphuric acid plants (backward integration)",
+    "kind": "capacity",
+    "what": "The company commissioned a 650 TPD phosphoric acid plant and a 2,000 TPD sulphuric acid plant at Kakinada in March 2026, at a cost of about ₹1,100 crore. The phosphoric acid plant can make about 200,000 tonnes a year and uses rock from the company's Senegal mine. The plants run below capacity while sulphur prices were high, and returned to full capacity after the government's sulphur subsidy in August. The plants matter because management ties its target of lifting fertiliser EBITDA from about ₹5,000-5,500 per tonne to ₹6,500 per tonne to this integration.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Trial production began in March 2026 (Q4 FY26); full-capacity operation resumed from about August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1100,
+     "target": "As against the current annual average EBITDA of INR5,500, we should be able to increase it to INR6,500 on an annualized basis (per tonne, on the entire capacity)",
+     "market": null
+    },
+    "numbers_note": "Mostly a captive input, so no separate revenue is stated. In July 2026 management said the plant meets about 60% of acid needs; in November an analyst put it near 70% and management did not dispute this. In February 2026 an analyst cited an expected benefit of about ₹400 crore EBITDA a year, and management said the benefit would be 'more or less same'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The acid is used in-house, so the plant adds to margin rather than to sales. Its effect is stated per tonne: fertiliser EBITDA rising from about ₹5,000-5,500 to ₹6,500 per tonne on the entire capacity.",
+    "earnings_effect": "Margin-accretive by design: management targets fertiliser EBITDA of ₹6,500 per tonne and calls a USD 300-350 acid value gap a 'safe assumption' for H2 FY27. High sulphur prices cut the benefit in H1 FY27 until the sulphur subsidy arrived.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our newly commissioned Phosphoric acid and Sulphuric acid plant at Kakinada has come at a right time to ensure availability of these key raw materials, even though we operated the plant at a lower capacity until we got the Sulphur subsidy notification sometime in August."
+     },
+     {
+      "doc": "T1",
+      "quote": "Having invested INR1,100 crores in setting up the PA-SA plant last year, it is important for us to ramp up the volume and generate the cash out of that investment."
+     },
+     {
+      "doc": "T4",
+      "quote": "As against the current annual average EBITDA of INR5,500, we should be able to increase it to INR6,500 on an annualized basis."
+     }
+    ],
+    "watch": "The value gap depends on sulphur prices, which spiked in 2026, and on continued government subsidy support. The ₹6,500 per tonne target is not yet visible in reported margins."
+   },
+   {
+    "name": "New granulation (NP/NPK) plant at Kakinada",
+    "kind": "capacity",
+    "what": "The company is building a new 750,000-tonne granulation train for complex fertilisers at Kakinada. It plans to sell half the output through its own retail stores and half in northern markets (UP, Rajasthan, MP, Chhattisgarh), where it has done 'seed marketing'. The plant can add micronutrients such as boron or zinc, and management says it will make differentiated grades rather than generic ones.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction. Commissioning was guided for December 2026 in May 2026, Q4 FY27 in July 2026, and February 2027 in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our target would be to operate the plant at full capacity for the next year",
+     "market": null
+    },
+    "numbers_note": "Capacity is 750,000 tonnes a year. No capex or revenue figure is stated. The company sold 4.3 million tonnes of DAP/NPK in FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "750,000 tonnes is about 17% of the 4.3 million tonnes of DAP/NPK sold in FY26. However, management says it reached 4 million tonnes with existing capacity by importing 8 lakh tonnes, so part of the new output may replace imports rather than add sales. No revenue figure is given.",
+    "earnings_effect": "Not stated directly. Management links the new plant to its push for differentiated, higher-value grades.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our granulation plant project is progressing well in Kakinada. We hope to commission this by February of this year. This capacity should be available for the next year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Capacity is 750,000 tonnes. We want to sell 50% of the volume through our own retail outlets."
+     }
+    ],
+    "watch": "The commissioning date has slipped twice. Filling 750,000 tonnes depends on NPK demand recovering after a quarter in which industry NPK consumption fell about 40%."
+   },
+   {
+    "name": "Senegal rock phosphate mine (BMCC) and a proposed Senegal SSP plant",
+    "kind": "acquisition",
+    "what": "The company holds 71.5% of a Senegalese mining company. The mine produced more than 3.5 lakh tonnes of rock phosphate in FY26 and is targeted at 5 lakh tonnes. The rock supplies the new Kakinada acid plant and gives the company bargaining power on bought rock. The company is also evaluating a small single superphosphate (SSP) plant in Senegal, costing about USD 5-6 million, to use reject rock for local and export markets.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Stabilised by FY26. The stake was raised to 71.5% as of May 2026. Q1 FY27 output was 1.1 lakh tonnes.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are planning to increase the volume further by 30%-40% in the current year",
+     "market": null
+    },
+    "numbers_note": "Management illustrated earnings of 'net EBITDA of even $30' per tonne on 0.5 million tonnes, without giving revenue. The SSP plant was stated as USD 5-6 million for 100,000-150,000 tonnes, about ₹42-51 crore at an assumed ₹85 per US$.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Most of the rock is used in-house. The only external-sales idea is an SSP plant of 100,000-150,000 tonnes, which is small next to ₹33,242 crore of trailing sales.",
+    "earnings_effect": "Management says the mine has turned profitable and is value accretive. Overburden amortisation of about ₹30 crore a quarter sits below EBITDA in depreciation.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our rock phosphate project at Senegal has stabilized very well and we have reached the output of more than 3.5 lakh tons last year, and we are planning to increase the volume further by 30%-40% in the current year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Suppose if we have 0.5 million ton of rock phosphate produced there at a net EBITDA of even $30, 0.5 million tons, that's a minimum number we are talking about accruing year after year."
+     }
+    ],
+    "watch": "The company does not disclose the mine's financials separately. The SSP plant is still only under evaluation."
+   },
+   {
+    "name": "NACL Industries acquisition (agrochemicals subsidiary)",
+    "kind": "acquisition",
+    "what": "Coromandel acquired a 53% stake in listed agrochemical maker NACL Industries, consolidated from 8 August 2025, and backed a ₹250 crore rights issue to retire high-cost debt. NACL has spare active-ingredient capacity, so management says Coromandel may not need to invest in that capacity in the medium term. NACL's R&D team is also speeding up Coromandel's fluorination and CDMO work. NACL turned from losses to ₹103 crore EBITDA in FY26 but slumped in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Subsidiary from 8 August 2025; rights issue allotment December 2025",
+    "numbers": {
+     "revenue_cr": 1585,
+     "revenue_period": "FY26 (full year of NACL)",
+     "share_of_sales_pct": null,
+     "growth_pct": 28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Unless we introduce new products, which again will take 2-3 years time, sustaining this margin at this level is the best we can do for NACL.",
+     "market": null
+    },
+    "numbers_note": "Q1 FY27 revenue was ₹383 crore with EBITDA of ₹41 crore (11% margin). Q2 FY27 revenue was ₹374 crore (down 18%) with EBITDA of ₹12 crore. ₹1,585 crore is about 4.8% of the ₹33,242 crore trailing four-quarter sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 revenue of ₹1,585 crore against ₹33,242 crore trailing sales is about 4.8%. Revenue fell 18% in Q2 FY27, and management says growth needs new products that take 2-3 years.",
+    "earnings_effect": "Lower margin than Coromandel's own crop protection business: NACL earned 7-11% EBITDA versus about 16-20% for standalone crop protection. Q2 FY27 EBITDA fell to ₹12 crore on high-cost inventory. About ₹20-21 crore a quarter of intangible amortisation is charged on consolidation.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "NACL has made significant progress with revenue moving up by 28% to register INR 1,585 crores of top line and EBITDA of INR 103 crores against last year’s losses."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the subsidiary NACL, Revenues are at INR374 crores, down 18%, and EBITDA at INR12 crores, significantly lower than corresponding quarter of the last year."
+     }
+    ],
+    "watch": "NACL's portfolio is old generic molecules. Management says a margin step-up needs new registrations and further investment, which take years."
+   },
+   {
+    "name": "Fluorination chemistry launch plant and CDMO / specialty chemicals",
+    "kind": "technology",
+    "what": "The company has a fluoro pilot plant and is building a 'launch plant' at Ankleshwar. Global customers can test samples from it before the company commits to a commercial plant. The aim is agrochemical and pharma intermediates, made both for in-house use and for contract manufacturing (CDMO). The company plans to use hydrofluorosilicic acid, a by-product of its phosphoric acid plants, rather than the fluorspar route. A commercial plant would follow only after customers sign up.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The journey began about a year before November 2026 and was accelerated by the NACL acquisition. The launch plant was being set up as of July-November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we should be able to set up a commercial plant which may involve capex of about INR250 crores-INR300 crores, once we establish the feasibility and viability",
+     "market": null
+    },
+    "numbers_note": "The ₹250-300 crore is planned capex for a future commercial plant, not yet committed. In May 2026 management said significant CDMO revenue may come only 'a year after' FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is stated. The only figure is a possible ₹250-300 crore commercial plant, conditional on customer sign-ups.",
+    "earnings_effect": "Not stated. Currently in an investment and sampling phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also planning to establish Fluoro launch plant at Ankleshwar, as we strongly believe fluorination chemistry is going to be the next major intervention in agrochemicals value chain."
+     },
+     {
+      "doc": "T1",
+      "quote": "Once we have a visibility on the product getting cleared with key players, we should be able to set up a commercial plant which may involve capex of about INR250 crores-INR300 crores, once we establish the feasibility and viability."
+     }
+    ],
+    "watch": "No customer has signed up yet. An analyst noted heavy Chinese fluorine capacity and struggles at larger Indian peers."
+   },
+   {
+    "name": "Mancozeb technical capacity expansion (Dahej and Sarigam)",
+    "kind": "capacity",
+    "what": "The company added 10,000 tonnes of Mancozeb capacity at Dahej and is adding about 20,000 tonnes more at Sarigam to meet export demand, mainly from Latin America. This drove standalone crop protection to record results: Q1 FY27 revenue of ₹870 crore (up 20%), EBIT up 44%, and 22% revenue growth in Q2. Exports were about 45% of crop protection revenue, and crop protection exports grew 44% in H1 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Dahej expansion during FY26. Sarigam expansion was due mid-2026, then by end-November 2026.",
+    "numbers": {
+     "revenue_cr": 3054,
+     "revenue_period": "FY26 standalone crop protection (whole segment, not only the new capacity)",
+     "share_of_sales_pct": null,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "payback in a shorter timeframe of less than two years",
+     "market": null
+    },
+    "numbers_note": "Revenue and growth are for the whole standalone crop protection segment (FY26 revenue of ₹3,054 crore, up 15%). FY26 split: exports ₹1,450 crore, domestic B2B ₹700 crore, formulations ₹900 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The whole standalone crop protection segment is about 9-10% of sales (₹3,054 crore against ₹31,827 crore in FY26). No revenue is stated for the added Mancozeb capacity itself.",
+    "earnings_effect": "Higher margin than fertilisers: standalone crop protection earned about 19% EBITDA in FY26 and 16-17% PBIT in Q2/H1 FY27. Management expects payback of under two years.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We expanded our capacity by 10,000 tons of Mancozeb."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are expanding the capacity of one of our key molecules - that will come on stream by this month end."
+     }
+    ],
+    "watch": "Growth rests heavily on one molecule and on Latin American demand. Q2 margins slipped on carryover inventory and weaker global agrochemical prices."
+   },
+   {
+    "name": "Nano DAP",
+    "kind": "product",
+    "what": "Coromandel sells liquid nano-fertiliser (Nano DAP) and leads that segment with roughly 50-60% market share. Volumes grew 60% in FY26, and exports began in 2026 while registrations are pursued in Latin America, the Middle East and South Asia. Bans in UP and Maharashtra on fertiliser companies selling non-subsidy products held back growth in 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Already selling by FY25. Exports started in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "nearly 60% of market share in Nano DAP (Q1 FY27)"
+    },
+    "numbers_note": "FY26 volume was stated as both 42 lakh and 45 lakh bottles in the same call. The 60% growth is FY26 volume growth; Q1 FY27 volume grew 2%. No revenue is disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management states that Nano 'won't make a big impact on the top line' given the size of the commodity fertiliser business.",
+    "earnings_effect": "Management says EBITDA margins are very healthy.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of revenue, it won't make a big impact on the top line because of the sizable commodity-based fertiliser business. But in terms of EBITDA margins, they are very healthy."
+     },
+     {
+      "doc": "T3",
+      "quote": "Overall volumes expanded by 60%. Company marketed close to 42 lakh Nano Bottles by demonstrating product efficacy through extensive field trials, scientific studies and farmer outreach programs."
+     }
+    ],
+    "watch": "The state bans in UP and Maharashtra remain unresolved, and adoption is slow while urea and DAP stay heavily subsidised."
+   },
+   {
+    "name": "Specialty nutrients, with a captive technical MAP plant",
+    "kind": "business_line",
+    "what": "Water-soluble fertilisers, micronutrients and similar specialty nutrients are growing 20-30% a year. Stress conditions in 2026 increased their use. The company is building a technical MAP plant at Kakinada (or Vizag, per the Q3 FY26 call) to cut dependence on Chinese raw materials, plus seaweed and other granulation lines. Management describes the specialty and bio businesses as comparable in scale to individual listed companies but does not disclose figures.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing. The MAP plant project started in FY26, and management expects it 'after 1 year or so' from July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we have been continuously growing the top line of Specialty Nutrient business by 25%-30% with EBITDA margin of 20%",
+     "market": null
+    },
+    "numbers_note": "Stated growth is 25-30% revenue (July 2026) and 20-25% volume (November 2026). No revenue figure is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it does not put out a separate number for specialties, so the business cannot be sized against total sales.",
+    "earnings_effect": "Higher margin than the fertiliser business: management cites about 20% EBITDA margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have been continuously growing the top line of Specialty Nutrient business by 25%-30% with EBITDA margin of 20%"
+     },
+     {
+      "doc": "T1",
+      "quote": "We are trying to reduce the Chinese dependence, and we are putting up our own MAP plant, which will feed into our own WSF manufacturing."
+     }
+    ],
+    "watch": "There is no disclosure of size. Competition from global players is intense, and the business depends on imported raw materials until the MAP plant runs."
+   },
+   {
+    "name": "Biologicals and organic fertilisers, sold through a new direct channel",
+    "kind": "business_line",
+    "what": "The company sells neem-based biopesticides, microbials, biostimulants and organic fertilisers made from press mud and municipal waste. Over the last two quarters it has sold bio products through its own direct sales team rather than the crop protection channel. Its bio division now makes the retail chain's white-label products in-house, and it has built fermentation and microbial capability.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Fermentation and microbial capability built in FY26. The direct sales channel has run for the two quarters before November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our aim is to see how best we can scale up in the non-subsidy segment and be a significant player.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given, and management says the share of bioproducts is currently relatively small.",
+    "earnings_effect": "Management says EBITDA margins are 'completely different', meaning higher than the core business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In fact, last two quarters, we have been driving these bio verticals through the direct sales, rather than piggyback on the current crop protection channel."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, the share of bioproducts is relatively less."
+     }
+    ],
+    "watch": "Part of the 2026 demand came from farmers switching away from expensive NPKs. Management says scaling is slow because the products are applied in low doses and need concept selling."
+   },
+   {
+    "name": "Proprietary white-label brands in the retail chain",
+    "kind": "product",
+    "what": "The retail chain of about 1,300 stores, targeted at 2,000 within two years, is adding its own white-label products. These are now sourced from the company's bio division. Retail revenue grew 85% in Q1 FY27, and 76% of stores were profitable.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Scaling during FY27",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "expected annual sales of some white-label brands in FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to cross INR100 crores in annual sales this year",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore is a threshold some brands are expected to cross, not reported revenue. Total retail revenue is not disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹100 crore against ₹33,242 crore trailing sales is about 0.3%.",
+    "earnings_effect": "Not stated in figures. Management says retail operated profitably and that in-house sourcing captures the full value chain.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Some of our retail white label brands are scaling up well and expected to cross INR100 crores in annual sales this year."
+     }
+    ],
+    "watch": "Retail revenue and profit are not disclosed separately, so the contribution cannot be checked."
+   },
+   {
+    "name": "Dhaksha drones (defence and agri drones)",
+    "kind": "business_line",
+    "what": "The drone subsidiary Dhaksha has a large defence order awaiting execution and opened a new manufacturing facility at Kancheepuram in August 2026. It also supplies agri-spraying drones, attached to Coromandel's retail stores, with a fleet target of 500 drones. The company took an impairment on the investment in Q4 FY26 because of long lead times in order execution.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Subsidiary at a 'nascent phase' in FY26. Impairment taken in Q4 FY26. Facility opened August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Next quarter definitely I should be able to give you good news in the defence order.",
+     "market": "This sector is growing at the annual CAGR of 25%, and not many established players are there."
+    },
+    "numbers_note": "The defence order value is not stated. Q4 FY26 included a ₹71 crore impairment loss on investments, related to the drones business.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management calls Dhaksha's financials 'too insignificant' to disclose and gives no order value or revenue target.",
+    "earnings_effect": "Loss-making or investment phase: management describes the EBITDA drag as 'not very significant', and FY26 carried an impairment.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As you know, we have got a large order which is pending for execution and we have fixed all the technical-related gaps and we are awaiting for the execution of orders."
+     },
+     {
+      "doc": "F030",
+      "quote": "Dhaksha Unmanned Systems inaugurates new manufacturing facility in Kancheepuram, strengthens indigenous drone capabilities"
+     }
+    ],
+    "watch": "The defence order has been 'pending' for several quarters, and its value has never been disclosed."
+   },
+   {
+    "name": "Stuccoedge phospho-gypsum products JV",
+    "kind": "partnership",
+    "what": "A 60:40 joint venture between the company's subsidiary Coromandel Chemicals and Sakarni Plaster. It will make and sell products such as plaster from phospho-gypsum, a by-product of phosphoric acid production. Management said a diversified gypsum product portfolio should come within about 15 months of February 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Shares were issued to the JV partners by January 2026, and the project had commenced by February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In the next 15 months, we should be able to get diversified product portfolio from gypsum.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says gypsum does not play a significant role in the economics of the acid project and does not disclose figures.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "both Joint Venture partners in Stuccoedge India Private Limited (SIPL) have been issued 6,00,000 Shares (60% shareholding for CCL) and 4,00,000 shares (40% shareholding for Sakarni Chemical India Private Limited, SPV of Sakarni)."
+     }
+    ],
+    "watch": "There are no revenue or capex figures, and the product launch is still ahead."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Large defence drone order won by the subsidiary Dhaksha, still awaiting execution",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "As you know, we have got a large order which is pending for execution and we have fixed all the technical-related gaps and we are awaiting for the execution of orders."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-31",
+    "kind": "acquisition",
+    "with": "NACL Industries Limited",
+    "what": "Completion of a 53% stake and subscription to NACL's ₹250 crore rights issue",
+    "opens": "Spare active-ingredient capacity, R&D talent for fluorination and CDMO work, and a larger agrochemical portfolio",
+    "value_cr": 250,
+    "doc": "T3",
+    "quote": "We have completed the acquisition of 53% stake in NACL and also followed on with the rights issue of INR 250 crores to reduce the high-cost debt."
+   },
+   {
+    "date": "2026-01-24",
+    "kind": "joint_venture",
+    "with": "Sakarni Plaster (India) Private Limited, through its SPV",
+    "what": "60:40 JV, Stuccoedge India, to make and sell phospho-gypsum based products",
+    "opens": "A use for gypsum by-product in building-material type products",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "both Joint Venture partners in Stuccoedge India Private Limited (SIPL) have been issued 6,00,000 Shares (60% shareholding for CCL) and 4,00,000 shares (40% shareholding for Sakarni Chemical India Private Limited, SPV of Sakarni)."
+   },
+   {
+    "date": "2025-11-14",
+    "kind": "mou",
+    "with": "Andhra Pradesh Economic Development Board",
+    "what": "Non-binding MoU for proposed investments in Andhra Pradesh",
+    "opens": "A framework for future projects in Andhra Pradesh, where the company is seeking more land",
+    "value_cr": 2000,
+    "doc": "F001",
+    "quote": "This MoU outlines a proposed investment of up to Rs 2,000 Crores (Rupees Two thousand crores only) subject to necessary approvals"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Senegalese rock phosphate mining company (BMCC)",
+    "what": "Stake raised to 71.5%",
+    "opens": "Captive rock phosphate for the Kakinada acid plant and a possible SSP plant in Senegal",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The company also has enhanced its stake in Senegalese entity and currently holding 71.5% in the mining company."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Green ammonia suppliers under a government initiative (not named)",
+    "what": "Offtake agreement covering up to 20% of the company's ammonia needs",
+    "opens": "Lower-carbon ammonia supply",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Happy to share, Coromandel has also taken a lead in this government initiative and agreed for the coverage of upto 20% of its total Ammonia requirement."
+   },
+   {
+    "date": "2026-06-09",
+    "kind": "mou",
+    "with": "Samunnati Agri Value Chain",
+    "what": "MoU to aid farmer producer organisations, as reported in a news item the exchange asked the company to clarify",
+    "opens": "Reach to farmer producer organisations",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "The Exchange has sought clarification from Coromandel International Limited with respect to recent news item captioned Coromandel International, Samunnati Agri Value Chain ink MoU to aid FPOs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The government raised NBS subsidy rates for Rabi 2026-27 and gave special support for the spike in sulphur and sulphuric acid prices. Management expects this to restore NPK viability and allow lower NPK retail prices (MRPs).",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Happy to note that government yesterday announced the NBS rate for Rabi '26-'27 season. This is a very timely and positive intervention, particularly given the fact that there has been significant volatility in international fertilizer and raw material markets."
+   },
+   {
+    "condition": "The Middle East crisis pushed up sulphur, ammonia and phosphoric acid costs (phosphoric acid at USD 1,700), and subsidies did not fully compensate. Management says prices are now moderating.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The decrease in EBITDA is mainly due to higher input prices on account of ongoing Middle East crisis and not commensurate with some of the revisions in the NBS rates and the MRP."
+   },
+   {
+    "condition": "Deficit rainfall and DAP's capped price of ₹1,350 a bag, against about ₹2,100 for 20:20 NPK, pushed farmers from NPK to DAP. Industry NPK consumption fell about 40% in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "All these factors resulted in sharp industry-wide decline in fertilizer volume, with production and consumption of NPKs has fallen considerably by 40% during this quarter."
+   },
+   {
+    "condition": "UP, Bihar and Maharashtra restrict fertiliser companies from selling non-subsidy fertilisers, which hurts Nano and other non-subsidy products.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With respect to non-subsidy businesses, restriction has been imposed by certain states on the sale of non-subsidy fertilizers by fertilizer marketers."
+   },
+   {
+    "condition": "A pilot QR-code based Framework for Fertilizer Sale caps farmer purchases. It applies to NPKs too and raises practical problems for farmers.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The initial implementation has also highlighted certain practical challenges, including longer purchase process for farmers, access to digital infrastructure, and accommodating farmer choice and brand preferences."
+   }
+  ],
+  "summary": "Most of what is new at Coromandel extends its fertiliser core. The largest pieces are the ₹1,100 crore Kakinada phosphoric and sulphuric acid plants, commissioned in March 2026, and the captive Senegal rock mine (71.5% owned). Management expects these to lift fertiliser EBITDA from about ₹5,000-5,500 to ₹6,500 per tonne, but sulphur prices kept that from showing in H1 FY27. A 750,000-tonne granulation plant is due in February 2027 after two delays; it adds volume equal to about 17% of FY26 DAP/NPK sales, but may partly replace imports. The NACL acquisition (₹1,585 crore FY26 revenue, about 5% of sales) is already significant, but its margins are thin and it slumped in Q2 FY27. Genuinely new-to-company bets are fluorination chemistry for CDMO and specialty chemicals (a launch plant now, a possible ₹250-300 crore commercial plant later) and Dhaksha's defence drones (a large but undisclosed order still unexecuted). Higher-margin specialty nutrients, biologicals and Nano DAP are growing but undisclosed or small in revenue. The latest call (T1) is more cautious than earlier calls: it reports an 18% fall in Q2 EBITDA and puts its hopes on the new Rabi NBS rates and sulphur subsidy to restore margins and volumes in H2 FY27.",
+  "nothing_new_because": null
+ }
+}

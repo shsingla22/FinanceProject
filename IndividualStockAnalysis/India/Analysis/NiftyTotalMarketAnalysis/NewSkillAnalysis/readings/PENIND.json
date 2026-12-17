@@ -1,0 +1,730 @@
+{
+ "symbol": "PENIND",
+ "stamp": "c0b64f5ab609f61c4b0c39605ee5e9c1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:43:14",
+ "usage": {
+  "input": 128534,
+  "output": 15156,
+  "seconds": 120
+ },
+ "cost_usd": 0.817256,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3754.0,
+   "sales_prev_ttm_cr": 3499.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1016.0,
+   "sales_growth_latest_quarter": 0.12017640573318622,
+   "opm_pct": 10.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 1095
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867847",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745211",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106646970",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538869",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441306",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-02-16",
+    "title": "Investor presentation",
+    "doc_id": "106536351",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2025-11-10",
+    "title": "Investor presentation",
+    "doc_id": "106434251",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Intimation of conversion of Statutory Auditor s Firm to an LLP'.",
+    "doc_id": "106504805",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Pennar Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535953",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Press Release\".",
+    "doc_id": "106535970",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106536348",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 10, 2026.",
+    "doc_id": "106587087",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Resignation — Resignation of Mr P V Rao as Non- Executive Director of the company w.e.f. April 11, 2026.",
+    "doc_id": "106587088",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — 'Evoting, Cut-off Date for EGM'.",
+    "doc_id": "106590200",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591734",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Pennar Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642344",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release\".",
+    "doc_id": "106642367",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106642685",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106642931",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662394",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106667240",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106696675",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Pennar Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106740318",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release\".",
+    "doc_id": "106740328",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106740972",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106765854",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'E-voting and Cut-Off Date for the AGM'.",
+    "doc_id": "106765860",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106765864",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — the receipt of Trading Approval from National Stock Exchange of India Limited and BSE Limited",
+    "doc_id": "106798910",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Intimation regarding change in Corporate Office address of Registrar and Share Transfer Agent'.",
+    "doc_id": "106844196",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Pennar Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859793",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Q2 - FY2027 - Press Release\".",
+    "doc_id": "106859811",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Pennar Industries is a Hyderabad-based engineering and steel-fabrication group with two reported segments. The first is Diversified Engineering: cold-rolled steel strips and sections, precision tubes, railway wagon and coach parts, automotive body-in-white (BIW) sheet-metal parts, boilers and process equipment, and hydraulic cylinders. The second is Custom Designed Building Solutions: pre-engineered buildings (PEB) in India, metal buildings and structural steel in the US through Ascent Buildings and Ascent Structural (ex-Telco), and structural engineering/BIM services. In FY25 the split was 52% Diversified Engineering and 48% Custom Designed Building Solutions, and international revenue was 24%. In Q1 FY27, Custom Designed Building Solutions revenue rose to ₹507 crore from ₹411 crore, while Diversified Engineering fell to ₹385 crore from ₹450 crore. Management says the deprioritised legacy units (steel strips, tubes, railways, aerospace machining) make up about 25% of revenue and are shrinking.",
+  "new": [
+   {
+    "name": "US PEB and metal buildings (Ascent) scaling to a USD 100 million+ backlog",
+    "kind": "geography",
+    "what": "Pennar entered the US metal-buildings market by acquiring Ascent Buildings in 2020. It runs plants in Tennessee and Alabama and serves mainly data-centre, warehouse and industrial customers in the South and Midwest. Management now calls the US a USD 120 million P&L. The combined US order backlog has crossed USD 100 million, up from about USD 62-63 million in February-May 2026. This is the company's fastest-growing large business, and management says its market share is under 3% of a US market above USD 10 billion.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Ascent Buildings acquired in 2020; backlog crossed USD 100 million by August 2026",
+    "numbers": {
+     "revenue_cr": 1020,
+     "revenue_period": "current annual run-rate (USD 120 million P&L, per Q1 FY27 call)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 850,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "strong double-digit growth in our U.S. businesses; 'just PV U.S. will beat that 25% also'",
+     "market": "The overall U.S. market size is in excess of $10 billion; Pennar's share 'would be sub 3%'"
+    },
+    "numbers_note": "The rupee figures convert USD 120 million and USD 100 million at the default ₹85 per US$. The documents give no rupee figure for US revenue. The USD 120 million P&L may include the Telco/Ascent Structural business and other US revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "USD 120 million is about ₹1,020 crore, or roughly 27% of trailing sales of ₹3,754 crore. Management targets growth of 25% or more on a backlog of about ₹850 crore, so the share is likely to stay above 25%.",
+    "earnings_effect": "Management calls the US a higher-margin business and says group margins rise as it grows. Profitability is 'taking time to fully materialize': US employee costs rose 37% in Q1 FY27, and Telco-related term loans lifted finance cost to 4.18% of revenue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have crossed a USD100 million in order backlog for Ascent, which is our US sub."
+     },
+     {
+      "doc": "T2",
+      "quote": "The U.S. too, even though it's a USD120 million P&L right now is a seat."
+     },
+     {
+      "doc": "T3",
+      "quote": "In the US, it's dominated by data centers and industrials. That's what's growing right now."
+     }
+    ],
+    "watch": "US profitability lags revenue because of heavy hiring and acquisition debt, and the promised operating leverage has not yet shown in the numbers."
+   },
+   {
+    "name": "Telco Enterprises asset acquisition (Ascent Structural, US structural steel)",
+    "kind": "acquisition",
+    "what": "In late September or early October 2025, Pennar bought the structural-steel assets of Telco Enterprises in the US for about USD 14 million, and renamed the business Ascent Structural. It adds a structural-steel business alongside the existing metal-buildings business. Order-book transfer and systems took longer than planned, so meaningful revenue began only in Q4 FY26. Management says order booking runs at about USD 2 million a month and annual revenue will be 'substantially over INR100 crores'.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquisition completed late September/early October 2025; revenue contribution from Q4 FY26",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "annual, stated as 'over Rs. 100 crores per annum' (a floor, not a forecast)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 85,
+     "order_value_cr": null,
+     "capex_cr": 119,
+     "target": "Conservatively, you can take over Rs. 100 crores per annum from Telco",
+     "market": "the addressable market for structural steel and metal buildings in the U.S. is close to about $80 billion or $85 billion"
+    },
+    "numbers_note": "The ₹119 crore converts the USD 14 million enterprise value at ₹85 per US$; the Q2 FY26 call separately mentions total capital of about ₹200 crore. The ₹85 crore order book is USD 10 million as of February 2026 at ₹85. Monthly order booking is stated in the call as USD 2 million, or ₹18-20 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Stated revenue of over ₹100 crore a year is about 2.7% of ₹3,754 crore. Order booking of ₹18-20 crore a month annualises to roughly ₹216-240 crore, which would be about 6%. On stated figures it sits at the low-to-mid single digits.",
+    "earnings_effect": "Acquisition costs depressed margins in Q1-Q2 FY26. The acquisition added term-loan interest and depreciation, and drove much of the rise in US employee cost. Management says these costs normalise as scale builds.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Conservatively, you can take over Rs. 100 crores per annum from Telco, just from Telco."
+     },
+     {
+      "doc": "T4",
+      "quote": "I mean, we can't give revenue guidance, but we can definitely tell you that from an order booking point of view, we are doing about $2 million, about INR18 crores - INR20 crores per month."
+     },
+     {
+      "doc": "T2",
+      "quote": "Term loan costs are primarily attributable to Telco acquisition cost, which has already begun contributing to the revenue growth."
+     }
+    ],
+    "watch": "The integration ran slower than planned, and the acquisition raised debt; the debt-to-equity target of 0.7-0.8 is still to be met."
+   },
+   {
+    "name": "Body-in-White Hyundai plant and new automotive OEM programmes",
+    "kind": "capacity",
+    "what": "Pennar makes BIW sheet-metal parts for vehicle makers. It won significant new orders from Hyundai, VinFast, Ashok Leyland and Stellantis, and built a dedicated plant for Hyundai. The plant was being commissioned in August 2026, with three programmes in place. Management says this will double the size of the BIW business within a few months, but it does not disclose BIW revenue.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders announced November 2025; Hyundai plant commissioned around August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "It's expected to double in revenue size in the next few months, once Hyundai comes in.",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore is total FY27 capex ('close to INR100 crores'), most of which management says is the Hyundai plant. The documents give no BIW revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the Hyundai plant will double BIW revenue, but BIW revenue is never disclosed, so the size cannot be set against ₹3,754 crore of sales.",
+    "earnings_effect": "Management names BIW among the higher-margin prioritised businesses whose growth lifts group margins; no specific margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Let's take, for example, our BIW business. It's expected to double in revenue size in the next few months, once Hyundai comes in."
+     },
+     {
+      "doc": "T3",
+      "quote": "Most of it is Hyundai, the completion of our BIW Hyundai plant."
+     },
+     {
+      "doc": "T5",
+      "quote": "For our Body in white division, we secured significant new orders from Hyundai, TIVOLT, Ashok Leland and Stellantis."
+     }
+    ],
+    "watch": "BIW revenue is undisclosed, so the promised doubling cannot yet be checked against reported numbers."
+   },
+   {
+    "name": "Boilers moving into industrial power boilers, larger units and the pharma sector",
+    "kind": "customer_class",
+    "what": "The boilers and process-equipment unit secured its first industrial power boiler, which management calls a pre-qualification reference that widens its addressable market. It also won its first orders from the pharmaceutical sector, which it calls a new industry vertical. It secured its largest units so far (100 tph AFBC and 80 tph waste-heat-recovery boilers) and export orders from Australia and Sri Lanka. The backlog has reached a record of about ₹150 crore.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Larger boiler orders by May 2026; first power boiler and pharma orders in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 150.75,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹150.75 crore backlog is as stated in the Q1 FY27 call. Management said in February 2026 that the boiler backlog is executed over about six months on a blended basis.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The backlog of about ₹150 crore is about 4% of trailing sales of ₹3,754 crore. No revenue figure or target is given for the unit.",
+    "earnings_effect": "The CFO says boiler margins have 'slightly increased'; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And our first orders in the pharmaceutical sector, which is a new industry vertical for us."
+     },
+     {
+      "doc": "T2",
+      "quote": "Boilers again highest ever order backlog in over INR150.75 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "we have secured our highest capacity 100 ton per hour AFBC and 80 ton per hour WHR boilers."
+     }
+    ],
+    "watch": "These are first references in power and pharma boilers; repeat orders and execution of larger units are not yet shown."
+   },
+   {
+    "name": "Engineering services (structural engineering and BIM) for US and European clients",
+    "kind": "business_line",
+    "what": "Pennar sells structural engineering and building information modelling services, billed per project, to customers in the US and Europe. It is an older but small business of about ₹70 crore a year. It grew about 26% in Q1 FY27, runs three shifts, and has begun using AI-assisted design and detailing.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Long-standing (via Pennar Global Inc. since 2008); growth accelerating in FY26-FY27",
+    "numbers": {
+     "revenue_cr": 70,
+     "revenue_period": "per year",
+     "share_of_sales_pct": null,
+     "growth_pct": 26,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "at least INR100 crores should be something that we should absolutely achieve",
+     "market": null
+    },
+    "numbers_note": "The 26% growth is for the latest quarter (Q1 FY27) as stated on the call.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹70 crore is about 1.9% of ₹3,754 crore of sales. The stated target of at least ₹100 crore would be about 2.7%.",
+    "earnings_effect": "Management calls it a high-margin business. The revenue is booked in sales while the cost sits in employee expenses, which lifts reported gross margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "But from a revenue standpoint, I can tell you that it's about INR70 crores per year."
+     },
+     {
+      "doc": "T2",
+      "quote": "And I think in the last quarter, it grew by about 26% of that revenue stream."
+     }
+    ],
+    "watch": "Customer automation and AI could cut billable work; management says it has not done so yet."
+   },
+   {
+    "name": "Raebareli PEB plant (North India) and PEB India data-centre orders",
+    "kind": "capacity",
+    "what": "Pennar commissioned a PEB plant at Raebareli, Uttar Pradesh, in 2024 to serve North India. The plant has a capacity of 2,600 MT a month. Its utilisation was about 60% in February 2026, held back by labour shortages that management says are now resolved. The PEB India order book reached a record ₹1,008 crore, including several large data-centre orders.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioned 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1008,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 80% is certainly achievable for this financial year (PEB India capacity utilization)",
+     "market": null
+    },
+    "numbers_note": "The ₹1,008 crore order book covers all of PEB India, not just Raebareli.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "PEB India revenue is not disclosed separately from US PEB, so Raebareli's contribution to sales cannot be sized.",
+    "earnings_effect": "Execution problems and a steel-cost lag cut PEB margins by about 200 basis points in Q1 FY27. Management expects recovery from Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "New PEB plant at Raebareli is operational, boosting capacity and future revenue potential"
+     },
+     {
+      "doc": "T4",
+      "quote": "As of right now, we are at about 60% capacity utilization."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have several large data center orders also that are coming in, in the next few years."
+     }
+    ],
+    "watch": "PEB India has repeatedly missed promised recoveries because of labour and execution issues."
+   },
+   {
+    "name": "Hydraulics push into Europe",
+    "kind": "geography",
+    "what": "The hydraulics unit is about ₹100 crore a year and depends heavily on US customers. It was hit by US tariffs, and management says it is expanding into Europe, especially Germany, and into the domestic market. Management describes itself as in wait-and-watch mode on hydraulics.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stated from November 2025",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "per year (whole hydraulics unit)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 30,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The figures are for the whole hydraulics unit; no European revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The whole unit is about ₹100 crore, or 2.7% of sales. The documents give no figure for the European part.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "However, we are proactively expanding our presence in domestic and European markets, especially in Germany."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are in wait-and-watch mode on the Hydraulics."
+     }
+    ],
+    "watch": "Europe is still exploratory, and US tariff uncertainty continues to weigh on bookings."
+   },
+   {
+    "name": "ZAP91 Solar joint venture with Zetwerk",
+    "kind": "partnership",
+    "what": "Pennar moved its former solar module-mounting business into a joint venture with Zetwerk called ZAP91 Solar India, in which Pennar holds about 45%. The JV is building a 2 GW plant that management says has about ₹4,000 crore of revenue potential. Pennar added a small extra equity investment in May 2026. The JV is not consolidated, so its sales will not appear in Pennar's revenue.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JV formed 2025; plant 'about to be commissioned' as of May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5,
+     "target": null,
+     "market": "the capacity being set up is 2 gigawatts, which has a top line revenue potential of about INR4,000 crores"
+    },
+    "numbers_note": "The ₹5 crore is the additional equity investment mentioned on the Q4 FY26 call. The ₹4,000 crore is the JV's revenue potential, not Pennar's revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The JV is a minority holding and is not consolidated, so it adds nothing to reported sales. Its effect comes only through Pennar's share of JV profit or loss, which was ₹(0.20) crore in 9M FY26.",
+    "earnings_effect": "Pennar books its share of JV profit or loss, which has been small and negative so far.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Considering the capacity being set up is 2 gigawatts, which has a top line revenue potential of about INR4,000 crores, and Penner holds 45%, I believe, in that."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we don't consolidate that because we are a minority shareholder in that business unit."
+     }
+    ],
+    "watch": "Management will not share the JV's revenue, and 'When will they achieve, what all of that are things that we need to have a discussion at a later point.'"
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-12",
+    "what": "Orders received across verticals (steel, tubes, ICD, railway, boilers, PEB India, PEB USA) in the preceding three months",
+    "customer": null,
+    "value_cr": 944,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "Pennar Industries has received orders worth INR 944 Crore across its various business verticals in the last three months, under its normal course of business."
+   },
+   {
+    "date": "2026-05-26",
+    "what": "Orders received across business verticals in Q4 FY26",
+    "customer": null,
+    "value_cr": 902.26,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "Pennar Industries has received orders worth INR 902.26 crore"
+   },
+   {
+    "date": "2026-02-16",
+    "what": "Major orders received across the company in Q3 FY26",
+    "customer": null,
+    "value_cr": 780,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So the order books are different, and this quarter orders that we have received is INR780 crores."
+   },
+   {
+    "date": "2026-02-16",
+    "what": "PEB India order booking in January 2026 alone",
+    "customer": null,
+    "value_cr": 200,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So in the month of January, for example, we had well over INR200 crores in order booking in PEB itself, in PEB India itself."
+   },
+   {
+    "date": "2026-08-13",
+    "what": "Several large data-centre PEB orders in India, to be executed over coming years",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have several large data center orders also that are coming in, in the next few years."
+   },
+   {
+    "date": "2026-05-27",
+    "what": "Largest-ever boilers: 100 tph AFBC and 80 tph waste-heat-recovery",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "we have secured our highest capacity 100 ton per hour AFBC and 80 ton per hour WHR boilers."
+   },
+   {
+    "date": "2026-08-13",
+    "what": "First boiler orders from the pharmaceutical sector",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "And our first orders in the pharmaceutical sector, which is a new industry vertical for us."
+   },
+   {
+    "date": "2026-02-16",
+    "what": "Boiler export orders",
+    "customer": "Customers in Australia and Sri Lanka, Saipem, Browns industry",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We received a lot of strong export orders from Australia and Sri Lanka, Saipem, and Browns industry."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1008,
+   "as_of": "2026-08-13 (Q1 FY27 call)",
+   "doc": "T2",
+   "quote": "So we don't combine everything. PEB India is at INR1,008 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2025-10",
+    "kind": "acquisition",
+    "with": "Telco Enterprises (US), assets now Ascent Structural",
+    "what": "Asset purchase of a US structural-steel fabricator",
+    "opens": "A US structural-steel business alongside metal buildings, with revenue of over ₹100 crore a year",
+    "value_cr": 119,
+    "doc": "P1",
+    "quote": "Telco Enterprises structural assets acquired at USD 14 Mn during the quarter, for the growth of structural business"
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "joint_venture",
+    "with": "Zetwerk (ZAP91 Solar India Private Limited)",
+    "what": "Additional equity investment in the solar module JV, in which Pennar holds about 45%",
+    "opens": "A minority stake in a 2 GW solar manufacturing plant, which monetises Pennar's former solar business",
+    "value_cr": 5,
+    "doc": "F011",
+    "quote": "making of investment in ZAP91 Solar India Private Limited, a joint venture company"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steel price increases were passed on to customers with a one-to-two-month lag, cutting PEB EBIT margin by about 200 basis points in Q1 FY27",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So a lot of them are in now, so our operating margins, our contribution, and our backlog, both in India and the U.S., are back up, but there was a period of time about a month or 2 where it didn't get passed through."
+   },
+   {
+    "condition": "Data-centre and industrial demand driving US metal-building orders",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "In the US, it's dominated by data centers and industrials. That's what's growing right now."
+   },
+   {
+    "condition": "Skilled labour shortages in India and the US, which raise costs and force automation",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Across all of our plants right now, yes, labor is harder to come, harder to get"
+   },
+   {
+    "condition": "US tariff uncertainty depressing hydraulics bookings",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "We are in wait-and-watch mode on the Hydraulics."
+   },
+   {
+    "condition": "Energy-cost inflation linked to the Iran war",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "I would absolutely reiterate that I think the Iran war as such is a energy inflation thing. So our costs have gone up a little bit."
+   }
+  ],
+  "summary": "The latest call document (T1) is only a cover letter, so the most recent management commentary is the Q1 FY27 call (T2). The biggest growth engine is the US building business (Ascent plus the Telco/Ascent Structural acquisition). Management calls it a USD 120 million P&L, about ₹1,020 crore or 27% of trailing sales, with a backlog above USD 100 million; it is already significant rather than new. The Telco assets bought for about USD 14 million in late 2025 add over ₹100 crore a year, about 3% of sales. Smaller extensions are a new Hyundai BIW plant that management says will double BIW revenue (amount undisclosed), first boiler orders in pharma and industrial power, ₹70 crore of engineering services growing about 26%, and a hydraulics push into Europe. The Zetwerk solar JV (45%, 2 GW, ₹4,000 crore revenue potential) is not consolidated and will not add to sales. Management targets 20% PAT growth and a 7% PBT margin within three years as higher-margin units displace the roughly 25% legacy share. However, US hiring, acquisition interest, PEB India execution problems and steel-cost lags have so far kept PAT margin near 4%. Past margin targets have slipped, and segment-level profit is still not disclosed, so the earnings uplift remains unproven.",
+  "nothing_new_because": null
+ }
+}

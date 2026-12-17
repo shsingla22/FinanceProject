@@ -1,0 +1,800 @@
+{
+ "symbol": "ROSSARI",
+ "stamp": "a31b2356cf1b296b66ab8caac1b5f055",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:42:53",
+ "usage": {
+  "input": 104985,
+  "output": 14357,
+  "seconds": 110
+ },
+ "cost_usd": 0.7070799999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2662.0,
+   "sales_prev_ttm_cr": 2223.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 698.0,
+   "sales_growth_latest_quarter": 0.19112627986348119,
+   "opm_pct": 12.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1097
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825394",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106710473",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608610",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506750",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-19",
+    "title": "Investor presentation",
+    "doc_id": "106821451",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-19",
+    "title": "Investor presentation",
+    "doc_id": "106702870",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), 2015",
+    "doc_id": "106453393",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Outcome of Board Meeting — The Board of Directors have inter alia approved Incorporation of wholly owned subsidiary in Republic of Singapore and other matters.",
+    "doc_id": "106471225",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Incorporation of Rossari (Singapore) Pte. Ltd., in Republic of Singapore, wholly owned subsidiary of Rossari Biotech Limited.",
+    "doc_id": "106471431",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 17, 2026.",
+    "doc_id": "106499945",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — Intimation under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106499960",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-18",
+    "title": "Press Release — Rossari Biotech Limited informed the Exchange regarding Press Release dated January 17, 2026 titled \"Rossari Biotech announces Q3 FY 26 results\"",
+    "doc_id": "106500281",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations And Disclosure Requirements), 2015",
+    "doc_id": "106506756",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Receipt of award in relation to arbitration proceedings in connection with Unitop ChemicalsPrivate Limited.",
+    "doc_id": "106511768",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106539418",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106566240",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Capacity addition — Update on Capacity Addition at the Subsidiary.",
+    "doc_id": "106576279",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulation 2015.",
+    "doc_id": "106579468",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106598674",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 27, 2026.",
+    "doc_id": "106601297",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Appointment of Mr. Udeypaul Singh Gill (DIN:00004340), as an Additional Director designated as Non-Executive, Independent Director of the Company",
+    "doc_id": "106601439",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106601453",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — Rossari Biotech Limited informed the Exchange regarding Press Release dated April 27, 2026 titled \" Rossari Biotech announces Q4 FY 26 results\".",
+    "doc_id": "106602450",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Cessation — Intimation of completion of tenure of Ms. Aparna Sharma (DIN:07132341) as an Independent Director of the Company from the close of business hours of April 28, 2026.",
+    "doc_id": "106603249",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Agreements — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulation 2015.",
+    "doc_id": "106634812",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 27, 2026.",
+    "doc_id": "106644362",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Re-appointment of Ms. Esha Padmanabhan Achan (DIN:10350369), as a Non- Executive Independent Director of the company.",
+    "doc_id": "106644391",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106655425",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — The Annual General Meeting of the Company is scheduled to be held on Monday, July 20, 2026.",
+    "doc_id": "106666806",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Commencement of commercial production/operations — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106677625",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26.'",
+    "doc_id": "106678098",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — Intimation regarding dispatch of letters to non-email shareholders.",
+    "doc_id": "106678102",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 18, 2026.",
+    "doc_id": "106702625",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106702648",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "Press Release — Rossari Biotech Limited informed the Exchange regarding Press Release dated July 18, 2026 titled \" Rossari Biotech announces Q1 FY 27 results\".",
+    "doc_id": "106702871",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — Intimation of non-participation in the investors and analysts meet scheduled on Monday, August 10, 2026.",
+    "doc_id": "106729746",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 17, 2026.",
+    "doc_id": "106821317",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106821326",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — Rossari Biotech Limited informed the Exchange regarding Press Release for Q2 FY 27 Results",
+    "doc_id": "106821452",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106869292",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rossari Biotech makes specialty chemicals built mainly on surfactant and ethoxylation chemistry. It sells to home care, personal care, agro, oil and gas, textile and animal-feed customers in India and in more than 80 countries. In FY26 it had sales of Rs. 2,396 crore. Home, Personal Care and Performance Chemicals (HPPC) made up 77% of sales, Textile Specialty Chemicals 17% and Animal Health and Nutrition 6%, and exports were 26% of revenue. It also runs a small institutional-cleaning and consumer (B2C) business of about Rs. 145 crore in H1 FY27, which it is rationalising and plans partly to exit. The rest is the core B2B business, which earns an EBITDA margin of about 14%.",
+  "new": [
+   {
+    "name": "Pharma excipients (PEGs and other surfactants for pharma)",
+    "kind": "business_line",
+    "what": "Rossari is selling polyethylene glycols, esters and other surfactants to drug makers as excipients, which are the inactive ingredients in medicines. It holds EXCiPACT registration for its Unitop plant and has completed the Stage 1 EXCiPACT audit. Customer approvals and stability studies take 6 months to 2 years. Management calls pharma the highest gross-margin segment in the company.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Pharma exports were about Rs. 50 crore in FY26. A focused push and a pharma capex were set out for FY27 in the April 2026 call.",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "FY26 (pharma exports)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year we should do Rs. 70 – Rs. 75 crore in pharma this year (July 2026 call); the October 2026 call says only that 'we are confident that we'll have a very good growth in the Pharma segment'",
+     "market": null
+    },
+    "numbers_note": "The Rs. 50 crore is the FY26 pharma export figure given on the calls. The pharma capex sits inside the H2 FY27 spend of Rs. 50-75 crore, which also covers aroma chemicals, hydrogenation and biosurfactants, and is not given separately.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The FY27 target of Rs. 70-75 crore is about 2.6-2.8% of trailing sales of Rs. 2,662 crore. Approvals ramp slowly, so the documents support a low-single-digit share in three years unless growth speeds up.",
+    "earnings_effect": "Management says pharma will fetch the highest gross margins in the company once it reaches a reasonable size, so a larger pharma share would raise the margin mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Last year, it was about Rs. 50 crore of pharma exports. And this year, we are confident that we'll have a very good growth in the Pharma segment."
+     },
+     {
+      "doc": "T2",
+      "quote": "The pharma, which is the higher value, I think we did more than Rs. 50 crore last year and this year we should do Rs. 70 – Rs. 75 crore in pharma this year."
+     },
+     {
+      "doc": "T3",
+      "quote": "Once that business becomes a reasonable size, it is going to fetch us the highest gross margins across all the segments."
+     }
+    ],
+    "watch": "Customer stability studies and approvals take 6 months to 2 years, and the latest call no longer repeats the Rs. 70-75 crore figure."
+   },
+   {
+    "name": "New ethoxylation capacity at Dahej (Rossari Dahej I and Unitop Phases 1 and 2)",
+    "kind": "capacity",
+    "what": "About 50,000 MTPA of new capacity was commissioned between September 2025 and March 2026. This comprises 20,000 MTPA at Dahej I and two phases of 15,000 MTPA each at Unitop, which takes Unitop's ethoxylation capacity to 66,000 MTPA. The new ethoxylation facility runs at about 30% utilization because Reliance, the sole supplier, limits ethylene oxide (EO) supply. Peak use is targeted by the end of FY28.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned in phases between September 2025 and March 31, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "we still stick to the target of 3x of the CAPEX value to be the peak sales revenue; peak utilization by end of FY28",
+     "market": null
+    },
+    "numbers_note": "The Rs. 200 crore is the CFO's approximate total capitalisation across the group in FY26, given in the January 2026 call. It is not stated as the ethoxylation capex alone.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Three times roughly Rs. 200 crore of FY26 capitalisation implies about Rs. 600 crore of peak sales, or about 23% of trailing sales of Rs. 2,662 crore. Part of this is already in current sales at 30% utilization, and the capex figure is group-wide, so the band is approximate.",
+    "earnings_effect": "Management expects ROCE and margins to improve as utilization rises. In the meantime, higher depreciation (Rs. 30.1 crore vs Rs. 18.2 crore a year earlier) and higher finance costs are holding down PAT.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "With this commissioning, the total installed ethoxylation capacity of Unitop stands at 66000 MTPA."
+     },
+     {
+      "doc": "T1",
+      "quote": "The new ethoxylation facility that has come up earlier this year or late last year, I would say, is currently at about 30% utilization, and we are slowly ramping that up."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we still stick to the target of 3x of the CAPEX value to be the peak sales revenue."
+     }
+    ],
+    "watch": "Reliance has not confirmed how much extra EO Rossari will get, and the expected supply date has slipped from December 2026 to the first quarter of FY28."
+   },
+   {
+    "name": "Greenfield plant in Saudi Arabia (KSA)",
+    "kind": "geography",
+    "what": "Rossari plans a greenfield plant making both EO-based and non-EO products, through its wholly owned subsidiary Rossari International Limited Company. The aim is to use cheaper petrochemical feedstock and serve the GCC region, Europe and the Middle East oil and gas sector. The Board gave in-principle approval in January 2026, SAR 8 million of equity was infused for evaluation, and in October 2026 the Board approved leasing land. The capex, products and timelines are not yet finalised.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "In-principle Board approval on January 17, 2026. Land lease approved on October 17, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It should take about 1.5 years for us to start the first kilo of production once we make the announcement.",
+     "market": "domestic market in KSA and the export markets in GCC, Europe, etcetera"
+    },
+    "numbers_note": "The SAR 8 million infusion is described as equity for evaluation and not as the project capex. No rupee conversion rate is given in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No project cost, capacity or revenue figure has been disclosed. Management says details will come once the Board approves the next step, which it expects within 8 to 12 months.",
+    "earnings_effect": "Pre-operative and seeding costs are already weighing on margins. Management cites raw materials at close to 35% lower cost than India and expects a healthy IRR, but has given no figures.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Board has approved the leasing of land to Rossari International Limited Company, our wholly owned subsidiary for setting up a Greenfield manufacturing facility in the Kingdom of Saudi Arabia."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, it's only the land that we have taken on lease."
+     },
+     {
+      "doc": "T4",
+      "quote": "potential possibility for us to get raw materials in Saudi Arabia at close to 35% lesser cost than India"
+     }
+    ],
+    "watch": "There is no capex, funding plan or firm timeline yet, the Middle East conflict adds risk, and the project will compete with debt reduction for cash."
+   },
+   {
+    "name": "Thailand blending facility (Unistar Thai)",
+    "kind": "capacity",
+    "what": "Rossari set up a 5,000 MTPA blending plant in Thailand for about Rs. 10-15 crore. It serves Southeast Asian textile customers with local formulations and less exposure to freight volatility, and AHN and HPPC products are to follow. The plant began in the quarter to June 2026 with about Rs. 2-3 crore of revenue that quarter, and it helped textile exports in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned at the end of March 2026. Disclosed to the exchange on June 26, 2026.",
+    "numbers": {
+     "revenue_cr": 2.5,
+     "revenue_period": "Q1 FY27 (stated as Rs. 2-3 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 12.5,
+     "target": "at peak, we can achieve Rs. 50 crore - Rs. 75 crore of revenue",
+     "market": "Southeast Asia"
+    },
+    "numbers_note": "Revenue is the midpoint of the stated Rs. 2-3 crore and capex is the midpoint of the stated Rs. 10-15 crore investment.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Peak revenue of Rs. 50-75 crore is about 1.9-2.8% of trailing sales of Rs. 2,662 crore, which puts it at the low end of the band.",
+    "earnings_effect": "Not stated beyond setup costs, which management says took time, energy and money.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "with an installed capacity of 5000 MTPA and situated on a land area admeasuring approximately ~1,860 square meter."
+     },
+     {
+      "doc": "T2",
+      "quote": "The first quarter revenues from this plant were about Rs. 2 - Rs. 3 crore, but I think this will slowly start ramping up in the subsequent quarters."
+     },
+     {
+      "doc": "T3",
+      "quote": "but at peak, we can achieve Rs. 50 crore - Rs. 75 crore of revenue."
+     }
+    ],
+    "watch": "The plant is small and only blends, so it cannot move group sales much."
+   },
+   {
+    "name": "Oil and gas solutions",
+    "kind": "business_line",
+    "what": "Rossari has commercialised chemicals for upstream and downstream oilfield applications using its existing assets. It sells in India, the Middle East and Central Asia, and through distributors in the US. Management names oil and gas as a growth driver for FY27, and it is part of the reason for the Saudi plant.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as recently invested in, and as a growth driver from FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Address large global market with minimal incremental Capex"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for oil and gas.",
+    "earnings_effect": "Management says agro and oil and gas carry better gross margins within HPPC.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Commercialised solutions for upstream and downstream oilfield applications"
+     },
+     {
+      "doc": "T1",
+      "quote": "Primarily, our focus is now the India market and the Middle Eastern market, but also Kazakhstan, Turkmenistan, Uzbekistan on those belts."
+     }
+    ],
+    "watch": "No figures are disclosed, so it is impossible to tell whether the business is material."
+   },
+   {
+    "name": "Biosurfactants (fermentation-based)",
+    "kind": "product",
+    "what": "Rossari makes bio-based surfactants in new fermentation plants. Management says two large multinationals, including a leading personal care company, have approved them. It expects to produce about 300 tons in FY27 and is expanding capacity.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Approvals were announced on the January 2026 call, and an expansion is planned in H2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "300 tons of bio-surfactant next year",
+     "market": null
+    },
+    "numbers_note": "The expansion capex is included in the H2 FY27 spend of Rs. 50-75 crore and is not given separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only stated target is 300 tons. No price or revenue figure is given.",
+    "earnings_effect": "Management expects a much better EBITDA percentage from new plants, including biosurfactants, but gives no specific figure.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In fact, today, we have news that the best personal care company in the world has approved our bio-surfactants."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are hoping that we will do, whatever, 300 tons of bio-surfactant next year in the production would all get sold up."
+     },
+     {
+      "doc": "T1",
+      "quote": "And there are some expansions or -- which we are doing in the biosurfactant space also."
+     }
+    ],
+    "watch": "A volume of 300 tons is tiny against a capacity base of 387,100 MTPA, and no revenue has been disclosed."
+   },
+   {
+    "name": "New molecules: NMMO, MDEA (continuous ethoxylation) and spray-cooled powders",
+    "kind": "product",
+    "what": "These products were introduced in recent years and began contributing in Q4 FY26 and Q1 FY27. MDEA is made in a continuous ethoxylation plant described as a major investment, which is still ramping up. Management says new products are more than 20% of sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Some sales in Q4 FY26, with contribution from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ramping up should happen in the next 12 month",
+     "market": null
+    },
+    "numbers_note": "The '20%-plus' figure refers to all new products, not only these molecules.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed for these molecules specifically.",
+    "earnings_effect": "Management says it should definitely see higher margins in the continuous MDEA plant as it ramps up.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Yes, so some of the products that we introduced in the last few years like NMMO and MDEA and spray-cooled powders. Some of them have started contributing in this quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "if you see our sales of new products now is 20%-plus."
+     }
+    ],
+    "watch": "There is no disclosure that would let investors track how these products are ramping."
+   },
+   {
+    "name": "Vitamin premix and trace minerals plant (AHN)",
+    "kind": "capacity",
+    "what": "A new premix plant was commissioned for the animal-nutrition division and began contributing in FY27. Management says it supported AHN growth of 19% in H1 FY27, to Rs. 72.8 crore. A full-scale capacity enhancement is planned for the next year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned around Q4 FY26 to Q1 FY27, with revenue from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "AHN as a whole was Rs. 72.8 crore in H1 FY27. The premix plant's own revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The whole AHN division is about 6% of sales, and the premix share within it is not given.",
+    "earnings_effect": "Management says AHN has the highest gross margin of the three segments.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The growth was supported by the vitamin premix plant, trace minerals and our enzyme and probiotic portfolio."
+     }
+    ],
+    "watch": "The plant is small relative to the group and Q2 is the seasonal low for AHN."
+   },
+   {
+    "name": "Fibre Chemicals Division (textiles)",
+    "kind": "business_line",
+    "what": "This division was launched in Q1 FY27 to cover the fibre-to-fibre value chain, for example spin finishes for fully drawn yarn (FDY) and yarn lubricants. Management says it contributed to textile revenue growth of 26% in Q2 FY27, to Rs. 120.8 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue for the division is disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "through the launch of a dedicated Fibre Chemicals Division, expanding our capabilities across the fibre-to-fibre value chain."
+     },
+     {
+      "doc": "T1",
+      "quote": "The new fiber chemical division and a higher share of silicon-based and sustainable auxiliaries added to these higher revenues."
+     }
+    ],
+    "watch": "The division has not been sized, and domestic textile demand has been soft."
+   },
+   {
+    "name": "Aroma chemicals and hydrogenation capacity",
+    "kind": "capacity",
+    "what": "After pilot runs, Rossari is building larger capacity for aroma chemicals and a new hydrogenation capability, both due during FY27. They are part of the H2 FY27 spend of Rs. 50-75 crore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Set out in the April 2026 call, with completion targeted by the end of FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The H2 FY27 capex of Rs. 50-75 crore is shared with pharma and biosurfactants, and no split is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue is given. The CFO declined to share volumes until the projects come on stream.",
+    "earnings_effect": "Management names aroma as a higher-margin area, but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And also, we are doing some new initiatives on the hydrogenation side. That will also come up during this year."
+     },
+     {
+      "doc": "T3",
+      "quote": "One of them is probably going to be in the aroma chemical space."
+     }
+    ],
+    "watch": "Management says it is still a couple of quarters away from significant contributions."
+   },
+   {
+    "name": "Export push into new geographies",
+    "kind": "geography",
+    "what": "Exports reached a record Rs. 216.4 crore in Q2 FY27, up 33.8% from a year earlier and equal to 31% of sales. The growth came from HPPC (personal care and oil and gas) and from textiles. Rossari has added markets in Latin America, Africa, Southeast Asia, Peru and Indonesia. In July 2026 management expected the export share to stay at 23-25%, but by October it was targeting at least 30%.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "The export share rose from 18% in FY22 to 31% in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 216.4,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 31,
+     "growth_pct": 33.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "by the end of this year should be that at least 30% plus of our revenue should come from export",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Exports are already 27% of H1 FY27 sales and 31% of Q2 sales, and the target is 30% or more.",
+    "earnings_effect": "Export growth is being offset by freight costs that have doubled or tripled, which helped push the core B2B EBITDA margin down to 14.1% from 14.8% a year earlier.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Highest-ever export sales of Rs. 216.4 crores, a 33.8% growth on y-o-y basis"
+     },
+     {
+      "doc": "T1",
+      "quote": "So our first target, I think by the end of this year should be that at least 30% plus of our revenue should come from export and we have been working towards that."
+     }
+    ],
+    "watch": "Shipping disruption in the Middle East (routes through Hormuz and Bab el-Mandeb, container shortages) could stall export growth and squeeze margins."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Ethylene oxide (EO) supply from Reliance, the sole Indian supplier, is constrained. This holds the new ethoxylation lines at about 30% utilization until Reliance's expansion, now expected in Q1 FY28, adds supply.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Last quarter, we had a constraint on EO supply from our supplier, which is Reliance."
+   },
+   {
+    "condition": "The Middle East conflict has raised freight, insurance and container costs, and not all of the increase can be passed on to customers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Even though our exports have grown significantly, the freight costs have almost doubled, tripled over what they were in the first half of last year or Q2 of last year."
+   },
+   {
+    "condition": "Key raw materials such as phenol are expensive and volatile. Most of the increase has been passed on, but a phenol shipment delay cost about Rs. 5 crore in Q4 FY26.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "raw material prices, especially prices of some of our core raw materials like phenol and all have gone up significantly over what they were last year"
+   },
+   {
+    "condition": "Customers across end-user industries remain cautious in their buying.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "customers across several end-user industries remain cautious in their buying behavior."
+   },
+   {
+    "condition": "The El Niño weather pattern weakened the agro season, which affects HPPC agro surfactants.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Agro business in general was sluggish because of El Niño"
+   }
+  ],
+  "summary": "Most of what is new at Rossari extends its existing surfactant and ethoxylation base rather than opening a new business. About 50,000 MTPA of new ethoxylation capacity is running at only 30% because of an EO shortage. Management's '3x capex' peak-sales rule, applied to roughly Rs. 200 crore of FY26 capitalisation, implies up to about a fifth of current sales over time, but the extra EO supply has slipped to Q1 FY28 and is unconfirmed. Pharma excipients are the most promising higher-margin line, at about Rs. 50 crore in FY26 against an earlier FY27 target of Rs. 70-75 crore, which is only about 3% of trailing sales of Rs. 2,662 crore. The Thailand plant (peak Rs. 50-75 crore), oil and gas, biosurfactants, aroma, hydrogenation, the AHN premix plant and the Fibre Chemicals Division are all small or unsized. The Saudi greenfield is the only truly new-to-company step, and it has reached only a land lease, with no capex or timeline. Exports are now 31% of sales, but freight costs are eroding the gain. Management guides FY27 EBITDA margin at about 12% and expects improvement only from FY28 as utilization rises, pharma scales and the loss-making B2C business is exited.",
+  "nothing_new_because": null
+ }
+}

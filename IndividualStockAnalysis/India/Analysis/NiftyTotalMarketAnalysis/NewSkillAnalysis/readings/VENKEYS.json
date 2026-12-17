@@ -1,0 +1,366 @@
+{
+ "symbol": "VENKEYS",
+ "stamp": "b87bbd8bf7672bc33a869f6eba2f0683",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:34:39",
+ "usage": {
+  "input": 59481,
+  "output": 9686,
+  "seconds": 79
+ },
+ "cost_usd": 0.431644,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4244.0,
+   "sales_prev_ttm_cr": 3392.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1066.0,
+   "sales_growth_latest_quarter": 0.33083645443195997,
+   "opm_pct": 2.1,
+   "industry": "Meat Products including Poultry",
+   "broad_industry": "Food Products",
+   "market_value_rank": 1122
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866427",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634353",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439750",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Venky's (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526054",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release in relation to financial results for the quarter ended 31 December, 2025\".",
+    "doc_id": "106526058",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Venky's (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622190",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Financial Results for year ended 31.03.2026\".",
+    "doc_id": "106622238",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Venky's (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736463",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Investor Information in relation to Financial Results for quarter ended 30 June 2026\".",
+    "doc_id": "106736486",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Venky's (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858317",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106858386",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — Updated Investor Information.",
+    "doc_id": "106860728",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Venky's (India) Limited is an integrated poultry company in north and west India with three segments. Poultry and poultry products is about 50% of revenue: broiler and layer day-old chicks, hatching eggs, contract-farmed commercial broilers, processed chicken and SPF eggs. The oilseed segment is about 40% and sells soya de-oiled cake and refined soya oil, partly to its own group's feed operations. Animal health products is about 10% and sells avian medicines, nutritional powders and liquid health products to the group and to the wider Indian poultry sector (F009). Sales for the four quarters to September 2026 were ₹4,244 crore. The latest quarter brought in ₹1,066 crore at a 2% operating margin, after weak oilseed profits in September 2026.",
+  "new": [
+   {
+    "name": "Animal health therapeutic (treatment) product line from the new plant",
+    "kind": "capacity",
+    "what": "The company built a second animal health plant for treatment and therapeutic products for poultry. Management says new products from it are 'catching up very well' and more launches are due in November 2026 to January 2027. The plant runs at only 35–40% utilisation, so it has room to add volume to the company's highest-margin segment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commissioned in the previous financial year. The November 2025 call says 'we have commissioned our project last year'.",
+    "numbers": {
+     "revenue_cr": 391,
+     "revenue_period": "FY26, whole animal health segment (the new line is not reported separately)",
+     "share_of_sales_pct": 10,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR435 crores to INR450 crores for FY27, then 'top-line growth of minimum 15% plus'",
+     "market": "Average market share of 24–25% in its product lines; about 40–45% in feed safety products (T2)"
+    },
+    "numbers_note": "All figures are for the whole animal health segment; the documents give no separate revenue for the new therapeutic plant. The ~10% share is the investor presentation's stated revenue share (F009). The plant names differ between calls: T1 calls the new plant Kesurdi and the old one Osade, T2 calls the older plant Kesurdi, and T3 says Kesavadi.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not give the new line's own revenue. The whole segment's FY27 target of ₹435–450 crore is about 10–11% of trailing sales of ₹4,244 crore. Fifteen percent yearly growth after that would keep the whole segment near 10–15% of sales, but the therapeutic line's part of that is not stated.",
+    "earnings_effect": "Management says the line adds to 'the bottom line as well as the top line'. The segment's EBIT margin reached about 29% in Q4 FY26, against a historical 23–24%, and management expects 22–23% or more for the full year. That is far above poultry and oilseed margins. The Q2 FY27 margin fell, partly because of higher raw material costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And second, with our new plant, whatever product we have introduced, which is basically a treatment product line, this is catching up very well, which is adding to the bottom line as well as the top line."
+     },
+     {
+      "doc": "T1",
+      "quote": "And there is a new unit, which is called in Kesurdi, where all the treatment and therapeutic products are being used. It is at a level of 35% to 40% of level of utilization presently."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking forward close to INR450 crores for this financial year closing between INR435 crores to INR450 crores."
+     }
+    ],
+    "watch": "Segment sales and margin dipped in Q2 FY27, and the new plant's own revenue has never been disclosed, so how much it contributes is unproven."
+   },
+   {
+    "name": "Animal health sales to outside customers and first exports",
+    "kind": "customer_class",
+    "what": "The animal health segment is shifting from mainly supplying its own group to selling to outside poultry farmers, feed millers and breeders. It has built a national distribution, warehousing and technical-support network for this. Outside sales grew 20–21% year on year. The segment has also started exporting to a few countries, but exports are still tiny.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The distribution build-out was described in May 2026 (T2). Export sales have 'started' but the documents give no date.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Incremental growth to come from outside the group; exports 'scope is also quite wide'",
+     "market": null
+    },
+    "numbers_note": "In November 2025 (T3), outside customers were about 45% of the animal health segment and group companies about 55%. Exports are 'not even 2%, 3%' of the segment's turnover. The 20% growth is outside-customer sales growth per T1.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Outside customers were about 45% of a segment that is about 10% of total sales, roughly 4–5% of company sales, and that base already exists. The new part, exports, is under 3% of a ₹391 crore segment, about ₹12 crore or under 0.3% of sales.",
+    "earnings_effect": "Not stated specifically. Management notes that in poultry downturns, outside customers mainly stretch credit periods rather than cut purchases.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Outside sales are growing very well as compared to last year, 20%, 21% growth in the outside sales, which is a very good phenomenon."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we are -- in export front also, we started selling to a few of the countries outside India."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's not even 2%, 3% of the turnover, which has started yet."
+     }
+    ],
+    "watch": "Exports are negligible and receivables could rise when poultry farmers are under stress."
+   },
+   {
+    "name": "Oilseed push to sell soya meal outside the group",
+    "kind": "customer_class",
+    "what": "The oilseed segment ran an education campaign for poultry farmers on soya quality. Through it, outside sales of de-oiled cake rose to about 20% of production, and the target is one third. The aim is for 60–65% of oilseed revenue to come from outside the group. The latest call (T1) is more cautious than May 2026: H1 FY27 utilisation was only 53%, and September brought losses from falling prices.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The campaign ran from about October 2025 to January–February 2026 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Increase outside de-oiled cake sales from 20% to 1/3 of production; outside part of operation 65% plus",
+     "market": null
+    },
+    "numbers_note": "T2 states that about 55% of oilseed turnover is already sold outside. In May 2026 utilisation was given as 65–70% with 80% expected for the year. In November 2026 (T1) H1 utilisation was 53%, with 60–65% expected in H2.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Oilseed is about 40% of sales (F009). Raising outside sales from about 55% to 65% of that segment would make outside-group oilseed sales about 22–26% of company sales. Most of that already exists.",
+    "earnings_effect": "Management says outside sales 'will ensure a better margins, better liquidity'. Oilseed EBIT margin was about 5.3% in Q4 FY26 and about 6% in Q1 FY27, but profitability fell sharply in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And because of that, we have been able to increase our outside sales other than the group to the 20% of our production now."
+     },
+     {
+      "doc": "T2",
+      "quote": "And now this 20%, we are trying to increase it to 1/3 of our production of a DOC."
+     },
+     {
+      "doc": "T1",
+      "quote": "So for the first 6 months, the average utilization of the plant was to the extent of 53%."
+     }
+    ],
+    "watch": "Utilisation and margins have slipped well below May 2026 guidance, and the business remains exposed to swings in soya seed and meal prices."
+   },
+   {
+    "name": "SPF egg capacity expansion",
+    "kind": "capacity",
+    "what": "The company is expanding its capacity for specific-pathogen-free (SPF) eggs. Capacity has risen to 1.83 crore eggs from 1.61 crore, and an expansion of about 40,000 hens is under way. Utilisation fell to 37% in H1 FY27 from 55% a year earlier, which management attributes to biosecurity issues and weak buyer demand, including failed export attempts.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "The expansion was under way by November 2025 (T3). It takes more than 12 months to reach production.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management cited 'a lot of inquiries from different nook and corner of the globe' (T2)"
+    },
+    "numbers_note": "FY26 production was about 1 crore eggs at an average realisation of ₹80.22 (T2). H1 FY27 realisation was ₹91.48. The documents state no revenue figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 1 crore eggs at ₹80 each is roughly ₹80 crore, or about 2% of ₹4,244 crore. Full use of 1.83 crore eggs at about ₹91 would be roughly ₹167 crore, or about 4%.",
+    "earnings_effect": "Not stated. Management promised to report SPF margins later but never did.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As far as the SPF eggs are concerned, the capacity is to the extent of total capacity is 1,83,00,000 eggs against the corresponding capacity was 1,61,00,000 eggs."
+     },
+     {
+      "doc": "T1",
+      "quote": "Last year, the utilization capacity was 55%, whereas this year, this 6 months, the capacity utilization is to the extent of 37%."
+     }
+    ],
+    "watch": "Utilisation is falling while capacity is being added, and biosecurity problems and weak export demand are unresolved."
+   },
+   {
+    "name": "Layer segment expansion in Uttar Pradesh",
+    "kind": "capacity",
+    "what": "The company plans a capex of about ₹60 crore for the layer segment in FY28. The project is approved in principle and land acquisition in Uttar Pradesh is under way. Separately, it plans to raise layer chick sales from 4.57 crore in FY26 to more than 5 crore in FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Land acquisition is under way in FY27. The plan was first mentioned in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "Sell almost 5 crores plus layer chicks during 2026-27",
+     "market": null
+    },
+    "numbers_note": "FY26 layer chick sales were 4.57 crore at an average realisation of ₹45.15 (T2). The documents state no revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Layer chicks were about 4.57 crore × ₹45 ≈ ₹206 crore in FY26, or about 5% of sales, and that business already exists. The documents give no size for what the ₹60 crore capex adds.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And in '27, '28, the expected expenditure on one of our segment, that is Layer segment to the extent of INR60 crores is on the way."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are planning to sell almost 5 crores plus chicks during this '26-'27."
+     }
+    ],
+    "watch": "Land acquisition under Uttar Pradesh state laws may delay the project."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Maize, the main energy feed ingredient, has risen sharply. Management links this partly to ethanol demand, and it is raising the cost of producing a broiler from about ₹90 per kg a year ago to about ₹110 per kg now.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "See, what you said is right that maize prices are extremely on the higher side. It was even reached to us almost INR33, INR34 also."
+   },
+   {
+    "condition": "Chicken and chick prices are rising to absorb higher input costs. Q2 FY27 broiler chick realisation was ₹41.18 against ₹21.42 a year earlier. However, broiler bird prices in early Q3 were still below the cost of production.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So we are bound to increase the price and that phenomena is being evident right now."
+   },
+   {
+    "condition": "Imports of DDGS (distillers' grains, a protein feed) may be allowed under an interim India–US trade framework. This could ease protein feed costs for poultry. Management says it cannot fully replace soya meal, and the benefit depends on the landed price.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Definitely, it will impact in terms of making more quality protein available, which definitely will be comparable with soya."
+   },
+   {
+    "condition": "Rains have damaged the soya crop and seed availability has fallen. Soya prices have been volatile: de-oiled cake fell from ₹60,000 to ₹48,000 per ton during Q2. This hurt oilseed crushing and margins.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But surely, the crop component, the availability or production is getting affected due to rains in the most of the seed belt area."
+   },
+   {
+    "condition": "Chicken is taking a larger share of India's non-vegetarian diet, and placements across the industry are becoming steadier through the year.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "If you see overall pie graph of non-veg segment, earlier, poultry was having 35% to 40% in non-veg segment. Now it is crossing more than 55%."
+   }
+  ],
+  "summary": "Little at Venky's is truly new; the changes are mostly extensions of its three existing segments. The most meaningful is the new animal health plant for therapeutic products. It runs at only 35–40% utilisation and is driving a segment that made about ₹391 crore in FY26 and targets ₹435–450 crore in FY27, about 10–11% of trailing sales of ₹4,244 crore. That segment carries roughly 22–29% EBIT margins, far above poultry and oilseed, so its growth helps earnings more than sales. Smaller moves are also under way:\n- the oilseed segment is pushing to sell more soya meal outside the group;\n- SPF egg capacity has been expanded, but utilisation has fallen to 37%;\n- a ₹60 crore layer project is planned for FY28, pending land.\nThe large swings in profit still come from industry prices. Higher maize and soya costs are a headwind, rising chicken prices are a partial offset, and possible DDGS imports are a weak tailwind. The latest call (T1) is more cautious than May 2026 on the oilseed outlook, and the new plant's revenue, export demand and SPF utilisation all remain unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,820 @@
+{
+ "symbol": "EPACKPEB",
+ "stamp": "876423f6c5ca78f7ada81af78216b35a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:43:03",
+ "usage": {
+  "input": 120460,
+  "output": 14349,
+  "seconds": 115
+ },
+ "cost_usd": 0.7688200000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1663.0,
+   "sales_prev_ttm_cr": 1326.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 501.0,
+   "sales_growth_latest_quarter": 0.15437788018433185,
+   "opm_pct": 10.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 1096
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852046",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728455",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631749",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508773",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841025",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-02",
+    "title": "Investor presentation",
+    "doc_id": "106721294",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106444149",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106450618",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Disclosure as per Regulation 7(2) of the SEBI (Prohibition of Insider Trading)Regulations, 2015'.",
+    "doc_id": "106454063",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Disclosure as per Regulation 7(2) of the SEBI (Prohibition of Insider Trading)Regulations, 2015'.",
+    "doc_id": "106454871",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Disclosure As Per Regulation 7(2) Of The SEBI (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106461007",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — ''Disclosure as per Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015'",
+    "doc_id": "106462199",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Cessation — Resignation of Senior Management Personnel of the company pursuant to Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106468679",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — EPack Prefab Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503866",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Outcome Board meeting held on January 21, 2026",
+    "doc_id": "106503868",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Q3 FY 26 and Nine Months Ended 31st Dec 2025 RESULTS\".",
+    "doc_id": "106503948",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Cessation — Resignation of Senior Management Personnel of the company pursuant to Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations",
+    "doc_id": "106545909",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 31, 2026.",
+    "doc_id": "106576148",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — TV interviews.",
+    "doc_id": "106596606",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production at Mambattu Plant of the Company",
+    "doc_id": "106604637",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Commencement of commercial production/operations — Revised Intimation under regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding commencement of commercial Production at Mambattu Plant of the Company and Intimation regarding Capacity Addition (Expansion) of Mambattu Plant of the Company",
+    "doc_id": "106607145",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Capacity addition — Intimation under Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding Capacity Addition (Expansion) and Commencement of Commercial Production at Mambattu Plant of the Company",
+    "doc_id": "106607146",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — EPack Prefab Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626743",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Q4 FY 26 and Year Ended 31st March 2026\".",
+    "doc_id": "106626751",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Cessation — Resignation of SMP as per Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), 2015",
+    "doc_id": "106649852",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106649885",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106649890",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106649893",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Reciept of a Material purchase order under Regulation 30 read with Para C of Part A of Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106652883",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Cessation — Intimation of Resignation of Senior Management Personnel ( SMP ) pursuant to Regulation 30 ofSEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106697759",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106697793",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — EPack Prefab Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721110",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106721125",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Press release on the Un-audited Financial Results (Standalone and Consolidated) for Quarter ended June 30, 2026\".",
+    "doc_id": "106721127",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Intimation of AGM'.",
+    "doc_id": "106762774",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Book Closure'.",
+    "doc_id": "106762802",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Update on incorporation of Wholly owned subsidiary Company",
+    "doc_id": "106762980",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Copy of Newspaper Publication'.",
+    "doc_id": "106767666",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Letter to Shareholders providing the weblink of Notice of 27th AGM & Annual Report '.",
+    "doc_id": "106767682",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Resignation — Resignation of MS. PREETI CHAUHAN as Company Secretary & Compliance Officer of the company w.e.f. October 14, 2026.",
+    "doc_id": "106817659",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106817825",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106833139",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106833143",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — EPACK Prefab Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840628",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Appointment — Appointment of MS. KHUSHBOO MISHRA as Company Secretary & Compliance Officer of the company w.e.f. November 02, 2026.",
+    "doc_id": "106840632",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates Pursuant to Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed disclosure regarding authorized Key Managerial Personnel to determine materiality of an event or information and its disclosure",
+    "doc_id": "106840663",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026",
+    "doc_id": "106841903",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Resignation — Resignation of RAHUL AGARWAL as Chief Financial Officer of the company w.e.f. November 09, 2026.",
+    "doc_id": "106853688",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106853694",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Appointment — Appointment of VIKRAM KUMAR KHAITAN as Chief Financial Officer of the company",
+    "doc_id": "106860677",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — General Updates Pursuant to Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed disclosure regarding authorized Key Managerial Personnel to determine materiality of an event or information and its disclosure",
+    "doc_id": "106860693",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Appointment — Additional details of Appointment of Mr. Vikram Kumar Khaitan as Chief Financial Officer of the company w.e.f. November 14, 2026.",
+    "doc_id": "106864733",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "EPACK Prefab designs, makes and erects pre-engineered steel buildings (PEB), insulated sandwich panels, light-gauge steel frames and modular prefabricated structures. It sells mainly to industrial, warehousing, renewable-energy, auto and data-centre customers, almost all directly to the end user. It also has a small expanded-polystyrene (EPS) packaging business. In FY26 revenue was ₹1,525 crore, of which about ₹1,382 crore came from PEB and about ₹131 crore from EPS and panels (T3). In H1 FY27 prefab was about ₹775 crore of ₹867 crore of revenue (P1).",
+  "new": [
+   {
+    "name": "Data-centre solutions (EPACK Data Center Solutions subsidiary)",
+    "kind": "business_line",
+    "what": "EPACK already supplies insulated Rockwool sandwich panels to data centres. It now wants to supply the full steel structure of data-centre buildings and, through a new wholly owned subsidiary, design-for-manufacturing-and-assembly (DFMA) products such as hot and cold air containment, pipe spooling and modules. The board approved up to ₹75 crore of initial investment, and the subsidiary was incorporated on 31 August 2026. The company lost its first two bids for full data-centre structures on design and pricing. In November it said it was getting its first structural-steel order for a data centre, while the subsidiary's opportunity with one large customer is still under discussion.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Subsidiary approved 1 August 2026 and incorporated 31 August 2026; data-centre panel supply began in about the last two years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75,
+     "target": "Management said it will be 'a substantial opportunity' and that a typical data-centre building order would be ₹60–110 crore",
+     "market": "India data centre capacity to grow at 30% CAGR to 2000-2300 MW by FY27P from 900-950 MW in FY24 (P1)"
+    },
+    "numbers_note": "The ₹75 crore is the board's in-principle initial investment ceiling, not spent capex. Data-centre work was said to be 4–5% of the order book in August 2026 (T2).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Data-centre panel work is already 4–5% of an order book of about ₹1,380–1,462 crore. A single data-centre building is stated at ₹60–110 crore, so a few structural orders a year plus panels could make this 5–10% of sales of roughly ₹1,663 crore today and more later. Nothing beyond the first structural order is booked.",
+    "earnings_effect": "Management expects better margins than the core business but gives no figure. The subsidiary needs land, a plant and up to ₹75 crore of investment, so it is in an investment phase.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "expansion in Data Centre business solutions and formation of a new wholly owned subsidiary company to be incorporated in the name and style of EPACK Data Center Solutions Private Limited"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are getting our first order of structural steel supplying to the data center in this quarter and it is a heavy structure"
+     },
+     {
+      "doc": "T2",
+      "quote": "These are early days, but yes, the margin profile should definitely be better in this."
+     }
+    ],
+    "watch": "The first two full-structure bids were lost on design and pricing, and the DFMA subsidiary still has no land, no confirmed customer and no revenue timeline."
+   },
+   {
+    "name": "Continuous sandwich-panel lines at Mambattu and Ghiloth",
+    "kind": "capacity",
+    "what": "EPACK has made sandwich panels at Greater Noida for years. It added a continuous sandwich-panel line at Mambattu, Andhra Pradesh, last year and commissioned a second at Ghiloth, Rajasthan, in October 2026, taking panel capacity from 13.1 lakh to 21.1 lakh square metres. Mambattu ran at only about 25% utilisation in FY26. After a sales reset, utilisation rose to about 44–48% by Q2 FY27, with over 5 lakh sqm of panel orders pending. Panels are sold both inside PEB projects and as a standalone product.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Mambattu continuous line in FY26; Ghiloth line commercial production from 28 October 2026",
+    "numbers": {
+     "revenue_cr": 65,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 102,
+     "target": "Mambattu utilisation of 70% plus in FY27; each line can do ₹125–140 crore of panel revenue, or about ₹250 crore with associated projects",
+     "market": "Sandwich insulated panel market INR 27-29 billion (FY25E) rising to INR 43-47 billion (FY30P) (P1), i.e. ₹2,700–2,900 crore to ₹4,300–4,700 crore"
+    },
+    "numbers_note": "The FY26 panel revenue of about ₹65 crore is the CFO's figure (5.18 lakh sqm × ~₹1,300). The ₹102 crore is the total Ghiloth capex earmarked, of which about ₹90 crore is for the panel line; the Mambattu line cost about ₹70 crore. The panel order book (over 5 lakh sqm) is given in square metres, not rupees.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says each line can earn ₹125–140 crore of panel revenue at ₹1,700–2,000 per sqm. With three lines totalling 21.1 lakh sqm, about 70% utilisation implies roughly ₹250–300 crore, against today's sales of ₹1,663 crore. This sits at the low end of the band, and part of it is captive use inside PEB orders.",
+    "earnings_effect": "In May 2026 management said panels are 'little better' in margin than structural steel. In January 2026 it called the margins 'quite similar'. It says margins during the Ghiloth ramp-up will stay the same as before.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our sandwich panel line that we put up last year in Mambattu did not perform to its potential. The capacity utilization was low at around 25%."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Q1, our capacity utilization for Mambattu was around 35%, which rose to around 47%, 48% in Q2."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we can do a revenue of close to INR125 to INR140 crores from each line."
+     }
+    ],
+    "watch": "The first continuous line under-performed badly for a year, and the reported utilisation figures are inconsistent (T2 gave 44% for Q1, while T1 says about 35%)."
+   },
+   {
+    "name": "Gujarat greenfield PEB plant (entry into the West)",
+    "kind": "geography",
+    "what": "EPACK is building a 50,000-tonne first-phase PEB plant near Vithalapur, Gujarat, on 39 acres. The plant is designed for 80,000 tonnes plus. Its purpose is to serve Gujarat and Maharashtra, which it now supplies from the North at a freight subsidy. The West's share of orders fell from about 30% in FY25 to 17–18% in FY26. Commissioning is planned for Q4 FY27 (Jan/Feb 2027), with production from April 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU for Gujarat capacity November 2025; land bought and civil work under way in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 110,
+     "target": "Peak revenue of ₹500–600 crore from the 50,000-tonne phase",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as about ₹100–110 crore (about ₹38 crore already spent on land); the upper end is shown.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹500–600 crore stated peak revenue is about a third of today's ₹1,663 crore sales. Against the ₹2,800–3,000 crore total peak capacity management cites, it is roughly 17–21%, and ramp-up takes time.",
+    "earnings_effect": "It should cut the freight cost the company now subsidises on western projects. No margin figure is stated, and early ramp-up years typically carry low utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we plan to get this new plant in Gujarat commissioned in the fourth quarter of the current financial year."
+     },
+     {
+      "doc": "T3",
+      "quote": "so the ballpark number would be on a peak capacity of about 500 to 600 crores on 50,000 capacity."
+     },
+     {
+      "doc": "T3",
+      "quote": "we are subsidizing currently the freight cost to meet up the projects in the West."
+     }
+    ],
+    "watch": "The plant is not yet running, and its ₹500–600 crore potential depends on winning back western share that has fallen."
+   },
+   {
+    "name": "PEB structural-steel capacity additions (Mambattu brownfield, Ghiloth)",
+    "kind": "capacity",
+    "what": "A new structural-steel line at Mambattu started commercial production on 29 April 2026. About 13,000 tonnes more were added at Ghiloth in October 2026, taking PEB capacity from 147,122 to 158,422 MTPA. All built-up capacity was fully used in H1 FY27. With Gujarat, management puts total revenue capacity at ₹2,800–3,000 crore.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "April 2026 (Mambattu) and October 2026 (Ghiloth)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 58,
+     "target": "Total revenue capacity of about ₹2,800–3,000 crore including Gujarat; 25%+ annual growth for the next couple of years",
+     "market": "India PEB industry INR 210 billion (FY25E) rising to INR 330-345 billion (FY30P) (P1)"
+    },
+    "numbers_note": "The ₹58 crore is the IPO allocation for Mambattu (INR 582 Mn, P1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is expansion of the core business rather than a new line. It supports management's 25%+ growth aim toward ₹2,800–3,000 crore of revenue capacity.",
+    "earnings_effect": "Not stated specifically; capacity was full, so the additions relieve a bottleneck.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "has commenced the commercial production with effect from 29th April, 2026"
+     },
+     {
+      "doc": "P1",
+      "quote": "PEB Built up Capacity is 100% Utilized across all the units giving us the confidence to start Gujarat even faster."
+     }
+    ],
+    "watch": "Rapid capacity growth across the industry could press prices if demand slows."
+   },
+   {
+    "name": "Renewable-energy customers as a major end market",
+    "kind": "customer_class",
+    "what": "Solar module, cell, wafer and ingot makers have become EPACK's biggest growth customers. They made up 25–28% of the pending order book in January 2026 and gave the company its largest-ever order (about ₹165 crore) in 2026. Management says it has become a 'clear first choice' in renewables, helped by repeat orders as these customers integrate backward.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Over the last two years, per management",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 165,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 25–28% share is of the order book as of January 2026, not of sales.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At 25–28% of an order book that converts to revenue within 8–9 months, renewables are already well inside this band.",
+    "earnings_effect": "Management said margins in renewables are 'a little better', with a 2–2.5% premium on one repeat customer.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So, in our pending order book also, we have close to 25% to 28% of our order from the renewable sector, and around 18% is from electronics, semiconductor and electrical"
+     }
+    ],
+    "watch": "Concentration in solar capex makes the order book sensitive to any slowdown in that sector's investment cycle, and these large milestone-billed projects drove the receivables build."
+   },
+   {
+    "name": "Exports (sandwich panels to Africa)",
+    "kind": "geography",
+    "what": "EPACK made its first export of insulated sandwich panels to Africa in Q1 FY27. Exports were previously limited to Bhutan, Nepal and Sri Lanka. It has built an export sales team and is discussing PEB structure exports, but management says domestic demand absorbs its capacity.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2.5,
+     "capex_cr": null,
+     "target": "Management hopes exports become 'a sizable portion' but gives no figure",
+     "market": null
+    },
+    "numbers_note": "The ₹2.5 crore export order figure was stated by the call moderator in T2 and not contradicted.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹2.5 crore of export orders against ₹1,663 crore of sales, and management says focus stays domestic.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have exported sandwich panels, so insulated sandwich panels we exported to Africa, African nation, and it has been a good start point."
+     }
+    ],
+    "watch": "Management itself says capacity is being used domestically, so exports may stay token."
+   },
+   {
+    "name": "Multi-storey / high-rise steel buildings",
+    "kind": "product",
+    "what": "Management describes multi-storey commercial and institutional buildings in steel as a large coming market. It says it has done some and is executing a few, but gives no numbers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or market figure for this segment.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we are focusing on it, we have done multi-story buildings, we are currently also executing a few multi-story buildings."
+     }
+    ],
+    "watch": "Management says acceptance of steel for high-rise is still only 'penetrating', so demand is unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-02",
+    "what": "Largest-ever order: solar cell and module plant buildings (supply plus execution), about 95% built by November 2026",
+    "customer": "Undisclosed in filing; presentation names Emvee, a renewable company",
+    "value_cr": 165,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "we wish to inform you regarding purchase order of Rs. 1,64,99,97,420/-(Rupees One Hundred and Sixty Four Crores Ninety Nine Lakh Ninety Seven Thousand Four Hundred and Twenty only) (excluding taxes) received by the Company from a customer"
+   },
+   {
+    "date": null,
+    "what": "First structural-steel order for a data centre (heavy structure), Q3 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So, we are getting our first order of structural steel supplying to the data center in this quarter and it is a heavy structure"
+   },
+   {
+    "date": null,
+    "what": "Insulated sandwich panel wall and facade system for an upcoming data centre",
+    "customer": "Adani",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In the last quarter, we got the order from Adani as well for their upcoming data center in which we would be putting up this insulated sandwich panels as a wall and building facade system."
+   },
+   {
+    "date": null,
+    "what": "Major orders received in FY26–H1 FY27",
+    "customer": "Emvee, HEC, SAEL, United Breweries Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Major Order Received Emvee, HEC, SAEL, United Breweries Limited"
+   },
+   {
+    "date": null,
+    "what": "First order from an automobile company for a manufacturing plant",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Similarly, we received our first order from a automobile company for making the manufacturing plant for them"
+   },
+   {
+    "date": null,
+    "what": "Warehousing orders from existing customers",
+    "customer": "Waaree Energies, Horizon",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "few other orders from existing customers like Waaree Energies and Horizon for their warehousing."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1462,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "And our order book today stands at INR1462 crores, which gives us a clear visibility of revenue over the next 8 months to 9 months."
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-14",
+    "kind": "mou",
+    "with": "Andhra Pradesh Economic Development Board, Government of Andhra Pradesh",
+    "what": "Non-binding MoU to facilitate capacity addition in Andhra Pradesh",
+    "opens": "Further capacity expansion in the South (Mambattu)",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "The purpose of signing the said MOU is to facilitate the proposed capacity addition planned by Epack Prefab Technologies Limited, which is intended to be undertaken in the State of Andhra Pradesh"
+   },
+   {
+    "date": "2025-11-20",
+    "kind": "mou",
+    "with": "MASCOT South Asia LLP",
+    "what": "MoU to facilitate the proposed capacity addition in Gujarat",
+    "opens": "The Gujarat greenfield plant and entry into the western market",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "which is intended to be undertaken in the State of Gujrat in collaboration with MASCOT South Asia LLP and the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A sharp rise in steel and input costs (raw materials up 17–18% in a quarter, linked to the Middle East war) hit fixed-price contracts already being executed",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "First is, the steel and other input cost rose faster than we could pass them through on orders already being executed. So, our gross margin fell by almost 2.3%."
+   },
+   {
+    "condition": "An 11.5% safeguard duty on steel imports raised domestic steel prices",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "wherein 11.5% of the safeguard duty was imposed on the steel."
+   },
+   {
+    "condition": "Strong industrial capex demand, not deterred by higher building prices",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We are not seeing any delay in capex or any pushback because of steep price increase because the building cost is a small part of the overall capex that any company is planning to do."
+   },
+   {
+    "condition": "Fast growth in data-centre capacity in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India Data centre capacity to grow at 30% CAGR to 2000-2300 MW by FY27P from 900-950 MW in FY24"
+   },
+   {
+    "condition": "Many competitors are adding PEB capacity",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "You're right, a lot of companies are expanding capacities in our industry, and that is because the demand is also growing."
+   }
+  ],
+  "summary": "EPACK is a fast-growing PEB and prefab maker, and most of its growth is more of the same: added structural-steel capacity, plus a Gujarat plant due in Q4 FY27 that management says can add ₹500–600 crore of revenue at peak. The genuinely new pieces are a data-centre push and continuous sandwich-panel lines. The data-centre push has a ₹75 crore subsidiary approved, a first structural-steel data-centre order and panel work at 4–5% of the order book. The panel lines produced only about ₹65 crore in FY26 but could add ₹125–140 crore of revenue each at full use. Exports (about ₹2.5 crore to Africa) and high-rise buildings are token so far. Renewable-energy customers, already 25–28% of the order book, are the main driver of the record ₹1,462 crore order book. Against ₹1,663 crore of trailing sales, panels and Gujarat could each reach roughly 10–20% of sales within three years, while data centres look like a 5–10% opportunity if bids start converting. On earnings, management says data-centre and panel work carry equal or better margins. However, steel inflation cut H1 FY27 gross margin by 2.3 points, EBITDA guidance has slipped from 10.5–11.5% to 10–10.5%, and working capital rose to about 60 days. Unproven are the data-centre subsidiary (no plant, land or confirmed customer), the panel lines' ability to fill after a weak first year, and Gujarat's ramp-up.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1286 @@
+{
+ "symbol": "JSL",
+ "stamp": "3b25f0490bc8e9a563c41857d44637af",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:39:39",
+ "usage": {
+  "input": 135819,
+  "output": 17416,
+  "seconds": 136
+ },
+ "cost_usd": 0.891596,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 46008.0,
+   "sales_prev_ttm_cr": 41205.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 12874.0,
+   "sales_growth_latest_quarter": 0.18185991003396684,
+   "opm_pct": 11.0,
+   "industry": "Iron & Steel",
+   "broad_industry": "Ferrous Metals",
+   "market_value_rank": 181
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106833221",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734987",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106615787",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509890",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447843",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106825427",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722382",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Jindal Stainless Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434893",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106434901",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"PRESS RELEASE\".",
+    "doc_id": "106434912",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106434936",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Earning call presentation",
+    "doc_id": "106434974",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — security cover certificate",
+    "doc_id": "106435049",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Cessation — Cessation of Mrs Arti Luniya as Non- Executive Independent Director of the company after closure of business hours of November 25, 2025.",
+    "doc_id": "106454080",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106454085",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Jindal Stainless announces JSL Saathi Pragati , India s largest loyalty programme for the stainless steel sector\".",
+    "doc_id": "106457924",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Jindal Stainless ranks among global top 5% in DJSI scores; secures 4th position in steel sector and 1st in Stainless Steel with a score of 78, for its strong commitment to sustainability\".",
+    "doc_id": "106459866",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — ESG Rating under Regulation 30 of SEBI LODR Regulations.",
+    "doc_id": "106478932",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106491650",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — certificate under regulation 74 of SEBI DP Regulations",
+    "doc_id": "106498916",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Jindal Stainless Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503521",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting under Regulations 30, 33 and 52(1) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI Listing Regulations )",
+    "doc_id": "106503535",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Press Release\".",
+    "doc_id": "106503544",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Appointment — Appointment of Mrs Shruti Shrivastava as Non- Executive Independent Director of the company w.e.f. January 23, 2026.",
+    "doc_id": "106503555",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Appointment — Re-appointment of Dr. Aarti Gupta as Non- Executive Independent Director of the company w.e.f. July 12, 2026.",
+    "doc_id": "106503556",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Appointment — Re-appointment of Mr. Ajay Mankotia as Non- Executive Independent Director of the company w.e.f. July 12, 2026.",
+    "doc_id": "106503557",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Security Cover Certificate' for the quarter ended December 31, 2025.",
+    "doc_id": "106503635",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Acquisition — incorporation of Wholly-owned Subsidiary.",
+    "doc_id": "106532139",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Jindal Stainless partners with Indian Railways to develop India s first corrosion-resistant stainless steel salt container\".",
+    "doc_id": "106533291",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — the Corporate Presentation",
+    "doc_id": "106534543",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — an Official Statement of the Company.",
+    "doc_id": "106556882",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026",
+    "doc_id": "106565386",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Oyster Renewable and Jindal Stainless advance industrial decarbonisation with 315.6 MW hybrid power project\".",
+    "doc_id": "106570510",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Jindal Stainless collaborates with Sunrisers Hyderabad as Official Stainless Partner, marks debut association with IPL\".",
+    "doc_id": "106571309",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106579183",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Jindal Stainless announces Ranveer Singh as its first-ever Brand Ambassador, marking a new chapter in brand outreach\".",
+    "doc_id": "106581479",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Statement containing details of International Securities Identification Number (ISIN) for debt securities issued by Jindal Stainless Limited ( the Company ) for the half year ended on March 31, 2026'.",
+    "doc_id": "106587000",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Press Release — a press release dated April 18, 2026, titled \"Jindal Stainless launches Jindal Infinity stainless steel rebars in Punjab, takes product to retail\".",
+    "doc_id": "106593481",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Jindal Stainless launches brand campaign Jindal Saathi Seal Hai, Toh Asli Stainless Steel Hai with Ranveer Singh.\".",
+    "doc_id": "106597640",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Disclosure in terms of the Chapter XIV - Centralized Database for corporate bonds/ debentures of SEBI Master Circular no. SEBI/HO/DDHS/DDHS-PoD/P/CIR/2025/0000000137 dated October 15, 2025 ( SEBI Master Circular )'.",
+    "doc_id": "106601680",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Jindal Stainless Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608187",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Press release\".",
+    "doc_id": "106608195",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — security cover certificate for quarter ended 31st March 2026",
+    "doc_id": "106608227",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Jindal Stainless Hisar unit achieves Zero Waste to Landfill certification with Platinum+ rating\".",
+    "doc_id": "106616739",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Corporate Presentation",
+    "doc_id": "106624797",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Appointment — Appointment of Mr. Kunjal Mehta as Other of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106651257",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Appointment — Appointment of Mr. Kunjal Mehta as Chief Financial Officer of the Company w.e.f. Jun 25, 2026.",
+    "doc_id": "106674371",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Cessation — Cessation of Mr Tarun Kumar Khulbe as Chief Financial Officer of the company w.e.f. Jun 25, 2026.",
+    "doc_id": "106674372",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Resignation — relinquishment of additional responsibility of CFO by Mr. Tarun Kumar Khulbe w.e.f. Jun 25, 2026.",
+    "doc_id": "106674373",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Diversification/Disinvestment — reclassification of PT Glory Metal Indonesia as an associate of the Company.",
+    "doc_id": "106674390",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Sale or disposal — reclassification of PT Glory Metal Indonesia as an associate of the Company.",
+    "doc_id": "106674391",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Contact details of the Key Managerial Personnel authorised for determining the materiality of an event or information",
+    "doc_id": "106674476",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Press Release — a press release dated Jun 25, 2026, titled \"Jindal Stainless strengthens leadership team, appoints Mr Kunjal Mehta as Chief Financial Officer\".",
+    "doc_id": "106674709",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106675457",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Jindal Stainless Hisar and Jajpur units win multiple CII National Awards for energy efficiency and low-carbon initiatives\".",
+    "doc_id": "106692444",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Jindal Stainless supplies stainless steel for India's first hydrogen-powered train, advances cleaner and smarter mobility\".",
+    "doc_id": "106701308",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Jindal Stainless wins six awards at the 12th National Awards for Manufacturing Competitiveness\".",
+    "doc_id": "106709317",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Jindal Stainless Jajpur unit wins three awards at TQM Convention 2026\".",
+    "doc_id": "106718922",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Jindal Stainless Hisar Unit receives Times Internet Ecopreneur Award 2026 for Lifetime Achievement in Sustainability\".",
+    "doc_id": "106718923",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Jindal Stainless Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721924",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press release\".",
+    "doc_id": "106721958",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Security cover",
+    "doc_id": "106721981",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the FY 2025-26'.",
+    "doc_id": "106733576",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Letter sent to Shareholders pursuant to Regulation 36(1)(b) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106734897",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Jindal Stainless' FY26 Integrated Annual Report outlines strategic roadmap for sustainable growth and future-ready manufacturing\".",
+    "doc_id": "106741007",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Jindal Stainless wins multiple honours at People Matters Infini-T Awards 2026\".",
+    "doc_id": "106749663",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Intimation pursuant to Regulation 60 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015-Fixation of Record Date'.",
+    "doc_id": "106760417",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Corporate Presentation",
+    "doc_id": "106765005",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — a press release dated September 07, 2026, titled \"Jindal Stainless Signs Technical Assistance Agreement with Japan s JFE Steel for Ferritic Stainless Steel Grades\".",
+    "doc_id": "106772356",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Press Release — a press release dated September 09, 2026, titled \"Jindal Stainless Integrates ESG Risk Intelligence into Supplier Management, Strengthening Supply Chain Resilience\".",
+    "doc_id": "106776058",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106783370",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"Jindal Stainless receives Awarding Body recognition from National Council for Vocational Education and Training\".",
+    "doc_id": "106784577",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Dual Recognition for Jindal Stainless at CII National Energy Management Awards 2026\".",
+    "doc_id": "106787390",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"Jindal Stainless partners with Nasscom s FutureSkills Prime to strengthen digital capabilities across workforce\".",
+    "doc_id": "106788852",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Jindal Stainless wins Gold at Brandon Hall HCM Awards 2026 for flagship talent development and career transition programmes\".",
+    "doc_id": "106790744",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Disclosure pursuant to Chapter XIV-Centralized Database for corporate bonds/ debentures of SEBI Circular No: SEBI/HO/DDHS/DDHS-PoD/P/CIR/2025/0000000137 dated October 15, 2025'.",
+    "doc_id": "106797383",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — full redemption of NCDs.",
+    "doc_id": "106797384",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Intimation under Regulation 57 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), as amended'.",
+    "doc_id": "106797385",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"Jindal Stainless supplies stainless steel to reinforce the six-decade-old Sadhana Bhawan at Shri Kripalu Dham\".",
+    "doc_id": "106802624",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Jindal Stainless and Indian Oil renew lubricants partnership for five years\".",
+    "doc_id": "106806756",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Press Release — a press release dated October 10, 2026, titled \"Jindal Stainless' Jajpur Unit Wins CII National Award for Excellence in WaterManagement 2026\".",
+    "doc_id": "106813394",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Press Release — a press release dated October 10, 2026, titled \"Jindal Stainless Hisar unit receives three recognitions for sustainability and energy transition\".",
+    "doc_id": "106813395",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Jindal Stainless deploys electric trucks for the first time, strengthens green mobility initiatives\".",
+    "doc_id": "106818071",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Acquisition — Acquisition by Chromeni Steels Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106820657",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Jindal Stainless Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824786",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106824797",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Press release\".",
+    "doc_id": "106824853",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106833265",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Press Release — a press release dated November 10, 2026, titled \"Jindal Stainless wins 95 Gold and 6 Silver Awards at QCFI Conventions 2026\".",
+    "doc_id": "106854081",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Jindal Stainless secures three recognitions at ISA Steel Conclave 2026 for gender diversity and process safety\".",
+    "doc_id": "106865021",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Press Release — a press release dated November 30, 2026, titled Jindal Stainless Jajpur achieves Zero Waste to Landfill certification with platinum rating for commendable waste diversion practices\".",
+    "doc_id": "106874246",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Jindal Stainless Limited has informed the Exchange of ESG Rating under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106875477",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Jindal Stainless, Western Carriers and CONCOR flag off stainless steel coil-tainer rake at Jajpur\".",
+    "doc_id": "106877444",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \"Jindal Stainless wins SAP ACE Award 2026 for digital transformation in customer experience management system\".",
+    "doc_id": "106878787",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"Jindal Stainless receives Diamond recognition at CII Industry-Academia Partnership Awards 2026\".",
+    "doc_id": "106882241",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Issue of Securities — allotment of equity shares pursuant to JSL Employee Stock Option Scheme, 2023.",
+    "doc_id": "106885025",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jindal Stainless makes stainless steel. Its products are slabs, coils, plates, sheets, precision strips, wire rods and rebars, and it sells them mainly in India to automotive, railway and metro, lift and elevator, white goods, pipe and tube, process industry and infrastructure customers. In Q2 FY27, domestic sales were 89% of volume and exports 11%. By series, the mix was 37% 200-series, 47% 300-series and 17% 400-series. Consolidated revenue was ₹42,955 crore in FY26 and ₹12,874 crore in Q2 FY27. It sold 2.57 million tonnes in FY26 and has a melt capacity of 4.2 MTPA, including 1.2 MTPA through a joint venture in Indonesia.",
+  "new": [
+   {
+    "name": "Indonesian stainless steel melt shop (1.2 MTPA, joint venture)",
+    "kind": "capacity",
+    "what": "The company has commissioned a 1.2 MTPA stainless steel melt shop in Indonesia through a joint venture, sited near nickel supply. The plan is to bring the slabs to India for rolling. Commissioning came ahead of schedule in March 2026, and the plant is now ramping up and starting commercial operation. From 1 July 2026 the entity (PT Glory Metal Indonesia) was reclassified from subsidiary to associate, so its results now come in as share of profit rather than line-by-line.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Commissioned March 2026; reclassified as an associate from 1 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ramp-up to 70%-80% of capacity in FY27 (May 2026 call); supports the 3.5 MTPA sales target by FY29",
+     "market": null
+    },
+    "numbers_note": "Capacity is 1.2 MTPA against India melt capacity of 3 MTPA. No revenue or capex figure is stated for the company's share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "As an associate, the plant's own sales are not consolidated. Its slabs feed Indian rolling and are part of the path from 2.57 MT (FY26) to the 3.5 MT sales target, but the documents do not split out its volume.",
+    "earnings_effect": "Management says it is factored into EBITDA per tonne guidance. Share of associates was a loss of ₹18 crore in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Commissions Indonesian SMS facility, adding 1.2 MTPA capacity"
+     },
+     {
+      "doc": "T1",
+      "quote": "Now, in IMIP, yes, we have our investment in the steel melt shop."
+     },
+     {
+      "doc": "T2",
+      "quote": "now this company would be associate effective from 1st of July 2026 because we have given up that right of being able to appoint majority of the Board there."
+     }
+    ],
+    "watch": "The ramp-up rate is undisclosed, and IMIP faces drought and water disruption risk."
+   },
+   {
+    "name": "Downstream cold-rolling and HRAP expansion toward 3.5 MT sales by FY29",
+    "kind": "capacity",
+    "what": "At Jajpur the company is building a 1.1 MTPA HRAP line and 0.17 MTPA of cold rolling. It has also committed a further ₹900 crore to cold rolling at Hisar and Kharagpur, and is adding cold rolling at Rabirun. Together these take cold-rolled capacity from about 2 MT to 2.67 MT by FY28. Some cold rolling mills are now being commissioned, and the HRAP line is due to begin commissioning around end-2026 or early 2027.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Outlay of ₹1,900 crore announced earlier; additional ₹900 crore announced March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2800,
+     "target": "Targets 3.5 MTPA sales volume by FY29, clocking a double-digit CAGR; CRAP capacity of 2.67 million tons by FY28",
+     "market": null
+    },
+    "numbers_note": "The capex figure adds the earlier ₹1,900 crore outlay and the additional ₹900 crore. FY27 capex guidance is ₹2,400-2,600 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Cold-rolled capacity rises by about 0.67 MT (2 MT to 2.67 MT), which is about 19% of the 3.5 MT FY29 volume target. Sales volume was 2.57 MT in FY26.",
+    "earnings_effect": "The expansion shifts the mix toward value-added cold-rolled products. Management raised FY27 EBITDA guidance to ₹20,000-22,000 per tonne and cited value-added mix, though it cut volume growth guidance to 4%-6%.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Commits additional INR 900 crore investment towards augmenting cold rolled capacities in India"
+     },
+     {
+      "doc": "T1",
+      "quote": "HAPL line will start commissioning by the end of this year or the beginning of the next year."
+     },
+     {
+      "doc": "F025",
+      "quote": "Targets 3.5 MTPA sales volume by FY29, clocking a double-digit CAGR"
+     }
+    ],
+    "watch": "The HRAP line has already slipped from Q3 to around end-2026/early 2027, and H2 FY27 needs 10%-14% YoY volume growth to meet guidance."
+   },
+   {
+    "name": "Indonesian nickel pig iron (RKEF) venture",
+    "kind": "capacity",
+    "what": "The company holds about 49%-50% of a nickel pig iron venture at Weda Bay (IWIP) in Indonesia. The plant has a design capacity of about 28,000 tonnes of nickel and secures raw material. Operations began at the start of FY26 and utilisation reached about 90%. EBITDA has stayed positive and swings with nickel prices.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Operations started at the beginning of FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA guidance of USD500 to USD1,500 per ton of nickel",
+     "market": null
+    },
+    "numbers_note": "EBITDA was about US$900/t in Q3 FY26 and about US$3,000/t in Q4 FY26. In Q2 FY27 it was within the US$500-1,500 range. No ₹ figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Attributable output is roughly 14,000 t nickel at full capacity (company figure). At the stated US$500-1,500/t that is about ₹60-180 crore of EBITDA a year at 85 per US$; this is our arithmetic, not a company figure. It is mainly a profit and raw-material contribution, not consolidated sales.",
+    "earnings_effect": "EBITDA positive but volatile with nickel prices and Indonesian ore pricing formulas.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "the plant capacity is around 28,000 tons of nickel design capacity"
+     },
+     {
+      "doc": "T3",
+      "quote": "But with the sharp increase in nickel in the last quarter, the actual EBITDA has come around $3,000 per ton."
+     },
+     {
+      "doc": "T1",
+      "quote": "So while in quarter 2 still the EBITDA was positive and it is within the guidance what we had given long back"
+     }
+    ],
+    "watch": "Profit depends on nickel prices and Indonesian policy on ore benchmarks."
+   },
+   {
+    "name": "Stainless steel rebars ('Jindal Infinity') and retail push",
+    "kind": "product",
+    "what": "The company makes stainless rebars at the 0.18 MTPA Ghaziabad long-products plant (Rathi/JSL Super Steel). In April 2026 it launched them in retail under the Jindal Infinity brand in Punjab, with Haryana, Andhra Pradesh and then a pan-India rollout planned. Rebars were about 25% of that plant's volume in Q4 FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Rathi acquired about two years before Nov 2025; retail launch April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "increase rebar to the maximum in future",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole long-products plant is 0.18 MTPA, about 5% of the 3.5 MT target. Rebars were about 25% of its volume, roughly 1%-2% of group volume.",
+    "earnings_effect": "Not stated. Rathi is said to be EBITDA positive.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "Jindal Stainless launches Jindal Infinity stainless steel rebars in Punjab, takes product to retail"
+     },
+     {
+      "doc": "T3",
+      "quote": "we intend to produce more stainless rebars, which for the last quarter was around 25% of the total volume."
+     }
+    ],
+    "watch": "Demand depends on public procurement mandates for coastal infrastructure, and retail adoption is unproven."
+   },
+   {
+    "name": "Ferritic (400-series) technology tie-up with JFE Steel and new grades",
+    "kind": "technology",
+    "what": "In September 2026 the company signed a paid technical assistance agreement with JFE Steel of Japan covering selected ferritic grades. Separately, it developed India's first high-aluminium stainless grade for automotive catalytic converters and two new 400-series grades, one of which opened a market in South Africa. The 400 series was 17% of volume in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "JFE agreement September 2026; new grades announced in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 17,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 17% is the whole 400 series' share of volume, not of the new grades. The JFE fee is undisclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figures for the new grades or for the JFE benefit. Management declined to quantify either.",
+    "earnings_effect": "Management says 400-series growth is only pursued if it adds to EBITDA per tonne. The JFE fee is a cost.",
+    "evidence": [
+     {
+      "doc": "F062",
+      "quote": "has entered into a Technical Assistance Agreement with JFE Steel Corporation, Japan, one of the world's leading steelmakers, to strengthen its manufacturing capabilities for selected ferritic stainless steel grades."
+     },
+     {
+      "doc": "T1",
+      "quote": "Key achievements include the development of India's first high-aluminum stainless steel grade for catalytic converters and development of two new 400 series grades, one of which has opened up a new market in South Africa."
+     }
+    ],
+    "watch": "The catalytic-converter grade still needs customer approvals, and the 400-series share has fallen from 27% in past years."
+   },
+   {
+    "name": "Defence and aerospace supplies",
+    "kind": "customer_class",
+    "what": "The company supplies stainless steel to defence land systems, aerospace, drones and satellite launches under the Jindal Defense and Aerospace name, which is part of JSL itself. Management cites good traction in aerospace but will not disclose products or volumes.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Highlighted in the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. The analyst asking described it as currently very small.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And if I can say more, focus is more towards aerospace, that's where we see good traction coming in, and we see good volumes coming in."
+     }
+    ],
+    "watch": "No volumes or revenue are disclosed, so scale cannot be verified."
+   },
+   {
+    "name": "Stainless steel fabrication for infrastructure (Jindal Stainless Steelway)",
+    "kind": "business_line",
+    "what": "The subsidiary Jindal Stainless Steelway opened its first fabrication facility at Patalganga near Mumbai, aimed at bridge and infrastructure structures. This moves the company from supplying material to offering fabrication.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Opened around November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 125,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹125 crore initial investment is stated. No capacity or revenue is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Jindal Stainless Steelway Limited, a subsidiary of JSL Group, has commenced operations at its first stainless steel fabrication facility in Patalganga near Mumbai."
+     },
+     {
+      "doc": "T3",
+      "quote": "Built with an initial investment of approximately INR125 crores, the facility marks a strategic milestone in our journey towards offering an integrated end-to-end solution for India's infrastructure sector."
+     }
+    ],
+    "watch": "Revenue and order flow from fabrication have not been disclosed."
+   },
+   {
+    "name": "New export markets (Japan, South Korea, Brazil, Colombia, South Africa)",
+    "kind": "geography",
+    "what": "The EU cut India's duty-free quota sharply, so the company has redirected exports to Japan, South Korea, Brazil, Colombia, South Africa, North America and the Middle East. Exports grew 36% YoY in Q2 FY27 to 11% of volume.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 11,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We hope to sustain the levels we have already attained.",
+     "market": null
+    },
+    "numbers_note": "The 11% and 36% cover all exports by volume, not only the new markets.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Exports in total are 11% of volume. Management says domestic sales stay the priority and does not expect a major rise in the export share. The new markets are not split out.",
+    "earnings_effect": "Management says it targets these markets only where margins are good.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Exports also registered a strong growth of 20% on quarter-on-quarter and 36% on year-on-year terms, accounting for 11% of total volumes in Q2 FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "Now we're very proud to say that Japan, which is one of the toughest countries on quality to enter, we have made a lot of breakthroughs there as well."
+     }
+    ],
+    "watch": "The gains largely replace lost European volume rather than add to it."
+   },
+   {
+    "name": "Maharashtra greenfield plant",
+    "kind": "capacity",
+    "what": "Management intends to build a large new plant in Maharashtra, starting with downstream and then upstream, as its main growth after FY29. Land acquisition is under way but slower than expected, and no plan has been published.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Discussed since at least November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or timeline has been stated. It is beyond the three-year window in any case.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we'll be needing maybe another quarter or two before we come out with clear Maharashtra plans."
+     }
+    ],
+    "watch": "Land acquisition delays have repeatedly pushed out the plan."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-17",
+    "what": "Supplied about 40% of the stainless steel for coach bodies of India's first hydrogen-powered train",
+    "customer": "Indian Railways (hydrogen train)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F049",
+    "quote": "Supplied about 40% of the total stainless steel requirement for coach bodies"
+   },
+   {
+    "date": "2026-01-22",
+    "what": "Stainless steel accepted by ICF Chennai for external side walls of Kolkata Metro cars",
+    "customer": "ICF Chennai / Kolkata Metro",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "I am pleased to report that our stainless steel has been accepted by ICF Chennai for the fabrication of external side walls of metro cars being supplied to the Kolkata Metro."
+   },
+   {
+    "date": "2026-12-03",
+    "what": "Rake of 45 lightweight stainless steel coil-tainers built with Western Carriers and flagged off with CONCOR",
+    "customer": "Western Carriers (India) Limited / CONCOR",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F086",
+    "quote": "The coil-tainers were developed jointly by WCIL and Jindal Stainless on a built-to-suit basis."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Prototype stainless steel salt container developed for Indian Railways",
+    "customer": "Indian Railways",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "has developed the country’s first stainless steel container for salt transport for Indian Railways."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-07",
+    "kind": "technology_tie_up",
+    "with": "JFE Steel Corporation, Japan",
+    "what": "Technical assistance agreement for selected ferritic grades",
+    "opens": "Better quality and process know-how in 400-series ferritic grades",
+    "value_cr": null,
+    "doc": "F062",
+    "quote": "has entered into a Technical Assistance Agreement with JFE Steel Corporation, Japan, one of the world's leading steelmakers, to strengthen its manufacturing capabilities for selected ferritic stainless steel grades."
+   },
+   {
+    "date": "2026-06-25",
+    "kind": "joint_venture",
+    "with": "PT Glory Metal Indonesia (Indonesian SMS joint venture)",
+    "what": "Reclassified from subsidiary to associate from 1 July 2026",
+    "opens": "Continued access to Indonesian slabs, with the partner now controlling operations",
+    "value_cr": null,
+    "doc": "F043",
+    "quote": "considered and approved the re-classification of PT Glory Metal Indonesia as an associate of the Company with effect from July 1, 2026."
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "partnership",
+    "with": "Oyster Renewable Energy",
+    "what": "315.6 MW solar-wind hybrid captive power project",
+    "opens": "Renewable power for plants, which helps with CBAM and costs",
+    "value_cr": 132,
+    "doc": "F026",
+    "quote": "includes a committed investment of ₹132 crore from Jindal Stainless."
+   },
+   {
+    "date": "2026-10-16",
+    "kind": "acquisition",
+    "with": "Oyster Renewable Energy (via Chromeni Steels)",
+    "what": "Equity stake in a special purpose vehicle for a 24 MW hybrid renewable project",
+    "opens": "Renewable power for the Mundra plant",
+    "value_cr": null,
+    "doc": "F077",
+    "quote": "to develop a 24 MW hybrid renewable energy project for meeting the power requirements of its plant."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "acquisition",
+    "with": "Ampin C&I Private Limited",
+    "what": "Additional stake in a special purpose vehicle for a 40 MW solar group captive project",
+    "opens": "Captive solar power",
+    "value_cr": null,
+    "doc": "F081",
+    "quote": "to develop a 40 MW solar group captive renewable energy project for meeting the power requirements of the Company’s plant(s)."
+   },
+   {
+    "date": "2025-11-11",
+    "kind": "partnership",
+    "with": "Greenzo Energy India Limited",
+    "what": "600 Nm3/hour green hydrogen plant at Jajpur",
+    "opens": "Green hydrogen to replace ammonia and lower emissions",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "We have partnered with Greenzo Energy India Limited to commission a green hydrogen plant at our Jajpur facility with a planned capacity of 600 NMQ per hour"
+   },
+   {
+    "date": "2026-09-18",
+    "kind": "mou",
+    "with": "National Council for Vocational Education and Training (NCVET)",
+    "what": "Recognition of the company as an Awarding Body",
+    "opens": "Government-recognised certification programmes for fabricators",
+    "value_cr": null,
+    "doc": "F065",
+    "quote": "Jindal Stainless, India’s leading stainless steel manufacturer has formally signed an agreement with the National Council for Vocational Education and Training (NCVET), under the Ministry of Skill Development and Entrepreneurship (MSDE), for its recognition as an Awarding Body."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "partnership",
+    "with": "Western Carriers (India) Limited and CONCOR",
+    "what": "Jointly developed lightweight stainless steel coil-tainers",
+    "opens": "A new logistics application for stainless steel",
+    "value_cr": null,
+    "doc": "F086",
+    "quote": "The coil-tainers were developed jointly by WCIL and Jindal Stainless on a built-to-suit basis."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Suspension of the Quality Control Order (until March 2027) has led to a surge of cheap, substandard imports, mainly 200-series from China",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Since April 2026 following the suspension of the quality control order, imports of substandard products, particularly from China and of Chinese origin, have increased significantly."
+   },
+   {
+    "condition": "Anti-dumping duty investigation by DGTR has been extended, with a decision hoped for around December 2026",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But we believe that by 31st of December, some decision should come into that."
+   },
+   {
+    "condition": "EU has cut India's duty-free quota, halving what the company can sell to Europe",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "at a time we were able to sell anything between around say 12,000 tons to Europe, today we cannot sell around more than 5,500 tons or 6,000 tons kind of numbers."
+   },
+   {
+    "condition": "Middle East conflict caused industrial gas (propane/LPG) shortages that hit Q1 FY27 output; supply stabilised in Q2, but costs and risk remain",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "industrial gas availability remained stable during Q2, with no reoccurrence of the challenges experienced in the previous quarter."
+   },
+   {
+    "condition": "Buyers increasingly choose materials on lifecycle cost, which widens stainless steel use in infrastructure, railways and other applications",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Now we see that life cycle cost is -- normally, people are considering life cycle cost for making a decision while choosing a product."
+   }
+  ],
+  "summary": "Most of what is new at Jindal Stainless is capacity and upstream integration, not a new business. It has commissioned a 1.2 MTPA melt shop in Indonesia, now an associate, and runs a nickel pig iron venture there. It is building HRAP and cold-rolling lines that lift cold-rolled capacity to 2.67 MT by FY28, in support of a target of 3.5 MT sales by FY29 against 2.57 MT in FY26. That target implies about 36% more volume, and the added downstream capacity alone is roughly a fifth of the target volume. Smaller new lines are stainless rebars sold at retail, a fabrication unit for infrastructure, defence and aerospace supplies, new ferritic and catalytic-converter grades backed by a JFE tie-up, and new export markets replacing lost European quota; none of these has disclosed revenue, and each is likely under a few percent of sales. On earnings, management raised FY27 EBITDA guidance to ₹20,000-22,000 per tonne on value-added mix, but cut volume growth guidance to 4%-6% after Q1 gas disruptions. The nickel venture adds volatile profit of US$500-1,500 per tonne of nickel. A planned amalgamation of four subsidiaries could bring about ₹100-125 crore of tax benefit once approved. Still unproven: the Indonesian melt shop ramp-up, timely HRAP commissioning, the steep H2 FY27 volume recovery, and relief from cheap imports, which depends on government action on the QCO and anti-dumping duty.",
+  "nothing_new_because": null
+ }
+}

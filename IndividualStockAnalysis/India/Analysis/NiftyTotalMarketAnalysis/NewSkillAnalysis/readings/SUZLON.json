@@ -1,0 +1,966 @@
+{
+ "symbol": "SUZLON",
+ "stamp": "2149c8f8dbd94a495b698dc2c127b51d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:41:52",
+ "usage": {
+  "input": 122871,
+  "output": 14974,
+  "seconds": 119
+ },
+ "cost_usd": 0.790964,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 18434.0,
+   "sales_prev_ttm_cr": 13768.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4876.0,
+   "sales_growth_latest_quarter": 0.25962283647636264,
+   "opm_pct": 15.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 190
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844943",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723777",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652411",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531647",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106438029",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-06-12",
+    "title": "Investor presentation",
+    "doc_id": "106662121",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106437061",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461253",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461890",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466273",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Proceedings and Voting Results of the meeting of the Unsecured Creditors of Suzlon Energy Limited held on Friday, 12th December 2025",
+    "doc_id": "106467288",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"Suzlon and Yanara extend partnership with 306 MW Wind Turbine Orders in Rajasthan\".",
+    "doc_id": "106469944",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Resignation — Resignation of Mr Vivek Srivastava as Other of the company w.e.f. December 26, 2025.",
+    "doc_id": "106479165",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Suzlon secures its first 248.5 MW Wind Order from ArcelorMittal\".",
+    "doc_id": "106509037",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106518444",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Suzlon Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521232",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106522479",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — Updation of information in terms of Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106526591",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — General Updates on Penalty",
+    "doc_id": "106537893",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates regarding penalty",
+    "doc_id": "106540718",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 24, 2026.",
+    "doc_id": "106543161",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Appointment — Appointment of Mr Girish Vanvari as Non- Executive Independent Director of the company w.e.f. February 24, 2026.",
+    "doc_id": "106543171",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Updation of information in terms of Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (the Listing Regulations ).'.",
+    "doc_id": "106543196",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106548353",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106564453",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106564458",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"Suzlon wins its sixth repeat order of 100 MW from GAIL\".",
+    "doc_id": "106564874",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Resignation — Resignation of Mr Sairam Prasad as Other of the company w.e.f. March 31, 2026.",
+    "doc_id": "106572280",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106583858",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106590222",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106593066",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106601835",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106605466",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-03",
+    "title": "Cessation — Cessation of Mr Gautam Doshi as Non- Executive Independent Director of the company w.e.f. May 04, 2026.",
+    "doc_id": "106607639",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106623407",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Suzlon 3 MW platform sales reach nearly 9 GW with a new 195 MW order from Sunsure Energy.\".",
+    "doc_id": "106635264",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Suzlon Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639044",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106644771",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106650061",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Appointment — Appointment of Mr Ashok Ramachandran as Other of the company w.e.f. Jun 04, 2026.",
+    "doc_id": "106650782",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106651644",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106652489",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"reveals its growth ambition of 10 GW RE Sales & 70 GW of AUM.\".",
+    "doc_id": "106653461",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106664508",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106673857",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106680558",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106707627",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Suzlon Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713445",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Resignation — Resignation of Mr Rajendra Mehta as Other of the company w.e.f. July 29, 2026.",
+    "doc_id": "106713473",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106713865",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106755161",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Appointment — Appointment of Ms Manjari Upadhye as Other of the company w.e.f. September 04, 2026.",
+    "doc_id": "106769333",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106774030",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106811531",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106815376",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Suzlon Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834353",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106836294",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106844967",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Disclosure with respect to cyber incident'.",
+    "doc_id": "106868790",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106870338",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106877823",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Suzlon Energy designs, makes, supplies and increasingly builds onshore wind turbines in India. It sells to commercial and industrial buyers, public-sector utilities and independent power producers, and services an installed fleet of about 16.5 GW. Its main segments are wind turbines with projects and EPC (₹14,040 crore of FY26 revenue of ₹16,679 crore, about 84%), operations and maintenance services (RE AMS, with EBITDA margins above 40%), and forging and foundry under SE Forge (₹597 crore in FY26). In Q2 FY27 revenue was ₹4,869 crore with an EBITDA margin of 14.8%; the order book is about 6 GW, the company has net cash, and it has 4.5 GW of manufacturing capacity.",
+  "new": [
+   {
+    "name": "RE DevCo: pre-developed wind sites sold as turnkey EPC projects",
+    "kind": "business_line",
+    "what": "Suzlon acquires land and grid connectivity in advance and then sells the site to customers as a full EPC wind project. This is meant to remove execution delays and raise the share of turnkey contracts. Orders booked through DevCo reached 600+ MW in the first four months of FY27, about 60% of new orders, and 900 MW by H1 FY27. In April 2026 Andhra Pradesh extended Suzlon's development rights for 2.1 GW. The share of EPC in the business rose from 22% to 32% year on year in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Land development was discussed from Q2 FY26. DevCo was launched as a vertical under Suzlon 2.0 in 2026, and DevCo-led orders were announced from June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EPC share to reach 50% by FY28 (Q4 FY26 call); 60%+ co-dev/EPC share by FY31 (Suzlon 2.0); DevCo capital allocation capped at about ₹500 crore",
+     "market": "22-25 GW of identified sites, of which about 8 GW are under active development"
+    },
+    "numbers_note": "DevCo orders are stated only in MW (900 MW in H1 FY27). Net capital deployed is ₹125-130 crore of the ₹500 crore allocation. This is working capital, not capex. The Q1 call had put it at ₹200-300 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At the Q2 FY27 average price of about ₹5.9 crore per MW that management stated, 900 MW of DevCo orders is roughly ₹5,300 crore, mostly delivered over the next 18 months. That is about 10-20% a year of trailing sales of ₹18,434 crore.",
+    "earnings_effect": "Management says DevCo contracts carry the same commercial terms as other orders and are 'value accretive'. However, the WTG contribution margin fell from 26.9% to 21.2% in Q2 FY27, which management attributes partly to customer and scope mix changes.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our DevCo shows a strong market acceptance, reflected in 900 megawatts of orders already booked in H1 '27."
+     },
+     {
+      "doc": "T2",
+      "quote": "Basically, it is the EPC. If you see last year, the same quarter, we were 22% share of EPC. And this year, we have 32% share of EPC."
+     },
+     {
+      "doc": "T3",
+      "quote": "Under this PIA, we have developmental rights for 2.1 gigawatts, 2,100 megawatt, out of which 775-megawatt is the PPA, which was signed earlier."
+     }
+    ],
+    "watch": "A higher EPC and project mix coincided with a sharp fall in WTG contribution margin, and the longer-dated year 3-5 DevCo orders have not yet been announced."
+   },
+   {
+    "name": "S175 5 MW turbine platform",
+    "kind": "product",
+    "what": "S175 is a new 5 MW class turbine for India's low-wind sites, replacing the 3 MW S144 as the flagship. The prototype has been commissioned. The first commercial order was 21 turbines (105 MW) from Sunsure Energy, with deliveries from end-2026 into 2027. Moving to larger turbines would also raise effective factory capacity, but needs new blade plants.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First turbine installed in May 2026; first order in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only order is stated in MW (105 MW). No rupee value is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one 105 MW order is disclosed, against an order book of about 6 GW that is mostly the 3 MW S144. No volume target is given for S175.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our RE Tech successfully commissioned the proto of first S175 5 megawatts turbine and secured the first customer order of 21 turbines of 105 megawatts."
+     },
+     {
+      "doc": "T2",
+      "quote": "For our domestic -- we've already got the first order of S175, which will start deliveries end of this year and next year."
+     }
+    ],
+    "watch": "The new platform's field reliability and its pace of adoption against the established S144 are unproven."
+   },
+   {
+    "name": "Exports via Blue Sky platform (Europe, Australia and others)",
+    "kind": "geography",
+    "what": "Suzlon is re-entering overseas markets with S163 6.x MW and 5 MW turbines (Blue Sky, launched in Madrid) and with 2 MW turbines for repowering in Europe and Australia. It plans to manufacture in India and sell globally. The turbines are in certification and no export order has been booked. Management expects to report export orders next year.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Blue Sky was launched at the Madrid wind fair in 2026. A President Europe was appointed around the Q3 FY26 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are looking at 3 gigawatts order book by FY31. We are looking at 1 gigawatts sale by FY31.",
+     "market": "Global installed wind 1,299 GW at end-2025, estimated 2,000 GW by 2030; additional repowering opportunity of about 18 GW"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "There are no orders yet. Management targets 1 GW of export sales by FY31, about two-fifths of Suzlon's FY26 deliveries of 2,456 MW. Since revenue would start no earlier than FY28, the share three years out is likely small.",
+    "earnings_effect": "This is in an investment phase. Upfront export, branding and travel costs are part of the about ₹50 crore Suzlon 2.0 opex that hit the Q2 EBITDA margin by about 1%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think next year we should be in a better position to start reporting our export orders."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking at 3 gigawatts order book by FY31. We are looking at 1 gigawatts sale by FY31."
+     }
+    ],
+    "watch": "Export timelines have slipped: orders were promised for FY27 on earlier calls and are now pushed to 'next year', pending certification."
+   },
+   {
+    "name": "Solar, battery storage (BESS) and FDRE integrated offering",
+    "kind": "business_line",
+    "what": "Under Suzlon 2.0 the company plans to add solar, battery storage and energy-management systems so it can sell firm round-the-clock (FDRE) renewable projects, not only wind. It will use an asset-light model with technology partners. No capex has been made. Teams are being hired and partner terms are being negotiated. A few customers have signed up for pilot orders of its hybrid controller. In Andhra Pradesh it intends to supply a full 775 MW FDRE project once the tariff is set.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced as part of Suzlon 2.0 in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "BESS: 'by FY31, we want to come with 3.1 gigawatts'; 10 GW RE sales by FY31 with a 75-25 wind / other split; 15% market share in solar + BESS",
+     "market": "20+ GW of serviceable solar assets near Suzlon service locations"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The FY31 target implies about 2.5 GW of non-wind sales (25% of 10 GW). However, there are no orders, no capex and no partner agreement yet, so the share three years out cannot be sized.",
+    "earnings_effect": "Not stated. Management says it wants to get it right because a poorly executed entry 'ends up not creating value accretive'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Your question on solar and BESS, as of now, no capex has been made. We are going for asset-light model."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our target is that by FY31, we want to come with 3.1 gigawatts and we are working in that direction."
+     }
+    ],
+    "watch": "Partnerships have been 'a couple of months' away since July 2026, and Suzlon has no track record in solar or BESS."
+   },
+   {
+    "name": "Repowering of old wind sites",
+    "kind": "business_line",
+    "what": "Suzlon is replacing old small turbines on India's best early wind sites with modern machines, using an S88-to-S120 upgrade path. It has won its first, small repowering order, from Tata, and is pursuing 2 MW repowering demand abroad.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First Indian repowering order was disclosed on the Q2 FY27 call (October 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 25 GW repowering potential in India"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one small order exists, of undisclosed size. The 25 GW market figure is given without a target for Suzlon.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And in India, we have already got first repowering order, as I mentioned, with Tatas, which we are working at a project site."
+     },
+     {
+      "doc": "T1",
+      "quote": "In India itself, there is a 25 gigawatts opportunity."
+     }
+    ],
+    "watch": "It is still at the pilot stage, with no disclosed volumes."
+   },
+   {
+    "name": "Renom multi-brand asset management",
+    "kind": "acquisition",
+    "what": "Renom, which Suzlon acquired, services wind fleets of other manufacturers, with 14 OEMs in its portfolio. It added about 178 MW in H1 FY27 and won close to 200 MW in the last quarter. It is central to the target of 70+ GW of assets under management by FY31.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquisition date is not stated in these documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "70+ GW RE AUM by FY31 (group-wide)",
+     "market": "32 GW multi-brand AMS TAM"
+    },
+    "numbers_note": "An investor on the call said ₹700-800 crore was paid and profit is about ₹4 crore a year. Management did not confirm these figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No Renom revenue is disclosed. Additions are in the low hundreds of MW per half-year.",
+    "earnings_effect": "Not stated for Renom. The group's service business earns EBITDA margins above 40%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In H1, I think we added about 178 megawatts in Renom."
+     },
+     {
+      "doc": "T1",
+      "quote": "We acquired it and, as I mentioned, I'm looking at this business to be scaled up to multi-gigawatts in time to come"
+     }
+    ],
+    "watch": "Returns on the acquisition price were questioned by an investor, and management gave no figures in reply."
+   },
+   {
+    "name": "SE Forge non-wind and export castings and forgings",
+    "kind": "business_line",
+    "what": "The forging and foundry subsidiary is pushing beyond Suzlon's own needs into exports, non-wind castings and bearings. FY26 revenue grew 22% to ₹597 crore and EBITDA 61% to ₹119 crore. Q2 FY27 revenue was ₹167 crore with ₹50 crore EBITDA.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Push into non-wind and exports was described from FY26.",
+    "numbers": {
+     "revenue_cr": 167,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 3.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Suzlon will be one third and two third will be non-Suzlon in FY '27.",
+     "market": null
+    },
+    "numbers_note": "The 3.4% share is computed from ₹167 crore against Q2 consolidated revenue of ₹4,869 crore. It includes sales to Suzlon, which was about half of SE Forge's revenue in FY26.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 revenue of ₹597 crore was about 3.6% of group revenue of ₹16,679 crore, and roughly half of it went to Suzlon itself.",
+    "earnings_effect": "Higher margin than the turbine business: Q2 EBITDA of ₹50 crore on ₹167 crore of revenue is about 30%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our foundry and forging continues to scale strongly, in Q2 delivering revenues of INR167 crores and EBITDA of INR50 crores with continued momentum driven by domestic demand and export growth."
+     }
+    ],
+    "watch": "Non-wind castings need long prototype approvals, and Gulf export customers were hit by the West Asia crisis."
+   },
+   {
+    "name": "AI-enabled smart blade factories, including 1 GW Thoothukudi plant",
+    "kind": "capacity",
+    "what": "Suzlon is building three AI-enabled blade factories to make longer blades for its 5 MW and larger turbines. The foundation for a ~1 GW blade plant in Tamil Nadu was laid in November 2026, costing about ₹200 crore from internal accruals, with completion in about 12 months.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced 2025-26; Thoothukudi foundation laid on 2026-11-25.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "Annual capex run rate about ₹700 crore, plus or minus ₹100 crore",
+     "market": null
+    },
+    "numbers_note": "₹200 crore is for the Thoothukudi plant only.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an enabler for the S175 and S163 turbines rather than a separate revenue line.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F054",
+      "quote": "This is to inform that the Honourable Chief Minister (CM) of Tamil Nadu has laid foundation for Suzlon’s 1 GW smart blade factory in Thoothukudi, Tamil Nadu."
+     }
+    ],
+    "watch": "It only pays off if orders for larger turbines materialise."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-25",
+    "what": "DevCo-led 400 MW EPC wind order, taking the partnership above 1 GW",
+    "customer": "Tata Power",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "Suzlon crosses 1 GW partnership with Tata Power following a DevCo led new 400 MW EPC order."
+   },
+   {
+    "date": "2025-12-17",
+    "what": "306 MW wind turbine orders in Rajasthan",
+    "customer": "Yanara",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "Suzlon and Yanara extend partnership with 306 MW Wind Turbine Orders in Rajasthan."
+   },
+   {
+    "date": "2026-08-25",
+    "what": "250 MW wind order",
+    "customer": "Torrent",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "Suzlon and Torrent partnership grows to over 1.3 GW with a new 250 MW wind order."
+   },
+   {
+    "date": "2026-01-28",
+    "what": "First 248.5 MW wind order, EPC from the development pipeline",
+    "customer": "ArcelorMittal",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "Suzlon secures its first 248.5 MW Wind Order from ArcelorMittal."
+   },
+   {
+    "date": "2026-07-23",
+    "what": "Maiden DevCo-led 201.6 MW wind order",
+    "customer": "Waaree Group",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F041",
+    "quote": "Suzlon powers Waaree Group’s renewable ambitions with a maiden DevCo led 201.6 MW wind order."
+   },
+   {
+    "date": "2026-09-08",
+    "what": "Maiden 200 MW wind order",
+    "customer": "Ayana Renewable Power",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "Suzlon wins its maiden 200 MW wind energy order from Ayana Renewable Power."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "195 MW order for the 3 MW platform",
+    "customer": "Sunsure Energy",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "Suzlon 3 MW platform sales reach nearly 9 GW with a new 195 MW order from Sunsure Energy."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "First commercial order for the S175 5 MW turbine, 105 MW",
+    "customer": "Sunsure Energy",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "Suzlon's S175 (5.0 MW) marks a strong commercial debut with a 105 MW order from Sunsure Energy."
+   },
+   {
+    "date": "2026-03-24",
+    "what": "Sixth repeat order, 100 MW",
+    "customer": "GAIL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F021",
+    "quote": "Suzlon wins its sixth repeat order of 100 MW from GAIL."
+   },
+   {
+    "date": null,
+    "what": "First repowering order in India, small",
+    "customer": "Tata",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "And in India, we have already got first repowering order, as I mentioned, with Tatas, which we are working at a project site."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "Q2 FY27 (call of 2026-10-29); stated in MW only, about 6 GW",
+   "doc": "T1",
+   "quote": "Our order book of 6 gigawatts reaffirms our market leadership."
+  },
+  "partnerships": [
+   {
+    "date": "2026-04",
+    "kind": "partnership",
+    "with": "Government of Andhra Pradesh (NREDCAP)",
+    "what": "The project implementation agreement giving Suzlon development rights was extended by 24 months.",
+    "opens": "Rights to develop 2.1 GW: 775 MW of FDRE with a PPA and 1,325 MW to be converted into EPC contracts.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Under this PIA, we have developmental rights for 2.1 gigawatts, 2,100 megawatt, out of which 775-megawatt is the PPA, which was signed earlier."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed prospective BESS/FDRE partners (not yet signed)",
+    "what": "Terms are being negotiated for storage and integrated FDRE offerings.",
+    "opens": "Entry into battery storage and firm round-the-clock renewable projects.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "With respect to integrated offering in terms of FDRE, we are in active discussions and finalizing the terms with prospective partners."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Renom",
+    "what": "Acquisition of a multi-brand wind asset-management company.",
+    "opens": "Servicing fleets of other turbine makers.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We acquired it and, as I mentioned, I'm looking at this business to be scaled up to multi-gigawatts in time to come"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian wind installations expected to rise from about 6 GW in FY26 to over 10 GW in the near term and 15 GW by FY31, driven by evening-peak and FDRE demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This sets the stage for a multi-year growth cycle, with annual installations expected to cross 10 gigawatts in the near term and reach 15 gigawatts by FY31."
+   },
+   {
+    "condition": "ALMM local-content rules for wind turbines favour domestic manufacturers; Suzlon has 80%+ local content",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So ALMM, as you know, provides a level playing field for the Indian OEMs, especially Suzlon, reducing the price gap and ensuring quality of wind turbine gets added to the grid."
+   },
+   {
+    "condition": "Commodity and currency volatility from the West Asia crisis, only partly passed through to customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I would say commodity and FX impact put together has about a 50-basis point impact."
+   },
+   {
+    "condition": "New domestic competitors such as Adani and JSW are winning orders, including from Suzlon customers",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "You are right, we have Adani, JSW and many other competitors in the Indian wind"
+   },
+   {
+    "condition": "Land, right-of-way and grid connectivity bottlenecks delay wind projects",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Wind projects are running on avg. ~9 months delayed vs. ~3 months delay for Solar projects"
+   }
+  ],
+  "summary": "Suzlon is still mainly an Indian wind turbine maker. What is genuinely new is the Suzlon 2.0 plan to become a full-stack renewables company. The most advanced part is the DevCo model, which sells pre-developed sites as turnkey EPC projects: 900 MW of orders were booked through it in H1 FY27, likely about 10-25% of annual sales as they execute, plus 2.1 GW of Andhra Pradesh development rights. Newer bets are at early stages: the S175 5 MW turbine has one 105 MW order, exports via the Blue Sky platform are still in certification with orders expected next year (target 1 GW of sales by FY31), and solar and battery storage have no capex, partner or orders yet. SE Forge's non-wind and export push and Renom's multi-brand servicing are small, higher-margin adjacencies. The shift toward EPC and scope has coincided with lower margins. In the latest call management cut its FY27 EBITDA margin guidance from about 17% to 15% plus about 1%, citing customer and scope mix, Suzlon 2.0 costs and West Asia commodity and FX pressure, and WTG contribution margin fell to 21.2% from 26.9%. Whether the new lines lift earnings rather than dilute them, and whether exports and storage ever reach scale, is unproven.",
+  "nothing_new_because": null
+ }
+}

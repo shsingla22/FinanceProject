@@ -1,0 +1,530 @@
+{
+ "symbol": "BAJAJHFL",
+ "stamp": "f050468633b7f46ea47e9d9f86289526",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:34:13",
+ "usage": {
+  "input": 148193,
+  "output": 6598,
+  "seconds": 54
+ },
+ "cost_usd": 0.7247319999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12101.0,
+   "sales_prev_ttm_cr": 10317.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3251.0,
+   "sales_growth_latest_quarter": 0.18304221251819497,
+   "opm_pct": 31.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 161
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106827509",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725072",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608494",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525305",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439428",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-07",
+    "title": "Investor presentation",
+    "doc_id": "106880088",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820218",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — submission of Half-Yearly Report for FY2025-26 containing the financial performance of the Company including summary of key developments during the half year ended 30 September 2025.",
+    "doc_id": "106436037",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106441386",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Bajaj Housing Finance Limited has informed the Exchange that Proposed sale of certain equity shares of the face value of Rs. 10 each ( Equity Shares ) of Bajaj Housing Finance Limited ( the Company ) held by Bajaj Finance Limited who is a promoter of the Company ( the Seller ) in the open market for achieving minimum public shareholding ( Sale ).",
+    "doc_id": "106458208",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — 'information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015'",
+    "doc_id": "106486838",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106494414",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — ESG Rating received from ESG Risk Assessments and Insights Limited.",
+    "doc_id": "106500622",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106504539",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Bajaj Housing Finance Limited has submitted to the Exchange, the financial results for the period ended 31 December 2025.",
+    "doc_id": "106515999",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Appointment — Appointment of Mr Ajay Kumar Choudhary as Non- Executive Independent Director of the company w.e.f. March 01, 2026.",
+    "doc_id": "106516094",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106540968",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106548002",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Outcome of Board Meeting — changes in the Senior Management Personnel.",
+    "doc_id": "106559212",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Change in Management — changes in the Senior Management Personnel.",
+    "doc_id": "106559213",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015'",
+    "doc_id": "106579286",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106592591",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Board Meeting held on 27 April 2026, for approving audited financial results of the Company for the quarter and year ended 31 March 2026",
+    "doc_id": "106601167",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106618282",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106627240",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106643132",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106655851",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106661988",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106683022",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015''.",
+    "doc_id": "106684723",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015 (Update)'.",
+    "doc_id": "106684897",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Annual Report for FY2026 and Notice of 18th Annual General Meeting'.",
+    "doc_id": "106686894",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY2026.'.",
+    "doc_id": "106686900",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106688725",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Bajaj Housing Finance Limited has submitted to the Exchange, the unaudited financial results for the period ended 30 June 2026.",
+    "doc_id": "106715357",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106715792",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — ESG Rating received from SES ESG Research Private Limited.",
+    "doc_id": "106723363",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106723466",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — ESG Rating received from ESG Risk Assessments & Insights Limited.",
+    "doc_id": "106730716",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — ESG Rating received from CRISIL ESG Ratings & Analytics Limited",
+    "doc_id": "106736267",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG Rating received from NSE Sustainability Ratings and Analytics Limited.",
+    "doc_id": "106768514",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating received from Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
+    "doc_id": "106784206",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "General Updates — General Updates Information Under Regulation 30 of SEBI Listing Regulations, 2015, read with Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106806157",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Bajaj Housing Finance Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106820148",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Resignation — Resignation of Gaurav Kalani - Chief Financial Officer",
+    "doc_id": "106826590",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106826616",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Half-Yearly Report for FY2026-27 containing the financial performance of the Company.",
+    "doc_id": "106845491",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bajaj Housing Finance is a non-deposit-taking housing finance company in the Bajaj group. Bajaj Finance holds 86.70% of it. It lends against property to salaried, self-employed and professional customers and to developers and commercial-property owners. At 30 September 2026 its assets under management were ₹1,58,205 crore: home loans 53.9%, lease rental discounting 24.0%, loan against property 10.3%, developer finance 10.7% and others 1.1%. Interest income was ₹3,052 crore in Q2 FY27 and net total income ₹1,254 crore. The documents give each segment's share of assets under management, not its share of income.",
+  "new": [
+   {
+    "name": "Sambhav Home Loans (near-prime and affordable housing)",
+    "kind": "customer_class",
+    "what": "This is a dedicated business unit that lends home loans to near-prime borrowers (₹30–75 lakh tickets) and to affordable-housing borrowers (₹10–40 lakh tickets), outside the company's traditional prime customers. It now has its own teams, credit hubs and products. It operates in 73 urban and 72 rural locations. Monthly disbursements rose from ₹325–350 crore in Q3 FY26 to ₹500–515 crore in Q2 FY27, and Sambhav was 16% of home loan originations in Q2. It matters because it earns roughly 1.25–1.5 percentage points more yield than prime lending, and management presents it as a hedge against margin compression in prime home loans.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in Q2 FY25 as a dedicated unit; the company says it had lent to these segments before setting up the unit.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹600+ crore monthly disbursement run rate by March 2027; around 20% of home loan mix next year and 30% in 3–4 years; medium-term (FY31) 12–15% of BHFL AUM and ₹1,500–2,000 crore monthly originations",
+     "market": "~30% addressable market opportunity for Sambhav home loans of the overall home loans monthly acquisition"
+    },
+    "numbers_note": "The documents give no revenue figure for Sambhav. Its assets under management were about ₹9,000 crore in April 2026 (T3), and the December 2026 presentation puts it at about 6–7% of BHFL's assets under management. The 1.5x growth refers to the monthly disbursement run rate from Q3 FY26 to Q2 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Sambhav is about 6–7% of the company's assets under management today, and management targets 12–15% over the medium term (FY31). It yields 1.25–1.5 percentage points more than prime lending, so its share of interest income should run somewhat above its share of assets. On that basis it can plausibly reach around 10% or more of total income (TTM sales ₹12,101 crore) in about three years.",
+    "earnings_effect": "Management says it raises yields and margins on the home loan book. It is still in an investment phase, though. Investment in near-prime is planned through FY28 and in affordable through FY29. Management says salary costs will stay elevated for the next one and a half to two years, which caps the improvement in opex to net total income for now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Business crossed a critical milestone of INR500 crores monthly disbursement run rate in the last quarter with quarterly improvement in disbursement growth, and now Sambhav constitutes 16% of overall home loan originations in Q2."
+     },
+     {
+      "doc": "T1",
+      "quote": "In a longer term, longer term means I am saying 3 years, or 3.5 years, 4 years, we'll take it to 30% of our home loan mix."
+     },
+     {
+      "doc": "T5",
+      "quote": "On an aggregate level, the yield, if I collect the entire non-prime business including affordable, yield will be a differential of close to 1.25 to 1.5% from the pure prime business."
+     }
+    ],
+    "watch": "The book is young (average around 12 months on books), so credit losses in near-prime and affordable lending, which typically surface after about 24 months, are not yet tested."
+   },
+   {
+    "name": "AI tools across sourcing, underwriting and servicing",
+    "kind": "technology",
+    "what": "From Q1 FY27 the company began reporting AI tools deployed across the loan life cycle. These include a voice agent for lead generation, sales and credit call intelligence, collateral geo-analytics, an AI customer-assist service and an AI interview agent for hiring. In September 2026 the tools were linked to about ₹56 crore of disbursals from sales-call intelligence and about ₹11 crore from the voice agent. Retail credit memos had 60% AI coverage. The tools support efficiency and controls rather than forming a separate revenue line.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Presented as a new panel in the Q1 FY27 deck (July 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Opex to NTI of 14–15% over the medium term, with AI and digitisation cited as levers",
+     "market": null
+    },
+    "numbers_note": "₹56 crore and ₹11 crore are monthly disbursals sourced through the tools in September 2026. They are not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal capability, not a revenue line, and the documents give nothing to size it as a share of sales. The September 2026 disbursals of ₹67 crore are small against about ₹6,600 crore of monthly disbursals (₹19,935 crore a quarter).",
+    "earnings_effect": "Management presents the tools as supporting lower costs and tighter controls. The medium-term goal is opex to NTI of 14–15%, against 19.1% in Q2 FY27. The documents do not quantify the tools' own effect.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have added this new panel in the deck to share an update on few AI initiatives which have been deployed by the company to improve internal controllership and efficiencies on one side and customer experience on the other."
+     },
+     {
+      "doc": "P2",
+      "quote": "~56 Cr disbursal from sales call intelligence and ~11 Cr disbursal from voice agent in Sep’26"
+     }
+    ],
+    "watch": "It is unproven that the tools will cut costs enough to reach the 14–15% opex-to-NTI goal while Sambhav keeps adding staff."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The repo rate was hiked in October 2026. The company says loan pricing on its existing book will move in line with funding costs. The risk is that banks do not raise rates on new loans as fast, which would increase balance-transfer attrition and slow growth in assets under management.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The repo mix rightfully will result into pressure in terms of cost of fund going up."
+   },
+   {
+    "condition": "Draft regulation on insurance commissions would reduce cross-sell income. Cross-sell income is 10–11% of the company's profit before tax, and only part of the loss can be offset.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Balance 6%-7% impact on the PBT is likely to be there, which will also have an impact on opex to NTI in the next year."
+   },
+   {
+    "condition": "Public and private sector banks compete heavily on pricing in prime home loans, which puts pressure on yields and drives balance-transfers out of the company's book.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "FCNR or no FCNR, I think public sector banks and private sector bank, we consider competitive pressure in pricing in prime as a feature, not as a novelty."
+   },
+   {
+    "condition": "Housing demand has levelled off as house-price expectations stopped rising. Industry home loan growth was about 9–10% in FY26.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So I will say the demand is stabilized or a bit muted compared to the previous two years."
+   }
+  ],
+  "summary": "The one meaningful new business at Bajaj Housing Finance is Sambhav Home Loans. It is an extension into near-prime and affordable home buyers, set up as a dedicated unit in Q2 FY25. Monthly disbursements have grown about 1.5x in three quarters to ₹500–515 crore, and Sambhav was 16% of home loan originations in Q2 FY27. It is about 6–7% of the company's assets under management today, against a medium-term target of 12–15% and ₹1,500–2,000 crore of monthly originations. Because it yields about 1.25–1.5 percentage points more than prime lending, it could reach roughly a tenth or more of income in about three years and help offset margin pressure in prime lending. For now it raises salary costs, because the company is still investing in staff and locations. Its credit quality is not yet proven on a seasoned book. The AI initiatives aim at efficiency rather than revenue. The December 2026 Investor Day also set out plans for a higher-yielding portfolio mix, more developer finance and small-ticket developer loans, but these are stated intentions with little built so far. There were no large orders, partnerships or acquisitions. The industry backdrop of the October repo hike, possible curbs on insurance commissions and bank price competition is mostly a headwind.",
+  "nothing_new_because": null
+ }
+}

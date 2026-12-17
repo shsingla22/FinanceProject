@@ -1,0 +1,567 @@
+{
+ "symbol": "INDOMIM",
+ "stamp": "edc8848ec22293469cd37d0b2a5d35c9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:38:28",
+ "usage": {
+  "input": 37426,
+  "output": 12795,
+  "seconds": 101
+ },
+ "cost_usd": 0.405604,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4652.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1272.0,
+   "sales_growth_latest_quarter": 0.1428571428571428,
+   "opm_pct": 30.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 175
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865025",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106862102",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — ''.",
+    "doc_id": "106731330",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — Disclosure under Regulation 30 (5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106731360",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Intimation under Regulation 8 (2) of the Securities and Exchange Board of India (Prohibition of Insider Trading), Regulations 2015 ( SEBI PIT Regulations ).'.",
+    "doc_id": "106731369",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Outcome of Board Meeting — Un-audited (Standalone and Consolidated) Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106747602",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 17, 2026.",
+    "doc_id": "106747604",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Inland letter to shareholders of INDO-MIM Limited in Compliance with Regulation 36(1)(b) of the Listing Regulations.",
+    "doc_id": "106762479",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Intimation for change of Corporate Identification Number (CIN) and Listing Status of the Company.",
+    "doc_id": "106808317",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Outcome of the Board of Directors Meeting held today i.e. Wednesday, October 14, 2026, pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106817724",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 14, 2026.",
+    "doc_id": "106817733",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Acquisition — Acquisition.",
+    "doc_id": "106817745",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — INDO-MIM Limited has submitted to the Exchange, the Un-audited (Standalone and Consolidated) Financial Results of the Company for the quarter and half year ended on September 30, 2026",
+    "doc_id": "106860034",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held today i.e., Friday, November 13, 2026, pursuant to Regulation 30 and 33 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106860038",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Acquisition — the Proposal to make investment in Meena Solar Power Park Private Limited to acquire 6.5% equity stake under group captive scheme.",
+    "doc_id": "106860042",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Acquisition — Updates on Acquisition Execution of Agreements with M/s. Meena Solar Power Park Private Limited.",
+    "doc_id": "106864905",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "INDO-MIM, which listed on NSE and BSE on 30 July 2026, makes precision-engineered metal components. Its main processes are metal injection moulding (MIM, 60% of H1 FY27 revenue), investment casting (19%) and precision machining (8%), plus small powder and medical-device lines; electronic components and other items make up 11%. By end market, H1 FY27 sales of ₹2,490.6 crore split into automotive 25%, defence 20%, medical 19%, consumer 16%, aerospace 9% and electronic component manufacturing (ECM) 11%. About 80% of the business is exports, and about 55% of sales came from the US last year. Consolidated subsidiaries are Indo-MIM Inc. (USA), Triax Industries (USA), Conway Marsh Garrett (UK), Phoenix DeVentures and Indo-MIM Arms Components.",
+  "new": [
+   {
+    "name": "Aerospace engine parts and machining, including a long-term Safran contract",
+    "kind": "business_line",
+    "what": "The aerospace product group is the company's fastest-growing established segment. It makes castings and machined parts for aero-engine and other aerospace uses, and it signed a long-term contract with Safran Aircraft Engines in about October 2026. Management says each OEM agreement opens more part numbers. It plans to add at least 400 aerospace components this year to the roughly 1,200 it already makes.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management says it flagged aerospace machining and casting as growth areas 'even at the time of listing'; the Safran deal was signed the month before the November 2026 call.",
+    "numbers": {
+     "revenue_cr": 223.9,
+     "revenue_period": "H1 FY27 (Apr–Sep 2026)",
+     "share_of_sales_pct": 9,
+     "growth_pct": 31.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "increase at least by 400 components in the current year (on about 1,200 aerospace components today)",
+     "market": null
+    },
+    "numbers_note": "The value of the Safran contract is not disclosed. The H1 FY26 base was ₹170.3 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Aerospace is 9% of H1 FY27 sales (₹223.9 crore) and grew 31.5%, against 11.8% for the company. If that gap persists, its share would pass 10% within about three years. No revenue target is given.",
+    "earnings_effect": "Not stated for aerospace specifically. Management says margins depend on component mix and do not disclose segment margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Safran, it's a long-term contract. I don't think we can really talk about the numbers quite yet."
+     },
+     {
+      "doc": "T1",
+      "quote": "We had indicated earlier that about 1,200 components we do for aerospace business right now. Our job is to increase at least by 400 components in the current year is what we had indicated earlier."
+     },
+     {
+      "doc": "T1",
+      "quote": "aerospace business is up by about 31.5 percentage. It contributes 9% of our business."
+     }
+    ],
+    "watch": "Aerospace programmes take long to mature, and the Safran contract still has to be executed before it leads to more work."
+   },
+   {
+    "name": "Industrial gas turbine (IGT) castings through Triax and the Tirupati plant",
+    "kind": "business_line",
+    "what": "Triax (USA) and the Tirupati casting facility supply aerofoils, casings and housings for industrial gas turbines and aero engines. Management describes IGT demand as booming and says it has had zero cancellations. Triax is still loss-making but is guided to reach EBITDA breakeven this year on about $32–35 million of revenue, and to turn the corner next year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management says both Triax and Tirupati have seen many IGT programmes 'for the past three years'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Triax: about $32 million-$35 million of top line in the current year, at EBITDA neutral",
+     "market": "IGT 'going to be booming… at least for the next decade to 15 years'"
+    },
+    "numbers_note": "$32–35 million is about ₹272–298 crore at 85 per US$. The documents give no exchange rate, so 85 is assumed. The presentation's entity bridge does not clearly label Triax's H1 revenue or loss.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A Triax revenue of $32–35 million (about ₹272–298 crore) is about 6% of trailing sales of ₹4,652 crore. Tirupati's IGT output is not separately quantified.",
+    "earnings_effect": "Triax is currently a loss-making drag on consolidated profit. Management expects it to be close to EBITDA neutral by year-end and to turn the corner next year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, Triax, we had indicated that we will be doing about $32 million-$35 million of top line in the current year, and at that time, we will be at EBITDA neutral."
+     },
+     {
+      "doc": "T1",
+      "quote": "IGT is going to be booming, it looks like, at least for the next decade to 15 years, as the generation requirements associated with the gas turbines continue to mount."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, zero cancellations."
+     }
+    ],
+    "watch": "Triax has yet to reach breakeven; management wants it to be cash-flow positive before saying more."
+   },
+   {
+    "name": "Components for humanoid robots",
+    "kind": "customer_class",
+    "what": "The company is developing MIM parts, and MIM parts with machining, for humanoid robot makers. Management says it is working with what would basically be all the major players in the space. No revenue has been reported, and a numbers update is promised for January.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Not dated; described as active development programmes as of November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We will have a better update in January on its impact in fiscal 2028.",
+     "market": "Not quantified; management says even 10% of the volumes customers talk about would 'move the dial'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or volume figure is given. Management declined to give numbers until orders arrive.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We cannot talk numbers at this point, but we have active programs under development."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are not just doing MIM parts in that space. We are also doing MIM parts plus machining."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will have a better update in January on its impact in fiscal 2028."
+     }
+    ],
+    "watch": "Everything depends on humanoid volumes that customers have announced but not yet ordered."
+   },
+   {
+    "name": "Components for private satellite and space companies",
+    "kind": "customer_class",
+    "what": "The company is working on MIM, casting and machining parts for private satellite and space customers, which management calls a growth industry with 'very significant' volumes. No revenue or order figure is given.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Not dated; described as an emerging requirement as of November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are stated. Management says it will say more on the impact in January.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There are some new emerging requirements for engineered components, starting from private satellite companies to humanoid robot companies."
+     },
+     {
+      "doc": "T1",
+      "quote": "When it comes to the space-based applications, what we are seeing there is it is not just MIM, it is across the group. So, it is MIM, it is castings, and it is machining."
+     }
+    ],
+    "watch": "There are no orders or revenue yet, and management says it counts only 'chicks which have hatched'."
+   },
+   {
+    "name": "Vietnam subsidiary for electronic component manufacturing",
+    "kind": "geography",
+    "what": "The company has set up a subsidiary in Vietnam tied to its ECM segment. Development work will be done there, and management says this should ultimately push up business in India. Revenue is expected from fiscal 2028. The customer is not named.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Set up recently, as of the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We should be expecting that to start generating revenue in fiscal 2028.",
+     "market": null
+    },
+    "numbers_note": "The existing ECM segment had ₹268.1 crore of revenue in H1 FY27 (11% of sales), down 40.5%, against a full-year budget of about ₹480–500 crore. No separate figure is given for Vietnam.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capex or customer figure is given for Vietnam. The parent ECM segment is about 11% of sales today and is shrinking this year.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, you've seen the expansion into Vietnam. That is related to our electronic component manufacturing segment. We should be expecting that to start generating revenue in fiscal 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "As far as Vietnam is concerned, what we are going to do is development work will be done in Vietnam. It will actually push up the business in India ultimately."
+     }
+    ],
+    "watch": "The ECM business is down about 40% this year and depends on a customer the company will not name."
+   },
+   {
+    "name": "MIM parts for the smartphone value chain in India",
+    "kind": "product",
+    "what": "The company hopes to supply MIM components for smartphones made in India. Development programmes are increasing, but there are no numbers yet, and management says the customer has delayed the start. Tool orders would be the first sign, and clarity is expected by Q4.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not dated; discussed as a proposed supply in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are stated. Management says it will know more by the end of Q4.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We're seeing definitely an uptick in the number of development programs, but it still hasn't translated into numbers yet"
+     },
+     {
+      "doc": "T1",
+      "quote": "Right now, there is a delay from the customer side for sure, for start of MIM components in India."
+     }
+    ],
+    "watch": "The start is delayed by the customer, and no tool orders have yet been received."
+   },
+   {
+    "name": "Iron powder plant (3,000 tonnes a year) and expanded stainless steel powder supply",
+    "kind": "capacity",
+    "what": "The company is building an iron powder facility of about 3,000 tonnes a year, mainly for supply-chain security. It will use 1,500–2,000 tonnes itself and sell 1,000–1,500 tonnes to outside customers for undisclosed applications. Separately, a very large customer wants more stainless steel powder, and the company is evaluating a facility for it. Powders are about 1% of sales today.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Being put up as of November 2026.",
+    "numbers": {
+     "revenue_cr": 23.2,
+     "revenue_period": "H1 FY27, existing powders segment",
+     "share_of_sales_pct": 1,
+     "growth_pct": -7.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Roughly about 3,000 tons per annum",
+     "market": null
+    },
+    "numbers_note": "The revenue and growth figures are for the existing powders segment (P1), not the new plant. No capex is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity of 3,000 tonnes a year is given, of which 1,000–1,500 tonnes is for sale, but no price or revenue figure is stated.",
+    "earnings_effect": "Management assumes no margin benefit for now. Operating leverage would come only at about 70–80% utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Right now, what we are putting up is an iron powder manufacturing facility. Roughly about 3,000 tons per annum is what we will be producing out of that."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will need about 1,500 tons- 2,000 tons for our expanded requirements. Maybe about 1,000 tons- 1,500 tons will be available for sale."
+     },
+     {
+      "doc": "T1",
+      "quote": "As far as margin assumptions are concerned, right now we do not assume any margin."
+     }
+    ],
+    "watch": "Outside powder customers and applications are unnamed, and full utilisation will take time."
+   },
+   {
+    "name": "Small-arms components for newly licensed Indian manufacturers",
+    "kind": "customer_class",
+    "what": "About 30 Indian companies have been licensed to make small arms. INDO-MIM says it is the component supplier to most of them and has given first samples. Orders depend on government orders to these makers. A new subsidiary, Indo-MIM Arms Components, appears in the H1 FY27 consolidation.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Samples given as of November 2026. Indo-MIM Arms Components first appears among subsidiaries in H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expecting it to grow in India significantly in the next two years",
+     "market": "About 30 companies or so have got license for manufacture of small arms"
+    },
+    "numbers_note": "The whole defence product group was ₹493.8 crore in H1 FY27 (20% of sales, +19.3%), but that is mostly the existing business. No figure is given for India small arms.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figure is given for the Indian small-arms opportunity.",
+    "earnings_effect": "Not stated specifically. The presentation says years with a higher defence or medical mix carry higher margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "About 30 companies or so have got license for manufacture of small arms."
+     },
+     {
+      "doc": "T1",
+      "quote": "For more or less most of the companies, we are the component suppliers and we have given the first set of samples to them."
+     },
+     {
+      "doc": "P1",
+      "quote": "H1 FY27 Subsidiaries: Indo-MIM Inc. USA, Triax Industries, Conway Marsh Garrett Technologies, Phoenix DeVentures, Indo-MIM Arms Components."
+     }
+    ],
+    "watch": "Revenue comes only when the licensed makers win government orders, which have not yet been placed."
+   },
+   {
+    "name": "Manufacturing entry into Europe through acquisition or greenfield plant",
+    "kind": "acquisition",
+    "what": "The company wants manufacturing in Europe 'for Europe' within 12–18 months. It is talking to MIM, vacuum-casting and gas-turbine supply-chain companies with revenue of about $20–50 million. If no deal closes, it will build a greenfield plant. It is also looking at US and Singapore targets.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Management says M&A activity started four years ago; the Europe plan was stated in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a strong entry into Europe with boots on the ground in the next 12-18 months",
+     "market": null
+    },
+    "numbers_note": "Target company sizes of $20–50 million are about ₹170–425 crore at 85 per US$; the documents give no exchange rate, so 85 is assumed. It is not stated whether these are revenues or deal values.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No deal has been agreed. Target sizes of $20–50 million each (about ₹170–425 crore) would be about 4–9% of trailing sales of ₹4,652 crore if they are revenues, which the documents do not state.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The target areas for us in Europe, we want to make a strong entry into Europe with boots on the ground in the next 12-18 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "They're not huge companies, in the range of maybe $20 million, $30 million, $40 million, $50 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "If they don't close, we are going to do greenfield in Europe, and we have the capacity to do it."
+     }
+    ],
+    "watch": "Management itself says 'there is every chance we may not be able to buy' and gives no timeframe."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Long-term contract with Safran Aircraft Engines for aerospace components, signed about a month before the 16 November 2026 call. Management says other OEM agreements have also been signed.",
+    "customer": "Safran Aircraft Engines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Safran, it's a long-term contract. I don't think we can really talk about the numbers quite yet."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-17",
+    "kind": "acquisition",
+    "with": "Meena Solar Power Park Private Limited",
+    "what": "Acquisition of a 6.5% equity stake, with a power purchase agreement, under the group captive scheme.",
+    "opens": "Supply of electricity under a group captive solar arrangement. This is not a new business line.",
+    "value_cr": 0.00975,
+    "doc": "F014",
+    "quote": "acquisition of 6.5% of equity Shares Capital in Target Company for an aggregate consideration not exceeding Rs. 97,500 (Rupees Ninety-Seven Thousand and Five Hundred) for the purpose of Purchasing Electricity under Group Captive Scheme"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A boom in industrial gas turbine demand to meet power generation needs, with OEMs seeking outside capacity and no order cancellations so far.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "IGT is going to be booming, it looks like, at least for the next decade to 15 years, as the generation requirements associated with the gas turbines continue to mount."
+   },
+   {
+    "condition": "Higher defence spending is leading European aerospace OEMs to free up their own capacity for military work and source civilian parts overseas.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "what you're seeing now is the European OEMs start making room for capacity for basically other programs which are military-related, generally due to the increases in defense spending."
+   },
+   {
+    "condition": "A new and fast-emerging market for drone components, alongside more IGT and civilian aerospace programmes.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We're seeing a big increase in the number of IGT programs, in the civilian aerospace programs, along with very, very significant activity in the drone component space, which is emerging right now."
+   },
+   {
+    "condition": "Customers in the company's growth industries are chasing suppliers that have the capability to deliver.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It's a good kind of situation to be in, where the customers are chasing the suppliers."
+   },
+   {
+    "condition": "US tariffs on imports. About 55% of sales go to the US, but goods are shipped on DDU terms, so the tariff is borne by the customer.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We export the components on DDU basis. The impact is on the customer. It is not on us."
+   }
+  ],
+  "summary": "INDO-MIM is a ₹4,652 crore (trailing four quarters) maker of precision metal parts, mostly by metal injection moulding, sold largely for export to automotive, defence, medical, consumer and aerospace customers. What is genuinely new is concentrated in aerospace, industrial gas turbine (IGT) and emerging end markets. Aerospace (9% of sales, +31.5%, with a new long-term Safran contract) and IGT castings (Triax guided to about $32–35 million of revenue, roughly ₹272–298 crore at an assumed 85 per US$) are already in the numbers and could together exceed 15% of sales within three years if current growth holds. Humanoid robot parts, private satellite parts, India smartphone MIM parts, small-arms components for India's newly licensed makers, a Vietnam ECM subsidiary and an iron powder plant are all at the development stage, with no revenue figures given; management promises an update in January. A European acquisition or greenfield plant is only announced. On earnings, Triax is still a loss-making drag heading to EBITDA breakeven, the powder plant is assumed to add no margin yet, and the presentation calls the H1 FY27 EBITDA margin of 32% elevated against a stated normal range of 20–25%. The documents differ on full-year profit: the presentation (P1) says management 'expects to do better than these targets' of ₹5,000 crore revenue and ₹850 crore bottom line, while on the call (T1) the CFO said the bottom line will 'perhaps marginally meet' the target or be 'slightly ahead', with an update deferred to January. Unproven: whether the humanoid, space, smartphone and Indian defence programmes turn into orders, and whether the ECM business, down about 40% this year, recovers.",
+  "nothing_new_because": null
+ }
+}

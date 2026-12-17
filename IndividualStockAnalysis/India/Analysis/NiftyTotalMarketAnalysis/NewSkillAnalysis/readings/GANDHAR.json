@@ -1,0 +1,807 @@
+{
+ "symbol": "GANDHAR",
+ "stamp": "f7dc0bc8ac90b2858ccce7afd282580b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:45:59",
+ "usage": {
+  "input": 112886,
+  "output": 12815,
+  "seconds": 104
+ },
+ "cost_usd": 0.7078439999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5839.0,
+   "sales_prev_ttm_cr": 3938.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1847.0,
+   "sales_growth_latest_quarter": 0.7294007490636705,
+   "opm_pct": 16.0,
+   "industry": "Lubricants",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 1083
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839860",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713872",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652706",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517276",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449942",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830838",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106707160",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Gandhar Oil Refinery (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439400",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106439444",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Sale or disposal — approval for voluntary liquidation of Gandhar Shipping and Logistics Private Limited, Wholly- owned Subsidiary of the Company.",
+    "doc_id": "106439484",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release on Un-audited Financial Results for the quarter and half year endedSeptember 30, 2025 (Q2 FY 2025-26).\".",
+    "doc_id": "106440009",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 08, 2025 for noting of resignation of Company Secretary and appointment of Company Secretary and Compliance Officer (Key Managerial Personnel) of the Company.",
+    "doc_id": "106463300",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Resignation — Resignation of Mrs Jayshree Soni as Company Secretary & Compliance Officer of the company w.e.f. December 09, 2025.",
+    "doc_id": "106463359",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Appointment — Appointment of Ms. Binal Khosla as Company Secretary & Compliance Officer of the company w.e.f. December 10, 2025.",
+    "doc_id": "106463361",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106463365",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463370",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Pursuant to Regulation 29 of the Listing Regulations, this is to inform you that Meeting of the Board of Directors of Gandhar Oil Refinery (India) Limited ( the Company ) is scheduled to be held on Friday, January 23, 2026 to consider and approve the following:1. Un-Audited Financial Results (Standalone & Consolidated) of the Company for the quarter ended December 31, 2025.2. Declaration of Inter",
+    "doc_id": "106499459",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Intimation for change in email address of MUFG Intime India Private Limited, Registrar and Share Transfer Agent of the Company'. We would like to inform you that the email address of our RTA has changed from mumbai@in.mpms.mufg.com to investor.helpdesk@in.mpms.mufg.com.",
+    "doc_id": "106501021",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Gandhar Oil Refinery (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506410",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106506461",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506470",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Press Release on Un-audited Financial Results for the quarter and nine months ended December 31, 2025 (Q3 FY 2025-26).\".",
+    "doc_id": "106506529",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — 'Communication to Shareholders-Intimation of Tax Deduction on Interim Dividend'.",
+    "doc_id": "106507396",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'we are now submittingthe financial results in a fully machine-readable format, which is an identical version of thefinancial results submitted on 23rd January, 2026.'.",
+    "doc_id": "106513413",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106549609",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106556039",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — Gandhar Oil Refinery (India) Limited has informed the Exchange pursuant to Regulation 30 of SEBI (LODR) 2015 and in continuation to the intimation dated 23rd January, 2026, the Company has successfully completed the transaction for sale of land situated in Mohali, Punjab.",
+    "doc_id": "106607497",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Agreements — The Company has informed the Exchange pursuant to Regulation 30 of SEBI (LODR), 2015 and in continuation to the intimation dated 23rd January, 2026, the Company has successfully completed the transaction for purchase of land situated at Silvassa.",
+    "doc_id": "106611844",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Action(s) taken or orders passed — Gandhar Oil Refinery (India) Limited has informed the Exchange that pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of SEBI (LODR) Regulations, 2015 ( Listing Regulations ), the company has received an Order from the Office of the Commissioner of Customs (Appeals), Mumbai Customs Zone I.",
+    "doc_id": "106613497",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — Pursuant to Regulation 30 read with Schedule III, Part A, Para A (7) of the SEBI ListingRegulations, we hereby inform you that Mr. Sanjay Bharadwaj, has resigned from hisposition as Senior Vice President Manufacturing, Operations Department at SilvassaPlant of our Company with effect from May 5, 2026.",
+    "doc_id": "106617455",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Management — Gandhar Oil Refinery (India) Limited has informed the Exchange that with reference to the previous announcement dated 11th May, 2026 and in compliance with Regulation 30 read with Schedule III, Part A, Para A (7) of the SEBI Listing Regulations, we wish to inform that the date in the earlier disclosure was inadvertently mentioned as 05th May, 2026 instead of 11th May, 2026. The Company has receive",
+    "doc_id": "106619000",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Resignation — Resignation of Mrs. Deena Mehta as Non- Executive Independent Director of the company w.e.f. May 12, 2026.",
+    "doc_id": "106619124",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106619186",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106619348",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106619366",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Gandhar Oil Refinery (India) Limited has submitted to the Exchange, Outcome of Board Meeting held on May 26, 2026 for approval of Financial results for the quarter and year ended March 31, 2026 and other matters",
+    "doc_id": "106642058",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106642206",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Acquisition — Proposed Incorporation and Investment in Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106642223",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Purchase of land at Taloja.",
+    "doc_id": "106642238",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Change in Composition of Committee of the Board.",
+    "doc_id": "106642253",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release on Audited Financial Results for the quarter and financial year ended March 31, 2026 (Q4 & FY26).\".",
+    "doc_id": "106642430",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of SEBI (LODR) Regulations, 2015 ( Listing Regulations ), the company has received refund sanctioned order issued by Office of the Commissioner of Customs (Imports II).",
+    "doc_id": "106648970",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Gandhar Oil Refinery (India) Limited has informed the Exchange that Mr. Aslesh Parekh, Joint Managing Director of the Company, has been invited for a television interview on NDTV Profit for an exclusive discussion on \"The Small Cap Buzzers on Tuesday, July 14th, 2026 at1:30 PM.",
+    "doc_id": "106695822",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106698396",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Gandhar Oil Refinery (India) Limited has submitted to the Exchange Outcome of Board meeting held today i.e., Wednesday, July 22nd, 2026, considered and approved the financial results for the period ended Jun 30, 2026",
+    "doc_id": "106706929",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106706962",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — the reconstitution of the Risk Management Committee of the company.",
+    "doc_id": "106706977",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — apress release on Un-audited Financial Results (Standalone and Consolidated) for the quarter endedJune 30th, 2026 (Q1 FY 2026-27).",
+    "doc_id": "106707167",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Disruption of Operations — impact on Operations due to Flooding caused by Unprecedented Heavy Rains at the Company's Silvassa Plant.",
+    "doc_id": "106710647",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Gandhar Oil Refinery (India) Limited has informed the Exchange that Pursuant to the declaration of interim dividend by the Board of Directors of the Companyat its Board Meeting held on July 22nd, 2026, the Company has sent the enclosed emailcommunication to its Shareholders, whose email addresses are registered with theCompany /Depository Participants. The specimen of the communication is appended",
+    "doc_id": "106712108",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Disruption of Operations — Gandhar Oil Refinery (India) Limited has informed the Exchange that this is in continuation to our earlier intimation dated July 24, 2026 submitted to the Stock Exchanges andpursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regarding the impact on operations of the Company's manufacturing facility located at Silvassa, Dadra and Nagar Haveli,",
+    "doc_id": "106723760",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Agreements — Gandhar Oil Refinery (India) Limited has informed the Exchange that pursuant to Regulation 30 of SEBI (LODR), 2015 and in continuation to the intimation dated 26th May, 2026 the Company has entered into purchase agreement for purchase of land situated at Panvel",
+    "doc_id": "106743281",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Agreements — Gandhar Oil Refinery (India) Limited has informed the Exchange that in continuation to intimation 26th May, 2026, 13th August, 2026 and pursuant to Regulation 30 of SEBI (LODR) Regulation, 2015, the Company has entered into purchase agreement for purchase of land at Panvel",
+    "doc_id": "106770619",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Gandhar Oil Refinery (India) Limited has informed the Exchange that Outcome of litigation (order passed by court)",
+    "doc_id": "106792135",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Gandhar Oil Refinery (India) Limited has submitted to the Exchange Outcome of Board Meeting held today i.e., Tuesday, October 27th, 2026, considered and approved the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830748",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Appointment — Appointment of Mr Mr. Santosh Kumar Singh as Other of the company w.e.f. October 27, 2026.",
+    "doc_id": "106830796",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release on Un-audited Financial Results (Standalone and Consolidated) for the quarter ended September 30, 2026 (Q2 & FY 2026-27).\".",
+    "doc_id": "106830815",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gandhar Oil Refinery makes specialty oils from base oil. It runs three plants: Taloja and Silvassa in India, and Sharjah in the UAE through its subsidiary Texol. It sells to more than 4,000 customers in over 100 countries, across healthcare, personal care, automotive, power and industrial uses. In Q2 FY27 the segment shares of consolidated revenue were: Personal Care, Healthcare & Performance Oils (PHPO: white oils, petroleum jelly, waxes) 51.2%; automotive and industrial lubricants 24.8%; Process & Insulating Oils (PIO: transformer oil, rubber process oil) 11.8%; and channel partners who resell its products 12.2%. Overseas sales, including Texol, were ₹1,721 crore, or 48% of consolidated revenue, in H1 FY27.",
+  "new": [
+   {
+    "name": "Base-oil shortage from the West Asia war has tripled the gross margin spread",
+    "kind": "business_line",
+    "what": "This is not a new product. It is a new industry condition. Since the West Asia conflict escalated in March 2026 and the Strait of Hormuz was disrupted, base oil has been scarce. Gandhar kept getting supply from South Korea and from Indian refiners, raised its prices across all products, and widened its gross margin spread from about ₹8,000–9,000 per kl to ₹28,145 per kl in Q1 FY27 and ₹29,128 per kl in Q2 FY27. This one change explains nearly all of the jump in profit: H1 FY27 profit after tax was ₹392 crore, against ₹137 crore for the whole of FY26.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "The conflict escalated from 2 March 2026; the elevated spreads first showed in Q1 FY27 (April–June 2026).",
+    "numbers": {
+     "revenue_cr": 1847,
+     "revenue_period": "Q2 FY27 consolidated revenue (the whole business benefits)",
+     "share_of_sales_pct": null,
+     "growth_pct": 73,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management is 'quite optimistic' of holding about ₹29,000 per kl in Q3 and Q4 FY27. If the war ends, the CFO expects the spread 'will settle somewhere in between' ₹8,000–9,000 and ₹29,000.",
+     "market": null
+    },
+    "numbers_note": "The revenue and growth figures are company-wide Q2 FY27 numbers, shown because the higher spread applies to all products. The CFO said average realisation rose to ₹135,000 per kl from close to ₹80,000 per kl at the end of last year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a pricing condition rather than a product line, and the CFO said it is 'mostly across the board, all the products'. Its size three years out depends entirely on how long the supply shortage lasts, which management says it cannot predict.",
+    "earnings_effect": "Strongly positive while it lasts. Q2 FY27 gross profit was ₹388 crore against ₹130 crore a year earlier, and the EBITDA margin was 15.6% against 6.2%. Before the war, the historical EBITDA margin was about 5–8%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The gross margin spread was approximately INR29,128 per kl compared with INR9,000 per kl in Q2 FY '26 and INR28,000 per kl in Q1 FY '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "My gross margin, I don't think will go back to days where it will be INR8,000, INR9,000. It might not be INR29,000, it will settle somewhere in between."
+     },
+     {
+      "doc": "T2",
+      "quote": "While these spreads are significantly above historical levels, they should be viewed in the context of the exceptional market conditions witnessed during the quarter."
+     }
+    ],
+    "watch": "The spread depends on a war-driven shortage that management itself calls exceptional and cannot time, so earnings could fall sharply once supply normalises."
+   },
+   {
+    "name": "Indian capacity raised to 838,637 kl after IPO-funded capex and debottlenecking",
+    "kind": "capacity",
+    "what": "Consolidated installed capacity rose from 597,403 kl to 838,637 kl after capital work-in-progress was capitalised. The Indian plants alone went from about 362,100 kl to 602,713 kl; Texol stays at 235,924 kl. Standalone utilisation is now about 82% on a two-shift basis, which leaves room for more volume after the Indian plants had run at about 125% in FY26.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Capitalised over the last 1.5–2 years and first reported in the Q2 FY27 presentation (October 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The CFO expects 'capacity utilization to go slightly better in Q3 and Q4' with 'enough scope for further addition to my capacity utilization for the next year also'.",
+     "market": null
+    },
+    "numbers_note": "The CFO described it as an enhancement of 240,000 kl. The presentation describes it as a debottlenecking programme completed during the quarter, while the CFO said it came mostly from capitalisation over several quarters. FY26 sales volume was 545,755 kl.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The extra 240,000 kl is about 40% more than the old 597,403 kl, but it makes the same products. No revenue target is given for it.",
+    "earnings_effect": "Not stated directly. Management says fixed costs per unit fall as volume rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our installed capacity on a consolidated basis now stands at 838,637 kiloliters."
+     },
+     {
+      "doc": "T1",
+      "quote": "the total installed capacity now stands at 838,000 which is an enhancement of 240,000 over the existing capacity of 5,98,000, which is basically on account of the capitalization over the last few quarters of the capital WIP."
+     }
+    ],
+    "watch": "Consolidated H1 volume grew only about 1% against the 8–11% guidance given in July, so the new capacity is not yet producing visible extra volume."
+   },
+   {
+    "name": "Silvassa automobile-lubricant capacity",
+    "kind": "capacity",
+    "what": "In November 2025 the CFO said the Silvassa capex was mostly for automobile lubricants. He said it would add close to 19,000 kl a year of automobile lubricant volume, the company's highest-gross-margin product. Later documents do not report it separately, and lubricant volumes stayed broadly stable year-on-year in H1 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Described in the Q2 FY26 call (November 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to 19,000 kL per annum of additional automobile lubricant volume",
+     "market": null
+    },
+    "numbers_note": "No later document confirms whether this capacity is running.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "19,000 kl is about 3.5% of FY26 total sales volume of 545,755 kl.",
+    "earnings_effect": "Positive: the CFO said automobile lubricants have the highest gross margins and the capex would have 'a significant impact on the EBITDA and profitability'.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Ma'am, Silvassa capex is mostly for automobile lubricants. Once it comes on stream, it is expected to increase automobile lubricants volumes by close to 19,000 kL per annum and automobile lubricants has the highest gross margins."
+     }
+    ],
+    "watch": "The latest documents do not mention it, and lubricant volumes were flat year-on-year, so it is unconfirmed whether this capacity is delivering."
+   },
+   {
+    "name": "Land bought for the next phase of expansion at Silvassa and Taloja/Panvel",
+    "kind": "capacity",
+    "what": "The company bought about 18,353 sq m adjoining its Silvassa plant in May 2026. In August and September 2026 it signed purchase agreements for land at Panvel, next to Taloja. Management says Taloja runs near 100% utilisation and that the land is for plant expansion. The capex size and timeline have not been announced.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval in January 2026; land purchases completed from May to September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Capex plans 'will be shortly announced'.",
+     "market": null
+    },
+    "numbers_note": "No capex amount is stated. An analyst floated an expansion of ₹100 crore only as an illustration of what internal cash flow could cover.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure has been given for the new plants.",
+    "earnings_effect": "Not stated. Management says it will be funded mostly from internal accruals.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "the Company has completed the transaction for purchase of a land parcel admeasuring 01 Hector 83.53 Are i.e. equivalent to"
+     },
+     {
+      "doc": "T3",
+      "quote": "See, the piece of land that has been purchased in Taloja, obviously, will be for plant expansion in Taloja plant."
+     },
+     {
+      "doc": "T2",
+      "quote": "But yes, our capex plans will be shortly announced. We are drawing up the same, and we'll get back to you on that in the next quarter or so."
+     }
+    ],
+    "watch": "Capex plans were promised for 'the next quarter or so' in July but were still not detailed in October."
+   },
+   {
+    "name": "PIO / transformer oil growth driven by power-sector demand",
+    "kind": "customer_class",
+    "what": "Process and insulating oils, mainly transformer oil, are an existing segment that is now growing fastest. H1 FY27 volume rose 23%, driven by power infrastructure and data-centre demand, with both new and existing customers. A BHEL contract won in FY26 opened BHEL's transformer oil requirements to the company. The segment was 11.8% of Q2 FY27 revenue, up from about 10% in FY26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Growth visible through FY26 and FY27; the BHEL contract was discussed in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 11.8,
+     "growth_pct": 23,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management anticipates 'this increment in terms of the volumes from the PIO will continue in the quarters to come'.",
+     "market": null
+    },
+    "numbers_note": "The 11.8% share is for Q2 FY27 revenue. The 23% growth is H1 FY27 volume, year-on-year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment is already 11.8% of Q2 FY27 revenue and volume is growing 23%, faster than the rest of the business. That would keep it within 10–25% of sales.",
+    "earnings_effect": "Mixed in the documents. In January 2026 management called transformer oil a low-margin tender business that ties up working capital, while in November 2025 the CFO called the BHEL business 'among the better margin products'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This business continued to deliver a very strong performance with H1 volume growing 23% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, there has been a robust increase in the demand from the power sector contributed by addition of data centers, increment of the power requirement across the country."
+     },
+     {
+      "doc": "T4",
+      "quote": "It's a tender business. The margins are pretty low."
+     }
+    ],
+    "watch": "It is price-driven tender business with slow-paying power-sector customers, so faster growth could lower margins and stretch receivables."
+   },
+   {
+    "name": "South Africa subsidiary",
+    "kind": "geography",
+    "what": "The company has set up a company in South Africa, and the board approved the incorporation of, and investment in, a wholly owned subsidiary. Management has not decided whether it will be a plant or only an office, and says the strategy is still being worked out.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 26 May 2026; first discussed in the Q4 FY26 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst referred to 'INR50 crores South African investments'. Management said only that the board gave 'broad approval' for 'the amount that we discussed' and that no investment has been planned yet.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or investment figure has been stated by management.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have just set up a company in South Africa."
+     },
+     {
+      "doc": "T3",
+      "quote": "As of now, there is no investment, which has been planned."
+     },
+     {
+      "doc": "T2",
+      "quote": "The strategy for the South African arm is being worked out."
+     }
+    ],
+    "watch": "There is no plan, timeline or customer base yet."
+   },
+   {
+    "name": "New bespoke PHPO formulations under R&D",
+    "kind": "product",
+    "what": "Management says it is developing new products with multinational customers under non-disclosure agreements, and wants to expand contract manufacturing of finished products. These products generate no revenue yet. Existing sole-supplier products are about 7–8% of PHPO revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Ongoing; discussed in the calls from November 2025 to October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No product names, revenue or timelines are given. Customer qualification is said to take 4–8 years.",
+    "earnings_effect": "Management expects higher PHPO margins if new products and customers are won, but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, there are new products which are under formulation, under R&D."
+     },
+     {
+      "doc": "T4",
+      "quote": "No, I mean these are the new products which are under development, right? So there will no such revenue generated as of now from these products."
+     }
+    ],
+    "watch": "The long approval cycles mean any contribution is likely years away and unverifiable from the documents."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-28",
+    "kind": "mou",
+    "with": "Vadhvan port project (counterparty not named)",
+    "what": "An analyst described a non-binding MoU for the Vadhvan port project. Management said it would combine chemical storage with the company's own operations.",
+    "opens": "Possible port-side storage and logistics capacity, pending government tenders.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "See, the tenders have still not been floated by the government as yet."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Base oil is in short supply because of refinery closures and vessel disruption linked to the West Asia war. Gandhar has secured supply from South Korea and Indian refiners.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Obviously, there is a supply gap because of refinery closures because of vessel disruption. So, there continues to be a gap between the demand and the supply."
+   },
+   {
+    "condition": "Price increases have been passed to customers across products without any loss of volume.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So yes, we've been able to pass it on and we've not seen any reduction in volumes on account of the price increase."
+   },
+   {
+    "condition": "Power-sector and data-centre demand is lifting transformer oil volumes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "See, there has been a robust increase in the demand from the power sector contributed by addition of data centers, increment of the power requirement across the country."
+   },
+   {
+    "condition": "The Hormuz disruption is hurting exports and the Sharjah (Texol) plant's raw material supply.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, export volume had moderated during this quarter, primarily due to the geopolitical developments in West Asia and the impact on the shipping and logistics."
+   },
+   {
+    "condition": "Some large personal-care customers are losing share to newer brands, which slowed PHPO offtake.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "This was primarily due to the slower offtake from certain key Personal Care customers who are facing increased competition from the newer and smaller brands."
+   }
+  ],
+  "summary": "The genuinely new thing at Gandhar is not a product but an industry condition. The West Asia war has caused a base-oil shortage, and this let the company triple its gross margin spread to about ₹29,000 per kl. Its EBITDA margin rose to 15.6% from about 6%, and H1 FY27 profit was ₹392 crore against ₹137 crore for all of FY26. Revenue in the last four quarters reached ₹5,839 crore, mostly from higher prices rather than volume. Consolidated H1 volume grew only about 1% against July's 8–11% guidance; the standalone Indian business grew about 16% while Texol in Sharjah was hit. Management hopes to hold the spread through Q4 FY27 but expects it to settle somewhere between pre-war and current levels once the conflict ends. Its timing and level are the key unknowns for earnings. Other changes are smaller and of the same kind: capacity raised to 838,637 kl, land bought for further expansion with no capex plan yet, fast-growing transformer oil already at 11.8% of sales, a South Africa subsidiary still without a plan, and R&D products with no revenue. Receivables nearly doubled to ₹1,339 crore and H1 operating cash flow was well below profit, so cash conversion of the windfall is also unproven.",
+  "nothing_new_because": null
+ }
+}

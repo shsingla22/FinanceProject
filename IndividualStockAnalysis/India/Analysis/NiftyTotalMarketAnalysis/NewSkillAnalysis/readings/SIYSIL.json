@@ -1,0 +1,432 @@
+{
+ "symbol": "SIYSIL",
+ "stamp": "bf0b2392027fe125797fc378e93b7e81",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:41:16",
+ "usage": {
+  "input": 104255,
+  "output": 8693,
+  "seconds": 74
+ },
+ "cost_usd": 0.59088,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2737.0,
+   "sales_prev_ttm_cr": 2402.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 814.0,
+   "sales_growth_latest_quarter": 0.15297450424929182,
+   "opm_pct": 14.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1101
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841831",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106727250",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643947",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518074",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437758",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106831132",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106718306",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — NCLT convened meeting of Unsecured Creditors to be held on 29th December, 2025",
+    "doc_id": "106455176",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Board meeting held on January 27, 2026.",
+    "doc_id": "106508664",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Siyaram Silk Mills Limited has submitted to the Exchange, the Unaudited financial results for the quarter and Nine months ended December 31, 2025.",
+    "doc_id": "106508671",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Appointment — Appointment of Vice President Finance",
+    "doc_id": "106508715",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"We enclose herewith Press Release dated 27th January, 2026\".",
+    "doc_id": "106508728",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Siyaram Silk Mills Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630353",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Adoption of new line(s) of business — approval by Board for development of one-off Residential Project at MIDC leasehold land at Dombivali, Thane, Maharashtr",
+    "doc_id": "106630453",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"We enclose herewith Press Release dated 19th May, 2026.\".",
+    "doc_id": "106630482",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Siyaram Silk Mills Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633025",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106690889",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — Siyaram Silk Mills Limited has informed the Exchange that, pursuant to Regulation 36(1)(b) of the SEBI (LODR)Regulations, 2015, the Company has sent a letter to Members providing a web link including the exact path of the Annual Report 2025-26",
+    "doc_id": "106691960",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Scheme of Arrangement — approval of Scheme of Arrangement between Siyaram Silk Mills Limited and its shareholders, by NCLT Mumbai, in relation to issue of Preference Shares by way of bonus",
+    "doc_id": "106706685",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Scheme of Arrangement — Disclosure under Regulations 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 in relation to approval of the Scheme of Arrangement between Siyaram Silk Mills Limited and its shareholders - Certified copy of the NCLT order is enclosed",
+    "doc_id": "106716010",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Siyaram Silk Mills Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718143",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 30, 2026.",
+    "doc_id": "106718190",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Siyaram Silk Mills Limited has informed the Exchange regarding a press release dated July 30, 2026, titled \"We enclose herewith Press Release dated 30th July, 2026\".",
+    "doc_id": "106718265",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729515",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106830192",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Siyaram Silk Mills Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830251",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — appointment of Cygnus Partners Private Limited as its Investor Relationship Agency w.e.f. 01st November, 2026.",
+    "doc_id": "106830331",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — change in designation of Shri. Dinesh Kumar Jaithliya, as Deputy Chief Financial Officer of the Company w.e.f. 01st November, 2026",
+    "doc_id": "106830343",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"We enclose herewith Press Release dated 27th October, 2026\".",
+    "doc_id": "106831080",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Siyaram Silk Mills is a branded textile company. It sells suiting and shirting fabrics, menswear readymade garments and yarn, mainly through distributors and multi-brand retailers, with a reach of roughly 50,000 to 70,000 retailers across India. It outsources about half of its fabric production. In Q2 FY27 fabrics were 77% of revenue, garments 16%, and yarn and others 7%. Exports were about 10% of FY26 revenue. FY26 standalone revenue from operations was ₹2,569 crore. Since about 2024-25 the company has also been building its own company-owned retail chains: ZECODE (fast fashion) and DEVO (men's ethnic wear).",
+  "new": [
+   {
+    "name": "ZECODE fast-fashion retail chain",
+    "kind": "business_line",
+    "what": "ZECODE is a company-owned, company-operated value fast-fashion chain aimed at Gen Z shoppers. It sells men's, women's and kids' wear, footwear, beauty products and fragrances in stores of 6,000-10,000 sq ft. It started in Bangalore and Karnataka, which hold about 30 stores, and has since opened in Hyderabad and Chennai. It had 38 stores as of the Q2 FY27 call. This is the company's first direct-to-consumer, multi-category apparel format, and management says most new store openings next year will be ZECODE.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Launched in the 2024-onwards 'Strategic Expansion' phase. In July 2026 management said it was 'about 18 months into business'.",
+    "numbers": {
+     "revenue_cr": 80,
+     "revenue_period": "FY26, ZECODE and DEVO combined",
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": "Combined ZECODE+DEVO retail revenue of 'approximately Rs. 160 crores by the end of the year' (FY27) and about 70 stores across both brands by end-FY27",
+     "market": "The fast fashion industry 'is growing more than two times the speed of the regular apparel industry'. No rupee market size is given."
+    },
+    "numbers_note": "The company does not split revenue between ZECODE and DEVO. It says only that 'the large part of the revenue comes from ZECODE'. All revenue figures here are for the two brands combined: about ₹80 crore in FY26 (stated as about 3% of turnover), about ₹65 crore in H1 FY27 (about ₹30 crore in Q1), and a target of about ₹160 crore for FY27. Capex is the roughly ₹40 crore (₹40-50 crore in the Q1 call) allocated to new stores across both brands in FY27. Each store costs ₹1-1.5 crore in fixtures and deposits plus ₹70-80 lakh of inventory.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The FY27 retail target of about ₹160 crore is roughly 6% of last-four-quarter sales of ₹2,737 crore. Management itself says retail will rise from about 3% to '5%, 6%, 7%' this year. Further growth is expected to come mostly from ZECODE store additions, so the two brands together sit in the 5-10% band about three years out, with most of that from ZECODE.",
+    "earnings_effect": "Loss-making in its investment phase. Management guides an annual company-level EBITDA margin drop of about 150 basis points from retail, including all store costs and rent. That is against a roughly 14% EBITDA margin for the base business. Some ZECODE stores are EBITDA-positive at store level earlier than expected. Fast fashion has low gross margins and needs scale.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We haven't been giving you breakup of these numbers, but the large part of the revenue comes from ZECODE."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already indicated earlier that ZECODE, for example, has seen some stores which are EBITDA positive at store level much earlier than expectation."
+     },
+     {
+      "doc": "T1",
+      "quote": "So most of the expansion next year is going to be ZECODE."
+     }
+    ],
+    "watch": "Store economics are still undisclosed, the FY26 store target of 35 was missed, and fast fashion is crowded and low-margin, so profitability at scale is unproven."
+   },
+   {
+    "name": "DEVO men's ethnic-wear retail chain",
+    "kind": "business_line",
+    "what": "DEVO is a mid-premium men's ethnic-wear brand. It sells kurta-pyjamas, Jodhpuris, sherwanis and wedding accessories through company-owned stores of 2,000-4,000 sq ft. The stores are concentrated in North India: Delhi-NCR, UP, Punjab and Rajasthan. DEVO had 23 stores as of the Q2 FY27 call. Management intends to hold DEVO at about 22-25 stores while those stores mature, rather than expand quickly.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in the 2024-onwards 'Strategic Expansion' phase alongside ZECODE. FY26 was the first full year of retail sales.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "DEVO 'will have approximately in the range of 22-25' stores by the end of FY27",
+     "market": "Total Indian ethnic-wear market of 'INR2.5 lakh crores', men and women included. Men's is 'maybe 15%, 10%' of that, and the organised share is smaller."
+    },
+    "numbers_note": "DEVO revenue is not disclosed separately. It is the smaller part of the combined ZECODE+DEVO figure: about ₹80 crore in FY26 and a target of about ₹160 crore in FY27.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "DEVO is the minority of a combined ₹160 crore FY27 retail target. That combined target is about 6% of ₹2,737 crore sales. DEVO's store count is to be held at about 22-25, so on these figures it is likely under about 2% of sales; the exact split is not given.",
+    "earnings_effect": "Part of the retail business guided to cut company EBITDA margin by about 150 basis points a year during the investment phase. DEVO-specific margins are not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, for example, by the end of this year, DEVO will have approximately in the range of 22-25, something like this kind of number of stores, which we feel is a good number to be able to run an operation with."
+     },
+     {
+      "doc": "T1",
+      "quote": "And these DEVO stores are already focused in North India, so Delhi, UP, Punjab and Rajasthan."
+     },
+     {
+      "doc": "T3",
+      "quote": "And we've been very happy that consumer has given very good feedback in terms of the product, the collection that is available at store."
+     }
+    ],
+    "watch": "The business is highly seasonal and wedding-driven, and FY27 is the first festive season with a meaningful store base, so its economics are still untested."
+   },
+   {
+    "name": "One-off residential project at Dombivali",
+    "kind": "business_line",
+    "what": "The board approved developing a residential project of about 77,000 sq ft on MIDC leasehold land the company already owns at Dombivali, Thane. Construction was to start around June 2026 and take about 24 months. Development costs are already flowing through the P&L as an inventory entry, with a net effect of nil until sales are recognised. Management stresses that this is a one-off way to monetise surplus land, not a move into real estate.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 19 May 2026, with construction to start in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45,
+     "target": "'the revenue estimation would be around INR 80 crores' over about 24 months",
+     "market": null
+    },
+    "numbers_note": "₹45 crore is the further cash outlay excluding land. Management says it is not capex. Total cost including land is about ₹60 crore. No revenue has been booked yet.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹80 crore of revenue spread over roughly two years is about ₹40 crore a year, roughly 1.5% of ₹2,737 crore sales. It is a single one-off project.",
+    "earnings_effect": "Management estimates a gain of about ₹20 crore over two years, recognised on completion and certification. It is a one-time item.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We estimate to complete this project within 24 months, with an expense of about INR 60 crores in total, including the land cost and the revenue estimation would be around INR 80 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is a one-off project. We don't intend to be in the real estate business."
+     }
+    ],
+    "watch": "Revenue timing and the selling price are tentative, and the company has no real-estate track record."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Sharp raw-material inflation is linked to geopolitical tension. Price increases of about 4-6% over six months have recovered it only gradually, and management names it as the main cause of lower gross and EBITDA margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "There has been a sharp increase in raw material prices."
+   },
+   {
+    "condition": "Fast fashion is growing faster than the wider apparel market, which supports the ZECODE opportunity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If you see the fast fashion industry as a whole, it is growing more than two times the speed of the regular apparel industry."
+   },
+   {
+    "condition": "Rural and Tier-2/3 demand, the core market for the fabric business, is recovering after weakness about two years ago.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Over the last year and continuing to this year, we have seen recovery in that."
+   },
+   {
+    "condition": "The festive season shifted into Q3 FY27. This was one reason management raised FY27 revenue guidance from about 12% to 14-15%.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Along with that, the festive season is pushed to the third quarter, which was earlier in October last year."
+   },
+   {
+    "condition": "New free trade agreements could help the export business, which is about 10% of revenue and mostly fabric sold to garment converters.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So FTAs and all these treaties that the government signed is always going to help export business."
+   }
+  ],
+  "summary": "The genuinely new business is the company's own retail. ZECODE is a value fast-fashion chain in South India with 38 stores, and DEVO is a men's ethnic-wear chain in North India with 23 stores. Together they made about ₹80 crore in FY26 (about 3% of turnover) and about ₹65 crore in H1 FY27, against a target of about ₹160 crore for FY27, roughly 6% of last-four-quarter sales of ₹2,737 crore. Most future expansion will be ZECODE, while DEVO is to hold at about 22-25 stores, so retail could plausibly reach 5-10% of sales in about three years. For now it costs money: management guides a drop of about 150 basis points in company EBITDA margin, though some ZECODE stores are EBITDA-positive at store level. Separately, a one-off residential project at Dombivali could bring about ₹80 crore of revenue and about ₹20 crore of gain over roughly two years; it is not a lasting business. Two things have changed in the latest call: FY27 revenue guidance was raised from about 12% to 14-15%, while raw-material inflation hurt margins in Q2. Store-level economics, the sustainability of the retail chains and their path to profit remain undisclosed and unproven, and the FY26 store target of 35 was missed. The bonus preference-share issue of ₹318 crore was a capital action, not a new business.",
+  "nothing_new_because": null
+ }
+}

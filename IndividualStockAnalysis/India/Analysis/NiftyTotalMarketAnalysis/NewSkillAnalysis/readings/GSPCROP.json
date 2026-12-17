@@ -1,0 +1,727 @@
+{
+ "symbol": "GSPCROP",
+ "stamp": "45cd7810e6704eecfda8b98ca071a776",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:34:46",
+ "usage": {
+  "input": 67917,
+  "output": 10719,
+  "seconds": 86
+ },
+ "cost_usd": 0.48604800000000004,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1616.0,
+   "sales_prev_ttm_cr": 1428.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 558.0,
+   "sales_growth_latest_quarter": 0.1948608137044967,
+   "opm_pct": 13.0,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 1124
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867454",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747036",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106594122",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106860025",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738222",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'KMP to authorise to determine materiality of an event or information and for the purpose of making disclosure to the stock exchange'.",
+    "doc_id": "106565740",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Disclosure under Regulation 6(1) of the SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106565760",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Appointment of MUFG Intime India Private Limited as Registrar and Share Transfer Agent (RTA)'.",
+    "doc_id": "106565774",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Code of Conduct under PIT Regulations'.",
+    "doc_id": "106565792",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Certificate under SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended March 31, 2026'.",
+    "doc_id": "106582341",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Outcome of Board Meeting — GSP Crop Science Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106587573",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation regarding change of Corporate Identification Number (CIN) post listing of equity shares'.",
+    "doc_id": "106620821",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026.",
+    "doc_id": "106623380",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — GSP Crop Science Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642067",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — corporate presentation on Audited (Standalone and Consolidated) Financial Results of the Company for the quarter and year ended March 31, 2026",
+    "doc_id": "106642267",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — re-appointment of Cost Auditors for FY 2026-27",
+    "doc_id": "106642346",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Re-designation of Mr. Shail Jayesh Shah (DIN: 07543594), from Whole Time Director and Chief Financial Officer (CFO) designated as Executive Director- Finance and CFO to Whole Time Director designated as Executive Director- Strategy and Corporate Affairs with effect from June 1, 2026.",
+    "doc_id": "106642354",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — appointment of Mr. Pranav Chitre as Chief Financial Officer (Key Managerial Personnel) of the Company with effect from June 1, 2026.",
+    "doc_id": "106642363",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — appointment of Mahajan & Aibara LLP, as Internal Auditor of the Company for the Financial Year 2026-27.",
+    "doc_id": "106642369",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — 'KMP to authorise to determine materiality of an event or information and for the purpose of making disclosure to the stock exchange.",
+    "doc_id": "106642447",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Intimation regarding creation of pledge on shares held in subsidiary company'.",
+    "doc_id": "106643296",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — completion of Acquisition of balance equity stake in GSP Intermediates Private Limited, a subsidiary of GSP Crop Science Limited (the Company ).",
+    "doc_id": "106661812",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Acquisition — Completion of Acquisition of balance equity stake in GSP Intermediates Private Limited, a subsidiary of GSP Crop Science Limited (the Company ).",
+    "doc_id": "106661838",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 02, 2026 regarding approval of Scheme of Arrangement.",
+    "doc_id": "106684744",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106684786",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — ' intimation of Cyber Security Incident.'.",
+    "doc_id": "106685116",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106685855",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — ' Reply To Clarification On Price Movement Of Company's Security.'.",
+    "doc_id": "106718038",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Cessation of Kashyap R. Mehta & Partners as Secretarial Auditor of the company w.e.f. July 30, 2026.",
+    "doc_id": "106719326",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — GSP Crop Science Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737771",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106737819",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106737824",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr. Narayanan Pulukhool Nair (DIN: 11124568), as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106737833",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation — Resignation of Mr. Nakul Jayesh Sharedalal (DIN: 09033245) as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106737836",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Secretarial Auditor of Company",
+    "doc_id": "106737877",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106737908",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press release on the financial performance of the company for quarter ended 30th June, 2026\".",
+    "doc_id": "106738221",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — submission of Letter to the Shareholders-Annual Report for FY 2025-26.",
+    "doc_id": "106754658",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106784825",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Cessation — Cessation of Mr. Pranav Chitre as Chief Financial Officer and Key Managerial Personnel of the company w.e.f. October 30, 2026 vide his resignation letter dated October 12, 2026.",
+    "doc_id": "106814685",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Resignation — Resignation of Mr. Pranav Chitre as Chief Financial Officer and Key Managerial Personnel of the company w.e.f. October 30, 2026.",
+    "doc_id": "106814693",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — meeting of the Board of Directors of the Company is scheduled on 13/11/2026 ,inter alia, to consider and approve Un-Audited Financial Results both standalone and consolidated for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106851094",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — GSP Crop Science Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106859763",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Appointment — Appointment of Mr. Shail Jayesh Shah as Chief Financial Officer of the company w.e.f. November 13, 2026, and re-designated as Executive Director-Finance and CFO.",
+    "doc_id": "106859889",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Retirement — Retirement of Mr. Rajesh Valiya Naduvath-Head of International Business and Strategy of the Company from the services of the Company with effect from November 13, 2026 and consequently ceased to be Senior Management Personnel (SMP) of the Company.",
+    "doc_id": "106859898",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Q2 & H1 FY27 Results \".",
+    "doc_id": "106860024",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GSP Crop Science is an Ahmedabad-based agrochemical maker that produces both technical-grade active ingredients and finished formulations: insecticides, fungicides, herbicides and plant growth regulators. It sells them through three channels: domestic B2B to other agrochemical companies, domestic B2C under its own brands through about 5,000–6,000 distributors, and exports to about 37 countries. Over a year, domestic sales are about 80% of revenue, split roughly equally between B2B and B2C, and exports are about 20%. By product, formulations are about 75% of sales and technicals about 25%. The business is weighted towards the Kharif (monsoon) season, so the September quarter is the most important.",
+  "new": [
+   {
+    "name": "Patented combination products (proprietary branded mixtures)",
+    "kind": "product",
+    "what": "When a multinational's molecule comes off patent, GSP launches it in India and then patents new combinations of it with other molecules. It sells these first under its own brands and then through co-marketing partners in B2B. The company holds 102–116 granted patents and has commercialised 12 of them in the last three years. Their share of sales has risen from low single digits about three years ago to roughly a fifth. This is the main engine of the margin story, because these products earn far higher gross margins than generics.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Scaled up over the last three years (12 products launched in about three years, per the April 2026 call); P1 cites 5.07% of revenue in FY22",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 20,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "almost 40% to 50% revenue will be coming from this kind of products (T3); within B2C, 'Our aim is to almost double it over the period of 3 years' (T2)",
+     "market": null
+    },
+    "numbers_note": "The share is stated variously. The CMD put it at 17% in T3, while the CFO said about 20% of FY26 revenue in the same call. T2 gives 20–22% of the B2C business only. The presentations' strategy slide still cites a stale 20.73% for H1 FY25. No rupee revenue figure is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Patented products are about 20% of sales today. Management targets 40–50% of revenue in about three years (T3) and a doubling of the B2C patented share (T2), which would put them above 25% of total sales.",
+    "earnings_effect": "Higher margin. Management says patented products earn about 55–60% gross margin against 35–40% for generics. However, T1 blames part of the Q2 FY27 gross-margin fall (40.3% to 34.6%) on lower sales of high-margin products.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So currently if you see in the last financial year, if you see almost 20% of our revenues have come from patented product."
+     },
+     {
+      "doc": "T3",
+      "quote": "So broadly, on a very high basis, almost 40% to 50% revenue will be coming from this kind of products."
+     },
+     {
+      "doc": "T3",
+      "quote": "then the patented product will be having say around 55% to 60% margins."
+     }
+    ],
+    "watch": "In Q2 FY27 the mix moved the wrong way: growth came mainly from lower-margin domestic B2B, and high-margin product sales were weaker. Only one or two launches a year are planned, so reaching 40–50% is not yet proven."
+   },
+   {
+    "name": "PCT-410 seed-treatment brand",
+    "kind": "product",
+    "what": "PCT-410 is a patented three-way combination used to coat seeds before sowing. It was launched about three years ago. Management calls it a blockbuster that has scaled to ₹50–70 crore in two to three years and is now also supplied to co-marketing partners.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched about three years before the April 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management gives a range of ₹50–70 crore for the brand rather than a single figure, so revenue_cr is left null.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹50–70 crore against trailing sales of ₹1,616 crore is about 3–4% of sales. No growth target for the brand is stated.",
+    "earnings_effect": "As a patented product it falls in the higher-margin band (55–60% gross margin, per T3). No brand-specific margin is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Now, this product has been a blockbuster product for us wherein we are seeing that in the span of 2 to 3 years, we have scaled up the volumes of this business to almost INR50 crores to INR70 crores for this particular brand."
+     }
+    ],
+    "watch": "This is a single brand in a seasonal Kharif seed-treatment use, and generic or co-marketed competition could cap its growth."
+   },
+   {
+    "name": "New patented insecticide 'Lead' for chilli (Rabi push)",
+    "kind": "product",
+    "what": "Lead is a triple-combination patented insecticide for chilli, launched in October 2026. Management names it the main growth driver for the Rabi (winter) season. It is meant to act as an anchor brand that pulls other products into that market. It is also part of an effort to grow a Rabi business, which has historically been a small share for this Kharif-led company.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 2026 (described in T1 as launched 'last month')",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect that we will be able to do at least better over last year in the Rabi season also",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for the product.",
+    "earnings_effect": "Management expects sequential EBITDA margin improvement in Q3–Q4, citing 'the kind of products that we have planned for Rabi'. No product-level margin is stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "It’s a triple-combination innovative crop protection solution use on chilli crop including thrips, black thrips, fruit borer, and yellow mites."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the key growth drivers are, the patented formulation that we have just launched last month."
+     }
+    ],
+    "watch": "The Rabi season faces dry conditions from El Niño and low reservoir levels, which could limit early uptake."
+   },
+   {
+    "name": "Entry into herbicides and filling portfolio gaps",
+    "kind": "product",
+    "what": "The CMD said GSP had no patented herbicide product and is developing one, along with a missing potato product. In the meantime it has introduced two 'me-too' herbicides for maize and soybean in its B2C market. R&D has also begun work on one future herbicide active ingredient.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Me-too maize and soybean herbicides introduced around Q1 FY27 (P2); a patented herbicide is still in development",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, target or market size for herbicides.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "See, basically, we are not we don't have any product for herbicide, so we are coming with that product, also coming within -- for particular potato this patented product is missing, so like this we are also coming where we have gap."
+     },
+     {
+      "doc": "P2",
+      "quote": "introduced two me-to Maize & Soybean herbicides in India B2C market"
+     }
+    ],
+    "watch": "The products launched so far are generic copies, and a patented herbicide still needs years of registration work."
+   },
+   {
+    "name": "Brazil / Latin America platform and patented-product registrations abroad",
+    "kind": "geography",
+    "what": "GSP acquired a Brazilian subsidiary about three years ago. It has been obtaining and buying product registrations there, has set up a small office for B2B business, and is registering its Indian patented products abroad with IP protection. Management says it needs one to two more years to build the platform and two to three years to reach 'sizable' business. Exports overall are targeted to rise from about 20% to 25% of sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Brazil subsidiary acquired in 2023 (P1 milestones; T1 says 'since the last 3 years')",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "currently exports is almost 20% of our total business... in the 3 years' time, this could go up to 25% (T1); 2 years-3 years timeline, we see that we will be doing sizable business in this geography",
+     "market": null
+    },
+    "numbers_note": "No Brazil-specific revenue is given. The sources conflict on growth: P1 says international revenue rose 20% year on year, but the CFO in T1 says growth was 'predominantly in the domestic markets and not in export markets'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a total export target is given (about 20% rising to about 25% of sales in three years). Brazil's portion of that is not sized.",
+    "earnings_effect": "Currently an investment phase (spending on registrations). Management expects IPR-protected registrations to let it hold margins in these markets.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we have established a subsidiary over there since the last 3 years, and we have been taking our registrations over there."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we will see these registrations coming in with IPR protection so that we are able to maintain our margins also in these markets."
+     }
+    ],
+    "watch": "Several things work against it: Brazilian buyers' liquidity and credit problems, Chinese suppliers winning orders through faster logistics, and the five-to-seven-year patent timelines."
+   },
+   {
+    "name": "Saykha intermediates plant (backward integration)",
+    "kind": "capacity",
+    "what": "Through its subsidiary GSP Intermediates, GSP set up a 5,400 MT intermediates plant at Saykha, Gujarat. The plant is meant to make inputs that it currently imports from China, which supplies 40–45% of its raw materials. The plant was capitalised and began operations in FY27. GSP bought the remaining 21% of the subsidiary in June 2026, and a scheme of arrangement will fold it into the parent.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Set up in 2023 (P1); capitalised and operations commenced in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Installed capacity is 5,400 MT of intermediates. No capex or output value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant mainly supplies the company's own production rather than outside sales, and no revenue or savings figure is given.",
+    "earnings_effect": "Aimed at better margins and a steadier supply chain. So far it has raised depreciation and other expenses.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "this increase in depreciation is mainly due to the capitalization of the backward integration plant that we have at Dahej, Saykha"
+     },
+     {
+      "doc": "T1",
+      "quote": "So almost 40% to 45% of our total raw material requirement is imported. It is imported from China."
+     },
+     {
+      "doc": "P2",
+      "quote": "Other expenses were higher compared to the corresponding period last year, driven by the commencement of operations at the new subsidiary unit and foreign exchange movements."
+     }
+    ],
+    "watch": "No cost saving has yet appeared in the results: gross margin fell in Q2 FY27 because of raw-material costs."
+   },
+   {
+    "name": "Kerala plantation-crop territory",
+    "kind": "geography",
+    "what": "GSP has opened one sales territory in Kerala, run under its Tamil Nadu region and focused on plantation crops.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY27 (reported in P2 and P1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a single territory with no stated sales, against a company already present in 23 states.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expanded sales operation to Kerala, starting with one territory, operating under Tamil Nadu region focusing on plantation crops"
+     }
+    ],
+    "watch": "It is too small to affect the numbers."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-11",
+    "kind": "acquisition",
+    "with": "Existing minority shareholder of GSP Intermediates Private Limited",
+    "what": "Bought the remaining 21% (31,50,000 shares) of GSP Intermediates, making it wholly owned.",
+    "opens": "Full ownership of the Saykha backward-integration intermediates plant.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "Consequent to the Completion of aforesaid acquisition, the Company's shareholding in GIPL has increased to 100% and GIPL has become a wholly-owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-07-02",
+    "kind": "acquisition",
+    "with": "Rajdhani Petrochemicals Private Limited and GSP Intermediates Private Limited (subsidiaries)",
+    "what": "Scheme of arrangement, with an appointed date of 1 April 2026, to move RPPL and the demerged undertaking of GIPL into the parent company.",
+    "opens": "Consolidation of the Samba formulation plant and the intermediates business into GSP itself; nothing new beyond the existing group.",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "The entire assets and liabilities of RPPL and of the Demerged Undertaking of GIPL to be transferred to and recorded by the Company at their carrying values."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Rallis, Sumitomo Chemicals, Mankind Agri, Chambal Fertilizers",
+    "what": "Co-marketing (white-label) arrangements: GSP manufactures its patented products and partners market them.",
+    "opens": "Wider farmer reach for patented products through partners' distribution, booked in the B2B channel.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So the arrangement here works is more of a white labeling where it is manufactured by GSP and marketed by the marketing company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Weak monsoon driven by El Niño: rainfall at about 87% of the long-period average, the lowest since 2015, with a dry October–December outlook that threatens Rabi sowing and crop-protection demand.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This has been a year where the cumulative rainfall, as per IMD, has been at around 87% of the long period average, which is marking the lowest level since 2015, with El Nino contributing to the deficit."
+   },
+   {
+    "condition": "Higher raw-material procurement costs (crude-linked inputs, Middle East conflict, weaker rupee) and supply problems squeezing gross margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We can say almost 50% of the margin pressure was because of the raw material cost."
+   },
+   {
+    "condition": "Industry-wide price increases of 10–15% from April 2026, which lifted realisations and drove most of the revenue growth.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So from 1st April, we have increased the price from 10% to 15% already to the market."
+   },
+   {
+    "condition": "Export logistics strain, with scarce vessels and long transit times to Brazil, and Chinese suppliers winning orders on delivery timing.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Logistics has been a challenge for international business, particularly availability of vessels."
+   },
+   {
+    "condition": "Fertilizer shortage pushing farmers towards nutrition products, of which GSP has a few.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "See, basically, because of this, it is a huge shortage of fertilizer."
+   }
+  ],
+  "summary": "The most meaningful new element at GSP is its patented combination-product portfolio. It has grown from about 3–5% of sales a few years ago to roughly 20% in FY26, led by brands such as PCT-410 (₹50–70 crore). Management targets 40–50% of revenue in about three years, and these products carry gross margins of about 55–60% against 35–40% for generics. Smaller new steps include the October 2026 launch of 'Lead' for the Rabi season, a move into herbicides (so far only me-to products), a Brazil subsidiary that is still collecting registrations, and the newly commissioned Saykha intermediates plant intended to cut reliance on China for 40–45% of its raw materials. None of these besides the patented portfolio has a stated revenue figure, and exports overall are only targeted to rise from about 20% to 25% of sales. Recent results cut against the story. Q2 FY27 revenue rose 19.5%, but this was mainly price-led and came from lower-margin domestic B2B. EBITDA fell 21% as gross margin dropped from 40.3% to 34.6%, partly because of weaker sales of high-margin products. Management expects a subdued Q3 and a recovery in Q4. Whether the patented share can double, and whether Brazil and backward integration pay off, are both unproven against a difficult El Niño year.",
+  "nothing_new_because": null
+ }
+}

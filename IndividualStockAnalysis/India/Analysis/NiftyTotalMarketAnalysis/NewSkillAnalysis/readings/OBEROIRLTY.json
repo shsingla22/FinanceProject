@@ -1,0 +1,880 @@
+{
+ "symbol": "OBEROIRLTY",
+ "stamp": "5403bcf760e99f1cf60b48b9e57fed90",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:34:42",
+ "usage": {
+  "input": 25295,
+  "output": 10265,
+  "seconds": 83
+ },
+ "cost_usd": 0.30648,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6215.0,
+   "sales_prev_ttm_cr": 5328.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1671.0,
+   "sales_growth_latest_quarter": -0.06070826306914001,
+   "opm_pct": 61.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 164
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106826730",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712318",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625796",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625789",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510365",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820790",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-17",
+    "title": "Investor presentation",
+    "doc_id": "106702162",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106445189",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Other Restructuring — Entering into a Redevelopment Agreement w.r.t. land situate at Nepean Sea Road, Mumbai",
+    "doc_id": "106455074",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Change in Management — resignation of employee categorized as senior management personnel",
+    "doc_id": "106455180",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Resignation — Resignation of Mr Nimit Gala as General Manager - Investor Relations of the company w.e.f. December 12, 2025.",
+    "doc_id": "106467294",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Resignation — Resignation of Mr Sameep Pathak as a senior management personnel of the company w.e.f. December 26, 2025.",
+    "doc_id": "106479024",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Oberoi Realty Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106501115",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Appointment — Appointment of Ms Akashi Modi as GM - Investor Relations of the company w.e.f. January 19, 2026.",
+    "doc_id": "106501336",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Press release on financial results for the quarter ended on December 31, 2025\".",
+    "doc_id": "106501488",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106510162",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Acquisition — Acquisition of Hotel Horizon Private Limited under the Insolvency and Bankruptcy Code, 2016",
+    "doc_id": "106512205",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106520530",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — clarification on announcement dated February 4, 2026 w.r.t. RLDA lands at Bandra",
+    "doc_id": "106521383",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Signing of Hotel Management Agreement, Residences Branding and MarketingAgreement, and other related agreements with AMAN GROUP SARL by I-Ven RealtyLimited, a joint venture of the Company",
+    "doc_id": "106529295",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Agreements — Execution of Development Agreement for lands situate at Aram Nagar, Versova, Andheri West, Mumbai",
+    "doc_id": "106558575",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Capacity addition — Acquisition of Hotel Horizon Private Limited under the Insolvency and Bankruptcy Code, 2016 - Update",
+    "doc_id": "106562641",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Capacity addition — execution of Development Agreement in respect of lands situated at Peddar Road, Mumbai",
+    "doc_id": "106573160",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Capacity addition — execution of Development Agreement in respect of land situated at Malabar Hill, Mumbai",
+    "doc_id": "106576307",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Retirement — retirement of a senior management personnel",
+    "doc_id": "106578692",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Amalgamation/Merger — NCLT approves the Scheme of Amalgamation of Nirmal Lifestyle Realty Private Limited ( NLRPL or Transferor Company ) with Oberoi Realty Limited ( ORL or Transferee Company ) and their respective shareholders ( Scheme )",
+    "doc_id": "106582603",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Amalgamation/Merger — Scheme of Amalgamation of Nirmal Lifestyle Realty Private Limited ( NLRPL or Transferor Company ) with Oberoi Realty Limited ( ORL or Transferee Company ) and their respective shareholders ( Scheme ) is made effective from April 14, 2026.",
+    "doc_id": "106589527",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Summary of bookings for Q4FY26'.",
+    "doc_id": "106594730",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606313",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — Cessation of Mr Milind Naik as Executive Vice President - Construction w.e.f. April 30, 2026.",
+    "doc_id": "106606318",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606337",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Capacity addition — Acquisition of Hotel Horizon Private Limited Private Limited under the Insolvency and Bankruptcy Code, 2016 - Update",
+    "doc_id": "106613599",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Oberoi Realty Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615020",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 8, 2026- Consent of the Board for incorporation of a wholly owned subsidiary",
+    "doc_id": "106615179",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 08, 2026 -Board approves proposal for enabling raising of funds for an aggregate amount not exceeding Rs. 6,000 Crore by way of issuance of equity shares, eligible securities, other securities or instruments or any combination of securities, in one or more tranche or tranches, by way of private placement including a qualified institutions placement.",
+    "doc_id": "106615191",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 8, 2026-Board approves proposal for enabling raising of funds for an aggregate amount not exceeding Rs. 4,000 Crore by way of issuance of non-convertible debentures by way of private placement",
+    "doc_id": "106615200",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press Release on financial results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106615425",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106651271",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106651315",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — Annual Report for FY2025-26, and Notice of Annual General Meeting",
+    "doc_id": "106654404",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Acquisition — investment in share capital of wholly owned subsidiary",
+    "doc_id": "106659191",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Mr. Babu John as Senior Vice President Construction of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665788",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Cessation — Cessation of Ms. Priti Thakur as Assistant Vice President - Customer Service of the company w.e.f. Jun 19, 2026.",
+    "doc_id": "106668284",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106668306",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "News Verification — The Exchange has sought clarification from Oberoi Realty Limited with respect to recent news item captioned Oberoi Realty shares rise 3% as firm receives RERA approval for Gurugram real estate project. The response from the Company is awaited.",
+    "doc_id": "106672628",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "News Verification — The Exchange has sought clarification from Oberoi Realty Limited with respect to recent news item captioned Oberoi Realty shares rise 3% as firm receives RERA approval for Gurugram real estate project. The response from the Company is attached.",
+    "doc_id": "106673235",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Oberoi Realty Announces the launch of its ultra-luxury project Three Sixty North in Gurugram\".",
+    "doc_id": "106679238",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 05, 2026, titled \"Press release titled ''Oberoi Realty Achieves Gross Bookings of Approximately Rs. 8,109 Crore at Three Sixty North, Gurugram''\".",
+    "doc_id": "106687000",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Change in Management — appointment of Mr. Vaibhav Tomar as Executive Vice President - Construction w.e.f. July 06, 2026.",
+    "doc_id": "106688115",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Clarification on certain media reports relating to project Three Sixty North, Gurugram",
+    "doc_id": "106691939",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Appointment — Appointment of Mr. Stuart McConnachie as Chief Operating Officer - Construction of the company w.e.f. July 13, 2026.",
+    "doc_id": "106696202",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Oberoi Realty Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106701480",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"OBEROI REALTY ANNOUNCES Q1FY27 RESULTS\".",
+    "doc_id": "106702081",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Capacity addition — Execution of Development Agreement in respect of land situated at Malabar Hill, Mumbai",
+    "doc_id": "106715798",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — Appointment of Mr Sandeep Sant as Chief Operating Officer - Central Projects Office of the company w.e.f. August 03, 2026.",
+    "doc_id": "106722519",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Appointment — Appointment of Mr. Pralayesh Malakar as Assistant Vice President Property Management Services of the company w.e.f. August 10, 2026.",
+    "doc_id": "106735313",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Project 'Three Sixty North, Gurugram'- Update",
+    "doc_id": "106747534",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Project Three Sixty North Gurugram Update",
+    "doc_id": "106783650",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Appointment — Appointment of Ms. Priti Thakur as Assistant Vice President - Customer Service of the company w.e.f. September 28, 2026.",
+    "doc_id": "106798631",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Retirement — Retirement of Mr. Digamber Singh Pokhariya - Senior General Manager - Property Management Services, a senior management personnel",
+    "doc_id": "106803308",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Oberoi Realty Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106820278",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026 - Consent of the Board for incorporation of a wholly owned subsidiary",
+    "doc_id": "106820339",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Intimation of appointment of B S R & Co. LLP as the Statutory Auditors",
+    "doc_id": "106820444",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026-Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Intimation of appointment of B S R & Co. LLP as the Statutory Auditors",
+    "doc_id": "106820461",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Press release on financial results for the quarter ended on September 30, 2026\".",
+    "doc_id": "106820688",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation — Resignation of Mr Chintan Sanghavi as Senior Executive Vice President - Strategy of the company w.e.f. November 30, 2026.",
+    "doc_id": "106874595",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106874623",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Appointment — Appointment of Mr Nikhil Kulshreshtha as Business Head - Hospitality w.e.f. December 09, 2026.",
+    "doc_id": "106882940",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Oberoi Realty is a Mumbai-based developer of residential and commercial real estate. It sells homes to buyers and also builds hospitality assets. Consolidated revenue was Rs. 6,304.27 crore for FY26 (F030) and Rs. 3,098.06 crore for H1FY27 (F058), with a 61% operating margin in the latest quarter. The documents give no split of sales by segment. The four call transcripts and two presentations supplied are only cover letters, so there is no management commentary to draw on.",
+  "new": [
+   {
+    "name": "Entry into Gurugram with Three Sixty North",
+    "kind": "geography",
+    "what": "The company launched Three Sixty North, an ultra-luxury residential project on Golf Course Extension Road, Gurugram, in June 2026. This is its first project outside Mumbai in these documents. The project drew gross bookings of about Rs. 8,109 crore, and these pushed Q2FY27 booking value to Rs. 9,149.69 crore, against Rs. 2,937.73 crore for all of H1FY26. A rival developer has challenged the project's licence in court, and allotments have been restrained once and then freed.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Launch press release dated June 29, 2026; bookings announced July 5, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 8109,
+     "order_value_cr": 8109,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs. 8,109 crore is gross booking value (sales contracts), not revenue. The documents do not say when or how it will be recognised as revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Bookings of about Rs. 8,109 crore equal roughly 130% of trailing four-quarter sales of Rs. 6,215 crore. Even if recognised over several years, the yearly share would be large. The timing of recognition is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "Oberoi Realty Achieves Gross Bookings of Approximately ₹8,109 Crore at Three Sixty North, Gurugram"
+     },
+     {
+      "doc": "F058",
+      "quote": "Booking value for H1FY27 is Rs. 10,199.57 crores and for Q2FY27 is Rs. 9,149.69 crores"
+     },
+     {
+      "doc": "F051",
+      "quote": "no further allotment shall be made to any further prospective allotee nor shall any further thirdparty rights be created in the above referred project."
+     }
+    ],
+    "watch": "Advance India Projects is litigating the licence. The High Court issued a fresh interim direction on September 16, 2026, whose content is cut off in the filing, so further allotments and possibly the project timeline remain at legal risk."
+   },
+   {
+    "name": "RLDA railway land lease at Bandra East",
+    "kind": "capacity",
+    "what": "The company was the highest bidder, at a Rs. 5,400 crore net present value, for a 99-year lease on about 11 acres of railway land in Bandra East. The land carries FSI potential of about 19.50 lakh sq ft. It has paid the first Rs. 247.50 crore and set up a wholly owned SPV, Centerstage Realty, to execute the project. This is a large addition to its Mumbai development pipeline.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Bid opened February 4, 2026; SPV incorporated June 2, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5400,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs. 5,400 crore is the NPV of the payments due to RLDA. Rs. 495 crore is due upfront and Rs. 4,905 crore is the NPV of payments until 2038, described as a '45% share of' a base that is cut off in the filing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give FSI area and land cost but no expected sales value or launch timing.",
+    "earnings_effect": "not stated; ongoing payments to RLDA until 2038 are a share of an unstated base.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "development of approx. 45,371 sq. mt. (approx. 11 acres) of railway land in Bandra East, adjoining Western Express Highway, Mumbai for 99 years, with FSI potential of approx. 19.50 lakh sq. ft."
+     },
+     {
+      "doc": "F034",
+      "quote": "Subsequent thereto, the Company had also paid an amount of Rs. 247.50 Crore to RLDA within 30 days of issue of letter of demand by RLDA."
+     }
+    ],
+    "watch": "Revenue depends on approvals and a launch that the documents do not date, and the long revenue-share-type payments to RLDA will reduce project margins."
+   },
+   {
+    "name": "Redevelopment and MHADA projects in Mumbai",
+    "kind": "business_line",
+    "what": "Over the year the company signed redevelopment agreements at Nepean Sea Road, Peddar Road and two sites at Malabar Hill. It also signed a development agreement on MHADA land at Aram Nagar, Versova. The Aram Nagar site alone is expected to give the company about 17.18 lakh sq ft of free-sale area. These deals extend its land model into society and government-land redevelopment.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "November 2025 (Nepean Sea Road) to July 2026 (second Malabar Hill site)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Stated free-sale entitlements are: Aram Nagar about 17.18 lakh sq ft, Peddar Road up to 1.40 lakh sq ft, Malabar Hill about 51,000 sq ft and about 68,000 sq ft. No area is given for Nepean Sea Road. No sales values are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only saleable areas are stated, with no price or timing, so the sales contribution cannot be sized from the documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "the Company expects its share of the free sale component to be approximately 17.18 lakh square feet (RERA carpet area) (excluding its share of rehab component for existing tenants)"
+     },
+     {
+      "doc": "F016",
+      "quote": "The Company’s entitlement of free sale component from the project is estimated to be upto 1.40 lakh square feet (RERA Carpet area)"
+     },
+     {
+      "doc": "F047",
+      "quote": "The Company’s entitlement of free sale component from the redevelopment of the said land is estimated to be upto ~68,000 square feet (RERA Carpet area)"
+     }
+    ],
+    "watch": "All areas are subject to statutory approvals under DCPR 2034, and redevelopment projects often take years to clear before launch."
+   },
+   {
+    "name": "Aman-branded hotel and residences at Worli (I-Ven JV)",
+    "kind": "partnership",
+    "what": "I-Ven Realty is a joint venture in which the company holds 39.13%, the promoter Vikas Oberoi holds 39.13% and Alpha Wave holds 21.74%. In February 2026 it signed hotel management and residence branding agreements with Aman Group. The plan is an approximately 80-room Aman hotel plus 150,000–200,000 sq ft of branded residences for sale on a 4-acre Worli plot. This adds a global luxury brand to the company's hospitality and residential offer.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreements signed February 11, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company holds a minority 39.13% stake. The documents do not say whether the JV's sales will be consolidated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only room count and residential area are stated, with no value. The minority JV stake may keep it out of consolidated sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "the SPV plans to construct, inter alia, a hotel consisting of approx. 80 guest rooms, food and beverage outlets, and other allied facilities and amenities (“Hotel”), and approx.150,000-200,000 sq. ft. (carpet area) of residential real estate for sale"
+     }
+    ],
+    "watch": "This is a related-party JV with the promoter holding an equal stake, and there is no stated timeline or value."
+   },
+   {
+    "name": "Acquisition of Hotel Horizon via insolvency",
+    "kind": "acquisition",
+    "what": "A consortium of the company, Shree Naman Developers and JM Financial completed the insolvency resolution of Hotel Horizon Pvt Ltd on May 7, 2026. The consortium paid Rs. 919.25 crore. The company now owns 49.999% and has put in Rs. 460 crore. The filing describing the underlying asset is garbled, so the documents do not legibly state what the company will do with it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "NCLT approval January 2026; completed May 7, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 460,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs. 460 crore is the company's own infusion. The consortium's total resolution money is Rs. 919.25 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No plan, area or revenue for the asset is stated legibly.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Accordingly, Oberoi Realty Limited now owns 49.999% shareholding in HHPL and has infused an amount of Rs. 460 Crore in HHPL"
+     },
+     {
+      "doc": "F015",
+      "quote": "The resolution plan provides for payment by the Consortium on or before 45 days from the NCLT Approval Date of an amount of Rs. 919.25 Crore"
+     }
+    ],
+    "watch": "The company shares control 50:50 with partners, and the use and returns of the asset are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-05",
+    "what": "Gross bookings at the newly launched Three Sixty North project in Gurugram",
+    "customer": "Homebuyers",
+    "value_cr": 8109,
+    "new_segment": true,
+    "doc": "F041",
+    "quote": "Oberoi Realty Achieves Gross Bookings of Approximately ₹8,109 Crore at Three Sixty North, Gurugram"
+   },
+   {
+    "date": "2026-02-04",
+    "what": "Winning bid for a 99-year lease of 11 acres of railway land at Bandra East. This is a land purchase payable by the company, not a sales order.",
+    "customer": "Railway Land Development Authority",
+    "value_cr": 5400,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "The Company’s bid at Rs. 5,400 Crore has emerged as the highest."
+   },
+   {
+    "date": "2026-03-16",
+    "what": "Development agreement for MHADA land at Aram Nagar, Versova, with about 17.18 lakh sq ft of free-sale area",
+    "customer": "Maharashtra Housing and Area Development Authority",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "the Company has today entered into a development agreement for lands situate at Aram Nagar, Versova, Andheri West, Mumbai, belonging to Maharashtra Housing and Area Development Authority (MHADA)."
+   },
+   {
+    "date": "2026-03-28",
+    "what": "Redevelopment agreement with two housing societies at Peddar Road",
+    "customer": "Two housing societies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "The Company’s entitlement of free sale component from the project is estimated to be upto 1.40 lakh square feet (RERA Carpet area)"
+   },
+   {
+    "date": "2026-07-29",
+    "what": "Redevelopment agreement at Malabar Hill (about 68,000 sq ft free sale)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "The Company’s entitlement of free sale component from the redevelopment of the said land is estimated to be upto ~68,000 square feet (RERA Carpet area)"
+   },
+   {
+    "date": "2026-03-31",
+    "what": "Redevelopment agreement at Malabar Hill (about 51,000 sq ft free sale)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "the Company’s entitlement of free sale component from the said land is estimated to be upto ~51,000 square feet (RERA Carpet area)"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-11",
+    "kind": "partnership",
+    "with": "Aman Group SARL (via I-Ven Realty JV with the promoter and Alpha Wave)",
+    "what": "Hotel management and residence branding agreements for a Worli hotel and residences",
+    "opens": "Global luxury-branded hospitality and branded residences",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "the SPV has today signed a Hotel Management Agreement, a Residences Branding and Marketing Agreement, and other related agreements with AMAN GROUP SARL, Switzerland (“Aman”)."
+   },
+   {
+    "date": "2026-05-07",
+    "kind": "acquisition",
+    "with": "Hotel Horizon Pvt Ltd, with consortium partners Shree Naman Developers and JM Financial Properties",
+    "what": "49.999% stake acquired through insolvency resolution",
+    "opens": "An additional asset in Mumbai; its use is not legibly stated",
+    "value_cr": 460,
+    "doc": "F025",
+    "quote": "Accordingly, Oberoi Realty Limited now owns 49.999% shareholding in HHPL and has infused an amount of Rs. 460 Crore in HHPL"
+   },
+   {
+    "date": "2026-06-09",
+    "kind": "acquisition",
+    "with": "Railway Land Development Authority",
+    "what": "99-year lease of Bandra East railway land, to be executed through the Centerstage Realty SPV",
+    "opens": "A large new development site with about 19.50 lakh sq ft FSI",
+    "value_cr": 5400,
+    "doc": "F034",
+    "quote": "The lease agreement in respect of the said land shall be executed by RLDA in favour of the said SPV."
+   },
+   {
+    "date": "2026-04-14",
+    "kind": "acquisition",
+    "with": "Nirmal Lifestyle Realty Pvt Ltd",
+    "what": "Amalgamation into the company, approved by NCLT and made effective",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "this is to update that the Scheme is made effective from April 14, 2026 by filing requisite forms with the office of the Registrar of Companies, Mumbai."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Mumbai's DCPR 2034 rules provide free-sale area in redevelopment and MHADA projects, which underpins the company's new redevelopment deals",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F014",
+    "quote": "Based on the extant provisions of the Development Control and Promotion Regulations for Greater Mumbai, 2034, the Company expects its share of the free sale component to be approximately 17.18 lakh square feet"
+   },
+   {
+    "condition": "Management describes a stable domestic economic environment",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F008",
+    "quote": "India’s economic environment remained stable during the quarter"
+   }
+  ],
+  "summary": "The biggest new thing is the company's first move outside Mumbai: Three Sixty North in Gurugram. It drew about Rs. 8,109 crore of gross bookings in mid-2026, roughly 1.3 times trailing annual sales of Rs. 6,215 crore. That lifted Q2FY27 booking value to Rs. 9,149.69 crore. Revenue from it has not yet shown up, and a court challenge to the project's licence is still open. The company has also built a much larger Mumbai pipeline: the Rs. 5,400 crore (NPV) Bandra East railway land lease with about 19.50 lakh sq ft FSI, and redevelopment and MHADA deals giving more than 19 lakh sq ft of free-sale area. In hospitality it has an Aman-branded hotel and residences in Worli through a 39.13% JV, and a 49.999% stake in Hotel Horizon bought out of insolvency for Rs. 460 crore. None of these besides Gurugram can be sized from the documents, and no margin effect is stated. The board has also cleared enabling approvals to raise up to Rs. 6,000 crore of equity and Rs. 4,000 crore of debentures, which may fund these projects. The call transcripts provided carry no content, so management's own view of timing and margins is missing.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,791 @@
+{
+ "symbol": "BETA",
+ "stamp": "fa3b5181119fa0fafa4511f692b641e2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:35:45",
+ "usage": {
+  "input": 84734,
+  "output": 18021,
+  "seconds": 145
+ },
+ "cost_usd": 0.699356,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 444.0,
+   "sales_prev_ttm_cr": 385.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 137.0,
+   "sales_growth_latest_quarter": 0.33009708737864085,
+   "opm_pct": 22.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1123
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832432",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106637065",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441702",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106824520",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712680",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Secretarial Compliance Report for the period 1 April, 2024 to 31st October, 2025'.",
+    "doc_id": "106439521",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — Intimation of receipt of the In-principle approval from National Stock Exchange of India Limited for migration of trading in the equity shares of the company from SME Platform (EMERGE) to Main Board (NSE)",
+    "doc_id": "106441677",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — approval of Listing of equity shares of Beta Drugs Limited on Capital Market Segment (Main Board) pursuant to Migration from SME Emerge platform (NSE).",
+    "doc_id": "106451489",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Outcome of Board Meeting — Board meeting held on November 29, 2025.",
+    "doc_id": "106457403",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Intimation of Cancellation of Analyst / Institutional Investor Meeting scheduled on 10th December, 2025 under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106463309",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — ''.the Board meeting to be held on Friday, the 9th day of January, 2026 at the corporate office of the Company situated at SCO 184, Sector-5, Panchkula-134114 to, inter alia, consider and approve the:- (a) acquisition of equity shares of a target company from certain shareholders of the target company; (b) issue certain equity shares to the shareholders of the target company on a preferential basi",
+    "doc_id": "106488658",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Outcome of Board Meeting — Board meeting held on January 09, 2026.",
+    "doc_id": "106493058",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — the acquisition of 66.09% stake in Nivian Lifesciences Private Limited.",
+    "doc_id": "106493959",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-11",
+    "title": "General Updates — submission of Revised Update -Acquisition of 66.09% Stake by Beta Drugs Limited in Nivian Lifesciences Private Limited.",
+    "doc_id": "106494049",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106531241",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Beta Drugs Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535440",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106558276",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106561979",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579058",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Beta Drugs Expands International Market Access with Key Regulatory Milestones in Azerbaijan and Philippines.",
+    "doc_id": "106596338",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 25, 2026.",
+    "doc_id": "106600344",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Beta Drugs Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622418",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 25, 2026.",
+    "doc_id": "106638763",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Completion of Acquisition of Shares of Nivian Lifesciences Private Limited",
+    "doc_id": "106640145",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Beta Drugs Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702943",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 18, 2026.",
+    "doc_id": "106748053",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106768396",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — 'Beta Drugs Limited has informed the Exchange that Register of Members & Share Transfer Books of the Company will remain closed from 24-Sep-2026 to 30-Sep-2026 for the purpose of ANNUAL GENERAL MEETING to be held on 30.09.2026",
+    "doc_id": "106768445",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Azerbaijan Oncology Market Regulatory & Commercialisation update",
+    "doc_id": "106786964",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Beta Drugs Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824435",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Machine Readable / legible copy of Financial Results for the period ended 30-Sep-2026'.",
+    "doc_id": "106839720",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 19, 2026.",
+    "doc_id": "106865837",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Agreements — Agreements",
+    "doc_id": "106865884",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"Beta Drugs Limited ( Beta ) forms Oncology Joint Venture withIMGSA Groupe SPA ( IMGSA )\".",
+    "doc_id": "106865890",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"Beta Drugs Limited ( Beta ) forms Oncology Joint Venture withIMGSA Groupe SPA ( IMGSA )\".",
+    "doc_id": "106865894",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Beta Drugs Limited receives COFEPRIS certification for select Oncology Products, reinforcing Its global quality credentials and strengthening its position in the high-growth Mexican Oncology market\".",
+    "doc_id": "106870326",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Beta Drugs is an Indian oncology-focused drug maker. It sells its own branded cancer medicines in India, makes cancer formulations for other pharma companies (contract manufacturing, CMO), exports formulations through government tenders to emerging markets, and makes oncology APIs; it has smaller dermatology/cosmeceutical and, since April 2026, IVF (fertility) businesses. In FY26 the company put CMO at 39% of sales, domestic branded formulations at 36%, exports at 18% and API at 7%. In H1 FY27 (revenue ₹263 crore) the presentation shows branded oncology ₹71 crore, Nivian (IVF) ₹31 crore, exports ₹43 crore, CMO ₹95 crore and others (derma and API) ₹23 crore.",
+  "new": [
+   {
+    "name": "Nivian Lifesciences – IVF/fertility drugs (acquisition)",
+    "kind": "acquisition",
+    "what": "Beta bought 66.09% of Nivian Lifesciences, a branded IVF/fertility drug company, for ₹69.4 crore. It became a subsidiary in April 2026 and is consolidated from FY27. Nivian buys its products from third-party makers and sells to IVF clinics and gynaecologists. Beta is now pushing these products into corporate hospitals and IVF chains. This takes Beta into a second specialty therapy outside oncology and is already visible in the numbers.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Definitive agreement January 2026; subsidiary from April 2026; consolidated from FY27",
+    "numbers": {
+     "revenue_cr": 31,
+     "revenue_period": "H1 FY27 (vs ₹18 crore in H1 FY26; about ₹43 crore in FY26)",
+     "share_of_sales_pct": 11.8,
+     "growth_pct": 75,
+     "order_book_cr": null,
+     "order_value_cr": 69.4,
+     "target": "a 30%, 35% growth over the next two, three years is not something outside the realms of possibility",
+     "market": "₹1,500–1,800 crore addressable today (T1); about ₹2,000 crore including ₹1,000 crore of recombinants where Nivian is not present (T2)"
+    },
+    "numbers_note": "Share of sales is computed as ₹31 crore of ₹263 crore H1 FY27 revenue. The FY26 Nivian revenue is given as ~₹43 crore in T1 and ₹45–46 crore in T2. The ₹69.4 crore is the purchase consideration for 66.09%, paid partly through a share swap. Beta owns 66.09%, so minority interest takes a third of Nivian's profit.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Nivian is already about 12% of H1 FY27 sales (₹31 crore of ₹263 crore). At the guided 30–35% a year from a FY26 base of about ₹43 crore, it stays well above 10% of a company growing 20–25% a year.",
+    "earnings_effect": "Lower margin than Beta today: management says Nivian's gross margin is about 50% and EBITDA about 18–18.5%, against roughly 23% for Beta. It hopes synergies lift Nivian to 23–25%. A non-controlling interest is deducted from profit.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "Beta Drugs Limited (“Beta”) has entered into a definitive agreement to acquire a 66.09% stake in Nivian Lifesciences Private Limited (“Nivian”, the “Company”) from certain shareholders (“Selling Shareholders”), for INR 69.4 Crores, thereby valuing the Company at INR 105 Crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Nivian has delivered 75% growth, that is from INR18 crores to INR31 crores sales in first half of FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think today, we are closer to 18%, 18%, 18.5%, and with synergy benefits coming in, we should be able to touch 23% to 25%, similar to what we are doing in Beta."
+     }
+    ],
+    "watch": "Margin synergies are still promised rather than shown, and growth depends on keeping the founding team, which holds the remaining ~34%."
+   },
+   {
+    "name": "Recombinant FSH for the IVF business",
+    "kind": "product",
+    "what": "Nivian plans its first recombinant hormone product, FSH, to be developed with a partner company, including Phase 3 trials. Recombinants are about half of the IVF drug market, where Nivian is not present today. Management says this would roughly double Nivian's addressable market, with launch in India in two to three years.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed on the October 2026 call; recombinant in-licensing first mentioned in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the total timeline to launch this product officially in Indian market will be between two to three years",
+     "market": "₹1,000 crore recombinant market within a ~₹2,000 crore IVF drug market (T2)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, cost or share target is given. Only the ₹1,000 crore recombinant market size and a two-to-three-year launch timeline are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So there is one product which is called FSH. We are in a discussion with one company to develop this product along with the Phase 3 trials and so, almost it is on a final stage to start the development"
+     },
+     {
+      "doc": "T2",
+      "quote": "Out of this INR2,000 crores, INR1,000 crores is a recombinant market wherein we are not present."
+     }
+    ],
+    "watch": "No agreement is signed and a Phase 3 biologic programme carries development, cost and timing risk."
+   },
+   {
+    "name": "Dermatology and premium cosmeceuticals with European in-licensed products",
+    "kind": "business_line",
+    "what": "Beta has built a dermatology/cosmeceutical division with about 69 territory managers. It has added exclusive in-licensed European products: fillers and a first-to-market mesotherapy range from Promoitalia, and premium anti-ageing and depigmentation products from Frezyderm. The division became EBITDA positive in FY26. The H1 FY27 presentation says supply-chain stockouts hurt the half.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Derma sales from at least FY24; first in-licensing (Italian fillers) in H1 FY26; mesotherapy approval April 2026",
+    "numbers": {
+     "revenue_cr": 16.6,
+     "revenue_period": "FY26 (₹12.3 crore in FY25)",
+     "share_of_sales_pct": 4.3,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "on track to clock INR 20 Crs. sales for FY27; the vision is to cross INR50 crores in next three years' time",
+     "market": "Covered market of ₹3,500–4,000 crore (T2); fillers/mesotherapy market estimated near ₹1,000 crore (T3)"
+    },
+    "numbers_note": "Share is computed as ₹16.6 crore of ₹385 crore FY26 sales. P2 gives FY26 derma revenue as INR 166 Mn (₹16.6 crore).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management targets more than ₹50 crore in three years, against ₹444 crore of trailing sales. Since total sales are guided to grow 20–25% a year, that is roughly 5–10% of sales three years out.",
+    "earnings_effect": "The division only recently turned EBITDA positive. Management expects EBITDA margins of 12–14% at ₹50–60 crore of sales, below the company's ~22–23%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "H2 FY27 monthly of INR 2 Crs - on track to clock INR 20 Crs."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, what we are anticipating is that the EBITDA margins will be close to 12% to 14% if we are close to sales of INR50 crores to INR60 crores."
+     },
+     {
+      "doc": "P2",
+      "quote": "The company has a first-to-market advantage in India through a partnership with Promoitalia, a European company, to introduce advanced mesotherapy solutions."
+     }
+    ],
+    "watch": "H1 FY27 was hit by stockouts, and margins stay below the company average even at the target scale."
+   },
+   {
+    "name": "Export entry into new markets (Mexico, Azerbaijan/CIS, Philippines and others)",
+    "kind": "geography",
+    "what": "Beta is converting a large registration pipeline into new export markets. It has COFEPRIS (Mexico) certification for 48 oncology formulations, with sales expected from FY27. It has GMP approval in Azerbaijan with 15 dossiers filed and 15 more coming. In the Philippines it has two first-generic product registrations. The company reports 872 registrations in the pipeline, and management's goal is exports of about ₹300 crore in three to four years, against ₹71 crore in FY26.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Registrations built over FY25–FY27; Philippines CPRs April 2026; Azerbaijan approvals September 2026; COFEPRIS certification November 2026",
+    "numbers": {
+     "revenue_cr": 43,
+     "revenue_period": "H1 FY27, total exports (FY26: ₹71 crore)",
+     "share_of_sales_pct": 16.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "between INR90 crores to INR100 crores of sales on the export side for FY27; closer to about INR300-odd crores of business over the next three, four years; exports 30% of revenue by FY30",
+     "market": null
+    },
+    "numbers_note": "The revenue figures are for all exports, not only the new markets. Share is computed as ₹43 crore of ₹263 crore. The FY27 guidance was cut from ₹105–110 crore (May 2026, T2) to ₹90–100 crore (October 2026, T1). H1 FY27 exports were flat against H1 FY26's ₹43.2 crore, which included a one-off ₹25 crore order.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Going from ₹71 crore to the ~₹300 crore target adds about ₹230 crore, mostly from newly opened markets. That increment alone would be roughly 20–25% of a company growing toward its ~₹850–1,000 crore Vision 2030 target.",
+    "earnings_effect": "Exports currently earn about 20–21% EBITDA. Management expects 23–25% as sales shift to regulated markets.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "The certification covers 48 oncology formulations including injectables, oral solids and oral suspensions. The certification paves the way for sales to commence from financial year ending 2027"
+     },
+     {
+      "doc": "F024",
+      "quote": "The Company is actively working towards commercialisation and securing initial oncology business from Azerbaijan during the current financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "what we are looking at as export business is something that can deliver closer to about INR300-odd crores of business over the next three, four years."
+     }
+    ],
+    "watch": "Export sales are tender-driven and lumpy, FY27 guidance has already been cut, and registrations do not guarantee tender wins."
+   },
+   {
+    "name": "Entry into regulated markets (EU)",
+    "kind": "geography",
+    "what": "Beta is preparing its Beta Drugs plant for regulated markets. It has filed four dossiers in the EU, is running bioequivalence studies for five products, and has earmarked about ₹15 crore for bioequivalence on 11 products. An EU GMP audit is required before any sales, and it has repeatedly slipped: it was promised for January–March 2026, then September 2026, and is now 'in this financial year'.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Preparations from H1 FY26; EU dossiers filed during 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to receive an audit in this financial year only",
+     "market": null
+    },
+    "numbers_note": "The ~₹15 crore bioequivalence budget (T3) is an expense budget, not capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given for regulated markets specifically. They are folded into the overall export ambition.",
+    "earnings_effect": "Management expects higher export EBITDA (23–25%) from regulated markets. Regulatory and bioequivalence spend is being booked now and has depressed the standalone Beta plant's margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also filed four dossiers in EU and expected to receive an audit in this financial year only."
+     },
+     {
+      "doc": "T3",
+      "quote": "The Europe approval has been delayed for long, but finally it will happen in the first quarter of next year, that is between January and March."
+     },
+     {
+      "doc": "T2",
+      "quote": "But we expect the EBITDA margins to grow up to 23%, 24%, 25% when we enter the regulated markets."
+     }
+    ],
+    "watch": "The EU audit has slipped repeatedly and has not yet been scheduled."
+   },
+   {
+    "name": "Algeria oncology manufacturing joint venture with IMGSA",
+    "kind": "partnership",
+    "what": "In November 2026 the board approved a joint venture agreement with IMGSA Groupe, an Algerian conglomerate, to manufacture and market oncology products in Algeria. Beta will own 49% (the local legal maximum) but will run day-to-day operations and hold a board majority. This is the company's first step toward manufacturing outside India, which management had flagged as a strategy for its focus geographies.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 19 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment size or revenue target is stated. With a 49% stake, how the JV's sales will show in Beta's accounts is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capex, capacity or revenue figure for the JV.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "have inter-alia considered and approved the proposal to enter into a joint venture agreement (“JVA”) with IMGSA Groupe SPA (“IMGSA”), a company incorporated under the laws of Algeria, for the purpose of establishing a joint venture company (“JV”) in Algeria to manufacture & market oncology pharmaceutical products."
+     },
+     {
+      "doc": "F028",
+      "quote": "Beta will own 49% of the JV with 51% owned by IMGSA as per the local regulations of Algeria which limit non-resident ownership to 49% in the pharmaceutical sector."
+     }
+    ],
+    "watch": "Capital commitment, timelines and the accounting for a 49% minority stake are all undisclosed."
+   },
+   {
+    "name": "In-house intermediates/KSM plant (backward integration)",
+    "kind": "capacity",
+    "what": "Beta bought an existing licensed plant next to its API unit and is equipping it to make intermediates and key starting materials it now imports from China. It has developed about 20 intermediates. The plant is expected to go live around January 2027 (Q4 FY27). Management says it secures supply, supports DMF/ASMF filings for regulated markets, could lift margins, and may allow sales of intermediates to other companies.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Facility acquired in H1 FY26; commissioning expected January 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 27,
+     "target": "So this plant will be live by January 27.",
+     "market": null
+    },
+    "numbers_note": "T2 puts the total plant cost at about ₹27 crore (₹9 crore purchase plus ₹15–17 crore build). P1 says ~₹26 crore invested up to H1 FY27 and elsewhere ~₹35 crore towards API capacity and backward integration.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No external sales target is given for intermediates. The stated benefit is cost and supply.",
+    "earnings_effect": "Management estimates a margin gain of '1 to 1.5 basis' (apparently percentage points), but says it cannot confirm until commercial yields are known.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have developed 20 odd intermediates for different APIs which we will manufacture in that plant in next coming 2 to 3 months."
+     },
+     {
+      "doc": "T2",
+      "quote": "The total plant cost including land, machinery and plant cost, everything put together that would be close to INR27 crores."
+     }
+    ],
+    "watch": "Margin benefit depends on yields not yet achieved, and the plant still awaits departmental approvals."
+   },
+   {
+    "name": "API exports to overseas customers",
+    "kind": "customer_class",
+    "what": "Beta's API unit has sold mainly in India and for in-house use. With a PIC/S audit of the API plant, management expects to start supplying APIs to overseas customers. The API business grew about 30% in H1 FY27 and new capacity is expected in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "PIC/S audit referenced in May 2026; approval awaited per October 2026 call",
+    "numbers": {
+     "revenue_cr": 16,
+     "revenue_period": "H1 FY27, total API sales (₹12 crore H1 FY26; ₹25 crore FY26)",
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The revenue is for the whole API business, not exports, and is read from the P1 chart. T2 says the plant 'cleared audit of PIC/S' while T1 says approval is still expected in one or two months.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No target is given for overseas API sales. The total API business is about 6% of sales.",
+    "earnings_effect": "API EBITDA margin was given as about 21% in FY26. No figure is given for exports.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So this will open up many opportunities to supply API in different countries overseas as well."
+     },
+     {
+      "doc": "P1",
+      "quote": "API business grew by ~ 30%; new capacity expected to go onstream in Q4 FY27"
+     }
+    ],
+    "watch": "PIC/S approval and any overseas API customers are not yet confirmed."
+   },
+   {
+    "name": "NDDS (novel drug-delivery) oncology products, branded and CMO",
+    "kind": "product",
+    "what": "Beta has launched first-in-India novel oral formulations: Methotrexate oral solution, Megestrol acetate (now its top brand) and Imatinib solution, with more planned. It is now also supplying NDDS products to CMO customers, which management credits for the step-up in CMO growth. Its biggest brand is approaching ₹10 crore a year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Methotrexate oral solution approval in H1 FY26, launched April 2026; Imatinib solution in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We will be launching around 20 to 25 new products in the coming three-four years that includes the NDDS products as well.",
+     "market": null
+    },
+    "numbers_note": "The company declined to disclose NDDS revenue. CMO grew 21% in H1 FY27 (41% in Q1 FY27) with NDDS cited as one driver.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No NDDS revenue or target is disclosed.",
+    "earnings_effect": "Management says the gross margin on NDDS products is much higher than on its other CMO products.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are the first and the only company to get approval of a first NDDS of Methotrexate oral solution in India after a long effort of our three years."
+     },
+     {
+      "doc": "P2",
+      "quote": "Contract Manufacturing (CMO) business delivered robust performance for the quarter and grew by 41% y-o-y on the back of strong traction with our customers and new launches including our proprietary NDDS products."
+     },
+     {
+      "doc": "T1",
+      "quote": "The EBITDA the gross margin is absolutely much higher what we are right now getting in the other products for this specially for this product."
+     }
+    ],
+    "watch": "Without disclosed NDDS revenue, its real weight in sales and margins cannot be verified."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Export tenders delayed from FY26 were awarded in March/April 2026 for supply from Q1 FY27. Management put the revenue impact at ₹20–25 crore.",
+    "customer": "Unnamed government tender buyer in an existing export geography",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We are happy to announce the tenders have been awarded and the supply will be starting from the first quarter of FY27."
+   },
+   {
+    "date": null,
+    "what": "A tender won in one export country that management expects to take that country's sales from about ₹1 crore to ₹20 crore plus.",
+    "customer": "Unnamed country tender",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "So these countries like the one country will contribute from INR1 crore to around INR20 crores plus."
+   },
+   {
+    "date": null,
+    "what": "First purchase order from Tata Memorial Hospital after empanelment of five products.",
+    "customer": "Tata Memorial Hospital",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "As discussed, we have got successfully our first purchase order from the Tata Hospitals."
+   },
+   {
+    "date": null,
+    "what": "New large Indian pharma customers added to the CMO business in H1 FY27.",
+    "customer": "Unnamed Indian pharma companies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have successfully partnered with two three new Indian giants for the CMO business."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-10",
+    "kind": "acquisition",
+    "with": "Nivian Lifesciences Private Limited",
+    "what": "Acquisition of 66.09% for ₹69.4 crore, valuing Nivian at ₹105 crore; subsidiary from April 2026.",
+    "opens": "Entry into IVF/fertility branded drugs.",
+    "value_cr": 69.4,
+    "doc": "F008",
+    "quote": "Beta Drugs Limited (“Beta”) has entered into a definitive agreement to acquire a 66.09% stake in Nivian Lifesciences Private Limited (“Nivian”, the “Company”) from certain shareholders (“Selling Shareholders”), for INR 69.4 Crores, thereby valuing the Company at INR 105 Crores."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "joint_venture",
+    "with": "IMGSA Groupe SPA (Algeria)",
+    "what": "JV in Algeria to manufacture and market oncology products; Beta 49%, runs operations and holds a board majority.",
+    "opens": "First oncology manufacturing outside India and local presence in Algeria/North Africa.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "Beta will own 49% of the JV with 51% owned by IMGSA as per the local regulations of Algeria which limit non-resident ownership to 49% in the pharmaceutical sector."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Promoitalia (Italy)",
+    "what": "Exclusive in-licensing of fillers and a mesotherapy range for India.",
+    "opens": "Aesthetic/cosmeceutical products, first-to-market mesotherapy in India.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "The company has a first-to-market advantage in India through a partnership with Promoitalia, a European company, to introduce advanced mesotherapy solutions."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Frezyderm (Greece)",
+    "what": "Exclusive agreement to market premium anti-ageing and depigmentation cosmeceuticals in India.",
+    "opens": "Premium cosmeceuticals for the derma division.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "The company partnered exclusively with Frezyderm, a leading Greek dermatology company, to introduce premium anti-ageing and depigmentation solutions in India."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed development partner",
+    "what": "Talks near final stage to co-develop recombinant FSH including Phase 3 trials.",
+    "opens": "Recombinant hormones in IVF, a market where Nivian is absent.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So there is one product which is called FSH. We are in a discussion with one company to develop this product along with the Phase 3 trials and so, almost it is on a final stage to start the development"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Short supply of platinum-based (Platin) APIs from the one or two Indian makers limits Beta's Platin sales in CMO and branded businesses.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So basically, the Platins the supply is still a constraint, but still without Platin also, we'll be able to make up whatever the guidance is."
+   },
+   {
+    "condition": "The government raised MRPs (price caps) on Platin drugs, improving realisation and making the business worth supplying again.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The only reason we are doing Platin is it has been supported by the government by increasing the MRPs."
+   },
+   {
+    "condition": "NPPA trade-margin capping on MRPs of non-scheduled oncology drugs; management says the impact on Beta is zero or negligible.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The overall impact on the company seems zero or negligible."
+   },
+   {
+    "condition": "The EU now requires product dossiers to be filed before a GMP inspection, which delayed Beta's EU audit.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So that's a new rule which has come in place in February-March, so that's why our audit got delayed."
+   },
+   {
+    "condition": "Rising crude and input costs from geopolitical conflict are pushing up costs and prompting upward price revisions on cytotoxic drugs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Rising input costs due to dynamic geopolitical environment are driving upward price revisions on essential cytotoxic drugs."
+   }
+  ],
+  "summary": "The clearest new business is the IVF drug maker Nivian, bought in early 2026 (66.09% for ₹69.4 crore). It already contributes about ₹31 crore, or roughly 12% of H1 FY27 sales, and grew 75%. It runs at a lower EBITDA margin (about 18%) than Beta's ~23%, and Beta owns only two-thirds. The second lever is exports to newly opened markets: Mexico (48 COFEPRIS-certified products), Azerbaijan, the Philippines, and eventually the EU. Management talks of about ₹300 crore of exports in three to four years against ₹71 crore in FY26, which could add 20% or more of company sales, but FY27 export guidance has already been cut to ₹90–100 crore and the EU audit keeps slipping. Smaller new pieces are the derma/cosmeceutical division with European licences (₹16.6 crore in FY26, targeting more than ₹50 crore in three years at only 12–14% EBITDA) and NDDS products that lift CMO margins. Also in progress are an intermediates plant (~₹27 crore, due around January 2027, with a guided 1–1.5 point margin gain), API exports, a recombinant FSH project still in talks, and a just-approved 49% oncology manufacturing JV in Algeria with no figures disclosed. Biosimilars remain at the evaluation stage only. Most of the export, EU, JV and FSH upside is still unproven in the reported numbers.",
+  "nothing_new_because": null
+ }
+}

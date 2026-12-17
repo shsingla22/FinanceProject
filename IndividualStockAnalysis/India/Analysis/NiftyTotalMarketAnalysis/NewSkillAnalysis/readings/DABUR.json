@@ -1,0 +1,1251 @@
+{
+ "symbol": "DABUR",
+ "stamp": "396a12827f3a82734dd1827c02773dbe",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:35:06",
+ "usage": {
+  "input": 104680,
+  "output": 13798,
+  "seconds": 107
+ },
+ "cost_usd": 0.69468,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13924.0,
+   "sales_prev_ttm_cr": 12781.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3563.0,
+   "sales_growth_latest_quarter": 0.11657787527420882,
+   "opm_pct": 18.0,
+   "industry": "Personal Care",
+   "broad_industry": "Personal Products",
+   "market_value_rank": 163
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854158",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721886",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618892",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517758",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847188",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729464",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Re-lodgement of Transfer Request of Physical Shares'.",
+    "doc_id": "106442071",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Update on disclosure dated 01.04.2025'.",
+    "doc_id": "106449884",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Amalgamation/Merger — Observation Letter with \"no adverse observation\" received from BSE Limited in relation to the Scheme of Amalgamation of Sesa Care Private Limited with and into Dabur India Limited",
+    "doc_id": "106461871",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Amalgamation/Merger — Receipt of Observation Letter with 'no objection' from the National Stock Exchange of India Limited in relation to the Scheme of Amalgamation of Sesa Care Private Limited with and into Dabur India Limited and their respective shareholders and creditors.",
+    "doc_id": "106461965",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI Listing Regulations - ESG rating assigned by NSE Sustainability Rating and Analytics Limited",
+    "doc_id": "106464933",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Report on Special Window for Re-lodgement of Transfer Request of Physical Shares'.",
+    "doc_id": "106470323",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) taken or orders passed — update on Action(s) taken or orders passed on February 5, 2025",
+    "doc_id": "106470383",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (LODR) Regulations, 2025 (\"SEBI Listing Regulations\") - ESG Rating assigned by SES ESG Research Private Limited",
+    "doc_id": "106473885",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — the status update regarding dissolution of step down wholly owned subsidiary \"Dabur Tunisie\"",
+    "doc_id": "106484266",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Update on the performance and demand trends witnessed during the quarter ended December 31, 2025 (Q3 FY26)'.",
+    "doc_id": "106487864",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2025 (SEBI Listing Regulations) ESG Rating assigned by ESG Risk Assessments and Insights Limited",
+    "doc_id": "106489224",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Report on Special Window for Re-lodgement of Transfer Request of Physical Shares'.",
+    "doc_id": "106496083",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Dabur India Limited has submitted to the Exchange, the Unaudited Financial and Segment-wise Results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106511467",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release being issued by the Company today i.e. Thursday, January 29, 2026, post declaration of Financial Results of the Company for the quarter and nine months ended on December 31 , 2025.\".",
+    "doc_id": "106511493",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Change in Management — Submission of information under Regulation 30 of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 with respect to change in Management",
+    "doc_id": "106538186",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Report on Special Window for Re-lodgement of Transfer Request of Physical Shares'.",
+    "doc_id": "106541041",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) taken or orders passed — Submission of information under Regulation 30 of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106546825",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a press release dated March 02, 2026, titled \"Dabur Invests in RAS Beauty\".",
+    "doc_id": "106548504",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Scheme of Arrangement — Receipt of order dated March 12, 2026, passed by the Hon ble National Company Law Tribunal, New Delhi Bench ( NCLT ) for inter alia convening meeting of the equity shareholders and unsecured creditors of Dabur India Limited in connection with the Scheme of Amalgamation between Sesa Care Private Limited Transferor Company and Dabur India Limited Company or Transferee Company and their respective sh",
+    "doc_id": "106557046",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Scheme of Arrangement — Notice of the meeting of the unsecured creditors of Dabur India Limited ( Company ) to be convened as per the directions issued by the Hon ble National Company Law Tribunal, New Delhi Bench ( NCLT ) in connection with the Scheme of Amalgamation between Sesa Care Private Limited and the Company and their respective shareholders and creditors",
+    "doc_id": "106574546",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — Update on the performance and demand trends witnessed during the quarter ended March 31, 2026 (Q4 FY26)",
+    "doc_id": "106579365",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Action(s) taken or orders passed — imposition of Penalty",
+    "doc_id": "106587119",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — Appointment of Mr. Herjit S. Bhalla as Chief Executive Officer- India Business of the Company w.e.f. April 23, 2026.",
+    "doc_id": "106598113",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Appointment — Appointment of Mr Rahul Sarawagi as Additional General Manager- IR & M&A of the company w.e.f. April 28, 2026.",
+    "doc_id": "106602135",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation — Resignation of Ms Isha Lamba as Head-Investor Relations & M&A of the company w.e.f. April 28, 2026.",
+    "doc_id": "106602140",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106602649",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106602652",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation — Resignation of Ms Isha Lamba as Head-Investor Relations & M&A of the company w.e.f. May 02, 2026.",
+    "doc_id": "106602695",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — Proceeding of the Meeting of Equity Shareholders and Unsecured Creditors of Dabur India Limited held on Saturday, May 02, 2026 in relation to the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited and their respective shareholders and creditor",
+    "doc_id": "106607310",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — Voting results and report of Scrutinizer on the NCLT convened meeting of the unsecured creditors of Dabur India Limited held on May 02, 2026.",
+    "doc_id": "106608461",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Acquisition — Intimation of proposed incorporation of Step-Down Wholly Owned Subsidiary Company of Dabur India Limited",
+    "doc_id": "106611443",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Dabur India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612909",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Press Release\".",
+    "doc_id": "106612921",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106613013",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — the Submission of information under Regulation 30 of the SEBI (Listing Obligations & Disclosure Requirements), Regulations, 2015",
+    "doc_id": "106613019",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — Intimation of Record Date and Book Closure for the purpose of Final Dividend",
+    "doc_id": "106613043",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Acquisition — Incorporation of Step-Down Wholly Owned Subsidiary company of Dabur India Limited - Update on letter dated May 06, 2026",
+    "doc_id": "106629387",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on news item appearing in Media/Publication : U.S. drug regulator flags data integrity, maintenance lapses at Dabur India plant",
+    "doc_id": "106650975",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106661359",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Quarterly Update - Q1 FY 2026-27'",
+    "doc_id": "106685968",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Dabur India Limited has submitted to the Exchange Unaudited Financial and Segment wise results of the Company (Consolidated as well as Standalone), for the quarter ended on June 30, 2026",
+    "doc_id": "106715454",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Dabur Q1 Consol Net Profit Surges 15% at Rs 591 Crore\".",
+    "doc_id": "106715457",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106715483",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — the Change in Senior Management",
+    "doc_id": "106715490",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Dabur Q1 Consol Net Profit Surges 15% at Rs 591 Crore\".",
+    "doc_id": "106715512",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Change in Management — the updated details of Change in Senior Management",
+    "doc_id": "106716902",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "News Verification — The Exchange has sought clarification from Dabur India Limited with respect to recent news item captioned Dabur India shares drop 2.42% after FSSAI bans '100%' claims on honey, ghee, coconut water. The response from the Company is awaited.",
+    "doc_id": "106723421",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "News Verification — The Exchange has sought clarification from Dabur India Limited with respect to recent news item captioned Dabur India shares drop 2.42% after FSSAI bans '100%' claims on honey, ghee, coconut water. The response from the Company is attached.",
+    "doc_id": "106724033",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106724112",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed- Audit observations issued by The Superintendent, CGST, Audit Circle-6, Group-1, Ghaziabad",
+    "doc_id": "106724392",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Action(s) initiated or orders passed — Update on Action(s) initiated or orders passed",
+    "doc_id": "106729432",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Action(s) initiated or orders passed — Update- Stay order granted today by Hon'ble Delhi High Court, on FSSAI''s prohibitory order dated August 03, 2026",
+    "doc_id": "106731083",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106731214",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — ESG Rating received from ESG Risk Assessments and Insights Limited",
+    "doc_id": "106738537",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Allotment of Equity Shares under Dabur Employees Stock Option Scheme 2000",
+    "doc_id": "106738616",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Scheme of Arrangement — update related to Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited- Order Reserved for the Second Motion Petition by the Hon'ble National Company Law Tribunal, New Delhi Bench",
+    "doc_id": "106754314",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Action(s) initiated or orders passed — update on letters dated August 04, 2026, and August 07, 2026",
+    "doc_id": "106755751",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates- Company's statement related to Floods in Nepal",
+    "doc_id": "106758837",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG Rating received from NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106767663",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — updated contact details of Key Managerial Personnel(s) of the Company under Regulation 30(5) of the SEBI (LODR) Regulations 2015",
+    "doc_id": "106778920",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating received from Niche Ninety-Nine Capability and Certifications (OPC) Private Limited",
+    "doc_id": "106784333",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating received from S&P Global",
+    "doc_id": "106784340",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Scheme of Arrangement — pronouncement of order by the Hon'ble National Company Law Tribunal, New Delhi Bench (\"NCLT\"), approving the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited under Section 230 to 232 of the Companies Act, 2013",
+    "doc_id": "106792875",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Scheme of Arrangement — Upload of order passed by the Hon'ble National Company Law Tribunal, New Delhi Bench (\"NCLT\"), approving the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited under section 230 to 232 of the Companies Act, 2013.",
+    "doc_id": "106795450",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — the update of the performance and demand trends witnessed during the quarter ended September 30, 2026 (Q2 FY27).",
+    "doc_id": "106808155",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Dabur India Limited has submitted to the Exchange, the Unaudited Financial and Segment wise Results for the quarter and half year ended September 30, 2026 and declaration of Interim Dividend for the FY 2026-27",
+    "doc_id": "106844517",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026",
+    "doc_id": "106844530",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106844549",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release (Revised) — a revised press release dated November 04, 2026, titled \"Press Release\".",
+    "doc_id": "106844615",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106844650",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106844671",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — the appointment of Joint Internal Auditors",
+    "doc_id": "106844692",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — the appointment of Joint Internal Auditor",
+    "doc_id": "106844703",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation — Resignation of Mr. Mohit Malhotra as Global Chief Executive Officer and Whole-time Director, from the Company, with effect from November 13, 2026",
+    "doc_id": "106844831",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — appointment of Mr. Herjit Singh Bhalla as an Additional Director and also a Whole Time Director of the Company w.e.f. November 14, 2026.",
+    "doc_id": "106844854",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — appointment of Mr. Gopal Krishna Jain as Non- Executive Independent Director of the Company w.e.f. December 31, 2026.",
+    "doc_id": "106844877",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release (Revised) — a revised press release dated November 04, 2026.",
+    "doc_id": "106845291",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Allotment of Equity Shares under Dabur Employees Stock Option Scheme 2000",
+    "doc_id": "106846445",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106847129",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Action(s) taken or orders passed — Administrative warning letter received from SEBI",
+    "doc_id": "106850672",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Change of Address of Registrar to an Issue and Share Transfer Agents KFin Technologies Limited' with effect from December 01, 2026",
+    "doc_id": "106850934",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "General Updates — Closure of Atlanta Body and Health Products (Pty) Ltd., a wholly owned subsidiary of Dermoviva Skin Essentials Inc. a step-down subsidiary of the Company.",
+    "doc_id": "106854350",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "General Updates — Dissolution of Dabur Pars LLC a subsidiary of Dabur International Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106854511",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Submission of information under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106859127",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Closure of Dabur International Limited, United Kingdom Branch, a branch of the wholly owned subsidiary of the Company",
+    "doc_id": "106860039",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Change in Management — Change in Senior Management Personnel of the Company",
+    "doc_id": "106860822",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106872081",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — Submission of information under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106874987",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Amalgamation/Merger — Update on Effective Date of the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited",
+    "doc_id": "106875036",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Acquisition — Pursuant to the Scheme of Amalgamation between Sesa Care Private Limited (Transferor company) and Dabur India Limited (the Company), Sesa Care Bangladesh Private Limited, a wholly-owned subsidiary of the Transferor Company incorporated in Bangladesh, has become a wholly-owned subsidiary of the Company",
+    "doc_id": "106875240",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — change in CEO of Dabur International FZE (material subsidiary of Dabur India Limited)",
+    "doc_id": "106875245",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Acquisition — incorporation of wholly owned step-down subsidiary - Dabur Middle East",
+    "doc_id": "106886485",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Dabur India sells Ayurvedic and natural consumer products to Indian households and overseas consumers. Its range covers hair oils, shampoos, toothpaste, skin care and home care (HPC); healthcare products such as Chyawanprash, honey, glucose, digestives and OTC medicines; and food and beverages such as Real juices, coconut water, culinary products and Badshah spices. In Q2 FY27 the domestic business was 70% of sales and international 30%. Within domestic, HPC was 55%, Healthcare 28% and Food & Beverages 17%. FY26 consolidated sales were ₹13,193 crore, and sales for the four quarters to September 2026 were ₹13,924 crore.",
+  "new": [
+   {
+    "name": "Sesa Care amalgamation (hair care business)",
+    "kind": "acquisition",
+    "what": "Dabur has merged Sesa Care Private Limited into itself. The NCLT sanctioned the scheme on 24 September 2026, and it became effective on 1 December 2026, with retrospective effect from 1 April 2026. Sesa Care Bangladesh became a wholly owned subsidiary as a result. Management plans to use the higher end of Sesa's portfolio to strengthen its D2C play. The CEO still rated strategic M&A 'red', so the company does not see this deal as enough on its own.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Scheme first intimated 26 May 2025; effective 1 December 2026 with appointed date 1 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, profit or deal value for Sesa; the annexure figures in F090 are cut off.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or turnover figure for Sesa is stated in the documents, so its size against ₹13,924 crore of sales cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've got Sesa that's going to be integrated starting 1st of December into the Dabur business, and it is going to be integrated with retrospective effect from 1st April."
+     },
+     {
+      "doc": "F089",
+      "quote": "Accordingly, the Scheme has become effective from December 01 , 2026, being the date on which the aforesaid copies of order have been filed with jurisdictional ROC and consequently, the Transferor Company stands amalgamated with the Company and is dissolved without being wound up."
+     },
+     {
+      "doc": "T1",
+      "quote": "and now with the Sesa integration also coming in, we will look at some parts of the higher end of Sesa's portfolio that also go into strengthening this space."
+     }
+    ],
+    "watch": "The size and profitability of Sesa have not been disclosed, and the integration has only just begun."
+   },
+   {
+    "name": "Coconut water",
+    "kind": "product",
+    "what": "Dabur entered coconut water late and has since installed a dedicated production line. Growth was 100% in Q4 FY26 and over 70% in Q1 FY27. Annualised revenue is already about ₹100 crore, and management is targeting an exit rate of ₹150–200 crore. Together with Real Activ 100% juices, it is the higher-margin, premium end of the beverages business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Recent entry; a production line has been added (timing not stated)",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "annualised run-rate as of May 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are looking at INR150 crores, INR200 crores ARR.",
+     "market": null
+    },
+    "numbers_note": "Growth is the Q1 FY27 figure ('over 70%'). Revenue is an annual run-rate, not reported revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even the top of the stated ₹150–200 crore run-rate target is about 1.4% of ₹13,924 crore of trailing sales.",
+    "earnings_effect": "Higher margin than the nectar part of beverages, according to management.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "No, no, we are already INR100 crores. We are looking at INR150 crores, INR200 crores ARR."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our premiumization strategy continued to deliver strong results with active juices growing by over 40% and coconut water registering a growth of over 70% during the quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, in juices, you are right, Nectars is a lower margin portfolio for us, whereas Activ and coconut water are the higher margin portfolio for us."
+     }
+    ],
+    "watch": "Beverages depend heavily on the weather, and a regulatory ban on '100%' claims affecting coconut water was stayed only by a court."
+   },
+   {
+    "name": "Siens by Dabur (D2C nutraceuticals brand)",
+    "kind": "product",
+    "what": "Siens is a direct-to-consumer nutraceuticals brand launched towards the end of FY26. It grew three times over in Q1 FY27, and management expects an exit annual run-rate of about ₹50 crore by the end of FY27. The former CEO called it Dabur's one 'disruptive' innovation, and it is the in-house base for Dabur's D2C ambitions.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched towards the end of FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 200,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will see an exit of roughly around INR50-odd crores of ARR that we will have at the end of the year with Siens",
+     "market": null
+    },
+    "numbers_note": "Growth of '3x' in Q1 FY27 is shown as 200%. The ₹50 crore is a targeted year-end annual run-rate, not reported revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A ₹50 crore run-rate is about 0.4% of ₹13,924 crore of sales. Even several times that would stay under 2%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And we will see an exit of roughly around INR50-odd crores of ARR that we will have at the end of the year with Siens."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our recently launched new age nutraceutical brand Siens grew 3x during the quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also have our own D2C brand that is called “Siens by Dabur”, which is in the area of nutraceuticals, which is small, but is growing handsomely."
+     }
+    ],
+    "watch": "The brand is still very small, and its profitability as a D2C brand has not been disclosed."
+   },
+   {
+    "name": "Badshah spices (acquired 2023)",
+    "kind": "acquisition",
+    "what": "Badshah is a spices business acquired in 2023, when it had about ₹220 crore of sales in two states. It has expanded into MP, Rajasthan and Delhi NCR and is now trending at an exit run-rate of about ₹400 crore. Growth is volume-led and margins have expanded.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired in 2023",
+    "numbers": {
+     "revenue_cr": 400,
+     "revenue_period": "exit run-rate as of July 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": 13.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the growth continues on a double-digit trajectory, which is what we have decided at the time of the acquisition",
+     "market": null
+    },
+    "numbers_note": "₹400 crore is an annualised exit run-rate. Growth of 13.3% is for Q1 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹400 crore is about 2.9% of ₹13,924 crore of sales. Double-digit growth keeps it within the 2–5% range over three years.",
+    "earnings_effect": "Management says the business's margins have expanded.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Now the business is trending at around exit of around INR400-odd crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "I don't know whether you heard our Badshah business has actually grown by 13.3%, backed by roughly around 11% kind of a volume growth, which is there in the domestic business."
+     },
+     {
+      "doc": "T2",
+      "quote": "The margins have also expanded and the growth continues on a double-digit trajectory, which is what we have decided at the time of the acquisition."
+     }
+    ],
+    "watch": "Expansion beyond its home states runs into differences in regional taste and a crowded spices category."
+   },
+   {
+    "name": "Culinary foods (ghee, edible oils, Hommade)",
+    "kind": "business_line",
+    "what": "Dabur's foods business, led by fats and oils, ghee and Hommade, has grown by about 30%. Ghee and edible oils, launched a few years ago, are growing at 33% and about 50% respectively. Management says it is 'not even scratching the market surface' in fats and oils.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ghee and edible oils launched 'a couple of years back'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Food & Beverages as a whole had Q2 FY27 revenue of ₹379 crore, including beverages. The foods portion alone is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the culinary/foods portion alone, only growth rates.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our Foods business continued strong double-digit growth of around 30%."
+     },
+     {
+      "doc": "T4",
+      "quote": "Ghee, which we had launched as an NPD a couple of years back, is giving a growth of 33%. Edible oils that we had launched are giving a growth of roughly around 50% for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "F&B, the food business, continues its accelerated growth momentum, strong double digits."
+     }
+    ],
+    "watch": "Edible oils and ghee are commodity-linked categories where margins are not disclosed."
+   },
+   {
+    "name": "Premium portfolio push",
+    "kind": "product",
+    "what": "Premium products have risen from 17% to 20% of sales over 18 months and are growing at four times the company's overall rate. Examples include Real Activ juices, coconut water, organic, regional and monofloral honey, charcoal toothpaste and bottled shampoos. Management targets 23% within 18 months. This is a mix shift across existing brands rather than a new business.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Start of the Vision VII period (FY25)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 20,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we want to take our premiumization up to 23% over the next 18 months",
+     "market": null
+    },
+    "numbers_note": "Growth is stated only as '4X our overall rate'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Premium products are already 20% of sales, with a stated target of 23%.",
+    "earnings_effect": "Margin accretive, according to management.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "for us, our premium portfolio used to contribute 17%. It has now gone up during these 18 months from 17% to 20%, and this premium portfolio is growing at 4X our overall rate and is margin accretive."
+     },
+     {
+      "doc": "T1",
+      "quote": "Premiumization is something we want to enhance further, so we want to take our premiumization up to 23% over the next 18 months."
+     }
+    ],
+    "watch": "Consumers squeezed by inflation may trade down, which would slow the shift towards premium products."
+   },
+   {
+    "name": "Quick commerce and alternate channels",
+    "kind": "customer_class",
+    "what": "Quick commerce has become about 75% of Dabur's e-commerce sales and is growing at about 50%. Alternate channels as a whole are growing at strong double digits. Management sees quick commerce as a way to place more product lines and premium products than general trade can carry.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Quick commerce share of e-commerce rose from 50% in Q3 FY26 to 75% in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The AGM presentation (P2) puts e-commerce at about 9% of the business and new-age channels at 21% of sales in FY26. Quick commerce's own share of total sales is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Quick commerce is about 75% of an e-commerce channel stated at about 9% of the business, roughly 6–7% of sales, and it is growing at about 50%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, the salience of quick commerce in e-commerce is almost like 70%, 75% Manoj for us."
+     },
+     {
+      "doc": "T3",
+      "quote": "And salience is 75%, growth rate is 50%."
+     },
+     {
+      "doc": "T1",
+      "quote": "what quick commerce is allowing me to do is innovate better; it's allowing me to ensure my premium portfolio goes there"
+     }
+    ],
+    "watch": "Platform terms and margins in quick commerce are not disclosed, and this growth may come partly at the expense of general trade."
+   },
+   {
+    "name": "New home care categories (car fresheners, automatic diffusers, camphor cones)",
+    "kind": "product",
+    "what": "Under the Odonil brand, Dabur has entered car fresheners, automatic diffusers and camphor cones. Management says these launches have met encouraging consumer acceptance. No sales figures are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Recently launched (FY26–FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for these categories.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our recently launched camphor cones and car fresheners have also witnessed encouraging consumer acceptance."
+     },
+     {
+      "doc": "T1",
+      "quote": "and some of the new categories, like car and the automatic diffusers that we've entered."
+     }
+    ],
+    "watch": "These are small, unproven extensions of a mid-sized brand."
+   },
+   {
+    "name": "Dabur Ventures minority stakes in D2C companies (RAS Beauty)",
+    "kind": "partnership",
+    "what": "Dabur set up Dabur Ventures in October 2025, with ₹500 crore allocated, to take minority stakes in D2C brands. The plan is to move to majority stakes once the companies become profitable. Its first investment was RAS Beauty, a luxury skincare brand, in March 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Dabur Ventures formed October 2025; RAS Beauty investment announced 2 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore is the amount allocated to the platform, not capex. The size of the RAS Beauty investment is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Minority stakes are not consolidated into sales, and no revenue for RAS Beauty is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We got RAS as part of Dabur Ventures. Dabur Ventures was formed on October 2025, and RAS was the first investment that was done earlier this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have already allocated INR500 crores for Dabur Ventures."
+     }
+    ],
+    "watch": "Only one small investment has been made so far, and the CEO rates the M&A pillar 'red'."
+   },
+   {
+    "name": "Tamil Nadu greenfield plant",
+    "kind": "capacity",
+    "what": "Dabur is building a new manufacturing location at Tindivanam in Tamil Nadu, with operations expected to start by the end of FY27. The documents do not say what it will make.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The CFO mentioned 'another INR400INR500 crores goes in cash globally' alongside the Tamil Nadu greenfield. The plant-specific capex is not clearly stated, so it is left null.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No output, product or revenue is attached to the plant in the documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In Tamil Nadu, which will consume cash."
+     },
+     {
+      "doc": "P2",
+      "quote": "operations expected to start by end of FY27"
+     }
+    ],
+    "watch": "It is unclear whether the plant adds new capability or only capacity for existing products."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-01",
+    "kind": "acquisition",
+    "with": "Sesa Care Private Limited",
+    "what": "Amalgamation of Sesa Care into Dabur, effective 1 December 2026 with appointed date 1 April 2026; Sesa Care Bangladesh became a wholly owned subsidiary",
+    "opens": "An additional hair care portfolio, including higher-end products for D2C, and a Bangladesh subsidiary",
+    "value_cr": null,
+    "doc": "F089",
+    "quote": "Accordingly, the Scheme has become effective from December 01 , 2026, being the date on which the aforesaid copies of order have been filed with jurisdictional ROC and consequently, the Transferor Company stands amalgamated with the Company and is dissolved without being wound up."
+   },
+   {
+    "date": "2026-03-02",
+    "kind": "acquisition",
+    "with": "RAS Beauty",
+    "what": "Minority stake through Dabur Ventures in a luxury skincare D2C brand",
+    "opens": "A foothold in luxury skincare and D2C, with a stated path to a majority stake once profitable",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We got RAS as part of Dabur Ventures. Dabur Ventures was formed on October 2025, and RAS was the first investment that was done earlier this year."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Crude-linked input cost inflation caused by the Middle East conflict, pressuring gross margins and international supply chains",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "But the environment has been challenging, given the Middle East conflict, resulting in crude prices going up and higher inflation."
+   },
+   {
+    "condition": "GST rate cuts on about 70% of the portfolio, lifting demand in hair oils, shampoos, oral care and healthcare",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "So, 70% of our portfolio was on a higher tax rate where the GST rates have got moderated and there, the growth rates are stupendous."
+   },
+   {
+    "condition": "Consumer shift towards herbal and natural toothpaste, where Dabur is the market leader",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "the non-herbal is growing at 2.8% and the herbal is growing at 2x at around 6% growth rate."
+   },
+   {
+    "condition": "FSSAI order banning '100%' claims on honey, ghee and coconut water, later stayed by the Delhi High Court",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F047",
+    "quote": "The Exchange has sought clarification from Dabur India Limited with respect to recent news item captioned Dabur India shares drop 2.42% after FSSAI bans '100%' claims on honey, ghee, coconut water."
+   }
+  ],
+  "summary": "Most of what is new at Dabur consists of extensions of an old, broad consumer business rather than a new line of business. The largest new step is the Sesa Care hair care merger, effective 1 December 2026, but the documents give no figure for its size. The visible growth engines are each small against ₹13,924 crore of sales. Badshah spices is at about a ₹400 crore run-rate (about 3%), coconut water is at about ₹100 crore heading towards ₹150–200 crore (under 1.5%), and the Siens nutraceuticals brand is targeting a ₹50 crore run-rate (under 0.5%). The broader changes are a premium mix that has risen from 17% to 20% of sales with a 23% target and is margin accretive, and quick commerce, now about three-quarters of e-commerce and growing about 50%. Earnings are shaped more by industry conditions than by these new products: crude-linked inflation is pressing margins, GST cuts are helping volumes, and management plans an extra 150–200 basis points of advertising, funded by targeted savings of ₹170–200 crore. Still unproven are the size and profitability of Sesa, whether Dabur can make a sizeable acquisition (its own M&A rating is 'red'), and whether its premium and D2C bets can grow large enough to move overall sales.",
+  "nothing_new_because": null
+ }
+}

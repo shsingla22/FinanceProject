@@ -1,0 +1,435 @@
+{
+ "symbol": "MUKANDLTD",
+ "stamp": "c4bdead91352a05a517837d6760e368e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:40:02",
+ "usage": {
+  "input": 89418,
+  "output": 7603,
+  "seconds": 59
+ },
+ "cost_usd": 0.509732,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5275.72,
+   "sales_prev_ttm_cr": 4658.49,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1315.15,
+   "sales_growth_latest_quarter": 0.13314435387982293,
+   "opm_pct": 4.6,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1106
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Mukand Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439204",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106531755",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106531960",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Outcome of Board Meeting'.",
+    "doc_id": "106532073",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Appointment — Appointment of Mr Niraj Bajaj as Chairman & Managing Director of the company w.e.f. July 05, 2026.",
+    "doc_id": "106532140",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Appointment — Appointment of Mr Nirav Bajaj as Executive Director of the company w.e.f. May 16, 2026.",
+    "doc_id": "106532141",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106536456",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Agreements — Agreements",
+    "doc_id": "106572191",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Others — Others",
+    "doc_id": "106575997",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Agreements — Agreements",
+    "doc_id": "106619127",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Mukand Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623215",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Recommended Dividend",
+    "doc_id": "106623260",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Agreements — Agreements",
+    "doc_id": "106698536",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106706116",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Mukand Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738534",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on Sale of land at Kalwa'.",
+    "doc_id": "106750019",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Mukand Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856534",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Intimation for shifting of Corporate Office of KFIN Technologies Limited, Registrar and Share Transfer Agent'.",
+    "doc_id": "106856998",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mukand Limited makes specialty steel. In its own reporting, stainless steel billets, blooms, bars and rods are 54.62% of turnover and alloy steel billets and blooms are 36.95%. Both come from plants at Kalwe (Thane) and Hospet (Karnataka) and are sold business-to-business to engineering, automotive, power, construction, oil & gas, railways and similar industries. A small Industrial Machinery Division, about 3.09% of turnover, makes EOT cranes and material-handling and process-plant equipment. Revenue from operations was ₹4,762 crore in FY2025-26, with exports at 7.91% of turnover. The trailing four quarters to September 2026 reached ₹5,276 crore at a 5% operating margin in the latest quarter.",
+  "new": [
+   {
+    "name": "Larger-section bars for export seamless-tube makers",
+    "kind": "product",
+    "what": "The Steel Division developed and began selling larger-section rolled bars and bright bars aimed at export-oriented seamless tube applications. It is an extension of its existing stainless and alloy bar range into bigger sizes and a specific end-use.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, volume or capacity for this product.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figure is given for the product. Its size cannot be set against the ₹5,276 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, it successfully developed and commercialised larger-section rolled and bright bar products for export-oriented seamless tube applications."
+     }
+    ],
+    "watch": "It is unproven whether this becomes more than a size extension of the existing bar business, because no volumes or customers are disclosed."
+   },
+   {
+    "name": "Port jetty cranes for the Government of India",
+    "kind": "customer_class",
+    "what": "The Industrial Machinery Division won an order to supply two Electric Level Luffing jetty cranes for the Government of India. The company itself calls this its entry into the port equipment segment. It extends the division's crane business into port equipment and government customers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The entire Industrial Machinery Division had revenue of ₹150–159 crore in FY2025-26, about 3% of the ₹5,276 crore of trailing sales. A two-crane order within it is very likely well under 2%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "A key milestone during the year was the award of a prestigious order for the supply of two Electric Level Luffing (ELL) Jetty Cranes for the Government of India."
+     }
+    ],
+    "watch": "This is a single two-crane order of undisclosed value, so repeat port orders are unproven."
+   },
+   {
+    "name": "Molten aluminium handling transfer cars",
+    "kind": "product",
+    "what": "Moving beyond its traditional cranes, the machinery division secured orders for specialised molten aluminium handling transfer cars. It also executed a molten metal ladle transfer car with hydraulic tilting and pouring for a multinational steel producer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No values are stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "These products sit inside a division with ₹150–159 crore of revenue, about 3% of the ₹5,276 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Expanding beyond its traditional crane portfolio, it further diversified its offerings by securing orders for specialised molten aluminium handling transfer cars, reflecting its growing capabilities in delivering customised material handling solutions for complex industrial applications."
+     }
+    ],
+    "watch": "These are small, bespoke orders, and the documents give no sign they will recur at scale."
+   },
+   {
+    "name": "Machinery business moved to subsidiary MHEL and a new Lonand plant",
+    "kind": "capacity",
+    "what": "On 18 October 2025 the company agreed to transfer the EOT crane and material-handling business to its wholly owned subsidiary, Mukand Heavy Engineering Limited, by slump sale. The transfer completed on 31 March 2026 for ₹45.78 crore, paid in MHEL shares. Manufacturing is being relocated to and commissioned at Lonand, Maharashtra. The division's revenue fell during the transition.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Business Transfer Agreement of October 18, 2025; slump sale completed March 31, 2026",
+    "numbers": {
+     "revenue_cr": 150,
+     "revenue_period": "FY2025-26 (₹260 crore in FY2024-25)",
+     "share_of_sales_pct": 3.09,
+     "growth_pct": -42,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The MD&A gives ₹150 crore of revenue, while the Board's Report gives ₹159.20 crore against ₹260.09 crore. The growth figure is computed from the MD&A numbers. The 3.09% share is the BRSR turnover share. The ₹45.78 crore is the slump-sale consideration, not capex.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Revenue was ₹260 crore in FY2024-25. That would be about 5% of the ₹5,276 crore of trailing sales if the division recovers to that level, and about 3% at the FY2025-26 level.",
+    "earnings_effect": "Not stated. The transferred business is now classified as a discontinued operation, which had a loss of ₹7.46 crore in FY2025-26 against a profit of ₹34.35 crore the year before.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The lower revenue was primarily attributable to the planned relocation and commissioning of manufacturing operations at Lonand, Maharashtra which resulted in a temporary moderation in business activity during the transition period."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Slump Sale of the Transferred Business was completed as on 31st March, 2026 (“Closing Date”), after the closing hours against a receipt of purchase consideration of Rs 45.78 crore"
+     }
+    ],
+    "watch": "Revenue fell about 42% during the move, and there is no evidence yet that the Lonand plant restores or grows it."
+   },
+   {
+    "name": "Crane exports to the United States",
+    "kind": "geography",
+    "what": "The machinery division shipped heavy-duty cranes to overseas projects, including supplies to the United States. Exports of cranes are a step beyond its mainly domestic crane customer base.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No values are stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The shipments sit within a division that is about 3% of company sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY 2025–26, the Industrial Machinery Division successfully executed export dispatches of heavy-duty cranes for overseas projects, including supplies to the United States, demonstrating Mukand’s ability to meet global quality and engineering standards."
+     }
+    ],
+    "watch": "The size and repeatability of the export business are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Supply of two Electric Level Luffing (ELL) jetty cranes",
+    "customer": "Government of India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "A key milestone during the year was the award of a prestigious order for the supply of two Electric Level Luffing (ELL) Jetty Cranes for the Government of India."
+   },
+   {
+    "date": null,
+    "what": "Third consecutive order for Coke Dry Quenching (CDQ) equipment",
+    "customer": "A leading steel manufacturer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Its engineering expertise and solution-oriented approach were reflected in the receipt of the third consecutive order from a leading steel manufacturer for Coke Dry Quenching (CDQ) equipment, reinforcing its position as a trusted partner for specialised engineering solutions."
+   },
+   {
+    "date": null,
+    "what": "Orders for molten aluminium handling transfer cars",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Expanding beyond its traditional crane portfolio, it further diversified its offerings by securing orders for specialised molten aluminium handling transfer cars, reflecting its growing capabilities in delivering customised material handling solutions for complex industrial applications."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Tata Power",
+    "what": "Agreement to source solar energy",
+    "opens": "A larger renewable share of the company's electricity use, which supports its decarbonisation and green-steel positioning.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Mukand Ltd. has entered into an agreement with Tata Power for sourcing solar energy, increasing the share of renewable energy in its electricity consumption portfolio and supporting decarbonization of operations."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian steel demand grew strongly in FY2025-26.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Domestic consumption remained resilient at nearly 164 million tonnes, reflecting growth of approximately 7.6% over the previous year and underscoring the strength of underlying demand across key sectors of the economy."
+   },
+   {
+    "condition": "Steel prices are under pressure from global oversupply.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Steel prices remained under pressure amid global oversupply and volatile international pricing trends."
+   },
+   {
+    "condition": "Middle East gas disruptions cut the availability of LPG and other industrial fuels late in FY2025-26.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Disruptions in gas supplies from the Middle East affected the availability of industrial fuels such as LPG, posing operational challenges for steel manufacturing, especially in the last month of the financial year 2025-26."
+   },
+   {
+    "condition": "More countries are using trade remedies, safeguards and tariffs to protect their steel industries.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "During the year 2025-26, the industry remained influenced by an increasing use of trade remedy measures, safeguard actions and tariff interventions by several economies to protect domestic steel industries amid persistent global overcapacity and trade diversion."
+   },
+   {
+    "condition": "The Ministry of Steel's Green Steel Taxonomy now rates steel products, and Mukand's products received high ratings.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Mukand Limited was awarded a 5-Star Green Steel rating for its Black Bar products and a 4-Star rating for its Wire Rod and Bright Bar products."
+   }
+  ],
+  "summary": "Little at Mukand is genuinely new. The core business is still stainless and alloy steel long products, about 92% of turnover, and the new items found are small extensions next to existing businesses. In steel, the company began selling larger-section bars for export seamless-tube makers, with no figures given. In the roughly 3%-of-sales machinery division, it won its first port jetty-crane order from the Government of India, took orders for molten aluminium transfer cars, and shipped cranes to the United States. None of these orders has a stated value, and the documents state no order book. The machinery business was moved into the subsidiary Mukand Heavy Engineering by slump sale and is relocating to a new plant at Lonand; its revenue fell to ₹150–159 crore from ₹260 crore during the move, so even a full recovery would be only about 5% of the ₹5,276 crore of trailing sales. The biggest change to earnings is not a business but the sale of non-core land at Dighe and Kalwa: conveyance deeds total about ₹667 crore, and that surplus is included in FY2025-26 profit after tax of ₹635 crore, against ₹87 crore the year before. A further Kalwa land sale to AGP DC Infra is under way, with ₹59.29 crore received as a second tranche in August 2026. These land gains are one-off, and none of the new operating items is yet proven at a scale that would move sales or margins.",
+  "nothing_new_because": null
+ }
+}

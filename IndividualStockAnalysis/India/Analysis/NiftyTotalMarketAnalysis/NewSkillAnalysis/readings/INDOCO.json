@@ -1,0 +1,693 @@
+{
+ "symbol": "INDOCO",
+ "stamp": "922fecbf1f5cc0a9ea97f80142b095fc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:37:16",
+ "usage": {
+  "input": 100494,
+  "output": 13147,
+  "seconds": 107
+ },
+ "cost_usd": 0.6649160000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1909.0,
+   "sales_prev_ttm_cr": 1726.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 520.0,
+   "sales_growth_latest_quarter": 0.07216494845360821,
+   "opm_pct": 9.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1117
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834488",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723429",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616409",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526644",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434734",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Retirement of Senior Management Personal",
+    "doc_id": "106456861",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"Indoco receives EIR from the USFDA for its API manufacturing facility at Patalganga \".",
+    "doc_id": "106466244",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Indoco Remedies receives final ANDA approval from USFDA for Lacosamide Oral Solution USP,10mg/mL\".",
+    "doc_id": "106512858",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Action(s) initiated or orders passed — Intimation of visiting of GST authorities for search",
+    "doc_id": "106517153",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Indoco Remedies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517259",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Action(s) initiated or orders passed — Conclusion of Search by GST Authorities",
+    "doc_id": "106526570",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Indoco Remedies receives final ANDA approval from USFDA for Brivaracetam Oral Solution, 10 mg/mL\".",
+    "doc_id": "106543268",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — re-appointment of Cost Auditor and Internal Auditor.",
+    "doc_id": "106575534",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Update on the Company's testing facility at Chhatrapati Sambaji Nagar (Aurangabad)",
+    "doc_id": "106588637",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Agreements — Approval of Agreement to Transfer Business",
+    "doc_id": "106606211",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Indoco Remedies announces strategic transfer of its ophthalmic division to Sunways India \".",
+    "doc_id": "106606341",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Agreements — Intimation regarding execution of Agreement to Transfer Business with Sunways (India) Private Limited",
+    "doc_id": "106606382",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Indoco Remedies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612522",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Indoco Remedies successfully clears Malta Medicines Authority audit\".",
+    "doc_id": "106621956",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Agreements — Completion of transfer of its Ophthalmic Division to Sunways (India) Private Limited",
+    "doc_id": "106628288",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Indoco's formulation plant at Baddi (Plant III) receives EU GMP Certification\".",
+    "doc_id": "106645313",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Press Release — a press release dated Jun 26, 2026, titled \"Indoco Remedies Goa Plant successfully clears Malta Medicines Authority audit\".",
+    "doc_id": "106676528",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Indoco Remedies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713202",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Reappointment of Mrs ADITI PANANDIKAR as Managing Director of the company w.e.f. February 15, 2027.",
+    "doc_id": "106713206",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Appointment of Mr SUDHIR KADAM as SENIOR MANAGEMENT PERSONNEL DESIGNATED AS SR. VICE PRESIDENT (HUMAN CAPITAL) of the company w.e.f. July 28, 2026.",
+    "doc_id": "106713212",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Business Responsibility & Sustainability report for the financial year 2025-2026'.",
+    "doc_id": "106752430",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Agreements — execution of Deed of Conveyance for Sale of Company's plot of land.",
+    "doc_id": "106758999",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- USFDA Inspection at Company's manufacturing facility at Plant II (Sterile) located at Goa'.",
+    "doc_id": "106771035",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 UK MHRA inspection at Company''s manufacturing facility at Plant I (solid oral dosage form) located at Goa.",
+    "doc_id": "106777558",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Acquisition — Approval of the Committee of Executive DIrectors for incorporation of the wholly owned subsidiary Warren Lifesciences Private Limited",
+    "doc_id": "106784728",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG rating",
+    "doc_id": "106790851",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Acquisition — the incorporation of Wholly Owned subsidiary of the Company in the name and style of \"Warren Lifesciences Private Limited .",
+    "doc_id": "106799061",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — intimation to shareholders holding shares in physical mode regarding mandatory furnishing of PAN KYC and Bank details as per SEBI Master Circular No. HO/38/13/(4)2026-MIRSD-POD/I/4298/2026 dated February 6, 2026",
+    "doc_id": "106800196",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Indoco Remedies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106829889",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Indoco s Clinical Research Organisation AnaCipher receives approval from ANVISA Brazil for its clinical and bioanalytical facilities\".",
+    "doc_id": "106830228",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Indoco s sterile manufacturing facility in Goa (Plant II) receives EIR from the USFDA \".",
+    "doc_id": "106878455",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indoco Remedies makes and sells medicines. Its main business is branded prescription medicines in India: Cyclopam has crossed ₹200 crore, and its strongest areas are stomatology (dental), gastrointestinal, urology, anti-infective and respiratory products. It also supplies generic formulations to the UK, Europe and the US, branded medicines to emerging markets (mainly Africa and Latin America), and APIs. In the Q2 FY27 call management put the mix at roughly 55% branded India, about 10% API, 2–3% services and 30–35% international; T1 states these shares inconsistently. In Q2 FY27 domestic formulations were ₹212.8 crore, international formulations ₹172.0 crore, API ₹45.1 crore and CRO/analytical services ₹8.2 crore, against consolidated revenue of ₹506.9 crore.",
+  "new": [
+   {
+    "name": "OTC oral-care (toothpaste) business under Warren Remedies",
+    "kind": "business_line",
+    "what": "Through its subsidiary Warren Remedies, Indoco sells consumer toothpaste directly to shoppers. Brands include Sensodent-K, Sensodent-KF, Kidodent and the new Sensodent DSP and DPC, made at a new automated plant. It is moving beyond chemists into grocers, modern trade and quick commerce, and has started small toothpaste exports to South Africa. This is a move from prescription medicine into a consumer brand business that needs heavy advertising.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "OTC launched in FY25 (described in Nov 2025 as launched 'last year'); brands moved from prescription to OTC",
+    "numbers": {
+     "revenue_cr": 36,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 6.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this number should go up safely by at least 30% (said in Feb 2026 for the next financial year)",
+     "market": "Sensodyne, the category leader, is said to have almost ₹350 crore of ad budget; the ethical sensitivity market expanded from ₹500 crore to ₹700 crore over four years"
+    },
+    "numbers_note": "Share is ₹36 crore against latest-quarter sales of ₹520 crore. FY26 OTC revenue was stated as about ₹120 crore, up from about ₹90–94 crore the year before. About ₹16 crore was spent on promotion in H1 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The business runs at about ₹36 crore a quarter, roughly ₹144 crore a year, or about 7.5% of trailing sales of ₹1,909 crore. The stated aim of at least 30% growth keeps it in or near the 5–10% band.",
+    "earnings_effect": "Gross margins are said to be excellent. Management expects three to four years of heavy advertising, during which the business is close to breakeven only when ad spend is held back. Warren Remedies overall made an EBITDA loss of about ₹6 crore in Q1 FY27, with the API side dragging most.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Warren toothpaste division has done around Rs. 36 crores this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "I could tell you that for this quarter our toothpaste division has almost broken even."
+     },
+     {
+      "doc": "T4",
+      "quote": "But safe to say that with the amount of energy we are putting in consumer marketing, in advertising, this number should go up safely by at least 30%."
+     }
+    ],
+    "watch": "Competing for shelf space against brands with far larger ad budgets may keep the business loss-making for years."
+   },
+   {
+    "name": "New API plant at Auric (Warren Remedies), now moving into Warren Lifesciences",
+    "kind": "capacity",
+    "what": "Indoco has built a new API site at Auric, Aurangabad. Today it makes key starting materials for the Patalganga API plant and is running validation batches for finished APIs. It cannot sell finished API to regulated markets until it wins approvals; the CEPs are approved, DMFs are filed and a US audit is hoped for. A new wholly owned subsidiary, Warren Lifesciences, was incorporated in September 2026 with the intent of possibly separating this API business from the OTC business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex over the two years before FY26; Warren Lifesciences incorporated 26 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I am hoping by 2nd Quarter of next year (for the US audit)",
+     "market": null
+    },
+    "numbers_note": "In Nov 2025 about ₹4 crore of Warren's quarterly revenue came from API. Warren carried about ₹220 crore of debt as of Feb 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target for the site. Management said in Feb 2026 that external API sales should eventually reach a ₹200 crore yearly run rate, but that figure covers the whole API business, not this site.",
+    "earnings_effect": "The site currently drags on earnings: capex is done, operating and validation costs are running, and there are almost no sales. Management says Warren's losses will shrink once API utilisation rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "API is hardly anything. It is mostly internal consumption since we do not have any approvals yet."
+     },
+     {
+      "doc": "T1",
+      "quote": "I am hoping by 2nd Quarter of next year. We have already filed. We have CEPs also approved."
+     }
+    ],
+    "watch": "Approval timing is uncertain: management said in May 2026 that it 'cannot promise' a faster USFDA visit, and until approval the plant only adds cost."
+   },
+   {
+    "name": "Goa Plant II (sterile) cleared by USFDA with VAI status",
+    "kind": "capacity",
+    "what": "The sterile injectables and ophthalmics plant had been under USFDA restriction, with only two of its four lines allowed to run. US sterile sales relied on outsourced second sites, and approvals for new products were held up. After an inspection in Aug–Sep 2026 with seven observations, the company received an EIR classifying the plant as VAI on 3–4 December 2026, closing the inspection. This could reopen full output and pending approvals for US sterile products.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "EIR with VAI received December 2026",
+    "numbers": {
+     "revenue_cr": 12,
+     "revenue_period": "Q4 FY26 (US sterile sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So in a clean quarter after U.S. FDA audit with everything going fine, we can definitely expect INR30 crores incremental.",
+     "market": null
+    },
+    "numbers_note": "The ₹30 crore figure is per quarter and was stated in Nov 2025, before the inspection.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹30 crore a quarter of incremental sales is about ₹120 crore a year, roughly 6% of trailing sales of ₹1,909 crore.",
+    "earnings_effect": "The plant carries high fixed costs: utilities run 24/7. Remediation, penalties and tech-transfer costs were about ₹35–40 crore a year. Running the plant fully and ending those one-off costs would lift margins, but the documents give no figure.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "the Company has now received the Establishment Inspection Report (EIR), classifying the facility as \"Voluntary Action Indicated\" (\"VAI\")."
+     },
+     {
+      "doc": "T5",
+      "quote": "So in a clean quarter after U.S. FDA audit with everything going fine, we can definitely expect INR30 crores incremental."
+     },
+     {
+      "doc": "T3",
+      "quote": "Sterile is INR 12 crores and the rest is all oral solids."
+     }
+    ],
+    "watch": "Competitors gained share while Indoco could not supply, so winning back US sterile customers and launching held-up approvals is not assured."
+   },
+   {
+    "name": "FPP, the US front-end distribution subsidiary",
+    "kind": "acquisition",
+    "what": "FPP was acquired in June 2023. It holds US licences and sells Indoco's ANDA products plus traded and in-licensed products. In the three years since, it has moved from losses to profit, helped by steady supply from second sites and growth in solid orals such as Glimepiride and Allopurinol. It gives Indoco its own US sales channel instead of relying only on partners.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired June 2023; profitable in H1 FY27",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "H1 FY27 ('in excess of')",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We may not grow it too large, but we would like to keep it making decent profit.",
+     "market": null
+    },
+    "numbers_note": "The reported US segment was only ₹45.9 crore in Q1 and ₹39.1 crore in Q2 FY27, ₹85 crore for the half. The two figures are not reconciled in the documents.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Reported US revenue of about ₹85 crore in H1 FY27 is about 9% of H1 consolidated sales. Management says it does not intend to grow FPP too large.",
+    "earnings_effect": "FPP has turned profitable: management says it was 'turned around' within three years of acquisition. The US is described as profitable at gross-contribution level but exposed to price erosion and long working-capital cycles.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If I am not mistaken, we have done in excess of Rs. 100 crores in FPP."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think we take great pride in the fact that within three years of acquisition, we have been able to turn around FPP."
+     }
+    ],
+    "watch": "US generic price erosion and competition, plus a 2026 ANDA pipeline whose launches management will not size."
+   },
+   {
+    "name": "US liquid oral generics (Lacosamide and Brivaracetam oral solutions)",
+    "kind": "product",
+    "what": "Indoco received final USFDA approvals for Lacosamide Oral Solution (January 2026) and Brivaracetam Oral Solution (February 2026), both made at Goa. This takes its US portfolio beyond sterile products and solid orals into liquid orals, which management calls less crowded. It plans to launch liquid orals in both the US and Europe.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "ANDA approvals 30 January 2026 and 24 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In this year both in Europe and U.S. we intent to launch our liquid orals",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or market size for the liquid orals.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "Indoco Remedies Ltd. announced final approval of the Company’s Abbreviated New Drug Application (ANDA) for Lacosamide Oral Solution USP, 10 mg/mL, to market, a generic equivalent to the reference listed drug (RLD), Vimpat Oral Solution, 10 mg/mL, of UCB, Inc. (UCB), from USFDA."
+     },
+     {
+      "doc": "T3",
+      "quote": "In this year both in Europe and U.S. we intent to launch our liquid orals which is not as crowded as space as other solids, and we expect to do well here also."
+     }
+    ],
+    "watch": "No sales from these products have been reported, and their US price erosion is unknown."
+   },
+   {
+    "name": "Own-label UK/Europe products (Indoco UK with Clarity Pharma) and first-to-file filings",
+    "kind": "business_line",
+    "what": "Historically Indoco has been a contract manufacturer for European licence holders. It is now launching products under Indoco UK, with Clarity Pharma as distributor, on a slate of about 15 new products of which 4–5 had been introduced by Nov 2025. It also holds its own first-to-file dossiers, whose patents expire over the next couple of years. This would move it from contract manufacturing toward owning marketing authorisations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Products introduced under Indoco UK by Nov 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Europe over the next few years as growing at 20% plus in revenues (for the overall Europe business)",
+     "market": null
+    },
+    "numbers_note": "Europe as a whole was ₹67.5 crore in Q2 FY27. A ₹400–500 crore Europe revenue level by FY28–29 was agreed to in Feb 2026, but for the whole Europe business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the Clarity business is not yet at a sizable level, and the documents give no figure for own-label products separately.",
+    "earnings_effect": "Management expects first-to-file products made in its upgraded plants to earn a much higher return per unit than plain contract manufacturing.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We have just started with Clarity. Actually, we have launched the products under Indoco U.K and Clarity is our distributor."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, in that manner Clarity business is yet to come to a sizable level where we can talk about."
+     },
+     {
+      "doc": "T1",
+      "quote": "Whereas the very interesting products portfolio are the products which we had filed, where we were first to file and for which probably the patents will start coming off in the next couple of years."
+     }
+    ],
+    "watch": "Pricing in the UK and Europe fluctuates, and the company says it will hold back products when prices do not support margins."
+   },
+   {
+    "name": "New domestic launches of the last two years",
+    "kind": "product",
+    "what": "Indoco has launched many new brands and extensions in India. Examples include Dropizin, Drotitec M, Cital PM6, Vepazil, Rinseoff and Cyclopam AC. Management says these now bring in about ₹100 crore on a moving annual (MAT) basis and are meant to reduce dependence on seasonal acute products.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Launched over the last two years",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "MAT as of Oct 2026",
+     "share_of_sales_pct": 5.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share is ₹100 crore against trailing sales of ₹1,909 crore. Dropizin was cited at ₹14 crore after tripling.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹100 crore today is about 5% of trailing sales, and management says the products are all in growth segments.",
+    "earnings_effect": "Not stated separately. India is described as the most profitable business, but launches carry promotion costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "What is more heartening is that almost 100 crore on a MAT basis are now coming from products launched in the last 2 years."
+     }
+    ],
+    "watch": "Overall domestic sales still fell year on year in Q2 FY27 because seasonal acute brands declined."
+   },
+   {
+    "name": "CRO AnaCipher approved by ANVISA Brazil",
+    "kind": "geography",
+    "what": "Indoco's clinical research unit received ANVISA approval for its clinical and bioanalytical facilities. This lets it run bioequivalence studies for Brazilian submissions.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Approval announced 27 October 2026",
+    "numbers": {
+     "revenue_cr": 8.2,
+     "revenue_period": "Q2 FY27 (AnaCipher CRO plus Indoco Analytical Solutions)",
+     "share_of_sales_pct": 1.6,
+     "growth_pct": 20.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is for both service units combined.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The services business is about ₹33 crore a year, under 2% of ₹1,909 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "With this approval, the CRO is authorised to conduct Bioavailability & Bioequivalence studies for submission to Brazil, along with associated bioanalytical support in accordance with ANVISA regulatory requirements."
+     }
+    ],
+    "watch": "The business is too small to move group earnings."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 250,
+   "as_of": "2026-07-28",
+   "doc": "T2",
+   "quote": "I think as of now, we have in excess of INR250 crores of orders in hand for execution."
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-18",
+    "kind": "partnership",
+    "with": "Sunways (India) Private Limited",
+    "what": "Indoco sold its ophthalmic division in India and agreed African territories to Sunways as a slump sale, and continues to promote those products for Sunways.",
+    "opens": "Cash for debt reduction and a sharper focus on core therapies. It removes about ₹65 crore of India ophthal sales and ₹10–12 crore of Africa sales from the base.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "the Company has completed the transfer of its Ophthalmic Division in the Territories to Sunways (India) Private Limited, as a going concern on a slump sale basis on May 18, 2026."
+   },
+   {
+    "date": "2026-09-26",
+    "kind": "acquisition",
+    "with": "Warren Lifesciences Private Limited (new wholly owned subsidiary)",
+    "what": "A new subsidiary incorporated with the intent of possibly separating the API business from the OTC business of Warren Remedies.",
+    "opens": "Separate tracking, and possibly separate structuring, of the API business.",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "the Wholly Owned Subsidiary of the Company in the name and style of “Warren Lifesciences Private Limited” has been incorporated on 26th September, 2026"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Clarity Pharma (UK)",
+    "what": "Clarity distributes products launched under Indoco UK.",
+    "opens": "Own-label sales in the UK beyond contract manufacturing.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "We have just started with Clarity. Actually, we have launched the products under Indoco U.K and Clarity is our distributor."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Third-party manufacturers (not named)",
+    "what": "FPP has licensed in products, including diabetic products, to sell in the US.",
+    "opens": "Traded products for the US front end; these are still awaiting USFDA approval.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "So we have licensed in a couple of products from some people to continue that business."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material and freight costs rose because of the war and geopolitical conflict. Freight alone cost about ₹13 crore extra in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the expansion in margins was partially impacted by increase in material costs along with elevated freight costs arising from ongoing geopolitical conflict."
+   },
+   {
+    "condition": "Some starting materials were in short supply.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And a lot of the products, there were shortages even in availability of materials, let alone the increased pricing."
+   },
+   {
+    "condition": "A weak monsoon hurt seasonal acute brands (anti-cold, anti-infective) in India.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This time, unfortunately, three of our top brands had to face a very huge upfront because of the headwinds that got created because of an almost absent monsoon."
+   },
+   {
+    "condition": "US generic prices keep eroding and competition keeps rising.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "You know, you consistently see price erosion, you see more competition."
+   },
+   {
+    "condition": "Customers and the market show strong demand for sterile products.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "We have just back from CPHI, and we have seen that despite whatever has happened with Plant 2, both our customers as well as the market is hungry for sterile product."
+   }
+  ],
+  "summary": "Most of Indoco is still its old business: Indian branded medicines, contract generics for the UK and Europe, and API. Most of what is new is adjacent to that business rather than a new industry. The largest new piece already selling is the OTC toothpaste business at Warren Remedies, at about ₹36 crore a quarter (around 7% of sales). It is near breakeven only when ad spend is held back, and management expects it to need years of brand investment. The most important recent change came after the October call: the Goa sterile plant received a VAI clearance from USFDA in December 2026. Management had said a clean post-audit quarter could add about ₹30 crore a quarter (about 6% of sales a year), but that is not yet seen in the numbers. Other new pieces are smaller or still unsized: the FPP US front end (now profitable, over ₹100 crore in H1 by management's figure), US liquid-oral approvals, own-label UK products via Clarity, about ₹100 crore of domestic launches, and the Auric API plant, which still has no regulated-market approval and weighs on earnings. Compared with the July 2026 call, the October 2026 call softened domestic growth guidance from 'higher single-digit to double-digit' to 'high single-digit'. It also showed freight and material costs holding the consolidated EBITDA margin near 9%, against the double-digit aim.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,985 @@
+{
+ "symbol": "ICICIPRULI",
+ "stamp": "b12eecb7fee63b9b063d7737e9227d8b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:35:21",
+ "usage": {
+  "input": 154834,
+  "output": 7569,
+  "seconds": 62
+ },
+ "cost_usd": 0.770716,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 66676.0,
+   "sales_prev_ttm_cr": 57558.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 12031.0,
+   "sales_growth_latest_quarter": 0.008043569333891831,
+   "opm_pct": 3.2,
+   "industry": "Life Insurance",
+   "broad_industry": "Insurance",
+   "market_value_rank": 166
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106823465",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706753",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106594401",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502398",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-13",
+    "title": "Investor presentation",
+    "doc_id": "106815717",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-15",
+    "title": "Investor presentation",
+    "doc_id": "106698484",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — cancellation of meeting(s) with investor(s)/analyst(s)",
+    "doc_id": "106449193",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — Outcome of the meeting of Executive Committee held on November 24, 2025 - Approval of terms of issuance of non-convertible debentures (NCDs).",
+    "doc_id": "106452954",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — ' Update On Disclosure Under Regulation 30 And Regulation 51 Read With Schedule III Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 (Listing Regulations)'.",
+    "doc_id": "106456782",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457147",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Update on Disclosure under Regulation 30 and Regulation 51 read with Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations)'.",
+    "doc_id": "106459878",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Update on Disclosure under Regulation 30 and Regulation 51 read with Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations)'.",
+    "doc_id": "106459885",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106462021",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Resignation — Resignation of Mr. Deepak Kinger as Chief Risk and Governance Officer of the company w.e.f. end of day on December 07, 2025.",
+    "doc_id": "106462034",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Appointment — Appointment of Mr. Anand Desai as Chief Risk Officer of the company w.e.f. December 08, 2025.",
+    "doc_id": "106462039",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Appointment — Appointment of Mr. Manish Bhandari as Chief Compliance Officer (as per IRDAI regulations)of the company w.e.f. December 08, 2025.",
+    "doc_id": "106462042",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106473010",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106473099",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106476035",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106476458",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106478970",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106479523",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106489124",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106495277",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106495810",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on January 13, 2026",
+    "doc_id": "106495869",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Outcome of Board Meeting — Board meeting held on January 13, 2026.",
+    "doc_id": "106495874",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106495879",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Outcome of the Board Meeting held on February 5, 2026",
+    "doc_id": "106522139",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524329",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — 'Update on Disclosure under Regulation 30 and Regulation 51 read with Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations)'",
+    "doc_id": "106540294",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — 'Update on Disclosure under Regulation 30 and Regulation 51 read with Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations)'",
+    "doc_id": "106540305",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "News Verification — The Exchange has sought clarification from ICICI Prudential Life Insurance Company Limited with respect to recent news item captioned Prudential may exit life insurance joint venture with ICICI Bank. The response from the Company is awaited.",
+    "doc_id": "106561304",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "News Verification — The Exchange has sought clarification from ICICI Prudential Life Insurance Company Limited with respect to recent news item captioned Prudential may exit life insurance joint venture with ICICI Bank. The response from the Company is attached.",
+    "doc_id": "106561385",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106561391",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106566072",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106569659",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Update on Disclosure under Regulation 30 and Regulation 51 read with Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)",
+    "doc_id": "106576162",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576409",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Outcome of Board Meeting — ICICI Prudential Life Insurance Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106589201",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Resignation — Resignation of Mr. Rajiv Adhikari w.e.f. May 31, 2026.",
+    "doc_id": "106589235",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Resignation — Resignation of Mr Amit Palta w.e.f. Jun 01, 2026.",
+    "doc_id": "106589236",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Appointment — Appointment of Mr Amish Banker w.e.f. April 14, 2026.",
+    "doc_id": "106589237",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Intimation of notice sent to shareholders as per directive of Investor Education and Protection Fund Authority, Ministry Of Corporate Affairs for initiation of Second 100 Days' Campaign from April 1, 2026 to July 9, 2026.",
+    "doc_id": "106597089",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106600073",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Intimation of Annual General Meeting '.",
+    "doc_id": "106623386",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — intimation of Notice sent to shareholders for transfer of shares to Investor Education and Protection Fund (IEPF).",
+    "doc_id": "106625720",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "General Updates — disclosure under Regulation 30 of Listing Regulations.",
+    "doc_id": "106626900",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Updates — disclosure under Regulation 30A of Listing Regulations.",
+    "doc_id": "106626907",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106633333",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Intimation Under Regulation 30 of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106644564",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Update on Disclosure under Regulation 30 and Regulation 51 read with Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)",
+    "doc_id": "106652538",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — ''Business Responsibility and Sustainability Report for FY2026'.'",
+    "doc_id": "106655237",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Disclosure under Regulation 30 and Regulation 51 read with Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)",
+    "doc_id": "106655979",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106667253",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Disclosure under Regulation 30 and Regulation 51 read with Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)",
+    "doc_id": "106684925",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Agreements — disclosure under Regulation 30, 30A and 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106686953",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "General Updates — disclosure under Regulation 30, 30A and 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106686954",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 06, 2026.",
+    "doc_id": "106687449",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — resignation of Director.",
+    "doc_id": "106687455",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Resignation — Resignation of Mr Naveen Tahilyani as Non- Executive Director of the Company w.e.f. July 06, 2026.",
+    "doc_id": "106687458",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106687832",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — ICICI Prudential Life Insurance Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106698457",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700731",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Intimation as per Regulation 30 of SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015",
+    "doc_id": "106719612",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Disclosure under Regulation 30 and Regulation 51 read with Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)",
+    "doc_id": "106724593",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — monthly business performance update for the month of July 2026.",
+    "doc_id": "106730783",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — the grant of NOC by IRDAI for the change of its name.",
+    "doc_id": "106732318",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Agreements — ICICI Prudential Life Insurance Company Limited has informed the Exchange that Company has entered into a Transitional Agreement",
+    "doc_id": "106739953",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Agreements — ICICI Prudential Life Insurance Company Limited has informed the Exchange that Company has entered into a Transitional Agreement",
+    "doc_id": "106739957",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — initiation of postal ballot process",
+    "doc_id": "106743137",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — intimation of notice sent to shareholders for transfer of unclaimed dividend and shares to Investor Education and Protection Fund (IEPF).",
+    "doc_id": "106750146",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed (sub-para 20)",
+    "doc_id": "106753293",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — monthly business performance update for the month of August 2026.",
+    "doc_id": "106772979",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Action(s) taken or orders passed — orders passed (sub-para 20)",
+    "doc_id": "106777496",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Name Change — ICICI Prudential Life Insurance Company Limited has informed the Exchange that the name has been changed from ICICI Prudential Life Insurance Company Limited to ICICI Life Insurance Limited.",
+    "doc_id": "106788421",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 02, 2026.",
+    "doc_id": "106806044",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106806048",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106806135",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — monthly business performance update for the month of September 2026.",
+    "doc_id": "106810914",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — ICICI Prudential Life Insurance Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106815694",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106815709",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — receipt of approval from the Insurance Regulatory and Development Authority of India",
+    "doc_id": "106816619",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106819229",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Name and Symbol Change — ICICIPRULI: Members of the Exchange are hereby informed that the name of ICICI Prudential Life Insurance Company Limited will be changed to ICICI Life Insurance Limited and symbol be changed from ICICIPRULI to ICICILIFE w.e.f. October 23, 2026",
+    "doc_id": "106820166",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106822773",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — monthly business performance update for the month of October 2026",
+    "doc_id": "106855294",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — change in Corporate Office Address of Registrars to an Issue and Share Transfer Agent of the Company, with effect from December 1, 2026.",
+    "doc_id": "106864963",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — initiation of postal ballot process.",
+    "doc_id": "106866822",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Credit intimation confirming the payment of interest to debenture holders of the Company for ISIN: INE726G08030.",
+    "doc_id": "106876950",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — monthly business performance update for November 2026",
+    "doc_id": "106881620",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ICICI Life Insurance Limited, renamed from ICICI Prudential Life Insurance Company Limited with effect from September 2026, is an Indian life insurer. It sells savings products (unit-linked, non-linked participating and non-participating, annuity and group funds) and protection products (retail term, credit life and group term) to individuals and groups. It distributes through agency, direct and online channels, bancassurance (52 banks, about half of it via ICICI Bank) and 1,600+ non-bank partners. In H1-FY2027 total premium was ₹ 245.05 billion (₹ 24,505 crore). The APE mix was linked 44.5%, non-linked savings 18.1%, annuity 6.6%, group funds 7.4% and protection 23.4% (retail protection 9.2%). The documents give no segment split of total sales or income.",
+  "new": [
+   {
+    "name": "Retail protection (term) surge after GST exemption",
+    "kind": "product",
+    "what": "Retail term insurance is an existing product. It has grown at 40-60% a year for four quarters since the GST on protection premiums was removed in September 2025. Retail protection APE rose 47.2% to ₹ 4.55 billion in H1-FY2027 and is now 9.2% of APE, up from 7.5% a year earlier in Q1. The company credits it with lifting VNB margin to 26.0%.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "GST reform effective September 22, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 47.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our objective is that now that we've attained these levels, we work from these levels upwards and look to deliver growth.",
+     "market": "About 13% of the addressable population is covered through retail protection."
+    },
+    "numbers_note": "Retail protection APE was ₹ 455 crore in H1-FY2027 and ₹ 791 crore in FY2026. APE is a new-business measure, not revenue, so no revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Retail protection is 9.2% of H1-FY2027 APE (₹ 455 crore of ₹ 4,935 crore). The documents give no premium or revenue figure for it to set against ₹ 66,676 crore of trailing sales.",
+    "earnings_effect": "The documents describe a higher margin than the existing business. Management attributes the VNB margin expansion from 24.7% (FY2026) to 26.0% (H1-FY2027) largely to the protection-heavy mix. Lost input tax credit raises costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Retail sum assured increased by 34.9% to ₹ 2.32 trillion, driven by robust yearon-year growth of 47.2% in retail protection."
+     },
+     {
+      "doc": "T2",
+      "quote": "With only about 13% of the addressable population currently covered through retail protection, we believe this segment presents a significant long-term growth opportunity spanning multiple decades."
+     },
+     {
+      "doc": "T1",
+      "quote": "The expectation is that as you get into H2 of this year, those growth numbers should taper down from the 40%-50% that we've been seeing to more moderate levels."
+     }
+    ],
+    "watch": "Growth is expected to taper as the post-GST base comes into the comparison, and the margin uplift reverses if the protection share falls."
+   },
+   {
+    "name": "Annuity business growth",
+    "kind": "product",
+    "what": "Annuity is an existing savings line and a stated focus area. Annuity APE grew 50% to ₹ 3.24 billion in H1-FY2027, with Q2 up 65.5%. Management says the growth is helped by rising rates and is coming from all channels.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Long-standing; growth accelerated in FY2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Annuity APE was ₹ 324 crore in H1-FY2027. APE is not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Annuity is 6.6% of H1-FY2027 APE. The documents give no premium or revenue figure for it against total sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Within savings, annuity segment grew strongly by 50% year-onyear."
+     },
+     {
+      "doc": "T3",
+      "quote": "This business has stabilised at around 7% of our retail mix."
+     }
+    ],
+    "watch": "Growth depends on interest rates staying high and on bank deposit rates not undercutting the product."
+   },
+   {
+    "name": "High sum assured ULIPs",
+    "kind": "product",
+    "what": "These are unit-linked savings plans with a large life cover attached, aimed at mass-affluent customers. The company says they are less hit by market volatility and lift ULIP margins. Management says they began picking up materially in FY2026 and are still rising.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Picked up materially during FY2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company has not disclosed the share of high sum assured ULIPs.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figure is given. Linked business as a whole is 44.5% of H1-FY2027 APE.",
+    "earnings_effect": "The documents describe them as margin-accretive. Management says ULIP margins improved through higher sum assured and longer terms.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "it's safe to say that it started to pick up materially over this current fiscal."
+     },
+     {
+      "doc": "T2",
+      "quote": "both rider attachment and high sum assured ULIP both are on the uptick"
+     }
+    ],
+    "watch": "Their size is undisclosed, and linked sales softened in Q2-FY2027 on equity volatility."
+   },
+   {
+    "name": "NRI business through GIFT City",
+    "kind": "customer_class",
+    "what": "The direct channel is building its presence among non-resident Indians through GIFT City. This is repeated as a priority across the calls. No figures are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Cited as a focus since the FY2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. The direct channel as a whole is 13.8% of H1-FY2027 APE.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the Direct channel, our focus remains on scaling online business through differentiated customer offerings and digital capabilities and deepening our presence in the NRI segment through GIFT City."
+     }
+    ],
+    "watch": "There is no disclosure of volumes, so its contribution cannot be judged."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-12",
+    "kind": "licence",
+    "with": "Prudential IP Services Limited",
+    "what": "A transitional agreement amending the 2014 trade mark licence. It sets timelines for removing the 'Prudential' marks as the company rebrands to ICICI Life.",
+    "opens": "This exits a licence rather than opening anything. It enables the rebrand to the ICICI name.",
+    "value_cr": null,
+    "doc": "F063",
+    "quote": "entered into a transitional agreement with Prudential IP Services Limited"
+   },
+   {
+    "date": "2026-07-06",
+    "kind": "partnership",
+    "with": "Prudential Corporation Holdings Limited",
+    "what": "The Board approved Prudential's request to move from promoter to investor after Prudential took control of Bharti Life. Prudential holds a little under 22%.",
+    "opens": "Nothing new is opened. Prudential becomes a competitor through Bharti Life.",
+    "value_cr": null,
+    "doc": "F054",
+    "quote": "The Board has considered and approved Prudential’s request for reclassification from ‘Promoter’ to ‘Investor’"
+   },
+   {
+    "date": "2026-01-12",
+    "kind": "acquisition",
+    "with": "ICICI Bank Limited",
+    "what": "The company sold 100% of ICICI Prudential Pension Funds Management to ICICI Bank. T3 states a gain of ₹ 1.14 billion (₹ 114 crore).",
+    "opens": "This is a divestment. Management says it still expects to win annuities from pension decumulation.",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "ICICI Bank now holds 100% shareholding in ICICI PFM and ICICI PFM has become a wholly owned subsidiary of ICICI Bank."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Removal of GST on protection premiums boosted demand for retail term insurance.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "driven by the GST exemption on protection products and various Company-led initiatives."
+   },
+   {
+    "condition": "Loss of input tax credit after the GST change raised the company's costs.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If you recall, back in September 2025, that is when the input tax credit challenge came about from post the GST changes."
+   },
+   {
+    "condition": "An IRDAI consultation paper proposes commission caps and tighter expense limits, with a sharp cut for credit life.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In the distribution space, the paper proposes an efficiency-oriented approach with differentiated commission caps."
+   },
+   {
+    "condition": "High interest rates are making non-par guaranteed products and annuities more attractive.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If the rates stay high for longer, then it is likely that non-par as a share, and this also adds annuity to it, both of these can become a larger proportion of the business"
+   },
+   {
+    "condition": "Equity market volatility is weighing on unit-linked sales.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This segment witnessed some softness, especially in the later half of Q2, as uncertain equity markets impacted investor sentiment."
+   }
+  ],
+  "summary": "Little at this company is genuinely new. It is the same life insurer, renamed ICICI Life after Prudential stepped back to investor status, and a new MD & CEO took over in October 2026 with an unchanged strategy. What has changed is the mix. Retail protection APE grew 47.2% in H1-FY2027 to ₹ 455 crore (9.2% of APE) after GST was removed on term premiums, and annuity APE grew 50% to ₹ 324 crore. Together they lifted VNB 22.3% and the VNB margin to 26.0% from 24.7%. High sum assured ULIPs and NRI business through GIFT City are smaller extensions with no disclosed figures. None of these can be sized against the ₹ 66,676 crore of trailing sales, because the documents give only APE, not revenue, by line. Management itself expects retail protection growth to taper in H2 as the post-GST base comes in. An IRDAI consultation paper on commission caps, especially for credit life, is a pending risk to distribution economics.",
+  "nothing_new_because": null
+ }
+}

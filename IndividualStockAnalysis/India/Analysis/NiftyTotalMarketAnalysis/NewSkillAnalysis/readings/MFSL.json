@@ -1,0 +1,821 @@
+{
+ "symbol": "MFSL",
+ "stamp": "da538af529688798a2a2c093915822cc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:43:30",
+ "usage": {
+  "input": 146577,
+  "output": 11919,
+  "seconds": 97
+ },
+ "cost_usd": 0.8246880000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 51632.0,
+   "sales_prev_ttm_cr": 43913.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 11601.0,
+   "sales_growth_latest_quarter": 0.1847426470588236,
+   "opm_pct": 1.2,
+   "industry": "Life Insurance",
+   "broad_industry": "Insurance",
+   "market_value_rank": 200
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841490",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751031",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539249",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448833",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830952",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742593",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Max Financial Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437880",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — the Board meeting held on November 11, 2025, for the declaration of financial results for the quarter and half-year ended September 30, 2025",
+    "doc_id": "106437885",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release\".",
+    "doc_id": "106437914",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106437958",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Appointment — Appointment of Mr. Pradeep Pant as Non- Executive Independent Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106437974",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Clarification on the Postal Ballot Notice of Max Financial Services Limited ( MFSL or Company ) dated November 11, 2025 '.",
+    "doc_id": "106467428",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106487440",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106509836",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Max Financial Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530422",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530438",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release\".",
+    "doc_id": "106530511",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Appointment — Appointment of Mr. Bharat Anand as Non- Executive Independent Director of the company w.e.f. March 29, 2026.",
+    "doc_id": "106530537",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) for shifting of Registered Office of Axis Max Life Insurance, the material subsidiary of the Company '.",
+    "doc_id": "106531738",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106540293",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) '.",
+    "doc_id": "106551620",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 12, 2026.",
+    "doc_id": "106556025",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106556028",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Increase in Authorised Capital — increase in Authorised Capital",
+    "doc_id": "106556032",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) for change in Corporate Identity Number of Axis Max Life Insurance, the material subsidiary of the Company '.",
+    "doc_id": "106557068",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Intimation of RD Order for Change in Registered Office'.",
+    "doc_id": "106565329",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Retirement on completion of tenure of Independent Director of the Company'.",
+    "doc_id": "106573421",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Disclosure under the Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) Approval for issuance of equity shares on preferential basis by Axis Max Life Insurance Limited to Axis Bank Limited '.",
+    "doc_id": "106578916",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'Disclosure under the Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) Appointment of Director in Axis Max Life Insurance Limited, the material subsidiary of the Company'.",
+    "doc_id": "106579337",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) '.",
+    "doc_id": "106584971",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Disclosure under the extant provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) regarding Axis Max Life Insurance Limited, the material subsidiary of the Company '.",
+    "doc_id": "106612908",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "Updates — 'Cancellation of earnings call, originally scheduled for May 13, 2026'.",
+    "doc_id": "106616181",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Disclosure under the extant provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) '.",
+    "doc_id": "106617600",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Max Financial Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619108",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — Outcome of Board meeting on Approval of audited standalone and consolidated financial results of the Company for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106619121",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Cessation — Cessation of Mr. Mitsuru Yasuda as Non- Executive Director of the company w.e.f. May 12, 2026.",
+    "doc_id": "106619194",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Appointment — Appointment of Mr. Toru Nakabayashi as Non- Executive Director of the company w.e.f. May 13, 2026.",
+    "doc_id": "106619204",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Extension of term of appointment of Mr. V. Krishnan, as the Manager (KMP) under the applicable provisions of the Companies Act, 2013 and SEBI Listing Regulations'.",
+    "doc_id": "106619208",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Re-appointment of M/s MGC & KNAV Global Risk Advisory LLP as Internal Auditors of the Company for the financial year 2026-27'.",
+    "doc_id": "106619211",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Max Financial Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619233",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Independent actuarial opinion on Embedded Value'.",
+    "doc_id": "106619367",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press Release\".",
+    "doc_id": "106620363",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Intimation of Change in CIN'.",
+    "doc_id": "106620707",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the Financial Year ended March 31, 2026'.",
+    "doc_id": "106633032",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Intimation regarding allotment of equity shares by Axis Max Life Insurance Limited, the material subsidiary of the Company'.",
+    "doc_id": "106651578",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Disclosure under the extant provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) regarding Axis Max Life Insurance Limited ( Axis Max Life ), the material subsidiary of the Company '.",
+    "doc_id": "106683064",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Disclosure under the extant provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) regarding Axis Max Life Insurance Limited ( Axis Max Life ), the material subsidiary of the Company '.",
+    "doc_id": "106690069",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year ended March 31, 2026'.",
+    "doc_id": "106711734",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Book Closure intimation for the 38th Annual General Meeting of the Company scheduled to be held on Wednesday, August 19, 2026, at 10:00 A.M.'.",
+    "doc_id": "106711753",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Disclosure under the extant provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) regarding Axis Max Life Insurance Limited ( Axis Max Life ), the material subsidiary of the Company '.",
+    "doc_id": "106720511",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Disclosure under the extant provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) regarding Axis Max Life Insurance Limited ( Axis Max Life ), the material subsidiary of the Company '.",
+    "doc_id": "106723390",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'Disclosure under the provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) regarding Axis Max Life Insurance Limited ( Axis Max Life ), the material subsidiary of the Company '.",
+    "doc_id": "106733228",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Max Financial Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742546",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Outcome of Board meeting - Approval of unaudited standalone and consolidated financial results of the Company for the quarter ended June 30, 2026 '.",
+    "doc_id": "106742566",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release\".",
+    "doc_id": "106742632",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Board Comments on the fine levied by the Exchange'.",
+    "doc_id": "106742735",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Disclosure under the extant provisions of the SEBI (Listing Obligations and Disclosure Requirements Regulations), 2015 ( SEBI Listing Regulations ) on receipt of Final Order from SEBI in relation to the Show Cause Notice issued on October 24, 2024'.",
+    "doc_id": "106755435",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106778817",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106784208",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Disclosure under the provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) regarding Axis Max Life Insurance Limited ( Axis Max Life ), the material subsidiary of the Company '.",
+    "doc_id": "106798861",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106820201",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Max Financial Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830884",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Approval of unaudited standalone and consolidated financial results of the Company for the quarter and half year ended September 30, 2026 '.",
+    "doc_id": "106830888",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release\".",
+    "doc_id": "106830921",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Max Financial Services is a holding company. Its business is its stake in Axis Max Life Insurance; Axis Bank entities own 19.99% of the insurer after a ₹381 crore equity infusion in Q1 FY27. Axis Max Life sells retail and group life insurance: ULIPs (37% of Q2 FY27 retail APE), annuities (19%), participating savings (15%), non-participating savings (15%) and protection & health (14%), plus group credit life. In H1 FY27, 53% of new business (APE) came through its own channels (agency, direct sales force, online) and 47% through partners. Axis Bank alone accounts for about 42-43% of sales. In H1 FY27 MFSL revenue excluding investment income was ₹17,484 crore and consolidated profit after tax was ₹219 crore.",
+  "new": [
+   {
+    "name": "Smart RISE variable annuity (Nifty 50-linked)",
+    "kind": "product",
+    "what": "Smart RISE is a retirement annuity that pays guaranteed lifelong income plus a variable portion linked to the Nifty 50, so the annuitant shares in equity returns. Management says the equity risk sits with the annuitant. It replaced an earlier annuity product and within its first quarter or two already makes up about 8% of the company's total APE. It is the main reason annuity sales more than doubled in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in Q1 FY27 according to the August 2026 call and presentation. The October 2026 call (T1) says Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give its share only as about 8% of total APE, and as more than 50% of Q2 FY27 annuity APE (Q2 annuity APE was ₹526 crore). APE is a new-business measure, not reported revenue. No rupee premium or revenue figure is given for the product.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It is already about 8% of total APE (H1 FY27 total APE ₹4,638 crore). If it holds that share of new business it stays in the 5-10% band. Its share of total reported revenue (₹51,632 crore trailing, including investment income) is not stated.",
+    "earnings_effect": "Management says its margins are similar to the annuity products it replaced, so it does not on its own lift margins. Annuities consume less capital than non-par savings.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Q2, we launched Smart Retirement Income with Sustained Earnings Plan, popularly now called Smart RISE, which combines flexible lifelong income with a Nifty 50 linked variable annuity option, offering customers the potential to participate in the long-term market growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "The product has been well received and already contributes around 8% of our total APE."
+     },
+     {
+      "doc": "T1",
+      "quote": "No I would not say that actually, the margins of the running products and this product was similar in the range."
+     }
+    ],
+    "watch": "The growth is very recent, comes on a low base, and partly cannibalises non-par savings, which fell 41% in H1 FY27."
+   },
+   {
+    "name": "Retirement / annuity business scaling up",
+    "kind": "business_line",
+    "what": "Annuities were a small line a few years ago. They have become one of the company's fastest-growing segments, helped by product launches in Q3 FY26 and Smart RISE. Annuity APE more than doubled to ₹772 crore in H1 FY27 and is now 19% of retail APE in Q2 FY27. Management calls retirement one of its most exciting growth opportunities and says a further annuity refresh is planned for Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Growth accelerated from FY26 (85% growth in H1 FY26, 141% in Q3 FY26), after annuity launches in Q3 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27 (APE ₹772 crore, Q2 FY27 APE ₹526 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": 125,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "there is a refresh that we are thinking of in the fourth quarter. So hopefully, the momentum should stay steady in this particular category as well.",
+     "market": null
+    },
+    "numbers_note": "The figures are APE (new-business premium measure), not revenue. Annuity is 19% of Q2 FY27 retail APE; ₹772 crore out of ₹4,638 crore total APE in H1 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Annuity is already ₹772 crore of ₹4,638 crore H1 FY27 APE (about 17%) and 19% of Q2 retail APE. Management says there is no hard ceiling on its share. Its share of reported revenue is not stated.",
+    "earnings_effect": "Management says annuity and non-par margins are 'similar-ish' and annuity consumes less capital. The shift toward protection and annuity is cited as a driver of VNB margin rising to 25.4% in H1 FY27 (27.0% in Q2).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Driven by strong customer demand and the success of Smart RISE, our annuity business grew by 130% during Q2 FY27."
+     },
+     {
+      "doc": "P1",
+      "quote": "Annuity APE grew by 125% to Rs 772 cr during H1 FY’27 and by 130% to Rs 526 cr during Q2 FY’27"
+     },
+     {
+      "doc": "T1",
+      "quote": "Your observation is correct, annuity does consume less of capital."
+     }
+    ],
+    "watch": "Management concedes annuity has partly cannibalised non-par savings, so combined non-par plus annuity grew only about 3.5% in H1 FY27."
+   },
+   {
+    "name": "GIFT City and USD-denominated Smart GIFT plan for NRIs",
+    "kind": "geography",
+    "what": "The company received regulatory approvals to set up an office in GIFT City and launched a USD-denominated unit-linked plan (Smart GIFT) with a fully digital onboarding journey for non-resident Indian customers. Management says GIFT City business is scaling rapidly and is already more than 5% of ULIP APE. NRIs were already about 12-13% of sales, so this extends an existing customer class into a new currency and jurisdiction.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "GIFT City approvals in FY26; Smart GIFT launched in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only size given is 'more than 5% of the ULIP APE'. ULIP APE was ₹1,696 crore in H1 FY27, which implies very roughly ₹85 crore or more of APE; this is not a stated figure.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "More than 5% of ULIP APE (₹1,696 crore in H1 FY27) is under 2% of total APE (₹4,638 crore). It is said to be scaling rapidly, but no target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our USD-denominated Smart GIFT proposition continues to gain strong traction amongst NRI customers, with GIFT City business now scaling up rapidly and contributing more than 5% of the ULIP APE."
+     },
+     {
+      "doc": "T2",
+      "quote": "During the quarter, we launched our USD-denominated offering of Smart Gift Plan, enhancing our ability to serve the growing NRI customer segment."
+     },
+     {
+      "doc": "T3",
+      "quote": "To further strengthen our presence, we have received all the requisite regulatory approvals to establish an office in the GIFT City."
+     }
+    ],
+    "watch": "It is a ULIP product, and ULIP demand softened in Q2 FY27 with equity market volatility."
+   },
+   {
+    "name": "Aurus proposition for high-net-worth customers",
+    "kind": "customer_class",
+    "what": "Aurus is a dedicated program for high-net-worth individuals, offering a differentiated service experience and tailored wealth and protection solutions. Examples include specialist doctor consultations for Aurus customers in the app. No sales figures have been given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, APE or target for Aurus.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Further, we launched Aurus, our exclusive proposition for high-net-worth individuals designed to deliver a differentiated experience and tailored wealth and protection solutions for this very critical segment of customers."
+     }
+    ],
+    "watch": "There is no evidence yet that it is generating meaningful business."
+   },
+   {
+    "name": "Enterprise AI platforms across sales, underwriting and service",
+    "kind": "technology",
+    "what": "The company says it now runs more than 47 AI solution tracks and several enterprise AI platforms across recruitment, sales, underwriting and servicing. These include sales and service copilots, fraud and mortality models, and automated financial underwriting covering half of protection policies. Management ties these to lower expense ratios. That matters because the proposed regulatory expense caps require the company to cut costs.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built up over FY26 and FY27; described as having moved 'beyond experimentation' in the last few quarters.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The stated benefit is 'nearly INR1,000 crore of risk avoidance' from AI underwriting models, which is not revenue. The presentation cites ₹28 crore and ₹150 crore of new business from AI cross-sell engines.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and risk lever, not a revenue line. The documents give no revenue share for it.",
+    "earnings_effect": "Management links productivity initiatives to policyholder opex/GWP improving 174 bps to 13.7% in H1 FY27. It says business and efficiency measures could give a further 2-3% toward the proposed expense cap.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In underwriting and risk management, AI-enabled models delivered nearly INR1,000 crore of risk avoidance through enhanced fraud and mortality detection capabilities."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, we have more than 47 AI solution tracks and multiple enterprise-wide AI platforms operating across recruitment, sales, underwriting, servicing and customer engagement."
+     }
+    ],
+    "watch": "The cost savings attributed specifically to AI are not quantified, and the expense reduction required under the proposed caps is large."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-01",
+    "kind": "partnership",
+    "with": "Axis Bank Limited",
+    "what": "Axis Bank subscribed to new equity in Axis Max Life worth about ₹381 crore, raising Axis entities' stake to 19.99%. Management says Axis has always wanted to go up to 30% and is evaluating this.",
+    "opens": "Fresh growth capital and extra debt capacity for the insurer. Solvency rose to 198% at June 2026. It also deepens ties with the bank that supplies about 42-43% of sales.",
+    "value_cr": 381,
+    "doc": "F039",
+    "quote": "the Committee has unanimously approved the allotment of 2,50,56,200 (Two Crore Fifty Lakhs Fifty Six Thousand Two Hundred) fully paid-up Equity shares to Axis Bank Limited on a preferential basis on June 01, 2026."
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "acquisition",
+    "with": "Axis Max Life Insurance Limited (subsidiary)",
+    "what": "The Board gave in-principle approval for MFSL to be amalgamated into Axis Max Life, with MFSL shareholders receiving AMLI shares. A December 2025 change in the Insurance Act made this possible.",
+    "opens": "A simpler structure in which shareholders would hold the insurer directly. Management expects 6-12 months to complete once the scheme is filed.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "whereby the Company will be amalgamated in to AMLI and resultantly, the shareholders of the Company will be issued shares in AMLI on the basis of a share entitlement ratio (to be determined)"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Axis Bank (Parivartan Plus program)",
+    "what": "A joint transformation program with Axis Bank to raise productivity and grow non-branch channels in the bank: telesales, corporate and small business banking, Bharat Banking and corporate salary accounts.",
+    "opens": "Faster growth in the Axis channel, which grew only 4% in Q2 FY27. Emerging channels rose from 12% to 30% of Axis sales.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "What we have also done is we have launched a full-scale transformation program, which we call Parivartan Plus."
+   },
+   {
+    "date": "2026-10-27",
+    "kind": "partnership",
+    "with": "15 new distribution partners (7 group, 8 retail; not named)",
+    "what": "New bank, broker and group credit life distribution relationships signed in H1 FY27.",
+    "opens": "Wider distribution beyond Axis Bank. Other partnerships grew 21% in H1 FY27, and partners added in the last three years now provide over 35% of group credit life APE.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Notably, partnerships onboarded over the last three years have now started to contribute significantly and came in at more than 35% of the group credit life APE, reflecting the success of our efforts to broaden and diversify our growth engines."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "IRDAI's proposed Expenses of Management caps and commission caps would require the expense ratio to fall from about 25% of GWP (22.5% excluding GST) toward 15% and then 12.5%. Management says commission realignment would bring it to about 16.5-17.5%, with the rest from cost actions.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "At the same time, the proposed EOM limits and commission caps represent a meaningful reset of industry business models, particularly coming on the back of several major regulatory changes over recent years."
+   },
+   {
+    "condition": "Management expects the commission caps to push banks to work with fewer insurers, which could raise its counter share at Axis Bank. It says about 95% of its business would not be hurt. No formal discussions have been held with any bank.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I personally feel that the attractiveness of any bank in terms of dealing with too many players will significantly go down in the near future."
+   },
+   {
+    "condition": "The removal of GST on individual life premiums from September 2025 made insurance more affordable and lifted protection demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "the recent GST changes have further improved the affordability of insurance products, and we have passed on the full benefit to all our customers."
+   },
+   {
+    "condition": "The same GST change removed the input tax credit, a gross margin hit of about 300-350 bps on a run-rate basis. Management says this was largely mitigated by Q4 FY26 through commissions, costs and product mix.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Thereby, the GST impact is close to 300 to 350 basis points on a run rate basis."
+   },
+   {
+    "condition": "Ind AS 117 accounting from 1 April 2027 and a planned risk-based capital framework are expected to release growth capital for insurers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Regulators also keen at the same time along with this accounting standard to bring about the RBC framework as well, which essentially has a potential to create some bit of buffers and releases from a growth capital perspective that the sector can get, given the efficiency of which RBC will bring about."
+   }
+  ],
+  "summary": "Max Financial is the holding company of Axis Max Life Insurance, a large private life insurer. Most of what is new is a shift in product mix within its existing business rather than a new business. The biggest change is retirement. Annuity APE rose 125% to ₹772 crore in H1 FY27 (about 17% of total APE and 19% of Q2 retail APE), led by the Smart RISE Nifty-linked variable annuity, which already contributes about 8% of total APE. Smaller new moves are a GIFT City, USD-denominated ULIP for NRIs (more than 5% of ULIP APE, under 2% of total APE) and an HNI program, Aurus, for which no figures are given. Management says annuity margins are similar to existing products, so the earnings gain comes from mix, capital efficiency and cost cuts: VNB margin rose to 25.4% in H1 FY27 (27.0% in Q2) and full-year FY27 is guided closer to 26%. The main open questions are how much annuity growth simply replaces non-par savings (down 41%), whether the proposed expense and commission caps squeeze the business or help it, the weak Axis Bank channel growth of 4% in Q2, and the pending amalgamation of MFSL into the insurer.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,623 @@
+{
+ "symbol": "SIRCA",
+ "stamp": "5928e3a8b93036005234155dfee9c8b6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:37:09",
+ "usage": {
+  "input": 67555,
+  "output": 18658,
+  "seconds": 150
+ },
+ "cost_usd": 0.6433800000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 537.0,
+   "sales_prev_ttm_cr": 435.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 160.0,
+   "sales_growth_latest_quarter": 0.22137404580152675,
+   "opm_pct": 18.0,
+   "industry": "Paints",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1120
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106626463",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508363",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446437",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106851132",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106714253",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Sirca Paints India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434480",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Alteration/revision(s) — Alteration/revision(s)",
+    "doc_id": "106434529",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press Release on the Unaudited Financial Results Q2FY26\".",
+    "doc_id": "106435012",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457468",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Sirca Paints India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514503",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Outcome of Analyst /Institutional Investor Meeting pursuant to intimation made on11th March, 2026'.",
+    "doc_id": "106561801",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Sirca Paints India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612794",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Please find enclosed the financial results for the period ended March 31, 2026'.",
+    "doc_id": "106630570",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 17, 2026.",
+    "doc_id": "106702035",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Business Responsibility and Sustainability Report ( BRSR ), for the financial year 2025-26'.",
+    "doc_id": "106704026",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Sirca Paints India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713569",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Sirca Paints India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850005",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026.",
+    "doc_id": "106850017",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Sale of Plot'.",
+    "doc_id": "106850047",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Intimation regarding Voluntary Strike off of Wholly owned Subsidiary of the Company'.",
+    "doc_id": "106883813",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Change in the Corporate Office address of Registrar and Transfer Agent (RTA) of the Company, i.e. Kfin Technologies Limited.'.",
+    "doc_id": "106886195",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sirca Paints India sells wood coatings: polyurethane (PU), acrylic, polyester and nitrocellulose finishes for furniture. It also sells thinners and premium wall textures. It holds a licence until 2041 to use the brand of Sirca S.p.A. of Italy in India, and it also owns the mass-market Wembley and Welcome brands and the luxury Oikos wall-texture brand. Retail dealers, reached through architects and contractors, give about 70% of revenue and furniture makers (OEMs) give about 30%. About 80% of revenue comes from North India. Standalone FY26 revenue was ₹492.48 crore: core Sirca was about ₹372 crore (about ₹124 crore of products imported from Italy and about ₹252 crore made in India) and Wembley plus Welcome were about ₹120.5 crore (Wembley ₹74 crore, Welcome ₹46.5 crore). Sales for the four quarters to September 2026 were ₹537 crore.",
+  "new": [
+   {
+    "name": "Wembley mass-market wood coatings (acquired brand)",
+    "kind": "acquisition",
+    "what": "Sirca bought the 1961-vintage Wembley business on 21 March 2025. Wembley sells nitrocellulose sealers, lacquers, melamine, enamels and thinners, which takes Sirca from premium-only into mass-market wood coatings. FY26 was the first full year. Revenue was about ₹74 crore, roughly flat on the ₹72 crore Wembley made before the acquisition, because of transition problems and a shortage of a raw material. The range is now being pushed through Sirca's network outside North India.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired 21 March 2025; first full year FY26",
+    "numbers": {
+     "revenue_cr": 74,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 15.0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "almost a 40% increase in the revenues coming from Wembley and Valentino this year (FY27)",
+     "market": "Total Indian wood coatings market of about 9,500 to 10,000 crore, from mass PU to NC and melamine"
+    },
+    "numbers_note": "The share is ₹74 crore divided by FY26 standalone revenue of ₹492.48 crore. Management said Wembley was 'more or less flat' against about ₹72 crore before the acquisition. No separate FY27 Wembley figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Wembley alone is already about 15% of FY26 sales (₹74 crore of ₹492.48 crore). The 40% growth target for Wembley plus Valentino in FY27 would take that base to roughly ₹104 crore, against ₹537 crore of trailing sales.",
+    "earnings_effect": "Gross margins are 10-15% lower than Sirca's. Management says the brand needs less manpower and fewer schemes, so a separate EBITDA would come out 'more or less at the same level'. It also says the company's overall margin percentage may shrink as this business grows.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the revenues combined from Welcome and Wembley were approximately 120.5 crores, out of which almost 46.5 was coming from, Welcome, and 74 was crore was coming from Wembley."
+     },
+     {
+      "doc": "T1",
+      "quote": "we see, from the base that we have done this year, almost a 40% increase in the revenues coming from Wembley and Valentino this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "But, you know, final EBITDA, if I make a separate balance sheet of Wembley welcome and, Sirca, the final EBITDA would still come down more or less at the same level."
+     }
+    ],
+    "watch": "Wembley did not grow in its first year and depends on NC cotton from a single global supplier, so the 40% growth target is unproven."
+   },
+   {
+    "name": "Wembley Valentino mass-market PU range",
+    "kind": "product",
+    "what": "Valentino is a new sub-brand under Wembley that sells lower-priced polyurethane coatings to the mass retail market. Management launched it because PU is becoming a commodity, and it keeps the premium Sirca brand separate. It began selling through Wembley's existing distributors in FY26. Valentino is also the brand chosen for exports.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in FY26 (gaining traction by Q2 FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "almost a 40% increase in the revenues coming from Wembley and Valentino this year",
+     "market": "High-quality polyurethane estimated at about 3,500 to 4,000 crore within a 9,500-10,000 crore wood coatings market"
+    },
+    "numbers_note": "No separate revenue for Valentino is given. The growth target is combined with Wembley.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The consolidated Wembley/Welcome plant can make about ₹100 crore of PU at peak. That is a ceiling of about 10% of the stated ₹1,000 crore FY29 revenue goal, or about 19% of today's ₹537 crore. No sales target is stated for Valentino alone.",
+    "earnings_effect": "Lower gross margin than the Sirca luxury range, as part of the Wembley business. Management expects similar EBITDA because selling costs are lower.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "under the brand Valentino, we are going to cater to the retail and market retail demand of the polyurethane coating, so general mass polyurethane products."
+     },
+     {
+      "doc": "T2",
+      "quote": "Wembley new premium range under the Valentino line has begun gaining traction."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, Wembley and Welcome products, which is the NC, the thinner, and the melamine, can reach a revenue of about 200 plus odd crores from that facility, and polyurethane, about 100."
+     }
+    ],
+    "watch": "Mass PU is a commoditising, price-competitive segment where large paint companies are present, and no revenue for Valentino has been disclosed."
+   },
+   {
+    "name": "Acrylic wood coatings",
+    "kind": "product",
+    "what": "Acrylic is a higher-end coating than PU, with lower VOC (volatile organic compound) emissions and a non-yellowing finish. Sirca launched it in India about three years ago and sells it mainly through architects. It had negligible sales in its first year and was almost ₹120 crore in FY26. Management calls it the fastest-growing part of its premium mix.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Launched in India about three years before May 2026",
+    "numbers": {
+     "revenue_cr": 120,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 24.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "'120-odd crores' as stated. The share is ₹120 crore divided by ₹492.48 crore FY26 standalone revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Acrylic was already about 24% of FY26 sales (₹120 crore of ₹492.48 crore) and is described as the fastest-growing category. No numeric target is stated, so the share could go higher but this is not quantified.",
+    "earnings_effect": "Described as a higher-margin product: average realisation is ₹900+ per litre against about ₹450-460 for PU. Local manufacture should raise gross margin further.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "acrylic sales were growing and almost contributed to almost 120-odd crores this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Acrylic is not a very new product, it is fairly an old technology in Italy, but in India, we launched it 3 years ago, where the revenue for the first year was negligible"
+     },
+     {
+      "doc": "P1",
+      "quote": "Acrylic coatings remain the fastest-growing part of our premium wood-coatings mix, preferred for nonyellowing finish, durability and lower VOC content."
+     }
+    ],
+    "watch": "No growth rate is disclosed for acrylic, and its quality must hold as production moves from Italy to India."
+   },
+   {
+    "name": "Local manufacture of acrylic, polyester and UV products under the Sirca Italy know-how transfer",
+    "kind": "technology",
+    "what": "Until FY24 Sirca only traded imported products. In FY25 it started making 11 PU products in India. In December 2025 it signed for the know-how to make the remaining acrylic and polyester products locally, and management says about 95% of former imports will now be made in India. Formula transfer is complete. One presentation says commercial production began in Q1 FY27, while the later one says commercial trials are complete and local production is being scaled. This cuts import dependence, inventory and cost.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement signed December 2025; commercial production commenced Q1 FY27",
+    "numbers": {
+     "revenue_cr": 124,
+     "revenue_period": "FY26 (products imported from Italy)",
+     "share_of_sales_pct": 25.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "95% of the products that we used to import from Italy will now be produced in India",
+     "market": null
+    },
+    "numbers_note": "₹124 crore is the FY26 revenue from imported Italian products that is being localised; it is not new revenue. FY27 capex for acrylic was stated as '5 to 6 odd crore'. Inventory is expected to fall by ₹15-20 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The localised products were about ₹124 crore, or about 25% of FY26 sales (₹124 crore of ₹492.48 crore). This changes cost and working capital rather than adding new sales.",
+    "earnings_effect": "Gross margin rises. Management says it will reinvest the gain in lower prices and marketing, keeping EBITDA within 19-21% rather than lifting it in the short to medium term. Earlier PU localisation cut selling prices by 12-15%.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Formula transfer for acrylic and polyester systems is complete and commercial production commenced during Q1 FY27; selected UV systems are on track"
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, we can say that, you know, 95% of the products that we used to import from Italy will now be produced in India"
+     },
+     {
+      "doc": "T2",
+      "quote": "the gross margin will increase, but, you know, in the short to the midterm, it will not be reflected in the EBITDA."
+     }
+    ],
+    "watch": "The Q2 FY27 margin of 18.20% fell below the 19-21% band despite localisation, and the two presentations describe the production stage differently."
+   },
+   {
+    "name": "UV coating systems",
+    "kind": "technology",
+    "what": "Sirca plans to launch high-quality UV-cured coatings using technology transferred from Sirca Italy. The UV transfer was 'on track for Q1' FY27 in May 2026. By November 2026 it was still described as 'selected UV systems follow', so no sales are reported yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Technology transfer under way since the December 2025 agreement",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for UV products.",
+    "earnings_effect": "Not stated beyond supporting long-term margins through localisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "UV technology transfer is also on track for Q1"
+     },
+     {
+      "doc": "P1",
+      "quote": "the focus is on scaling local production and holding quality consistent; selected UV systems follow."
+     },
+     {
+      "doc": "T2",
+      "quote": "and now we are all poised to give also and launch the high-quality UV coating"
+     }
+    ],
+    "watch": "The timeline slipped from Q1 FY27 to an unspecified later date, and there is no sizing at all."
+   },
+   {
+    "name": "Consolidated Wembley/Welcome plant (Unit 2)",
+    "kind": "capacity",
+    "what": "Sirca merged the three to four small Wembley and Welcome units into one integrated plant. The plant has about three times Wembley's earlier capacity (about 30,000 tons) and can also make PU. It was due in Q4 FY26 and was fully operational by May 2026. Management says this plant, together with the core Sirca plant, covers the path to ₹1,000 crore of revenue.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioned around Q4 FY26; fully operational by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 13.5,
+     "target": "reach to a turnover of about 250 to 300 crores with the right product mix of nitrocellulose and polyurethane",
+     "market": null
+    },
+    "numbers_note": "₹13.5 crore is the total stated in January 2026 ('10 plus 3 and half'). It appears to include about ₹3-3.5 crore for a 20% expansion at the existing Sirca plant. Revenue potential overlaps with the Wembley and Valentino items.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹250-300 crore of potential turnover is about 47-56% of today's ₹537 crore and about 25-30% of the stated ₹1,000 crore FY29 goal. This is a capacity ceiling, not a sales forecast.",
+    "earnings_effect": "Expected to improve efficiency, cost of goods and quality consistency. Management lists 'captive Wembley manufacturing' as a margin lever.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The new Wembley manufacturing facility is now fully operational, consolidating multiple production lines into one integrated setup"
+     },
+     {
+      "doc": "T1",
+      "quote": "Where we have installed almost 3 times the capacity that Wembley had earlier. So here, we are sorted to, you know, reach to a turnover of about 250 to 300 crores with the right product mix of nitrocellulose and polyurethane."
+     }
+    ],
+    "watch": "Wembley sales were flat in FY26, so filling three times the earlier capacity depends on growth that has not yet appeared."
+   },
+   {
+    "name": "Exports to the Middle East and beyond under Wembley Valentino",
+    "kind": "geography",
+    "what": "Sirca already sold small amounts to Nepal and Sri Lanka, about ₹9 crore in FY26. Under a December 2025 understanding with Sirca Italy, it will export economy PU coatings under the Wembley Valentino brand to the Middle East, including Dubai, and other markets. It has identified distributors and has some orders, but shipments were held up by freight and vessel problems for flammable cargo.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Planned from FY27; orders in hand by May 2026",
+    "numbers": {
+     "revenue_cr": 9,
+     "revenue_period": "FY26 (existing exports, mainly Nepal)",
+     "share_of_sales_pct": 1.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "if not 5% we are expecting, should be near 3-4% of revenue",
+     "market": null
+    },
+    "numbers_note": "The share is ₹9 crore divided by ₹492.48 crore FY26 revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management guided exports to near 3-4% of revenue, 'if not 5%', against under 2% (₹9 crore) in FY26.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If we talk about absolute numbers, last year was about 9 crores, majorly from Nepal and 1-2 customers from Sri Lanka."
+     },
+     {
+      "doc": "T1",
+      "quote": "if not 5% we are expecting, should be near 3-4%."
+     },
+     {
+      "doc": "P1",
+      "quote": "Exports under Wembley Valentino — building PU coatings business in select markets, with the contribution expected to grow steadily."
+     }
+    ],
+    "watch": "No export revenue has been reported since May 2026, and West Asia logistics disruption has delayed shipments."
+   },
+   {
+    "name": "Retail expansion into West and South India",
+    "kind": "geography",
+    "what": "Sirca was historically a North India retail brand and reached the West and South mainly through OEM customers. In FY26 it opened depots in Hyderabad, Bangalore, Chennai, Kerala, Pune, Surat, Ahmedabad and Mumbai. It also hired an experienced sales team. West and South now give about 20% of revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Depots and team added during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 20,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the core focus of the company remains to grow the revenues in the West and the South this year",
+     "market": null
+    },
+    "numbers_note": "The 20% share is for the West and South combined, as stated in May 2026, and includes existing OEM business there.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "West and South already give about 20% of revenue (80% comes from the North). No numeric target is stated.",
+    "earnings_effect": "Management expects no extended credit, and says credit terms are better than in the North. Higher marketing spend for the expansion is one reason EBITDA is held at 19-21%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, 80% of the revenues are coming from these territories, and 20% is coming from the west and the south, where We have now started to expand"
+     },
+     {
+      "doc": "T2",
+      "quote": "Recently, we have opened 4 branches in the South India and taken over a very experienced team from different, you know, different paint companies also"
+     },
+     {
+      "doc": "T1",
+      "quote": "the credit terms in the retail in South and West are a little better than what it is in North."
+     }
+    ],
+    "watch": "No regional growth figures are disclosed, and H1 FY27 revenue growth of 18.3% does not yet show a visible step-up."
+   },
+   {
+    "name": "Oikos luxury wall textures",
+    "kind": "product",
+    "what": "Oikos is a super-luxury wall-texture brand, described in January 2026 as a recent addition. It is sold to architects as a niche, high-margin way into specifications. It was expected to bring about ₹10 crore in FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as a recent addition in January 2026",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "FY26 (expected, stated November 2025)",
+     "share_of_sales_pct": 2.0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹10 crore was an expectation, not a reported figure. The share is ₹10 crore divided by ₹492.48 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹10 crore against ₹537 crore of trailing sales is under 2%, and no growth target is given.",
+    "earnings_effect": "Described as a 'very high gross margin product'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, with the oil cost, this year, we are, expecting a business of 10 crore out of the total company revenue"
+     },
+     {
+      "doc": "T2",
+      "quote": "It is a very high gross margin product and a niche product, and these are the products which give us very fast entry at the architects."
+     }
+    ],
+    "watch": "It is a niche product with no disclosed actual revenue."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Sirca S.p.A., Italy",
+    "what": "Irrevocable extension of the agreement for distribution, manufacturing and use of the Sirca brand in India until 2041. The parent receives a royalty of 0.75% of total reported revenue, including Wembley.",
+    "opens": "Long-term security of the core Sirca brand and continued transfer of technical know-how for acrylic, UV and polyester products.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Sirca Paints has extended its agreement with Sirca S.P.A Italy for the distribution, manufacturing, and use of the brand Sirca in India until 2041."
+   },
+   {
+    "date": "2025-12",
+    "kind": "technology_tie_up",
+    "with": "Sirca S.p.A., Italy",
+    "what": "Know-how transfer to manufacture in India the remaining acrylic and other products that were previously imported.",
+    "opens": "Local production of about 95% of former imports, with higher gross margin, lower inventory and less import exposure.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "in December 2025, we signed the agreement and started the know-how transfer of the balanced acrylic and, you know, other products"
+   },
+   {
+    "date": "2025-12",
+    "kind": "partnership",
+    "with": "Sirca S.p.A., Italy",
+    "what": "Agreement for Sirca India to export polyurethane products under the Wembley Valentino brand, made with Sirca Italy's help, instead of contract manufacturing for Sirca Italy.",
+    "opens": "Export markets such as the Middle East for economy PU coatings.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "December 2025, we signed an agreement to also export the polyurethane products in Wembley Valentino brand"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Crude-linked raw material costs rose sharply in July-September 2026, cutting EBITDA margin to 18.20%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Brent crude rose from about $70 a barrel in early July to nearly $97 by end-September"
+   },
+   {
+    "condition": "Industry-wide price increases are being accepted. Sirca took two increases of about 5% each in April and May 2026 and further calibrated increases later. This followed an industry price correction and channel discounting in Q1 FY27.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Price increases are being accepted across the industry, allowing companies to recover input-cost inflation while sustaining demand."
+   },
+   {
+    "condition": "Shortage of NC cotton from the single global supplier, partly diverted to defence, which hit Wembley's nitrocellulose products.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "so we almost lost orders of 4 to 5 crores in March from Wembley."
+   },
+   {
+    "condition": "BIS quality standards for furniture are pushing local, organised furniture manufacturing, which uses wood coatings.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Indian furniture industry in India is almost ready to, you know, scale to next level after the BIS implementation, which happened a couple of months ago."
+   },
+   {
+    "condition": "Furniture finishing is shifting from melamine to polyurethane, while PU itself is becoming a commodity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the demand for the polyurethane and the product shift from a certain product category to polyurethane technology is happening very fast in the market"
+   }
+  ],
+  "summary": "Most of what is new at Sirca extends its premium wood-coatings business rather than opening something wholly different. The Wembley acquisition and its new Valentino mass-PU sub-brand moved the company into mass-market coatings: Wembley made about ₹74 crore (15% of FY26 sales) and was flat in its first year, with a 40% growth target for FY27. A new consolidated plant gives capacity for ₹250-300 crore of Wembley/Welcome/PU turnover. The December 2025 know-how deal with Sirca Italy lets it make in India about 95% of the products it used to import (about ₹124 crore, or 25% of FY26 sales), including fast-growing acrylic coatings worth about ₹120 crore. This should lift gross margin, but management plans to reinvest the gain in pricing and marketing and keep EBITDA at 19-21%. Mass-market Wembley carries 10-15% lower gross margins. Exports under Wembley Valentino (guided to 3-4% of sales), UV coatings and Oikos textures are still small or pre-revenue. Execution is lagging guidance: the November 2025 call guided 35-40% growth, May 2026 cut this to 25-30% with ₹1,000 crore by FY29, and H1 FY27 delivered 18.3% revenue growth. Q2 FY27 EBITDA margin was 18.20%, below the band, after crude-driven input cost inflation.",
+  "nothing_new_because": null
+ }
+}

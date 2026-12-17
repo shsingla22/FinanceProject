@@ -1,0 +1,597 @@
+{
+ "symbol": "JGCHEM",
+ "stamp": "670c91faa9f688c4d42fd98e6f4ba12a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:41:02",
+ "usage": {
+  "input": 118634,
+  "output": 13918,
+  "seconds": 108
+ },
+ "cost_usd": 0.752896,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1211.0,
+   "sales_prev_ttm_cr": 871.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 361.0,
+   "sales_growth_latest_quarter": 0.6409090909090909,
+   "opm_pct": 11.0,
+   "industry": "Commodity Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1103
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850256",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106740937",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633639",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540931",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106452065",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842788",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733052",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444933",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — J.G.Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445423",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — J.G.Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535462",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — J.G.Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623401",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — REAPPOINTMENT OF AUDITORS",
+    "doc_id": "106623439",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — J.G.Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733020",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Intimation of material event under Regulation 30(3) & 30(9) of SEBI (LODR) Regulations, 2015 - General'.",
+    "doc_id": "106748380",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Share Reconciliation Report for the quarter ended 30th September, 2026'.",
+    "doc_id": "106818331",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — J.G.Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842532",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Appointment of Independent Directors\".",
+    "doc_id": "106842818",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Announcement under regulation 30 of SEBI LODR Regulations'.",
+    "doc_id": "106862800",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "J.G. Chemicals is India's largest maker of zinc oxide, which it produces mainly from recycled zinc dross and scrap. It has about 70,000 MTPA of zinc chemicals capacity in West Bengal and at Naidupeta in Andhra Pradesh, and a stated ~31% share of the Indian market. Tyre and rubber makers are the main customers: they took about 85% of FY26 revenue (the presentation also says ~84%), against about 90% in FY24. The rest of FY26 revenue came from pharma and chemicals (~8%), agriculture (~4%, mostly zinc sulphate) and others such as ceramics (~3%). Non-rubber applications rose to over 18% of sales in H1 FY27, and exports are 10–15% of sales.",
+  "new": [
+   {
+    "name": "Dahej (Gujarat) greenfield zinc chemicals plant",
+    "kind": "capacity",
+    "what": "This is a 40,000+ MTPA zinc chemicals facility costing ₹100 crore, its first plant in Western India. Phase 1 is about 15,000 MTPA of zinc oxide. Management said in November 2026 that Phase 1 was nearly complete, with trial runs due in December 2026, and Phase 2 is to start around mid to late calendar 2028. The plant puts the company close to the ceramics cluster, specialty chemical and pharma customers, and two large tyre plants it does not supply today.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval in August 2025; land acquired May 2025; trial runs scheduled for December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "Revenue potential of ₹900 crore across both phases, to be reached around FY29–FY30. Phase 1 revenue potential is ₹300–400 crore at an 11–12% EBITDA margin. FY28 utilisation is guided at 60–65%.",
+     "market": null
+    },
+    "numbers_note": "The timing and the FY28 utilisation guidance have both moved. Commissioning was first guided for H1 FY27, then Q3 FY27/November, and is now trial runs in December 2026. FY28 utilisation was 65–70% in May 2026, 50–60% in August 2026 and 60–65% in November 2026. Phase 1 capex was put at ₹45–50 crore in February 2026.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management targets ₹900 crore of revenue from Dahej by FY29–FY30, which equals about 74% of the last four quarters' sales of ₹1,211 crore. Phase 1 alone, at ₹300–400 crore, equals 25–33% of that sales figure.",
+    "earnings_effect": "Phase 1 is guided at an 11–12% EBITDA margin, about in line with the current 10.7–11%. Management says plants break even above 60–65% utilisation and expects small start-up costs in FY27. It argues the plant's specialty grades will help lift the blended margin towards its 14–15% target.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Phase 1, comprising approximately 15,000 metric tons per annum of zinc oxide capacity within the planned 40,000-plus metric tons facility, is nearing completion now with trial runs scheduled for next month."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think the INR900 crores that you're talking about should be closer to FY29 to FY '30, that's the period in which we should be able to achieve this number."
+     },
+     {
+      "doc": "T2",
+      "quote": "Phase 1, as I just mentioned in the previous question, would be in the range of 15,000 to 17,000 tons per annum, and the revenue potential would be in the range of INR300 crores to INR400 crores, and the EBITDA margins that we expect to generate from that project would be in the 11% to 12% range."
+     }
+    ],
+    "watch": "The commissioning date has already slipped twice, and the ramp-up depends on winning new ceramics and specialty customers and new tyre plants in Gujarat."
+   },
+   {
+    "name": "Non-rubber end markets (pharma, specialty chemicals, agriculture, ceramics)",
+    "kind": "customer_class",
+    "what": "The company is shifting its sales mix away from tyres towards pharma, cosmetics, specialty chemicals, agriculture and ceramics. Its WHO GMP and pharmacopoeia-licensed Naidupeta plant supports the pharma and cosmetics business, and Dahej will serve the western India markets. The non-rubber share has risen from about 10% in FY24 to over 18% in H1 FY27, and management targets close to 30% within two to three years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing; the non-rubber share was about 10% in FY24",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 18,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to 30% of sales in the next 2 to 3 years",
+     "market": null
+    },
+    "numbers_note": "18% is 'over 18%' of sales in H1 FY27 as stated by management.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management targets a non-rubber share 'close to 30%' of total sales within 2–3 years, up from over 18% in H1 FY27.",
+    "earnings_effect": "Pharma, specialty chemical, cosmetic and electronic grades carry higher margins. Management names this shift as a main driver of its target to lift consolidated EBITDA margin to 14–15% within about three years. Ceramics grades earn about the same margin as tyre grades.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Non-rubber applications today account for over 18% of our sales in the first half of 2027, supported by expansion across ceramic, specialty chemicals, agriculture and pharmaceutical verticals."
+     },
+     {
+      "doc": "T1",
+      "quote": "So I think in the next 2 to 3 years, we should be at a level close to 30% and on the margin front, this will definitely act as a contributor in pushing up the EBITDA margins to the 14% to 15% range that we have targeted."
+     }
+    ],
+    "watch": "Most of the step-up depends on Dahej starting on time. Management said the non-rubber share barely moved in FY26 without it."
+   },
+   {
+    "name": "Entry into the ceramics market",
+    "kind": "customer_class",
+    "what": "Ceramics is India's second-largest zinc oxide-consuming industry, but the company's share there is under 1% because it has no plant near the Morbi cluster in Gujarat. It has been seeding ceramic customers with small trial supplies, and approval cycles are only 1–3 months. Dahej is meant to win a 10–15% share of the ceramic market. In May 2026 management expected 30–35% of Dahej sales to come from ceramics.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Market seeding began roughly a year before August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "capturing maybe 10% to 15% only of the ceramic market",
+     "market": null
+    },
+    "numbers_note": "The share target was 15–20% in the November 2025 call and is now 10–15%. The expected Dahej mix has also shifted: the May 2026 call said 30–35% ceramics, while the August 2026 call said tyres would be about 60% of Dahej and others 40%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "If 30–35% of Dahej Phase 1's ₹300–400 crore revenue potential comes from ceramics, that is roughly ₹90–140 crore. This equals about 7–12% of today's ₹1,211 crore sales and would be a smaller share of a larger future total.",
+    "earnings_effect": "Ceramics carries roughly the same margin as the tyre business, so it adds volume rather than margin.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So, as we mentioned in the past, our share of business in the ceramic market is very, very low, less than 1% today because of lack of presence in the region."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking at capturing maybe 10% to 15% only of the ceramic market."
+     },
+     {
+      "doc": "T1",
+      "quote": "The ceramic business does not really lead to a very high EBITDA margin than what is being enjoyed currently."
+     }
+    ],
+    "watch": "The ceramic industry was hit by gas shortages linked to the West Asia crisis, and an analyst said the sector 'is not looking good'."
+   },
+   {
+    "name": "JG TUR recycled (devulcanised) tyre rubber",
+    "kind": "business_line",
+    "what": "This is a new business that converts end-of-life tyres into rubber material that tyre makers can reuse, developed jointly with key tyre customers. Pilot trials with those customers have been successful and deeper trials are under way. The land for the business is in place, but capex, capacity and timelines have not been disclosed. Management says it could raise recycled-rubber use in tyres to about 15%, against 3–4% for conventional reclaim rubber.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Pilot line set up for trials from Q4 FY26; pilot trials reported successful by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "hope that in the next 12 months (from August 2026) to commercially start this project",
+     "market": "Management says tyre makers use roughly 3–4% reclaim rubber, and it targets usage of close to 15% for its recycled rubber."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex, capacity or revenue figure has been given; management says it will share these at an appropriate time.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This represents our entry into the recycled rubber segment where we intend to convert the end-of-life tires into usable rubber material for the tire and rubber industry."
+     },
+     {
+      "doc": "T1",
+      "quote": "The proposed investment capacity and commercial implementation time line will be shared at an appropriate time."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we hope that in the next 12 months, we should be able to commercially start this project,"
+     }
+    ],
+    "watch": "No commercial plant, investment figure or customer approval at scale has been announced yet."
+   },
+   {
+    "name": "Specialized zinc derivatives at Dahej",
+    "kind": "product",
+    "what": "The company is developing higher-grade zinc-based chemicals for electroplating, catalysts, electronics and oil and gas, to be made at the Dahej plant. The November 2026 presentation says operations will start in 12–15 months.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mentioned in the 2026 presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Operations to commence in 12–15 months",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or capacity figure has been stated for these products.",
+    "earnings_effect": "Management presents these as higher-margin grades that support its margin-expansion target.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "These are certain specialized and higher grades of zinc oxide, which we will develop in our plant in Dahej to cater to these industries."
+     },
+     {
+      "doc": "P1",
+      "quote": "Operations to commence in 12–15 months"
+     }
+    ],
+    "watch": "These are still at the development stage, with nothing disclosed on customers or volumes."
+   },
+   {
+    "name": "Battery-grade zinc oxide for zinc batteries",
+    "kind": "product",
+    "what": "The company says it is the only Indian producer approved under an international zinc battery initiative and has qualified with several customers. Those customers are still scaling up their own operations, so volumes are expected over the next 2–3 years. Sales for traditional batteries and electronics are already happening.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect volumes to come from customers in the next 2 to 3 years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given, and management calls it a low-volume, high-margin business.",
+    "earnings_effect": "Described as high-margin but not volume-centric.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are the only Indian producer to be benchmarked and approved there."
+     },
+     {
+      "doc": "T1",
+      "quote": "So this business is not a very volume-centric business, but it's a high-margin business."
+     }
+    ],
+    "watch": "Demand depends on zinc batteries catching on, which the customers themselves are still working on."
+   },
+   {
+    "name": "LabPure, JG-ZRA and a patented rubber curing activator",
+    "kind": "product",
+    "what": "These are new specialty products from the R&D effort. LabPure is an analytical-grade zinc oxide sold on e-commerce platforms. JG-ZRA is a zinc oxide rubber activator for non-tyre rubber customers. A patent has been applied for on a rubber curing activator developed with IIT Kharagpur. A new R&D centre at Naidupeta was inaugurated in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or market figures are given; management calls these niche products that will take time to ramp up.",
+    "earnings_effect": "Described as slightly margin-accretive.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "These products are slightly higher margin accretive because there are not many people making this"
+     },
+     {
+      "doc": "T2",
+      "quote": "again, they are niche products, they will take time to ramp up"
+     }
+    ],
+    "watch": "These are niche products with no stated sales, so their effect on the total is likely to be small for years."
+   },
+   {
+    "name": "Specialized zinc sulphate grades for exports and new segments",
+    "kind": "product",
+    "what": "The 10,080 MTPA zinc sulphate plant at Naidupeta runs at about 50% utilisation and supplies mainly farmers in South India. The company has worked out new higher and specialized grades for export customers and new segments, due over the next 2–3 months. It also plans zinc sulphate in Western India, using a by-product of Dahej as raw material.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "share of revenue to range in the 5% to 7% mark",
+     "market": "Indian zinc sulphate market of more than 200,000 MTPA, with 30–35% of demand in South India (presentation)"
+    },
+    "numbers_note": "The presentation gives the current share as under 3% of revenue. The August 2026 call put it at under 5–6%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management guides zinc sulphate to 5–7% of revenue, up from under 3% today.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we expect this to ramp up because we are also getting into manufacturing certain higher and specialized grades of zinc sulphate to cater to certain export customers and cater to certain new segments."
+     },
+     {
+      "doc": "T1",
+      "quote": "But as far as -- in terms of the share of revenue, I think it should range in the 5% to 7% mark because the core business of zinc oxide is also growing quite well."
+     }
+    ],
+    "watch": "Zinc sulphate sales were flat in FY26 because farmers deferred purchases as prices rose."
+   },
+   {
+    "name": "Dubai sourcing and trading subsidiary",
+    "kind": "geography",
+    "what": "BDJ Materials and Metals Trading FZCO was incorporated in Dubai on 16 November 2026 as a step-down wholly owned subsidiary. It is meant to diversify zinc raw-material sourcing and to distribute finished zinc oxide globally.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "16 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Management says the aim is volume rather than margin, and it expects exports to stay around 15% of sales.",
+    "earnings_effect": "Management says it is not projecting any great margin benefit or cost reduction.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So this entity would also help in distribution of products globally to our customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "The idea is to increase the volume, both in sourcing and in selling."
+     }
+    ],
+    "watch": "The entity is newly formed and has no stated targets."
+   },
+   {
+    "name": "Naidupeta brownfield expansion and new 16.74-acre land",
+    "kind": "capacity",
+    "what": "A debottlenecking at Naidupeta adds about 5,000 MTPA of zinc oxide capacity for under ₹5 crore. It has slipped from Q3 to commissioning around mid-January 2027 (Q4 FY27). Together with Dahej Phase 1, it lifts zinc oxide capacity to about 79,900 MTPA. The subsidiary BDJ Oxides also bought 16.74 acres at Naidupeta for ₹18.41 crore for future expansion.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Brownfield work under way through FY26; land acquired August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 23.41,
+     "target": "commission within January 2027",
+     "market": null
+    },
+    "numbers_note": "The capex figure adds the ₹18.41 crore land cost (F007) and the stated 'under ₹5 crore' brownfield capex (T4), so it is an upper bound.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is stated for the extra 5,000 tonnes.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At Naidupeta, our brownfield expansion remains on track for commissioning in the Q4 of '27."
+     },
+     {
+      "doc": "F007",
+      "quote": "The total consideration for the acquisition is Rs. 18.41 Crores, in addition to applicable registration charges and other charges/levies"
+     }
+    ],
+    "watch": "This adds more of the existing product rather than anything new, and the date has already slipped one quarter."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "IIT Kharagpur",
+    "what": "Joint development of a rubber curing activator, on which the company is at advanced stages of securing a patent",
+    "opens": "A proprietary specialty rubber-chemical product beyond plain zinc oxide",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Advanced stages of securing a patent for a rubber curing activator jointly developed with IIT Kharagpur, offering improved processability, superior cure characteristics, and easy handling through a ready-to-use physical blend."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong auto demand and about ₹25,000 crore of announced tyre-industry capex",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Despite all the West Asia disruptions, Indian tire majors are progressing with their approximately INR25,000 crores announced capex to meet growing OEM and replacement demand and also export demand."
+   },
+   {
+    "condition": "Zinc oxide buyers are consolidating towards large organised suppliers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We also believe that the zinc oxide industry in India is currently undergoing a gradual shift from the fragmented regional suppliers towards the smaller number of organized players capable of delivering consistent quality, customized grades and reliable large-scale supply chain."
+   },
+   {
+    "condition": "Tyre makers are demanding more recycled content, which favours a supplier making zinc oxide from 100% scrap",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And in fact, some of our customers have made it mandatory that they want more recycled products in their tires."
+   },
+   {
+    "condition": "The West Asia conflict has lengthened raw-material lead times and raised freight and energy costs, squeezing margins in some quarters",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "For example, right now with the West Asia conflict, etcetera, lead times have increased."
+   },
+   {
+    "condition": "Gas shortages hit the Gujarat ceramic industry, the main new market for Dahej",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Obviously, because of the West Asia crisis, gas issues, etcetera, the ceramic industry was impacted."
+   }
+  ],
+  "summary": "The biggest new thing is the ₹100 crore Dahej plant in Gujarat, the company's first in Western India. Phase 1 (about 15,000 MTPA) is due for trial runs in December 2026. Management sees ₹300–400 crore of revenue from Phase 1 and ₹900 crore from both phases by FY29–FY30, the latter equal to about three-quarters of the last four quarters' ₹1,211 crore sales. Dahej is meant to accelerate the shift to non-rubber customers, which already make up over 18% of sales against about 10% in FY24, with a target of about 30% in 2–3 years. That shift includes a near-new entry into ceramics, where the company holds under 1% and aims for 10–15%. Management expects higher-margin pharma, specialty and battery grades to lift consolidated EBITDA margin from about 11% towards 14–15% within three years. Ceramics and Phase 1 itself are guided at only about 11–12% margin. The one business genuinely new to the company, JG TUR recycled tyre rubber, has passed pilot trials but has no disclosed capex, capacity or revenue. Several items remain unproven: Dahej's timing has slipped twice, its FY28 utilisation guidance has changed with each call, and the H1 FY27 operating cash flow was negative as inventory built up.",
+  "nothing_new_because": null
+ }
+}

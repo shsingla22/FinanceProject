@@ -1,0 +1,881 @@
+{
+ "symbol": "SUNDARMFIN",
+ "stamp": "e573dcd9e17734414ed71e54f5b003fd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:42:54",
+ "usage": {
+  "input": 114620,
+  "output": 7362,
+  "seconds": 61
+ },
+ "cost_usd": 0.60572,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10456.0,
+   "sales_prev_ttm_cr": 9184.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2738.0,
+   "sales_growth_latest_quarter": 0.14752724224643754,
+   "opm_pct": 29.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 201
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Unaudited Financial Results for the quarter and half year ended 30th September 2025'.",
+    "doc_id": "106464303",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Sundaram Finance Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106515823",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Re-appointment of Whole-time Directors of the company w.e.f. April 1, 2026.",
+    "doc_id": "106515832",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — the approval granted by the Board of Directors to revise the limit for raising funds, during the financial year 2025-26, by issuance of Non-Convertible Debentures on private placement basis.",
+    "doc_id": "106515838",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 2, 2026, titled \"Press Release related to unaudited financial results for the quarter and nine months ended 31.12.2025\"\"",
+    "doc_id": "106515843",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106516170",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — the approval granted by the Board of Directors to raise funds during FY 2026-27 by issuance of Non-Convertible Debentures on a Private Placement Basis.",
+    "doc_id": "106570906",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Appointment — Appointment of Mr V. Muralidharan as Sr. General Manager & Head - Strategy and Planning w.e.f. March 05, 2026, in the Senior Management Category.",
+    "doc_id": "106570912",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — ''Exercise of 80 options\".",
+    "doc_id": "106572103",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — ''Exercise of 500 options\".",
+    "doc_id": "106578676",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Sundaram Finance Limited has informed the Exchange regarding ''Amalgamation of Capitalgate Investment Advisors Private Limited with Sundaram Alternate Assets Limited\".'.",
+    "doc_id": "106593104",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — ''interaction of the KMP with journalists at a press meet to be hosted on 25th May 2026 after announcement of the Audited financial results for the financial year ended 31st March 2026\".",
+    "doc_id": "106630132",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Sundaram Finance Limited has submitted to the Exchange, the audited financial results for the year ended March 31, 2026.",
+    "doc_id": "106638881",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — the proposal to raise additional Tier 2 capital by issuance of subordinated Non-Convertible Debentures on private placement basis.",
+    "doc_id": "106638890",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press Release relating to the Audited Financial Results for the year ended 31st March 2026\".",
+    "doc_id": "106638898",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'press meet with Journalists after announcement of the Audited Financial Results'.",
+    "doc_id": "106639450",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106639557",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — ''Exercise of 550 options\".",
+    "doc_id": "106646803",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — '' Exercise of 1080 options\".",
+    "doc_id": "106647263",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — '' Exercise of 9,337 options.\"",
+    "doc_id": "106651596",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — '' Exercise of 650 options\".",
+    "doc_id": "106652702",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — '' Exercise of 1,388 options.\"",
+    "doc_id": "106653896",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — \"Exercise of 528 options.\"",
+    "doc_id": "106655159",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — '' Exercise of 129 options\".",
+    "doc_id": "106656292",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — '' Exercise of 534 options\".",
+    "doc_id": "106657772",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — '' Exercise of 71 options\".",
+    "doc_id": "106658949",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — '' Exercise of 213 options.\"",
+    "doc_id": "106660094",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — ''Exercise of 167 options\".",
+    "doc_id": "106661202",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — ''Exercise of 223 options\".",
+    "doc_id": "106662304",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — ''Exercise of 105 options\".",
+    "doc_id": "106663655",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — ''Exercise of 124 options.\"",
+    "doc_id": "106665877",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — ''Exercise of 295 options.\"'.",
+    "doc_id": "106667076",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — ''Exercise of 40 options.\"'.'.",
+    "doc_id": "106668341",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — ''Exercise of 615 options\".",
+    "doc_id": "106669994",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — ''Exercise of 192 options\".",
+    "doc_id": "106671373",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — ''Exercise of 1,301 options\".",
+    "doc_id": "106682073",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — ''Exercise of 20 options\".",
+    "doc_id": "106683683",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — ''Exercise of 40 options\".'.",
+    "doc_id": "106686033",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — '' Exercise of 128 Options\".",
+    "doc_id": "106693910",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — '' Exercise of 40 options.\"",
+    "doc_id": "106697511",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — ''Exercise of 60 options\".'.",
+    "doc_id": "106716007",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Sundaram Finance Limited has submitted to the Exchange, the unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721827",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — re-appointment of Mr P. N. Srikant as Chief Compliance Officer of the company for a further period of five years w.e.f. August 11, 2026",
+    "doc_id": "106721838",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release related to unaudited financial results for the quarter ended 30.06.2026.\".",
+    "doc_id": "106721841",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106722370",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — ''Exercise of 111 options\".",
+    "doc_id": "106726888",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — ''Exercise of 40 options\".'.",
+    "doc_id": "106729150",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — ''Exercise of 215 options\".'.",
+    "doc_id": "106731622",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — ''Exercise of 40 options\".'.",
+    "doc_id": "106737012",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — ''Exercise of 275 options\".",
+    "doc_id": "106739631",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — ''Exercise of 132 options\".",
+    "doc_id": "106742235",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — ''Exercise of 20 Options\".'.",
+    "doc_id": "106744836",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — ''Exercise of 170 Options\".",
+    "doc_id": "106747252",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — ''Exercise of 65 options\".'.",
+    "doc_id": "106748680",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — ''Exercise of 871 options\".'.",
+    "doc_id": "106749803",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — ''Exercise of 20 options\".'.",
+    "doc_id": "106751180",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — ''Exercise of 20 options\".'.",
+    "doc_id": "106754425",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — ''Exercise of 108 options\".",
+    "doc_id": "106756215",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — '' Exercise of 20 options\".",
+    "doc_id": "106760660",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — ''Exercise of 60 options\".'.",
+    "doc_id": "106762593",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — ''Exercise of 65 options\".'.",
+    "doc_id": "106766442",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — ''Exercise of 18 options\".",
+    "doc_id": "106768571",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Sundaram Finance Limited has informed the Exchange regarding ''Exercise of 30 options\".'.",
+    "doc_id": "106774875",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — '' Exercise of 113 options\".",
+    "doc_id": "106777938",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — ''Exercise of 20 Options\".'.",
+    "doc_id": "106779221",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — ''Exercise of 40 options\".'.",
+    "doc_id": "106780841",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Sundaram Finance Limited has informed the Exchange regarding ''Exercise of 60 options\"'.",
+    "doc_id": "106784589",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — '' Exercise of 20 options\".'.",
+    "doc_id": "106787908",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — ''Exercise of 40 options\".'.",
+    "doc_id": "106789607",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — ''Exercise of 167 options\".'.",
+    "doc_id": "106794470",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — ''Exercise of 204 options\".",
+    "doc_id": "106798247",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — ''Exercise of 50 options\".",
+    "doc_id": "106800495",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — ''Exercise of 108 options\".'.",
+    "doc_id": "106803122",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — ''Exercise of 20 options\".",
+    "doc_id": "106805175",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — ''Exercise of 121 options\".'.",
+    "doc_id": "106810045",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — ''Exercise of 43 options\".",
+    "doc_id": "106811621",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — ''Exercise of 56 options\".'.",
+    "doc_id": "106825194",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — ''Exercise of 93 options\".'.",
+    "doc_id": "106834897",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Sundaram Finance Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106844094",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Acquisition — the approval granted for acquisition of 100% stake in Sundaram Alternate Assets Limited from Sundaram Asset Management Company Limited",
+    "doc_id": "106844101",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation — the resignation of Mr. S. Viji, Chairman and Non-Executive Director of the Company",
+    "doc_id": "106844110",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — the Appointment of Mr. R. Venkatraman, Independent Director as the Chairman of the Company",
+    "doc_id": "106844119",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Unaudited Standalone and Consolidated Financial Results for the Quarter and Half Year Ended 30th September 2026\".",
+    "doc_id": "106844155",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — the appointment of Mr. Sriram Viji as an Additional Director on the Board, to function as Non-Executive Non-Independent Director.",
+    "doc_id": "106844387",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — ''Investor Presentation\"",
+    "doc_id": "106844698",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — ''Exercise of 379 options\".'.",
+    "doc_id": "106857209",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — ''Exercise of 97 options\".'",
+    "doc_id": "106859323",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — ''Exercise of 30 options\".'.",
+    "doc_id": "106862474",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — ''Exercise of 153 options\".'.",
+    "doc_id": "106864070",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — '' Exercise of 20 options.\"",
+    "doc_id": "106866511",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — '' Exercise of 80 options\".",
+    "doc_id": "106870695",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sundaram Finance is a Chennai-based non-bank lender. Its core business is financing commercial vehicles, cars, construction equipment and tractors, plus working-capital, leasing and SME loans, for small road-transport operators, farmers and MSME owners. Interest income on hypothecation loans and hire purchase made up 96.19% of standalone turnover, which was ₹7,683 crore in FY26. Standalone assets under management were ₹65,992 crore at September 2026. The consolidated figures add three businesses: Sundaram Home Finance (gross income ₹1,868 crore in FY26), Sundaram Asset Management (consolidated gross income ₹581 crore), and a 50% joint venture in Royal Sundaram General Insurance (gross written premium ₹4,638 crore).",
+  "new": [
+   {
+    "name": "Financing of clean-fuel vehicles (EV, CNG, LNG)",
+    "kind": "product",
+    "what": "The company says it is committed to financing clean-fuel vehicles, especially commercial vehicles. Nearly ₹2,500 crore of its FY26 disbursements went to EV, CNG and LNG vehicles. Its management discussion notes that electric light and small commercial vehicles are gaining acceptance among fleet operators. This is the existing vehicle-finance business applied to a new kind of powertrain, not a separate business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated in the documents; the FY2026 disbursement figure is the first number given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The Company is committed to financing clean fuel vehicles and will endeavour to remain ahead of the curve on this front, especially in the commercial vehicle space.",
+     "market": null
+    },
+    "numbers_note": "The ₹2,500 crore is a disbursement figure, not revenue. It is about 7.7% of total FY26 disbursements of ₹32,321 crore (my calculation from figures in R1). The documents give no separate interest income for this book.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Clean-fuel loans were about 7.7% of FY26 disbursements (₹2,500 crore of ₹32,321 crore). Standalone revenue of ₹7,683 crore is roughly three-quarters of the ₹10,456 crore trailing consolidated sales, so a book of similar weight would give roughly 5–6% of total sales. That sits at the low edge of this band, and there is no stated growth target to push it higher.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Nearly `2500 cr. of disbursements in FY2026 were towards financing clean fuel vehicles (EV, CNG, LNG, etc.)."
+     },
+     {
+      "doc": "R1",
+      "quote": "3. Sustainability: The Company is committed to financing clean fuel vehicles and will endeavour to remain ahead of the curve on this front, especially in the commercial vehicle space."
+     }
+    ],
+    "watch": "The documents disclose neither the yields nor the credit quality of this book, and residual values of EV commercial vehicles are untested."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-04",
+    "kind": "acquisition",
+    "with": "Sundaram Asset Management Company Limited (own subsidiary)",
+    "what": "Board approval to buy 100% of Sundaram Alternate Assets Limited from its asset-management subsidiary, so that SAAL becomes a direct wholly-owned subsidiary.",
+    "opens": "Nothing new to the group. It is an internal restructuring of an existing alternate-assets business, and it is subject to regulatory approvals.",
+    "value_cr": null,
+    "doc": "F080",
+    "quote": "We wish to inform you that the Board of Directors of the Company has, at its meeting held today, accorded its approval for the proposed acquisition of 100% stake in Sundaram Alternate Assets limited (SAAL), a wholly-owned subsidiary of Sundaram Asset Management Company Limited (SAMCL), which in turn is a wholly-owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-04-17",
+    "kind": "acquisition",
+    "with": "Capitalgate Investment Advisors Private Limited (group step-down subsidiary)",
+    "what": "Capitalgate merged into Sundaram Alternate Assets Limited.",
+    "opens": "An internal simplification only; it adds no new market.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "The Appointed Date and Effective Date of the merger are 1st January 2026 and 17th April 2026 respectively."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST 2.0 rate cuts from September 2025 lifted consumption and vehicle demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F005",
+    "quote": "While private sector capital expenditure continued to remain muted, consumption activity picked up across sectors, aided by the GST rate reduction and the sentimental festival season demand."
+   },
+   {
+    "condition": "The economic environment kept improving after the GST 2.0 reforms through Q4FY26.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F015",
+    "quote": "Q4FY26 witnessed continued improvement in the economic environment following the GST 2.0 reforms effected in September 2025."
+   },
+   {
+    "condition": "Domestic economic momentum stayed strong in Q2FY27, when disbursements grew 28%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F083",
+    "quote": "Domestic economic momentum remained strong in Q2FY27 despite an increasingly challenging global environment."
+   },
+   {
+    "condition": "The West Asia conflict and crude-oil volatility raise inflation and funding risks.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F083",
+    "quote": "Renewed tensions in West Asia, crude oil price volatility and tighter global financial conditions increased inflationary and external-sector risks."
+   },
+   {
+    "condition": "Higher energy and commodity prices, supply-chain disruption and monsoon uncertainty weigh on transport and rural borrowers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F044",
+    "quote": "Q1FY27 opened with stronger demand than Q1FY26, despite a more complex macro backdrop marked by West Asia tensions, higher energy and commodity prices, supply-chain disruption and monsoon uncertainty."
+   }
+  ],
+  "summary": "Sundaram Finance remains a long-established vehicle and SME lender, and little in these documents is genuinely new. The only new strand of business is financing clean-fuel vehicles (EV, CNG and LNG), which took nearly ₹2,500 crore, about 7.7% of FY26 disbursements. If that weight carries into the loan book, it could reach roughly 5–6% of consolidated sales, but it is the same lending business on a new powertrain and the documents state no separate margin or target. The other corporate actions are internal group restructurings: buying Sundaram Alternate Assets from the group's own asset-management subsidiary, and merging Capitalgate into Sundaram Alternate Assets. There are also internal technology steps (a cloud data platform and pilots of agentic AI), with no revenue attached. Recent growth (H1FY27 disbursements up 25%, AUM up 19%) comes from stronger vehicle demand after the GST 2.0 rate cuts, not from new businesses. West Asia, oil prices and the monsoon are the main risks the company names.",
+  "nothing_new_because": null
+ }
+}

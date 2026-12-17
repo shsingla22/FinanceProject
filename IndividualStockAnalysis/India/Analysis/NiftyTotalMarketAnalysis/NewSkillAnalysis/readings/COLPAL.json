@@ -1,0 +1,807 @@
+{
+ "symbol": "COLPAL",
+ "stamp": "2ceceabe5f4f59301967c0ba39131789",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:43:16",
+ "usage": {
+  "input": 77777,
+  "output": 13713,
+  "seconds": 111
+ },
+ "cost_usd": 0.585368,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6390.0,
+   "sales_prev_ttm_cr": 5879.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1706.0,
+   "sales_growth_latest_quarter": 0.12236842105263168,
+   "opm_pct": 28.0,
+   "industry": "Personal Care",
+   "broad_industry": "Personal Products",
+   "market_value_rank": 198
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752536",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645372",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106747045",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-22",
+    "title": "Investor presentation",
+    "doc_id": "106636451",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Outcome of Board Meeting — Board meeting held on November 26, 2025.",
+    "doc_id": "106454674",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Appointment — Appointment of Mr Priyan Pillay as Executive Vice-President - Legal (Senior Management Personnel) of the company w.e.f. January 02, 2026.",
+    "doc_id": "106454682",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Appointment — Appointment of Mr Jaikishan Shah as Company Secretary & Compliance Officer of the company w.e.f. November 26, 2025.",
+    "doc_id": "106454683",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106477968",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Colgate-Palmolive s integrated approach toHealth, Dignity and Community Well-Being\".",
+    "doc_id": "106496504",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Colgate Palmolive (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511837",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513194",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — Press Release",
+    "doc_id": "106534234",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"PRESS RELEASE\".",
+    "doc_id": "106541113",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Colgate-Palmolive partners with Haryana Government toadvance Oral Health Education for 57 Lakh School Children\".",
+    "doc_id": "106542578",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Mumbai Indians Partner with Colgate Total; PLOT Initiative Rolled Out to Maintain Peak Dental Health\".",
+    "doc_id": "106571522",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \" Colgate Makes Preventive Dental Care Accessible to Allwith FREE Dental Check-Ups \".",
+    "doc_id": "106583344",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Colgate Palmolive (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636321",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106636513",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — the date of 85th AGM of the Company",
+    "doc_id": "106636525",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — book closure",
+    "doc_id": "106636541",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Announcement of results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106636587",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — tax on dividend",
+    "doc_id": "106636916",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — newsletter",
+    "doc_id": "106637049",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — ' 'Machine Readable Outcome of Board Meeting",
+    "doc_id": "106665791",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26.",
+    "doc_id": "106686682",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Please find enclosed Media Release dated July 28, 2026.\".",
+    "doc_id": "106713953",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Financial Results",
+    "doc_id": "106714956",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Colgate Palmolive (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106714974",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Please find herewith enclosed News Release- Announcement of Results for the Quarter Ended June 30, 2026\".",
+    "doc_id": "106714978",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106717222",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747040",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"Colgate PerioGard sets a new Gold Standard: becomes India's first Gum Care regimen to earn the ISP Seal of Acceptance\".",
+    "doc_id": "106748362",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting - Change in the MD & CEO",
+    "doc_id": "106751872",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Cessation — Cessation of Ms Prabha Narasimhan as Managing Director & CEO of the company w.e.f. September 27, 2026.",
+    "doc_id": "106751874",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Appointment — Appointment of Mr Manish Anandani as Managing Director & CEO of the company w.e.f. September 28, 2026.",
+    "doc_id": "106751875",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106751957",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Colgate and Kaun Banega Crorepati Champion the Perfect Daily Sign-Off.\".",
+    "doc_id": "106777766",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 28, 2026.",
+    "doc_id": "106798215",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Resignation — Resignation of Priyan Pillay as Executive Vice-President - Legal of the company w.e.f. October 23, 2026.",
+    "doc_id": "106798279",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Appointment — Appointment of Abhijit Yadav as Executive Vice-President - Legal of the company w.e.f. October 24, 2026.",
+    "doc_id": "106798280",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106798368",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \" Colgate India sets a record for the LargestMulti-Location Oral Screening Programme reaching over 3 Lakh Students in 10 Days \".",
+    "doc_id": "106802786",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Colgate Palmolive (India) Limited has informed the Exchange that Board of Directors at its meeting held on October 22, 2026, approved Financial Results",
+    "doc_id": "106824950",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 22, 2026.",
+    "doc_id": "106824952",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 22, 2026.",
+    "doc_id": "106824953",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Announcement of Results for the Quarter Ended September 30, 2026\".",
+    "doc_id": "106825017",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Resignation — Resignation of Mr Gunjit Jain as Executive Vice President - Marketing of the company w.e.f. November 30, 2026.",
+    "doc_id": "106825019",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Appointment — Appointment of Mr Akash Parekh as Executive Vice President - Marketing of the company w.e.f. December 01, 2026.",
+    "doc_id": "106825020",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106825231",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106826384",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106826442",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Colgate Visible White Purple Evolves From Making Ads & Starts Making Drama Series Instead.\".",
+    "doc_id": "106872848",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \" Brand Ambassador Ranveer Singh and Colgate MaxFresh Bring A New Campaign To Supercharge Your Morning Energy \".",
+    "doc_id": "106877776",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Colgate-Palmolive (India) sells oral care products, mainly toothpaste and toothbrushes, under the Colgate brand. Its core toothpastes are Strong Teeth, MaxFresh and Active Salt, and its premium toothpastes are Total, Visible White and PerioGard. It also has a small personal care business under Palmolive (body wash and hand wash). It reaches 1.7 million outlets directly and 7.1 million in total, and says it is three times the size of the second toothpaste brand. FY26 net sales were ₹5,984 crore, flat on the year; the four quarters to September 2026 reached ₹6,390 crore. The documents do not give a split of sales between oral care and personal care.",
+  "new": [
+   {
+    "name": "Premium toothpaste portfolio push (Total, Visible White, PerioGard)",
+    "kind": "product",
+    "what": "Over roughly three years the company has deliberately pushed toothpastes priced above about a 130-140 price index to its base range. It is backing them with very heavy advertising, influencer campaigns, IPL and wedding activations, packs priced under ₹100 and modern-trade shelf programmes. Management says premium is growing 6x the toothpaste category and 5x its key competitor in premium, and premium's contribution to sales is up about 35% over two years. This is the company's main growth and mix lever.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Strategy in place for 'the last shade over three years' (T1); premium share of toothpaste business indexed at 2.5x its 2021 level in 2026 (P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says premium is a pillar it intends to 'double down on' and will step up advertising with an 'upward bias'; no numeric target is given.",
+     "market": "Premium is 18.6% of the toothpaste category (YTD 2026, up from 14.8% in 2023); management says this 'could be anywhere between 40 to 60%'."
+    },
+    "numbers_note": "The company declines to disclose premium's absolute share of its own sales. It gives only a +35% rise in contribution over two years and a 2.5x index versus 2021.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "E-commerce is 'early double digits' of sales and premium is 'more than 50%' of e-commerce business, so premium sold through e-commerce alone is already above about 5% of sales. Premium is also 18.6% of the category with stated headroom to 40-60%, and Colgate premium is growing 6x the category.",
+    "earnings_effect": "Premium carries 2-3x the selling price per pack, but management says premium advertising runs at 50-60% of premium turnover. Total advertising rose to about 16% of sales (Q1 ₹252 crore, up 34%), and the CFO said EBITDA percentage 'may be impacted' while gross margin stays in range.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "premium tends to have advertising ratios that are in the ballpark of 50-60% of our business being plowed back into advertising, which gives us the flywheel to allow us to generate this 6X growth that we are talking about."
+     },
+     {
+      "doc": "T1",
+      "quote": "We talked about the fact that in the toothpaste category, only 19% of toothpaste sits at the above 140 index, and that number could be anywhere between 40 to 60%."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's a 35% increase in its contribution to our business."
+     }
+    ],
+    "watch": "The growth is bought with very high advertising, so it is unproven whether premium can stay profitable once spending normalises. The strategy's architect, MD & CEO Prabha Narasimhan, left on 27 September 2026."
+   },
+   {
+    "name": "Colgate Visible White Purple (colour-correcting whitening toothpaste)",
+    "kind": "product",
+    "what": "Visible White Purple is a purple whitening toothpaste launched about two years ago, on the premise that purple cancels yellow on the colour wheel. Management calls it the single most successful innovation in Colgate India's history. It is backed by celebrity endorsers, wedding activations and a micro-drama series. The whitening segment is growing 4x the toothpaste category, and Colgate says it holds a share in whitening 'massively ahead' of its overall share.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Added 'about 18 months ago' as of May 2026 (T2); 'a shade under two years' as of August 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Whitening penetration in India is around 2%, against about 20-25% of the US market; 42% of Indian consumers want whiter teeth; the whitening segment grows 4x faster than the overall toothpaste category."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or share figure is given for the brand. It sits inside the premium portfolio sized above.",
+    "earnings_effect": "Higher selling price than core toothpaste, but it is one of the two brands that took 'the bulk of the incremental investment' on advertising. Its net profit effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We then added Visible White Purple about 18 months ago to stupendous success. This has been by far Colgate's most successful innovation in the history of Colgate."
+     },
+     {
+      "doc": "T2",
+      "quote": "In fact, we are seeing an acceleration in the rate of growth of Visible White Purple and actually the overall whitening play that we have."
+     },
+     {
+      "doc": "T1",
+      "quote": "Whitening penetration in this country remains around the 2% mark."
+     }
+    ],
+    "watch": "Competitors have launched near-copies and Sensodyne is advertising a whitening toothpaste heavily, which could cap Colgate's share as the segment grows."
+   },
+   {
+    "name": "Therapeutics via dentists: PerioGard gum-care regimen and the professional channel",
+    "kind": "business_line",
+    "what": "The company is building a therapeutics business sold through dentists, led by the PerioGard gum-care regimen (toothpaste, toothbrush and mouthwash). PerioGard is the first and only toothpaste to carry the Indian Society of Periodontology seal. The company is investing heavily in sampling and a dental field force of about 150 people to drive prescriptions. PerioGard net sales are doubling annually, and the professional channel has grown at a two-year CAGR of about 50-60%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "ISP endorsement in May 2026 (P2) and media release in August 2026 (F028); building 'a therapeutics business' was discussed in May 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'something that we intend to double down on as we make the entire therapeutics play much bigger'",
+     "market": "60% of Indians suffer from some form of gum problems; only about 3% get treated."
+    },
+    "numbers_note": "growth_pct of 100 reflects the stated 'doubling annually' for PerioGard net sales. The professional channel's two-year CAGR is stated separately as close to 50-60%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls the professional channel 'relatively small' and gives no revenue figure, so it cannot be sized against ₹6,390 crore of sales.",
+    "earnings_effect": "The company describes it as an investment phase ('massive investment in people & sampling'). Margin is not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Colgate is the #1 Brand used by Dentists in India; Periogard net sales doubling annually"
+     },
+     {
+      "doc": "T2",
+      "quote": "We grow on average over a two-year CAGR of close to 50-60%. We have feet on the street now of about a shade over 150 people, and we do intend to augment that field force."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, a really critical channel for us, relatively small, growing very rapidly, really critical, and something that we intend to double down on as we make the entire therapeutics play much bigger."
+     }
+    ],
+    "watch": "The business starts from a small base, and prescription-led sales are slow to build against an entrenched sensitivity and gum-care competitor in the dental channel."
+   },
+   {
+    "name": "Colgate Sensitive relaunch as a challenger",
+    "kind": "product",
+    "what": "Colgate relaunched its Sensitive range in 2025 with Pro Relief and 24-hour protection variants. It began commercial and demand activation, including chemist and modern-trade pricing actions, in January 2026. The company calls itself the challenger to the sensitivity market leader. It says Sensitive is growing about 10x faster than the sensitivity category, from a very small base.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Relaunched in 2025; activation 'just started in January this year' (T1, August 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Described as a finite 'problem solution' space; no size is given."
+    },
+    "numbers_note": "Growth is stated only as '~10x faster growth vs Sensitive Category', with no absolute rate.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management describes it as growing on 'a very small base' in a finite segment. It is explicitly not among the three premium priorities, and no revenue is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And as a result of this, we've just started in January this year. We actually, be it on a very small base, grow ten times faster than the sensitivity category."
+     },
+     {
+      "doc": "T1",
+      "quote": "To the last question on sensitivity, where we actually absolutely play the challenger role."
+     }
+    ],
+    "watch": "It is a challenger against a strong incumbent, with no disclosed share or sales, and it is not a top investment priority."
+   },
+   {
+    "name": "E-commerce and quick commerce channel",
+    "kind": "customer_class",
+    "what": "Online and quick-commerce sales have become a sizeable channel for the company. Management says the channel adds to growth, margin, market share and premium mix. It is also where new formats such as pumps, Harry Potter packs and sensorial variants are first discovered before moving to modern trade.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Roughly 10% of sales at FY26 (May 2026); 'early double digits' by August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Per Nielsen, e-commerce is about 6% of the toothpaste category, of which about 40% is quick commerce."
+    },
+    "numbers_note": "In May 2026 management said 'roughly about 10%'; in August 2026 it said 'early double digits'. Net sales growth in the channel is described only as 'high double-digit', with margin about 400 bps higher than the rest of the business.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The channel is already about 10% or more of sales and is growing at a high double-digit rate, well ahead of the company's roughly 9-12% total growth.",
+    "earnings_effect": "Higher margin than the rest of the business: 'Margin higher by ~400 bps' with premium at more than 50% of channel sales.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, Latika, the channel is roughly about 10% of our business now."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our contribution is actually double digit. So just to shade over I mean early double digits actually."
+     },
+     {
+      "doc": "P1",
+      "quote": "Premium share of business more than 50%"
+     }
+    ],
+    "watch": "This is a channel shift rather than a new product, and its margin edge could narrow as platforms' and rivals' spending rises."
+   },
+   {
+    "name": "Palmolive digital/D2C business run by Bombay Shaving Company",
+    "kind": "partnership",
+    "what": "After admitting Palmolive has been a disappointment, the company handed the e-commerce and D2C business of Palmolive Body Wash to Bombay Shaving Company to run end to end. Bombay Shaving Company handles consumer-facing advertising and customer relationships. Colgate keeps innovation, product quality, supply chain, modern trade and traditional trade. This gives Colgate a digital-native operating model it says it does not have itself.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "P2 (May 2026) said 'Exploring D2C partnerships'; by August 2026 the company had 'recently entered into a partnership' (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'We'll see where it goes in the next 2-3 years.'",
+     "market": null
+    },
+    "numbers_note": "Financial terms of the arrangement were asked for but not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure is given for Palmolive or for personal care as a whole. Management says it starts from 'a base that we are not happy with'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have recently entered into a partnership with Bombay Shaving Company to help make sure that the two of us can work together to build the digital presence of Palmolive Body Wash"
+     },
+     {
+      "doc": "T1",
+      "quote": "when we mean end to end, it's for e-com and D2C only."
+     },
+     {
+      "doc": "T1",
+      "quote": "I must confess that this has been an area of disappointment. We've not done a great job with Palmolive."
+     }
+    ],
+    "watch": "The partnership is described as 'very nascent' with only 'early green shoots'. It covers a small brand, and the commercial terms are undisclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-17",
+    "kind": "partnership",
+    "with": "Bombay Shaving Company",
+    "what": "Bombay Shaving Company runs Palmolive Body Wash's e-commerce and D2C business end to end, including advertising and customer relationships.",
+    "opens": "A digital-native D2C operating model for personal care that the company says it lacked.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have recently entered into a partnership with Bombay Shaving Company to help make sure that the two of us can work together to build the digital presence of Palmolive Body Wash"
+   },
+   {
+    "date": "2026-08-18",
+    "kind": "partnership",
+    "with": "Indian Society of Periodontology",
+    "what": "PerioGard became the first gum-care regimen to earn the ISP Seal of Acceptance.",
+    "opens": "Professional endorsement to drive dentist prescriptions for the therapeutics business.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "Colgate PerioGard sets a new Gold Standard: becomes India's first Gum Care regimen to earn the ISP Seal of Acceptance"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Indian Dental Association",
+    "what": "A multi-year partnership under which more than 60,000 dentists give free dental check-ups through QR codes on packs.",
+    "opens": "Dentist advocacy and consumer oral-health data for targeting.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have a robust multi-year partnership with the Indian Dental Association."
+   },
+   {
+    "date": "2026-02-23",
+    "kind": "partnership",
+    "with": "Haryana Government",
+    "what": "An oral health education programme for 57 lakh school children, taking the company's state government tie-ups to eight or more states.",
+    "opens": "Access to government schools to drive category consumption.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Colgate-Palmolive partners with Haryana Government"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Google",
+    "what": "Google AI tools deployed across the organisation, used for revenue growth management, plant digital twins and innovation.",
+    "opens": "Efficiency and faster innovation cycles.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We are partners with Google globally, and we have the entire suite of Google AI technology available to every single person in this organization"
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "partnership",
+    "with": "Mumbai Indians",
+    "what": "A sports partnership for Colgate Total.",
+    "opens": "A cultural marketing platform for the premium Total brand.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "Mumbai Indians Partner with Colgate Total; PLOT Initiative Rolled Out to Maintain Peak Dental Health"
+   },
+   {
+    "date": "2026-09-10",
+    "kind": "partnership",
+    "with": "Kaun Banega Crorepati (KBC 18)",
+    "what": "A marketing tie-up to promote night-time brushing.",
+    "opens": "Mass reach for the consumption-building campaign.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "Colgate and Kaun Banega Crorepati Champion the Perfect Daily Sign-Off"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The GST rate on most of the company's products was cut from 18% to 5%. The company passed on the full saving, but an inverted duty structure now costs about 80 bps of EBITDA margin for FY26 and 160 bps in Q4 FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, the bulk of our products, GST rates moved from 18% to 5%, we didn't pass it on netting off the IDS."
+   },
+   {
+    "condition": "Commodity and currency inflation. The company has taken low single-digit price increases and aims to keep gross margin in range.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "There are some headwinds in terms of commodities and also the currency coming through."
+   },
+   {
+    "condition": "Sales are shifting to modern trade, e-commerce and quick commerce, channels where Colgate's share, margin and premium mix are higher.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And then like every other category and every other FMCG company in this country, the business is moving towards modern trade and e-commerce, particularly quick commerce."
+   },
+   {
+    "condition": "Urban demand is recovering after a slowdown in 2025, converging with rural growth.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And if you look at the green line on the right side of the screen, you will see that the urban markets are now beginning to pick up in terms of growth, while there is a slight slowdown in rural, the two of them beginning to converge."
+   },
+   {
+    "condition": "Promotional intensity in the category remains high.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "We are not seeing any let up in promotional intensity."
+   }
+  ],
+  "summary": "Colgate India is still a mature toothpaste and toothbrush leader. What is new is a deliberate shift of mix and spending toward premium oral care, led by Visible White Purple (launched about two years ago and called its most successful innovation), Colgate Total and the PerioGard gum-care regimen sold through dentists. Smaller challenger bets include a relaunched Sensitive range and Palmolive's e-commerce/D2C business, which was handed to Bombay Shaving Company in 2026. The company does not disclose premium sales. It says premium grows 6x the category, its contribution is up 35% in two years, and premium is more than half of an e-commerce channel that is now 'early double digits' of sales. That suggests premium could reach 10-25% of the ₹6,390 crore sales base within about three years if the category's premium share keeps rising from 18.6% toward the 40-60% management cites. The earnings cost is explicit: premium absorbs advertising at 50-60% of its own turnover, total advertising has risen to about 16% of sales, and management says EBITDA margin 'may be impacted' while gross margin holds near 69-70% and GST inverted-duty costs persist. Still unproven are whether premium growth survives a pull-back in spending, how big PerioGard, Sensitive and the Palmolive D2C business really are, and whether the strategy holds after the CEO change in September 2026.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1058 @@
+{
+ "symbol": "SCHAEFFLER",
+ "stamp": "c7b21b9df84ff699fea793018776f8e0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:40:57",
+ "usage": {
+  "input": 127369,
+  "output": 16052,
+  "seconds": 122
+ },
+ "cost_usd": 0.830516,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11160.0,
+   "sales_prev_ttm_cr": 9098.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3089.0,
+   "sales_growth_latest_quarter": 0.2685831622176591,
+   "opm_pct": 17.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 178
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106843846",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106807351",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714073",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611037",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-03-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106548774",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838858",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106833673",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Report on Special Window for re-lodgement of transfer requests of physical shares'.",
+    "doc_id": "106439595",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates - Change in the email ID of RTA for Investor related communications",
+    "doc_id": "106439621",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Schaeffler India maintains strong anti-counterfeit measures\".",
+    "doc_id": "106447449",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Special Window introduced for Re-lodgement of transfer requests of physical shares'.",
+    "doc_id": "106455048",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Press Release — a press release dated December 04, 2025, titled \"Schaeffler India Honored with CII National Award for Water Management\".",
+    "doc_id": "106460687",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Report on Special Window for re-lodgement of transfer requests of Report on physical shares'.",
+    "doc_id": "106463296",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106472110",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Press Release — a press release dated December 22, 2025, titled \"Schaeffler India recognizes the winners of its flagship Social Innovator Fellowship Program \".",
+    "doc_id": "106473907",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Disclosure under Regulation 30 of LODR'.",
+    "doc_id": "106476783",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Appointment — Appointment of Mr. Maximilian Andreas Fiedler as Non- Executive Non-Independent Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106479236",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Special Window introduced for Re-lodgement of transfer requests of physical shares'.",
+    "doc_id": "106487336",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Declaration about Large Corporate '. As on December 31, 2025 (last day of Financial Year), Schaeffler India Limited ( the Company ) does not have an outstanding long term borrowing of Rs. 100 Crores or above. Therefore, the Company does not fulfill criteria for being identified as Large Corporate as per the provisions of SEBI Circular SEBI/HO/DDHS/CIR/P/2018/144 dated November 26, 2018.",
+    "doc_id": "106491162",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Intimation to the Shareholders to update KYC details including Bank details.'.",
+    "doc_id": "106494466",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Report on Special Window for re-lodgement of transfer requests of physical shares'.",
+    "doc_id": "106496235",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Schaeffler India showcases Next Generation Technologies at SIAT 2026 \".",
+    "doc_id": "106509087",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Intimation about ESG Rating'.",
+    "doc_id": "106517386",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release\".",
+    "doc_id": "106521417",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524600",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Report on Special Window for re-lodgement of transfer requests of physical shares'.",
+    "doc_id": "106531526",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Outcome of Board Meeting — Schaeffler India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106543584",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Schaeffler India Limited announces results for the fourth quarter and year ended December 31, 2025\".",
+    "doc_id": "106543611",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'details of Special Window for Transfer and Dematerialization of Physical Securities on Social Media'.",
+    "doc_id": "106548260",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Intimation of Record Date for the purpose of 63rd Annual General Meeting ( AGM ) and identifying the list of members eligible for the payment of Dividend '.",
+    "doc_id": "106550698",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates - Communication to the Shareholders",
+    "doc_id": "106567616",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Re-quirements) Regulations, 2015 - Communication to the Shareholders'.",
+    "doc_id": "106582386",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Schaeffler India Limited has submitted to the Exchange, the financial results for the quarter ended March 31, 2026.",
+    "doc_id": "106604203",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Schaeffler India Limited announces results for the first quarter ended March 31, 2026\".",
+    "doc_id": "106604225",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Updates — 'Presentation made at the 63rd Annual General Meeting'.",
+    "doc_id": "106607025",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Schaeffler India to enhance research innovation at IISC, Bengaluru\".",
+    "doc_id": "106619852",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating / Score. '.",
+    "doc_id": "106629355",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating / Score. '.",
+    "doc_id": "106629357",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Update on Social Media of Company about Special Window for Transfer and Dematerialization of Physical Securities'.",
+    "doc_id": "106677464",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Mr. Christophe Hannequin as Non- Executive Non-Independent Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106678075",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Mr Chetan Kumar Maini as Non- Executive Independent Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106678076",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026, titled \"Schaeffler India Becomes First Company to Secure BIS License for Cy-lindrical Roller Bearings Under New Indian Standard\".",
+    "doc_id": "106685910",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates - Communication to the Shareholders as part of Second Saksham Niveshak Campaign.",
+    "doc_id": "106693239",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Schaeffler India Social Innovation Fellowship 2026 27 to Empower Innovators Addressing India s Social Challenges\".",
+    "doc_id": "106698417",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Schaeffler India Limited has submitted to the Exchange, the Unaudited financial results (standalone and Consolidated) for the quarter and half year ended June 30, 2026.",
+    "doc_id": "106706909",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Schaeffler India Limited announces results for the second quarter and half year ended June 30, 2026\".",
+    "doc_id": "106706944",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Schaeffler India appoints Amit Bhalerao as Chief Operating Officer\".",
+    "doc_id": "106731617",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Update on Social Media about Special Window for Transfer and Dematerialization of Physical Securities'.",
+    "doc_id": "106757709",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 08, 2026, titled \"Schaeffler launches major aftermarket brand transformation\".",
+    "doc_id": "106774568",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Schaeffler India showcases next-generation motion technology solutions for construction equipment at bauma CONEXPO INDIA 2026\".",
+    "doc_id": "106780351",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates - Disclosure under Regulation 30 of the SEBI Listing Regulations ESG Rating",
+    "doc_id": "106789029",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106822808",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106826836",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI LODR - Information from Promoter Group",
+    "doc_id": "106830061",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Schaeffler India Limited has submitted to the Exchange, the Unaudited financial results (Standalone and Consolidated) for the quarter ended September 30, 2026.",
+    "doc_id": "106831021",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — General Updates - Appointment of the Cost Auditors",
+    "doc_id": "106831028",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Schaeffler India Limited announces results for the third quarter and nine months ended September 30, 2026\".",
+    "doc_id": "106831033",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106831182",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Update on Special Window for Transfer and Dematerialization of Physical Securities. '.",
+    "doc_id": "106842321",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106845486",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Machine readable copy of unaudited standalone financial results of Schaeffler India Limited (the Company ) for the quarter ended September 30, 2026'. Apart from this, there is no change in the financial results filed on October 27, 2026.",
+    "doc_id": "106863617",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Machine readable copy of Unaudited consolidated financial results of Schaeffler India Limited (the Holding Company ) for quarter ended September 30, 2026'. apart from this, there is no change in the Financial Results filed on October 27, 2026",
+    "doc_id": "106863618",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Submission of disclosure in Form B under the SEBI (Prohibition of Insider Trading) Regulations, 2015', in respect of the sale of shares of the Company by the promoter entity.",
+    "doc_id": "106871696",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Press Release — a press release dated December 14, 2026, titled \"Schaeffler India recognizes the winners of its flagship Social Innovator Fellowship Program\".",
+    "doc_id": "106886244",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Schaeffler India is the listed Indian arm of the German Schaeffler Group. It makes bearings, engine and transmission components, clutches and, more recently, electric drive (e-axle) systems for vehicle makers, industrial customers, the replacement market and other Schaeffler group companies abroad. It runs five plants in India. In the September 2026 quarter, standalone revenue was ₹3,005 crore, split as follows: Automotive Technologies (sales to vehicle makers, including e-mobility) 37%, Bearings & Industrial Solutions 35%, intercompany exports 17%, and Vehicle Lifetime Solutions (aftermarket) 11%. A loss-making subsidiary, KRSV (Koovers), takes consolidated quarterly revenue to ₹3,089 crore.",
+  "new": [
+   {
+    "name": "E-axle and e-mobility drive systems",
+    "kind": "business_line",
+    "what": "Schaeffler India supplies a complete electric axle (motor, gearbox and power electronics) to an Indian car maker; management referred to its use in the Harrier. It started by importing the units, then localized the end-of-line testing (Phase 1), and is now installing an assembly line for sub-components (Phase 2). Local sourcing of child parts (Phase 3) is still under supplier development. Demand came in above budget in the second half of 2026, and the company built e-mobility inventory to meet it.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "First e-axle delivered to a leading Indian OEM in CY2025. Phase 2 localization was under way by February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 300,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Phase 3 localization: source child parts locally, assemble locally and supply the customer here",
+     "market": "Management's research puts EV adoption in India at under 5% today and about 15% by 2030-31."
+    },
+    "numbers_note": "The 300% is a demand jump management gave off a very small base. The testing line can handle 300,000 pieces against demand of 85,000 pieces. No rupee revenue is disclosed for e-mobility.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for e-mobility. Management only says that within Automotive Technologies' 33% growth in Q2, conventional business grew close to 20% and the remainder came from e-mobility. Unit demand is 85,000 pieces, which cannot be converted into rupees from the documents.",
+    "earnings_effect": "Lower margin than the ICE business. The units are 100% imported until localized, and the CFO links adverse mix and developmental costs in e-mobility to lower Mobility segment margins in Q3 CY26.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Of course, the base is very small for us, so that's why you would find a 300% good jump in demand"
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, so it's a low margin compared to ICE, of course, but then unless and until you reach those volumes and localize, you have to take that risk."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is because of an unbudgeted increase in the demand for e-mobility."
+     }
+    ],
+    "watch": "The business rests largely on one customer's vehicle, runs below the margin of the existing business, and competes with Bosch's e-axle joint venture with Tata Auto Components."
+   },
+   {
+    "name": "Vitesco electronics portfolio (battery management systems, sensors, power electronics) sold through Schaeffler India",
+    "kind": "technology",
+    "what": "After the group-level merger with Vitesco, Schaeffler India acts as the customer-facing company for Vitesco products such as battery management systems (BMS), sensors and control units. Vitesco India remains a separate unlisted company. Schaeffler India has won BMS business with a couple of EV makers. Vitesco's know-how also gives it 800-volt capability, which management says could open electric buses and commercial vehicles.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Group merger with Vitesco in 2024. BMS wins reported in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is given. Management says there is no plan to merge Vitesco India into the listed company and no timeline for doing so.",
+    "earnings_effect": "Not stated. Management says group e-mobility is loss-making, as new emerging businesses are.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We have a lot of business wins in the BMS or the Battery Management System, as we call it, particularly in the Battery Electric Vehicle space with a couple of our OEMs."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, currently, if you see battery management systems, right, what we offer to the electric vehicles, so the design, manufacturing, development has come from Vitesco's side."
+     },
+     {
+      "doc": "T1",
+      "quote": "First and foremost, there is no such plan of merger of Vitesco India with Schaeffler India Limited on the cards as of now."
+     }
+    ],
+    "watch": "Vitesco India makes the products and may book much of the value outside the listed company, so the listed company's share of the economics is unclear."
+   },
+   {
+    "name": "Hybrid drive modules",
+    "kind": "product",
+    "what": "Schaeffler India has a hybrid business win in series production, supplied from its Indian plant. More hybrid projects are going through customer validation. Management says hybrid content per vehicle is higher because it supplies modules and subsystems on top of ICE parts.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Series production stated by February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management projects hybrids at about 15% of the market by 2031."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are given for hybrids.",
+    "earnings_effect": "Not stated. Higher content per vehicle is stated, but no margin is given.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "One, yes, we already have a business win on the hybrids, which we have started the series production as well as supplies from our Indian plant."
+     },
+     {
+      "doc": "T2",
+      "quote": "Hybrid, which was almost zero, is today we are projecting it will be at about 15% of the market by 2031, which is equal to electrics."
+     }
+    ],
+    "watch": "Additional hybrid projects still depend on homologation and validation by vehicle makers."
+   },
+   {
+    "name": "Shoolagiri greenfield plant and relocated transmission and clutch lines",
+    "kind": "capacity",
+    "what": "Schaeffler India opened a fifth plant at Shoolagiri, Tamil Nadu, in 2025. It began as a feeder for an existing plant and is moving to assembly of new products focused on passenger-vehicle transmissions. A clutch line was relocated from the UK, more production lines are arriving from Europe, and a second hall is being built.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plant established in 2025. Hall construction continues into 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Company-wide capex of about ₹500 crore for CY26, with similar or slightly higher levels in following years",
+     "market": null
+    },
+    "numbers_note": "No plant-level capex or revenue is disclosed. The ₹500 crore capex is for the whole company.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give a capex breakup or revenue potential for Shoolagiri.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In fact, as I speak, there is one production line that is on the way from Europe that we want to bring here and set it up in the current, and we are also going ahead with the second hall building as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, Savli as well as Shoolagiri will continue to have the construction on new halls next year as well."
+     }
+    ],
+    "watch": "Management itself said more business acquisition is needed to load the relocated lines."
+   },
+   {
+    "name": "Large-diameter bearings for 6 MW wind turbines and Savli Hall 3",
+    "kind": "capacity",
+    "what": "Schaeffler India produced its first 1.6-metre bearing for 6-megawatt turbines and is building a third hall at the Savli plant, dedicated to wind. Management says it holds about half of the Indian wind bearing market, and about 85% of turbines made in India are exported by its customers. Until volumes grow, the largest sizes are imported.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "1.6-metre bearing produced in Q2 CY26. Hall 3 construction started in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In CY25, wind revenue grew 17-18%. Wind revenue is not disclosed in rupees.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No wind revenue or Hall 3 capacity figure is given.",
+    "earnings_effect": "Not stated. The company also dropped some wind business in 2026 over customers' price demands, to protect margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "But inroads you said now, we have produced our 1.6-meter bearing last quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "Which is for 6 megawatt. So, yes, it is a continuous investment. And in Savli, we are also starting to build Hall 3."
+     }
+    ],
+    "watch": "Volumes of large bearings are still too low to justify local production, and wind demand depends on European and US turbine orders."
+   },
+   {
+    "name": "Intercompany exports, including newer Southeast Asia and China markets",
+    "kind": "geography",
+    "what": "Schaeffler India sells bearings to Schaeffler group companies abroad. Over the last two years it has added Southeast Asia and China to Europe, and 13% of exports now go to China. Exports grew 46.3% year on year in Q3 CY26 and reached 17% of sales.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Southeast Asia development over the last two years, as stated in April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q3 CY26",
+     "share_of_sales_pct": 17,
+     "growth_pct": 46.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect that export will continue to be between 15% and 20% (share of sales)",
+     "market": null
+    },
+    "numbers_note": "Management's export view has risen through the year: 5-10% growth (February), 10-12% (April), 15-20% (July). In the latest call (T1), management said the Q3 run-rate is not a new baseline and Q4 will be slightly lower. Q3 is seasonally high because of the group's year-end billing close.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Exports are already 17% of quarterly sales. Management expects the share to stay at 15-20% and has said it wants to cap it at about 20%.",
+    "earnings_effect": "Not stated beyond arm's-length transfer pricing, with a year-end true-up. Exports provide a natural hedge against imports, and US-dollar billing has benefited from rupee depreciation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "our export business, which we call it as intercompany, delivered 12.7% over the preceding quarter and 46.3% over the same period last year."
+     },
+     {
+      "doc": "T4",
+      "quote": "In last two years, we have focused on Southeast Asia business development in exports, and it is bearing fruits now."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Q4 that we are looking would be slightly lower than that unless and until some surprise comes."
+     }
+    ],
+    "watch": "Order visibility is only 90-120 days, and India competes with Vietnam, Indonesia and Mexico for group allocations."
+   },
+   {
+    "name": "Industrial automation: actuators and bearings for machine tools, robotics and humanoids",
+    "kind": "business_line",
+    "what": "Schaeffler India won business for actuators and bottom roller bearings in industrial automation. Today the actuators are imported, while the bearings are made locally. The Schaeffler group has a humanoid start-up, but management gave no timeline for humanoids in India.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Business wins reported in Q3 CY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management said industrial automation is 'about 3% of the total'. It did not say whether that means total company sales or the industrial division, so no share is entered.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is 'about 3% of the total', with no target, and local actuator production has not been decided.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "if you see the industrial automation sector for us in India is just about 3% of the total."
+     },
+     {
+      "doc": "P2",
+      "quote": "Business wins for actuators and Bottom roller bearing in industrial automation sector"
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes. When will it come in India? I don't know."
+     }
+    ],
+    "watch": "Management says Indian volumes do not yet justify local production lines."
+   },
+   {
+    "name": "KRSV / Koovers digital aftermarket parts platform",
+    "kind": "business_line",
+    "what": "Koovers is a wholly owned subsidiary that sells spare parts and after-sales services to wholesalers, retailers and workshops through dark stores and hubs. It has finished building out its infrastructure and is now focusing on channel and product mix to reach profitability.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated in these documents.",
+    "numbers": {
+     "revenue_cr": 83.7,
+     "revenue_period": "Q3 CY26",
+     "share_of_sales_pct": 2.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA and cash-flow breakeven in 2029",
+     "market": null
+    },
+    "numbers_note": "The 2.7% is ₹83.7 crore divided by consolidated quarterly revenue of ₹3,089 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Quarterly revenue of about ₹79-84 crore is about 2.7% of consolidated sales, and management has signalled moderating growth.",
+    "earnings_effect": "Loss-making, with EBITDA of minus 17.6% in Q3 CY26. Breakeven on EBITDA and cash flow is expected in 2029.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "which brought in INR 83.7 crores of revenue in the quarter with still a negative EBITDA of 17.6%"
+     },
+     {
+      "doc": "T5",
+      "quote": "And now we have a very clear plan when to breakeven."
+     }
+    ],
+    "watch": "Margins worsened through 2026, and breakeven is three years away."
+   },
+   {
+    "name": "Two-wheeler spare parts range for the aftermarket",
+    "kind": "product",
+    "what": "In February 2026, Schaeffler India introduced a dedicated range of two-wheeler spare parts for the Indian aftermarket, including bearings, fuel injectors, clutch plates, engine oil and brake pads. This extends its replacement-parts business into products such as brake pads and lubricants.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. The whole aftermarket division is 11% of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "A key highlight of this participation is the introduction of Schaeffler’s dedicated range of two-wheeler spare parts for the Indian aftermarket, featuring essential high-demand components such as bearings, fuel injectors, clutch plates, engine oil, and brake pads."
+     }
+    ],
+    "watch": "Aftermarket growth has been limited by capacity, because original-equipment customers get priority."
+   },
+   {
+    "name": "Supplying global vehicle makers' India-based engine export hubs (Ford, Stellantis)",
+    "kind": "customer_class",
+    "what": "Management says global vehicle makers such as Ford are using Indian plants to build engines and transmissions for export. That would turn parts suppliers like Schaeffler India into indirect exporters. Management says it is already working on this opportunity.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Mentioned in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order or value is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are seeing it already that Ford is coming back into India, not to make cars, but to leverage the setup they have in Chennai to produce engines and take it back."
+     },
+     {
+      "doc": "T2",
+      "quote": "That's an opportunity any which way for us. We're already working there."
+     }
+    ],
+    "watch": "No business win has been announced."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-23",
+    "what": "One of the largest-value business acquisitions in the industrial division, in Q2 CY26",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "A variety of applications, and I think one of the largest business acquisitions, highest value has happened in the industrial space in the second quarter."
+   },
+   {
+    "date": "2026-02-25",
+    "what": "Battery management system wins with EV makers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "We have a lot of business wins in the BMS or the Battery Management System, as we call it, particularly in the Battery Electric Vehicle space with a couple of our OEMs."
+   },
+   {
+    "date": null,
+    "what": "First e-axle delivered to an Indian vehicle maker (CY25 milestone)",
+    "customer": "a leading Indian OEM",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "First e-axle delivered to a leading Indian OEM"
+   },
+   {
+    "date": null,
+    "what": "Nomination by a global vehicle maker for transmission components (CY25)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Global OEM nomination for transmission components"
+   },
+   {
+    "date": "2026-04-30",
+    "what": "Large bearing wins in spherical, tapered and cylindrical roller bearings for the raw-material sector",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Bearings and Industrial Solutions, too, we had large, big wins in the quarter, particularly in the spherical roller bearings and in the housing area, some of the large TRBs as well as the CRBs, the raw material sector."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Clutch wins for passenger vehicles and rocker arm assemblies",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also had some strong business win in the clutch portfolio for the automotive application, passenger vehicles in particular, and some of the rocker arm assemblies that go into the engine."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Railway wins for TAROL Metro, cylindrical and tapered roller bearings",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "New wins for TAROL Metro, CRBs and TRBs in Railway sector"
+   },
+   {
+    "date": null,
+    "what": "Largest OPTIME condition-monitoring sensor deployment in India",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Largest OPTIME deployment in India: 1,677 sensors at one plant"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Vitesco (group-level merger)",
+    "what": "The Schaeffler group merged with Vitesco. In India, the two remain separate legal entities, and Schaeffler India sells the Vitesco portfolio to customers.",
+    "opens": "Battery management systems, sensors, control units, power electronics and 800-volt capability",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So globally, we're seen as one entity. However, in India, we are still two separate legal entities."
+   },
+   {
+    "date": "2026-05-13",
+    "kind": "partnership",
+    "with": "Foundation for Science Innovation and Development (FSID), IISc Bengaluru",
+    "what": "Schaeffler India supported computational research infrastructure at FSID",
+    "opens": "High-performance computing simulation and research collaboration",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Schaeffler India, the motion technology company, has announced the opening of a computational research infrastructure at the Foundation for Science Innovation and Development (FSID), Bengaluru."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Thermax",
+    "what": "Collaboration on AI-enabled energy analytics (CY25 milestone)",
+    "opens": "Digital and energy analytics services in industrial markets",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Thermax collaboration on AI-enabled energy"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The GST 2.0 tax cut lifted vehicle demand, with automotive production up about 31-32% year on year in Q3",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As I mentioned already, the GST 2.0 is propelling the growth, bringing in a very strong traction in demand."
+   },
+   {
+    "condition": "The West Asia crisis raised fuel, LPG and input costs and disrupted logistics. Management expects to recover 80-85% of the increase from customers, retrospectively, over 4-6 months.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, we did face some challenges, and the work is in progress on the margin recovery, and we clearly keep our focus to recover the situation in this quarter, fundamentally, which is coming on the back of the West Asia crisis."
+   },
+   {
+    "condition": "Competitors are adding local industrial bearing capacity, which led Schaeffler India to drop some lower-margin business",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Well, that is one of the reasons as well that we see our competition is also intensifying their activity within India."
+   },
+   {
+    "condition": "Railway electrification raises demand for insulation-coated traction-motor bearings, which Schaeffler India makes locally",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Because the traction motors that go onto these electric locomotives use insulation-coated bearings, and we are one of the few who make it 100% locally."
+   },
+   {
+    "condition": "Expected move to BS7 emission norms around 2029 would require a revamp of engine and transmission parts",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Also, what is happening is with the talks of the BS6 now moving towards BS7, likelihood 2029, the entire engine portfolio and the transmission portfolio would go through a revamp, correct?"
+   }
+  ],
+  "summary": "The most clearly new business at Schaeffler India is e-mobility. It supplies an e-axle to one Indian car maker, where demand jumped about 300% off a small base, and sells battery management systems from the Vitesco portfolio. Neither has disclosed revenue, both run at lower margins than the ICE business, and Vitesco India stays outside the listed company with no merger planned. Hybrid modules are in series production, and new capacity at Shoolagiri (passenger-vehicle transmissions) and Savli Hall 3 (6 MW wind bearings) is being built within roughly ₹500 crore of annual company capex, again with no revenue figures. The fastest-growing visible line is intercompany exports: up 46% in Q3 CY26 to 17% of sales, helped by newer Southeast Asian and Chinese markets. Management expects that share to stay at 15-20% and, in the latest call, said Q3 is not a new baseline, after raising its export outlook several times during the year. Smaller items include the Koovers parts platform (about 2.7% of sales, loss-making until 2029), early industrial-automation and actuator wins, and a two-wheeler aftermarket range. Against trailing sales of ₹11,160 crore, none of the new lines except exports can be sized from the documents. Near-term earnings are held back by West Asia-driven input costs, e-mobility mix and higher working capital.",
+  "nothing_new_because": null
+ }
+}

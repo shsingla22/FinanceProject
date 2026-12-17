@@ -1,0 +1,896 @@
+{
+ "symbol": "VMM",
+ "stamp": "18169467b1ee980b5db7ed8be631621a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:44:27",
+ "usage": {
+  "input": 106462,
+  "output": 11053,
+  "seconds": 86
+ },
+ "cost_usd": 0.646908,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13910.0,
+   "sales_prev_ttm_cr": 11805.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3399.0,
+   "sales_growth_latest_quarter": 0.14022140221402224,
+   "opm_pct": 12.0,
+   "industry": "Diversified Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 207
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106828262",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713403",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629237",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106513502",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450163",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-21",
+    "title": "Investor presentation",
+    "doc_id": "106823242",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106707777",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Vishal Mega Mart Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441788",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106441798",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Yogesh Yadav as Non- Executive Independent Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106441831",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Vageesh Gupta as Non- Executive Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106441843",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Sambit Swain as General Counsel and Senior Management Personnel of the company w.e.f. November 13, 2025.",
+    "doc_id": "106441853",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106441860",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106441863",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Consolidated Financial Results for Q2FY26 and H1FY26\".",
+    "doc_id": "106441905",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459182",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106464361",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106481200",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106493211",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Vishal Mega Mart Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508620",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Board meeting held on January 27, 2026.",
+    "doc_id": "106508623",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Consolidated Financial Results for Q3FY26 and 9MFY26\".",
+    "doc_id": "106508656",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106540311",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106548848",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106555785",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106566014",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575603",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Appointment — Appointment of Mr Tapan Kulshrestha as Vice President & Head Supply Chain and Senior Management Personnel of the company w.e.f. April 01, 2026.",
+    "doc_id": "106577737",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106589149",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591383",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106594726",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106610805",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Vishal Mega Mart Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622204",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026.",
+    "doc_id": "106622215",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Consolidated Financial Results for Q4FY26 and FY26\".",
+    "doc_id": "106622243",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106656371",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106656392",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Appointment — appointment of Mr. Anurag Krishna as Vice President & Head - Internal Audit and Senior Management Personnel of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106658188",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106662047",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Appointment — Appointment of Mr Sashi Gumma as Other of the company w.e.f. Jun 15, 2026.",
+    "doc_id": "106663594",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106700367",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106700381",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Vishal Mega Mart Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106707772",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Press Release - Consolidated Financial Results for Q1FY27\".",
+    "doc_id": "106707784",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106707824",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106707830",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106741792",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747166",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 21, 2026.",
+    "doc_id": "106752994",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106753009",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106753011",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Business Responsibility & Sustainability Report of the Company for the Financial Year 2025-26",
+    "doc_id": "106754052",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Letter to Shareholders under Regulation 36(1)(b) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106754312",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764232",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106779217",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106779237",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106785380",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106785384",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Vishal Mega Mart Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106823235",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Consolidated Financial Results Q2FY27 and H1FY27\".",
+    "doc_id": "106823238",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Ms. Ashok Revathy as Non- Executive Independent Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106836876",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106836885",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation — Resignation of Ms Soumya Rajan as Non- Executive Independent Director of the company w.e.f. November 02, 2026.",
+    "doc_id": "106840255",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106840285",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106840327",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106840381",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106840389",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in the Corporate Office Address of Registrar to an Issue and Share Transfer Agent (RTA) of the Company i.e. KFin Technologies Limited'.",
+    "doc_id": "106875352",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG rating by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106875471",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vishal Mega Mart is a value retailer that sells apparel, general merchandise and FMCG (packaged consumer goods) to mass-market Indian shoppers. As of September 2026 it had 844 stores in 582 cities with 1.41 crore sq ft of retail space, most of them in Tier 2 and Tier 3 towns. Its own private brands made up 74% of revenue in H1FY27. In H1FY27, revenue from operations was ₹7,125.5 crore. Apparel was about 44% of that (₹3,142.1 crore), and general merchandise and FMCG were each roughly 27–28%. Store revenue is also sold through a quick-commerce channel that delivers from 781 stores.",
+  "new": [
+   {
+    "name": "Belong & Co. apparel format",
+    "kind": "product",
+    "what": "Belong & Co. is a new apparel store format with its own brand. It targets young, affluent, metro-based shoppers at higher price points than Vishal's core value stores. The first pilot store opened in Q2FY27, and a few more pilots are planned this year. Management says rollout decisions depend on what it learns from these pilots.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First pilot store launched in Q2FY27 (July–September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Future plans will depend entirely upon the experience in a few stores to be opened this year; no rollout target given",
+     "market": "Young, affluent, largely metro-based customers; competition described as brands in metros and large towns with 20 to 30 stores"
+    },
+    "numbers_note": "Only qualitative early data is given: footfall-to-purchase conversion is above 50% after about one month.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is one pilot store, no revenue figure and no rollout target. Management explicitly declined to give plans until the pilots have been read.",
+    "earnings_effect": "Not stated. It sells at higher price points, but the documents give no margin figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In quarter 2, we launched the first pilot store of Belong & Co., our new apparel format, catering to young, affluent urban consumers with a very distinct brand proposition, offering effortless fashion."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's very early days, but our conversion of footfall into the store into purchase is north of 50%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our future plans will depend entirely upon the experience that we have in a few stores that we will open this year for Belong & Co."
+     }
+    ],
+    "watch": "This is a different, more affluent customer than Vishal's core base, and one pilot store has run for about a month, so it is unproven whether the format scales profitably."
+   },
+   {
+    "name": "Quick commerce (hyperlocal delivery from stores)",
+    "kind": "business_line",
+    "what": "Customers can order through the website and app, and orders are delivered quickly from the nearest store. The service now covers 781 stores in 532 cities and has about 1.52 crore registered users, up 41% year on year. Its revenue is booked within store revenue. Management says it contributes 2% to 9% of store revenue, at least 5% in most places. About 20% of quick-commerce customers had never shopped at Vishal before. Management has now decided to advertise the channel aggressively, starting in Delhi.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Operating for over a year as of November 2025, when management described observations 'over the last one year'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 41,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "when we had started this journey, we had said that our goal would be 5% of store revenue",
+     "market": null
+    },
+    "numbers_note": "The 41% growth figure is growth in registered users (~1.52 crore), not revenue. Revenue is given only as a 2%–9% range of store revenue and is included in reported revenue and SSSG.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management says the channel is at least 5% of store revenue in most places and reaches 9–10% in the best places, against a stated goal of 5%. This puts it at roughly 5–10% of total sales as it matures across the network.",
+    "earnings_effect": "Lower gross margin than stores because the mix is over 70% FMCG, plus an additional delivery cost. Private-brand share is higher than in stores. Advertising spend is now being stepped up.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our quick commerce expanded to 781 stores across 532 cities in the country, and registered users on quick commerce crossed 1.5 crores people across the country."
+     },
+     {
+      "doc": "T2",
+      "quote": "They are currently contributing to anywhere from 2% to 9% to the store revenue. But in majority of the places, the contribution is at least 5% to our store revenue now"
+     },
+     {
+      "doc": "T5",
+      "quote": "Thirdly, based on the second point, I can state that our gross margin is, therefore, lower than the store gross margin because of the higher contribution of FMCG."
+     }
+    ],
+    "watch": "The channel is not incremental to reported sales and carries lower gross margin and extra delivery cost, so heavier advertising could dilute margins."
+   },
+   {
+    "name": "Small-format stores for smaller towns",
+    "kind": "product",
+    "what": "This is a store format half the size of the regular store, being piloted only in Uttar Pradesh and Haryana, where the large-format opportunity is largely used up. There are now 18 such stores, up from 10 in December 2025. Management says revenue per sq ft and return on capital employed match the large format, although absolute revenue and margin per store are half. Management says large-format stores remain the priority.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Piloted from FY26; 9 stores by November 2025, 18 by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we can see an opportunity of almost 3,000 small format stores in the country",
+     "market": "Smaller towns of roughly 50,000 population; currently UP and Haryana only"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "There are 18 stores out of 844, each producing half the revenue of a regular store. Management says openings will stay below large-format openings within a total of 100-plus stores a year.",
+    "earnings_effect": "Management states return on capital employed and store EBITDA are similar to the large format.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Firstly, let me tell you that I'm happy to report that we have 18 such stores now."
+     },
+     {
+      "doc": "T2",
+      "quote": "The fact is that the small format is half the size of a regular format. And in terms of absolute revenue and absolute margin its, again, exactly the half of a normal format."
+     },
+     {
+      "doc": "T2",
+      "quote": "we can see an opportunity of almost 3,000 small format stores in the country."
+     }
+    ],
+    "watch": "Rollout is deliberately limited to two states, and higher price points sell poorly in these towns, so the 3,000-store opportunity is far from tested."
+   },
+   {
+    "name": "Entry into Kerala",
+    "kind": "geography",
+    "what": "Kerala is a new state that Vishal entered in a significant way in 2025. It has grown from 16 stores in November 2025 to 35 in October 2026. Because the state's population is spread almost continuously, the company is opening about twice as many stores as originally planned but capping their size at around 15,000 sq ft. Management says Kerala has performed better than the network average.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Entered in a significant way in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we now have a count of 35 stores, but our ambition is much bigger than this",
+     "market": null
+    },
+    "numbers_note": "No Kerala revenue is disclosed. South India as a whole was 23.5% of Q2FY27 product revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "35 of 844 stores (about 4%) are in Kerala, and 6 of the 26 Q2FY27 openings were there. The stores are smaller and newer, so revenue per store is below average. Continued openings could keep Kerala in the low single-digit share of sales.",
+    "earnings_effect": "Management says outcomes are better than the network average; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "5 of these or rather 6 of these have been in Kerala, where, as you know, we are expanding rapidly, and we now have a count of 35 stores, but our ambition is much bigger than this."
+     },
+     {
+      "doc": "T3",
+      "quote": "Kerala has been better than average and Gujarat and Maharashtra have been totally consistent with our performance nationally for the network."
+     }
+    ],
+    "watch": "Management itself called the Kerala outperformance an early conclusion, and the smaller store size lowers revenue per store."
+   },
+   {
+    "name": "Gujarat and Maharashtra pilot",
+    "kind": "geography",
+    "what": "This is a pilot in two affluent western states where Vishal was not present. Stores include Ahmedabad, Surat and Pune, with Baroda, Kolhapur, Sangli and Shirdi being looked at. Stores are slightly smaller to offset the country's highest wages, electricity and rent costs. Management says the hypothesis is not yet proven, but early results are in line with the network.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pilot stores opened in FY26; 6 stores in each state by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About 12 stores as of May 2026, out of a network of roughly 800. Management gives no target, and the pilot is still being evaluated.",
+    "earnings_effect": "The cost structure is higher (wages, electricity, rent). The plan is to earn similar profitability from smaller, higher-throughput stores.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are doing a large pilot in Maharashtra and Gujarat, and as a part of that process, we opened stores in Ahmedabad."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now, what we know about Gujarat and Maharashtra is that the minimum wages in the state are the highest, the electricity unit cost is the highest, and the rental costs are the highest in the country."
+     },
+     {
+      "doc": "T3",
+      "quote": "But at this moment, with the limited 6 stores that we have in Gujarat and 6 we have in Maharashtra, we are achieving similar outcomes."
+     }
+    ],
+    "watch": "Management says it is too early to conclude that higher revenue from smaller stores will offset the higher costs in these states."
+   },
+   {
+    "name": "Automated warehousing network",
+    "kind": "capacity",
+    "what": "The company has commissioned a fully automated, very large warehouse in North India (described earlier as 600,000 sq ft in Haryana near Gurgaon). Similar warehouses are planned next in East India, then South and West. The purpose is to ensure warehousing capacity does not limit future store growth.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction in November 2025; commissioned by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We have plans to commission such warehouses in East India next, after that in South India, and the last in the Western part of the country.",
+     "market": null
+    },
+    "numbers_note": "No capex figure is given; management declined to share capex numbers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is supply-chain capacity that supports store growth. It adds no sales directly, and the documents do not size it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Thirdly, we have commissioned a fully automated, very large warehouse in North India."
+     },
+     {
+      "doc": "T5",
+      "quote": "I think I had mentioned in one of the earlier calls that we are making a 600,000 square feet warehouse in Haryana, close to Gurgaon."
+     }
+    ],
+    "watch": "Cost and productivity benefits of the automated warehouses are not quantified."
+   },
+   {
+    "name": "RFID tagging of apparel stock",
+    "kind": "technology",
+    "what": "After a two-store pilot, RFID tags are being rolled out to all Delhi NCR stores, one state at a time. Tagged stores need a separate supply chain. The tags enable weekly stock counts in 4–5 hours, better inventory data, and lower theft, because the tags cannot be removed until checkout. Full network rollout is expected to take slightly over a year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Experimented over roughly 1–1.5 years before July 2026; Delhi NCR rollout under way in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "But I think the entire rollout will slightly exceed 1-year time frame.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an operational technology with no stated revenue effect.",
+    "earnings_effect": "Management expects lower shrink (theft) and better inventory management; not quantified.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "At this moment, we are rolling out RFID into all the stores in Delhi NCR."
+     },
+     {
+      "doc": "T2",
+      "quote": "Thirdly, and quite obviously, we expect the shrink to come down in the RFID tagged stores."
+     }
+    ],
+    "watch": "Rollout requires tagging all existing stock and running a parallel supply chain, so cost and timing could slip."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Raw material inflation, especially in crude-linked inputs (plastics, polyester, detergent inputs), with fabric prices up about 10–11% in May 2026. As of October 2026, management says gross margins are being held through cost re-engineering and price rises only at higher price points.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On the macro front, demand conditions remained steady, despite renewed inflationary pressure across key raw material categories and a somewhat uneven monsoon."
+   },
+   {
+    "condition": "Minimum wage increases in several states, which management calls a structural rise in employee cost.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So this quarter, we have seen a significant increase in minimum wages across multiple states like Haryana, UP, Telangana, Karnataka and so on and so forth."
+   },
+   {
+    "condition": "Down-trading under inflation, which favours cheaper private brands. Q2FY27 growth came almost entirely from market-share gain.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And I'm quite confident that we will experience the same phenomenon, which can be loosely called down-trading and we will be the beneficiaries of that."
+   },
+   {
+    "condition": "GST rate cuts and income-tax relief expected to lift consumption. The full effect was not yet visible as of January 2026.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "We believe that India is poised for the next wave of consumption growth aided by initiatives such as GST rate rationalization and reforms in direct taxation"
+   },
+   {
+    "condition": "Vendor-side supply disruptions from commercial gas shortages and labour migration, which management said were easing as of May 2026.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "These challenges were firstly because of the gas availability, the commercial gas availability."
+   }
+  ],
+  "summary": "Most of Vishal Mega Mart's growth still comes from opening more of its existing value stores, which is not new. The newest item is Belong & Co., a separate apparel brand and format for affluent metro youth. It is one month into a single pilot store, has no revenue figure, and has no rollout plan until the pilots are assessed. The most material new element is quick commerce, which delivers from 781 stores to about 1.52 crore users. It already contributes 2–9% of store revenue, at least 5% in most places, but at a lower gross margin and with extra delivery cost, and its revenue is already inside reported sales. New geographies (Kerala at 35 stores, a pilot of about 12 stores in Gujarat and Maharashtra) and an 18-store small format in UP and Haryana extend the same model. Each is small against trailing sales of ₹13,910 crore, and Kerala is the most advanced. Automated warehousing and RFID are operational upgrades with unquantified cost benefits. Still unproven are whether Belong & Co. can work outside the value segment, whether the high-cost western states earn network-level returns, and whether quick-commerce advertising dilutes margins.",
+  "nothing_new_because": null
+ }
+}

@@ -274,19 +274,19 @@
   }
  },
  "APARINDS::seat": {
-  "stamp": "c836f4f8f35319262752a0dda00fafa6",
+  "stamp": "e8135118407a3ba78de2f9976130ed3a",
   "answer": {
    "changes": [
     {
      "seat": "CEO",
-     "designation_as_written": "CEO (Cable Solutions business)",
+     "designation_as_written": "CEO of the Cable Solutions business",
      "is_change": false,
      "not_a_change_because": "division or subsidiary seat",
      "outgoing": {
-      "name": "",
+      "name": "not stated",
       "last_day": "not stated",
       "reason": "resignation",
-      "reason_in_their_words": "the CEO sort of resigned and then we saw that the CEO joined our competitor",
+      "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -306,7 +306,8 @@
      "quote": "Second question, sir, is more on the recent management change that we saw in the Cable Solutions business where the CEO sort of resigned and then we saw that the CEO joined our competitor."
     }
    ],
-   "read": "The filing is the 29 January 2026 board-meeting outcome (Q3 FY26 results and appointment of Pitamber Shivnani as a Non-Executive Independent Director), with Kushal N. Desai continuing as Chairman & Managing Director; the only CEO departure mentioned is the head of the Cable Solutions division on the Feb 2026 call, not the company's chief executive or CFO."
+   "read": "The January 29, 2026 filing covers the Q3 and nine-month FY26 results and the appointment of Pitamber Shivnani as a Non-Executive Independent Director, which is not the chief executive seat. Kushal N. Desai still signs and speaks as Chairman & Managing Director. No filing or call names a change of CFO. The only executive departure mentioned is the CEO of the Cable Solutions division, which is a division seat and not the company's CEO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "CANBK::seat": {
@@ -1211,68 +1212,27 @@
   }
  },
  "AADHARHFC::seat": {
-  "stamp": "6c2326476ce6f7179f49abf11630e664",
+  "stamp": "01ab887ef7ef4a2e1dfc4111b7744741",
   "answer": {
-   "changes": [
-    {
-     "seat": "MD",
-     "designation_as_written": "Additional Director of the Company (proposed Non-Executive Nominee Director of the Promoter Company); the words \"Managing Director\" describe his post at Blackstone Advisors India Private Limited, not a seat at Aadhar Housing Finance",
-     "is_change": false,
-     "not_a_change_because": "not the chief executive",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Nikhil Goyal",
-      "effective": "2026-08-12",
-      "interim": false,
-      "from_where": "group company",
-      "age": "not stated",
-      "qualifications": "bachelor's degree in Mechanical Engineering from the Indian Institute of Technology Delhi and Master's degree in Business Administration from Wharton School at the University of Pennsylvania where he graduated as a Palmer Scholar",
-      "experience_years": "more than 10 years of experience in financial services sector",
-      "previous_roles": [
-       {
-        "company": "Blackstone Advisors India Private Limited",
-        "role": "Managing Director within the private equity business group",
-        "from": "2015",
-        "to": "not stated"
-       },
-       {
-        "company": "The Parthenon Group",
-        "role": "management consultant",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Mr. Nikhil Goyal (09170911) is currently Managing Director within the private equity business group of Blackstone Advisors India Private Limited, where he focuses on investments in financial services, energy transition, and digital infrastructure sectors. He has previously worked as a management consultant with The Parthenon Group. He has more than 10 years of experience in financial services sector. Since joining Blackstone in 2015, he has been involved in Blackstone's key investments in BFSI and IT sector."
-     },
-     "status": "effective",
-     "announced_on": "2026-08-12",
-     "quote": "The Board has also approved the Notice of Postal ballot for seeking approval of the Shareholders for the appointment of Mr. Nikhil Goyal as Non-Executive Nominee Director of the Promoter Company ."
-    }
-   ],
-   "read": "The only filing is the 12 August 2026 board-meeting outcome appointing Mr. Nikhil Goyal as an Additional Director (Non-Executive Nominee Director of the promoter), which is not a change in the company's chief executive or CFO seat."
+   "changes": [],
+   "read": "The only filing (2026-08-12) is a board meeting outcome that names Nikhil Goyal, a Managing Director in Blackstone's private equity group, as an Additional Director. Shareholders are to approve him as a Non-Executive Nominee Director of the Promoter Company, so he is a non-executive director and not the company's chief executive. No change to the CEO, MD or CFO seat is stated.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AARTIIND::seat": {
-  "stamp": "f04b8a953fdb00d96abe53c127077310",
+  "stamp": "e5489d5fa9197dbe82cd1efd81222c47",
   "answer": {
    "changes": [
     {
      "seat": "MD & CEO",
-     "designation_as_written": "Managing Director and Chief Executive Officer (the seat of Managing Director passing from the Chairman & Managing Director to the existing Chief Executive Officer and Executive Director)",
+     "designation_as_written": "Managing Director and Chief Executive Officer (succeeding Chairman & Managing Director as executive head)",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
       "name": "Rajendra V. Gogri",
       "last_day": "2026-09-30",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Shri. Rashesh C. Gogri, Shri. Renil R. Gogri, and he himself will transition from executive responsibilities to Non-Executive roles on the Board w.e.f. October 01, 2026.",
+      "reason_in_their_words": "detailing their intent to transition to Non-Executive roles, effective October 1, 2026",
       "in_seat_since": "not stated",
       "stays_on_as": "Non-Executive Chairman"
      },
@@ -1292,9 +1252,9 @@
         "to": "2026"
        }
       ],
-      "profile": "Since joining Aarti Industries as Chief Executive Officer in June 2024, Mr Suyog Kotecha has worked closely with the Board and the leadership team to strengthen strategic execution, deepen customer engagement, strengthen organisational capabilities and reinforce the Company's long-term growth agenda."
+      "profile": "Since joining Aarti Industries as Chief Executive Officer in June 2024, Mr Suyog Kotecha has worked closely with the Board and the leadership team to strengthen strategic execution, deepen customer engagement, strengthen organisational capabilities and reinforce the Company's long-term growth agenda. Based on his leadership and contribution, the Board has unanimously expressed its confidence in his ability to lead Aarti Industries through its next phase of growth."
      },
-     "status": "announced, not yet effective",
+     "status": "effective",
      "announced_on": "2026-07-30",
      "quote": "The Board of Directors has approved the appointment of Mr Suyog Kotecha, currently Chief Executive Officer and Executive Director, as Managing Director and Chief Executive Officer of the Company with effect from October 1, 2026, subject to shareholders' approval."
     },
@@ -1302,14 +1262,14 @@
      "seat": "MD",
      "designation_as_written": "Vice-Chairman & Managing Director",
      "is_change": false,
-     "not_a_change_because": "deputy or joint seat",
+     "not_a_change_because": "not the chief executive",
      "outgoing": {
       "name": "Rashesh C. Gogri",
       "last_day": "2026-09-30",
       "reason": "moved to another role in the company or group",
       "reason_in_their_words": "detailing their intent to transition to Non-Executive roles, effective October 1, 2026",
       "in_seat_since": "not stated",
-      "stays_on_as": "Non-Executive Director and Vice-Chairman"
+      "stays_on_as": "Non-Executive Vice-Chairman"
      },
      "incoming": {
       "name": "",
@@ -1322,158 +1282,37 @@
       "previous_roles": [],
       "profile": "not stated"
      },
-     "status": "announced, not yet effective",
+     "status": "effective",
      "announced_on": "2026-07-30",
      "quote": "Shri Rashesh C. Gogri (DIN: 00066291): To continue as a Non-Executive Director and Vice-Chairman of the Company."
     }
    ],
-   "read": "The filings announce (30 July 2026) and put to shareholders at the AGM (21 September 2026) a leadership transition effective 1 October 2026: Chairman & Managing Director Rajendra V. Gogri and the other promoter executive directors move to non-executive roles, and existing CEO Suyog K. Kotecha becomes Managing Director & CEO; no CFO change is mentioned, and the documents do not confirm the change took effect."
+   "read": "Aarti Industries' promoter executive directors move to non-executive Board roles from 2026-10-01, with CEO Suyog Kotecha becoming Managing Director & CEO; the filings name no CFO and report no CFO change.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ABCAPITAL::seat": {
-  "stamp": "93e32f0759fdb0f835d52fe491bb0c42",
+  "stamp": "bf17fe4ed4796e3be87ebc088f1876a3",
   "answer": {
-   "changes": [
-    {
-     "seat": "MD & CEO",
-     "designation_as_written": "Managing Director and Chief Executive Officer of the Company",
-     "is_change": false,
-     "not_a_change_because": "other: effective 2025-09-01, before the 2025-11-26 to 2026-11-26 period; the filings describe her as already 'Managing Director & Chief Executive Officer (Designate)' who took charge in 2022, name no outgoing holder, and no later filing changes the seat",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Vishakha Mulye",
-      "effective": "2025-09-01",
-      "interim": false,
-      "from_where": "internal",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [
-       {
-        "company": "Aditya Birla Capital Limited",
-        "role": "Managing Director & Chief Executive Officer (Designate)",
-        "from": "2022",
-        "to": "2025"
-       },
-       {
-        "company": "ICICI Bank",
-        "role": "Executive Director on the Board",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "ICICI Venture Funds Management Company Limited",
-        "role": "MD and CEO",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "ICICI Bank",
-        "role": "Group CFO",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Ms. Vishakha Mulye  is the Managing Director & Chief Executive Officer (Designate) at Aditya Birla Capital Limited (“ABCL”). She is a director on the board of Aditya Birla Management Corporation Private Limited (“ABMCPL”), the apex corporate body of Aditya Birl a Group, that provides strategic direction and vision to its group companies."
-     },
-     "status": "effective",
-     "announced_on": "2025-08-25",
-     "quote": "Appointment of Ms. Vishakha Mulye (DIN: 00203578) as a Managing Director and Chief Executive Officer of the Company for a period of five (5) years , subject to the approval of the shareholders."
-    },
-    {
-     "seat": "CEO",
-     "designation_as_written": "Executive Director and Chief Executive Officer (NBFC) of the Company",
-     "is_change": false,
-     "not_a_change_because": "division or subsidiary seat",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Rakesh Singh",
-      "effective": "2025-09-01",
-      "interim": false,
-      "from_where": "internal",
-      "age": "not stated",
-      "qualifications": "alumnus of Harvard Business School’s Advanced Management Program and the Indian Institute of Management, Calcutta. He also holds a postgraduate degree in International Relations.",
-      "experience_years": "nearly 3 decades of experience in financial services",
-      "previous_roles": [
-       {
-        "company": "Aditya Birla Capital Ltd",
-        "role": "Executive Director and Chief Executive Officer - NBFC (Designate)",
-        "from": "not stated",
-        "to": "2025"
-       },
-       {
-        "company": "Standard Chartered Bank",
-        "role": "Head of the Mortgages Business in India; General Manager & Head of SME Banking for India and South Asia",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Mr. Rakesh Singh  is the Executive Director and Chief Executive Officer - NBFC (Designate) at Aditya Birla Capital Ltd. Since joining the Aditya Birla Group in 2011, he has been instrumental in driving the growth of both the Non -Banking Financial Company (NBFC)  and Housing Finance sectors."
-     },
-     "status": "effective",
-     "announced_on": "2025-08-25",
-     "quote": "Appointment of Mr. Rakesh Singh (DIN:07006067) as an Executive Director and Chief Executive Officer (NBFC) of the Company for a period upto 22 July 2027, subject to the approval of the shareholders."
-    },
-    {
-     "seat": "CEO",
-     "designation_as_written": "Chief Technology officer, SMP of the Company",
-     "is_change": false,
-     "not_a_change_because": "other senior management",
-     "outgoing": {
-      "name": "Ramesh Narayanaswamy",
-      "last_day": "2026-02-28",
-      "reason": "resignation",
-      "reason_in_their_words": "I hereby tender my resignation from the position of Chief Technology Officer to pursue career opportunities outside the Company.",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "",
-      "effective": "not stated",
-      "interim": false,
-      "from_where": "not stated",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [],
-      "profile": "not stated"
-     },
-     "status": "effective",
-     "announced_on": "2026-03-01",
-     "quote": "His resignation has been accepted by the Company effective from 28 February 2026."
-    }
-   ],
-   "read": "No chief executive or CFO change falls between 2025-11-26 and 2026-11-26: the only in-period filing is the Chief Technology Officer's resignation effective 2026-02-28, while the earlier filings cover the RBI approval, board approval and postal-ballot approval of Vishakha Mulye as MD & CEO and Rakesh Singh as Executive Director & CEO (NBFC), both effective 2025-09-01; the CFO seat is not mentioned."
+   "changes": [],
+   "read": "The only filing in the 2025-12-17 to 2026-12-17 window is the 01 March 2026 disclosure that Chief Technology Officer Ramesh Narayanaswamy resigned effective 28 February 2026. That is a change in other senior management, not the chief executive or CFO seat. The earlier filings cover the appointment of Vishakha Mulye as Managing Director and Chief Executive Officer and of Rakesh Singh as Executive Director and Chief Executive Officer (NBFC), both effective 01 September 2025, which is before the period, and no filing records a CFO change.",
+   "_model": "claude-opus-5-5"
   }
  },
  "3MINDIA::seat": {
-  "stamp": "3e016114f81f5076abb99d14f02d66b3",
+  "stamp": "84b82bff504950494e165f1ede5e4373",
   "answer": {
    "changes": [
     {
      "seat": "MD",
-     "designation_as_written": "Managing Director",
+     "designation_as_written": "Executive Director (designated as “Managing Director”)",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
       "name": "Ramesh Ramadurai",
       "last_day": "2026-03-31",
       "reason": "retirement",
-      "reason_in_their_words": "intention to retire from the position of Managing Director and as a Member of the Board of Directors of the Company, effective close of business hours on March 31, 2026",
+      "reason_in_their_words": "Mr. Ramesh Ramadurai’s intention to retire from the position of Managing Director and as a Member of the Board of Directors of the Company, effective close of business hours on March 31, 2026.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -1483,7 +1322,7 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "MBA, INSEAD, Fontainebleau, France (2007); MS, Industrial and Systems Engineering, Virginia Tech, Blacksburg, USA (1998-2000); BE - Mechanical Engineering, University of Pune, India (1994-1998)",
+      "qualifications": "BE - Mechanical Engineering, University of Pune, India; MS, Industrial and Systems Engineering, Virginia Tech, Blacksburg, USA; MBA, INSEAD, Fontainebleau, France",
       "experience_years": "~ 25 years",
       "previous_roles": [
        {
@@ -1506,7 +1345,7 @@
        },
        {
         "company": "Honeywell Automation India Limited",
-        "role": "Regional General Manager - Honeywell Building Solutions; Sensing & Productivity Solutions; Sensing & Control",
+        "role": "Regional General Manager",
         "from": "2014",
         "to": "2019"
        },
@@ -1534,46 +1373,19 @@
      "status": "effective",
      "announced_on": "2026-02-12",
      "quote": "Based on the recommendation of the Nomination and Remuneration Committee, the Board has appointed Mr. Aseem Kuldip Joshi (DIN: 07504624), as an Additional Director of the Company, categorized as Executive Director (designated as “Managing Director”) with effect from April 1, 2026."
-    },
-    {
-     "seat": "CEO",
-     "designation_as_written": "Country Business Leader – Healthcare of the Company (Senior Management Personnel)",
-     "is_change": false,
-     "not_a_change_because": "division or subsidiary seat",
-     "outgoing": {
-      "name": "Rajiv Gupta",
-      "last_day": "2026-04-30",
-      "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Cessation as Country Business Leader – Healthcare of the Company (Senior Management Personnel), due to transitioning to a senior leadership role as part of internal talent movement within the 3M Group.",
-      "in_seat_since": "not stated",
-      "stays_on_as": "a senior leadership role within the 3M Group"
-     },
-     "incoming": {
-      "name": "",
-      "effective": "not stated",
-      "interim": false,
-      "from_where": "not stated",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [],
-      "profile": "not stated"
-     },
-     "status": "effective",
-     "announced_on": "2026-04-16",
-     "quote": "As I will be taking up a new role within the 3M Group, I cease to be Country Business Leader – Healthcare Business of the Company, and consequently cease to be a Senior Management Personnel of the Company, with effect from the close of business hours on April 30, 2026."
     }
    ],
-   "read": "The filings cover the retirement of Managing Director Ramesh Ramadurai on 2026-03-31 and the appointment of Aseem Kuldip Joshi (President and Managing Director (Designate) since 2025-10-13) as Managing Director from 2026-04-01, plus the exit of the healthcare business head; no CFO change is mentioned."
+   "read": "The filings record one change in the chief executive seat: Managing Director Ramesh Ramadurai retired on 2026-03-31 and Aseem Kuldip Joshi became Managing Director on 2026-04-01. The board approved Joshi as President and Managing Director (Designate) on 2025-08-25, and he started in that role on 2025-10-13. No CFO change is disclosed. The 2026-04-23 filing covers Rajiv Gupta leaving his post as Country Business Leader – Healthcare, a Senior Management Personnel role, on 2026-04-30. That is a division seat, so it does not count as a change.",
+   "_model": "claude-opus-5-5"
   }
  },
  "360ONE::seat": {
-  "stamp": "0a3d46c1fded5afb26f0f3c312a08a4c",
+  "stamp": "8409425d4ffcf60c07784dad6eac9459",
   "answer": {
    "changes": [
     {
-     "seat": "CEO",
-     "designation_as_written": "Chief Executive Officer of the Company, designated as a key managerial personnel",
+     "seat": "MD & CEO",
+     "designation_as_written": "Chief Executive Officer of the Company, designated as a key managerial personnel (outgoing holder described as \"currently Managing Director & CEO\")",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
@@ -1582,7 +1394,7 @@
       "reason": "moved to another role in the company or group",
       "reason_in_their_words": "Karan Bhagat, currently Managing Director & CEO, will be appointed as Vice Chairman and continue as Managing Director of the Group, driving group strategy, capital allocation and key client & institutional relationships.",
       "in_seat_since": "not stated",
-      "stays_on_as": "Vice-Chairman and Managing Director"
+      "stays_on_as": "Vice-Chairman and Managing Director (from February 15, 2027; Managing Director till July 26, 2030)"
      },
      "incoming": {
       "name": "Aashish Agarwal",
@@ -1601,7 +1413,7 @@
        },
        {
         "company": "CLSA",
-        "role": "Executive Director and Head of Research",
+        "role": "Executive Director and Head of Research (latterly); 13 years at CLSA",
         "from": "not stated",
         "to": "not stated"
        },
@@ -1619,36 +1431,8 @@
      "quote": "360 ONE today announced that Aashish Agarwal is joining as Chief Executive Officer of the 360 ONE WAM Group, partnering with the firm's founders to further grow and strengthen the business."
     },
     {
-     "seat": "MD",
-     "designation_as_written": "Vice-Chairman and Managing Director",
-     "is_change": false,
-     "not_a_change_because": "same person, new title",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Karan Bhagat",
-      "effective": "2027-02-15",
-      "interim": false,
-      "from_where": "internal",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [],
-      "profile": "not stated"
-     },
-     "status": "announced, not yet effective",
-     "announced_on": "2026-09-22",
-     "quote": "The Board has additionally appointed Mr. Karan Bhagat as the ‘Vice-Chairman and Managing Director’ with effect from February 15, 2027."
-    },
-    {
      "seat": "CEO",
-     "designation_as_written": "Chief Executive Officer Alternates Asset Management business",
+     "designation_as_written": "Chief Executive Officer of the Alternates Asset Management business",
      "is_change": false,
      "not_a_change_because": "division or subsidiary seat",
      "outgoing": {
@@ -1679,14 +1463,15 @@
      },
      "status": "effective",
      "announced_on": "2026-04-21",
-     "quote": "exclusion of Mr. Anshuman Maheshwary as senior management of the Company owing to transitioning into a new role"
+     "quote": "exclusion of Mr. Anshuman Maheshwary as senior management of the Company owing to transitioning into a new role from 'Chief Operating Officer' of the Company to 'Chief Executive Officer' of the Alternates Asset Management business."
     }
    ],
-   "read": "The 22 September 2026 board outcome appoints Aashish Agarwal as Chief Executive Officer from 15 February 2027 with Karan Bhagat (currently Managing Director & CEO) continuing as Managing Director and becoming Vice-Chairman, and the 21 April 2026 board outcome covers FY26 results and the Chief Operating Officer moving to head the Alternates Asset Management business; no CFO change is stated."
+   "read": "The September 22, 2026 board outcome appoints external hire Aashish Agarwal as the company's CEO from February 15, 2027. Karan Bhagat, currently MD & CEO, gives up the CEO title and becomes Vice-Chairman and Managing Director. The April 21, 2026 filing (FY26 results) records only a move into a business-division CEO role, and neither filing mentions any change of CFO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ABB::seat": {
-  "stamp": "ea152528b7d43d79ff6e5912860e951d",
+  "stamp": "b2ed35dd25d1fb2cddab091d0ec9a638",
   "answer": {
    "changes": [
     {
@@ -1700,7 +1485,7 @@
       "reason": "end of term",
       "reason_in_their_words": "The term of Mr. Sanjeev Sharma (DIN: 07362344), Managing Director of the Company, will conclude on December 31, 2026.",
       "in_seat_since": "not stated",
-      "stays_on_as": "Non-Executive, Non-Independent Director with effect from January 1, 2027, for a term of 2 years, subject to shareholders' approval"
+      "stays_on_as": "Non-Executive, Non-Independent Director for a term of 2 years from January 1, 2027, subject to shareholders' approval"
      },
      "incoming": {
       "name": "TK Sridhar",
@@ -1709,7 +1494,7 @@
       "from_where": "internal",
       "age": "not stated",
       "qualifications": "He comes from a commerce background with a focus on finance and accounting and is a Certified Independent Director. He has also undertaken executive leadership programmes from reputed global institutions.",
-      "experience_years": "over three decades of professional experience",
+      "experience_years": "over three decades",
       "previous_roles": [
        {
         "company": "ABB India Limited",
@@ -1728,7 +1513,7 @@
      },
      "status": "announced, not yet effective",
      "announced_on": "2026-05-08",
-     "quote": "Based on the recommendation of the Nomination and Remuneration Committee, the Board has unanimously approved the proposal to seek shareholders' approval for the appointment of Mr. TK Sridhar (DIN: 06960804) as the Managing Director of the Company, with effect from January 1, 2027, for a term of 5 consecutive years, subject to shareholders' approval."
+     "quote": "Based on the recommendation of the Nomination and Remuneration Committee, the Board has unanimously approved the proposal to seek shareholders’ approval for the appointment of Mr. TK Sridhar (DIN: 06960804) as the Managing Director of the Company, with effect from January 1, 2027, for a term of 5 consecutive years, subject to shareholders’ approval."
     },
     {
      "seat": "CFO",
@@ -1739,9 +1524,9 @@
       "name": "TK Sridhar",
       "last_day": "not stated",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Appointed as Managing Director with effect from January 01, 2027 for a term of 5 years, subject to shareholders approval.",
+      "reason_in_their_words": "In recommending Mr. TK Sridhar for appointment as Managing Director, the Board took into account his extensive experience with the Company, his current role as Chief Financial Officer",
       "in_seat_since": "not stated",
-      "stays_on_as": "Managing Director with effect from January 1, 2027"
+      "stays_on_as": "Managing Director (proposed, with effect from January 1, 2027)"
      },
      "incoming": {
       "name": "Suneel Kumar Munaga",
@@ -1749,7 +1534,7 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "Commerce Graduate and a qualified Cost & Management Accountant (CMA). He secured All India 13th Rank in the CMA Final Examination, was a University Rank Holder in B.Com and has completed the Finance Leadership Program at IMD.",
+      "qualifications": "Mr. Munaga is a Commerce Graduate and a qualified Cost & Management Accountant (CMA). He secured All India 13th Rank in the CMA Final Examination, was a University Rank Holder in B.Com and has completed the Finance Leadership Program at IMD.",
       "experience_years": "over 28 years",
       "previous_roles": [
        {
@@ -1796,11 +1581,12 @@
      "quote": "based on the recommendation of the Nomination and Remuneration Committee and the Audit Committee, the Board of Directors have approved the appointment of Mr. Suneel Kumar Munaga, presently Vice President and Business Area Controller (Electrification) of the Company, as the Chief Financial Officer and Key Managerial Personnel of the Company with effect from January 1, 2027."
     }
    ],
-   "read": "ABB India's filings announce, within the period, a new Managing Director (TK Sridhar succeeding Sanjeev Sharma, whose term concludes on December 31, 2026) and a new Chief Financial Officer (Suneel Kumar Munaga), both with effect from January 1, 2027; the remaining filings are the postal ballot notice for these appointments and an August 2025 results press release."
+   "read": "ABB India announced two linked leadership changes. CFO TK Sridhar is set to become Managing Director on 2027-01-01, succeeding Sanjeev Sharma, whose term ends on 2026-12-31 and who is proposed as a non-executive director. Suneel Kumar Munaga is to become CFO on the same date. The shareholder postal-ballot result for Sridhar's appointment is not among these filings.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AAVAS::seat": {
-  "stamp": "11d10ec010b2f7900ae4cd5d3fd7a556",
+  "stamp": "1ecc45952041506570ed23460a5a159d",
   "answer": {
    "changes": [
     {
@@ -1812,7 +1598,7 @@
       "name": "Sachinderpalsingh Jitendrasingh Bhinder",
       "last_day": "2026-04-20",
       "reason": "resignation",
-      "reason_in_their_words": "After consideration of my personal and professional commitments, I, Mr. Sachinderpalsingh Jitendrasingh Bhinder, would like to transition from my current role as the Managing Director & Chief Executive Officer",
+      "reason_in_their_words": "After consideration of my personal and professional commitments, I, Mr. Sachinderpalsingh Jitendrasingh Bhinder. would like to transition from my current role as the Managing Director & Chief Executive Officer of Aavas Financiers Limited",
       "in_seat_since": "not stated",
       "stays_on_as": "senior advisor to the Company"
      },
@@ -1839,7 +1625,7 @@
        },
        {
         "company": "Tata Capital",
-        "role": "built and led large retail portfolios across vehicle loans, business loans, and mortgages; last mandate managing an ~ 8,000 crore Personal Loans and Business Loans book",
+        "role": "led retail portfolios; last mandate managing an ~ 8,000 crore Personal Loans and Business Loans book",
         "from": "not stated",
         "to": "not stated"
        },
@@ -1868,12 +1654,12 @@
      "is_change": false,
      "not_a_change_because": "same person, new title",
      "outgoing": {
-      "name": "",
+      "name": "Manu Yeshpal Singh",
       "last_day": "not stated",
       "reason": "not stated",
       "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "in_seat_since": "2026-04",
+      "stays_on_as": "Managing Director & Chief Executive Officer"
      },
      "incoming": {
       "name": "Manu Yeshpal Singh",
@@ -1883,15 +1669,8 @@
       "age": "not stated",
       "qualifications": "not stated",
       "experience_years": "over two decades",
-      "previous_roles": [
-       {
-        "company": "Aavas Financiers Limited",
-        "role": "Chief Executive Officer",
-        "from": "2026",
-        "to": "2026"
-       }
-      ],
-      "profile": "Appointed as Managing Director of the Company (in addition to his current position as Chief Executive Officer), not liable to retire by rotation w.e.f. September 19, 2026, subject to approval of the Shareholders of the Company."
+      "previous_roles": [],
+      "profile": "not stated"
      },
      "status": "effective",
      "announced_on": "2026-09-18",
@@ -1899,14 +1678,14 @@
     },
     {
      "seat": "CFO",
-     "designation_as_written": "Interim Chief Financial Officer, Key Managerial Personnel (“KMP”); outgoing: President and Chief Financial Officer",
+     "designation_as_written": "President and Chief Financial Officer",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
       "name": "Ghanshyam Rawat",
       "last_day": "2026-09-21",
       "reason": "resignation",
-      "reason_in_their_words": "After consideration of my personal and professional commitments, I, Mr. Ghanshyam Rawat, would like to transition from my current role as the President and Chief Financial Officer",
+      "reason_in_their_words": "After consideration of my personal and professional commitments, I, Mr. Ghanshyam Rawat, would like to transition from my current role as the President and Chief Financial Officer of Aavas Financiers Limited",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -1917,7 +1696,7 @@
       "from_where": "internal",
       "age": "not stated",
       "qualifications": "qualified Chartered Accountant",
-      "experience_years": "18+ years",
+      "experience_years": "18+ years of experience, including 9+ years at Aavas",
       "previous_roles": [
        {
         "company": "Aavas Financiers Limited",
@@ -1951,25 +1730,79 @@
      "quote": "Based on the recommendation of the Nomination and Remuneration Committee, approved the appointment of Mr. Ghanshyam Gupta as the Interim Chief Financial Officer, Key Managerial Personnel (“KMP”) of the Company, with effect from June 22, 2026."
     }
    ],
-   "read": "Aavas Financiers filings from April to November 2026 covering the MD & CEO succession (Bhinder to Manu Yeshpal Singh), the CFO's resignation with an interim CFO appointed, and board, chairperson and senior-management changes."
+   "read": "",
+   "_model": "claude-opus-5-5"
   }
  },
  "AARTIDRUGS::seat": {
-  "stamp": "c4dfa4b5888f14398bcbcf68798bed0a",
+  "stamp": "016f5fb75f2c3446643037b2f220081a",
   "answer": {
    "changes": [
     {
-     "seat": "MD & CEO",
-     "designation_as_written": "Chairman, Managing Director and Chief Executive Officer (outgoing); Managing Director (incoming)",
+     "seat": "CMD",
+     "designation_as_written": "Chairman, Managing Director and Chief Executive Officer (CEO)",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
       "name": "Prakash Moreshwar Patil",
       "last_day": "2026-09-30",
       "reason": "retirement",
-      "reason_in_their_words": "he expressed his desire to resign on ground of his intention to get early retirement. This is in view of his belief that it’s an appropriate time for an orderly leadership transition.",
+      "reason_in_their_words": "In his communication to the Board, he expressed his desire to resign on ground of his intention to get early retirement. This is in view of his belief that it’s an appropriate time for an orderly leadership transition.",
+      "in_seat_since": "2014",
+      "stays_on_as": "Board requested him to continue his association with the Company for the purpose of providing guidance, strategic support and smooth transition"
+     },
+     "incoming": {
+      "name": "Rashesh C. Gogri",
+      "effective": "2026-10-01",
+      "interim": false,
+      "from_where": "internal",
+      "age": "not stated",
+      "qualifications": "degree in Production Engineering from Mumbai University",
+      "experience_years": "more than 27 years",
+      "previous_roles": [
+       {
+        "company": "Aarti Drugs Limited",
+        "role": "Whole-time Director",
+        "from": "2012",
+        "to": "2014"
+       },
+       {
+        "company": "Aarti Drugs Limited",
+        "role": "Managing Director",
+        "from": "2014",
+        "to": "not stated"
+       },
+       {
+        "company": "Aarti Industries Limited",
+        "role": "Vice-Chairman & Managing Director",
+        "from": "not stated",
+        "to": "not stated"
+       },
+       {
+        "company": "Aarti Pharmalabs Limited",
+        "role": "Chairman",
+        "from": "not stated",
+        "to": "not stated"
+       }
+      ],
+      "profile": "Shri Rashesh C. Gogri has been associated with the Company as Managing Director since September 2014, having earlier served as Whole- time Director from October 2012. He holds a degree in Production Engineering from Mumbai University and brings more than 27 years of experience in Production, Marketing and Project Implementation in the chemical and pharmaceutical industry. He also serves as Vice- Chairman & Managing Director of Aarti Industries Limited and as Chairman of Aarti Pharmalabs Limited."
+     },
+     "status": "effective",
+     "announced_on": "2026-07-31",
+     "quote": "Retirement of Shri Prakash M. Patil, Chairman, Managing Director and Chief Executive Officer (CEO) of the Company with effect from the close of business hours on September 30, 2026."
+    },
+    {
+     "seat": "MD",
+     "designation_as_written": "Managing Director",
+     "is_change": false,
+     "not_a_change_because": "other: one of several Managing Directors. Rashesh C. Gogri, Managing Director since 2014, was made Chairman in addition to that role and takes the top seat. No CEO title is given to Adhish P. Patil; his move out of the CFO seat is reported separately",
+     "outgoing": {
+      "name": "",
+      "last_day": "not stated",
+      "reason": "not stated",
+      "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": "No formal role stated; the Board requested him to continue his association with the Company for guidance, strategic support and smooth transition"
+      "stays_on_as": ""
      },
      "incoming": {
       "name": "Adhish Prakash Patil",
@@ -1991,7 +1824,7 @@
      },
      "status": "effective",
      "announced_on": "2026-07-31",
-     "quote": "Starting October 1st 2026, Mr. Prakash M. Patil retired as Chairman, Managing Director and CEO after a lifetime of dedicated service to the Company."
+     "quote": "Shri Adhish P. Patil (DIN: 02629496) as the Managing Director for a period of 5 (five) years with effect from October 1, 2026."
     },
     {
      "seat": "CFO",
@@ -2002,9 +1835,9 @@
       "name": "Adhish Prakash Patil",
       "last_day": "2026-09-30",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Relinquishment of the position of Chief Financial Officer consequent upon his promotion (appointment) as Managing Director of the Company",
+      "reason_in_their_words": "Consequent to my appointment as the Managing Director of the Company, I hereby relinquish the position of Chief Financial Officer (CFO) of the Company with effect from the close of business hours on September 30, 2026.",
       "in_seat_since": "2014-04",
-      "stays_on_as": "Managing Director (he will continue to support and oversee the functions under the purview of CFO)"
+      "stays_on_as": "Managing Director (will continue to support and oversee the functions under the purview of CFO)"
      },
      "incoming": {
       "name": "",
@@ -2020,108 +1853,28 @@
      "status": "seat vacant — no successor named",
      "announced_on": "2026-09-30",
      "quote": "Consequently, Shri Adhish P. Patil has relinquished the position of Chief Financial Officer of the Company with effect from the close of business hours on September 30, 2026."
-    },
-    {
-     "seat": "CMD",
-     "designation_as_written": "Chairman of the Company, in addition to his existing role as Managing Director",
-     "is_change": false,
-     "not_a_change_because": "same person, new title",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Rashesh C. Gogri",
-      "effective": "2026-10-01",
-      "interim": false,
-      "from_where": "promoter family",
-      "age": "not stated",
-      "qualifications": "degree in Production Engineering from Mumbai University",
-      "experience_years": "more than 27 years",
-      "previous_roles": [
-       {
-        "company": "Aarti Drugs Limited",
-        "role": "Managing Director",
-        "from": "2014",
-        "to": "not stated"
-       },
-       {
-        "company": "Aarti Drugs Limited",
-        "role": "Whole-time Director",
-        "from": "2012",
-        "to": "2014"
-       },
-       {
-        "company": "Aarti Industries Limited",
-        "role": "Vice-Chairman & Managing Director",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Aarti Pharmalabs Limited",
-        "role": "Chairman",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Shri Rashesh C. Gogri has been associated with the Company as Managing Director since September 2014, having earlier served as Whole-time Director from October 2012. He holds a degree in Production Engineering from Mumbai University and brings more than 27 years of experience in Production, Marketing and Project Implementation in the chemical and pharmaceutical industry. He also serves as Vice-Chairman & Managing Director of Aarti Industries Limited and as Chairman of Aarti Pharmalabs Limited."
-     },
-     "status": "effective",
-     "announced_on": "2026-07-31",
-     "quote": "In recognition of his contributions and as part of the Company's leadership transition, on the basis of the recommendation of Nomination and Remuneration Committee, the Board has elevated him to the position of Chairman of the Company, in addition to his existing role as Managing Director."
-    },
-    {
-     "seat": "MD",
-     "designation_as_written": "Joint Managing Director",
-     "is_change": false,
-     "not_a_change_because": "deputy or joint seat",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Harshit Manilal Savla",
-      "effective": "2027-06-01",
-      "interim": false,
-      "from_where": "promoter family",
-      "age": "not stated",
-      "qualifications": "Commerce Graduate",
-      "experience_years": "more than 38 years",
-      "previous_roles": [],
-      "profile": "Shri Harshit M. Savla is the Joint Managing Director of the Company. He is associated with the Company since 1987. He is a Commerce Graduate having more than 38 years of experience in Finance, Exports and Administration. He played a crucial role in expanding the API and Formulation business of the Company."
-     },
-     "status": "announced, not yet effective",
-     "announced_on": "2026-07-31",
-     "quote": "Re-appointment of Shri Harshit Manilal Savla (DIN: 00005340) as the Joint Managing Director of the Company for the period of five years with effect from June 01, 2027."
     }
    ],
-   "read": "Aarti Drugs' filings record a leadership transition: Prakash M. Patil retired as Chairman, Managing Director and CEO on 2026-09-30, CFO Adhish P. Patil became Managing Director on 2026-10-01 leaving the CFO seat vacant, and existing Managing Director Rashesh C. Gogri additionally became Chairman."
+   "read": "Aarti Drugs' Chairman, MD & CEO Prakash M. Patil took early retirement effective 2026-09-30. MD Rashesh C. Gogri became Chairman & MD, and CFO Adhish P. Patil became an MD from 2026-10-01, leaving the CFO seat vacant; the company says it will appoint a CFO in due course.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ACC::seat": {
-  "stamp": "f22d8d314a9cf8cce29f07cae93f7c9b",
+  "stamp": "926b21ffdefabb73586acac6c8d42b91",
   "answer": {
    "changes": [
     {
      "seat": "CFO",
      "designation_as_written": "Chief Financial Officer (Key Managerial Personnel)",
-     "is_change": true,
-     "not_a_change_because": "",
+     "is_change": false,
+     "not_a_change_because": "other: falls before the period — announced 2025-11-21 and effective 2025-11-22, before the window opens on 2025-12-17; no filing in the window reports a CFO or CEO change",
      "outgoing": {
       "name": "Rakesh Tiwary",
       "last_day": "2025-11-21",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Pursuant to ongoing leadership development-process across the Adani portfolio of companies, I will be transitioning to a new role within Adani portfolio of companies w.e.f. November 22, 2025.",
+      "reason_in_their_words": "Pursuant to the ongoing leadership development process across the Adani Group, Mr. Rakesh Tiwary will be assuming a new role within the Adani portfolio of companies.",
       "in_seat_since": "not stated",
-      "stays_on_as": "a new role within the Adani portfolio of companies (role not named)"
+      "stays_on_as": "a new role within the Adani portfolio of companies"
      },
      "incoming": {
       "name": "Rohit Soni",
@@ -2129,30 +1882,24 @@
       "interim": false,
       "from_where": "group company",
       "age": "not stated",
-      "qualifications": "Chartered Accountant; alumnus of Harvard Business School’s General Management Program",
+      "qualifications": "Chartered Accountant, as well as an alumnus of Harvard Business School’s General Management Program",
       "experience_years": "not stated",
       "previous_roles": [
        {
         "company": "Adani New Industries Limited (ANIL)",
-        "role": "Chief Financial Officer",
+        "role": "Chief Financial Officer (CFO)",
         "from": "2024",
-        "to": "not stated"
+        "to": "2025"
        },
        {
         "company": "Adani Energy Solutions Limited (AESL)",
-        "role": "Chief Financial Officer",
+        "role": "CFO",
         "from": "2021",
         "to": "2024"
        },
        {
         "company": "Vedanta Group",
-        "role": "Chief Procurement Officer",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "various Vedanta Companies",
-        "role": "CFO",
+        "role": "Chief Procurement Officer and also as CFO for various Vedanta Companies",
         "from": "not stated",
         "to": "not stated"
        }
@@ -2164,25 +1911,26 @@
      "quote": "Mr. Rohit Soni, who served as Chief Financial Officer of Adani New Industries Limited (ANIL), will assume the role of Chief Financial Officer of the Company (Key Managerial Personnel) effective from November 22, 2025."
     }
    ],
-   "read": "The only filing is ACC's 2025-11-21 disclosure of a CFO change (Rakesh Tiwary out at close of 2025-11-21, Rohit Soni in from 2025-11-22), which was announced and took effect before the 2025-11-26 to 2026-11-26 period; the documents show no CEO or CFO change dated inside the period, and Vinod Bahety is listed as Wholetime Director and Chief Executive Officer with no change stated."
+   "read": "The only filing, dated 2025-11-21, reports that Rakesh Tiwary handed the CFO seat to Rohit Soni from 2025-11-22, before the period starts; Vinod Bahety is listed as Wholetime Director and Chief Executive Officer with no change, so the documents show no CEO or CFO change between 2025-12-17 and 2026-12-17.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AARTIPHARM::seat": {
-  "stamp": "520a2b76ec38bee5a0c737de3f841ff8",
+  "stamp": "d8b4533ca80d7046d1cda291d0c60aca",
   "answer": {
    "changes": [
     {
-     "seat": "MD",
-     "designation_as_written": "Managing Director (Smt. Hetal Gogri Gala was \"Vice Chairperson and Managing Director\"; Shri Rashesh C. Gogri, already Chairman, signs the 28 October 2026 results as \"Chairman & Managing Director\")",
+     "seat": "CMD",
+     "designation_as_written": "Managing Director (signing as Chairman & Managing Director)",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
       "name": "Hetal Gogri Gala",
-      "last_day": "not stated",
+      "last_day": "2026-09-30",
       "reason": "moved to another role in the company or group",
       "reason_in_their_words": "Change in role",
       "in_seat_since": "not stated",
-      "stays_on_as": "Whole-time Director of the Company with effect from October 1, 2026"
+      "stays_on_as": "Whole-time Director"
      },
      "incoming": {
       "name": "Rashesh C. Gogri",
@@ -2195,12 +1943,12 @@
       "previous_roles": [
        {
         "company": "Aarti Pharmalabs Limited",
-        "role": "Chairman; Non-Executive Director",
+        "role": "Chairman (Non-Executive Director)",
         "from": "not stated",
         "to": "2026"
        }
       ],
-      "profile": "not stated"
+      "profile": "Not Applicable (since it is change in role and not a new appointment)"
      },
      "status": "effective",
      "announced_on": "2026-09-22",
@@ -2225,7 +1973,7 @@
       "interim": false,
       "from_where": "external",
       "age": "not stated",
-      "qualifications": "qualified Chartered Accountant from the Institute of Chartered Accountants of India (ICAI); Bachelors Degree in Commerce; General Management Program from the Indian School of Business (ISB)",
+      "qualifications": "Chartered Accountant from the Institute of Chartered Accountants of India (ICAI); Bachelors Degree in Commerce; General Management Program from the Indian School of Business (ISB)",
       "experience_years": "over 18 years",
       "previous_roles": [
        {
@@ -2263,28 +2011,31 @@
      },
      "status": "effective",
      "announced_on": "2026-10-28",
-     "quote": "Appointment of Smt. Vibha Thakkar as the Chief Financial Officer (CFO) and Key Managerial Personnel of the Company w.e.f October 31, 2026 upon the recommendation of the Nomination and Remuneration Committee and Audit Committee."
+     "quote": "Noted and taken on record, the resignation of Shri. Piyush Lakhani from the position of Chief Financial Officer (CFO) and Key Managerial Personnel of the Company to pursue an alternate career opportunity outside the organization."
     }
    ],
-   "read": "The filings cover the 2025 and 2026 AGM proceedings, the September 2026 change in directorate and the October 2026 board meeting on the September-quarter results; both seats changed, while Shri Narendra J. Salvi, also named as a Managing Director, has no change reported and Shri Rajendra Gogri's cessation is that of a non-executive director."
+   "read": "The filings show two changes in the period: the Chairman, Rashesh C. Gogri, became Managing Director from 2026-10-01, replacing Hetal Gogri Gala as Managing Director, while she became Whole-time Director; and CFO Piyush Lakhani resigned, with Vibha Thakkar taking over from 2026-10-31. Narendra J. Salvi stays on as a second Managing Director.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ABSLAMC::seat": {
-  "stamp": "c24b20b2fffa1940a865e329f378933b",
+  "stamp": "3379d2de05e44fd661f1357657a1f645",
   "answer": {
    "changes": [],
-   "read": "Between 2025-11-26 and 2026-11-26 these filings report only senior-management changes below the chief executive and finance seats — Chief Investment Officer Mahesh Patil's resignation and the new CIO-Equity, CIO-Fixed Income, Co-CIO Debt and Chief Technology Officer roles (January 2026), Head - Alternate Investments, Fixed Income (Amit Kansal out, Karan Dave in, April 2026), Head - Passives Business (Deepak Yadav resigned, April 2026), Head - Marketing and Chief Operations Officer (June 2026), and Chief Information Security Officer (September 2026) — with no change stated to the Managing Director & CEO or the CFO, the resignation letters being merely addressed to \"The Managing Director & CEO\"."
+   "read": "Between 2025-12-17 and 2026-12-17 the filings report only senior-management changes below the CEO and CFO seats: on 2026-01-07 the Chief Investment Officer, Mahesh Patil, resigned, investment roles were reshuffled and a Chief Technology Officer was appointed; on 2026-03-12 the Head - Alternate Investments, Fixed Income changed; on 2026-04-10 the Head - Passives Business resigned; on 2026-06-22 the Head - Marketing and the Chief Operations Officer changed; and on 2026-09-18 the CISO changed. No filing appoints, re-designates or records the departure of a Managing Director & CEO or a CFO, and the October 2025 results are signed by the Managing Director and CEO (DIN 02928193).",
+   "_model": "claude-opus-5-5"
   }
  },
  "ADANIENT::seat": {
-  "stamp": "3573c4d12fd257201c3fc22cac98674e",
+  "stamp": "db4a2f9be5c25b27eedeb6ac10cbc7f8",
   "answer": {
    "changes": [],
-   "read": "The only filing (2025-08-09) reports an Independent Director, Mr. Hemant Nerurkar, ceasing on completion of his second term and Mr. Bharat Kanaiyalal Sheth being appointed as an Additional Director (Non-Executive, Independent) of Adani Enterprises, and the April 2026 earnings-call passage discusses selling in India versus exports; neither states any change in the company's chief executive or CFO seat between 2025-11-26 and 2026-11-26."
+   "read": "No filing text was provided; the only material is an April 2026 earnings-call passage in which Robbie Singh answers a question about selling in India versus exporting in FY'27, and it says nothing about any change of the company's chief executive or chief financial officer.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ABREL::seat": {
-  "stamp": "a611de926f6d2cfa4cc3efaa474d7df4",
+  "stamp": "cbd1f87f69d85d053a2b725a36e7be53",
   "answer": {
    "changes": [
     {
@@ -2310,7 +2061,7 @@
       "experience_years": "more than 30 years",
       "previous_roles": [
        {
-        "company": "Birla Estates Private Limited (BEPL)",
+        "company": "Birla Estates Private Limited (BEPL), a wholly owned subsidiary of the Company",
         "role": "Chief Financial Officer and Key Managerial Personnel",
         "from": "2023",
         "to": "not stated"
@@ -2350,7 +2101,7 @@
      },
      "status": "effective",
      "announced_on": "2026-01-28",
-     "quote": "Appointment of Mr. Keyur Shah as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company w.e.f. 1st March, 2026 as recommended by the Nomination and Remuneration Committee and Audit Committee."
+     "quote": "This is to inform you pursuant to the Listing Regulations that based on the recommendation of the Nomination and Remuneration Committee and Audit Committee, the Board of Directors ('Board') at its meeting held today i.e. Wednesday, 28th January, 2026 has approved the appointment of Mr. Keyur Shah as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company w.e.f. 1st March, 2026."
     },
     {
      "seat": "CEO",
@@ -2361,7 +2112,7 @@
       "name": "Ajay Kumar Gupta",
       "last_day": "2026-09-16",
       "reason": "not stated",
-      "reason_in_their_words": "ceased to hold his position on account of sale of the CPP business division to ITC Limited as a going concern on slump sale basis",
+      "reason_in_their_words": "on account of sale of its Century Pulp & Paper business division to ITC Limited as a going concern on a slump sale basis.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -2378,26 +2129,27 @@
      },
      "status": "effective",
      "announced_on": "2026-09-16",
-     "quote": "Mr. Ajay Kumar Gupta -CEO of erstwhile Century Pulp and Paper ('CPP') business division has ceased to hold his position on account of sale of the CPP business division to ITC Limited as a going concern on slump sale basis as informed earlier vide our letter dated 1st August, 2026 and therefore, he has ceased as Senior Management Personnel ('SMP') of the Company w.e.f. 16th September, 2026."
+     "quote": "Pursuant to the Listing Regulations read with SEBI Master Circular, this is to inform you that Mr. Ajay Kumar Gupta -CEO of erstwhile Century Pulp and Paper ('CPP') business division has ceased to hold his position on account of sale of the CPP business division to ITC Limited as a going concern on slump sale basis as informed earlier vide our letter dated 1st August, 2026 and therefore, he has ceased as Senior Management Personnel ('SMP') of the Company w.e.f. 16th September, 2026."
     }
    ],
-   "read": "The filings cover the CFO succession at Aditya Birla Real Estate (Snehal Shah superannuating on 28 February 2026, Keyur Shah taking over from 1 March 2026), the Q3 FY26 results, and the cessation of the head of the sold Century Pulp and Paper division as senior management."
+   "read": "The CFO changed: Snehal Shah retired at the close of 2026-02-28 and Keyur Shah took over on 2026-03-01. The only other filing records a division CEO leaving after the pulp and paper business was sold to ITC, and no filing reports a change in the company's chief executive.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ABFRL::seat": {
-  "stamp": "0c49082841650fa1325491e5a1f86f40",
+  "stamp": "4188729a59360cc84172de5d75f66cf8",
   "answer": {
    "changes": [
     {
      "seat": "CFO",
-     "designation_as_written": "Chief Financial Officer (“CFO”) & KMP of the Company",
+     "designation_as_written": "Chief Financial Officer (“CFO”) & KMP",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
       "name": "Jagdish Bajaj",
       "last_day": "2026-12-31",
       "reason": "retirement",
-      "reason_in_their_words": "He will retire from the services of the Company and will also cease to be CFO & KMP of the Company with effect from closure of business hours of December 31, 2026",
+      "reason_in_their_words": "Cessation as Chief Financial Officer & Key Managerial Personnel with effect from closure of business hours on December 31, 2026, due to retirement.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -2421,9 +2173,15 @@
         "role": "key Corporate Finance roles",
         "from": "2015",
         "to": "not stated"
+       },
+       {
+        "company": "Aditya Birla Fashion and Retail Limited",
+        "role": "Chief Financial Officer (Designate) & SMP",
+        "from": "2026",
+        "to": "2026"
        }
       ],
-      "profile": "Mr. Nikhil is a seasoned finance leader with over 26 years of experience. He joined the group in 2015 and has spent ~11 years in key Corporate Finance roles. He is currently serving as President – Corporate Finance at Aditya Birla Management Corporation Private Limited. At Aditya Birla Group, he has led several large and complex M&A, capital raises and restructuring initiatives, playing a central role in key cement acquisitions, telecom consolidation, fund raising for financial services businesses, fashion retail and renewable energy and has led group-level mergers, demergers and divestures."
+      "profile": "Mr. Nikhil is a seasoned finance leader with over 26 years of experience. He joined the group in 2015 and has spent ~11 years in key Corporate Finance roles. He is currently serving as President – Corporate Finance at Aditya Birla Management Corporation Private Limited. At Aditya Birla Group, he has led several large and complex M&A, capital raises and restructuring initiatives, playing a central role in key cement acquisitions, telecom consolidation, fund raising for financial services businesses, fashion retail and renewable energy and has led group-level mergers, demergers and divestures. Mr. Nikhil is a Chartered Accountant and a Commerce graduate and has been recognized with the Exceptional Contributor Award for Functional Excellence (2019)."
      },
      "status": "announced, not yet effective",
      "announced_on": "2026-03-24",
@@ -2438,9 +2196,9 @@
       "name": "Sangeeta Tanwani",
       "last_day": "2026-07-31",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Cessation of Ms. Sangeeta Tanwani as Whole-time Director and CEO - Pantaloons of the Company with effect from closure of business hours on July 31, 2026 on account of an internal movement within the Aditya Birla Group.",
+      "reason_in_their_words": "due to my transition into a different role within the Aditya Birla Group.",
       "in_seat_since": "not stated",
-      "stays_on_as": "Non-Executive Non-Independent Director w.e.f. August 1, 2026, for a period of 2 years i.e. up to July 31, 2028 (subject to approval of shareholders)"
+      "stays_on_as": "Non-Executive Non-Independent Director w.e.f. August 1, 2026"
      },
      "incoming": {
       "name": "Suraj Bahirwani",
@@ -2484,7 +2242,7 @@
     },
     {
      "seat": "CEO",
-     "designation_as_written": "CEO - OWND! and SMP of the Company",
+     "designation_as_written": "CEO - OWND! and SMP",
      "is_change": false,
      "not_a_change_because": "division or subsidiary seat",
      "outgoing": {
@@ -2506,7 +2264,7 @@
       "previous_roles": [
        {
         "company": "Inditex",
-        "role": "senior role; helped build Zara’s presence in Italy",
+        "role": "helped build Zara’s presence in Italy",
         "from": "not stated",
         "to": "not stated"
        },
@@ -2518,23 +2276,24 @@
        },
        {
         "company": "Diesel",
-        "role": "senior role; led key strategic initiatives",
+        "role": "led key strategic initiatives",
         "from": "not stated",
         "to": "not stated"
        }
       ],
-      "profile": "Mr. Marco is a Global fashion retail leader with 30+ years of experience. He has held senior roles across major international brands, including Inditex – where he helped build Zara’s presence in Italy and served as CEO of Bershka and Diesel, where he led key strategic initiatives. He brings deep expertise in fast fashion, brand turnaround, and youth‑centric retail."
+      "profile": "Mr. Marco is a Global fashion retail leader with 30+ years of experience. He has held senior roles across major international brands, including Inditex – where he helped build Zara’s presence in Italy and served as CEO of Bershka and Diesel, where he led key strategic initiatives. He brings deep expertise in fast fashion, brand turnaround, and youth-centric retail."
      },
      "status": "effective",
      "announced_on": "2026-03-24",
      "quote": "Based on the recommendation of NRC, Board has appointed Mr. Marco Agnolin as CEO - OWND! and SMP of the Company with effect from April 6, 2026."
     }
    ],
-   "read": "Two ABFRL filings (2026-03-24 and 2026-06-15) announce a CFO succession (Jagdish Bajaj retiring 2026-12-31, Nikhil Modha taking over 2027-01-01) and changes in the divisional CEO seats of Pantaloons and OWND!; the company's Managing Director seat is not reported as changing."
+   "read": "In the board outcome of 2026-03-24, ABFRL announced that CFO Jagdish Bajaj will retire on 2026-12-31 and Nikhil Modha will become CFO from 2027-01-01. The same filing and the one of 2026-06-15 also cover changes to the CEO seats of the Pantaloons and OWND! businesses, which are division seats. The documents name no change to the company's own Managing Director.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AETHER::seat": {
-  "stamp": "ab16da1a4982c8a94907103626f6ca7c",
+  "stamp": "1414f4fdb207a58dc2d3b91c78bf83cc",
   "answer": {
    "changes": [
     {
@@ -2543,15 +2302,15 @@
      "is_change": false,
      "not_a_change_because": "re-appointment",
      "outgoing": {
-      "name": "",
+      "name": "Ashwin Jayantilal Desai",
       "last_day": "not stated",
       "reason": "not stated",
       "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "stays_on_as": "Managing Director"
      },
      "incoming": {
-      "name": "Ashwin Desai",
+      "name": "Ashwin Jayantilal Desai",
       "effective": "2026-10-01",
       "interim": false,
       "from_where": "promoter family",
@@ -2573,11 +2332,12 @@
      "quote": "Re-appointment of Mr. Ashwin Desai (DIN: 00038386) as a Managing Director of the Company for a further period of 5 years, effective from October 1, 2026, subject to the approval of Shareholders in the forthcoming Annual General Meeting of the Company, as annexed."
     }
    ],
-   "read": "The 31 July 2026 board-meeting outcome approves Q1 results, re-appoints the sitting Managing Director Ashwin Desai and three Whole-time Directors for a further 5 years from 1 October 2026, and appoints internal and cost auditors and designates senior managerial personnel — no change in the chief executive or CFO seat."
+   "read": "The only filing is the 2026-07-31 board meeting outcome: Q1 FY27 results, a 5-year re-appointment of the same Managing Director (Ashwin Desai) from 2026-10-01, re-appointment of three Whole-time Directors, new internal and cost auditors, six employees named Senior Managerial Personnel, and the AGM date. Neither the chief executive nor the CFO seat changes. No CFO appointment or exit is disclosed. Purnima Desai leads finance, but as a Whole-time Director, not as CFO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ADANIENSOL::seat": {
-  "stamp": "e0b6436164e8787e4df59912ffd2257c",
+  "stamp": "5173bf34f71df0fb1f55e6c417700121",
   "answer": {
    "changes": [
     {
@@ -2589,7 +2349,7 @@
       "name": "Kunjal Mehta",
       "last_day": "2026-05-30",
       "reason": "resignation",
-      "reason_in_their_words": "Resignation due to personal reasons .",
+      "reason_in_their_words": "Resignation due to personal reasons.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -2600,7 +2360,7 @@
       "from_where": "group company",
       "age": "not stated",
       "qualifications": "Chartered Accountant",
-      "experience_years": "30 years of experience in finance and accounting disciplines",
+      "experience_years": "30 years",
       "previous_roles": [
        {
         "company": "Adani Green Energy Limited",
@@ -2615,36 +2375,25 @@
         "to": "not stated"
        },
        {
-        "company": "A WL Agri Business Limited (formerly A dani Wilmar Limited )",
-        "role": "senior leadership position",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Adani Advisory LLP",
-        "role": "senior leadership position",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
         "company": "Adani Group",
-        "role": "senior leadership position s across multiple group businesses",
+        "role": "senior leadership positions across multiple group businesses",
         "from": "2000",
         "to": "not stated"
        }
       ],
-      "profile": "Mr. Ashok Jagetiya is a Chartered Accountant and seasoned finance professional with 30 years of experience in finance and accounting disciplines. He bring deep insight in the area of financial management and strategy, capital allocation, treasury operation s, merger & acquisition, governance, statutory compliance and risk management across diversified sectors of FMCG, Energy, Family Office and Natural Resources. Mr. Jagetiya has been associated with Adani Group since 2000 and has served at senior leadership position s across multiple group businesses"
+      "profile": "Mr. Ashok Jagetiya is a Chartered Accountant and seasoned finance professional with 30 years of experience in finance and accounting disciplines. He bring deep insight in the area of financial management and strategy, capital allocation, treasury operations, merger & acquisition, governance, statutory compliance and risk management across diversified sectors of FMCG, Energy, Family Office and Natural Resources. Mr. Jagetiya has been associated with Adani Group since 2000 and has served at senior leadership positions across multiple group businesses, including AWL Agri Business Limited (formerly Adani Wilmar Limited), Adani Advisory LLP, Adani Green Energy Limited, and Natural Resource business."
      },
      "status": "effective",
      "announced_on": "2026-05-30",
-     "quote": "Approved the  appointment of Mr. Ashok Jagetiya  as the Chief Financial Officer and Key Managerial Personnel of the Company, with effect from 31st May, 2026 , based on the recommendation of the Nomination and Remuneration Committee and the Audit Committee  of the Company."
+     "quote": "Approved the appointment of Mr. Ashok Jagetiya as the Chief Financial Officer and Key Managerial Personnel of the Company, with effect from 31st May, 2026, based on the recommendation of the Nomination and Remuneration Committee and the Audit Committee of the Company."
     }
    ],
-   "read": "A single filing of 30 May 2026 reporting the resignation of CFO Kunjal Mehta and the appointment of Ashok Jagetiya as CFO from 31 May 2026; the Managing Director (Anil Sardana) and Whole-time Director & CEO (Kandarp Patel) are only listed as KMP, with no change stated."
+   "read": "The May 30, 2026 Regulation 30 filing reports that CFO Kunjal Mehta resigned and Ashok Jagetiya was appointed CFO. The filing lists Anil Sardana as Managing Director and Kandarp Patel as Whole-time Director & CEO, but it does not report any change to the chief executive seat.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ADANIPORTS::seat": {
-  "stamp": "392a1ddd8e721d182264dc5a104f40c5",
+  "stamp": "0eb50d909c1e757d6c41604bd88e417f",
   "answer": {
    "changes": [
     {
@@ -2658,7 +2407,7 @@
       "reason": "moved to another role in the company or group",
       "reason_in_their_words": "will relinquish his position as Chief Financial Officer of the Company as he will transition to a new role within the Adani's portfolio & Companies",
       "in_seat_since": "not stated",
-      "stays_on_as": "a new role within the Adani's portfolio & Companies (role not specified)"
+      "stays_on_as": "new role within the Adani's portfolio & Companies"
      },
      "incoming": {
       "name": "Sreedhar Krishna Menon",
@@ -2676,30 +2425,31 @@
         "to": "2026"
        }
       ],
-      "profile": "not stated"
+      "profile": "who is currently serving as Chief Financial Officer of AdaniConnex, (a group Company)"
      },
      "status": "effective",
      "announced_on": "2026-02-03",
      "quote": "Mr. Sreedhar Krishna Menon, who is currently serving as Chief Financial Officer of AdaniConnex, (a group Company) will assume the role of Chief Financial Officer and Key Managerial Personnel of the Company effective from March 1, 2026."
     }
    ],
-   "read": "Board-meeting outcomes of February and April 2026 with financial results, a CFO handover from D. Muthukumaran to Sreedhar Krishna Menon effective March 1, 2026, non-executive director changes (Gujarat Maritime Board nominee), a senior management exit, an internal auditor change and a media release; Karan Adani remains Managing Director and Ashwani Gupta remains CEO & Whole Time Director with no change stated."
+   "read": "The CFO changed in this period. The chief executive did not: in the 2026-02-03 KMP list and the 2026-03-27 media release, Ashwani Gupta is still CEO & Whole Time Director and Karan Adani is still Managing Director. The other changes were not to either seat: Dr. Ajay Kumar was appointed a non-executive director, Rajkumar Beniwal resigned as a director, Rakshit Shah left senior management, and the internal auditor was replaced.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ABDL::seat": {
-  "stamp": "7274c0ba16ce38a6d042e86a19d4dfbb",
+  "stamp": "63b25b0a7ab6dcc0883ac28af2df7ed6",
   "answer": {
    "changes": [
     {
      "seat": "MD",
-     "designation_as_written": "Managing Director and Key Managerial Personnel (KMP)",
+     "designation_as_written": "Managing Director & KMP",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
       "name": "Alok Gupta",
       "last_day": "2026-05-31",
       "reason": "resignation",
-      "reason_in_their_words": "I would like to step down from the position of Managing Director of the Company with effect from close of business hours of May 31, 2026, before the end of the tenure.",
+      "reason_in_their_words": "stepping down before the end of his tenure, (tenure ends on August 31, 2026) as Managing Director and KMP",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -2712,12 +2462,6 @@
       "qualifications": "not stated",
       "experience_years": "over three decades",
       "previous_roles": [
-       {
-        "company": "Allied Blenders and Distillers Limited",
-        "role": "Managing Director - Designate and Senior Management Personnel",
-        "from": "2026",
-        "to": "2026"
-       },
        {
         "company": "Radico Khaitan",
         "role": "Chief Operating Officer",
@@ -2745,7 +2489,7 @@
     },
     {
      "seat": "CFO",
-     "designation_as_written": "Chief Financial Officer (\"CFO\") and Key Managerial Personnel",
+     "designation_as_written": "Chief Financial Officer",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
@@ -2762,20 +2506,20 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "Bachelor’s degree in Commerce from the University of Bombay; Associate Member of the Institute of Chartered Accountants of India (ICAI)",
+      "qualifications": "Bachelor’s degree in Commerce from the University of Bombay and is an Associate Member of the Institute of Chartered Accountants of India (ICAI)",
       "experience_years": "over 3 decades",
       "previous_roles": [
-       {
-        "company": "Allied Blenders and Distillers Limited",
-        "role": "senior management advisory role",
-        "from": "2024",
-        "to": "not stated"
-       },
        {
         "company": "Allied Blenders and Distillers Limited",
         "role": "Chief Financial Officer",
         "from": "2010",
         "to": "2024"
+       },
+       {
+        "company": "Allied Blenders and Distillers Limited",
+        "role": "senior management advisory role",
+        "from": "2024",
+        "to": "2026"
        },
        {
         "company": "Jubilant Oil & Gas Private Limited",
@@ -2790,15 +2534,15 @@
         "to": "not stated"
        }
       ],
-      "profile": "With over 3 decades of experience, he has held the position of Chief Financial Officer since 2003 across multiple organizations, including Allied Blenders from 2010 to 2024, bringing deep institutional knowledge and strategic financial expertise. Post September 2024, in recognition of his significant contribution and institutional knowledge, he was retained in a senior management advisory role."
+      "profile": "Ramki holds a Bachelor’s degree in Commerce from the University of Bombay and is an Associate Member of the Institute of Chartered Accountants of India (ICAI). With over 3 decades of experience, he has held the position of Chief Financial Officer since 2003 across multiple organizations, including Allied Blenders from 2010 to 2024, bringing deep institutional knowledge and strategic financial expertise. Post September 2024, in recognition of his significant contribution and institutional knowledge, he was retained in a senior management advisory role."
      },
      "status": "effective",
      "announced_on": "2026-01-29",
-     "quote": "The appointment of Mr. Ramakrishnan Ramaswamy will be effective from February 02, 2026."
+     "quote": "Appointed former CFO, Mr. Ramakrishnan Ramaswamy, to resume the role of Chief Financial Officer and designated as KMP as well as SMP of the Company."
     },
     {
      "seat": "CFO",
-     "designation_as_written": "Chief Revenue Officer (\"CRO\") and KMP as well as SMP (the Annexure A table calls the resigning officer \"Chief Financial Officer\", while the covering letter and his resignation letter say Chief Revenue Officer)",
+     "designation_as_written": "Chief Revenue Officer (the annexure once misprints it as \"Chief Financial Officer\")",
      "is_change": false,
      "not_a_change_because": "other senior management",
      "outgoing": {
@@ -2842,120 +2586,22 @@
      "status": "effective",
      "announced_on": "2026-06-18",
      "quote": "Appointment of Mr. Monish Bhasin as the CRO and KMP as well as SMP of the Company, effective from July 1, 2026."
-    },
-    {
-     "seat": "CFO",
-     "designation_as_written": "Chief Financial Officer (“CFO”) and designated as Key Managerial Personnel (‘KMP’) as well as SMP",
-     "is_change": false,
-     "not_a_change_because": "other: a real CFO change, but effective 2025-10-10 and announced 2025-09-26, both before the period starting 2025-11-26",
-     "outgoing": {
-      "name": "Anil Somani",
-      "last_day": "2025-10-09",
-      "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Consequent upon change in my role within ABDL, I hereby relinquish from the position of CFO and KMP as well as SMP of the Company with effect from close of business hours on October 9, 2025.",
-      "in_seat_since": "not stated",
-      "stays_on_as": "continues to serve the Company on special projects"
-     },
-     "incoming": {
-      "name": "Jayantt Bhalchandra Manmadkar",
-      "effective": "2025-10-10",
-      "interim": false,
-      "from_where": "external",
-      "age": "not stated",
-      "qualifications": "Master's degree in Commerce; qualified Chartered Accountant (CA), Cost and Works Accountant (ICWA), and Company Secretary (CS)",
-      "experience_years": "over 32 years",
-      "previous_roles": [
-       {
-        "company": "Seagram India Pvt. Ltd.",
-        "role": "senior positions",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Brigade Enterprises Ltd.",
-        "role": "senior positions",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Mahindra Lifespace Developers Ltd.",
-        "role": "senior positions",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Sai Life Sciences Ltd.",
-        "role": "senior positions",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Cohance Lifesciences Ltd",
-        "role": "senior positions",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Wockhardt Ltd.",
-        "role": "senior positions",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Reliance Retail",
-        "role": "senior positions",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Mr. Jayantt Bhalchandra Manmadkar holds a Master's degree in Commerce and is a qualified Chartered Accountant (CA), Cost and Works Accountant (ICWA), and Company Secretary (CS). He brings with him over 32 years of rich experience in finance, strategy, and leadership roles across diverse industry sectors, including financial services, pharmaceuticals, research & development, manufacturing, real estate, and retail."
-     },
-     "status": "effective",
-     "announced_on": "2025-09-26",
-     "quote": "The appointment of Mr. Jayantt Bhalchandra Manmadkar will be effective from October 10, 2025."
     }
    ],
-   "read": "ABDL filings from September 2025 to September 2026 covering a Managing Director succession (Alok Gupta to Amar Sinha, effective June 1, 2026), a CFO change (Jayant Manmadkar to Ramakrishnan Ramaswamy, effective February 2, 2026), a Chief Revenue Officer change, an earlier pre-period CFO change, quarterly results, a consultant appointment and a product launch."
+   "read": "Both seats changed in the period. The CFO seat passed from Jayant Manmadkar to Ramakrishnan Ramaswamy, who had been CFO before, effective 2026-02-02. The Managing Director seat passed from Alok Gupta to Amar Sinha effective 2026-06-01, after Sinha was named MD-Designate on 2026-04-02. The 2026-06-18 change was to the Chief Revenue Officer, not the CFO, even though the annexure once calls it 'Chief Financial Officer'.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AGARWALEYE::seat": {
-  "stamp": "02afb984d5f0ad170ff5141b27a02190",
+  "stamp": "e61c29d76db09ea909912095c2040cbb",
   "answer": {
-   "changes": [
-    {
-     "seat": "CEO",
-     "designation_as_written": "Whole-time Director and Chief Executive Officer",
-     "is_change": false,
-     "not_a_change_because": "re-appointment",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Adil Agarwal",
-      "effective": "2025-09-24",
-      "interim": false,
-      "from_where": "not stated",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [],
-      "profile": "not stated"
-     },
-     "status": "effective",
-     "announced_on": "2025-09-24",
-     "quote": "To reappoint Dr. Adil Agarwal (DIN: 01074272), Whole-time Director and Chief Executive Officer, who retires by rotation and, being eligible, seeks reappointment."
-    }
-   ],
-   "read": "No CEO or CFO change between 2025-11-26 and 2026-11-26: the only filing in the period (2026-09-29) reports Independent Director Sanjay Anand ceasing on completion of his second term and still lists Dr. Adil Agarwal as Whole-Time Director & CEO, while the September 2025 AGM filings (before the period) record his re-appointment by rotation in the same seat; the CFO is not mentioned in any of the documents."
+   "changes": [],
+   "read": "These filings are the 2026-09-29 notice that Mr. Sanjay Anand ceased to be an Independent Director at the end of his second five-year term, with the board committees reconstituted and Dr. Adil Agarwal still listed as 'Whole -Time Director & CEO', plus the 2025-09-24/25 AGM proceedings and voting results, which fall before the period. In the AGM, Dr. Adil Agarwal, 'Whole-time Director and Chief Executive Officer', was reappointed on retiring by rotation and had his pay revised; that is a re-appointment, not a change. No filing names or changes a CFO, and no CEO or CFO change appears between 2025-12-17 and 2026-12-17.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AFFLE::seat": {
-  "stamp": "4cf11c5b7f633042bd213e14ed9adba1",
+  "stamp": "fd162bba56e3fbb95303c73eec37c0d9",
   "answer": {
    "changes": [
     {
@@ -2977,7 +2623,7 @@
       "interim": false,
       "from_where": "external",
       "age": "not stated",
-      "qualifications": "master’s degree in Computer Science",
+      "qualifications": "master's degree in Computer Science",
       "experience_years": "not stated",
       "previous_roles": [
        {
@@ -2993,25 +2639,27 @@
         "to": "not stated"
        }
       ],
-      "profile": "Sameer brings extensive leadership experience in global ad tech and digital media, with a strong track record of scaling revenue in developed markets. Most recently, he held senior roles at Verve, including CEO Verve and Chief Revenue Officer, leading glob al strategy, operations, and growth while strengthening relationships with advertisers, agencies, and publishers worldwide. Previously, he held senior leadership roles at InMobi, where he supported expansion across North America, Europe, and Asia. He holds  a master’s degree in Computer Science ."
+      "profile": "Sameer brings extensive leadership experience in global ad tech and digital media, with a strong track record of scaling revenue in developed markets. Most recently, he held senior roles at Verve, including CEO Verve and Chief Revenue Officer, leading glob al strategy, operations, and growth while strengthening relationships with advertisers, agencies, and publishers worldwide. Previously, he held senior leadership roles at InMobi, where he supported expansion across North America, Europe, and Asia. He holds  a master's degree in Computer Science ."
      },
      "status": "effective",
      "announced_on": "2026-01-02",
      "quote": "Pursuant to Regulation 30 read with Para A of Part A of Schedule III of the Listing Regulations, this is to inform that Mr. Sameer Sondhi has been appointed as Chief Executive Officer, North America and Chief Strategic Investments Officer, Developed Market s."
     }
    ],
-   "read": "The filings announce Sameer Sondhi's appointment on 2026-01-02 as CEO, North America and Chief Strategic Investments Officer, a regional senior-management post; Anuj Khanna Sohum is still named as Chairperson, MD & CEO, and no CFO change is mentioned."
+   "read": "Affle 3i Ltd. appointed Sameer Sondhi as CEO for North America and Chief Strategic Investments Officer for Developed Markets from 2026-01-02, a senior management role, while Anuj Khanna Sohum remains the company's Chairperson, MD & CEO. Neither filing says anything about the CFO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AHLUCONT::seat": {
-  "stamp": "13c4fabbf4c34003a92a8977e09938aa",
+  "stamp": "572f0dae3b7482d20cbf18a6388eaef9",
   "answer": {
    "changes": [],
-   "read": "No filing text was provided; the only material is passages from the February 2026 (Q3 FY26) and June 2026 (Q4 FY26) earnings calls, which introduce the same management participants both times — Shobhit Uppal as Deputy Managing Director, Vikas Ahluwalia as Director and Satbeer Singh as Chief Financial Officer — and discuss margins and order book, with no appointment, resignation or other change in the chief executive or CFO seat stated."
+   "read": "The only material is earnings-call passages (Q3 FY26 call of Feb 2026 and Q4 FY26 call of Jun 2026) that discuss results, margins and order book; both calls introduce the same management, Shobhit Uppal as Deputy Managing Director and Satbeer Singh as Chief Financial Officer, and no filing or call passage reports an appointment, resignation, re-designation or vacancy in the chief executive or CFO seat.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AEQUS::seat": {
-  "stamp": "325ecfac5a080d2d33f8bca63dc35440",
+  "stamp": "78e540189d609221fcbe5b3f620bca7c",
   "answer": {
    "changes": [
     {
@@ -3063,7 +2711,7 @@
     },
     {
      "seat": "MD",
-     "designation_as_written": "Co-Founder & Managing Director",
+     "designation_as_written": "Co-Founder and Managing Director",
      "is_change": false,
      "not_a_change_because": "re-appointment",
      "outgoing": {
@@ -3100,19 +2748,20 @@
      },
      "status": "effective",
      "announced_on": "2026-08-07",
-     "quote": "Further, the Board approved the re-appointment Mr. Rajeev Kaul (DIN: 01468590) as Director, who is liable to retire by rotation, offers himself for re-appointment, at the ensuing Annual General Meeting."
+     "quote": "Re-appointment of Mr. Rajeev Kaul (DIN: 01468590) as Managing Director, who is liable to retire by rotation, offers himself for re-appointment subject to the approval of the shareholders, at the ensuing Annual General Meeting."
     }
    ],
-   "read": "The filings cover the resignation of CFO Dinesh Iyer (last day 30 June 2026) and the appointment of Reenah Simon Joseph as CFO from 31 August 2026, the retire-by-rotation re-appointment of Managing Director Rajeev Kaul at the September 2026 AGM, and quarterly results and a joint-venture investment; Aravind Melligeri remains Executive Chairman and CEO throughout."
+   "read": "The CFO seat changed hands: Dinesh Iyer resigned for personal reasons, his last day was 2026-06-30, and Reenah Simon Joseph became CFO from 2026-08-31. The chief executive seat did not change: Aravind Melligeri stays Executive Chairman and CEO. Rajeev Kaul was only re-appointed as a director who retires by rotation, and as Managing Director he serves under the Executive Chairman and CEO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ACMESOLAR::seat": {
-  "stamp": "53a092687aae27f616e4aa3bb6006a52",
+  "stamp": "31329df43e71cda43f7561cd90052872",
   "answer": {
    "changes": [
     {
      "seat": "CFO",
-     "designation_as_written": "Group Chief Financial Officer / Chief Financial Officer",
+     "designation_as_written": "Group Chief Financial Officer",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
@@ -3176,17 +2825,17 @@
      "quote": "Mr. Rajat Kumar Singh has tendered resignation from the position of Group Chief Financial Officer of the Company vide letter dated February 28, 2026 due to personal reasons."
     },
     {
-     "seat": "MD & CEO",
-     "designation_as_written": "(Joint) Managing Director; continues as Chief Executive Officer (previously Whole Time Director and Chief Executive Officer)",
+     "seat": "CEO",
+     "designation_as_written": "(Joint) Managing Director ... Mr. Dhingra continues as Chief Executive Officer of the Company",
      "is_change": false,
-     "not_a_change_because": "same person, new title — Nikhil Dhingra already held the Chief Executive Officer seat and continues in it; his Whole-Time Director appointment was superseded by a (Joint) Managing Director appointment, which is also a joint seat; the May 2026 filing lists Manoj Kumar Upadhyay as Chairman and Managing Director and no filing reports his departure",
+     "not_a_change_because": "same person, new title",
      "outgoing": {
-      "name": "",
+      "name": "Nikhil Dhingra",
       "last_day": "not stated",
       "reason": "not stated",
       "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "in_seat_since": "2023-02",
+      "stays_on_as": "Chief Executive Officer and (Joint) Managing Director"
      },
      "incoming": {
       "name": "Nikhil Dhingra",
@@ -3198,16 +2847,16 @@
       "experience_years": "over 21 years of multi-sectoral experience",
       "previous_roles": [
        {
-        "company": "ACME Solar Holdings Limited",
-        "role": "Whole Time Director and Chief Executive Officer",
-        "from": "2023",
-        "to": "2026"
-       },
-       {
         "company": "Oriental Tollways",
         "role": "CEO",
         "from": "not stated",
         "to": "not stated"
+       },
+       {
+        "company": "ACME Solar Holdings Limited",
+        "role": "Whole-Time Director and Chief Executive Officer",
+        "from": "2023",
+        "to": "2026"
        },
        {
         "company": "ICICI Securities",
@@ -3238,14 +2887,15 @@
      },
      "status": "effective",
      "announced_on": "2026-10-03",
-     "quote": "Appointment of Mr. Nikhil Dhingra (DIN: 07835556) as (Joint) Managing Director of the Company for a period of 5 (five) years with effect from October 03, 2026 until October 02, 2031, subject to the approval of the members of the Company."
+     "quote": "His existing appointment as Whole-Time Director stands superseded. Mr. Dhingra continues as Chief Executive Officer of the Company."
     }
    ],
-   "read": "The filings report the resignation of Group CFO Rajat Kumar Singh and the appointment of Arun Chopra as CFO with effect from 2026-05-08, and the appointment of existing CEO Nikhil Dhingra as (Joint) Managing Director with effect from 2026-10-03, which is not a change of chief executive."
+   "read": "The CFO changed: Rajat Kumar Singh resigned and internal finance executive Arun Chopra took over from 2026-05-08. Separately, CEO Nikhil Dhingra was made (Joint) Managing Director on 2026-10-03 but stays CEO, so that is not a change. The other filings are FY26 results, an internal-auditor re-appointment and a list of authorised KMPs.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ACI::seat": {
-  "stamp": "1e97fd024f1326daf9519900b4910762",
+  "stamp": "7739f1205da8b50cc5199fad45c0af9d",
   "answer": {
    "changes": [
     {
@@ -3259,7 +2909,7 @@
       "reason": "moved to another role in the company or group",
       "reason_in_their_words": "To strengthen the leadership framework of the Company in view of future operational expansion, professionalization and growth trajectory.",
       "in_seat_since": "not stated",
-      "stays_on_as": "Executive Vice Chairman (Whole-time Director)"
+      "stays_on_as": "Executive Vice Chairman (Whole-time Director), for a term from January 22, 2026 to January 21, 2031"
      },
      "incoming": {
       "name": "Rampraveen Swaminathan",
@@ -3267,7 +2917,7 @@
       "interim": false,
       "from_where": "external",
       "age": "51",
-      "qualifications": "bachelor's degree in commerce, a PGDM in Finance & Strategy, and has completed Executive Education at Harvard Business School",
+      "qualifications": "a bachelor's degree in commerce, a PGDM in Finance & Strategy, and has completed Executive Education at Harvard Business School",
       "experience_years": "over 28 years",
       "previous_roles": [
        {
@@ -3346,42 +2996,15 @@
      },
      "status": "effective",
      "announced_on": "2026-11-24",
-     "quote": "Pursuant to Regulation 30 of SEBI LODR, we wish to inform you that Mr. Rajesh Nair has been appointed as Chief Executive Officer of SiCSem Private Limited (“SiCSem”), a step-down subsidiary of the Company, with effect from November 09, 2026."
-    },
-    {
-     "seat": "CFO",
-     "designation_as_written": "Key Managerial Personnel (Executive Director)",
-     "is_change": false,
-     "not_a_change_because": "other senior management",
-     "outgoing": {
-      "name": "N R Kannan",
-      "last_day": "2026-04-30",
-      "reason": "resignation",
-      "reason_in_their_words": "citing personal and family reasons",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "",
-      "effective": "not stated",
-      "interim": false,
-      "from_where": "not stated",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [],
-      "profile": "not stated"
-     },
-     "status": "effective",
-     "announced_on": "2026-01-19",
-     "quote": "Mr. N. R. Kannan, Key Managerial Personnel of the Company, has tendered his resignation vide letter dated January 19, 2026, citing personal and family reasons, effective from the close of business hours on April 30, 2026."
+     "quote": "Pursuant to Regulation 30 of SEBI LODR, we wish to inform you that Mr. Rajesh Nair has been appointed as Chief Executive Officer of SiCSem Private Limited (\"SiCSem\"), a step-down subsidiary of the Company, with effect from November 09, 2026."
     }
    ],
-   "read": "The filings cover a January 2026 board reshuffle in which P Ranjit moved from Managing Director to Executive Vice Chairman and Rampraveen Swaminathan became Managing Director from 2026-01-22, the resignation of N R Kannan (described only as KMP / Executive Director, not as CFO), quarterly and annual results, and a subsidiary CEO appointment at SiCSem; no CFO change is stated."
+   "read": "The chief executive seat changed: on 2026-01-19 the Board named Rampraveen Swaminathan Managing Director from 2026-01-22, and P Ranjit moved from Managing Director to Executive Vice Chairman. No filing reports a CFO change. The other changes in these filings are to other seats: Padma Chandrasekaran became Non-Executive Chairperson, Executive Director N R Kannan resigned (the filings call him KMP, not CFO), and a CEO was named at the subsidiary SiCSem.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AIIL::seat": {
-  "stamp": "ad2b5ac7d0fffee89ea1c9d5873b8b23",
+  "stamp": "60041fd4ca326b288ac7bb0d07faa8f4",
   "answer": {
    "changes": [
     {
@@ -3417,27 +3040,35 @@
         "role": "not stated",
         "from": "not stated",
         "to": "not stated"
+       },
+       {
+        "company": "Authum Investment & Infrastructure Limited",
+        "role": "Whole-time Director",
+        "from": "not stated",
+        "to": "not stated"
        }
       ],
       "profile": "Mr. Amit Dangi is a Chartered Accountant and Bachelor of Commerce Graduate. He has past experience of working with Ernst & Young and PricewaterhouseCoopers LLP two of the largest professional services firms in the world and are among the “Big Four” accounting firms. He has major roles in performing fundamental analysis to determine favourable investment opportunities and generally prefer to minimize risk while maximizing returns. He plays a pivotal role in operational activities of the company and manages investment opportunities along with the professional team of the company."
      },
      "status": "effective",
      "announced_on": "2026-06-01",
-     "quote": "Mr. Amit Kumar Jha has tendered his resignation as the Chief Financial Officer (CFO) of the Company with effect from close of business hours of June 01, 2026 to pursue better career opportunities."
+     "quote": "Mr. Amit Kumar Jha has tendered his resignation as the Chief Financial Officer of the Company with effect from close of business hours of June 01, 2026 to pursue better career opportunities."
     }
    ],
-   "read": "The filings report the resignation of CFO Amit Kumar Jha with effect from close of business on June 01, 2026 and the Board's August 25, 2026 appointment of Whole-time Director Amit K Dangi as Interim Chief Financial Officer until a new CFO is appointed, alongside re-appointment of two independent directors and the AGM notice; no chief executive change is stated."
+   "read": "Amit Kumar Jha resigned as CFO effective 2026-06-01. On 2026-08-25 the Board named Whole-time Director Amit K Dangi Interim CFO 'until a new Chief Financial Officer (CFO) is appointed', and a search for a permanent CFO is under way. The filings show no change in the chief executive seat. The Board also re-appointed independent directors Haridas Bhat and Rahul Bagaria, which does not involve either seat.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AKUMS::seat": {
-  "stamp": "6a00856be0756bdadc42f9ee235065da",
+  "stamp": "a8701b30147e5961927af7a11f39d0c4",
   "answer": {
    "changes": [],
-   "read": "Proceedings of Akums Drugs and Pharmaceuticals Limited's 22nd Annual General Meeting held on 2026-07-10, chaired by Managing Director Sandeep Jain, covering adoption of FY 2025-26 accounts, dividend, re-appointment of director Sanjay Sinha retiring by rotation, cost auditor remuneration and revision in remuneration of the two existing Managing Directors Sanjeev Jain and Sandeep Jain — no appointment, resignation or other change in the chief executive or CFO seat is stated."
+   "read": "The only filing is the proceedings of the 22nd AGM on 2026-07-10, which Mr. Sandeep Jain chaired as Managing Director. It notes that the Chief Financial Officer attended without naming the person. The resolutions re-appoint director Mr. Sanjay Sinha on retirement by rotation and revise the pay of Managing Directors Mr. Sanjeev Jain and Mr. Sandeep Jain. No CEO, MD or CFO is appointed, re-designated, resigns or leaves.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ALOKINDS::seat": {
-  "stamp": "cabddd6b6f535d30ed21750b0b8d56ca",
+  "stamp": "6fd768db9dfdc39736c1da03a6075492",
   "answer": {
    "changes": [
     {
@@ -3469,25 +3100,26 @@
      "quote": "In compliance with Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, please note that Shri Harsh Bapna has resigned from the position of Chief Executive Officer and Key Managerial Personnel of the Company, with effect from the close of business hours on January 31, 2026, to explore other opportunities."
     }
    ],
-   "read": "A single Regulation 30 intimation dated 2026-01-30 reporting the resignation of Harsh Bapna as Chief Executive Officer of Alok Industries effective close of business on 2026-01-31, with no successor named."
+   "read": "Alok Industries' filing of 2026-01-30 reports that CEO Harsh Bapna resigned with effect from the close of business on 2026-01-31, and the filing does not name a successor.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AIAENG::seat": {
-  "stamp": "bf0090d921e3962097dd83663d612f9a",
+  "stamp": "ced2a66afe33fb4c61ba1b563d26f594",
   "answer": {
    "changes": [
     {
-     "seat": "MD",
+     "seat": "CMD",
      "designation_as_written": "Managing Director of the Company is appointed as the Chairman of the Company",
      "is_change": false,
      "not_a_change_because": "same person, new title",
      "outgoing": {
-      "name": "",
+      "name": "Bhadresh Kantilal Shah",
       "last_day": "not stated",
       "reason": "not stated",
       "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "stays_on_as": "Managing Director, and from 2026-04-21 also Chairman"
      },
      "incoming": {
       "name": "Bhadresh Kantilal Shah",
@@ -3505,11 +3137,12 @@
      "quote": "This is also to inform you that Mr. Bhadresh Kantilal Shah, Managing Director of the Company is appointed as the Chairman of the Company with effect from 21 April, 2026."
     }
    ],
-   "read": "The filings cover two independent-director appointments (Nitin Chandrashanker Shukla, Malay Jayendra Dalal), the resignation of non-executive Chairman Rajendra Shantilal Shah, the existing Managing Director Bhadresh Kantilal Shah additionally becoming Chairman, and the December 2025 quarterly results; no change of chief executive or CFO is stated."
+   "read": "Neither the chief executive seat nor the CFO seat changed: Bhadresh Kantilal Shah stays Managing Director and also became Chairman from 2026-04-21. The other filings cover a non-executive director leaving, new independent directors and the quarterly results. Rajendra Shantilal Shah, the Non-Executive Non-Independent Chairman, resigned from the close of business on 2026-04-20; he was not the chief executive. Independent directors Nitin Chandrashanker Shukla (2026-01-30) and Malay Jayendra Dalal (2026-04-20) were appointed. The Q3 FY26 results were filed on 2026-01-30. No CFO change is disclosed.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ALKEM::seat": {
-  "stamp": "e85701506c291b616346793c0ab71114",
+  "stamp": "617bceedaf54b3ea63fd656ca11a9fd0",
   "answer": {
    "changes": [
     {
@@ -3567,13 +3200,42 @@
      "status": "effective",
      "announced_on": "2026-09-24",
      "quote": "Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to inform you that Mr. Nitin Agrawal has resigned on 30th July, 2026 from the position of Chief Financial Officer & Key Managerial Personnel of the Company to pursue new professional opportunities."
+    },
+    {
+     "seat": "CEO",
+     "designation_as_written": "SVP – Global Distribution & Supply Chain (Senior Management Personnel)",
+     "is_change": false,
+     "not_a_change_because": "other senior management",
+     "outgoing": {
+      "name": "Vijay Shetty",
+      "last_day": "2025-12-12",
+      "reason": "resignation",
+      "reason_in_their_words": "to pursue a better opportunity",
+      "in_seat_since": "not stated",
+      "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "",
+      "effective": "not stated",
+      "interim": false,
+      "from_where": "not stated",
+      "age": "not stated",
+      "qualifications": "not stated",
+      "experience_years": "not stated",
+      "previous_roles": [],
+      "profile": "not stated"
+     },
+     "status": "effective",
+     "announced_on": "2025-12-12",
+     "quote": "Mr. Vijay Shetty, a Senior Management Personnel has tendered his resignation from the services of the Company to pursue a better opportunity effective from 12th December, 2025."
     }
    ],
-   "read": "Alkem's filings report the CEO's resignation (Vikas Gupta, last day 2026-06-30) and his successor Amrut Naik from 2026-11-11, and the CFO's resignation (Nitin Agrawal, last day 2026-09-30) with successor Gopal Kothari appointed on 2026-11-12 with effect from 2026-12-02, which is after the period ends; also read and not counted: the 2025-12-12 resignation of Vijay Shetty, SVP – Global Distribution & Supply Chain (other senior management), and Managing Director Sandeep Singh, who is unchanged."
+   "read": "Alkem's filings show two changes in the period. CEO Vikas Gupta resigned with his last day on 2026-06-30, and Amrut Naik became CEO on 2026-11-11. CFO Nitin Agrawal resigned with his last day on 2026-09-30, and Gopal Kothari became CFO on 2026-12-02. Managing Director Sandeep Singh stays in his seat, and an SVP's resignation in 2025 is senior management only.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ANGELONE::seat": {
-  "stamp": "d8581dbf1531dd88495b803ab74a27e0",
+  "stamp": "7c2b58ac2f564a7e946d91a19a8df9e4",
   "answer": {
    "changes": [
     {
@@ -3603,72 +3265,14 @@
      "status": "seat vacant — no successor named",
      "announced_on": "2026-05-26",
      "quote": "The Company hereby informs that Mr. Hemen Bhatia has tendered his resignation from the position of Chief Executive Officer of Angel One’s Asset Management Business on May 26, 2026 , effective from the close of business hours on June 18, 2026."
-    },
-    {
-     "seat": "CEO",
-     "designation_as_written": "Chief Technology Officer (CTO)",
-     "is_change": false,
-     "not_a_change_because": "other senior management",
-     "outgoing": {
-      "name": "Ravish Sinha",
-      "last_day": "not stated",
-      "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": "individual technologist role in the office of the Group CEO"
-     },
-     "incoming": {
-      "name": "Ajit Narayanan",
-      "effective": "not stated",
-      "interim": false,
-      "from_where": "external",
-      "age": "not stated",
-      "qualifications": "Bachelor of Engineering degree from Bangalore University",
-      "experience_years": "over 25 years",
-      "previous_roles": [
-       {
-        "company": "Reliance Retail",
-        "role": "led technology for supply chain and commercial platforms",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Licious",
-        "role": "Chief Technology and Product Officer",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "MFine",
-        "role": "co-founded",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Myntra",
-        "role": "Chief Technology Officer",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "SAP",
-        "role": "engineering, product, and global leadership roles",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Ajit brings over 25 years of experience in building and scaling large, technology  led businesses across consumer internet, e -commerce, digital healthcare and enterprise platforms.  He has deep expertise in platform engineering, artificial intelligence, cloud -native architectures, and data -led transformation at scale."
-     },
-     "status": "effective",
-     "announced_on": "2026-06-04",
-     "quote": "Mumbai, 4th June  2026: Angel One Limited, one of India’s leading FinTech  players , today announced the appointment of Ajit Narayanan  as its Chief Technology Officer (CTO)."
     }
    ],
-   "read": "The filings cover the resignation of the CEO of Angel One's Asset Management Business (a business-level seat) and the appointment of a Chief Technology Officer; neither is a change in the company's own chief executive (Ambarish Kenghe is quoted as Group Chief Executive Officer) or its CFO."
+   "read": "These filings cover two other leadership moves: Ajit Narayanan was appointed Chief Technology Officer on 2026-06-04, and Ravish Sinha moved out of his role as Group Chief Product and Technology Officer. Hemen Bhatia resigned as CEO of the Asset Management Business. Neither filing changes the company's own chief executive or CFO: Ambarish Kenghe is quoted as Group Chief Executive Officer and no change is stated for him, and no CFO change is disclosed.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ANANDRATHI::seat": {
-  "stamp": "426de91624c5f0d2cdbe60cdd80e7215",
+  "stamp": "01a9186d3ce72d7f22d6c5844396a5c3",
   "answer": {
    "changes": [
     {
@@ -3677,12 +3281,12 @@
      "is_change": false,
      "not_a_change_because": "re-appointment",
      "outgoing": {
-      "name": "",
+      "name": "Rakesh Rawal",
       "last_day": "not stated",
       "reason": "not stated",
       "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "stays_on_as": "Whole-time Director and Chief Executive Officer (re-appointed w.e.f. April 1, 2026 upto 31st March 2029)"
      },
      "incoming": {
       "name": "Rakesh Rawal",
@@ -3697,31 +3301,32 @@
      },
      "status": "effective",
      "announced_on": "2026-02-06",
-     "quote": "approval  of the members of the Company be and is hereby accorded for re -appointment of and payment of  remuneration to Mr. Rakesh Rawal (DIN:02839168) as Whole -time Director and Chief Executive  Officer of the Company w.e.f. April 1, 2026 upto 31st March 2029"
+     "quote": "Resolution No. 1 as a Special Resolution to approve the re-appointment of Mr. Rakesh Rawal (DIN:02839168) as the Whole-time Director and CEO of the Company and payment of remuneration;"
     }
    ],
-   "read": "AGM and postal-ballot resolutions of Anand Rathi Wealth: the same person, Rakesh Rawal, is re-appointed Whole-time Director and CEO from 2026-04-01 to 2029-03-31, alongside independent-director appointments, a non-executive director's re-appointment, dividend, bonus issue and related-party approvals; no CEO or CFO change is stated."
+   "read": "These filings cover a February 2026 postal ballot and the May 2026 AGM. The postal ballot re-appointed the sitting Whole-time Director and CEO, Rakesh Rawal, for April 1, 2026 to March 31, 2029, and appointed three independent directors. The AGM approved dividends, Anand Rathi's re-appointment as a Non-Executive Director, a capital increase and a bonus issue. No filing names a new CEO or CFO, or says either one is leaving.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ALKYLAMINE::seat": {
-  "stamp": "36b099c5eb995fad697dc42df87500f4",
+  "stamp": "c70ef7f629b035b660100afb01c0813c",
   "answer": {
    "changes": [
     {
-     "seat": "CMD",
-     "designation_as_written": "Chairman and Managing Director (outgoing holder re-designated as Executive Chairman; two Executive Directors re-designated as Joint Managing Director)",
-     "is_change": true,
-     "not_a_change_because": "",
+     "seat": "Executive Chairman",
+     "designation_as_written": "Chairman and Managing Director, re-designated as the Executive Chairman of the Company under the category of Whole-time Director (Executive Director)",
+     "is_change": false,
+     "not_a_change_because": "same person, new title",
      "outgoing": {
       "name": "Yogesh M. Kothari",
-      "last_day": "not stated",
+      "last_day": "2026-09-30",
       "reason": "moved to another role in the company or group",
       "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": "Executive Chairman of the Company under the category of Whole-time Director (Executive Director), up to completion of his existing term on March 31, 2030"
+      "stays_on_as": "Executive Chairman (Whole-time Director), up to completion of his current term on March 31, 2030"
      },
      "incoming": {
-      "name": "Kirat M. Patel; Suneet Y. Kothari (both as Joint Managing Director)",
+      "name": "Yogesh M. Kothari",
       "effective": "2026-10-01",
       "interim": false,
       "from_where": "internal",
@@ -3731,13 +3336,7 @@
       "previous_roles": [
        {
         "company": "Alkyl Amines Chemicals Limited",
-        "role": "Executive Director (Kirat M. Patel)",
-        "from": "not stated",
-        "to": "2026"
-       },
-       {
-        "company": "Alkyl Amines Chemicals Limited",
-        "role": "Executive Director (Suneet Y. Kothari)",
+        "role": "Chairman and Managing Director",
         "from": "not stated",
         "to": "2026"
        }
@@ -3750,9 +3349,9 @@
     },
     {
      "seat": "MD",
-     "designation_as_written": "Executive Director (Operations)",
+     "designation_as_written": "Joint Managing Director",
      "is_change": false,
-     "not_a_change_because": "not the chief executive",
+     "not_a_change_because": "deputy or joint seat",
      "outgoing": {
       "name": "",
       "last_day": "not stated",
@@ -3762,8 +3361,8 @@
       "stays_on_as": ""
      },
      "incoming": {
-      "name": "Rakesh Goyal",
-      "effective": "2027-04-01",
+      "name": "Kirat M. Patel",
+      "effective": "2026-10-01",
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
@@ -3772,30 +3371,67 @@
       "previous_roles": [
        {
         "company": "Alkyl Amines Chemicals Limited",
-        "role": "Whole-time Director (Operations)",
+        "role": "Executive Director",
         "from": "not stated",
-        "to": "not stated"
+        "to": "2026"
        }
       ],
       "profile": "not stated"
      },
-     "status": "announced, not yet effective",
+     "status": "effective",
      "announced_on": "2026-08-04",
-     "quote": "Re-designation and appointment of Mr. Rakesh Goyal (DIN: 07977008), Whole-time Director — Operations, as Executive Director - Operations of the Company for a term of five (5) consecutive years from April 1, 2027 to March 31, 2032, on the revised terms and conditions of remuneration."
+     "quote": "Re-designation of Mr. Kirat M. Patel (DIN: 00019239), Executive Director, as the Joint Managing Director of the Company, with effect from October 1, 2026 up to completion of his existing term on December 31, 2029, on the same terms and conditions of appointment and remuneration as approved by the Members of the Company vide Special Resolution passed through Postal Ballot on September 14, 2024."
+    },
+    {
+     "seat": "MD",
+     "designation_as_written": "Joint Managing Director",
+     "is_change": false,
+     "not_a_change_because": "deputy or joint seat",
+     "outgoing": {
+      "name": "",
+      "last_day": "not stated",
+      "reason": "not stated",
+      "reason_in_their_words": "not stated",
+      "in_seat_since": "not stated",
+      "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "Suneet Y. Kothari",
+      "effective": "2026-10-01",
+      "interim": false,
+      "from_where": "promoter family",
+      "age": "not stated",
+      "qualifications": "not stated",
+      "experience_years": "not stated",
+      "previous_roles": [
+       {
+        "company": "Alkyl Amines Chemicals Limited",
+        "role": "Executive Director",
+        "from": "not stated",
+        "to": "2026"
+       }
+      ],
+      "profile": "not stated"
+     },
+     "status": "effective",
+     "announced_on": "2026-08-04",
+     "quote": "Re-designation of Mr. Suneet Y. Kothari (DIN: 00021421), Executive Director, as the Joint Managing Director of the Company, with effect from October 1, 2026 up to completion of his existing term on December 31, 2029, on the same terms and conditions of appointment and remuneration as approved by the Members of the Company vide Special Resolution passed through Postal Ballot on September 14, 2024."
     }
    ],
-   "read": "Board outcome of 2026-08-04, postal ballot notice of 2026-08-18 and voting results of 2026-09-21: Yogesh M. Kothari gives up the Managing Director title to become Executive Chairman from 2026-10-01, with Kirat M. Patel and Suneet Y. Kothari becoming Joint Managing Directors, all approved by shareholders; the filings do not state who is the chief executive after the change, and no CFO change is mentioned."
+   "read": "The board approved new titles for the top team on 2026-08-04, effective 2026-10-01, and shareholders passed them by postal ballot (deemed passed 2026-09-19). Chairman & MD Yogesh M. Kothari becomes Executive Chairman for the rest of his term to 2030-03-31 and stays the top executive. Executive Directors Kirat M. Patel and Suneet Y. Kothari become Joint Managing Directors. Whole-time Director Rakesh Goyal becomes Executive Director (Operations) from 2027-04-01. The filings do not mention any CFO change.",
+   "_model": "claude-opus-5-5"
   }
  },
  "APOLLO::seat": {
-  "stamp": "a0f04b83a0e711979c20cf219580868f",
+  "stamp": "15339c874e56ded312b280a358a5576f",
   "answer": {
    "changes": [],
-   "read": "A single 2025-12-18 press release announcing that step-down subsidiary IDL Explosives Limited was granted an Industrial License to manufacture HMX and TNT; Karunakar Reddy Baddam only signs and is quoted as Managing Director, with no CEO or CFO appointment, resignation or other change stated."
+   "read": "The only filing in this period is a 2025-12-18 press release saying that IDL Explosives Limited, a step-down subsidiary, was granted an Industrial License to make HMX (50 MTPA) and TNT (500 MTPA). It is signed by Karunakar Reddy Baddam as Managing Director, and it announces no appointment, resignation or other change to the company's CEO, MD or CFO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ANUP::seat": {
-  "stamp": "103ae1010adbfb8d18f4d8f9ea1768a1",
+  "stamp": "86d21f8a2cb1e91d2ebb36313b65450c",
   "answer": {
    "changes": [
     {
@@ -3807,9 +3443,9 @@
       "name": "Nilesh Hirapara",
       "last_day": "2026-11-06",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "I hereby tender my resignation from the position of Chief Financial Officer (KMP) of the Company, with immediate effect on 6th November, 2026 - on account of my elevation in larger role within our Group Company.",
+      "reason_in_their_words": "on account of my elevation in larger role within our Group Company.",
       "in_seat_since": "not stated",
-      "stays_on_as": "a new and larger role within the Group (role not specified)"
+      "stays_on_as": "a new and larger role within the Group"
      },
      "incoming": {
       "name": "Vishal Begwani",
@@ -3817,7 +3453,7 @@
       "interim": false,
       "from_where": "external",
       "age": "not stated",
-      "qualifications": "qualified Chartered Accountant (ACA) and has also cleared CS Inter; alumnus of the Indian Institute of Management Ahmedabad (IIMA), having successfully completed the Management Education Programme (MEP)",
+      "qualifications": "qualified Chartered Accountant (ACA) and has also cleared CS Inter. He is an alumnus of the Indian Institute of Management Ahmedabad (IIMA), having successfully completed the Management Education Programme (MEP).",
       "experience_years": "over 20 years",
       "previous_roles": [
        {
@@ -3828,7 +3464,7 @@
        },
        {
         "company": "Larsen & Toubro Group",
-        "role": "various leadership positions in finance and commercial functions (over 15 years)",
+        "role": "various leadership positions in finance and commercial functions",
         "from": "not stated",
         "to": "not stated"
        }
@@ -3840,11 +3476,12 @@
      "quote": "Mr. Nilesh Hirapara has tenedered resignation as Chief Financial Officer of the Company on 6th November, 2026 with immidiate effect and in his place Mr. Vishal Begwani has been appointed as the Chief Financial Officer of the Company w.e.f. 6th November, 2026"
     }
    ],
-   "read": "The filings of 2026-11-06 report the resignation of CFO Nilesh Hirapara (moving to a larger role within the Group) and the appointment of Vishal Begwani as CFO the same day; no change in the chief executive seat is stated."
+   "read": "The 6 November 2026 filings report that CFO Nilesh Hirapara resigned to take a larger role in the Group and Vishal Begwani was appointed CFO the same day. The documents show no change in the chief executive seat; the earnings-call passages only show Reginaldo D'Souza answering questions.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AMBER::seat": {
-  "stamp": "026612af38b5e3c43c71f8c9b3d5b2a3",
+  "stamp": "c744b32cf7573bf477273c988d62e7bc",
   "answer": {
    "changes": [
     {
@@ -3865,7 +3502,7 @@
       "effective": "2026-10-16",
       "interim": false,
       "from_where": "external",
-      "age": "55 years",
+      "age": "55",
       "qualifications": "B-Tech in Electronics Engineering from Kamla Nehru Institute of Technology, Sultanpur; MS in Manufacturing Management from BITS Pilani; Advanced Management program IIM Bangalore",
       "experience_years": "over 35 years",
       "previous_roles": [
@@ -3892,13 +3529,19 @@
         "role": "engineer",
         "from": "1989",
         "to": "not stated"
+       },
+       {
+        "company": "C-DOT, Samsung and APC by Schneider Electric",
+        "role": "engineering and quality roles",
+        "from": "not stated",
+        "to": "not stated"
        }
       ],
-      "profile": "Mr. Satendra Singh is a seasoned business leader with over 35 years of experience in global supply chain and electronics manufacturing across consumer, industrial and telecommunication and EMS industries. He began his career in 1989 as an engineer in Tektronix and grew thru multiple engineering and quality roles at organisations including C-DOT, Samsung and APC by Schneider Electric."
+      "profile": "Mr. Satendra Singh is a seasoned business leader with over 35 years of experience in global supply chain and electronics manufacturing across consumer, industrial and telecommunication and EMS industries. He began his career in 1989 as an engineer in Tektronix and grew thru multiple engineering and quality roles at organisations including C-DOT, Samsung and APC by Schneider Electric. Prior to joining IL JIN, Mr. Singh served as Chief Executive Officer of Syrma SGS Technology Limited, a listed Electronics Manufacturing Services (EMS) company, where he led the newly merged and listed entity and drove significant revenue growth and improvement in profitability by shifting the portfolio towards higher-margin segments such as automotive, industrial, and railways."
      },
      "status": "effective",
      "announced_on": "2026-10-17",
-     "quote": "Appointment of Mr. Satendra Singh as a Chief Executive Officer and Whole Time Director of IL JIN w.e.f 16th October 2026 for a term of 5 (Five) consecutive years."
+     "quote": "Appointment of Mr. Satendra Singh as Chief Executive Officer and Whole-Time Director of IL JIN, with effect from 16th October 2026 for a term of 5 (Five) consecutive years;"
     },
     {
      "seat": "CFO",
@@ -3917,8 +3560,8 @@
       "name": "Sudhir Goyal",
       "effective": "2026-08-13",
       "interim": false,
-      "from_where": "group company",
-      "age": "49 Years",
+      "from_where": "internal",
+      "age": "49",
       "qualifications": "Bachelor's degree in commerce (Hons.) from University of Delhi; Chartered Accountant, Associate member of the Institute of Chartered Accountants of India",
       "experience_years": "more than two decades",
       "previous_roles": [
@@ -3929,7 +3572,7 @@
         "to": "not stated"
        }
       ],
-      "profile": "Mr. Sudhir Goyal is the Chief Financial Officer at Amber Enterprises India Limited, the Holding Company. He has been the financial architect of Amber group, in steering the adoption of the best practices in finance function to support the rapid growth of the group. He is a Chartered Accountant with more than two decades of experience, Mr. Goyal has strong expertise in the Finance, Treasury, Mergers & Acquisitions, Fund Raising, Tax planning, Financial Controls and Risk Management. He has been associated with Amber since October 2012, and successfully led capital market initiatives of securing several funding rounds, Initial Public Offer (IPO) and Qualified Institutions Placement (QIP) to fuel the growth of the company."
+      "profile": "Mr. Sudhir Goyal is the Chief Financial Officer at Amber Enterprises India Limited, the Holding Company. He has been the financial architect of Amber group, in steering the adoption of the best practices in finance function to support the rapid growth of the group. He has been associated with Amber since October 2012, and successfully led capital market initiatives of securing several funding rounds, Initial Public Offer (IPO) and Qualified Institutions Placement (QIP) to fuel the growth of the company."
      },
      "status": "effective",
      "announced_on": "2026-08-14",
@@ -3944,7 +3587,7 @@
       "name": "Manjunath Punyamurthy",
       "last_day": "2026-06-18",
       "reason": "resignation",
-      "reason_in_their_words": "The resignation is in accordance with the agreed contractual obligations and is not attributable to any other reasons.",
+      "reason_in_their_words": "Mr. Manjunath Punyamurthy has tendered his resignation from the position of Managing Director of Ascent, pursuant to the terms of the Share Purchase Agreement dated 18th June 2026.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -3961,14 +3604,15 @@
      },
      "status": "seat vacant — no successor named",
      "announced_on": "2026-06-19",
-     "quote": "Mr. Manjunath Punyamurthy has tendered his resignation from the position of Managing Director of Ascent, pursuant to the terms of the Share Purchase Agreement dated 18th June 2026."
+     "quote": "The transaction in relation to acquisition of an additional 37.50% equity stake in Ascent from Mr. Manjunath Punyamurty and his relatives has been concluded on 19th June 2026, hence in terms of the contractual covenants stipulated under the aforesaid SPAs, Mr. Manjunath Punyamurthy has tendered his resignation from the position of Managing Director of Ascent, with effect from the close of business hours on 18th June 2026."
     }
    ],
-   "read": "These filings report management changes only at subsidiaries (a new CEO and a new CFO at IL JIN Electronics, and the Managing Director's resignation at Ascent Circuits), plus Q1 FY2026-27 results and a Stelltek joint-venture amendment; they state no change in Amber Enterprises India Limited's own chief executive or CFO, and Mr. Sudhir Goyal is still described as Amber's Chief Financial Officer."
+   "read": "Amber's own chief executive and CFO did not change in these filings; every leadership move is at a subsidiary: a new CEO at IL JIN, Amber's CFO Sudhir Goyal also becoming IL JIN's CFO while he stays Amber's CFO, and the MD of Ascent Circuits resigning.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ANURAS::seat": {
-  "stamp": "4643be2bb76694098e88fdaee5a9bea8",
+  "stamp": "8ee03d95bb2c2f9954cd8d01e8d9c496",
   "answer": {
    "changes": [
     {
@@ -3977,12 +3621,12 @@
      "is_change": false,
      "not_a_change_because": "re-appointment",
      "outgoing": {
-      "name": "",
+      "name": "Anand Sureshbhai Desai",
       "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
+      "reason": "end of term",
+      "reason_in_their_words": "pursuant to conclusion of his term as a Managing Director of the Company on March 31, 2026",
       "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "stays_on_as": "Managing Director (re-appointed for a period of 5 years from April 01, 2026 to March 31, 2031)"
      },
      "incoming": {
       "name": "Anand Sureshbhai Desai",
@@ -3993,7 +3637,7 @@
       "qualifications": "not stated",
       "experience_years": "over three decades of experience in the Chemical Industry",
       "previous_roles": [],
-      "profile": "Mr. Anand Desai is a Promoter and Managing Director of the Company. He was appointed as a Director of the Company since its incorporation and has been associated with the Company since 1992. He has been instrumental in driving the Company’s growth and success. His leadership, passion and industry expertise have been crucial in establishing the Company as a market leader. With over three decades of experience in the Chemical Industry, Mr. Anand Desai brings a wealth of knowledge and market insights."
+      "profile": "Mr. Anand Desai is a Promoter and Managing Director of the Company. He was appointed as a Director of the Company since its incorporation and has been associated with the Company since 1992. He has been instrumental in driving the Company's growth and success. His leadership, passion and industry expertise have been crucial in establishing the Company as a market leader. With over three decades of experience in the Chemical Industry, Mr. Anand Desai brings a wealth of knowledge and market insights. He is also acting as a Chairperson of Risk Management Committee and Sustainability Committee and as a Member of Audit Committee."
      },
      "status": "effective",
      "announced_on": "2025-09-01",
@@ -4008,7 +3652,7 @@
       "name": "Vishal Thakkar",
       "last_day": "2026-05-23",
       "reason": "resignation",
-      "reason_in_their_words": "to explore other opportunities within the Group with option to work in my own company also",
+      "reason_in_their_words": "to explore other opportunities within the Group with option to work in his own company also.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -4023,28 +3667,29 @@
       "previous_roles": [],
       "profile": "not stated"
      },
-     "status": "seat vacant — no successor named",
+     "status": "effective",
      "announced_on": "2026-05-23",
      "quote": "Pursuant to Regulation 30 read with Clause 7 of Para A of Part A of Schedule III of SEBI Listing Regulations, we would like to inform you that Mr. Vishal Thakkar, Deputy Chief Financial Officer and Key Managerial Personnel of the Company, has resigned from his position with immediate effect i.e., with effect from Saturday, May 23, 2026, to explore other opportunities within the Group with option to work in his own company also."
     }
    ],
-   "read": "No chief executive or CFO change in the period: the filings cover the re-appointment of Anand Sureshbhai Desai as Managing Director for April 01, 2026 to March 31, 2031 (and his retire-by-rotation re-appointment as Director at the 23rd AGM on September 30, 2026), and the resignation of the Deputy Chief Financial Officer, Vishal Thakkar, on May 23, 2026, which is a deputy seat."
+   "read": "The filings show no change in the chief executive or CFO seat: Managing Director Anand Sureshbhai Desai was re-appointed for a further five-year term from April 01, 2026 (and is also up for re-appointment as a director retiring by rotation at the 23rd AGM on September 30, 2026), and the only departure is the Deputy CFO, Vishal Thakkar, who resigned on May 23, 2026. No filing names or changes the CFO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AMBUJACEM::seat": {
-  "stamp": "ae477ecd207d00361577d73e5407415a",
+  "stamp": "65cfb23391c39f906d1de543526d09b7",
   "answer": {
    "changes": [
     {
      "seat": "MD",
      "designation_as_written": "Managing Director",
-     "is_change": true,
-     "not_a_change_because": "",
+     "is_change": false,
+     "not_a_change_because": "other: Ajay Kapur held the Managing Director title, but the company's chief executive is Vinod Bahety, Whole-time Director & CEO. Bahety is listed as the top KMP both before (2025-11-21) and after (2026-02-01) Kapur left, and nobody was named to replace Kapur as MD, so the chief executive did not change",
      "outgoing": {
       "name": "Ajay Kapur",
       "last_day": "2026-01-31",
       "reason": "retirement",
-      "reason_in_their_words": "Mr. Ajay Kapur (DIN:03096416), Managing Director of the Company will be superannuating w.e.f. January 31, 2026",
+      "reason_in_their_words": "superannuation effective from close of business hours on January 31, 2026",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -4059,22 +3704,22 @@
       "previous_roles": [],
       "profile": "not stated"
      },
-     "status": "seat vacant — no successor named",
+     "status": "effective",
      "announced_on": "2026-01-30",
      "quote": "Mr. Ajay Kapur (DIN:03096416), Managing Director of the Company will be superannuating w.e.f. January 31, 2026, and accordingly, he will be ceased to be the Managing Director, Director and KMP of the Company at the closure of business hours on January 31, 2026."
     },
     {
      "seat": "CFO",
      "designation_as_written": "Chief Financial Officer (Key Managerial Personnel)",
-     "is_change": false,
-     "not_a_change_because": "other: a real CFO change, but outside the period — announced 2025-11-21, outgoing last day 2025-11-21, incoming effective 2025-11-22, all before 2025-11-26",
+     "is_change": true,
+     "not_a_change_because": "",
      "outgoing": {
       "name": "Rakesh Tiwary",
       "last_day": "2025-11-21",
       "reason": "moved to another role in the company or group",
       "reason_in_their_words": "Pursuant to the ongoing leadership development process across the Adani Group, Mr. Rakesh Tiwary will be assuming a new role within the Adani portfolio of companies.",
       "in_seat_since": "not stated",
-      "stays_on_as": "a new role within the Adani portfolio of companies (role not named)"
+      "stays_on_as": "a new role within the Adani portfolio of companies"
      },
      "incoming": {
       "name": "Rohit Soni",
@@ -4082,18 +3727,18 @@
       "interim": false,
       "from_where": "group company",
       "age": "not stated",
-      "qualifications": "Chartered Accountant; alumnus of Harvard Business School's General Management Program",
+      "qualifications": "Chartered Accountant, as well as an alumnus of Harvard Business School's General Management Program",
       "experience_years": "not stated",
       "previous_roles": [
        {
         "company": "Adani New Industries Limited (ANIL)",
         "role": "Chief Financial Officer",
         "from": "2024",
-        "to": "not stated"
+        "to": "2025"
        },
        {
         "company": "Adani Energy Solutions Limited (AESL)",
-        "role": "Chief Financial Officer",
+        "role": "CFO",
         "from": "2021",
         "to": "2024"
        },
@@ -4105,28 +3750,29 @@
        },
        {
         "company": "various Vedanta Companies",
-        "role": "Chief Financial Officer",
+        "role": "CFO",
         "from": "not stated",
         "to": "not stated"
        }
       ],
-      "profile": "Mr. Rohit Soni is a distinguished finance leader and Chartered Accountant, as well as an alumnus of Harvard Business School's General Management Program. He served as Chief Financial Officer (CFO) at Adani New Industries Limited (ANIL) since March 2024, where he led financial strategy for green hydrogen and renewable energy initiatives. Previously, he held the position of CFO at Adani Energy Solutions Limited (AESL) from September 2021 to March 2024, successfully raising equity funds and managing finances for over 60 subsidiaries supporting large-scale infrastructure projects."
+      "profile": "Mr. Rohit Soni is a distinguished finance leader and Chartered Accountant, as well as an alumnus of Harvard Business School's General Management Program. He served as Chief Financial Officer (CFO) at Adani New Industries Limited (ANIL) since March 2024, where he led financial strategy for green hydrogen and renewable energy initiatives. Previously, he held the position of CFO at Adani Energy Solutions Limited (AESL) from September 2021 to March 2024, successfully raising equity funds and managing finances for over 60 subsidiaries supporting large-scale infrastructure projects. He has also held several leadership positions with the Vedanta Group, including serving as Chief Procurement Officer and also as CFO for various Vedanta Companies."
      },
      "status": "effective",
      "announced_on": "2025-11-21",
      "quote": "Mr. Rohit Soni who served as Chief Financial Officer of Adani New Industries Limited (ANIL), will assume the role of Chief Financial Officer of the Company (Key Managerial Personnel) effective from November 22, 2025."
     }
    ],
-   "read": "The filings cover the superannuation of Managing Director Ajay Kapur on 2026-01-31 with no successor named (Vinod Bahety continues as Whole-time Director & CEO), the Q3 FY26 results, and a CFO handover from Rakesh Tiwary to Rohit Soni that took effect on 2025-11-22, just before the period."
+   "read": "No chief executive or CFO change falls between 2025-12-17 and 2026-12-17: the CFO change from Rakesh Tiwary to Rohit Soni was announced on 2025-11-21 and took effect on 2025-11-22, before the period starts, and Managing Director Ajay Kapur's retirement on 2026-01-31 left Whole-time Director & CEO Vinod Bahety in place as the chief executive.",
+   "_model": "claude-opus-5-5"
   }
  },
  "APLLTD::seat": {
-  "stamp": "8938e00dd0a3886824a1ce72f6bace43",
+  "stamp": "fd4a0a3fea5fce2742732e8801d48953",
   "answer": {
    "changes": [
     {
      "seat": "CEO",
-     "designation_as_written": "Chief Executive Officer (CEO) (former tenure designated as Chairman & CEO)",
+     "designation_as_written": "Chief Executive Officer (CEO) (designated as Chairman & CEO)",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
@@ -4135,7 +3781,7 @@
       "reason": "end of term",
       "reason_in_their_words": "Relinquishment from the position of Chief Executive Officer (CEO) of the Company upon completion of his former tenure.",
       "in_seat_since": "not stated",
-      "stays_on_as": "Executive Chairman of the Company, not liable to retire by rotation, for a period of 5 years w.e.f. 1st April, 2026"
+      "stays_on_as": "Executive Chairman (w.e.f. 1st April, 2026 for 5 years)"
      },
      "incoming": {
       "name": "",
@@ -4158,38 +3804,39 @@
      "is_change": false,
      "not_a_change_because": "re-appointment",
      "outgoing": {
-      "name": "",
+      "name": "Pranav Amin",
       "last_day": "not stated",
       "reason": "not stated",
       "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "stays_on_as": "Managing Director (re-appointed for 5 years)"
      },
      "incoming": {
       "name": "Pranav Amin",
       "effective": "2026-04-01",
       "interim": false,
-      "from_where": "internal",
+      "from_where": "promoter family",
       "age": "not stated",
       "qualifications": "not stated",
       "experience_years": "not stated",
       "previous_roles": [],
-      "profile": "Mr. Pranav Amin is heading International Business of the Company. With a strong vision for innovation and global expansion, he has been instrumental in driving the Company’s growth in the pharmaceutical sector. Under his leadership, Company has strengthened its presence in international markets with a focus on research, development and high-quality manufacturing and has experienced remarkable progress, achieving sustained growth in both revenue and profitability."
+      "profile": "Mr. Pranav Amin is heading International Business of the Company. With a strong vision for innovation and global expansion, he has been instrumental in driving the Company's growth in the pharmaceutical sector. Under his leadership, Company has strengthened its presence in international markets with a focus on research, development and high-quality manufacturing and has experienced remarkable progress, achieving sustained growth in both revenue and profitability."
      },
      "status": "effective",
      "announced_on": "2026-04-01",
-     "quote": "In furtherance to our earlier intimation dated 5th August, 2025, we would like to inform the exchange that the shareholders of the Company at their 15th Annual General Meeting of the Company held on 5th August, 2025, had approved the Re-appointment of Mr. Pranav Amin (DIN: 00245099) as Managing Director of the Company, not liable to retire by rotation, for a period of 5 years."
+     "quote": "The said appointment has become effective from today, i.e.1st April, 2026."
     }
    ],
-   "read": "Two filings dated 1 April 2026: Chirayu Amin relinquished the CEO position on completion of his tenure as Chairman & CEO on 31 March 2026 and became Executive Chairman from 1 April 2026 with no successor CEO named, and Pranav Amin was re-appointed Managing Director for 5 years from 1 April 2026."
+   "read": "Two 1 April 2026 Regulation 30 filings: Chirayu Amin's term as Chairman & CEO ended on 31 March 2026 and he became Executive Chairman. Pranav Amin was re-appointed as one of two Managing Directors. The filings name no new CEO and say nothing about the CFO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ASAHIINDIA::seat": {
-  "stamp": "ead699168d1ad264a2d4efab11101797",
+  "stamp": "a84da713392a9c9478d243f9a231a196",
   "answer": {
    "changes": [
     {
-     "seat": "CMD",
+     "seat": "MD",
      "designation_as_written": "Whole-time Director of the Company, designated as Deputy Managing Director - Technical & C.T.O. (Auto)",
      "is_change": false,
      "not_a_change_because": "deputy or joint seat",
@@ -4217,11 +3864,12 @@
      "quote": "the Members hereby approve the re-appointment of Mr. Masao Fukami (DIN: 09811031) as Whole-time Director of the Company, designated as Deputy Managing Director - Technical & C.T.O. (Auto), for a petiod of upto 4 years w.e.f. 1* January, 2027 on the remuneration and other terms and conditions as noted hereunder"
     }
    ],
-   "read": "The filings are the proceedings of the 40th (10 September 2025) and 41st (18 September 2026) Annual General Meetings, both chaired by Sanjay Labroo as Chairman & Managing Director, covering accounts, dividend, director re-appointments by rotation, cost and secretarial auditors, related party transactions and the re-appointment of the Deputy Managing Director - Technical & C.T.O. (Auto); no change in the chief executive or the Chief Financial Officer is stated."
+   "read": "These are the summaries of the 40th AGM (10 Sep 2025) and 41st AGM (18 Sep 2026). Sanjay Labroo chaired both meetings as Chairman & Managing Director. The only senior appointment item is the re-appointment of Masao Fukami as Deputy Managing Director, which is a re-appointment to a deputy seat. Neither filing names the CFO or reports any CFO change, so there is no change to the chief executive or CFO seat in the period.",
+   "_model": "claude-opus-5-5"
   }
  },
  "APOLLOTYRE::seat": {
-  "stamp": "d0d3b829a96b0f40ec312f1e56544e7e",
+  "stamp": "8d75b0bec3c8928913a49fdf05c4a303",
   "answer": {
    "changes": [
     {
@@ -4233,7 +3881,7 @@
       "name": "Gaurav Kumar",
       "last_day": "2026-10-06",
       "reason": "resignation",
-      "reason_in_their_words": "to pursue new personal and professional challenges outside the organization",
+      "reason_in_their_words": "to pursue new personal and professional challenges outside the organization.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -4243,13 +3891,13 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "Chartered Accountant and a law graduate; Bachelor of Commerce (Honours) degree from Shri Ram College of Commerce",
+      "qualifications": "He is a Chartered Accountant and a law graduate. He holds a Bachelor of Commerce (Honours) degree from Shri Ram College of Commerce.",
       "experience_years": "over two decades",
       "previous_roles": [
        {
         "company": "Apollo Tyres Ltd.",
         "role": "Vice President - Accounts, Tax, Budgeting, Finance, Legal & Investor Relations",
-        "from": "2018",
+        "from": "not stated",
         "to": "2026"
        },
        {
@@ -4263,134 +3911,17 @@
      },
      "status": "effective",
      "announced_on": "2026-08-06",
-     "quote": "Mr. Gaurav Kumar has resigned as Chief Financial Officer (KMP) of the Company with effect from the close of business hours on October 6, 2026 to pursue new personal and professional challenges outside the organization."
+     "quote": "Appointment of Mr. Ravi Kumar Shingari as the Chief Financial Officer (Key Managerial Personnel/ Senior Management) of the Company, with effect from November 4, 2026, basis the recommendation of the Nomination and Remuneration Committee and the Audit Committee."
     }
    ],
-   "read": "Apollo Tyres' CFO Gaurav Kumar resigned first as Whole-time Director (6 August 2026, staying on as CFO for a transition) and then as CFO (close of business 6 October 2026); Ravi Kumar Shingari, an internal Vice President, was appointed CFO with effect from 4 November 2026, and the documents state no change in the chief executive seat."
+   "read": "On 2026-08-06 the filings say Gaurav Kumar resigned as Whole-time Director but would stay on as CFO for a smooth transition. He left the CFO post at the close of business on 2026-10-06, and Ravi Kumar Shingari, already a Vice President at the company, became CFO from 2026-11-04, so the seat was empty from 2026-10-07 to 2026-11-03. The filings report no change to the chief executive seat.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ARVINDFASN::seat": {
-  "stamp": "72949e46fec6d03fff7030222907ca3b",
+  "stamp": "39e03884d18aca2ed5954ad1d00ee1ad",
   "answer": {
    "changes": [
-    {
-     "seat": "MD & CEO",
-     "designation_as_written": "Managing Director & Chief Executive Officer",
-     "is_change": true,
-     "not_a_change_because": "",
-     "outgoing": {
-      "name": "Shailesh Chaturvedi",
-      "last_day": "2025-09-30",
-      "reason": "resignation",
-      "reason_in_their_words": "Mr. Shailesh Chaturvedi has resigned from the position of Managing Director & CEO and as Director of the Company & Member of the Committees of Board of Directors due to personal reasons.",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Amisha Jain",
-      "effective": "2025-08-13",
-      "interim": false,
-      "from_where": "external",
-      "age": "not stated",
-      "qualifications": "An alumna of INSEAD and McKinsey",
-      "experience_years": "over 25 years of experience across technology, consumer, and retail sectors",
-      "previous_roles": [
-       {
-        "company": "Levi Strauss & Co.",
-        "role": "Managing Director & SVP of South Asia, Middle East, Africa and Eastern Europe",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Zivame",
-        "role": "CEO",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Arvind group",
-        "role": "not stated",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Nike India",
-        "role": "not stated",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "McKinsey & Company",
-        "role": "not stated",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Motorola Inc.",
-        "role": "not stated",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "An alumna of INSEAD and McKinsey, she has over 25+ years of experience in technology, consumer, and retail sectors. Through the course of her career, she has been leading growth and transformation initiatives for various brands. Until recently, she was the Managing Director & SVP of South Asia, Middle East, Africa and Eastern Europe at Levi Strauss & Co."
-     },
-     "status": "effective",
-     "announced_on": "2025-07-16",
-     "quote": "Arvind Fashions Limited (AFL), India's leading fashion casual wear and denim company, today announced that Amisha Jain has taken charge as Managing Director and Chief Executive Officer, succeeding Shailesh Chaturvedi, who stepped down from the role effective September 30, 2025."
-    },
-    {
-     "seat": "CEO",
-     "designation_as_written": "Chief Executive Officer - Arrow",
-     "is_change": false,
-     "not_a_change_because": "division or subsidiary seat",
-     "outgoing": {
-      "name": "Anand Aiyer",
-      "last_day": "2026-01-09",
-      "reason": "resignation",
-      "reason_in_their_words": "on account of personal reasons/commitments",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Nitesh Kanchan",
-      "effective": "2026-01-01",
-      "interim": false,
-      "from_where": "internal",
-      "age": "not stated",
-      "qualifications": "B. Tech in Textile Technology from the Indian Institute of Technology, Delhi, and has completed an executive programme in Leading Digital Transformation from the Indian Institute of Management Bangalore",
-      "experience_years": "over two decades",
-      "previous_roles": [
-       {
-        "company": "Arvind Fashions Limited",
-        "role": "Chief Executive Officer - AFL Digital",
-        "from": "not stated",
-        "to": "2025"
-       },
-       {
-        "company": "Arvind Fashions",
-        "role": "Chief Digital Officer",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Sephora India",
-        "role": "CEO",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Arrow",
-        "role": "COO",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Nitesh brings over two decades of experience in fashion, beauty & personal care and retail, spanning P&L leadership, digital commerce and brand building. At Arvind Fashions, he has served as Chief Digital Officer, leading the digital business across marketplaces, brand.com platforms such as NNNOW, and key omni-channel initiatives, and has previously held roles including CEO – Sephora India, COO – Arrow, and senior positions in business finance and digital for global brands like Tommy Hilfiger and Calvin Klein within the organisation."
-     },
-     "status": "effective",
-     "announced_on": "2025-12-08",
-     "quote": "Mr. Nitesh Kanchan, currently designated as Chief Executive Officer – AFL Digital has been redesignated as Chief Executive Officer - Arrow w.e.f., 1st January 2026."
-    },
     {
      "seat": "CEO",
      "designation_as_written": "Chief Executive Officer -Footwear Division",
@@ -4417,28 +3948,69 @@
      },
      "status": "seat vacant — no successor named",
      "announced_on": "2026-08-04",
-     "quote": "I hereby tender my resignation from the position of Chief Executive Officer-Footwear effective from close of business hours on September 30, 2026, due to personal reasons."
+     "quote": "we hereby inform you that Mr. Anurag Pandey, Chief Executive Officer -Footwear Division, designated as Senior Management Personnel of the Company as per Regulation 16(1)(d) of the SEBI Listing Regulations, vide his letter dated 04th August 2026 has tendered his resignation from the services of the Company, to be effective from the close of business hours on September 30, 2026, due to personal reasons."
+    },
+    {
+     "seat": "CEO",
+     "designation_as_written": "Chief Executive Officer for brand Arrow",
+     "is_change": false,
+     "not_a_change_because": "division or subsidiary seat",
+     "outgoing": {
+      "name": "Anand Aiyer",
+      "last_day": "2026-01-09",
+      "reason": "resignation",
+      "reason_in_their_words": "on account of personal reasons/commitments",
+      "in_seat_since": "not stated",
+      "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "Nitesh Kanchan",
+      "effective": "2026-01-01",
+      "interim": false,
+      "from_where": "internal",
+      "age": "not stated",
+      "qualifications": "B. Tech in Textile Technology from the Indian Institute of Technology, Delhi, and has completed an executive programme in Leading Digital Transformation from the Indian Institute of Management Bangalore",
+      "experience_years": "over two decades",
+      "previous_roles": [
+       {
+        "company": "Arvind Fashions Limited",
+        "role": "Chief Executive Officer - AFL Digital / Chief Digital Officer",
+        "from": "not stated",
+        "to": "2026"
+       },
+       {
+        "company": "not stated",
+        "role": "CEO – Sephora India",
+        "from": "not stated",
+        "to": "not stated"
+       },
+       {
+        "company": "not stated",
+        "role": "COO – Arrow",
+        "from": "not stated",
+        "to": "not stated"
+       }
+      ],
+      "profile": "Nitesh brings over two decades of experience in fashion, beauty & personal care and retail, spanning P&L leadership, digital commerce and brand building. At Arvind Fashions, he has served as Chief Digital Officer, leading the digital business across marketplaces, brand.com platforms such as NNNOW, and key omni-channel initiatives, and has previously held roles including CEO – Sephora India, COO – Arrow, and senior positions in business finance and digital for global brands like Tommy Hilfiger and Calvin Klein within the organisation."
+     },
+     "status": "effective",
+     "announced_on": "2025-12-08",
+     "quote": "Mr. Nitesh Kanchan, currently designated as Chief Executive Officer – AFL Digital has been redesignated as Chief Executive Officer - Arrow w.e.f., 1st January 2026."
     }
    ],
-   "read": "No change in the company's own chief executive or CFO falls between 2025-11-26 and 2026-11-26: the only MD & CEO change in these filings (Amisha Jain succeeding Shailesh Chaturvedi) took effect on 2025-08-13 / 2025-09-30, before the period, and the in-period filings concern division CEOs (Arrow, Footwear) and other senior management (Chief Human Resources Officer appointment, Chief Revenue Officer resignation), with no CFO change stated."
+   "read": "None of these filings shows a change in the company's MD & CEO or its CFO between 2025-12-17 and 2026-12-17. Amisha Jain took over as MD & CEO from Shailesh Chaturvedi on 2025-10-01 (she joined 2025-08-13 and he left 2025-09-30), which is before the period. The changes inside the period are below the top level: a new Chief Human Resources Officer, Lakshmi Krishnan (2026-05-25); the Footwear division CEO resigning; and a change of Arrow brand CEO. No filing mentions a CFO change.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ASIANPAINT::seat": {
-  "stamp": "1778597246474437fdc800b7871e2307",
-  "answer": {
-   "changes": [],
-   "read": "The filings cover the appointment of Sudhir Sitapati as an Independent Director and the re-appointment of Milind Sarwate as an Independent Director (board approval 2026-05-29, shareholder approval at the AGM on 2026-07-09), plus an August 2025 extension of the PPG joint venture agreements; none states any change in the MD & CEO seat (Amit Syngle is named as MD & CEO in the 2025 press release) or the CFO seat (R J Jeyamurugan signs as CFO & Company Secretary throughout)."
-  }
- },
- "ASHAPURMIN::seat": {
-  "stamp": "5a914de11a79a6e83b35fb16ecde924a",
+  "stamp": "59d96a87e80a797efd84133abbb4d9ab",
   "answer": {
    "changes": [
     {
-     "seat": "CEO",
-     "designation_as_written": "Executive Director and Chief Executive Officer",
+     "seat": "MD & CEO",
+     "designation_as_written": "Managing Director & CEO of Godrej Consumer Products",
      "is_change": false,
-     "not_a_change_because": "re-appointment",
+     "not_a_change_because": "not this company",
      "outgoing": {
       "name": "",
       "last_day": "not stated",
@@ -4446,6 +4018,56 @@
       "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
       "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "Sudhir Sitapati",
+      "effective": "2026-05-29",
+      "interim": false,
+      "from_where": "external",
+      "age": "49 years",
+      "qualifications": "Master of Business Administration, Indian Institute of Management, Ahmedabad (IIM, Ahmedabad); and Bachelor of Science degree (\"BSc\") in Mathematics with Economics Honours from St. Xaviers College, Mumbai.",
+      "experience_years": "not stated",
+      "previous_roles": [
+       {
+        "company": "Godrej Consumer Products",
+        "role": "Managing Director & CEO",
+        "from": "2021",
+        "to": "not stated"
+       },
+       {
+        "company": "Hindustan Unilever",
+        "role": "Executive Director – Foods and Refreshments",
+        "from": "not stated",
+        "to": "not stated"
+       }
+      ],
+      "profile": "Mr. Sudhir Sitapati is the Managing Director & CEO of Godrej Consumer Products, a role he has held since 2021. He leads the company's strategic direction and transformation, anchored in its purpose of crafting the goodness of health and beauty for consumers in emerging markets. Prior to joining Godrej Consumer Products, Sudhir spent over two decades at Unilever, where he led teams across categories and functions in India, Europe, Southeast Asia, and Africa. His last role was as Executive Director – Foods and Refreshments at Hindustan Unilever."
+     },
+     "status": "effective",
+     "announced_on": "2026-05-29",
+     "quote": "appointment of Mr. Sudhir Sitapati (DIN: 09197063) as an Additional and Independent Director of the Company for a term of five (5) consecutive years commencing from 29th May 2026 to 28th May 2031"
+    }
+   ],
+   "read": "These filings cover only Independent Directors at Asian Paints: Sudhir Sitapati, MD & CEO of Godrej Consumer Products, was appointed (approved at the AGM on 9 July 2026), and Milind Sarwate was re-appointed. Neither Asian Paints' chief executive nor its CFO changed, and R J Jeyamurugan signs both filings as CFO & Company Secretary.",
+   "_model": "claude-opus-5-5"
+  }
+ },
+ "ASHAPURMIN::seat": {
+  "stamp": "a253888c73758cb66a15d2fc4770fc30",
+  "answer": {
+   "changes": [
+    {
+     "seat": "CEO",
+     "designation_as_written": "Executive Director & CEO",
+     "is_change": false,
+     "not_a_change_because": "re-appointment",
+     "outgoing": {
+      "name": "Hemul Shah",
+      "last_day": "not stated",
+      "reason": "not stated",
+      "reason_in_their_words": "not stated",
+      "in_seat_since": "not stated",
+      "stays_on_as": "Executive Director & Chief Executive Officer"
      },
      "incoming": {
       "name": "Hemul Shah",
@@ -4460,45 +4082,11 @@
      },
      "status": "effective",
      "announced_on": "2026-02-05",
-     "quote": "Re-appointment of Mr. Hemul Shah (DIN:-00058558) as an Executive Director and Chief Executive Officer for a Further period of two years commencing from February 16th, 2026, subject to the approval of Members of the Company."
-    },
-    {
-     "seat": "CEO",
-     "designation_as_written": "Whole Time Director – Business Development",
-     "is_change": false,
-     "not_a_change_because": "not the chief executive",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Manan Shah",
-      "effective": "2026-10-01",
-      "interim": false,
-      "from_where": "promoter family",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "over a decade",
-      "previous_roles": [
-       {
-        "company": "Orient Ceratech Limited",
-        "role": "Managing Director",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Mr. Manan Shah has been associated with the Ashapura Group for more than a decade and is currently overseeing Ashapura Group’s operations in India across four major business verticals viz. Bentonite & Allied Minerals, White Performance Materials, Specialty Adsorbent Solutions, and Advanced Ceramic Materials. He is a young dynamic business leader with over a decade of experience across the minerals, specialty materials, refractories, advanced ceramics, oil & gas sectors. He has been driving business growth, diversification, operational excellence and long-term value creation through strategic leadership and innovative business practices."
-     },
-     "status": "effective",
-     "announced_on": "2026-09-29",
-     "quote": "Mr. Manan Shah (DIN: 06378095) has been co-opted as an Additional Director and designated as a Whole Time Director-Business Development of the Company for a period of 5 years, subject to the approval of Members of the Company."
+     "quote": "Re‐appointment of Mr. Hemul Shah (DIN:‐00058558) as an Executive Director and Chief Executive Officer for a Further period of two years commencing from February 16th, 2026, subject to the approval of Members of the Company."
     }
    ],
-   "read": "The filings cover the re-appointment of Hemul Shah as Executive Director & CEO for two more years from 16 February 2026, the appointment of promoter-family member Manan Shah as Whole Time Director – Business Development from 1 October 2026, independent director changes, a postal ballot result and Q3 FY26 results; no change of chief executive or CFO is stated."
+   "read": "Neither the chief executive seat nor the CFO seat changed. Hemul Shah was re-appointed as Executive Director & CEO for two years from 2026-02-16, and that re-appointment was put to a postal ballot whose result was declared on 2026-04-27. Ashish Desai is still listed as Group Chief Financial Officer and no filing mentions a change to that seat. These events are not CEO or CFO changes: Manan Shah was appointed Whole Time Director – Business Development from 2026-10-01, Chetan Shah was named Chief – Strategy & Planning (a KMP role) from 2026-10-01 instead of seeking re-appointment as a director, and the independent-director appointments and term completions are board changes.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ATLANTAELE::seat": {
@@ -4509,7 +4097,7 @@
   }
  },
  "ASHOKA::seat": {
-  "stamp": "eb637eee727ed048b08c472f7d613168",
+  "stamp": "3ab1050869e2b733b6f580b060d1ee9e",
   "answer": {
    "changes": [
     {
@@ -4545,7 +4133,7 @@
      },
      "status": "effective",
      "announced_on": "2026-08-11",
-     "quote": "Re-designated as Joint Managing Director w.e.f. August 11, 2026, for the remaining period of his existing tenure i.e. up toMarch 31, 2028 on existing terms and conditions, subject to revision of remuneration payable."
+     "quote": "The Board of Directors at its meeting held today, i.e. Tuesday, August 11, 2026, basis recommendation of the Nomination and Remuneration Committee, approved the re-designation of Mr. Sanjay Prabhakar Londhe (DIN:00112604) from Whole -time Director to Joint Managing Director with immediate effect, for the remaining period of his existing tenure i.e. up toMarch 31, 2028 , subject to approval of the shareholders of the Company ."
     },
     {
      "seat": "MD",
@@ -4566,7 +4154,7 @@
       "interim": false,
       "from_where": "promoter family",
       "age": "not stated",
-      "qualifications": "Bachelor’s in Civil Engineering, Masters in Construction Management and Master of Business Administration. He is also pursuing Owner/President Management Course from Harvard Business School",
+      "qualifications": "Bachelor's in Civil Engineering, Masters in Construction Management and Master of Business Administration",
       "experience_years": "not stated",
       "previous_roles": [
        {
@@ -4576,58 +4164,52 @@
         "to": "2026"
        }
       ],
-      "profile": "Mr. Ashish Kataria is a Promoter and Director of Ashoka Buildcon Limited (ABL), He joined ABL in 2002 and played a significant role in driving the company's strategic growth and diversification across highways, bridges, power transmission & distribution, railways, oil & gas projects in India and overseas."
+      "profile": "Mr. Ashish Kataria is a Promoter and Director of Ashoka Buildcon Limited (ABL), He joined ABL in 2002 and played a significant role in driving the company's strategic growth and diversification across highways, bridges, power transmission & distribution, railways, oil & gas projects in India and overseas. Under his leadership, the Company has strengthened its presence in both domestic and international markets while pursuing sustainable business expansion through strategic investments, mergers & acquisitions, and business development initiatives."
      },
      "status": "effective",
      "announced_on": "2026-08-11",
-     "quote": "Re-designated as Joint Managing Director w.e.f. August 11, 2026, for the remaining period of his existing tenure i.e. up toMarch 31, 2027 on existing terms and conditions, subject to revision of remuneration payable."
+     "quote": "The Board of Directors at its meeting held today, i.e. Tuesday, August 11, 2026, basis recommendation of the Nomination and Remuneration Committee, approved the re-designation of Mr. Ashish Ashok Kataria (DIN:00580763) from Whole -time Director to Joint Managing Director with immediate effect, for the remaining period of his existing tenure i.e. upto March 31, 2027, subject to approval of the shareholders of the Company."
     }
    ],
-   "read": "The 11 August 2026 board-meeting outcome approves the June 2026 quarter results and re-designates two Whole-time Directors (Sanjay Prabhakar Londhe and Ashish Ashok Kataria) as Joint Managing Directors, subject to shareholder approval; no change to the chief executive or CFO seat is stated."
+   "read": "The 2026-08-11 board-meeting outcome approves the Q1 FY27 (June 30, 2026) results and moves Whole-time Directors Sanjay Prabhakar Londhe and Ashish Ashok Kataria to Joint Managing Directors. These are joint seats, so neither the chief executive (CEO/MD) nor the CFO seat changes in these documents.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ARVIND::seat": {
-  "stamp": "30b658d8ce5999229953cfdb20b8374d",
+  "stamp": "fe4c5e7a4f8dd7b96b85a636ff7b682e",
   "answer": {
    "changes": [
     {
      "seat": "MD",
-     "designation_as_written": "Managing Director of the Company designated as ‘Managing Director & President (Textiles)’",
+     "designation_as_written": "Managing Director of the Company designated as 'Managing Director & President (Textiles)'",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
       "name": "Susheel Kaul",
       "last_day": "2026-03-09",
       "reason": "resignation",
-      "reason_in_their_words": "has tendered his resignation due to personal reasons",
+      "reason_in_their_words": "Resignation of Mr. Susheel Kaul (DIN: 08208011) as Managing Director & President (Textiles) and as director due to personal reasons.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
      "incoming": {
-      "name": "Punit Lalbhai",
-      "effective": "2026-04-01",
+      "name": "",
+      "effective": "not stated",
       "interim": false,
-      "from_where": "internal",
+      "from_where": "not stated",
       "age": "not stated",
       "qualifications": "not stated",
       "experience_years": "not stated",
-      "previous_roles": [
-       {
-        "company": "Arvind Limited",
-        "role": "Vice Chairman",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Punit Lalbhai, Vice Chairman, Arvind Limited is stepping into an executive role to lead the textiles and apparel business as a part of the company’s long term succession plan. The change will be in effect from April 1st, 2026."
+      "previous_roles": [],
+      "profile": "not stated"
      },
-     "status": "effective",
+     "status": "seat vacant — no successor named",
      "announced_on": "2026-01-09",
-     "quote": "Pursuant to Regulation 30 read with Schedule III of the SEBI Listing Regulations, we hereby inform you that Mr. Susheel Kaul, Managing Director of the Company designated as ‘Managing Director & President (Textiles)’ has tendered his resignation due to personal reasons."
+     "quote": "Pursuant to Regulation 30 read with Schedule III of the SEBI Listing Regulations, we hereby inform you that Mr. Susheel Kaul, Managing Director of the Company designated as 'Managing Director & President (Textiles)' has tendered his resignation due to personal reasons."
     },
     {
      "seat": "CFO",
-     "designation_as_written": "Additional Director and Whole-time Director of the Company designated as an “Executive Director”",
+     "designation_as_written": "Additional Director and Whole-time Director of the Company designated as an \"Executive Director\" (person already Chief Financial Officer since September 2023)",
      "is_change": false,
      "not_a_change_because": "same person, new title",
      "outgoing": {
@@ -4644,7 +4226,7 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "qualified Chartered Accountant and holds a Bachelor’s degree in Commerce from Gujarat University and a Post Graduate degree in Finance from Nirma Institute of Management",
+      "qualifications": "qualified Chartered Accountant and holds a Bachelor's degree in Commerce from Gujarat University and a Post Graduate degree in Finance from Nirma Institute of Management",
       "experience_years": "over two decades",
       "previous_roles": [
        {
@@ -4672,11 +4254,11 @@
         "to": "not stated"
        }
       ],
-      "profile": "Nigam Shah joined Arvind Limited as Chief Financial Officer in September 2023 and is responsible for driving the Company’s financial strategy, capital allocation, and long-term value creation agenda. He oversees Finance and Accounts, FP&A, Corporate Finance, Investor Relations, M&A, Legal, and other key commercial, governance, and control functions, with a strong focus on building a future-ready, system-driven, and agile organization."
+      "profile": "Nigam Shah joined Arvind Limited as Chief Financial Officer in September 2023 and is responsible for driving the Company's financial strategy, capital allocation, and long-term value creation agenda. He oversees Finance and Accounts, FP&A, Corporate Finance, Investor Relations, M&A, Legal, and other key commercial, governance, and control functions, with a strong focus on building a future-ready, system-driven, and agile organization."
      },
      "status": "effective",
      "announced_on": "2026-04-03",
-     "quote": "Appointment of Mr. Nigam Shah (DIN: 10056383) as an Additional Director and Whole-time Director of the Company designated as an “Executive Director” with effect from 3rd April, 2026."
+     "quote": "Appointment of Mr. Nigam Shah (DIN: 10056383) as an Additional Director and Whole-time Director of the Company designated as an \"Executive Director\" with effect from 3rd April, 2026."
     },
     {
      "seat": "CFO",
@@ -4717,28 +4299,29 @@
      },
      "status": "effective",
      "announced_on": "2026-11-06",
-     "quote": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“LODR Regulations”), we wish to inform you that the Board of Directors of Arvind Advanced Materials Limited (“AAML”), a material subsidiary of the Company, at its meeting held today i.e. Friday, November 6, 2026, has approved the appointment of Mr. Nilesh Hirapara as the Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of AAML, with effect from November 6, 2026."
+     "quote": "the Board of Directors of Arvind Advanced Materials Limited (\"AAML\"), a material subsidiary of the Company, at its meeting held today i.e. Friday, November 6, 2026, has approved the appointment of Mr. Nilesh Hirapara as the Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of AAML, with effect from November 6, 2026."
     }
    ],
-   "read": "Managing Director Susheel Kaul resigned (relieved 2026-03-09), with the filings saying his responsibilities will be taken over by Vice Chairman Punit Lalbhai, who is not stated to have been appointed Managing Director; the other filings cover CFO Nigam Shah being made Executive Director, a new Company Secretary, and a CFO appointment at subsidiary Arvind Advanced Materials Limited."
+   "read": "Susheel Kaul resigned as Managing Director (effective close of business 2026-03-09). Arvind did not name anyone to the MD post. The filings say only that Vice Chairman Punit Lalbhai takes over his responsibilities. Nigam Shah, CFO since September 2023, joined the board as Executive Director, and a new CFO was named at subsidiary AAML. Caveat: the filings call Kaul 'MD & President (Textiles)' and never name another chief executive, so he is treated as the MD seat here. Check that he was the company's chief executive.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ASHOKLEY::seat": {
-  "stamp": "060267653f6a4f629d13b1e49648c8a5",
+  "stamp": "06565da5e2c4dc36bf3869acc12e61b1",
   "answer": {
    "changes": [
     {
      "seat": "CFO",
-     "designation_as_written": "Whole-time Director and Chief Financial Officer",
+     "designation_as_written": "Whole-Time Directors & CFO",
      "is_change": false,
      "not_a_change_because": "same person, new title",
      "outgoing": {
-      "name": "",
+      "name": "K M Balaji",
       "last_day": "not stated",
       "reason": "not stated",
       "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "stays_on_as": "Whole-time Director and Chief Financial Officer"
      },
      "incoming": {
       "name": "K M Balaji",
@@ -4753,10 +4336,22 @@
         "company": "Ashok Leyland Limited",
         "role": "President, Finance & Chief Financial Officer",
         "from": "not stated",
+        "to": "2026"
+       },
+       {
+        "company": "Ashok Leyland Limited",
+        "role": "internal audit",
+        "from": "not stated",
+        "to": "not stated"
+       },
+       {
+        "company": "Ashok Leyland Limited (Bus assembling plant in Leeds, United Kingdom)",
+        "role": "handled finance function independently",
+        "from": "not stated",
         "to": "not stated"
        }
       ],
-      "profile": "He currently serves as the President, Finance & Chief Financial Officer of the Company. He has held a distinguished career with the Company spanning 32 years. He began his career in internal audit and has gained considerable experience in all areas of Finance including Treasury, MIS & Budgets, Costing, Investor Relations, Business Finance, Pricing and Product Cost Engineering, Indirect Taxes, etc."
+      "profile": "He currently serves as the President, Finance & Chief Financial Officer of the Company. He has held a distinguished career with the Company spanning 32 years. He began his career in internal audit and has gained considerable experience in all areas of Finance including Treasury, MIS & Budgets, Costing, Investor Relations, Business Finance, Pricing and Product Cost Engineering, Indirect Taxes, etc. He has also handled QIP documentation, enterprise valuation for stake sales, etc., and is actively involved in the evaluation of all M&A proposals of the Company, cross currency interest rate swaps (CCIRS) and has also raised more than Rs. 2000 Crores by way of placement of Non-Convertible Debentures."
      },
      "status": "effective",
      "announced_on": "2026-05-28",
@@ -4768,30 +4363,31 @@
      "is_change": false,
      "not_a_change_because": "re-appointment",
      "outgoing": {
-      "name": "",
+      "name": "Dheeraj G Hinduja",
       "last_day": "not stated",
       "reason": "not stated",
       "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "stays_on_as": "Executive Chairman (Whole-time)"
      },
      "incoming": {
       "name": "Dheeraj G Hinduja",
       "effective": "2026-11-26",
       "interim": false,
-      "from_where": "internal",
+      "from_where": "promoter family",
       "age": "not stated",
       "qualifications": "not stated",
       "experience_years": "not stated",
       "previous_roles": [],
       "profile": "not stated"
      },
-     "status": "announced, not yet effective",
+     "status": "effective",
      "announced_on": "2026-08-14",
      "quote": "To re-appoint Mr. Dheeraj G Hinduja (DIN: 00133410) as the Executive Chairman (Whole-time) of the Company, liable to retire by rotation, for a period of three years commencing from November 26, 2026 to November 25, 2029."
     }
    ],
-   "read": "No CEO or CFO change in the period: the sitting CFO K M Balaji was additionally made Whole-time Director from May 28, 2026, the August 14, 2026 AGM took up re-appointing Dheeraj G Hinduja as Executive Chairman (result not stated) while Shenu Agarwal remains Managing Director and Chief Executive Officer, and the August 2025 filing only appoints two independent directors, one of whom is a former CFO who superannuated in Aug 2013."
+   "read": "In the period, Ashok Leyland's chief executive (Shenu Agarwal, MD & CEO) did not change. CFO K M Balaji, who was already President, Finance & CFO, was also made a Whole-time Director from May 28, 2026, and the 2026 AGM voted on re-appointing Executive Chairman Dheeraj G Hinduja, who is not the chief executive. Neither counts as a change.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ASTRAL::seat": {
@@ -60229,14 +59825,15 @@
   }
  },
  "ANANTRAJ::seat": {
-  "stamp": "8e55c3b654e1dddf26b15acb2971c704",
+  "stamp": "918908b56899a7c9f6780af4845797da",
   "answer": {
    "changes": [],
-   "read": "The only filing is the 8 August 2026 board-meeting outcome with unaudited standalone and consolidated results for the quarter ended 30 June 2026, signed by Amit Sarin as Managing Director; it reports no appointment, resignation or other change in the chief executive or CFO seat."
+   "read": "The only filing is the 2026-08-08 Board meeting outcome, which covers the unaudited Q1 FY27 results (quarter ended June 30, 2026), the State Bank of India term loan that replaced the non-convertible debentures, the new Singapore cloud subsidiary, the purchase of the rest of Romano Projects, the use of the QIP money and the Composite Scheme to demerge the data centre business. It is signed by Amit Sarin as Managing Director and Neeraj Kumar as Company Secretary, and it does not announce any appointment, resignation or re-designation of the CEO, MD or CFO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "APOLLOHOSP::seat": {
-  "stamp": "829b259729c2d1579519c3e9a684eeb6",
+  "stamp": "3481c0478783d8b33bd0f71e99cb17f2",
   "answer": {
    "changes": [
     {
@@ -60265,7 +59862,7 @@
      },
      "status": "effective",
      "announced_on": "2026-11-04",
-     "quote": "Dr. Madhu Sasidhar, a designated Senior Managerial Personnel (SMP) of the Company, will cease to hold the position of President & CEO - Hospitals Division, effective from the closure of business hours on November 14, 2026 consequent to the successful completion of his employment tenure."
+     "quote": "In terms of Regulation 30 of the SEBI Listing Regulations, read with the applicable SEBI Master Circular, as amended from time to time, we wish to inform you that Dr. Madhu Sasidhar, a designated Senior Managerial Personnel (SMP) of the Company, will cease to hold the position of President & CEO - Hospitals Division, effective from the closure of business hours on November 14, 2026 consequent to the successful completion of his employment tenure."
     },
     {
      "seat": "CEO",
@@ -60296,7 +59893,8 @@
      "quote": "In line with the Company's leadership strengthening initiatives and to ensure seamless business continuity, based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors designated the following personnel as Senior Management Personnel of the Company:"
     }
    ],
-   "read": "The 4 November 2026 board-meeting outcome covers the September 2026 quarter results, the exit of the President & CEO of the Hospitals Division and designation of three senior management personnel (a regional CEO, a Chief Business Officer - International and a Chief Procurement Officer), and completion of a subsidiary divestment; no change to the company's own chief executive (Dr. Prathap C Reddy signs as Executive Chairman, Suneeta Reddy as Managing Director) or to the CFO is stated."
+   "read": "This is the 4 November 2026 board-meeting outcome with Q2 FY27 results. It reports changes to division and regional senior management only: the President & CEO - Hospitals Division leaves on 2026-11-14, and new SMPs are named for Multi Regions CEO, Chief Business Officer - International and Chief Procurement Officer. The company's chief executive seat does not change: Suneeta Reddy still signs as Managing Director and Dr. Prathap C Reddy as Executive Chairman. No CFO change is disclosed.",
+   "_model": "claude-opus-5-5"
   }
  },
  "BIKAJI::seat": {
@@ -61548,21 +61146,21 @@
   }
  },
  "ACUTAAS::seat": {
-  "stamp": "e6c69c5372b7cdcaeea7c5035e1c98ac",
+  "stamp": "4c11add3b886584a0ef81dbbc18d6411",
   "answer": {
    "changes": [
     {
      "seat": "CMD",
-     "designation_as_written": "Managing Director and designated as Executive Chairman and Managing Director of the Company",
+     "designation_as_written": "Managing Director and designated as Executive Chairman and Managing Director",
      "is_change": false,
      "not_a_change_because": "re-appointment",
      "outgoing": {
-      "name": "",
+      "name": "Nareshkumar Ramjibhai Patel",
       "last_day": "not stated",
       "reason": "not stated",
-      "reason_in_their_words": "not stated",
+      "reason_in_their_words": "His Current tenure as Managing Director of the Company will expire on April 30, 2026",
       "in_seat_since": "not stated",
-      "stays_on_as": ""
+      "stays_on_as": "Executive Chairman and Managing Director (re-appointed for five years from May 1, 2026 to April 30, 2031)"
      },
      "incoming": {
       "name": "Nareshkumar Ramjibhai Patel",
@@ -61573,14 +61171,15 @@
       "qualifications": "Bachelor of Engineering (Chemical)",
       "experience_years": "more than 22 years in the chemical & pharma industry",
       "previous_roles": [],
-      "profile": "Mr. Nareshkumar Ramjibhai Patel is the Promoter Director designated as Executive Chairman and Managing Director of Acutaas Chemicals Limited. He holds the degree of Bachelor of Engineering (Chemical). He has been associated with the Company since its inception and has extensive experience in the global generic pharma and speciality chemicals business."
+      "profile": "Mr. Nareshkumar Ramjibhai Patel is the Promoter Director designated as Executive Chairman and Managing Director of Acutaas Chemicals Limited. He holds the degree of Bachelor of Engineering (Chemical). He has been associated with the Company since its inception and has extensive experience in the global generic pharma and speciality chemicals business. He has an experience of more than 22 years in the chemical & pharma industry. As a specialist in Strategic Business Planning, he has hands on experience in corporate leadership, managing multi technology across functional teams, developing Research & Development strategies and building new model for growth for the company."
      },
      "status": "effective",
      "announced_on": "2025-08-29",
      "quote": "Re-appointment of Mr. Nareshkumar Ramjibhai Patel (DIN: 00906232) as a Managing Director and designated as Executive Chairman and Managing Director of the Company, for a period of five consecutive years with effect from May 1, 2026 to April 30, 2031 and approval of payment of remuneration, pursuant to the recommendation of the Nomination and Remuneration Committee and subject to the approval of shareholders at the ensuing 18\" Annual General Meeting of the Company."
     }
    ],
-   "read": "The filings are the August 2025 board outcome and September 2025 AGM approval re-appointing the sitting Executive Chairman and Managing Director Nareshkumar Ramjibhai Patel for a further five years from May 1, 2026, along with re-appointments of two Whole Time Directors and two Independent Directors and a secretarial auditor appointment; no change of chief executive or CFO is stated."
+   "read": "No change: the two filings, dated 2025-08-29 (board meeting) and 2025-09-25 (AGM approval), cover the 18th AGM. They re-appoint the same Executive Chairman & MD, Nareshkumar Ramjibhai Patel, for 2026-05-01 to 2031-04-30, re-appoint two Whole-Time Directors and two Independent Directors, and appoint secretarial auditors. They do not mention the CFO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "APTUS::seat": {
@@ -61591,87 +61190,19 @@
   }
  },
  "ARE&M::seat": {
-  "stamp": "d60b9dfd9406ab5ef3edca2aa7a19e29",
+  "stamp": "1748d3137b84cd333ab02d6ef146ecb8",
   "answer": {
    "changes": [],
-   "read": "The only filing (2025-09-24) reports the resignation of M/s Brahmayya & Co as statutory auditors of the wholly owned material subsidiary Amara Raja Advanced Cell Technologies Private Limited, to align with the holding company's auditor; it says nothing about any change in Amara Raja Energy & Mobility's chief executive or CFO."
+   "read": "The only filing (2025-09-24, outside the 2025-12-17 to 2026-12-17 window) tells the exchange that M/s Brahmayya & Co resigned as statutory auditor of Amara Raja Advanced Cell Technologies Private Limited, a wholly owned subsidiary, to align with the holding company's auditor; it is signed by Company Secretary Vikas Sabharwal and does not mention any CEO, Managing Director or CFO change.",
+   "_model": "claude-opus-5-5"
   }
  },
  "AFCONS::seat": {
-  "stamp": "e1a77bf20cbeb2bc4169e905850a694e",
+  "stamp": "17e20745e1a562ac204b79ee516534ff",
   "answer": {
-   "changes": [
-    {
-     "seat": "Executive Chairman",
-     "designation_as_written": "Whole-Time Director, designated as Executive Chairman (w.e.f. August 28, 2025)",
-     "is_change": false,
-     "not_a_change_because": "other: the elevation from Executive Vice Chairman to Executive Chairman took effect on 2025-08-28, before the period 2025-11-26 to 2026-11-26; the company also has a separate Managing Director (Srinivasan Paramasivan) leading the senior management team, and no filing in the period states a change",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Krishnamurthy Subramanian",
-      "effective": "2025-08-28",
-      "interim": false,
-      "from_where": "internal",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "with Afcons for over 22 years",
-      "previous_roles": [
-       {
-        "company": "Afcons Infrastructure Limited",
-        "role": "Executive Vice Chairman",
-        "from": "not stated",
-        "to": "2025"
-       },
-       {
-        "company": "Afcons Infrastructure Limited",
-        "role": "Managing Director and later Vice Chairman & Managing Director (for 15 years)",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Subramanian has been with Afcons for over 22 years, leading the company in various roles earlier from Managing Director and later as Vice Chairman & Managing Director for 15 years. Today, together with his senior management team, led by Managing Director S Paramasivan, Subramanian has been instrumental in steering Afcons’ transformation into a world-class professional organisation, strengthening its performance, culture, and governance."
-     },
-     "status": "effective",
-     "announced_on": "2025-08-28",
-     "quote": "Krishnamurthy Subramanian, current Executive Vice Chairman of Afcons, is elevated as the Executive Chairman of Afcons."
-    },
-    {
-     "seat": "MD",
-     "designation_as_written": "Managing Director of the Company",
-     "is_change": false,
-     "not_a_change_because": "other: same person continuing in the seat — the filing only varies his remuneration (stock options) for the remaining tenure of his appointment up to June 30, 2026; no resignation, successor or non-renewal is stated",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Srinivasan Paramasivan",
-      "effective": "not stated",
-      "interim": false,
-      "from_where": "internal",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [],
-      "profile": "not stated"
-     },
-     "status": "effective",
-     "announced_on": "2025-10-10",
-     "quote": "Approval of variation in the terms of remuneration (in connection with the grant of Employees Stock Options) of Mr. Srinivasan Paramasivan (DIN:00058445), Managing Director of the Company for the remaining tenure of his appointment i.e. upto June 30, 2026."
-    }
-   ],
-   "read": "All four filings (August to November 2025) predate the period and cover the August 2025 elevation of Krishnamurthy Subramanian to Executive Chairman, new non-executive and independent directors, an ESOP plan and postal ballot results; they state no CEO/MD or CFO change between 2025-11-26 and 2026-11-26, though the current tenures of both the Executive Chairman and the Managing Director are stated to run up to June 30, 2026, with nothing said about renewal or succession."
+   "changes": [],
+   "read": "These filings (Aug 28 – Nov 11, 2025) all predate the 2025-12-17 to 2026-12-17 window. They cover Krishnamurthy Subramanian's elevation from Executive Vice Chairman to Executive Chairman w.e.f. August 28, 2025, which falls before the window, and new non-executive and independent directors. They also cover a postal ballot approving ESOP-linked pay changes for Executive Chairman Subramanian and Managing Director Srinivasan Paramasivan 'for the remaining tenure of his appointment i.e. upto June 30, 2026'. No filing announces a non-renewal, departure or successor for the chief executive or MD seat, and none mentions any change to the CFO.",
+   "_model": "claude-opus-5-5"
   }
  },
  "ATUL::seat": {
@@ -165436,6 +164967,62 @@
    "before": "The BOC Group (Linde AG group) held 63,963,167 shares (75.00%), of which 43.45% was beneficially owned by Linde Holdings Netherlands. Public shareholders held 25.00%.",
    "after": "The BOC Group, now ultimately owned by Linde plc, holds 63,988,443 shares (75.03%). Public shareholders hold 21,295,780 shares (24.97%).",
    "still_to_come": "No further steps are stated. The offer documents commit the acquirer to cut any holding above the 75% maximum non-public shareholding within SCRR timelines; no date is stated.",
+   "_model": "claude-opus-5-5"
+  }
+ },
+ "ASKAUTOLTD::seat": {
+  "stamp": "e4e4176f3683f6c51d4a9bc3f2464e46",
+  "answer": {
+   "changes": [
+    {
+     "seat": "CMD",
+     "designation_as_written": "Chief of Staff to the office of the Chairman and Managing Director in the category of Senior Management Personnel (\"SMP\")",
+     "is_change": false,
+     "not_a_change_because": "other senior management",
+     "outgoing": {
+      "name": "",
+      "last_day": "not stated",
+      "reason": "not stated",
+      "reason_in_their_words": "not stated",
+      "in_seat_since": "not stated",
+      "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "Umesh Arora",
+      "effective": "2026-12-12",
+      "interim": false,
+      "from_where": "external",
+      "age": "not stated",
+      "qualifications": "Bachelor of Engineering (Production Engineering) from PEC Chandigarh and an MBA from IIM Mumbai",
+      "experience_years": "over 20 years",
+      "previous_roles": [
+       {
+        "company": "Revolt Motors",
+        "role": "Chief Strategy Officer",
+        "from": "not stated",
+        "to": "not stated"
+       },
+       {
+        "company": "a Hinduja Group company",
+        "role": "Chief Operating Officer",
+        "from": "not stated",
+        "to": "not stated"
+       },
+       {
+        "company": "KPMG, Accenture Strategy, and Tata Strategic Management Group",
+        "role": "strategy & transformation consulting",
+        "from": "not stated",
+        "to": "not stated"
+       }
+      ],
+      "profile": "Mr. Arora brings over 20 years of experience across corporate strategy, enterprise transformation, CEO and Board advisory, P&L leadership, and strategic execution. Most recently, he served as Chief Strategy Officer at Revolt Motors, partnering directly with the Chairperson and CEO on long-term strategy, KPI governance, and CXO operating cadence. Prior to that, as Chief Operating Officer at a Hinduja Group company, he built and scaled a new business with end-to-end P&L and Board-reporting responsibility."
+     },
+     "status": "effective",
+     "announced_on": "2026-12-11",
+     "quote": "we wish to inform that on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company approved appointment of Mr. Umesh Arora as a Chief of Staff to the office of the Chairman and Managing Director ('CMD') in the category of SMP of the Company, with effect from December 12, 2026."
+    }
+   ],
+   "read": "The only filing appoints Umesh Arora as Chief of Staff to the Chairman and Managing Director's office from 2026-12-12. That is a senior management role, not the chief executive or CFO seat, so these documents show no change in either seat.",
    "_model": "claude-opus-5-5"
   }
  }

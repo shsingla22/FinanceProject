@@ -1,0 +1,454 @@
+{
+ "symbol": "BBL",
+ "stamp": "48f92851ff490f9e382ec25bc04d9e24",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:41:07",
+ "usage": {
+  "input": 91150,
+  "output": 8321,
+  "seconds": 64
+ },
+ "cost_usd": 0.53102,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2618.0,
+   "sales_prev_ttm_cr": 2071.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 736.0,
+   "sales_growth_latest_quarter": 0.5560253699788584,
+   "opm_pct": 8.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 1100
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Bharat Bijlee Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526134",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Bharat Bijlee Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618513",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Letter to the Shareholders, for Web-Link of Annual Report and Notice pf AGM, for F.Y. 2025-2026'.",
+    "doc_id": "106684524",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Communication to shareholders - Deduction of Tax at Source on Dividend'.",
+    "doc_id": "106685737",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Bharat Bijlee Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723817",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management (Senior Management Personnel)",
+    "doc_id": "106723877",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106780640",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106805755",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Bharat Bijlee Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830053",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bharat Bijlee is a Mumbai-based electrical engineering manufacturer that sells only to businesses: industrial companies, equipment makers and government organisations. It has one plant at Airoli, Navi Mumbai. It reports two segments. Power Systems (power transformers and substation EPC projects) made up 57.78% of turnover, and Industrial Systems (electric motors, magnet technology machines such as gearless elevator machines, and drives and automation) made up 42.22%. Sales for the year to March 2026 were ₹2,273.80 crore, up 19.57% from ₹1,901.69 crore. Profit before tax fell 10.53% to ₹160.17 crore, and exports were only 0.84% of turnover.",
+  "new": [
+   {
+    "name": "400kV power transformers",
+    "kind": "product",
+    "what": "The transformer division designed, built, tested, supplied and commissioned its first 400kV transformer during FY2025-26, and says more orders in this class have followed. This moves the company into the highest voltage class it has addressed, and management wants to serve the full transformer range. It matters because transformers are the larger of the two segments.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26 (\"earlier this year\" in the Executive Director's letter)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our focus will be to further strengthen market share and serve the entire range of transformers that make up this vertical.",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue or order value for 400kV transformers. The whole transformer business grew 24% in FY26, and its unexecuted order book grew 40%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or capacity figure for 400kV units is stated, so it cannot be sized against trailing sales of ₹2,618 crore. The only related figures are 24% transformer growth and a 40% rise in the transformer order book.",
+    "earnings_effect": "Not stated for 400kV specifically. Management says supply-chain disruption and material price volatility have affected transformer margins.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We are proud to inform you that we have successfully designed, manufactured, tested, supplied, and commissioned our first 400kV transformer earlier this year."
+     },
+     {
+      "doc": "R1",
+      "quote": "Subsequently many more orders have followed in this segment."
+     }
+    ],
+    "watch": "There is no figure for how large the 400kV orders are, and execution and margins on the company's first units in this class are unproven."
+   },
+   {
+    "name": "Large transformer capacity expansion",
+    "kind": "capacity",
+    "what": "The company says it is in the middle of a large expansion that it aims to finish before the end of the year. In FY26 shareholders approved raising the borrowing limit to ₹1,500 crore and creating charges on assets. FY26 finance costs rose 37.58% to ₹17.17 crore, which the company attributes to working capital for higher turnover. Trailing four-quarter sales of ₹2,618 crore are 26% above the prior four quarters, and the latest quarter grew 55.6%, which points to more output; the documents do not tie this growth to the expansion.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under way during FY2025-26; completion targeted \"before the end of this year\"",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "all efforts are underway to ensure that this is completed before the end of this year",
+     "market": null
+    },
+    "numbers_note": "The documents give no capex amount or added capacity. The ₹1,500 crore figure is a borrowing limit approved by shareholders, not a disclosed spend.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither the size of the added capacity nor the investment is stated. Power Systems is already 57.78% of turnover, but how much the expansion adds cannot be calculated from the documents.",
+    "earnings_effect": "Not stated. Finance costs rose 37.58% in FY26, and FY26 profit before tax fell despite higher sales.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "As you may be aware, we are in the midst of a large expansion and all efforts are underway to ensure that this is completed before the end of this year."
+     },
+     {
+      "doc": "R1",
+      "quote": "We also report that, during the year, the Company obtained approval from its members, by way of special resolutions passed through a postal ballot, to increase the borrowing limit to Rs. 1,500 crores (Rupees Fifteen Hundred Crores)."
+     }
+    ],
+    "watch": "The size, cost and timing of the expansion are not disclosed, and margins were falling while it was being built."
+   },
+   {
+    "name": "Ester oil transformers",
+    "kind": "product",
+    "what": "The transformer division received its first order for transformers filled with ester oil from a customer it describes as prestigious. This is a new variant of its existing product, and no value is given.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a single first order is mentioned, with no value or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The division has also received its first order for ester oil transformers from a prestigious customer."
+     }
+    ],
+    "watch": "This is one order so far, and it is unclear whether repeat demand follows."
+   },
+   {
+    "name": "Railway traction motors and medium-voltage motors",
+    "kind": "customer_class",
+    "what": "Within the motor division, the medium-voltage and railways business more than doubled in FY26. The company also won what it calls an important traction motor order from Indian Railways and hopes to build on it. The motor division as a whole grew 12.5%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY2025-26 for the traction motor order; earlier start not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We received an important traction motor order from the Indian Railways and hope to build on this in future.",
+     "market": null
+    },
+    "numbers_note": "The documents say growth was \"over 100%\" for medium voltage and railways combined. No revenue base is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is a growth rate but no revenue base or order value, so it cannot be sized against total sales.",
+    "earnings_effect": "Not stated for this line. Motor margins overall are under pressure from competition.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The medium voltage and railways business have had substantial success growing by over 100%."
+     },
+     {
+      "doc": "R1",
+      "quote": "We received an important traction motor order from the Indian Railways and hope to build on this in future."
+     }
+    ],
+    "watch": "The size of the railway order and whether repeat traction orders come are not disclosed."
+   },
+   {
+    "name": "IE4 premium-efficiency induction motors",
+    "kind": "product",
+    "what": "The company launched an IE4 range of induction motors, which are a higher efficiency class, and is working to build presence in this segment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales, target or market size is given.",
+    "earnings_effect": "Not stated. Management expects a separate design optimisation project to help motor profits.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The IE4 range of induction motors has been launched and efforts to increase our presence in this segment are ongoing."
+     }
+    ],
+    "watch": "Uptake in a motor market described as highly competitive is unproven."
+   },
+   {
+    "name": "Motors for HVAC applications",
+    "kind": "product",
+    "what": "The company has widened its motor range for heating, ventilation and air-conditioning equipment. It says that with a few more additions it will soon cover the whole HVAC market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "with a few more additions we will soon be able to serve the entire market",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or market figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Our product range in this area has grown substantially and with a few more additions we will soon be able to serve the entire market."
+     }
+    ],
+    "watch": "There is no evidence yet of meaningful HVAC sales."
+   },
+   {
+    "name": "Drives for e-mobility and new industrial verticals",
+    "kind": "business_line",
+    "what": "Revenue in the drives and automation division was flat in FY26, but e-mobility orders are being executed. The company plans to use the PLI (production-linked incentive) scheme and local manufacture of drive components to cut costs in that segment. It also names metals, printing and packaging as new verticals to target beyond its main plastics market.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not stated; described as \"continued success\" in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Metals, printing and packaging, are the new verticals we will focus on.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for drives or e-mobility. The division is one part of Industrial Systems, which is 42.22% of turnover.",
+    "earnings_effect": "Euro appreciation of about 17% severely hurt drive margins. Management intends to pass the cost benefits from localisation and PLI on to e-mobility customers.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Our continued success in e-mobility is encouraging and various orders are under execution."
+     },
+     {
+      "doc": "R1",
+      "quote": "The e-mobility segment is growing at a rapid rate, hence we will use the benefits of the PLI scheme and localization to pass on cost benefits to the customer."
+     }
+    ],
+    "watch": "Division growth was flat and margins depend on the euro, so whether e-mobility becomes profitable at scale is unproven."
+   },
+   {
+    "name": "400kV substation EPC projects",
+    "kind": "business_line",
+    "what": "The projects business grew 37% in FY26. Management says its next phase of growth will come from larger projects and that it will try to book 400kV substation projects, a market it has not served before. No such order is reported.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated as a focus in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We will also focus on booking 400kV projects as this is a large market that we have not so far addressed.",
+     "market": "a large market that we have not so far addressed"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is intent only, with no orders or figures.",
+    "earnings_effect": "Not stated. Price competition for projects has been fierce, and the company had to rethink its cost structure.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We will also focus on booking 400kV projects as this is a large market that we have not so far addressed."
+     }
+    ],
+    "watch": "No 400kV project has yet been booked, and pricing in projects is very competitive."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Traction motor order from Indian Railways",
+    "customer": "Indian Railways",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "We received an important traction motor order from the Indian Railways and hope to build on this in future."
+   },
+   {
+    "date": null,
+    "what": "Follow-on orders for 400kV transformers after the first unit was commissioned",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Subsequently many more orders have followed in this segment."
+   },
+   {
+    "date": null,
+    "what": "First order for ester oil transformers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The division has also received its first order for ester oil transformers from a prestigious customer."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "FY2025-26 (only growth is stated, no rupee value)",
+   "doc": "R1",
+   "quote": "The unexecuted order book has grown by 40% and we have achieved highest production and dispatch statistics."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Volatile raw material prices and disrupted supply chains, which are hard to pass on through list prices",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Material price volatility has also been difficult to work with. These issues have affected our margins."
+   },
+   {
+    "condition": "The euro appreciated about 17%, raising costs in the drives business",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Euro has appreciated about 17% year on year. This has severely impacted our margins in this business."
+   },
+   {
+    "condition": "Shortage of specific grades of magnets because of trade conflicts, hurting the magnet technology machines division",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This division has been severely impacted with the ongoing trade war and geo-economic issues. Specific grades of magnets are still difficult to obtain."
+   },
+   {
+    "condition": "Fierce price competition in substation projects and motors",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Price competition for projects has been fierce this past year and we have had to rethink our cost structure to sustain a steady level of order booking."
+   },
+   {
+    "condition": "Rising construction of ethanol plants in India, driving demand for motors",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Demand for ethanol plants in India has gone up substantially in the recent years and we have done a good job in securing a high market share with respect to the requirement of motors for this industry."
+   }
+  ],
+  "summary": "Bharat Bijlee's new activity consists of extensions of its existing transformer, motor and drive businesses, not entirely new businesses. The most important items are its first 400kV transformer, with follow-on orders, and a large expansion of transformer capacity that management aims to finish by the end of the year. Shareholders approved raising the borrowing limit to ₹1,500 crore during the same year. Smaller additions are railway traction motors (medium voltage and railways grew over 100%), the IE4 motor range, motors for HVAC, the first ester oil transformer order, e-mobility drives, and an intent to enter 400kV substation projects. The documents give no rupee revenue, order value or capex for any of these, so none can be sized against trailing sales of ₹2,618 crore. Sales are clearly accelerating: trailing sales are up 26% and the latest quarter grew 55.6%, and the transformer order book grew 40% in FY26. Earnings have lagged, however: FY26 profit before tax fell 10.53% on 19.57% higher sales, and the latest quarter's operating margin was 8%, because of material costs, euro strength, magnet shortages and price competition. Still unproven are whether the expanded capacity and higher-voltage products can lift margins, not just volumes. No call transcripts or presentations were provided, so these points rest on the annual report alone.",
+  "nothing_new_because": null
+ }
+}

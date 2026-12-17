@@ -1,0 +1,145 @@
+{
+ "symbol": "PIXTRANS",
+ "stamp": "4afbc53bc0551d5b650141fd2b36e042",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:36:53",
+ "usage": {
+  "input": 93894,
+  "output": 2389,
+  "seconds": 22
+ },
+ "cost_usd": 0.423356,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 633.0,
+   "sales_prev_ttm_cr": 564.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 162.0,
+   "sales_growth_latest_quarter": 0.16546762589928066,
+   "opm_pct": 29.0,
+   "industry": "Rubber",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1114
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Pix Transmissions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444788",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 13, 2026.",
+    "doc_id": "106534428",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Pix Transmissions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534451",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106534466",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Pix Transmissions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636757",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Pix Transmissions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731604",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Pix Transmissions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106851001",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PIX Transmissions makes rubber power transmission belts in Nagpur: industrial, agricultural, automotive and lawn-mower belts, including V-belts, timing belts and poly-V belts. It also sells pulleys, bushes, couplings, tensioners and idlers. Belts make up 98% of standalone turnover, and traded power-transmission products make up the remaining 2%. The company says it sells to industrial, agricultural and automotive customers in about 100 countries, and that exports are more than 50% of turnover. Dealers and distributors take 84.67% of standalone sales. Subsidiaries in the UAE and in the UK/Germany serve the Middle East and Europe. Consolidated revenue from operations for FY2026 was ₹582.3 crore, slightly below ₹593.4 crore the year before. The figures supplied for the four quarters to September 2026 show ₹633 crore against ₹564 crore a year earlier.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Raw material prices tied to crude oil have become volatile because of the West Asia conflict, and supply is also affected.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Due to the current conflict in West Asia, not only are we experiencing heightened volatility in the prices of raw materials (linked to crude), but their availability also seems to be impacted."
+   },
+   {
+    "condition": "The United States put additional tariffs on Indian exports, which hurt the company's export growth in FY2026.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Subsequently, the additional tariffs levied on Indian exports to the U.S. proved to be another stumbling block for growth."
+   },
+   {
+    "condition": "In the belt industry, demand is shifting toward organised, quality-focused makers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "However, the organized segment continues to gain share owing to increasing quality consciousness, regulatory compliance requirements, and demand for reliable and high-performance products."
+   },
+   {
+    "condition": "The rupee has fallen. This raises the cost of imported inputs, but the company says being a net exporter partly offsets the effect.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "However, being a net exporter, we are able to offset some of this impact by participating at favourable levels."
+   }
+  ],
+  "summary": "The documents show nothing genuinely new at PIX Transmissions. It is still a single-segment maker of rubber power transmission belts, with belts at 98% of turnover and more than half of sales exported. They describe no new product line, plant, acquisition, partnership or large order. The chairman refers to growing domestic market share and to exploring new geographies, but names no specific market and gives no figures. FY2026 was weak, with consolidated revenue down about 2% to ₹582 crore and profit after tax down from ₹112.9 crore to ₹106.9 crore. Management blamed the May 2025 disruption, US tariffs and the West Asia crisis. The supplied quarterly figures show a recovery: ₹633 crore of sales over the last four quarters, up 12%, and 16.5% growth in the latest quarter at a 29% operating margin. However, the documents provided do not explain what drove this. The main swing factors are external: crude-linked raw material costs, US tariffs and the rupee.",
+  "nothing_new_because": "The annual report and the year's filings describe only the existing belt business, with no new product, market, capacity, order, partnership or acquisition that has a step taken or a figure attached; the exchange filings are routine results announcements."
+ }
+}
